@@ -1,0 +1,63 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7c5cd6"><meta name="robots" content="noindex,nofollow"><title>كروت الكلمات</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f6f4ff;color:#2b2550}
+header{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 10px #0001;padding:10px 12px}
+.top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.top a{color:#5b3fc4;text-decoration:none;font-weight:700}
+h1{font-size:18px;margin:0}
+.row{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px}
+.chip{flex:none;border:2px solid #d8d0f5;background:#fff;color:#4b3aa8;border-radius:20px;padding:6px 14px;font-weight:700;cursor:pointer;font-size:14px}
+.chip.on{background:#7c5cd6;border-color:#7c5cd6;color:#fff}
+.banner{margin:14px 10px 6px;border-radius:14px;background:linear-gradient(90deg,#ff7a59,#ff5c8a);color:#fff;text-align:center;padding:10px;font-weight:800;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:8px 10px 80px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(7,1fr)}}
+.card{border:2px solid;border-radius:16px;padding:8px 4px 8px;text-align:center;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-height:128px;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .12s}
+.card:active{transform:scale(.95)}
+.ar{font-size:14px;font-weight:700;line-height:1.25;color:#2b2550}
+.em{width:52px;height:52px;margin:4px 0}.em img{width:100%;height:100%;display:block}
+.en{font-size:14px;font-weight:800;direction:ltr;word-break:break-word}
+.c0{background:#fdeaf0;border-color:#f6b9cc}.c0 .en{color:#d6336c}
+.c1{background:#e3f7f6;border-color:#a8e0dd}.c1 .en{color:#0a8f8a}
+.c2{background:#fff6dc;border-color:#f2dc8f}.c2 .en{color:#a67c00}
+.c3{background:#e6f0fe;border-color:#b0cdf7}.c3 .en{color:#1f64c9}
+.c4{background:#f0e8fb;border-color:#d3bdf1}.c4 .en{color:#7a3fc4}
+.c5{background:#fdebe2;border-color:#f6c4a8}.c5 .en{color:#d9480f}
+.quiz .en{visibility:hidden}.quiz .card.shown .en{visibility:visible}
+.bar{position:fixed;bottom:0;left:0;right:0;background:#fff;box-shadow:0 -2px 10px #0002;padding:8px;display:flex;gap:8px;justify-content:center}
+.bar button{border:0;border-radius:12px;padding:10px 16px;font-weight:800;font-size:15px;background:#7c5cd6;color:#fff;cursor:pointer}
+.bar button.alt{background:#eee9ff;color:#4b3aa8}
+.pos{font-size:10px;color:#8a82b5;direction:ltr}
+.note{text-align:center;color:#6a62a0;font-size:13px;padding:0 12px}
+</style></head><body>
+<header><div class="top"><a href="/prep1">رجوع للمنصة</a><h1 id="h">كروت الكلمات</h1><span></span></div>
+<div class="row" id="books"></div><div class="row" id="units"></div></header>
+<p class="note">دوس على الكارت تسمع النطق. في وضع التمرين المعنى بالإنجليزي مخفي، دوس تظهره.</p>
+<div id="app"></div>
+<div class="bar"><button id="bq" class="alt">وضع التمرين: مقفول</button><button id="bs" class="alt">اخلط الكروت</button></div>
+<script>
+var D,bk=(new URLSearchParams(location.search)).get('b')||'gem',un=+((new URLSearchParams(location.search)).get('u'))||1,quiz=false,shuf=false,cur=null;
+var BN={gem:'كتاب جيم',moasser:'كتاب المعاصر'};
+function speak(w){try{if(w.a){var a=new Audio('/words/'+w.s+'.mp3');a.play().catch(function(){tts(w)});return}}catch(e){}tts(w)}
+function tts(w){try{var s=speechSynthesis;s.cancel();var u=new SpeechSynthesisUtterance(w.en);u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
+function render(){
+ var b=document.getElementById('books');b.innerHTML='';
+ for(var k in BN){var c=document.createElement('button');c.className='chip'+(k==bk?' on':'');c.textContent=BN[k];c.onclick=(function(k){return function(){bk=k;un=1;render()}})(k);b.appendChild(c)}
+ var us=D[bk],ub=document.getElementById('units');ub.innerHTML='';
+ us.forEach(function(u){var c=document.createElement('button');c.className='chip'+(u.n==un?' on':'');c.textContent='وحدة '+u.n;c.onclick=function(){un=u.n;render()};ub.appendChild(c)});
+ var U=us.filter(function(u){return u.n==un})[0];var ws=U.w.slice();
+ if(shuf)ws.sort(function(){return Math.random()-.5});
+ document.getElementById('h').textContent=BN[bk]+' - وحدة '+un+' ('+ws.length+' كلمة)';
+ var app=document.getElementById('app');app.className=quiz?'quiz':'';
+ var h='<div class="banner">أهم كلمات الوحدة '+un+' ✨</div><div class="grid">';app.innerHTML='';
+ var g=document.createElement('div');g.className='grid';
+ ws.forEach(function(w,i){var d=document.createElement('div');d.className='card c'+(i%6);
+  d.innerHTML='<div class="ar"></div><div class="em"></div><div class="en"></div>';
+  d.children[0].textContent=w.ar;var im=new Image();im.src='/emoji/'+w.i;im.alt=w.e;im.draggable=false;d.children[1].appendChild(im);d.children[2].textContent=w.en;
+  d.onclick=function(){d.classList.add('shown');speak(w)};g.appendChild(d)});
+ var bn=document.createElement('div');bn.className='banner';bn.textContent='أهم كلمات الوحدة '+un+'';app.appendChild(bn);app.appendChild(g);
+ history.replaceState(null,'','?b='+bk+'&u='+un);window.scrollTo(0,0)}
+document.getElementById('bq').onclick=function(){quiz=!quiz;this.textContent='وضع التمرين: '+(quiz?'شغال':'مقفول');render()};
+document.getElementById('bs').onclick=function(){shuf=true;render();shuf=false};
+fetch('/cards-data.json').then(function(r){return r.json()}).then(function(d){D=d;render()});
+</script><p class="note" style="padding-bottom:70px">الرسومات: Twemoji (CC-BY 4.0)</p></body></html>
