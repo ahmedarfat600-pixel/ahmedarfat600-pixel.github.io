@@ -116,3 +116,4 @@ html:not(.on-home) .dl-link{display:none!important}
 .dark-toggle{transition:opacity .2s}
 html.is-scrolling .dark-toggle{opacity:0;pointer-events:none}
 html:not(.on-home) .dark-toggle{width:38px;height:38px;left:8px;bottom:8px}
+.lv-sec{margin:10px 0;border:1px solid #ddd;border-radius:12px;padding:6px 10px;background:#fff}.lv-h{display:block;margin:6px 0;color:#1e3a8a}.lv-row{display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid #eee}.lv-en{flex:1;font-weight:700;text-align:left}.lv-ar{flex:1;text-align:right}
