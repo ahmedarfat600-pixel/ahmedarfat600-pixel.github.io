@@ -28,6 +28,7 @@ h1{font-size:18px;margin:0}
 .bar button{border:0;border-radius:12px;padding:10px 16px;font-weight:800;font-size:15px;background:#7c5cd6;color:#fff;cursor:pointer}
 .bar button.alt{background:#eee9ff;color:#4b3aa8}
 .pos{font-size:10px;color:#8a82b5;direction:ltr}
+.lh{margin:14px 10px 0;padding:6px 12px;border-radius:10px;background:#e9e2ff;color:#4b3aa8;font-weight:800;font-size:15px}
 .note{text-align:center;color:#6a62a0;font-size:13px;padding:0 12px}
 </style></head><body>
 <header><div class="top"><a href="/prep1">رجوع للمنصة</a><h1 id="h">كروت الكلمات</h1><span></span></div>
@@ -49,13 +50,17 @@ function render(){
  if(shuf)ws.sort(function(){return Math.random()-.5});
  document.getElementById('h').textContent=BN[bk]+' - وحدة '+un+' ('+ws.length+' كلمة)';
  var app=document.getElementById('app');app.className=quiz?'quiz':'';
- var h='<div class="banner">أهم كلمات الوحدة '+un+' ✨</div><div class="grid">';app.innerHTML='';
- var g=document.createElement('div');g.className='grid';
- ws.forEach(function(w,i){var d=document.createElement('div');d.className='card c'+(i%6);
+ var h='<div class="banner">أهم كلمات الوحدة '+un+'</div><div class="grid">';app.innerHTML='';
+ var bn=document.createElement('div');bn.className='banner';bn.textContent='أهم كلمات الوحدة '+un;app.appendChild(bn);
+ function lk(l){var x=parseFloat(l);return isNaN(x)?(l=='Q'?98:99):x}
+ function mk(list,box){list.forEach(function(w,i){var d=document.createElement('div');d.className='card c'+(i%6);
   d.innerHTML='<div class="ar"></div><div class="em"></div><div class="en"></div>';
   d.children[0].textContent=w.ar;var im=new Image();im.src='/emoji/'+w.i;im.alt=w.e;im.draggable=false;d.children[1].appendChild(im);d.children[2].textContent=w.en;
-  d.onclick=function(){d.classList.add('shown');speak(w)};g.appendChild(d)});
- var bn=document.createElement('div');bn.className='banner';bn.textContent='أهم كلمات الوحدة '+un+'';app.appendChild(bn);app.appendChild(g);
+  d.onclick=function(){d.classList.add('shown');speak(w)};box.appendChild(d)})}
+ if(shuf){var g=document.createElement('div');g.className='grid';mk(ws,g);app.appendChild(g)}
+ else{var gs={},ord=[];ws.forEach(function(w){var l=w.l||'';if(!gs[l]){gs[l]=[];ord.push(l)}gs[l].push(w)});
+  ord.sort(function(a,b){return lk(a)-lk(b)});
+  ord.forEach(function(l){var t=document.createElement('div');t.className='lh';t.textContent=(l=='Q'?'القصة المقررة':l=='R'?'مراجعة':l?'درس '+l:'كلمات')+' ('+gs[l].length+' كلمة)';app.appendChild(t);var g=document.createElement('div');g.className='grid';mk(gs[l],g);app.appendChild(g)})}
  history.replaceState(null,'','?b='+bk+'&u='+un);window.scrollTo(0,0)}
 document.getElementById('bq').onclick=function(){quiz=!quiz;this.textContent='وضع التمرين: '+(quiz?'شغال':'مقفول');render()};
 document.getElementById('bs').onclick=function(){shuf=true;render();shuf=false};
