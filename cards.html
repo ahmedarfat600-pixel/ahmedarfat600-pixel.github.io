@@ -39,7 +39,7 @@ h1{font-size:18px;margin:0}
 <script>
 var D,bk=(new URLSearchParams(location.search)).get('b')||'gem',un=+((new URLSearchParams(location.search)).get('u'))||1,quiz=false,shuf=false,cur=null;
 var BN={gem:'كتاب جيم',moasser:'كتاب المعاصر'};
-function speak(w){try{if(w.a){var a=new Audio('/words/'+w.s+'.mp3');a.play().catch(function(){tts(w)});return}}catch(e){}tts(w)}
+function speak(w){try{var sl=String(w.s||w.en).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120);var a=new Audio('/words/'+sl+'.mp3');a.onerror=function(){tts(w)};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){tts(w)});return}catch(e){}tts(w)}
 function tts(w){try{var s=speechSynthesis;s.cancel();var u=new SpeechSynthesisUtterance(w.en);u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
 function render(){
  var b=document.getElementById('books');b.innerHTML='';
