@@ -144,3 +144,15 @@ body.fd-scr .dl-link{opacity:0;transform:translateY(14px);pointer-events:none}
 .hub-nav a{font-size:13px;padding:0 9px;min-height:40px}
 .hub-nav a::before{width:22px;height:22px;border-radius:9px;margin-inline-end:4px;background-size:13px}
 }
+/* v243 floating install pill, done properly:
+   - the pill no longer shows over the top of a page (where it sat on the word-of-day
+     card's "اسمع النطق" button and its "من قصة 2" line); it appears once you scroll.
+   - wherever it does show, if any tappable element is under it the pill hides itself
+     and stops catching taps (index.html hit-tests 5 points of its own box).
+   - the page already reserves 96px at the bottom, so at the end of the hub the last
+     content sits 80px above the pill's top edge: nothing is ever hidden at the end.
+   - the section strip gets a fade on its scroll edge while there are more sections
+     off-screen, so the cut-off pill reads as "there is more this way". */
+.dl-link{transition:opacity .25s ease,transform .25s ease}
+body.fd-top .dl-link,body.fd-pillhide .dl-link{opacity:0;transform:translateY(14px);pointer-events:none}
+body.fd-nav-more .hub-nav{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 24px),transparent)}
