@@ -167,3 +167,7 @@ body.fd-nav-more .hub-nav{-webkit-mask-image:linear-gradient(to left,#000 calc(1
 .hub-build .hub-opt{width:auto;min-width:52px;min-height:44px;padding:4px 10px;font-size:16px;justify-content:center}
 .hub-build .hub-opt::before{flex:0 0 20px;width:20px;height:20px;font-size:11px}
 }
+/* v245 colour swatches: the five colour buttons in the colour game were 30x30 with no
+   class of their own, well under a thumb. min-width/min-height so the size holds even
+   where the page sets width/height inline. */
+button[aria-label="لون"]{min-width:44px;min-height:44px;border-radius:10px}
