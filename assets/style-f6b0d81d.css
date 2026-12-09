@@ -156,3 +156,14 @@ body.fd-scr .dl-link{opacity:0;transform:translateY(14px);pointer-events:none}
 .dl-link{transition:opacity .25s ease,transform .25s ease}
 body.fd-top .dl-link,body.fd-pillhide .dl-link{opacity:0;transform:translateY(14px);pointer-events:none}
 body.fd-nav-more .hub-nav{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 24px),transparent)}
+/* v244 games on a phone: in the sentence and letter builders every chip was a
+   full-width row (8-9 rows of ~65px per game, 630-692px for one round). The chips
+   are single words or single letters, so on a narrow screen they now wrap into
+   compact rows: the six builder rounds on the P6 games page went from 630/692/630/
+   692/382/568 to 288/340/288/288/184/236, and the page from 8,131px to 6,161px.
+   Scoped to .hub-build so multiple-choice options stay full-width rows. */
+@media (max-width:759px){
+.hub-build .hub-opts{flex-direction:row;flex-wrap:wrap;gap:8px;justify-content:center}
+.hub-build .hub-opt{width:auto;min-width:52px;min-height:44px;padding:4px 10px;font-size:16px;justify-content:center}
+.hub-build .hub-opt::before{flex:0 0 20px;width:20px;height:20px;font-size:11px}
+}
