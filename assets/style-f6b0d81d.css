@@ -116,4 +116,11 @@ html:not(.on-home) .dl-link{display:none!important}
 .dark-toggle{transition:opacity .2s}
 html.is-scrolling .dark-toggle{opacity:0;pointer-events:none}
 html:not(.on-home) .dark-toggle{width:38px;height:38px;left:8px;bottom:8px}
-.lv-sec{margin:10px 0;border:1px solid #ddd;border-radius:12px;padding:6px 10px;background:#fff}.lv-h{display:block;margin:6px 0;color:#1e3a8a}.lv-row{display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid #eee}.lv-en{flex:1;font-weight:700;text-align:left}.lv-ar{flex:1;text-align:right}.pp-card{margin:12px 0;border:1px solid #ddd;border-radius:12px;padding:10px 12px;background:#fff}.pp-title{display:block;font-weight:800;font-size:1.1em;margin:6px 0;text-align:left}.pp-p{margin:6px 0;line-height:1.7;text-align:left}.pp-gl{margin-top:8px}.pp-seg{margin:8px 0}.pp-ar{margin:2px 0 0;color:#7a4a00;background:#fff8e6;border-radius:8px;padding:6px 8px;line-height:1.8}.pp-note{display:block;color:#888;margin-top:4px}
+.lv-sec{margin:10px 0;border:1px solid #ddd;border-radius:12px;padding:6px 10px;background:#fff}.lv-h{display:block;margin:6px 0;color:#1e3a8a}.lv-row{display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid #eee}.lv-en{flex:1;font-weight:700;text-align:left}.lv-ar{flex:1;text-align:right}.pp-card{margin:12px 0;border:1px solid #ddd;border-radius:12px;padding:10px 12px;background:#fff}.pp-title{display:block;font-weight:800;font-size:1.1em;margin:6px 0;text-align:left}.pp-p{margin:6px 0;line-height:1.7;text-align:left}.pp-gl{margin-top:8px}.pp-seg{margin:8px 0}.pp-ar{margin:2px 0 0;color:#7a4a00;background:#fff8e6;border-radius:8px;padding:6px 8px;line-height:1.8}.pp-note{display:block;color:#888;margin-top:4px}/* v240 image-aspect fix: photos carry width/height attributes, and a CSS width:100%
+   leaves the attribute height in force, so aspect-ratio was ignored and every 16:9
+   picture was squeezed into a tall box (hub hero 362x720 for a 1280x720 photo,
+   story cards 358x675 for 1200x675, unit banners 362x525 for 1200x675).
+   height:auto hands the height back to aspect-ratio. */
+.hub-hero{height:auto}
+.hub-story img{height:auto}
+.hub-banner img{height:auto;aspect-ratio:16/9}
