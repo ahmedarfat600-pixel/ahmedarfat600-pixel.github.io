@@ -132,3 +132,15 @@ html:not(.on-home) .dark-toggle{width:38px;height:38px;left:8px;bottom:8px}
      button, so dark mode could not be tapped; it now sits bottom-right. */
 .dl-link{transition:opacity .25s ease,transform .25s ease}
 body.fd-scr .dl-link{opacity:0;transform:translateY(14px);pointer-events:none}
+/* v242 compact mobile header: on a 390x844 phone the masthead (title + description)
+   plus the section strip took 213px of every screen before any content - a quarter of
+   the viewport on every page. Tightened type and padding only (no text removed):
+   213px -> 146px, so the first card and its buttons now fit on the opening screen. */
+@media (max-width:759px){
+.fhead{padding:8px 0 2px}
+.fhead h1{font-size:21px;line-height:1.4}
+.fhead p{font-size:13px;line-height:1.45;margin:2px 0 0}
+.hub-nav{gap:6px;padding:2px 0 8px}
+.hub-nav a{font-size:13px;padding:0 9px;min-height:40px}
+.hub-nav a::before{width:22px;height:22px;border-radius:9px;margin-inline-end:4px;background-size:13px}
+}
