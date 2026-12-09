@@ -124,3 +124,11 @@ html:not(.on-home) .dark-toggle{width:38px;height:38px;left:8px;bottom:8px}
 .hub-hero{height:auto}
 .hub-story img{height:auto}
 .hub-banner img{height:auto;aspect-ratio:16/9}
+/* v241 floating-controls fix:
+   - the install pill sat fixed over the word-of-day card and covered its buttons;
+     it now steps out of the way while scrolling down and comes back on scroll up
+     (index.html toggles body.fd-scr).
+   - the sound toggle (index.html #fx-tg) was parked on top of the app's dark-mode
+     button, so dark mode could not be tapped; it now sits bottom-right. */
+.dl-link{transition:opacity .25s ease,transform .25s ease}
+body.fd-scr .dl-link{opacity:0;transform:translateY(14px);pointer-events:none}
