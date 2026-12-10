@@ -171,3 +171,6 @@ body.fd-nav-more .hub-nav{-webkit-mask-image:linear-gradient(to left,#000 calc(1
    class of their own, well under a thumb. min-width/min-height so the size holds even
    where the page sets width/height inline. */
 button[aria-label="لون"]{min-width:44px;min-height:44px;border-radius:10px}
+/* v247 dark-mode button: it measures 38x38 on the games routes (46 elsewhere), under a
+   thumb. min-* so it holds wherever the size comes from. */
+.dark-toggle{min-width:44px;min-height:44px}
