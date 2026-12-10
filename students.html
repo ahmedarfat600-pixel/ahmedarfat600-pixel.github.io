@@ -80,6 +80,15 @@ html.dark .months button[aria-pressed="true"]{background:#12351f;color:#7fe0a4}
   <button type="button" data-tab="backup">نسخة احتياطية</button>
 </nav>
 <main class="wrap" id="view"></main>
+<div id="lock" class="hide" style="position:fixed;inset:0;background:var(--bg);z-index:80;display:flex;align-items:center;justify-content:center;padding:20px">
+  <div class="card" style="max-width:340px;width:100%;text-align:center">
+    <h2 style="font-size:18px">السجل مقفول</h2>
+    <div class="mut">اكتب الرقم السري عشان تفتح سجل الطلاب</div>
+    <input id="pinIn" type="password" inputmode="numeric" autocomplete="off" style="text-align:center;font-size:22px;letter-spacing:6px;margin-top:10px">
+    <button type="button" class="btn" id="pinGo" style="width:100%;margin-top:10px">افتح</button>
+    <div class="mut" id="pinErr" style="color:var(--bad);margin-top:6px;min-height:20px"></div>
+  </div>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){
@@ -295,6 +304,9 @@ function backupHTML(){
     '<button type="button" class="btn" id="exportBtn" style="margin-top:10px">نزّل نسخة (ملف)</button>'+
     '<label class="btn ghost" style="display:block;text-align:center;margin-top:8px;padding-top:12px;cursor:pointer">استورد ملف<input id="importFile" type="file" accept="application/json,.json" style="display:none"></label></div>'+
     '<div class="card"><h2>إحصائيات</h2><div class="mut">'+ar(S.students.length)+' طالب · '+ar(S.exams.length)+' امتحان · '+ar(Object.keys(S.attendance).length)+' طالب ليه حضور مسجل</div></div>'+
+    '<div class="card"><h2>قفل السجل</h2><div class="mut">'+(lockHash()?'السجل مقفول برقم سري. هيتطلب الرقم كل مرة تفتح الصفحة.':'مفيش قفل. لو حد بيستخدم موبايلك، شغّل قفل برقم سري 4 أرقام على الأقل.')+'</div>'+
+      (lockHash()?'<button type="button" class="btn ghost" id="pinOff" style="margin-top:10px">شيل القفل</button>':
+        '<label class="field"><span>الرقم السري</span><input id="pinSet" type="password" inputmode="numeric" autocomplete="new-password"></label><button type="button" class="btn" id="pinSave">شغّل القفل</button>')+'</div>'+
     '<div class="card"><button type="button" class="btn danger" id="wipe">امسح كل السجل</button></div>';
 }
 function wireBackup(){
@@ -310,6 +322,16 @@ function wireBackup(){
       S.students=d.students;S.attendance=d.attendance||{};S.exams=d.exams||[];S.marks=d.marks||{};S.payments=d.payments||{};
       save();toast('اتستورد');render()}catch(e){toast('الملف مش مفهوم')}};
     r.readAsText(f)};
+  var ps=$('#pinSave');
+  if(ps)ps.onclick=function(){
+    var v=$('#pinSet').value.trim();
+    if(v.length<4){toast('الرقم 4 أرقام على الأقل');return}
+    sha(v).then(function(h){try{localStorage.setItem('fd-teacher-lock',h)}catch(e){};toast('اتقفل');render()})};
+  var po=$('#pinOff');
+  if(po)po.onclick=function(){
+    var v=prompt('اكتب الرقم السري عشان تشيل القفل');
+    if(v==null)return;
+    sha(v).then(function(h){if(h===lockHash()){try{localStorage.removeItem('fd-teacher-lock')}catch(e){};toast('اتشال القفل');render()}else{toast('الرقم غلط')}})};
   $('#wipe').onclick=function(){if(!confirm('هتمسح كل الطلاب والحضور والدرجات والمدفوعات من الجهاز. متأكد؟'))return;
     S={students:[],attendance:{},exams:[],marks:{},payments:{}};save();currentId=null;view='roster';render();toast('اتمسح')};
 }
@@ -335,9 +357,21 @@ document.getElementById('addBtn').onclick=openAdd;
 document.querySelectorAll('#tabs button').forEach(function(b){
   b.onclick=function(){currentId=null;view=b.dataset.tab;render()}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&currentId){currentId=null;render()}});
+function sha(t){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
+function lockHash(){try{return localStorage.getItem('fd-teacher-lock')}catch(e){return null}}
+function showLock(){
+  var o=document.getElementById('lock');o.classList.remove('hide');o.style.display='flex';
+  var inp=document.getElementById('pinIn');inp.value='';inp.focus();
+  document.getElementById('pinGo').onclick=function(){
+    sha(inp.value).then(function(h){
+      if(h===lockHash()){o.classList.add('hide');o.style.display='none';render()}
+      else{document.getElementById('pinErr').textContent='الرقم غلط';inp.value='';inp.focus()}});
+  };
+  inp.onkeydown=function(e){if(e.key==='Enter')document.getElementById('pinGo').click()};
+}
 if(location.hash.indexOf('#s/')===0){currentId=location.hash.slice(3)}
 try{if(localStorage.getItem('faslna-dark')==='1')document.documentElement.classList.add('dark')}catch(e){}
-load();render();
+load();if(lockHash()){showLock()}else{render()}
 })();
 </script>
 </body>
