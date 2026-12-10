@@ -174,3 +174,8 @@ button[aria-label="لون"]{min-width:44px;min-height:44px;border-radius:10px}
 /* v247 dark-mode button: it measures 38x38 on the games routes (46 elsewhere), under a
    thumb. min-* so it holds wherever the size comes from. */
 .dark-toggle{min-width:44px;min-height:44px}
+/* v248 thumb targets on the games routes: the dark-mode button renders 38x38 there
+   (html:not(.on-home) .dark-toggle) and the account button 42x42. min-* so they hold
+   whatever width/height the layout sets. Measured at 390px on prep1/2/3 and prim6 games. */
+.dark-toggle,button.dark-toggle{min-width:44px;min-height:44px}
+button[aria-label="حسابي"].kac-btn,.kac .kac-btn{min-width:44px;min-height:44px}
