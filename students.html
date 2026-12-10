@@ -93,6 +93,7 @@ function el(tag,attrs,html){var e=document.createElement(tag);if(attrs)for(var k
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 function today(){var d=new Date();return d.toISOString().slice(0,10)}
 function monthKey(d){return (d||new Date()).toISOString().slice(0,7)}
+var MONTHS={9:'سبتمبر',10:'أكتوبر',11:'نوفمبر',12:'ديسمبر',1:'يناير',2:'فبراير',3:'مارس',4:'أبريل',5:'مايو',6:'يونيو'};
 function ar(n){return String(n).replace(/[0-9]/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[x]})}
 function fmtDate(s){var p=String(s).split('-');return p.length===3?ar(p[2]+'/'+p[1]+'/'+p[0]):s}
 function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove('on')},1800)}
@@ -108,7 +109,7 @@ function payStatus(s){
   var p=pay(s);
   if(s.payType==='month'){var m=monthKey();return {label:(p.months[m]?'شهر '+ar(m.split('-')[1])+' مدفوع':'شهر '+ar(m.split('-')[1])+' مش مدفوع'),ok:!!p.months[m],kind:'month'}}
   var paid=Object.keys(p.lessons).filter(function(d){return p.lessons[d]}).length;
-  return {label:ar(paid)+' حصة مدفوعة',ok:true,kind:'lesson',paid:paid};
+  return {label:(paid?ar(paid)+' حصة مدفوعة':'مفيش مدفوع مسجل'),ok:!!p.lessons[today()],kind:'lesson',paid:paid};
 }
 function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function go(hash){location.hash=hash}
@@ -135,7 +136,7 @@ function rosterHTML(){
       '<span class="grow"><b>'+esc(s.name)+'</b><div class="mut">'+esc(s.grade||'')+(s.level?' · '+esc(s.level):'')+'</div>'+
       '<span class="chips"><span class="chip">حضور '+(a.pct==null?'—':ar(a.pct)+'٪')+'</span>'+
       '<span class="chip">درجات '+(m==null?'—':ar(m)+'٪')+'</span>'+
-      '<span class="chip'+(p.ok?' ok':' bad')+'">'+esc(p.label)+'</span></span></span></button>';
+      '<span class="chip'+(p.ok?' ok':(p.kind==='month'?' bad':''))+'">'+esc(p.label)+'</span></span></span></button>';
   }).join('');
   return '<div class="card"><label class="field"><span>دوّر على طالب</span><input id="q" type="search" value="'+esc(S._q||'')+'" placeholder="اسم أو صف أو تليفون"></label>'+
     '<div class="mut">'+ar(S.students.length)+' طالب في السجل</div></div>'+
@@ -157,7 +158,7 @@ function studentHTML(id){
     var y=new Date().getFullYear();
     monthGrid='<div class="months">'+[9,10,11,12,1,2,3,4,5,6].map(function(mm){
       var key=(mm>=9?y:y+1)+'-'+String(mm).padStart(2,'0');
-      return '<button type="button" data-month="'+key+'" aria-pressed="'+(!!pp.months[key])+'">'+ar(String(mm))+'</button>'}).join('')+'</div>';
+      return '<button type="button" data-month="'+key+'" aria-pressed="'+(!!pp.months[key])+'">'+MONTHS[mm]+'</button>'}).join('')+'</div>';
   }else{
     var days=Object.keys(pp.lessons).sort().reverse().slice(0,10);
     monthGrid='<div class="row wrap" style="gap:8px">'+(days.length?days.map(function(d){
