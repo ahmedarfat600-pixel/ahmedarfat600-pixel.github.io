@@ -299,37 +299,102 @@ function wirePayments(){
   document.querySelectorAll('[data-pl]').forEach(function(b){b.onclick=function(){var s=stu(b.dataset.pl),p=pay(s);p.lessons[today()]=!p.lessons[today()];save();render()}});
 }
 function backupHTML(){
-  return '<div class="card"><h2>نسخة احتياطية</h2>'+
-    '<div class="mut">كل السجل محفوظ على الجهاز ده بس — مفيش نسخة على السيرفر ومحدش غيرك يقدر يشوفه. اعمل نسخة احتياطية كل فترة، ولو غيّرت الموبايل استوردها هنا.</div>'+
-    '<button type="button" class="btn" id="exportBtn" style="margin-top:10px">نزّل نسخة (ملف)</button>'+
-    '<label class="btn ghost" style="display:block;text-align:center;margin-top:8px;padding-top:12px;cursor:pointer">استورد ملف<input id="importFile" type="file" accept="application/json,.json" style="display:none"></label></div>'+
-    '<div class="card"><h2>إحصائيات</h2><div class="mut">'+ar(S.students.length)+' طالب · '+ar(S.exams.length)+' امتحان · '+ar(Object.keys(S.attendance).length)+' طالب ليه حضور مسجل</div></div>'+
-    '<div class="card"><h2>قفل السجل</h2><div class="mut">'+(lockHash()?'السجل مقفول برقم سري. هيتطلب الرقم كل مرة تفتح الصفحة.':'مفيش قفل. لو حد بيستخدم موبايلك، شغّل قفل برقم سري 4 أرقام على الأقل.')+'</div>'+
+  return '<div class="card"><h2>نسخة احتياطية مشفرة</h2>'+
+    '<div class="mut" style="background:#fff7e6;border:1px solid #f0d9a8;border-radius:12px;padding:10px;color:#6b4b00">الملف ده فيه السجل كله: أسماء الطلبة وتليفوناتهم ودرجاتهم وحالة دفعهم. خليه معاك ومتبعتوش لحد. والسجل كله موجود على الجهاز ده بس — مش على أي سيرفر.</div>'+
+    '<label class="field" style="margin-top:10px"><span>باسورد الملف (هتكتبه تاني وقت الاستيراد)</span><input id="expPw" type="password" autocomplete="new-password" placeholder="6 حروف على الأقل"></label>'+
+    '<button type="button" class="btn" id="exportBtn">نزّل نسخة مشفرة</button>'+
+    '<div class="mut" style="margin-top:8px">التشفير AES-GCM 256 بمفتاح متولّد من الباسورد (PBKDF2-SHA256). من غير الباسورد الملف مش مقروء.</div>'+
+    '<label class="btn ghost" style="display:block;text-align:center;margin-top:10px;padding-top:12px;cursor:pointer">استورد نسخة مشفرة<input id="importFile" type="file" accept="application/json,.json,.fdbackup" style="display:none"></label></div>'+
+    '<div class="card"><h2>قفل الشاشة</h2><div class="mut">'+(lockHash()?'الشاشة مقفولة برقم سري. هيتطلب الرقم كل مرة تفتح الصفحة.':'مفيش قفل. لو حد بيستخدم موبايلك، شغّل رقم سري 4 أرقام على الأقل.')+
+      '<br><b>القفل ده بيقفل الشاشة بس — مش بيشفّر البيانات اللي على الجهاز.</b></div>'+
       (lockHash()?'<button type="button" class="btn ghost" id="pinOff" style="margin-top:10px">شيل القفل</button>':
         '<label class="field"><span>الرقم السري</span><input id="pinSet" type="password" inputmode="numeric" autocomplete="new-password"></label><button type="button" class="btn" id="pinSave">شغّل القفل</button>')+'</div>'+
+    '<div class="card"><h2>إحصائيات</h2><div class="mut">'+ar(S.students.length)+' طالب · '+ar(S.exams.length)+' امتحان · '+ar(Object.keys(S.attendance).length)+' طالب ليه حضور مسجل</div></div>'+
     '<div class="card"><button type="button" class="btn danger" id="wipe">امسح كل السجل</button></div>';
 }
+function b64(buf){var b=new Uint8Array(buf),out='';for(var i=0;i<b.length;i++)out+=String.fromCharCode(b[i]);return btoa(out)}
+function unb64(str){var s2=atob(str),a=new Uint8Array(s2.length);for(var i=0;i<s2.length;i++)a[i]=s2.charCodeAt(i);return a}
+async function deriveKey(pw,salt,iter){
+  var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt:salt,iterations:iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+async function encryptBackup(pw){
+  var salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),iter=210000;
+  var key=await deriveKey(pw,salt,iter);
+  var payload=JSON.stringify({students:S.students,attendance:S.attendance,exams:S.exams,marks:S.marks,payments:S.payments});
+  var ct=await crypto.subtle.encrypt({name:'AES-GCM',iv:iv},key,new TextEncoder().encode(payload));
+  return {v:1,app:'fasluna-students',kdf:'PBKDF2-SHA256',iter:iter,salt:b64(salt),iv:b64(iv),data:b64(ct)};
+}
+async function decryptBackup(obj,pw){
+  var salt=unb64(obj.salt),iv=unb64(obj.iv);
+  var key=await deriveKey(pw,salt,obj.iter||210000);
+  var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:iv},key,unb64(obj.data));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function askPassword(title,msg){
+  return new Promise(function(resolve){
+    var ov=document.createElement('div');
+    ov.style.cssText='position:fixed;inset:0;background:rgba(20,16,31,.55);z-index:90;display:flex;align-items:center;justify-content:center;padding:20px';
+    ov.innerHTML='<div class="card" style="max-width:340px;width:100%"><h2 style="font-size:17px">'+title+'</h2><div class="mut">'+(msg||'')+'</div>'+
+      '<input id="pw1" type="password" autocomplete="off" style="margin-top:8px;text-align:center">'+
+      '<div class="mut" id="pwErr" style="color:var(--bad);min-height:20px;margin-top:6px"></div>'+
+      '<div class="row" style="gap:8px"><button type="button" class="btn" id="pwOk" style="flex:1">تأكيد</button><button type="button" class="btn ghost" id="pwCancel">إلغاء</button></div></div>';
+    document.body.appendChild(ov);
+    var inp=ov.querySelector('#pw1');inp.focus();
+    function done(v){ov.remove();resolve(v)}
+    ov.querySelector('#pwOk').onclick=function(){done(inp.value)};
+    ov.querySelector('#pwCancel').onclick=function(){done(null)};
+    inp.onkeydown=function(e){if(e.key==='Enter')done(inp.value);if(e.key==='Escape')done(null)};
+  });
+}
+function applyBackup(d){
+  if(!d||!Array.isArray(d.students))throw new Error('bad-shape');
+  S.students=d.students;S.attendance=d.attendance||{};S.exams=d.exams||[];S.marks=d.marks||{};S.payments=d.payments||{};
+  save();
+}
 function wireBackup(){
-  $('#exportBtn').onclick=function(){
-    var blob=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});
-    var a=document.createElement('a');a.href=URL.createObjectURL(blob);
-    a.download='سجل-الطلاب-'+today()+'.json';document.body.appendChild(a);a.click();
-    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500);toast('الملف اتنزل')};
-  $('#importFile').onchange=function(){
-    var f=this.files&&this.files[0];if(!f)return;var r=new FileReader();
-    r.onload=function(){try{var d=JSON.parse(r.result);
-      if(!d||!Array.isArray(d.students))throw 0;
-      S.students=d.students;S.attendance=d.attendance||{};S.exams=d.exams||[];S.marks=d.marks||{};S.payments=d.payments||{};
-      save();toast('اتستورد');render()}catch(e){toast('الملف مش مفهوم')}};
-    r.readAsText(f)};
+  $('#exportBtn').onclick=async function(){
+    var pw=$('#expPw').value;
+    if(pw.length<6){toast('الباسورد 6 حروف على الأقل');return}
+    try{
+      var env=await encryptBackup(pw);
+      var blob=new Blob([JSON.stringify(env)],{type:'application/json'});
+      var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+      a.download='سجل-الطلاب-مشفر-'+today()+'.json';document.body.appendChild(a);a.click();
+      setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500);
+      $('#expPw').value='';toast('النسخة المشفرة اتنزلت');
+    }catch(e){toast('مش قادر يعمل النسخة')}
+  };
+  $('#importFile').onchange=async function(){
+    var f=this.files&&this.files[0];this.value='';if(!f)return;
+    var text;
+    try{text=await f.text()}catch(e){toast('مش قادر يقرا الملف');return}
+    var obj;
+    try{obj=JSON.parse(text)}catch(e){toast('الملف مش نسخة صالحة');return}
+    if(obj&&obj.app==='fasluna-students'&&obj.data){
+      var pw=await askPassword('باسورد الملف','اكتب نفس الباسورد اللي عملت بيه النسخة');
+      if(pw==null)return;
+      var data;
+      try{data=await decryptBackup(obj,pw)}
+      catch(e){toast('الباسورد غلط أو الملف تالف — مفيش حاجة اتغيرت');return}
+      try{applyBackup(data)}catch(e){toast('الملف مش نسخة صالحة — مفيش حاجة اتغيرت');return}
+      currentId=null;view='roster';render();toast('النسخة رجعت بالكامل');return;
+    }
+    if(obj&&Array.isArray(obj.students)){
+      if(!confirm('الملف ده مش مشفّر (نسخة قديمة). أكمّل؟'))return;
+      try{applyBackup(obj)}catch(e){toast('الملف مش نسخة صالحة');return}
+      currentId=null;view='roster';render();toast('اتستوردت');return;
+    }
+    toast('الملف مش نسخة من السجل');
+  };
   var ps=$('#pinSave');
   if(ps)ps.onclick=function(){
     var v=$('#pinSet').value.trim();
     if(v.length<4){toast('الرقم 4 أرقام على الأقل');return}
     sha(v).then(function(h){try{localStorage.setItem('fd-teacher-lock',h)}catch(e){};toast('اتقفل');render()})};
   var po=$('#pinOff');
-  if(po)po.onclick=function(){
-    var v=prompt('اكتب الرقم السري عشان تشيل القفل');
+  if(po)po.onclick=async function(){
+    var v=await askPassword('شيل القفل','اكتب الرقم السري الحالي');
     if(v==null)return;
     sha(v).then(function(h){if(h===lockHash()){try{localStorage.removeItem('fd-teacher-lock')}catch(e){};toast('اتشال القفل');render()}else{toast('الرقم غلط')}})};
   $('#wipe').onclick=function(){if(!confirm('هتمسح كل الطلاب والحضور والدرجات والمدفوعات من الجهاز. متأكد؟'))return;
