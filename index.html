@@ -71,13 +71,25 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     }
     return false;
   }
+  function notch(on){
+    var st=document.getElementById('fx-notch');
+    if(on&&!st){st=document.createElement('style');st.id='fx-notch';
+      st.textContent='@media (max-width:640px){#root .hub-tiles{padding-inline-start:56px}}';
+      document.head.appendChild(st)}
+    else if(!on&&st)st.remove();
+  }
   function place2(){
     var el=document.getElementById('fx-tg');if(!el)return;
     for(var k=0;k<spots.length;k++){
+      if(spot===-2){el.style.position='fixed';el.style.margin='';if(el.parentNode!==document.body)document.body.appendChild(el)}
       el.style.right=spots[k].r;el.style.left=spots[k].l;el.style.bottom=spots[k].b;
-      if(!busy(el)){spot=k;return}
+      if(!busy(el)){spot=k;notch(false);return}
     }
-    spot=spots.length-1;
+    // no free corner on this page: dock the control at the end of the content
+    // instead of covering a card, and restore it to a corner when there is room
+    if(el.parentNode!==document.body)document.body.appendChild(el);
+    el.style.position='static';el.style.margin='14px auto 24px';el.style.display='flex';
+    spot=-2;
   }
   var tick2=0;
   function soon2(){clearTimeout(pt2);pt2=setTimeout(place2,150);clearInterval(tick2);var k=0;tick2=setInterval(function(){place2();if(++k>12)clearInterval(tick2)},600)}
