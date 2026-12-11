@@ -149,6 +149,11 @@ function build(){
   b5.appendChild(mk('strong',null,'معركة الزعيم'));
   b5.appendChild(mk('span',null,'١٠٠ حياة · كل إجابة صح بتضرب'));
   grid.appendChild(b5);
+  var b6=mk('a','gx-tile');b6.href='/games/match-pairs/';
+  b6.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H6a4 4 0 000 8h3"/><path d="M15 7h3a4 4 0 010 8h-3"/><path d="M8 12h8"/></svg>'));
+  b6.appendChild(mk('strong',null,'وصل الكلمتين'));
+  b6.appendChild(mk('span',null,'الكلمة ومعناها · ٣ جولات'));
+  grid.appendChild(b6);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }

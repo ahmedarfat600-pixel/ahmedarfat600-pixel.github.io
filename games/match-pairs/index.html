@@ -1,0 +1,120 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وصل الكلمتين</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hud{font-weight:800;font-size:15px;color:#5b3bb8}
+main{flex:1;padding:6px 12px 20px}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:14px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.tile{min-height:64px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 10px;border-radius:16px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:16px;font-weight:800;cursor:pointer;line-height:1.35}
+.tile.en{direction:ltr}
+.tile.sel{border-color:#7c5cd6;background:#efe8ff}
+.tile.done{background:#c9efdc;border-color:#2e9d6b;color:#1f6b46;cursor:default}
+.tile.bad{background:#fcd3d6;border-color:#ed313e}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;box-shadow:0 4px 0 rgba(124,92,214,.15)}
+.title{font-size:24px;font-weight:800;margin:2px 0}
+.sub{font-size:14.5px;color:var(--mut);font-weight:700;line-height:1.6}
+.shake{animation:sh .4s}@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+html.rm .shake{animation:none}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hud"></span></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),hud=document.getElementById('hud');
+var W=[],PER=4;
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=null;
+function start(){
+  st={rounds:0,score:0,left:0};
+  nextRound();
+}
+function nextRound(){
+  if(st.rounds>=3)return end();
+  st.rounds++;
+  var picks=shuffle(W.slice()).slice(0,PER);
+  var tiles=[];
+  picks.forEach(function(p,i){
+    tiles.push({k:'en',id:i,txt:p.en,p:p});
+    tiles.push({k:'ar',id:i,txt:p.ar,p:p});
+  });
+  tiles=shuffle(tiles);
+  st.tiles=tiles;st.done=0;st.sel=null;
+  hud.textContent='جولة '+st.rounds+' من ٣ · '+st.score+' نقطة';
+  app.textContent='';
+  var c=mk('section','card');
+  c.appendChild(mk('div','title','وصل الكلمتين'));
+  c.appendChild(mk('div','sub','دوس على الكلمة الإنجليزية وبعدها على معناها.'));
+  var g=mk('div','grid');
+  tiles.forEach(function(t,idx){
+    var b=mk('button','tile'+(t.k==='en'?' en':''),t.txt);b.type='button';
+    b.dataset.idx=String(idx);
+    b.addEventListener('click',function(){tap(b,idx)});
+    g.appendChild(b);
+  });
+  c.appendChild(g);
+  app.appendChild(c);
+}
+function tap(btn,idx){
+  var t=st.tiles[idx];
+  if(btn.classList.contains('done'))return;
+  if(!st.sel){
+    [].forEach.call(document.querySelectorAll('.tile'),function(b){b.classList.remove('sel')});
+    st.sel={idx:idx,t:t};btn.classList.add('sel');snd('tap');
+    if(t.k==='en')speak(t.txt);
+    return;
+  }
+  var a=st.sel;
+  if(a.idx===idx){btn.classList.remove('sel');st.sel=null;return}
+  if(a.t.k===t.k){ // same kind: switch selection
+    [].forEach.call(document.querySelectorAll('.tile'),function(b){b.classList.remove('sel')});
+    st.sel={idx:idx,t:t};btn.classList.add('sel');snd('tap');
+    if(t.k==='en')speak(t.txt);
+    return;
+  }
+  if(a.t.id===t.id){
+    var b1=document.querySelector('.tile[data-idx="'+a.idx+'"]');
+    [b1,btn].forEach(function(x){x.classList.remove('sel');x.classList.add('done')});
+    st.done++;st.score+=10;snd('correct');hud.textContent='جولة '+st.rounds+' من ٣ · '+st.score+' نقطة';
+    st.sel=null;
+    if(st.done>=PER){snd('levelup');setTimeout(nextRound,600)}
+  }else{
+    snd('wrong');
+    [btn,document.querySelector('.tile[data-idx="'+a.idx+'"]')].forEach(function(x){
+      x.classList.add('bad','shake');
+      setTimeout(function(){x.classList.remove('bad','shake','sel')},500);
+    });
+    st.sel=null;
+  }
+}
+function end(){
+  hud.textContent='';
+  app.textContent='';
+  var c=mk('section','card');c.style.textAlign='center';
+  c.appendChild(mk('div','title','خلصت الجولات'));
+  c.appendChild(mk('div','sub','نقاطك: '+st.score));
+  var b=mk('button','btn','العب تاني');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');start()});c.appendChild(b);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.display='block';a.style.lineHeight='54px';a.style.marginTop='10px';a.style.textDecoration='none';a.style.textAlign='center';c.appendChild(a);
+  app.appendChild(c);
+}
+fetch('/games/match-pairs/words.json').then(function(r){return r.json()}).then(function(d){
+  W=(d||[]).filter(function(w){return w.en&&w.ar});
+  if(W.length<20)throw 0;
+  start();
+}).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>
