@@ -1,0 +1,115 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صنّف الكلمة</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 4px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#prog{font-weight:800;font-size:15px;color:#5b3bb8}
+main{flex:1;padding:6px 12px 20px;display:flex;flex-direction:column;gap:10px}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:16px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.word{font-size:34px;font-weight:800;text-align:center;direction:ltr;margin:10px 0 4px;line-height:1.25}
+.meaning{text-align:center;color:#6b5b8f;font-weight:700;font-size:15px;margin-bottom:6px}
+.opts{display:flex;flex-direction:column;gap:9px;margin-top:12px}
+.opt{min-height:56px;border-radius:16px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:18px;font-weight:800;color:#251f21;cursor:pointer}
+.opt.right{background:#c9efdc;border-color:#2e9d6b}
+.opt.wrong{background:#fcd3d6;border-color:#ed313e}
+.opt:active{transform:scale(.985)}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;box-shadow:0 4px 0 rgba(124,92,214,.15)}
+.title{font-size:24px;font-weight:800;margin:4px 0 2px}
+.sub{font-size:14.5px;color:var(--mut);font-weight:700;line-height:1.6}
+.fb{min-height:26px;font-weight:800;font-size:15.5px;text-align:center}
+.fb.ok{color:#1f8a57}.fb.no{color:#b0124a}
+.bar{height:8px;border-radius:99px;background:#e7e0f7;overflow:hidden;margin:8px 0 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#7c5cd6,#5b3bb8);width:0}
+.shake{animation:sh .4s}@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+html.rm .shake{animation:none}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="prog"></span></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),prog=document.getElementById('prog');
+var WORDS=[],N=20,CATS=[['n','اسم'],['v','فعل'],['adj','صفة']];
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=null;
+function run(){
+  var pool=shuffle(WORDS.slice()).slice(0,N);
+  st={q:pool,i:0,right:0,streak:0,best:0};
+  ask();
+}
+function ask(){
+  if(st.i>=st.q.length)return end();
+  var w=st.q[st.i];
+  prog.textContent=(st.i+1)+' من '+st.q.length;
+  app.textContent='';
+  var c=mk('section','card');
+  var bar=mk('div','bar');var fill=mk('i');fill.style.width=(st.i/st.q.length*100)+'%';bar.appendChild(fill);c.appendChild(bar);
+  c.appendChild(mk('div','word',w.en));
+  c.appendChild(mk('div','meaning',w.ar||''));
+  var sp=mk('button','btn ghost','اسمع الكلمة');sp.type='button';sp.style.marginTop='10px';sp.style.minHeight='46px';sp.style.fontSize='15px';
+  sp.addEventListener('click',function(){snd('tap');speak(w.en)});
+  c.appendChild(sp);
+  var opts=mk('div','opts');
+  CATS.forEach(function(cat){
+    var b=mk('button','opt',cat[1]);b.type='button';
+    b.addEventListener('click',function(){pick(b,cat[0],w)});
+    opts.appendChild(b);
+  });
+  c.appendChild(opts);
+  var fb=mk('div','fb');fb.id='fb';c.appendChild(fb);
+  app.appendChild(c);
+  st.answered=false;
+}
+function pick(btn,p,w){
+  if(st.answered)return;st.answered=true;
+  var ok=(p===w.p);
+  [].forEach.call(document.querySelectorAll('.opt'),function(b){
+    var label=b.textContent;
+    var c=CATS.filter(function(x){return x[1]===label})[0];
+    if(c&&c[0]===w.p)b.classList.add('right');
+  });
+  var fb=document.getElementById('fb');
+  if(ok){st.right++;st.streak++;st.best=Math.max(st.best,st.streak);snd('correct');fb.className='fb ok';fb.textContent='صح! '+w.en+' '+labelOf(w.p);}
+  else{st.streak=0;snd('wrong');btn.classList.add('wrong');fb.className='fb no';fb.textContent='لأ، دي '+labelOf(w.p)+' — '+w.en;}
+  st.i++;
+  setTimeout(ask,ok?700:1400);
+}
+function labelOf(p){var c=CATS.filter(function(x){return x[0]===p})[0];return c?c[1]:p}
+function end(){
+  prog.textContent='';
+  app.textContent='';
+  var c=mk('section','card');c.style.textAlign='center';
+  c.appendChild(mk('div','title','خلصت الجولة'));
+  c.appendChild(mk('div','sub','جبت '+st.right+' من '+st.q.length+' صح · أطول سلسلة '+st.best));
+  var b=mk('button','btn','العب تاني');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');run()});c.appendChild(b);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.display='block';a.style.lineHeight='54px';a.style.marginTop='10px';a.style.textDecoration='none';a.style.textAlign='center';c.appendChild(a);
+  app.appendChild(c);
+}
+function menu(){
+  app.textContent='';
+  var c=mk('section','card');
+  c.appendChild(mk('div','title','صنّف الكلمة'));
+  c.appendChild(mk('div','sub','هنعرض كلمة من كتابك، وانت اختار: اسم ولا فعل ولا صفة. ٢٠ كلمة في الجولة.'));
+  var b=mk('button','btn','يلا نبدأ');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');run()});c.appendChild(b);
+  app.appendChild(c);
+}
+fetch('/games/word-sort/words.json').then(function(r){return r.json()}).then(function(d){
+  WORDS=(d||[]).filter(function(w){return w.p==='n'||w.p==='v'||w.p==='adj'});
+  if(WORDS.length<30)throw 0;
+  menu();
+}).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>

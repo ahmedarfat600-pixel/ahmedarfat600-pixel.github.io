@@ -134,6 +134,11 @@ function build(){
   b2.appendChild(mk('strong',null,'رتّب الجملة'));
   b2.appendChild(mk('span',null,'جمل من كتابك · رتّب الكلمات'));
   grid.appendChild(b2);
+  var b3=mk('a','gx-tile');b3.href='/games/word-sort/';
+  b3.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6M4 12h10M4 17h7"/><path d="M17 5l3 3-3 3"/></svg>'));
+  b3.appendChild(mk('strong',null,'صنّف الكلمة'));
+  b3.appendChild(mk('span',null,'اسم · فعل · صفة'));
+  grid.appendChild(b3);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }
