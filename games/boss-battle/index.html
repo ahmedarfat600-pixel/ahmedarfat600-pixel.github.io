@@ -1,0 +1,129 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>معركة الزعيم</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hearts{font-weight:800;color:#e0457b;font-size:17px;letter-spacing:2px}
+main{flex:1;padding:4px 12px 20px;display:flex;flex-direction:column;gap:10px}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:14px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.boss{display:flex;align-items:center;gap:12px}
+.boss .face{width:64px;height:64px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:20px;background:#ffe9f2;border:2px solid #ffc9dd}
+.boss .face svg{width:40px;height:40px;stroke:#c2185b;fill:none;stroke-width:2;stroke-linecap:round}
+.hp{flex:1}
+.hp .name{font-weight:800;font-size:15px;color:#4b2e8f;margin-bottom:6px;display:flex;justify-content:space-between}
+.hpbar{height:14px;border-radius:99px;background:#f3e3ec;overflow:hidden;border:2px solid #ffd0e0}
+.hpbar i{display:block;height:100%;background:linear-gradient(90deg,#e0457b,#b0124a);transition:width .35s ease}
+.q{font-size:17px;font-weight:700;line-height:1.7;direction:ltr;text-align:left}
+.opts{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+.opt{display:flex;align-items:center;gap:10px;min-height:54px;padding:10px 14px;border-radius:16px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:16px;font-weight:700;color:#251f21;cursor:pointer;direction:ltr;text-align:left}
+.opt .n{width:24px;height:24px;border-radius:50%;background:#efe8ff;color:#5b36c4;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex:none}
+.opt.right{background:#c9efdc;border-color:#2e9d6b}
+.opt.wrong{background:#fcd3d6;border-color:#ed313e}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;box-shadow:0 4px 0 rgba(124,92,214,.15)}
+.title{font-size:24px;font-weight:800;margin:2px 0}
+.sub{font-size:14.5px;color:var(--mut);font-weight:700;line-height:1.6}
+.shake{animation:sh .45s}@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.hit{animation:hit .35s}@keyframes hit{0%{transform:scale(1)}50%{transform:scale(.92)}100%{transform:scale(1)}}
+html.rm .shake,html.rm .hit{animation:none}
+.fb{min-height:24px;font-weight:800;font-size:15px;text-align:center}
+.fb.ok{color:#1f8a57}.fb.no{color:#b0124a}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hearts"></span></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),heartsEl=document.getElementById('hearts');
+var Q=[],HP=100,DMG=20;
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=null;
+function start(){
+  st={hp:HP,lives:3,score:0,pool:shuffle(Q.slice()).slice(0,12),i:0};
+  ask();
+}
+function hearts(){heartsEl.textContent='';for(var i=0;i<3;i++)heartsEl.appendChild(document.createTextNode(i<st.lives?'♥':'♡'))}
+function ask(){
+  if(st.i>=st.pool.length)return win();
+  var q=st.pool[st.i];
+  app.textContent='';
+  var b=mk('section','card boss');
+  var face=mk('div','face','<svg viewBox="0 0 24 24"><path d="M7 9h.01M17 9h.01"/><path d="M6 15c2 2.5 10 2.5 12 0"/><path d="M4 6l2 2M20 6l-2 2"/></svg>');
+  b.appendChild(face);
+  var hp=mk('div','hp');
+  var nm=mk('div','name');nm.appendChild(mk('span',null,'الزعيم'));nm.appendChild(mk('span',null,st.hp+'%'));hp.appendChild(nm);
+  var bar=mk('div','hpbar');var fill=mk('i');fill.style.width=st.hp+'%';bar.appendChild(fill);hp.appendChild(bar);
+  b.appendChild(hp);
+  app.appendChild(b);
+  var c=mk('section','card');
+  c.appendChild(mk('div','q',q.q));
+  var opts=mk('div','opts');
+  q.o.forEach(function(o,idx){
+    var btn=mk('button','opt');btn.type='button';
+    btn.appendChild(mk('span','n',String(idx+1)));
+    btn.appendChild(mk('span',null,o));
+    btn.addEventListener('click',function(){pick(btn,idx,q)});
+    opts.appendChild(btn);
+  });
+  c.appendChild(opts);
+  var fb=mk('div','fb');fb.id='fb';c.appendChild(fb);
+  app.appendChild(c);
+  hearts();st.answered=false;
+}
+function pick(btn,idx,q){
+  if(st.answered)return;st.answered=true;
+  var ok=idx===q.a;
+  [].forEach.call(document.querySelectorAll('.opt'),function(b,i){if(i===q.a)b.classList.add('right')});
+  var fb=document.getElementById('fb');
+  if(ok){
+    st.hp=Math.max(0,st.hp-DMG);st.score+=20;snd('correct');
+    var f=document.querySelector('.hpbar i');if(f)f.style.width=st.hp+'%';
+    var face=document.querySelector('.boss');if(face){face.classList.add('hit');setTimeout(function(){face.classList.remove('hit')},350)}
+    fb.className='fb ok';fb.textContent='ضربة! باقي '+st.hp+'%';
+    if(st.hp<=0){setTimeout(win,500);return}
+    st.i++;setTimeout(ask,600);
+  }else{
+    st.lives--;snd('wrong');btn.classList.add('wrong');
+    var boss=document.querySelector('.boss');if(boss){boss.classList.add('shake');setTimeout(function(){boss.classList.remove('shake')},450)}
+    fb.className='fb no';fb.textContent='غلط، الإجابة الصح: '+q.o[q.a];
+    hearts();
+    if(st.lives<=0){setTimeout(lose,900);return}
+    st.i++;setTimeout(ask,1200);
+  }
+}
+function end(title,msg,btnLabel){
+  app.textContent='';heartsEl.textContent='';
+  var c=mk('section','card');c.style.textAlign='center';
+  c.appendChild(mk('div','title',title));
+  c.appendChild(mk('div','sub',msg));
+  var b=mk('button','btn',btnLabel);b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');start()});c.appendChild(b);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.display='block';a.style.lineHeight='54px';a.style.marginTop='10px';a.style.textDecoration='none';a.style.textAlign='center';c.appendChild(a);
+  app.appendChild(c);
+}
+function win(){end('غلبت الزعيم!','نقاطك: '+st.score,'العب تاني')}
+function lose(){end('الزعيم غلبك','نقاطك: '+st.score+' · جرّب تاني','حاول تاني')}
+function menu(){
+  app.textContent='';heartsEl.textContent='';
+  var c=mk('section','card');
+  c.appendChild(mk('div','title','معركة الزعيم'));
+  c.appendChild(mk('div','sub','الزعيم عنده ١٠٠ نقطة حياة. كل إجابة صح بتاخد منه ٢٠. عندك ٣ قلوب — كل غلطة بتاخد قلب.'));
+  var b=mk('button','btn','ابدأ المعركة');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');start()});c.appendChild(b);
+  app.appendChild(c);
+}
+fetch('/games/boss-battle/questions.json').then(function(r){return r.json()}).then(function(d){
+  Q=((d&&d.q)||[]).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
+  if(Q.length<10)throw 0;
+  menu();
+}).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الأسئلة دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>

@@ -144,6 +144,11 @@ function build(){
   b4.appendChild(mk('strong',null,'كلمات بتطير'));
   b4.appendChild(mk('span',null,'دوس على الكلمة الصح قبل ما تفوت'));
   grid.appendChild(b4);
+  var b5=mk('a','gx-tile');b5.href='/games/boss-battle/';
+  b5.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 11h.01M15 11h.01"/></svg>'));
+  b5.appendChild(mk('strong',null,'معركة الزعيم'));
+  b5.appendChild(mk('span',null,'١٠٠ حياة · كل إجابة صح بتضرب'));
+  grid.appendChild(b5);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }
