@@ -164,6 +164,11 @@ function build(){
   b8.appendChild(mk('strong',null,'تحدي الحروف'));
   b8.appendChild(mk('span',null,'حروف وأصوات · للتأسيس'));
   grid.appendChild(b8);
+  var b9=mk('a','gx-tile');b9.href='/games/story/';
+  b9.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v16H6.5A2.5 2.5 0 004 21.5z"/><path d="M8 7h8M8 11h6"/></svg>'));
+  b9.appendChild(mk('strong',null,'قصة تفاعلية'));
+  b9.appendChild(mk('span',null,'كمّل قصة من كتابك'));
+  grid.appendChild(b9);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }
