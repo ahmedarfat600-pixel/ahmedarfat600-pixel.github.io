@@ -179,6 +179,11 @@ function build(){
   b11.appendChild(mk('strong',null,'سباق العربيات'));
   b11.appendChild(mk('span',null,'جاوب صح وعربيتك تتقدم'));
   grid.appendChild(b11);
+  var b12=mk('a','gx-tile');b12.href='/games/millionaire/';
+  b12.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9 1 5.5-5-2.6-5 2.6 1-5.5-4-3.9 5.5-.8z"/></svg>'));
+  b12.appendChild(mk('strong',null,'من سيربح المليون'));
+  b12.appendChild(mk('span',null,'١٥ درجة · ٣ وسائل مساعدة'));
+  grid.appendChild(b12);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }

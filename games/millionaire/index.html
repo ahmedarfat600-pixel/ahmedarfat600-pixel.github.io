@@ -1,0 +1,214 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>من سيربح المليون</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff;--gold:#c9a227}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hud{font-weight:800;font-size:14px;color:#5b3bb8}
+main{flex:1;padding:4px 12px 16px;display:flex;flex-direction:column;gap:8px}
+.ladder{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:16px;padding:6px;max-height:150px;overflow:auto;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.rung{display:flex;justify-content:space-between;gap:8px;padding:4px 10px;border-radius:10px;font-weight:800;font-size:13px;color:#4b3a72}
+.rung.cur{background:#efe8ff;color:#3b1f8f}
+.rung.safe{color:#1f8c58}
+.rung.done{color:#a99fc4;text-decoration:line-through}
+.q{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:18px;padding:12px 14px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.q b{display:block;font-size:12px;color:var(--mut);font-weight:800}
+.q span{display:block;font-size:19px;font-weight:800;color:#3b2570;margin-top:3px;line-height:1.4}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{position:relative;min-height:54px;padding:8px 10px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:15px;font-weight:800;color:#3b2570;direction:ltr;cursor:pointer}
+.opt .pct{position:absolute;top:2px;left:6px;font-size:11px;color:#6b5b8f;direction:rtl}
+.opt.right{background:#c9efdc;border-color:#1f8c58}
+.opt.wrong{background:#fcd3d6;border-color:#ed313e}
+.opt.gone{opacity:.25;pointer-events:none}
+.life{display:flex;gap:8px}
+.life button{flex:1;min-height:46px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:13px;color:#4b2e8f;cursor:pointer}
+.life button:disabled{opacity:.4}
+.msg{min-height:20px;font-weight:800;font-size:13px;color:#6b5b8f}
+.msg.ok{color:#1f8c58}.msg.no{color:#c8102e}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:16px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.title{font-weight:800;font-size:20px;color:#3b2570}
+.sub{color:#6b5b8f;font-weight:700;font-size:14px;line-height:1.6;margin-top:6px}
+.btn{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:16px;border:0;background:#5b36c4;color:#fff;font:inherit;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;margin-inline-start:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{min-height:44px;padding:8px 14px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:15px;color:#4b2e8f;cursor:pointer}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><div id="hud"></div></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),hud=document.getElementById('hud');
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var W={},GN={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var PTS=[10,20,30,50,100,200,400,800,1600,3200,6400,12500,25000,50000,100000];
+var SAFE={4:1,9:1}; // rung indexes (0-based) that are safe havens
+var st=null;
+function menu(){
+  hud.textContent='';
+  app.textContent='';
+  var c=mk('div','card');
+  c.appendChild(mk('div','title','من سيربح المليون'));
+  c.appendChild(mk('div','sub','١٥ سؤال، كل ما تطلع درجة النقاط بتزيد. عندك ٣ وسائل مساعدة: ٥٠:٥٠، تصويت الجمهور، ومساعده صاحبك. الغلط بيرجّعك لآخر محطة أمان.'));
+  var chips=mk('div','chips');
+  ['prep2','prep3','prim6'].forEach(function(g){
+    if(!W[g]||W[g].length<20)return;
+    var b=mk('button','chip',GN[g]||g);b.type='button';
+    b.addEventListener('click',function(){snd('tap');start(g)});
+    chips.appendChild(b);
+  });
+  c.appendChild(chips);
+  app.appendChild(c);
+}
+function start(g){
+  var pool=W[g].slice();
+  // easy -> hard: shorter words first, then random inside each band
+  pool.sort(function(a,b){return a.en.length-b.en.length||a.en.localeCompare(b.en)});
+  var bands=[];
+  var per=Math.ceil(pool.length/15);
+  for(var i=0;i<15;i++)bands.push(shuffle(pool.slice(i*per,(i+1)*per)));
+  var qs=[];
+  for(var r=0;r<15;r++){
+    var band=bands[r].length?bands[r]:pool;
+    var w=band[0];
+    var sameAr={};pool.forEach(function(x){if(x.ar===w.ar)sameAr[x.en]=1});
+    var others=shuffle(pool.filter(function(x){return x.en!==w.en&&x.ar!==w.ar&&!sameAr[x.en]})).slice(0,3);
+    qs.push({w:w,opts:shuffle([w].concat(others))});
+  }
+  st={g:g,qs:qs,rung:0,score:0,used:{f:0,a:0,p:0},locked:false};
+  build();
+  draw();
+}
+function build(){
+  app.textContent='';
+  var lad=mk('div','ladder');lad.id='lad';app.appendChild(lad);
+  var q=mk('div','q');
+  q.appendChild(mk('b',null,'السؤال'));
+  q.appendChild(mk('span',null,'—'));
+  q.id='qbox';app.appendChild(q);
+  var opts=mk('div','opts');opts.id='opts';app.appendChild(opts);
+  var life=mk('div','life');life.id='life';
+  var f=mk('button',null,'٥٠:٥٠');f.type='button';f.id='lf';f.addEventListener('click',use5050);
+  var a=mk('button',null,'تصويت الجمهور');a.type='button';a.id='la';a.addEventListener('click',useAudience);
+  var p=mk('button',null,'صاحبك');p.type='button';p.id='lp';p.addEventListener('click',useFriend);
+  life.appendChild(f);life.appendChild(a);life.appendChild(p);
+  app.appendChild(life);
+  var m=mk('div','msg');m.id='msg';app.appendChild(m);
+  var quit=mk('button','btn ghost','انسحاب بالنقاط');quit.type='button';
+  quit.addEventListener('click',function(){snd('tap');end(true)});
+  app.appendChild(quit);
+}
+function ladder(){
+  var lad=document.getElementById('lad');lad.textContent='';
+  for(var r=14;r>=0;r--){
+    var row=mk('div','rung'+(r===st.rung?' cur':'')+(SAFE[r]?' safe':'')+(r<st.rung?' done':''));
+    row.appendChild(mk('span',null,String(r+1)));
+    row.appendChild(mk('span',null,PTS[r]+' نقطة'+(SAFE[r]?' · محطة أمان':'')));
+    lad.appendChild(row);
+  }
+  var cur=lad.querySelector('.rung.cur');
+  if(cur)lad.scrollTop=Math.max(0,cur.offsetTop-lad.clientHeight/2);
+}
+function draw(){
+  ladder();
+  var q=st.qs[st.rung];
+  document.querySelector('#qbox span').textContent='معنى: '+q.w.ar;
+  hud.textContent='درجة '+(st.rung+1)+' من 15 · '+PTS[Math.max(0,st.rung-1)]+' نقطة';
+  var box=document.getElementById('opts');box.textContent='';
+  q.opts.forEach(function(o){
+    var b=mk('button','opt',o.en);b.type='button';
+    b.dataset.en=o.en;
+    b.addEventListener('click',function(){answer(b,o===q.w)});
+    box.appendChild(b);
+  });
+  document.getElementById('msg').textContent='';
+  document.getElementById('msg').className='msg';
+  ['lf','la','lp'].forEach(function(id){var e=document.getElementById(id);if(e)e.disabled=!!st.used[id[1]]});
+  st.locked=false;
+}
+function answer(btn,ok){
+  if(st.locked)return;st.locked=true;
+  var msg=document.getElementById('msg');
+  if(ok){
+    snd('correct');btn.classList.add('right');
+    st.score=PTS[st.rung];
+    msg.textContent='صح! '+st.score+' نقطة';msg.className='msg ok';
+    setTimeout(function(){
+      if(st.rung>=14){end(false,true);return}
+      st.rung++;draw();
+    },900);
+  }else{
+    snd('wrong');btn.classList.add('wrong');
+    var q=st.qs[st.rung];
+    [].forEach.call(document.querySelectorAll('.opt'),function(o){if(o.dataset.en===q.w.en)o.classList.add('right')});
+    msg.textContent='غلط — الجواب الصح: '+q.w.en;msg.className='msg no';
+    setTimeout(function(){end(true)},1500);
+  }
+}
+function safePoints(){
+  var p=0;
+  for(var r=0;r<st.rung;r++){if(SAFE[r])p=PTS[r]}
+  return p;
+}
+function end(quit,win){
+  st.locked=true;
+  var pts=win?PTS[14]:(quit?st.score:safePoints());
+  var box=mk('div','card');box.style.marginTop='10px';
+  box.appendChild(mk('div','title',win?'ربحت المليون!':'خلصت اللعبة'));
+  box.appendChild(mk('div','sub','مجموعك: '+pts+' نقطة · وصلت درجة '+(st.rung+1)));
+  var again=mk('button','btn','العبة تانية');again.type='button';
+  again.addEventListener('click',function(){snd('tap');menu()});
+  box.appendChild(again);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';
+  box.appendChild(a);
+  app.appendChild(box);
+  hud.textContent=pts+' نقطة';
+}
+function use5050(){
+  if(st.used.f||st.locked)return;st.used.f=1;snd('tap');
+  var q=st.qs[st.rung];
+  var wrongs=[].slice.call(document.querySelectorAll('.opt')).filter(function(o){return o.dataset.en!==q.w.en});
+  shuffle(wrongs).slice(0,2).forEach(function(o){o.classList.add('gone')});
+  document.getElementById('lf').disabled=true;
+  document.getElementById('msg').textContent='اتشال اختيارين غلط';
+}
+function useAudience(){
+  if(st.used.a||st.locked)return;st.used.a=1;snd('tap');
+  var q=st.qs[st.rung];
+  var right=45+Math.floor(Math.random()*31); // 45-75%
+  var rest=100-right;
+  var others=[].slice.call(document.querySelectorAll('.opt')).filter(function(o){return o.dataset.en!==q.w.en});
+  var r1=Math.floor(rest*(0.35+Math.random()*0.3)),r2=Math.floor((rest-r1)*(0.4+Math.random()*0.3)),r3=rest-r1-r2;
+  var vals=shuffle([r1,r2,r3]);
+  [].forEach.call(document.querySelectorAll('.opt'),function(o){
+    var v=o.dataset.en===q.w.en?right:vals.pop();
+    var s=mk('span','pct',v+'%');o.appendChild(s);
+  });
+  document.getElementById('la').disabled=true;
+  document.getElementById('msg').textContent='الجمهور صوّت';
+}
+function useFriend(){
+  if(st.used.p||st.locked)return;st.used.p=1;snd('tap');
+  var q=st.qs[st.rung];
+  var right=Math.random()<0.8;
+  var pick;
+  if(right)pick=q.w.en;
+  else{var o=shuffle([].slice.call(document.querySelectorAll('.opt')).filter(function(b){return b.dataset.en!==q.w.en}))[0];pick=o.dataset.en}
+  document.getElementById('lp').disabled=true;
+  document.getElementById('msg').textContent='صاحبك بيقول: أعتقد "'+pick+'"';
+}
+fetch('/games/race/words.json').then(function(r){return r.json()}).then(function(d){
+  W=d||{};
+  var any=false;for(var k in W){if(W[k]&&W[k].length>20)any=true}
+  if(!any)throw 0;
+  menu();
+}).catch(function(){app.textContent='';app.appendChild(mk('div','card','مش قادر أحمّل الأسئلة دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>
