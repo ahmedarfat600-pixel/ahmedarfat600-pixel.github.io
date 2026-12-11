@@ -1,4 +1,4 @@
-const C='fasluna-v260';
+const C='fasluna-v261';
 const AV='2';                       // audio cache version. Bump ONLY when audio bytes change.
 const A='fasluna-audio-'+AV;
 const ACHG=['/words/bravery-courage.mp3'];   // audio files whose bytes changed since the previous AV        // audio lives in its own cache so a shell bump never re-downloads it
