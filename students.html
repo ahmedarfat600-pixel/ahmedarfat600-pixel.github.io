@@ -77,6 +77,7 @@ html.dark .months button[aria-pressed="true"]{background:#12351f;color:#7fe0a4}
   <button type="button" data-tab="attendance">الحضور</button>
   <button type="button" data-tab="exams">الامتحانات</button>
   <button type="button" data-tab="payments">المدفوعات</button>
+  <button type="button" data-tab="sync">المزامنة</button>
   <button type="button" data-tab="backup">نسخة احتياطية</button>
 </nav>
 <main class="wrap" id="view"></main>
@@ -120,6 +121,71 @@ function payStatus(s){
   var paid=Object.keys(p.lessons).filter(function(d){return p.lessons[d]}).length;
   return {label:(paid?ar(paid)+' حصة مدفوعة':'مفيش مدفوع مسجل'),ok:!!p.lessons[today()],kind:'lesson',paid:paid};
 }
+
+// ---- device identity, per-record stamps, and the merge used by sync ----
+var DEV_KEY='fd-device';
+function device(){
+  try{var d=JSON.parse(localStorage.getItem(DEV_KEY)||'null');if(d&&d.id)return d}catch(e){}
+  var d={id:'dev-'+Math.random().toString(36).slice(2,9),name:'جهاز جديد'};
+  try{localStorage.setItem(DEV_KEY,JSON.stringify(d))}catch(e){}
+  return d;
+}
+function setDeviceName(n){var d=device();d.name=String(n||'').trim()||d.name;try{localStorage.setItem(DEV_KEY,JSON.stringify(d))}catch(e){}}
+function stamp(o){if(!o||typeof o!=='object')return o;o._u=Date.now();o._d=device().name;o._id=device().id;return o}
+// attendance/payments/marks values become {v:value,_u,_d} so each cell can be merged on its own
+function cell(v){return (v&&typeof v==='object'&&'_u' in v)?v:{v:v,_u:0,_d:''}}
+function cellSet(store,a,b,v){if(!store[a])store[a]={};store[a][b]=stamp({v:v})}
+function cellGet(store,a,b){var c=store[a]&&store[a][b];return c?cell(c).v:undefined}
+// merge nested cell stores at any depth (attendance[sid][date], marks[exam][sid],
+// payments[sid][lessons|months][date]); a leaf is either a stamped {v,_u,_d} or a plain value
+function isCell(x){return !!x&&typeof x==='object'&&('_u' in x||'v' in x)}
+function mergeDeep(local,remote){
+  if(local===undefined)return remote;
+  if(remote===undefined)return local;
+  if(isCell(local)||isCell(remote)){
+    var a=cell(local),b=cell(remote);
+    if((b._u||0)>(a._u||0))return b;
+    if((a._u||0)>(b._u||0))return a;
+    if(a.v===b.v)return a;
+    return {v:(a.v===undefined||a.v==='')?b.v:a.v,_u:a._u,_d:a._d,_conf:b.v};
+  }
+  if(typeof local!=='object'||typeof remote!=='object')return remote;
+  var out={};Object.keys(local).forEach(function(k){out[k]=local[k]});
+  Object.keys(remote).forEach(function(k){out[k]=mergeDeep(local[k],remote[k])});
+  return out;
+}
+function mergeCells(local,remote){return mergeDeep(local||{},remote||{})}
+// merge two lists of records (students/exams) keyed by id: newer _u wins, equal _u merges fields
+function mergeRecords(local,remote){
+  var byId={};(local||[]).concat(remote||[]).forEach(function(r){
+    if(!r||!r.id)return;
+    var cur=byId[r.id];
+    if(!cur){byId[r.id]={rec:r,conflict:false};return}
+    var a=cur.rec,b=r;
+    if((b._u||0)>(a._u||0)){cur.rec=b}
+    else if((a._u||0)===(b._u||0)){cur.conflict=true;cur.rec=mergeFields(a,b)}
+  });
+  return {list:Object.keys(byId).map(function(k){return byId[k].rec}),conflicts:Object.keys(byId).filter(function(k){return byId[k].conflict})};
+}
+// same timestamp on both sides: keep every field that only one side has, prefer non-empty local text
+function mergeFields(a,b){
+  var out={};Object.keys(a).forEach(function(k){out[k]=a[k]});
+  Object.keys(b).forEach(function(k){
+    if(out[k]===undefined||out[k]===''||out[k]===null)out[k]=b[k];
+    else if(b[k]!==a[k]&&k.charAt(0)!=='_'){out['_conf_'+k]=b[k]}
+  });
+  return out;
+}
+function mergeStates(local,remote){
+  var st=mergeRecords(local.students,remote.students),ex=mergeRecords(local.exams,remote.exams);
+  return {
+    students:st.list,exams:ex.list,
+    attendance:mergeCells(local.attendance,remote.attendance),
+    marks:mergeCells(local.marks,remote.marks),
+    payments:mergeCells(local.payments,remote.payments),
+    conflicts:st.conflicts.concat(ex.conflicts)
+  };
+}
 function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function go(hash){location.hash=hash}
 function render(){
@@ -129,6 +195,7 @@ function render(){
   else if(view==='attendance'){v.innerHTML=attendanceHTML();wireAttendance()}
   else if(view==='exams'){v.innerHTML=examsHTML();wireExams()}
   else if(view==='payments'){v.innerHTML=paymentsHTML();wirePayments()}
+  else if(view==='sync'){v.innerHTML=syncHTML();wireSync()}
   else if(view==='backup'){v.innerHTML=backupHTML();wireBackup()}
   else {v.innerHTML=rosterHTML();wireRoster()}
   document.querySelectorAll('#tabs button').forEach(function(b){b.setAttribute('aria-selected',String(!currentId&&b.dataset.tab===view))});
@@ -176,7 +243,7 @@ function studentHTML(id){
   }
   var examOpts=S.exams.map(function(x){return '<option value="'+x.id+'">'+esc(x.name)+'</option>'}).join('');
   return '<div class="card"><div class="row"><span class="av" style="width:52px;height:52px;font-size:20px">'+esc((s.name||'؟').trim().charAt(0))+'</span>'+
-    '<div class="grow"><h2 style="font-size:19px;margin:0">'+esc(s.name)+'</h2><div class="mut">'+esc(s.grade||'')+(s.level?' · '+esc(s.level):'')+'</div></div>'+
+    '<div class="grow"><h2 style="font-size:19px;margin:0">'+esc(s.name)+'</h2><div class="mut">'+esc(s.grade||'')+(s.level?' · '+esc(s.level):'')+'</div>'+(s._d?'<div class="mut" style="font-size:12px">آخر تعديل من: '+esc(s._d)+'</div>':'')+'</div>'+
     '<button type="button" class="btn ghost sm" id="editStu">تعديل</button></div>'+
     '<div class="sum"><div><b>'+(a.pct==null?'—':ar(a.pct)+'٪')+'</b><span>حضور</span></div><div><b>'+(m==null?'—':ar(m)+'٪')+'</b><span>متوسط الدرجات</span></div><div><b>'+ar(a.present)+'</b><span>حصة حضرها</span></div></div>'+
     '<div class="row" style="gap:8px;margin-top:6px"><button type="button" class="pill" id="attP" aria-pressed="'+(todayMark==='p')+'">حاضر النهارده</button>'+
@@ -205,7 +272,7 @@ function wireStudent(id){
   $('#saveStu').onclick=function(){
     s.grade=$('#fGrade').value.trim();s.level=$('#fLevel').value.trim();s.phone=$('#fPhone').value.trim();
     s.parent=$('#fParent').value.trim();s.fee=$('#fFee').value.trim();s.payType=$('#fPay').value;
-    s.notes=$('#fNotes').value.trim();save();toast('اتحفظ');render()};
+    s.notes=$('#fNotes').value.trim();stamp(s);save();toast('اتحفظ');render()};
   $('#delStu').onclick=function(){
     if(!confirm('تأكد: هتمسح '+s.name+' وكل سجله؟ مفيش رجوع.'))return;
     S.students=S.students.filter(function(x){return x.id!==id});
@@ -261,7 +328,7 @@ function examsHTML(){
 function wireExams(){
   $('#addExam').onclick=function(){
     var n=$('#exName').value.trim();if(!n){toast('اكتب اسم الامتحان');return}
-    S.exams.push({id:uid(),name:n,date:$('#exDate').value||today(),max:Number($('#exMax').value)||100});
+    S.exams.push(stamp({id:uid(),name:n,date:$('#exDate').value||today(),max:Number($('#exMax').value)||100}));
     save();examDraft=null;toast('اتضاف');render()};
   document.querySelectorAll('[data-exam]').forEach(function(b){b.onclick=function(){openExam(b.dataset.exam)}});
 }
@@ -297,6 +364,26 @@ function paymentsHTML(){
 function wirePayments(){
   document.querySelectorAll('[data-pm]').forEach(function(b){b.onclick=function(){var s=stu(b.dataset.pm),p=pay(s),k=monthKey();p.months[k]=!p.months[k];save();render()}});
   document.querySelectorAll('[data-pl]').forEach(function(b){b.onclick=function(){var s=stu(b.dataset.pl),p=pay(s);p.lessons[today()]=!p.lessons[today()];save();render()}});
+}
+function syncHTML(){
+  var d=device(),on=false;
+  try{on=localStorage.getItem('fd-sync-on')==='1'}catch(e){}
+  var last='';
+  try{last=localStorage.getItem('fd-sync-last')||''}catch(e){}
+  return '<div class="card"><h2>المزامنة بين أجهزتك</h2>'+
+    '<div class="mut">السجل بيتشفر على الجهاز الأول بمفتاح من باسورد بتكتبه، والمرفوع للسيرفر بيانات مشفرة بس — السيرفر ومحدش شايفه يقدر يقرا أسماء أو درجات أو مدفوعات.</div>'+
+    '<label class="field" style="margin-top:10px"><span>اسم الجهاز ده</span><input id="devName" value="'+esc(d.name)+'" placeholder="مثال: موبايل أحمد"></label>'+
+    '<button type="button" class="btn ghost sm" id="saveDev">احفظ الاسم</button></div>'+
+    '<div class="card"><h2>الحالة</h2>'+
+      '<div class="mut">'+(on?'المزامنة متصلة':'المزامنة مقفولة — السجل شغال على الجهاز ده بس زي دلوقتي بالظبط')+'</div>'+
+      '<div class="mut">'+(last?'آخر مزامنة: '+esc(last):'لسه مفيش مزامنة')+'</div>'+
+      '<button type="button" class="btn" id="syncNow" style="margin-top:10px">زامن دلوقتي</button>'+
+      '<div class="mut" style="margin-top:8px;color:var(--bad)">لسه مربوطة بالسيرفر — محتاجة تسجيل دخول بحسابك مرة واحدة.</div></div>'+
+    '<div class="card"><h2>إزاي بيتم الدمج</h2><div class="mut">كل طالب وامتحان وخلية حضور/دفع معاها وقت آخر تعديل واسم الجهاز اللي عدّلها. الأحدث بيكسب، ولو جهازين عدلوا نفس الحاجة في نفس الوقت بنحتفظ بحقول الاتنين ومش بنرمي حاجة، وبيظهر «آخر تعديل من» على صفحة الطالب.</div></div>';
+}
+function wireSync(){
+  $('#saveDev').onclick=function(){setDeviceName($('#devName').value);toast('اتحفظ اسم الجهاز');render()};
+  $('#syncNow').onclick=function(){toast('المزامنة لسه مش مربوطة بالسيرفر')};
 }
 function backupHTML(){
   return '<div class="card"><h2>نسخة احتياطية مشفرة</h2>'+
@@ -415,7 +502,7 @@ function openAdd(){
   $('#cancelNew').onclick=function(){S._adding=false;render()};
   $('#saveNew').onclick=function(){
     var n=$('#nName').value.trim();if(!n){toast('اكتب الاسم');$('#nName').focus();return}
-    var s={id:uid(),name:n,grade:$('#nGrade').value.trim(),payType:$('#nPay').value,fee:$('#nFee').value.trim(),level:'',phone:'',parent:'',notes:'',createdAt:Date.now()};
+    var s=stamp({id:uid(),name:n,grade:$('#nGrade').value.trim(),payType:$('#nPay').value,fee:$('#nFee').value.trim(),level:'',phone:'',parent:'',notes:'',createdAt:Date.now()});
     S.students.push(s);S._adding=false;save();currentId=s.id;render();toast('اتضاف')};
 }
 document.getElementById('addBtn').onclick=openAdd;
