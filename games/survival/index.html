@@ -1,0 +1,208 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نجاة الكلمات</title>
+<style>
+:root{--p:#7c5cd6;--p2:#5b3bb8;--ok:#2e9d6b;--bad:#e0457b;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff;--card:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 6px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px;line-height:1}
+#hearts{display:flex;gap:5px;font-size:0}
+.heart{width:24px;height:24px;display:inline-block}
+.heart svg{width:24px;height:24px;fill:#e0457b}
+.heart.off svg{fill:#e3ddf0}
+#score{font-weight:800;font-size:17px;color:var(--p2);min-width:64px;text-align:left}
+#bar{height:8px;background:#e7e0f7;border-radius:99px;margin:0 12px 10px;overflow:hidden}
+#bar i{display:block;height:100%;background:linear-gradient(90deg,#7c5cd6,#5b3bb8);width:100%;border-radius:99px}
+main{flex:1;padding:0 12px 18px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:14px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.prompt{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:18px 12px}
+.prompt .em{width:64px;height:64px}
+.prompt .big{font-size:30px;font-weight:800;line-height:1.3}
+.prompt .big.ar{font-size:28px}
+.prompt .hint{font-size:14px;color:var(--mut);font-weight:700}
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;align-items:center;gap:10px;width:100%;min-height:54px;padding:10px 14px;border-radius:16px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:18px;font-weight:800;color:var(--ink);cursor:pointer;text-align:right}
+.opt.en{direction:ltr;text-align:left}
+.opt .n{width:26px;height:26px;border-radius:50%;background:#efe8ff;color:#5b36c4;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+.opt.is-right{background:#c9efdc;border-color:var(--ok)}
+.opt.is-wrong{background:#fcd3d6;border-color:#ed313e}
+.opt:active{transform:scale(.985)}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:19px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
+.btn:active{transform:scale(.985)}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;box-shadow:0 4px 0 rgba(124,92,214,.18)}
+.center{text-align:center}
+.title{font-size:26px;font-weight:800;margin:6px 0 2px}
+.sub{font-size:15px;color:var(--mut);font-weight:700;line-height:1.6}
+.lv{display:flex;gap:8px;margin-top:6px}
+.lv button{flex:1;min-height:52px;border-radius:16px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:16px;color:#4b2e8f;cursor:pointer}
+.lv button.on{background:var(--p);color:#fff;border-color:var(--p)}
+.big-score{font-size:44px;font-weight:800;color:var(--p2);line-height:1.1}
+.stat{display:flex;justify-content:space-between;font-weight:800;font-size:15px;color:#4b2e8f;padding:3px 2px}
+.fx-pop{animation:pop .4s ease}
+.fx-shake{animation:shake .4s ease}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+html.rm .fx-pop,html.rm .fx-shake{animation:none}
+@media (prefers-reduced-motion:reduce){.fx-pop,.fx-shake{animation:none}}
+#flash{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .18s}
+#flash.ok{background:radial-gradient(circle at 50% 45%,rgba(46,157,107,.22),transparent 60%);opacity:1}
+#flash.bad{background:radial-gradient(circle at 50% 45%,rgba(224,69,123,.22),transparent 60%);opacity:1}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><div id="hearts"></div><div id="score">0</div></div>
+<div id="bar"><i></i></div>
+<main id="app"></main>
+<div id="flash"></div>
+<script>
+(function(){
+var RM='faslna-rm';
+try{if(localStorage.getItem(RM)==='1'||(localStorage.getItem(RM)===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var K='fd-g-survival';
+var app=document.getElementById('app'),heartsEl=document.getElementById('hearts'),scoreEl=document.getElementById('score'),barEl=document.querySelector('#bar i'),flash=document.getElementById('flash');
+var POOL=[],state=null,LV={easy:{t:12000,n:'سهل'},mid:{t:9000,n:'متوسط'},hard:{t:6000,n:'صعب'}};
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+var A={},cur=null,on=true;
+try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function speak(t){try{var u=new Audio('/words/'+slug(t)+'.mp3');var p=u.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+function store(o){try{localStorage.setItem(K,JSON.stringify(o))}catch(e){}}
+function load(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}}
+function hearts(n){heartsEl.textContent='';for(var i=0;i<3;i++){var d=el('span','heart'+(i<n?'':' off'));d.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.3A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7 3.7C19 15.5 12 20 12 20z"/></svg>';heartsEl.appendChild(d)}}
+function setScore(n){scoreEl.textContent=n}
+function flashIt(k){flash.className=k;setTimeout(function(){flash.className=''},220)}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+
+function start(){
+  var lv=state.lv,timer=LV[lv].t;
+  var w=POOL[Math.floor(Math.random()*POOL.length)];
+  var mode=Math.random()<0.5?'en2ar':'ar2en';
+  var others=shuffle(POOL.filter(function(x){return x.en!==w.en})).slice(0,3);
+  var opts=shuffle([w].concat(others));
+  app.textContent='';
+  var c=el('section','card prompt');
+  if(mode==='ar2en'){
+    var em=el('img','em');em.alt='';em.src='/emoji/'+(w.i||'1f4d6.svg');c.appendChild(em);
+    c.appendChild(el('div','big ar',w.ar));
+    c.appendChild(el('div','hint','اختار الكلمة الإنجليزية'));
+  }else{
+    var em2=el('img','em');em2.alt='';em2.src='/emoji/'+(w.i||'1f4d6.svg');c.appendChild(em2);
+    c.appendChild(el('div','big',w.en));
+    var sp=el('button','btn ghost','اسمع الكلمة');sp.style.maxWidth='220px';sp.style.minHeight='44px';sp.style.fontSize='15px';
+    sp.addEventListener('click',function(){snd('tap');speak(w.en)});c.appendChild(sp);
+    c.appendChild(el('div','hint','اختار المعنى'));
+  }
+  app.appendChild(c);
+  var box=el('div','opts');
+  opts.forEach(function(o,i){
+    var b=el('button','opt'+(mode==='ar2en'?' en':''));
+    b.appendChild(el('span','n',String(i+1)));
+    b.appendChild(el('span',null,mode==='ar2en'?o.en:o.ar));
+    b.addEventListener('click',function(){answer(b,o,w,mode,timer)});
+    box.appendChild(b);
+  });
+  app.appendChild(box);
+  state.t0=Date.now();state.left=timer;state.answered=false;
+  clearInterval(state.tick);
+  barEl.style.width='100%';
+  state.tick=setInterval(function(){
+    var p=1-(Date.now()-state.t0)/timer;
+    barEl.style.width=Math.max(0,p*100)+'%';
+    if(p<=0){clearInterval(state.tick);if(!state.answered)answer(null,null,w,mode,timer)}
+  },80);
+}
+function answer(btn,choice,w,mode,timer){
+  if(state.answered)return;state.answered=true;clearInterval(state.tick);
+  var right=choice&&choice.en===w.en;
+  var opts=app.querySelectorAll('.opt');
+  for(var i=0;i<opts.length;i++){
+    var t=opts[i].textContent;
+    if(t.indexOf(mode==='ar2en'?w.en:w.ar)>=0)opts[i].classList.add('is-right');
+  }
+  if(btn&&!right)btn.classList.add('is-wrong');
+  if(right){
+    state.streak++;state.score+=10+Math.min(10,state.streak)*2;
+    state.correct++;
+    snd('correct');flashIt('ok');
+    if(btn){btn.classList.add('fx-pop')}
+    if(state.correct%5===0){snd('levelup');state.level++;barEl.style.background='linear-gradient(90deg,#f0a,#70f)'}
+  }else{
+    state.streak=0;state.hearts--;snd('wrong');flashIt('bad');
+    if(btn)btn.classList.add('fx-shake');
+    hearts(state.hearts);
+    if(state.hearts<=0){setScore(state.score);setTimeout(over,650);return}
+  }
+  setScore(state.score);
+  var q=state.q;state.q++;
+  setTimeout(function(){if(state.hearts>0)start()},right?420:900);
+}
+function over(){
+  clearInterval(state.tick);
+  var best=load().best||0;
+  if(state.score>best){best=state.score;store({best:best})}
+  app.textContent='';
+  var c=el('section','card center');
+  c.appendChild(el('div','title','خلصت الجولة'));
+  c.appendChild(el('div','big-score',String(state.score)));
+  c.appendChild(el('div','sub','أفضل نتيجة: '+best));
+  var st=el('div');st.style.marginTop='10px';
+  st.appendChild(el('div','stat','إجابات صح: '+state.correct));
+  st.appendChild(el('div','stat','أطول سلسلة: '+state.longest));
+  c.appendChild(st);
+  var again=el('button','btn','العب تاني');again.style.marginTop='14px';
+  again.addEventListener('click',function(){snd('tap');run(state.lv)});
+  c.appendChild(again);
+  var home=el('a','btn ghost','رجوع للألعاب');home.href='/#/games';home.style.marginTop='10px';home.style.textAlign='center';home.style.lineHeight='54px';home.style.textDecoration='none';home.style.display='block';
+  c.appendChild(home);
+  app.appendChild(c);
+  hearts(0);setScore(state.score);
+}
+function run(lv){
+  state={lv:lv,score:0,hearts:3,streak:0,longest:0,correct:0,level:0,q:1,tick:0};
+  hearts(3);setScore(0);barEl.style.background='linear-gradient(90deg,#7c5cd6,#5b3bb8)';
+  start();
+}
+function menu(){
+  app.textContent='';
+  var c=el('section','card center');
+  c.appendChild(el('div','title','نجاة الكلمات'));
+  c.appendChild(el('div','sub','٣ قلوب. كل إجابة صح بتزوّد النقاط، وكل غلطة بتاخد قلب. الوقت بيقلّي كل ما تكمّل.'));
+  var lv=el('div','lv');
+  ['easy','mid','hard'].forEach(function(k){
+    var b=el('button',(state&&state.lv===k)?'on':'',LV[k].n);
+    b.addEventListener('click',function(){snd('tap');state={lv:k};menu()});
+    lv.appendChild(b);
+  });
+  c.appendChild(lv);
+  var go=el('button','btn','يلا نبدأ');go.style.marginTop='14px';
+  go.addEventListener('click',function(){snd('tap');run((state&&state.lv)||'easy')});
+  c.appendChild(go);
+  var best=load().best||0;
+  if(best)c.appendChild(el('div','sub','أفضل نتيجة: '+best));
+  app.appendChild(c);
+  hearts(3);setScore(0);
+}
+function boot(){
+  fetch('/cards-data.json').then(function(r){return r.json()}).then(function(d){
+    var seen={},out=[];
+    ['gem','moasser'].forEach(function(b){
+      (d[b]||[]).forEach(function(u){
+        (u.w||[]).forEach(function(w){
+          if(!w||!w.en||!w.ar)return;
+          var k=String(w.en).toLowerCase();
+          if(seen[k])return;seen[k]=1;
+          out.push({en:w.en,ar:w.ar,i:w.i||''});
+        });
+      });
+    });
+    POOL=out;
+    if(POOL.length<8){app.textContent='';app.appendChild(el('section','card center','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'));return}
+    menu();
+  }).catch(function(){
+    app.textContent='';app.appendChild(el('section','card center','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'));
+  });
+}
+boot();
+})();
+</script></body></html>

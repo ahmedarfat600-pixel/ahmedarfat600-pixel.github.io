@@ -55,4 +55,36 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   window.FX={tap:function(){play('tap')},correct:function(){play('correct')},wrong:function(){play('wrong')},levelup:function(){play('levelup')}};
 })();
 </script>
+<style id="gx-css">.gx-sec{margin-top:18px}.gx-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gx-tile{display:block;text-decoration:none;border-radius:20px;padding:14px;border:2px solid rgba(124,92,214,.18);background:#fff;box-shadow:0 3px 0 rgba(124,92,214,.12)}.gx-tile strong{display:block;font-size:16px;color:#251f21}.gx-tile span{display:block;font-size:13px;color:#6b5b8f;font-weight:700;margin-top:2px;line-height:1.5}.gx-tile .gx-ic{width:36px;height:36px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#efe8ff;margin-bottom:8px}.gx-tile .gx-ic svg{width:22px;height:22px;stroke:#5b36c4;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}html.dark .gx-tile{background:#221a38;border-color:#3a2f5c}html.dark .gx-tile strong{color:#f0eaff}html.dark .gx-tile span{color:#a99fc4}html.dark .gx-tile .gx-ic{background:#2f2450}html.dark .gx-tile .gx-ic svg{stroke:#cbb6ff}</style>
+<script id="gx-js">(function(){
+if(window.__gx)return;window.__gx=1;
+var H=function(){return (location.hash||'#/').split('?')[0]||'#/'};
+function mk(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function build(){
+  var old=document.getElementById('gx-sec');
+  if(H()!=='#/games'){if(old)old.remove();return}
+  if(old)return;
+  var secs=document.querySelectorAll('#root section.fgroup');
+  if(!secs.length)return;
+  var last=secs[secs.length-1];
+  var sec=mk('section','fgroup gx-sec');
+  sec.id='gx-sec';
+  sec.appendChild(mk('div','fgroup-label','ألعاب جديدة'));
+  sec.appendChild(mk('h2','hub-h','ألعاب لكل الصفوف'));
+  var grid=mk('div','gx-tiles');
+  var a=mk('a','gx-tile');
+  a.href='/games/survival/';
+  var ic=mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.3A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7 3.7C19 15.5 12 20 12 20z"/></svg>');
+  a.appendChild(ic);
+  a.appendChild(mk('strong',null,'نجاة الكلمات'));
+  a.appendChild(mk('span',null,'٣ قلوب · كل إجابة صح بتزوّد النقاط'));
+  grid.appendChild(a);
+  sec.appendChild(grid);
+  if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
+}
+function go(){build()}
+window.addEventListener('hashchange',function(){setTimeout(go,220)});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(go,400)});else setTimeout(go,400);
+var n=0,t=setInterval(function(){go();if(++n>20)clearInterval(t)},700);
+})();</script>
 </body></html>
