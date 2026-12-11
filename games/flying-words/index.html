@@ -56,10 +56,15 @@ function next(){
   var w=stage.clientWidth||360,h=stage.clientHeight||400;
   set.forEach(function(word,i){
     var el=mk('button','bub',word.en);el.type='button';
-    var bw=Math.min(w-24, Math.max(120, word.en.length*13+40));
-    el.style.width=bw+'px';
-    var lane=(i%3), x=8+lane*((w-bw-16)/2);
-    el.style.left=Math.max(8,Math.min(x,w-bw-8))+'px';
+    var laneW=Math.floor((w-8)/3);
+    el.style.width=(laneW-8)+'px';
+    el.style.maxWidth=(laneW-8)+'px';
+    el.style.padding='10px 8px';
+    el.style.overflow='hidden';
+    el.style.whiteSpace='nowrap';
+    el.style.textOverflow='ellipsis';
+    if(word.en.length>13)el.style.fontSize='14px';else if(word.en.length>10)el.style.fontSize='16px';
+    el.style.left=(4+i*laneW)+'px';
     el.style.top=(h-70)+'px';
     el.addEventListener('click',function(){hit(word,el)});
     stage.appendChild(el);
