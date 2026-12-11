@@ -164,8 +164,8 @@ function buildNav(){
   if(!document.getElementById('ga-g')){
     var b=mk('button','hub-g ga-g','التأسيس');b.type='button';b.id='ga-g';b.setAttribute('data-k','f');
     b.addEventListener('click',function(e){e.preventDefault();activate(true);location.hash='#/foundations'});
-    var last=row.querySelector('.hub-g:last-of-type')||row.lastElementChild;
-    if(last&&last.parentNode)last.parentNode.insertBefore(b,last.nextSibling);else row.appendChild(b);
+    var kids=row.children;
+    if(kids.length>=2)row.insertBefore(b,kids[2]);else row.appendChild(b);
   }
   var sub=document.querySelector('nav.hub-nav2 .hub-sub');
   if(sub&&!document.getElementById('ga-sub')){
