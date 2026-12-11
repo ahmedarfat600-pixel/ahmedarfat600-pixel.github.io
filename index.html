@@ -199,7 +199,8 @@ function off(){
   var unitRow=document.querySelectorAll('#root .hub-chips')[1];if(unitRow)unitRow.style.display='';
   var w=document.querySelector('#root .mm-wheel:not(#mm6-wheel)');if(w)w.style.display='';
 }
-window.addEventListener('hashchange',function(){setTimeout(function(){if(H()==='#/mindmaps')build();else off()},250)});
+function retry(){var n=0,t=setInterval(function(){if(H()==='#/mindmaps')build();if(++n>40)clearInterval(t)},150)}
+window.addEventListener('hashchange',function(){setTimeout(function(){if(H()==='#/mindmaps'){build();retry()}else off()},200)});
 document.addEventListener('click',function(e){
   var t=e.target;if(!t||!t.closest)return;
   var c=t.closest('#root .hub-chips button');
