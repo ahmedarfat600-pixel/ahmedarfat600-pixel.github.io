@@ -1,0 +1,119 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اسمع واكتب الجملة</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hud{font-weight:800;font-size:15px;color:#5b3bb8}
+main{flex:1;padding:6px 12px 20px}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:14px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;box-shadow:0 4px 0 rgba(124,92,214,.15)}
+.title{font-size:24px;font-weight:800;margin:2px 0}
+.sub{font-size:14.5px;color:var(--mut);font-weight:700;line-height:1.6}
+#inp{width:100%;min-height:96px;padding:12px;border-radius:14px;border:2px solid #d9cdf5;font:inherit;font-size:17px;direction:ltr;text-align:left;line-height:1.5;resize:vertical}
+.fb{min-height:24px;font-weight:800;font-size:15px;margin-top:8px}
+.fb.ok{color:#1f8a57}.fb.no{color:#b0124a}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{min-height:44px;padding:6px 12px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:14px;color:#4b2e8f;cursor:pointer}
+.chip.on{background:#7c5cd6;color:#fff;border-color:#7c5cd6}
+.hintbox{margin-top:10px;padding:10px 12px;border-radius:14px;background:#f3effb;border:2px solid rgba(124,92,214,.2);font-weight:800;font-size:15px;color:#4b2e8f;direction:ltr;text-align:left}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hud"></span></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),hud=document.getElementById('hud');
+var DATA=[],GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).toLowerCase().replace(/[.,!?;:"'`’]/g,'').replace(/\s+/g,' ').trim()}
+var st=null;
+function start(g){
+  var items=shuffle(DATA.filter(function(x){return x.g===g})).slice(0,5);
+  st={g:g,items:items,i:0,right:0};
+  ask();
+}
+function ask(){
+  if(st.i>=st.items.length)return end();
+  var it=st.items[st.i];
+  hud.textContent=(st.i+1)+' من '+st.items.length+' · صح '+st.right;
+  app.textContent='';
+  var c=mk('section','card');
+  var play=mk('button','btn','اسمع الجملة');play.type='button';
+  play.addEventListener('click',function(){snd('tap');speak(it.s)});
+  c.appendChild(play);
+  var again=mk('button','btn ghost','اسمعها تاني');again.type='button';again.style.marginTop='8px';
+  again.addEventListener('click',function(){snd('tap');speak(it.s)});c.appendChild(again);
+  var ta=document.createElement('textarea');ta.id='inp';ta.setAttribute('dir','ltr');ta.placeholder='اكتب الجملة اللي سمعتها';
+  ta.style.marginTop='12px';c.appendChild(ta);
+  var chk=mk('button','btn','تحقق');chk.type='button';chk.style.marginTop='10px';
+  chk.addEventListener('click',function(){check(it)});c.appendChild(chk);
+  var hint=mk('button','btn ghost','مساعدة');hint.type='button';hint.style.marginTop='8px';
+  hint.addEventListener('click',function(){
+    var words=it.s.split(' ');
+    var masked=words.map(function(w,i){return i===0?w:w.replace(/[A-Za-z0-9']/g,'_')}).join(' ');
+    var box=document.getElementById('hintbox');
+    if(box){box.textContent=masked}
+  });c.appendChild(hint);
+  var box=mk('div','hintbox');box.id='hintbox';c.appendChild(box);
+  var fb=mk('div','fb');fb.id='fb';c.appendChild(fb);
+  app.appendChild(c);
+  setTimeout(function(){speak(it.s)},300);
+}
+function check(it){
+  var fb=document.getElementById('fb');
+  var val=document.getElementById('inp').value||'';
+  if(norm(val)===norm(it.s)){
+    st.right++;snd('correct');
+    fb.className='fb ok';fb.textContent='صح! '+it.s;
+    st.i++;setTimeout(ask,900);
+  }else{
+    snd('wrong');
+    fb.className='fb no';fb.textContent='مش مظبوطة. الصح: '+it.s;
+    st.i++;setTimeout(ask,2200);
+  }
+}
+function end(){
+  hud.textContent='';
+  app.textContent='';
+  var c=mk('section','card');c.style.textAlign='center';
+  c.appendChild(mk('div','title','خلصت الجمل'));
+  c.appendChild(mk('div','sub','جبت '+st.right+' من '+st.items.length+' صح'));
+  var b=mk('button','btn','العب تاني');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');menu()});c.appendChild(b);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.display='block';a.style.lineHeight='54px';a.style.marginTop='10px';a.style.textDecoration='none';a.style.textAlign='center';c.appendChild(a);
+  app.appendChild(c);
+}
+function menu(){
+  hud.textContent='';
+  app.textContent='';
+  var c=mk('section','card');
+  c.appendChild(mk('div','title','اسمع واكتب الجملة'));
+  c.appendChild(mk('div','sub','هتسمع جملة من كتابك، اكتبها زي ما سمعتها. اختار صفك:'));
+  var chips=mk('div','chips');
+  var grades=[];DATA.forEach(function(x){if(grades.indexOf(x.g)<0)grades.push(x.g)});
+  grades.forEach(function(g){
+    var b=mk('button','chip',GN[g]||g);b.type='button';
+    b.addEventListener('click',function(){snd('tap');start(g)});
+    chips.appendChild(b);
+  });
+  c.appendChild(chips);
+  app.appendChild(c);
+}
+fetch('/games/listen-type/sentences.json').then(function(r){return r.json()}).then(function(d){
+  DATA=(d||[]).filter(function(x){return x.s});
+  if(DATA.length<10)throw 0;
+  menu();
+}).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الجمل دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>
