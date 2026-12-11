@@ -159,6 +159,11 @@ function build(){
   b7.appendChild(mk('strong',null,'اسمع واكتب الجملة'));
   b7.appendChild(mk('span',null,'إملاء من جمل الكتاب'));
   grid.appendChild(b7);
+  var b8=mk('a','gx-tile');b8.href='/games/letters/';
+  b8.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4z"/><path d="M13 5h7v14h-7z"/><path d="M6.5 9h2M15.5 9h2"/></svg>'));
+  b8.appendChild(mk('strong',null,'تحدي الحروف'));
+  b8.appendChild(mk('span',null,'حروف وأصوات · للتأسيس'));
+  grid.appendChild(b8);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }

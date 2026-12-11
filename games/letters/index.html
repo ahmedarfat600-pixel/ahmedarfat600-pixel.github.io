@@ -1,0 +1,126 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحدي الحروف</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hud{font-weight:800;font-size:15px;color:#5b3bb8}
+main{flex:1;padding:6px 12px 20px}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:16px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.big{font-size:72px;font-weight:800;text-align:center;direction:ltr;line-height:1.1;color:#5b36c4}
+.word{font-size:30px;font-weight:800;text-align:center;direction:ltr;margin:6px 0}
+.meaning{text-align:center;color:#6b5b8f;font-weight:700;font-size:15px}
+.em{display:block;width:56px;height:56px;margin:6px auto}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+.opt{min-height:64px;border-radius:16px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:26px;font-weight:800;color:#251f21;cursor:pointer;direction:ltr}
+.opt.txt{font-size:17px;direction:ltr}
+.opt.right{background:#c9efdc;border-color:#2e9d6b}
+.opt.wrong{background:#fcd3d6;border-color:#ed313e}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;box-shadow:0 4px 0 rgba(124,92,214,.15)}
+.title{font-size:24px;font-weight:800;margin:2px 0}
+.sub{font-size:14.5px;color:var(--mut);font-weight:700;line-height:1.6}
+.fb{min-height:24px;font-weight:800;font-size:15px;text-align:center;margin-top:8px}
+.fb.ok{color:#1f8a57}.fb.no{color:#b0124a}
+.shake{animation:sh .4s}@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+html.rm .shake{animation:none}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hud"></span></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),hud=document.getElementById('hud');
+var L={},KEYS=[],N=10;
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=null;
+function run(){
+  st={i:0,right:0,streak:0};
+  ask();
+}
+function ask(){
+  if(st.i>=N)return end();
+  hud.textContent=(st.i+1)+' من '+N+' · صح '+st.right;
+  var letter=KEYS[Math.floor(Math.random()*KEYS.length)];
+  var words=L[letter];
+  var mode=Math.random()<0.5?'word2letter':'letter2word';
+  app.textContent='';
+  var c=mk('section','card');
+  var fb=mk('div','fb');fb.id='fb';
+  if(mode==='word2letter'){
+    var w=words[Math.floor(Math.random()*words.length)];
+    c.appendChild(mk('div','sub','الكلمة دي بتبدأ بأنهي حرف؟'));
+    if(w.i){var im=document.createElement('img');im.className='em';im.alt='';im.src='/emoji/'+w.i;c.appendChild(im)}
+    c.appendChild(mk('div','word',w.en));
+    c.appendChild(mk('div','meaning',w.ar));
+    var opts=mk('div','opts');
+    var others=shuffle(KEYS.filter(function(k){return k!==letter})).slice(0,3);
+    var set=shuffle([letter].concat(others));
+    set.forEach(function(k){
+      var b=mk('button','opt',k.toUpperCase());b.type='button';
+      b.addEventListener('click',function(){pick(b,k===letter,letter,w.en)});
+      opts.appendChild(b);
+    });
+    c.appendChild(opts);
+  }else{
+    var picks=shuffle(words).slice(0,4);
+    var target=picks[Math.floor(Math.random()*picks.length)];
+    c.appendChild(mk('div','sub','اختار الكلمة اللي بتبدأ بحرف'));
+    c.appendChild(mk('div','big',letter.toUpperCase()));
+    var opts2=mk('div','opts');
+    picks.forEach(function(w2){
+      var b=mk('button','opt txt',w2.en);b.type='button';
+      b.addEventListener('click',function(){pick(b,w2.en===target.en,letter,target.en)});
+      opts2.appendChild(b);
+    });
+    c.appendChild(opts2);
+  }
+  c.appendChild(fb);
+  app.appendChild(c);
+  st.answered=false;
+}
+function pick(btn,ok,letter,word){
+  if(st.answered)return;st.answered=true;
+  var fb=document.getElementById('fb');
+  if(ok){st.right++;st.streak++;snd('correct');fb.className='fb ok';fb.textContent='صح! '+word+' بتبدأ بـ '+letter.toUpperCase();speak(word)}
+  else{snd('wrong');btn.classList.add('wrong');fb.className='fb no';fb.textContent='لأ — الصح '+letter.toUpperCase()}
+  st.i++;
+  setTimeout(ask,ok?800:1500);
+}
+function end(){
+  hud.textContent='';
+  app.textContent='';
+  var c=mk('section','card');c.style.textAlign='center';
+  c.appendChild(mk('div','title','خلصت التحدي'));
+  c.appendChild(mk('div','sub','جبت '+st.right+' من '+N+' صح'));
+  var b=mk('button','btn','العب تاني');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');run()});c.appendChild(b);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.display='block';a.style.lineHeight='54px';a.style.marginTop='10px';a.style.textDecoration='none';a.style.textAlign='center';c.appendChild(a);
+  app.appendChild(c);
+}
+function menu(){
+  app.textContent='';hud.textContent='';
+  var c=mk('section','card');
+  c.appendChild(mk('div','title','تحدي الحروف'));
+  c.appendChild(mk('div','sub','حروف وأصوات: الكلمة بتبدأ بأنهي حرف، واختار الكلمة اللي بتبدأ بحرف معين. ١٠ أسئلة.'));
+  var b=mk('button','btn','يلا نبدأ');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');run()});c.appendChild(b);
+  app.appendChild(c);
+}
+fetch('/games/letters/letters.json').then(function(r){return r.json()}).then(function(d){
+  L=d||{};
+  KEYS=Object.keys(L).filter(function(k){return L[k]&&L[k].length>=4});
+  if(KEYS.length<10)throw 0;
+  menu();
+}).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الحروف دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>
