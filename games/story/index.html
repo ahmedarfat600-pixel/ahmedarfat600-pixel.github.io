@@ -15,7 +15,7 @@ main{flex:1;padding:6px 12px 20px}
 .sent{font-size:16.5px;line-height:1.65;direction:ltr;text-align:left;padding:10px 12px;border-radius:14px;background:#f7f4ff;border:1px solid #e7e0f7}
 .sent.tap{cursor:pointer}
 .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.opt{min-height:52px;padding:10px 14px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:15.5px;font-weight:700;color:#251f21;cursor:pointer;direction:ltr;text-align:left;line-height:1.5}
+.opt{min-height:52px;padding:10px 14px;border-radius:14px;border:2px solid #d9cdf5;border-inline-start:6px solid #7c5cd6;background:#fff;font:inherit;font-size:15.5px;font-weight:700;color:#251f21;cursor:pointer;direction:ltr;text-align:left;line-height:1.5}
 .opt.right{background:#c9efdc;border-color:#2e9d6b}
 .opt.wrong{background:#fcd3d6;border-color:#ed313e}
 .btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
@@ -65,8 +65,9 @@ function draw(){
     var next=st.sents[st.shown];
     var others=shuffle(S.filter(function(x){return x.t!==st.story.t}))
       .map(function(x){return x.s[Math.floor(Math.random()*x.s.length)]})
-      .filter(function(x){return x&&x!==next}).slice(0,2);
+      .filter(function(x){return x&&x!==next&&Math.abs(x.length-next.length)<Math.max(40,next.length*0.6)}).slice(0,2);
     var opts=shuffle([next].concat(others));
+    c.appendChild(mk('div','sub','اختار الجملة اللي بتيجي بعد كده:'));
     var box2=mk('div','opts');
     opts.forEach(function(o){
       var b=mk('button','opt',o);b.type='button';
