@@ -39,10 +39,25 @@ function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').repla
 function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-var W=[],st=null,RING=null,rot=0,rot0=0,dx0=0,dragging=false,moved=0;
+var W=[],GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'},st=null,RING=null,rot=0,rot0=0,dx0=0,dragging=false,moved=0;
 var N=8,ROUNDS=6,STEP=360/N;
-function start(){
-  var pool=shuffle(W.slice()).slice(0,N);
+function menu(){
+  app.textContent='';hud.textContent='';
+  var c=mk('div','card');
+  c.appendChild(mk('div','title','غرفة الكلمات 3D'));
+  c.appendChild(mk('div','sub','لف الغرفة بإصبعك، ودوس على الكلمة اللي معناها اللي فوق. اختار صفك الأول:'));
+  var chips=mk('div','chips');
+  ['prep1','prep2','prep3','prim6'].forEach(function(g){
+    if(!W[g]||W[g].length<12)return;
+    var b=mk('button','chip',GN[g]||g);b.type='button';
+    b.addEventListener('click',function(){snd('tap');start(g)});
+    chips.appendChild(b);
+  });
+  c.appendChild(chips);
+  app.appendChild(c);
+}
+function start(g){
+  var pool=shuffle((W[g]||[]).slice()).slice(0,N);
   st={pool:pool,found:0,score:0,round:1,ask:null};
   build();nextAsk();
 }
@@ -123,16 +138,17 @@ function finish(){
   var t=mk('div');t.style.fontWeight='800';t.style.fontSize='20px';t.textContent='خلصت الغرفة! '+st.score+' نقطة';
   box.appendChild(t);
   var again=mk('button','btn','غرفة تانية');again.type='button';
-  again.addEventListener('click',function(){snd('tap');start()});
+  again.addEventListener('click',function(){snd('tap');menu()});
   box.appendChild(again);
   var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.marginInlineStart='8px';
   box.appendChild(a);
   app.appendChild(box);
 }
-fetch('/games/flying-words/words.json').then(function(r){return r.json()}).then(function(d){
-  W=(d||[]).filter(function(w){return w&&w.en&&w.ar&&String(w.en).length<18});
-  if(W.length<12)throw 0;
-  start();
+fetch('/games/words-by-grade.json').then(function(r){return r.json()}).then(function(d){
+  W={};(function(){for(var k in (d||{})){W[k]=(d[k]||[]).filter(function(w){return w&&w.en&&w.ar&&String(w.en).length<18})}})();
+  var any=false;for(var k2 in W){if(W[k2].length>12)any=true}
+  if(!any)throw 0;
+  menu();
 }).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});
 })();
 </script></body></html>

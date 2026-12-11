@@ -45,9 +45,11 @@ var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
 function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-var st=null;
-function start(){
-  st={hp:HP,lives:3,score:0,pool:shuffle(Q.slice()).slice(0,12),i:0};
+var st=null,Q=[],BANKS={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+function start(g){
+  var src=(BANKS[g]||[]).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
+  if(src.length<10)src=Q;
+  st={hp:HP,lives:3,score:0,pool:shuffle(src.slice()).slice(0,12),i:0};
   ask();
 }
 function hearts(){heartsEl.textContent='';for(var i=0;i<3;i++)heartsEl.appendChild(document.createTextNode(i<st.lives?'♥':'♡'))}
@@ -117,13 +119,23 @@ function menu(){
   var c=mk('section','card');
   c.appendChild(mk('div','title','معركة الزعيم'));
   c.appendChild(mk('div','sub','الزعيم عنده ١٠٠ نقطة حياة. كل إجابة صح بتاخد منه ٢٠. عندك ٣ قلوب — كل غلطة بتاخد قلب.'));
-  var b=mk('button','btn','ابدأ المعركة');b.type='button';b.style.marginTop='14px';
-  b.addEventListener('click',function(){snd('tap');start()});c.appendChild(b);
+  c.appendChild(mk('div','sub','اختار صفك:'));
+  var chips=mk('div');chips.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:8px';
+  ['prep1','prep2','prep3','prim6','challenge'].forEach(function(g){
+    if(!BANKS[g]||BANKS[g].length<10)return;
+    var b=mk('button',null,g==='challenge'?'تحدي (أسئلة أصعب)':(GN[g]||g));b.type='button';
+    b.style.cssText='min-height:44px;padding:8px 14px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:15px;color:#4b2e8f';
+    b.addEventListener('click',function(){snd('tap');start(g)});
+    chips.appendChild(b);
+  });
+  c.appendChild(chips);
   app.appendChild(c);
 }
-fetch('/games/boss-battle/questions.json').then(function(r){return r.json()}).then(function(d){
-  Q=((d&&d.q)||[]).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
-  if(Q.length<10)throw 0;
+fetch('/games/boss-battle/questions-by-grade.json').then(function(r){return r.json()}).then(function(d){
+  BANKS=d||{};
+  Q=(BANKS.challenge||[]).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
+  var any=false;for(var k in BANKS){if(BANKS[k].length>=10)any=true}
+  if(!any)throw 0;
   menu();
 }).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الأسئلة دلوقتي. جرّب تاني بعد شوية.'))});
 })();
