@@ -39,7 +39,7 @@ html.rm .shake{animation:none}
 (function(){
 try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
 var app=document.getElementById('app'),prog=document.getElementById('prog');
-var DATA=[],GN={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var DATA=[],GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
 var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
 function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
 function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
