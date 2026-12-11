@@ -56,7 +56,8 @@ function ask(){
   var q=st.pool[st.i];
   app.textContent='';
   var b=mk('section','card boss');
-  var face=mk('div','face','<svg viewBox="0 0 24 24"><path d="M7 9h.01M17 9h.01"/><path d="M6 15c2 2.5 10 2.5 12 0"/><path d="M4 6l2 2M20 6l-2 2"/></svg>');
+  var face=mk('div','face');
+  face.innerHTML='<svg viewBox="0 0 24 24"><path d="M7 9h.01M17 9h.01"/><path d="M6 15c2 2.5 10 2.5 12 0"/><path d="M4 6l2 2M20 6l-2 2"/></svg>';
   b.appendChild(face);
   var hp=mk('div','hp');
   var nm=mk('div','name');nm.appendChild(mk('span',null,'الزعيم'));nm.appendChild(mk('span',null,st.hp+'%'));hp.appendChild(nm);
