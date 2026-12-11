@@ -182,7 +182,12 @@ function on(){
   if(chips[0])[].forEach.call(chips[0].children,function(c){c.classList.remove('is-on');c.setAttribute('aria-pressed','false')});
   var me=document.querySelector('[data-mm6]');if(me){me.classList.add('is-on');me.setAttribute('aria-pressed','true')}
   var unitRow=chips[1];if(unitRow)unitRow.style.display='none';
-  var oldWheel=document.querySelector('#root .mm-wheel:not(#mm6-wheel)');if(oldWheel)oldWheel.style.display='none';
+  var sec=chips[0].closest('section')||chips[0].parentNode;
+  if(sec){[].forEach.call(sec.children,function(ch){
+    if(ch.id==='mm6-wrap'||ch===chips[0]||ch.classList.contains('fgroup-label')||ch.tagName==='H2'||ch.classList.contains('fpara'))return;
+    if(ch.dataset&&ch.dataset.mm6hid)return;
+    ch.dataset.mm6hid='1';ch.style.display='none';
+  })}
   var wrap=document.getElementById('mm6-wrap');
   if(!wrap){
     wrap=mk('div');wrap.id='mm6-wrap';
@@ -197,7 +202,7 @@ function on(){
 function off(){
   var wrap=document.getElementById('mm6-wrap');if(wrap)wrap.remove();
   var unitRow=document.querySelectorAll('#root .hub-chips')[1];if(unitRow)unitRow.style.display='';
-  var w=document.querySelector('#root .mm-wheel:not(#mm6-wheel)');if(w)w.style.display='';
+  [].forEach.call(document.querySelectorAll('[data-mm6hid]'),function(ch){ch.style.display='';delete ch.dataset.mm6hid});
 }
 function retry(){var n=0,t=setInterval(function(){if(H()==='#/mindmaps')build();if(++n>40)clearInterval(t)},150)}
 window.addEventListener('hashchange',function(){setTimeout(function(){if(H()==='#/mindmaps'){build();retry()}else off()},200)});
