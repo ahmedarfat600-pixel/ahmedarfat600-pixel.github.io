@@ -45,7 +45,8 @@ function start(){
 function nextRound(){
   if(st.rounds>=3)return end();
   st.rounds++;
-  var picks=shuffle(W.slice()).slice(0,PER);
+  var picks=[];var seenAr={};
+  shuffle(W.slice()).forEach(function(w){if(picks.length>=PER)return;if(seenAr[w.ar])return;seenAr[w.ar]=1;picks.push(w)});
   var tiles=[];
   picks.forEach(function(p,i){
     tiles.push({k:'en',id:i,txt:p.en,p:p});

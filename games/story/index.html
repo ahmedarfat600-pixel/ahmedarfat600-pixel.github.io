@@ -63,9 +63,12 @@ function draw(){
   c.appendChild(box);
   if(st.shown<st.sents.length){
     var next=st.sents[st.shown];
-    var others=shuffle(S.filter(function(x){return x.t!==st.story.t}))
-      .map(function(x){return x.s[Math.floor(Math.random()*x.s.length)]})
-      .filter(function(x){return x&&x!==next&&Math.abs(x.length-next.length)<Math.max(40,next.length*0.6)}).slice(0,2);
+    var others=[];
+    var qs=st.story.qs||[];
+    for(var qi=0;qi<qs.length;qi++){if(qs[qi].at===st.shown){others=qs[qi].o.slice(0,2);break}}
+    if(others.length<2){
+      others=st.sents.filter(function(x,k){return k>st.shown&&x!==next}).slice(0,2);
+    }
     var opts=shuffle([next].concat(others));
     c.appendChild(mk('div','sub','اختار الجملة اللي بتيجي بعد كده:'));
     var box2=mk('div','opts');

@@ -51,7 +51,7 @@ function next(){
   qEl.textContent=pick.ar;
   st.bubs.forEach(function(b){if(b.el.parentNode)b.el.parentNode.removeChild(b.el)});
   st.bubs=[];
-  var others=shuffle(W.filter(function(w){return w.en!==pick.en})).slice(0,2);
+  var others=shuffle(W.filter(function(w){return w.en!==pick.en&&w.ar!==pick.ar})).slice(0,2);
   var set=shuffle([pick].concat(others));
   var w=stage.clientWidth||360,h=stage.clientHeight||400;
   set.forEach(function(word,i){
