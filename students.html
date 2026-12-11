@@ -373,25 +373,101 @@ function wirePayments(){
   document.querySelectorAll('[data-pm]').forEach(function(b){b.onclick=function(){var s=stu(b.dataset.pm),p=pay(s),k=monthKey();p.months[k]=!p.months[k];save();render()}});
   document.querySelectorAll('[data-pl]').forEach(function(b){b.onclick=function(){var s=stu(b.dataset.pl),p=pay(s);p.lessons[today()]=!p.lessons[today()];save();render()}});
 }
+
+var FB={apiKey:"AIzaSyCOemsWtmbZeQnXSFZXRuLqDrqKUiwDBH8",authDomain:"faslna-eg-2027.firebaseapp.com",projectId:"faslna-eg-2027",appId:"1:1015518138842:web:4bfb501e6eabdb744570e3"};
+var SYNC_KEY='fd-sync-state';
+function syncState(){try{return JSON.parse(localStorage.getItem(SYNC_KEY)||'{}')}catch(e){return {}}}
+function setSync(p){var s=syncState();Object.keys(p).forEach(function(k){s[k]=p[k]});try{localStorage.setItem(SYNC_KEY,JSON.stringify(s))}catch(e){}}
+function syncOn(){return !!syncState().enabled}
+function syncPw(){try{return sessionStorage.getItem('fd-sync-pw')||''}catch(e){return ''}}
+function setSyncPw(v){try{sessionStorage.setItem('fd-sync-pw',v)}catch(e){}}
+function fbAuth(){return import('https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js').then(function(app){
+  return import('https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js').then(function(auth){
+    var appMod=app, authMod=auth;
+    var a=appMod.getApps&&appMod.getApps().length?appMod.getApp():appMod.initializeApp(FB);
+    return {auth:authMod.getAuth(a),mod:authMod};
+  });
+})}
+function signInGoogle(){
+  return fbAuth().then(function(o){
+    var p=new o.mod.GoogleAuthProvider();
+    return o.mod.signInWithPopup(o.auth,p).then(function(res){
+      var u=res.user;
+      setSync({enabled:true,uid:u.uid,email:u.email||''});
+      return {uid:u.uid,email:u.email||'',user:u};
+    });
+  });
+}
+function idToken(){
+  return fbAuth().then(function(o){return o.auth.currentUser?o.auth.currentUser.getIdToken(true):null});
+}
+function ledgerUrl(uid){return 'https://firestore.googleapis.com/v1/projects/'+FB.projectId+'/databases/(default)/documents/users/'+uid+'/ledger/main'}
+function pushLedger(token,uid,payloadObj){
+  var body={fields:{payload:{stringValue:JSON.stringify(payloadObj)},device:{stringValue:device().name},updatedAt:{integerValue:String(Date.now())}}};
+  return fetch(ledgerUrl(uid)+'?updateMask.fieldPaths=payload&updateMask.fieldPaths=device&updateMask.fieldPaths=updatedAt',
+    {method:'PATCH',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify(body)})
+    .then(function(r){return r.json().then(function(j){return {ok:r.ok,status:r.status,body:j}})});
+}
+function pullLedger(token,uid){
+  return fetch(ledgerUrl(uid),{headers:{Authorization:'Bearer '+token}})
+    .then(function(r){return r.json().then(function(j){return {ok:r.ok,status:r.status,body:j}})});
+}
 function syncHTML(){
-  var d=device(),on=false;
-  try{on=localStorage.getItem('fd-sync-on')==='1'}catch(e){}
-  var last='';
-  try{last=localStorage.getItem('fd-sync-last')||''}catch(e){}
+  var d=device(),st=syncState(),pw=syncPw(),last=st.lastSync||'';
+  var stateLine=st.uid?('مسجّل الدخول: '+esc(st.email||st.uid)):'مش مسجّل دخول';
   return '<div class="card"><h2>المزامنة بين أجهزتك</h2>'+
-    '<div class="mut">السجل بيتشفر على الجهاز الأول بمفتاح من باسورد بتكتبه، والمرفوع للسيرفر بيانات مشفرة بس — السيرفر ومحدش شايفه يقدر يقرا أسماء أو درجات أو مدفوعات.</div>'+
-    '<label class="field" style="margin-top:10px"><span>اسم الجهاز ده</span><input id="devName" value="'+esc(d.name)+'" placeholder="مثال: موبايل أحمد"></label>'+
-    '<button type="button" class="btn ghost sm" id="saveDev">احفظ الاسم</button></div>'+
+    '<div class="mut">السجل بيتشفّر على الجهاز قبل الرفع، والسيرفر بيشوف بيانات مشفرة بس. لو مفيش نت أو مفيش تسجيل دخول، الصفحة شغالة عادي على الجهاز ده.</div>'+
+    '<div class="mut" style="margin-top:8px"><b>'+stateLine+'</b></div>'+
+    (st.uid?'':'<button type="button" class="btn" id="gSign" style="margin-top:10px;width:100%">سجّل دخول بجوجل</button>')+
+    '<label class="field" style="margin-top:10px"><span>باسورد المزامنة (نفسه على كل أجهزتك)</span><input id="sPw" type="password" value="'+esc(pw)+'" autocomplete="new-password" placeholder="6 حروف على الأقل"></label>'+
+    '<button type="button" class="btn ghost sm" id="savePw">احفظ الباسورد للجلسة دي</button></div>'+
     '<div class="card"><h2>الحالة</h2>'+
-      '<div class="mut">'+(on?'المزامنة متصلة':'المزامنة مقفولة — السجل شغال على الجهاز ده بس زي دلوقتي بالظبط')+'</div>'+
-      '<div class="mut">'+(last?'آخر مزامنة: '+esc(last):'لسه مفيش مزامنة')+'</div>'+
-      '<button type="button" class="btn" id="syncNow" style="margin-top:10px">زامن دلوقتي</button>'+
-      '<div class="mut" style="margin-top:8px;color:var(--bad)">لسه مربوطة بالسيرفر — محتاجة تسجيل دخول بحسابك مرة واحدة.</div></div>'+
-    '<div class="card"><h2>إزاي بيتم الدمج</h2><div class="mut">كل طالب وامتحان وخلية حضور/دفع معاها وقت آخر تعديل واسم الجهاز اللي عدّلها. الأحدث بيكسب، ولو جهازين عدلوا نفس الحاجة في نفس الوقت بنحتفظ بحقول الاتنين ومش بنرمي حاجة، وبيظهر «آخر تعديل من» على صفحة الطالب.</div></div>';
+      '<div class="mut">آخر رفع: '+(st.lastPush?esc(st.lastPush):'—')+'</div>'+
+      '<div class="mut">آخر سحب: '+(st.lastPull?esc(st.lastPull):'—')+'</div>'+
+      '<div class="mut">آخر رسالة: '+esc(st.msg||'—')+'</div>'+
+      '<button type="button" class="btn" id="syncNow" style="margin-top:10px;width:100%">زامن دلوقتي</button></div>'+
+    '<div class="card"><h2>الجهاز</h2>'+
+      '<label class="field"><span>اسم الجهاز ده</span><input id="devName" value="'+esc(d.name)+'" placeholder="مثال: موبايل أحمد"></label>'+
+      '<button type="button" class="btn ghost sm" id="saveDev">احفظ الاسم</button></div>'+
+    '<div class="card"><h2>إزاي بيتم الدمج</h2><div class="mut">كل طالب وامتحان وخلية حضور/دفع معاها وقت آخر تعديل واسم الجهاز. الأحدث بيكسب، ولو جهازين عدلوا نفس الحاجة في نفس الوقت بنحتفظ بحقول الاتنين، وبيظهر «آخر تعديل من» على صفحة الطالب.</div></div>';
+}
+function syncNow(){
+  var st=syncState();
+  if(!st.uid){toast('سجّل دخول الأول');return Promise.resolve()}
+  var pw=syncPw();if(pw.length<6){toast('اكتب باسورد المزامنة (6 حروف على الأقل)');return Promise.resolve()}
+  setSync({msg:'بيزامن…'});
+  return idToken().then(function(t){
+    if(!t)throw new Error('no token');
+    return pullLedger(t,st.uid).then(function(res){
+      var remote=null;
+      if(res.ok&&res.body&&res.body.fields&&res.body.fields.payload)remote=res.body.fields.payload.stringValue;
+      if(!remote)return {t:t,merged:null};
+      return decryptBackup(JSON.parse(remote),pw).then(function(data){
+        var merged=mergeStates(S,data);
+        S.students=merged.students;S.exams=merged.exams;S.attendance=merged.attendance;S.marks=merged.marks;S.payments=merged.payments;
+        save();
+        return {t:t,merged:merged};
+      }).catch(function(e){return {t:t,err:'decrypt'}});
+    }).then(function(o){
+      if(o.err==='decrypt'){setSync({msg:'الباسورد مش مطابق للنسخة المرفوعة — مفيش حاجة اتغيرت'});render();return}
+      return encryptBackup(pw).then(function(env){
+        return pushLedger(o.t,st.uid,env).then(function(w){
+          var now=new Date().toLocaleString('ar-EG');
+          if(w.ok){setSync({lastSync:now,lastPush:now,lastPull:now,msg:'تمت المزامنة'});toast('اتزامن')}
+          else{setSync({msg:'الرفع اترفض ('+w.status+')'})}
+          render();
+        });
+      });
+    });
+  }).catch(function(e){
+    setSync({msg:'المزامنة فشلت: '+String(e&&e.message||e).slice(0,60)});render();
+  });
 }
 function wireSync(){
+  var g=$('#gSign');if(g)g.onclick=function(){g.textContent='بيفتح تسجيل الدخول…';signInGoogle().then(function(){render();toast('تم تسجيل الدخول')}).catch(function(e){toast('تسجيل الدخول مامشيش');render()})};
+  $('#savePw').onclick=function(){var v=$('#sPw').value;if(v.length<6){toast('6 حروف على الأقل');return}setSyncPw(v);setSync({enabled:true});toast('اتحفظ للجلسة')};
+  $('#syncNow').onclick=function(){syncNow()};
   $('#saveDev').onclick=function(){setDeviceName($('#devName').value);toast('اتحفظ اسم الجهاز');render()};
-  $('#syncNow').onclick=function(){toast('المزامنة لسه مش مربوطة بالسيرفر')};
 }
 function backupHTML(){
   return '<div class="card"><h2>نسخة احتياطية مشفرة</h2>'+
@@ -532,6 +608,8 @@ function showLock(){
 if(location.hash.indexOf('#s/')===0){currentId=location.hash.slice(3)}
 try{if(localStorage.getItem('faslna-dark')==='1')document.documentElement.classList.add('dark')}catch(e){}
 load();if(lockHash()){showLock()}else{render()}
+// local-first: the page is already usable from localStorage; sync only runs when it can
+try{if(syncOn()&&syncState().uid&&syncPw())setTimeout(function(){syncNow()},1500)}catch(e){}
 })();
 </script>
 </body>
