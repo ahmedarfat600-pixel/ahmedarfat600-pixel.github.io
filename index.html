@@ -128,6 +128,12 @@ function build(){
   a.appendChild(mk('strong',null,'نجاة الكلمات'));
   a.appendChild(mk('span',null,'٣ قلوب · كل إجابة صح بتزوّد النقاط'));
   grid.appendChild(a);
+  var b2=mk('a','gx-tile');b2.href='/games/word-order/';
+  var ic2=mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg>');
+  b2.appendChild(ic2);
+  b2.appendChild(mk('strong',null,'رتّب الجملة'));
+  b2.appendChild(mk('span',null,'جمل من كتابك · رتّب الكلمات'));
+  grid.appendChild(b2);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }
