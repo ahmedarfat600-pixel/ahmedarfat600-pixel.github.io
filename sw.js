@@ -1,4 +1,4 @@
-const C='fasluna-v272';
+const C='fasluna-v273';
 const AV='3';                       // audio cache version. Bump ONLY when audio bytes change.
 const A='fasluna-audio-'+AV;
 const ACHG=['/words/club.mp3','/words/dolphins.mp3','/words/falcon.mp3','/words/fossils.mp3','/words/jupiter.mp3','/words/leaky.mp3','/words/lizard.mp3','/words/mercury.mp3','/words/neptune.mp3','/words/pigeon.mp3','/words/sandstorm.mp3','/words/saturn.mp3','/words/skating.mp3','/words/thunderstorm.mp3','/words/uranus.mp3','/words/wildfires.mp3'];   // audio files whose bytes changed since the previous AV        // audio lives in its own cache so a shell bump never re-downloads it

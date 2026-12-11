@@ -1,0 +1,893 @@
+{
+ "source": "P6W from the app bundle (the book units)",
+ "units": [
+  {
+   "n": 1,
+   "title": "Amazing Places in Egypt",
+   "titleAr": "أماكن رائعة في مصر",
+   "color": "blue",
+   "words": [
+    {
+     "en": "souvenirs",
+     "ar": "هدايا تذكارية",
+     "i": ""
+    },
+    {
+     "en": "ancient sites",
+     "ar": "مواقع أثرية",
+     "i": "1f3db.svg"
+    },
+    {
+     "en": "furniture",
+     "ar": "أثاث",
+     "i": "1f6cb.svg"
+    },
+    {
+     "en": "take photos",
+     "ar": "يلتقط صورًا",
+     "i": "1f4f7.svg"
+    },
+    {
+     "en": "coral reefs",
+     "ar": "شعاب مرجانية",
+     "i": "1fab8.svg"
+    },
+    {
+     "en": "snorkel",
+     "ar": "يغوص بأنبوب تنفس",
+     "i": "1f93f.svg"
+    },
+    {
+     "en": "loom",
+     "ar": "نول نسيج",
+     "i": "1f9f5.svg"
+    },
+    {
+     "en": "protected area",
+     "ar": "منطقة محمية",
+     "i": "1f6e1.svg"
+    },
+    {
+     "en": "dye",
+     "ar": "صبغة / يصبغ",
+     "i": "1f3a8.svg"
+    },
+    {
+     "en": "harvest",
+     "ar": "حصاد / يحصد",
+     "i": "1f33e.svg"
+    },
+    {
+     "en": "accompany",
+     "ar": "يرافق",
+     "i": "1f46b.svg"
+    },
+    {
+     "en": "fishing net",
+     "ar": "شبكة صيد",
+     "i": "1f945.svg"
+    },
+    {
+     "en": "governorate",
+     "ar": "محافظة",
+     "i": "1f5fa.svg"
+    },
+    {
+     "en": "cement",
+     "ar": "أسمنت",
+     "i": "1f9f1.svg"
+    },
+    {
+     "en": "tourist",
+     "ar": "سائح",
+     "i": ""
+    },
+    {
+     "en": "desert",
+     "ar": "صحراء",
+     "i": "1f3dc.svg"
+    },
+    {
+     "en": "island",
+     "ar": "جزيرة",
+     "i": ""
+    },
+    {
+     "en": "visit",
+     "ar": "يزور",
+     "i": "1f5fa.svg"
+    },
+    {
+     "en": "beautiful",
+     "ar": "جميل",
+     "i": ""
+    },
+    {
+     "en": "famous",
+     "ar": "مشهور",
+     "i": ""
+    },
+    {
+     "en": "travel",
+     "ar": "يسافر",
+     "i": "2708.svg"
+    },
+    {
+     "en": "holiday",
+     "ar": "إجازة",
+     "i": "1f3d6.svg"
+    },
+    {
+     "en": "beach",
+     "ar": "شاطئ",
+     "i": "1f3d6.svg"
+    },
+    {
+     "en": "mountain",
+     "ar": "جبل",
+     "i": "26f0.svg"
+    },
+    {
+     "en": "pyramid",
+     "ar": "هرم",
+     "i": "1f53a.svg"
+    },
+    {
+     "en": "museum",
+     "ar": "متحف",
+     "i": ""
+    },
+    {
+     "en": "ticket",
+     "ar": "تذكرة",
+     "i": "1f3ab.svg"
+    },
+    {
+     "en": "guide",
+     "ar": "مرشد",
+     "i": ""
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "School Day and Weather",
+   "titleAr": "اليوم الدراسي والطقس",
+   "color": "orange",
+   "words": [
+    {
+     "en": "pack schoolbag",
+     "ar": "يحزّم حقيبة المدرسة",
+     "i": "1f392.svg"
+    },
+    {
+     "en": "playground",
+     "ar": "ملعب المدرسة",
+     "i": ""
+    },
+    {
+     "en": "salute the flag",
+     "ar": "يحيّي العلم",
+     "i": "1f1ea-1f1ec.svg"
+    },
+    {
+     "en": "national anthem",
+     "ar": "النشيد الوطني",
+     "i": "1f3b5.svg"
+    },
+    {
+     "en": "social studies",
+     "ar": "دراسات اجتماعية",
+     "i": "1f30d.svg"
+    },
+    {
+     "en": "P.E.",
+     "ar": "تربية رياضية",
+     "i": "1f3c3.svg"
+    },
+    {
+     "en": "wake up",
+     "ar": "يستيقظ",
+     "i": "23f0.svg"
+    },
+    {
+     "en": "begin",
+     "ar": "يبدأ",
+     "i": ""
+    },
+    {
+     "en": "end",
+     "ar": "ينتهي",
+     "i": "1f3c1.svg"
+    },
+    {
+     "en": "rest",
+     "ar": "يستريح",
+     "i": ""
+    },
+    {
+     "en": "chat",
+     "ar": "يتحدث / يدردش",
+     "i": ""
+    },
+    {
+     "en": "windy",
+     "ar": "عاصف بالرياح",
+     "i": "1f4a8.svg"
+    },
+    {
+     "en": "sunny",
+     "ar": "مشمس",
+     "i": "2600.svg"
+    },
+    {
+     "en": "rainy",
+     "ar": "ممطر",
+     "i": "1f327.svg"
+    },
+    {
+     "en": "dusty",
+     "ar": "مغبر",
+     "i": "1f32b.svg"
+    },
+    {
+     "en": "cloudy",
+     "ar": "غائم",
+     "i": "2601.svg"
+    },
+    {
+     "en": "shade",
+     "ar": "ظل",
+     "i": "26f1.svg"
+    },
+    {
+     "en": "warm",
+     "ar": "دافئ",
+     "i": "1f321.svg"
+    },
+    {
+     "en": "wet",
+     "ar": "مبلل",
+     "i": "1f4a7.svg"
+    },
+    {
+     "en": "dark",
+     "ar": "مظلم",
+     "i": ""
+    },
+    {
+     "en": "waves",
+     "ar": "أمواج",
+     "i": "1f30a.svg"
+    },
+    {
+     "en": "heat",
+     "ar": "حرارة",
+     "i": "1f525.svg"
+    },
+    {
+     "en": "sunglasses",
+     "ar": "نظارة شمس",
+     "i": "1f576.svg"
+    },
+    {
+     "en": "hat",
+     "ar": "قبعة",
+     "i": "1f9e2.svg"
+    },
+    {
+     "en": "stay indoors",
+     "ar": "يبقى داخل البيت",
+     "i": "1f3e0.svg"
+    },
+    {
+     "en": "clear sky",
+     "ar": "سماء صافية",
+     "i": "1f324.svg"
+    },
+    {
+     "en": "full of dark clouds",
+     "ar": "مليئة بالغيوم الداكنة",
+     "i": "2601.svg"
+    },
+    {
+     "en": "umbrella",
+     "ar": "مظلة",
+     "i": "2602.svg"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Nile and Wildlife",
+   "titleAr": "النيل والحياة البرية",
+   "color": "green",
+   "words": [
+    {
+     "en": "kingfisher",
+     "ar": "طائر الرفراف",
+     "i": "1f426.svg"
+    },
+    {
+     "en": "crocodile",
+     "ar": "تمساح",
+     "i": "1f40a.svg"
+    },
+    {
+     "en": "tilapia",
+     "ar": "سمك البلطي",
+     "i": "1f41f.svg"
+    },
+    {
+     "en": "Nile perch",
+     "ar": "قشر البياض",
+     "i": "1f41f.svg"
+    },
+    {
+     "en": "heron",
+     "ar": "طائر مالك الحزين",
+     "i": "1f9a2.svg"
+    },
+    {
+     "en": "temples",
+     "ar": "معابد",
+     "i": "1f6d5.svg"
+    },
+    {
+     "en": "wheat",
+     "ar": "قمح",
+     "i": "1f33e.svg"
+    },
+    {
+     "en": "flow",
+     "ar": "يجري",
+     "i": ""
+    },
+    {
+     "en": "flood",
+     "ar": "فيضان",
+     "i": "1f30a.svg"
+    },
+    {
+     "en": "provide",
+     "ar": "يوفر",
+     "i": "1f381.svg"
+    },
+    {
+     "en": "bring",
+     "ar": "يجلب",
+     "i": "1f6ce.svg"
+    },
+    {
+     "en": "build",
+     "ar": "يبني",
+     "i": ""
+    },
+    {
+     "en": "sand dunes",
+     "ar": "كثبان رملية",
+     "i": "1f3dc.svg"
+    },
+    {
+     "en": "national park",
+     "ar": "متنزه وطني",
+     "i": "1f3de.svg"
+    },
+    {
+     "en": "fossil museum",
+     "ar": "متحف الحفريات",
+     "i": "1f3db.svg"
+    },
+    {
+     "en": "bones",
+     "ar": "عظام",
+     "i": "1f9b4.svg"
+    },
+    {
+     "en": "wooden bench",
+     "ar": "مقعد خشبي",
+     "i": "1fa91.svg"
+    },
+    {
+     "en": "snapshot",
+     "ar": "لقطة سريعة",
+     "i": "1f4f8.svg"
+    },
+    {
+     "en": "organize",
+     "ar": "ينظم",
+     "i": ""
+    },
+    {
+     "en": "explain",
+     "ar": "يشرح",
+     "i": ""
+    },
+    {
+     "en": "wildlife",
+     "ar": "حياة برية",
+     "i": "1f98c.svg"
+    },
+    {
+     "en": "river",
+     "ar": "نهر",
+     "i": "1f3de.svg"
+    },
+    {
+     "en": "fish",
+     "ar": "سمكة",
+     "i": "1f41f.svg"
+    },
+    {
+     "en": "bird",
+     "ar": "طائر",
+     "i": "1f426.svg"
+    },
+    {
+     "en": "dangerous",
+     "ar": "خطير",
+     "i": ""
+    },
+    {
+     "en": "soil",
+     "ar": "تربة",
+     "i": ""
+    },
+    {
+     "en": "lake",
+     "ar": "بحيرة",
+     "i": ""
+    },
+    {
+     "en": "waterfall",
+     "ar": "شلال",
+     "i": ""
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Community Builders",
+   "titleAr": "بناة المجتمع",
+   "color": "red",
+   "words": [
+    {
+     "en": "biography",
+     "ar": "سيرة ذاتية",
+     "i": ""
+    },
+    {
+     "en": "chemistry",
+     "ar": "كيمياء",
+     "i": ""
+    },
+    {
+     "en": "nanoscience",
+     "ar": "علم النانو",
+     "i": "1f52c.svg"
+    },
+    {
+     "en": "expert",
+     "ar": "خبير",
+     "i": ""
+    },
+    {
+     "en": "cancer",
+     "ar": "سرطان",
+     "i": ""
+    },
+    {
+     "en": "global",
+     "ar": "عالمي",
+     "i": ""
+    },
+    {
+     "en": "award",
+     "ar": "جائزة",
+     "i": ""
+    },
+    {
+     "en": "scientist",
+     "ar": "عالِم",
+     "i": ""
+    },
+    {
+     "en": "brilliant",
+     "ar": "لامع / عبقري",
+     "i": "1f9e0.svg"
+    },
+    {
+     "en": "hero",
+     "ar": "بطل",
+     "i": ""
+    },
+    {
+     "en": "medal",
+     "ar": "ميدالية",
+     "i": ""
+    },
+    {
+     "en": "food banks",
+     "ar": "بنوك الطعام",
+     "i": "1f96b.svg"
+    },
+    {
+     "en": "leftover",
+     "ar": "بقايا الطعام",
+     "i": "1f371.svg"
+    },
+    {
+     "en": "scientific",
+     "ar": "علمي",
+     "i": "1f52c.svg"
+    },
+    {
+     "en": "discovery",
+     "ar": "اكتشاف",
+     "i": ""
+    },
+    {
+     "en": "donate",
+     "ar": "يتبرع",
+     "i": "1f49d.svg"
+    },
+    {
+     "en": "treat",
+     "ar": "يعالج",
+     "i": ""
+    },
+    {
+     "en": "detect",
+     "ar": "يكتشف / يرصد",
+     "i": "1f50d.svg"
+    },
+    {
+     "en": "feed",
+     "ar": "يطعم",
+     "i": "1f37c.svg"
+    },
+    {
+     "en": "fight",
+     "ar": "يحارب",
+     "i": ""
+    },
+    {
+     "en": "throw away",
+     "ar": "يرمي",
+     "i": "1f5d1.svg"
+    },
+    {
+     "en": "food waste",
+     "ar": "هدر الطعام",
+     "i": "1f37d.svg"
+    },
+    {
+     "en": "volunteer",
+     "ar": "متطوع",
+     "i": ""
+    },
+    {
+     "en": "community",
+     "ar": "مجتمع",
+     "i": ""
+    },
+    {
+     "en": "helpful",
+     "ar": "مفيد / متعاون",
+     "i": ""
+    },
+    {
+     "en": "kind",
+     "ar": "لطيف",
+     "i": ""
+    },
+    {
+     "en": "generous",
+     "ar": "كريم",
+     "i": "1f932.svg"
+    },
+    {
+     "en": "neighbour",
+     "ar": "جار",
+     "i": "1f3d8.svg"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Resources Around Us",
+   "titleAr": "موارد حولنا",
+   "color": "purple",
+   "words": [
+    {
+     "en": "resources",
+     "ar": "موارد",
+     "i": "1f30d.svg"
+    },
+    {
+     "en": "natural fertilizer",
+     "ar": "سماد طبيعي",
+     "i": "1f331.svg"
+    },
+    {
+     "en": "herbs",
+     "ar": "أعشاب",
+     "i": "1f33f.svg"
+    },
+    {
+     "en": "pull out",
+     "ar": "يقتلع",
+     "i": "1fab4.svg"
+    },
+    {
+     "en": "hibiscus",
+     "ar": "كركديه",
+     "i": "1f33a.svg"
+    },
+    {
+     "en": "basil",
+     "ar": "ريحان",
+     "i": "1f33f.svg"
+    },
+    {
+     "en": "parsley",
+     "ar": "بقدونس",
+     "i": "1f33f.svg"
+    },
+    {
+     "en": "plant",
+     "ar": "يزرع / نبات",
+     "i": ""
+    },
+    {
+     "en": "seed",
+     "ar": "بذرة",
+     "i": "1f330.svg"
+    },
+    {
+     "en": "farm",
+     "ar": "مزرعة",
+     "i": "1f69c.svg"
+    },
+    {
+     "en": "farmer",
+     "ar": "فلاح / مزارع",
+     "i": "1f9d1-200d-1f33e.svg"
+    },
+    {
+     "en": "crop",
+     "ar": "محصول",
+     "i": "1f33e.svg"
+    },
+    {
+     "en": "water",
+     "ar": "يسقي / ماء",
+     "i": "1f4a7.svg"
+    },
+    {
+     "en": "grow",
+     "ar": "ينمو / يزرع",
+     "i": ""
+    },
+    {
+     "en": "garden",
+     "ar": "حديقة",
+     "i": "1f33b.svg"
+    },
+    {
+     "en": "tool",
+     "ar": "أداة",
+     "i": ""
+    },
+    {
+     "en": "energy",
+     "ar": "طاقة",
+     "i": ""
+    },
+    {
+     "en": "solar power",
+     "ar": "الطاقة الشمسية",
+     "i": ""
+    },
+    {
+     "en": "coal",
+     "ar": "فحم",
+     "i": "26ab.svg"
+    },
+    {
+     "en": "oil",
+     "ar": "نفط",
+     "i": "1f6e2.svg"
+    },
+    {
+     "en": "gas",
+     "ar": "غاز",
+     "i": "26fd.svg"
+    },
+    {
+     "en": "wood",
+     "ar": "خشب",
+     "i": ""
+    },
+    {
+     "en": "metal",
+     "ar": "معدن",
+     "i": "1f529.svg"
+    },
+    {
+     "en": "cotton",
+     "ar": "قطن",
+     "i": "1f9f5.svg"
+    },
+    {
+     "en": "protect",
+     "ar": "يحمي",
+     "i": ""
+    },
+    {
+     "en": "save",
+     "ar": "يوفر / ينقذ",
+     "i": ""
+    },
+    {
+     "en": "recycle",
+     "ar": "يعيد التدوير",
+     "i": ""
+    },
+    {
+     "en": "waste",
+     "ar": "يهدر / نفايات",
+     "i": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Made in Egypt and Saving Water",
+   "titleAr": "صُنع في مصر وتوفير المياه",
+   "color": "teal",
+   "words": [
+    {
+     "en": "factory",
+     "ar": "مصنع",
+     "i": ""
+    },
+    {
+     "en": "product",
+     "ar": "منتج",
+     "i": "1f4e6.svg"
+    },
+    {
+     "en": "made in Egypt",
+     "ar": "صنع في مصر",
+     "i": "1f1ea-1f1ec.svg"
+    },
+    {
+     "en": "export",
+     "ar": "يصدّر",
+     "i": "1f6a2.svg"
+    },
+    {
+     "en": "import",
+     "ar": "يستورد",
+     "i": "1f4e5.svg"
+    },
+    {
+     "en": "leather",
+     "ar": "جلد",
+     "i": "1f45c.svg"
+    },
+    {
+     "en": "glass",
+     "ar": "زجاج",
+     "i": "1f95b.svg"
+    },
+    {
+     "en": "carpet",
+     "ar": "سجادة",
+     "i": "1f9f6.svg"
+    },
+    {
+     "en": "pottery",
+     "ar": "فخار",
+     "i": "1f3fa.svg"
+    },
+    {
+     "en": "cotton clothes",
+     "ar": "ملابس قطنية",
+     "i": "1f9f5.svg"
+    },
+    {
+     "en": "worker",
+     "ar": "عامل",
+     "i": ""
+    },
+    {
+     "en": "produce",
+     "ar": "ينتج",
+     "i": ""
+    },
+    {
+     "en": "material",
+     "ar": "خامة",
+     "i": ""
+    },
+    {
+     "en": "quality",
+     "ar": "جودة",
+     "i": ""
+    },
+    {
+     "en": "water saver",
+     "ar": "موفر للمياه",
+     "i": "1f4a7.svg"
+    },
+    {
+     "en": "tap",
+     "ar": "حنفية",
+     "i": "1f6b0.svg"
+    },
+    {
+     "en": "leak",
+     "ar": "تسريب / يسرّب",
+     "i": "1f4a7.svg"
+    },
+    {
+     "en": "drop",
+     "ar": "قطرة",
+     "i": ""
+    },
+    {
+     "en": "turn off",
+     "ar": "يغلق",
+     "i": ""
+    },
+    {
+     "en": "shower",
+     "ar": "دش / استحمام",
+     "i": "1f6bf.svg"
+    },
+    {
+     "en": "bucket",
+     "ar": "دلو",
+     "i": "1faa3.svg"
+    },
+    {
+     "en": "pipe",
+     "ar": "ماسورة",
+     "i": ""
+    },
+    {
+     "en": "clean",
+     "ar": "نظيف / ينظف",
+     "i": ""
+    },
+    {
+     "en": "dirty",
+     "ar": "متسخ",
+     "i": "1f9fc.svg"
+    },
+    {
+     "en": "pollute",
+     "ar": "يلوث",
+     "i": ""
+    },
+    {
+     "en": "drinking water",
+     "ar": "مياه الشرب",
+     "i": "1f6b0.svg"
+    },
+    {
+     "en": "rainwater",
+     "ar": "مياه الأمطار",
+     "i": ""
+    },
+    {
+     "en": "shortage",
+     "ar": "نقص",
+     "i": "26a0.svg"
+    }
+   ]
+  }
+ ]
+}
