@@ -139,6 +139,11 @@ function build(){
   b3.appendChild(mk('strong',null,'صنّف الكلمة'));
   b3.appendChild(mk('span',null,'اسم · فعل · صفة'));
   grid.appendChild(b3);
+  var b4=mk('a','gx-tile');b4.href='/games/flying-words/';
+  b4.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="14" r="3"/><circle cx="16" cy="8" r="2.5"/><path d="M12 20h6"/></svg>'));
+  b4.appendChild(mk('strong',null,'كلمات بتطير'));
+  b4.appendChild(mk('span',null,'دوس على الكلمة الصح قبل ما تفوت'));
+  grid.appendChild(b4);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }

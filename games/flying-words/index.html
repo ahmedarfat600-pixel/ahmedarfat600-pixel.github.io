@@ -1,0 +1,138 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كلمات بتطير</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;overflow:hidden}
+body{height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 2px;z-index:3}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hud{font-weight:800;font-size:15px;color:#5b3bb8}
+#prompt{position:relative;z-index:3;margin:6px 12px 0;padding:12px 14px;border-radius:18px;background:#fff;border:2px solid rgba(124,92,214,.2);text-align:center;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+#prompt .k{font-size:12.5px;color:#6b5b8f;font-weight:800}
+#prompt .q{font-size:26px;font-weight:800;margin-top:2px}
+#stage{position:relative;flex:1;overflow:hidden}
+.bub{position:absolute;min-height:48px;padding:10px 16px;border-radius:999px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:18px;font-weight:800;color:#251f21;cursor:pointer;box-shadow:0 3px 0 rgba(124,92,214,.15);will-change:transform}
+.bub.right{background:#c9efdc;border-color:#2e9d6b}
+.bub.wrong{background:#fcd3d6;border-color:#ed313e}
+#msg{position:absolute;inset:auto 0 40% 0;text-align:center;font-size:22px;font-weight:800;color:#b0124a;pointer-events:none}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:16px;box-shadow:0 3px 0 rgba(124,92,214,.12);margin:10px 12px}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:16px;background:linear-gradient(135deg,#7c5cd6,#5b3bb8);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #3d2a8a}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;box-shadow:0 4px 0 rgba(124,92,214,.15)}
+.title{font-size:24px;font-weight:800;margin:2px 0}
+.sub{font-size:14.5px;color:var(--mut);font-weight:700;line-height:1.6}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hud"></span></div>
+<div id="prompt" hidden><div class="k">اختار الكلمة اللي معناها</div><div class="q" id="q"></div></div>
+<div id="stage"><div id="msg"></div></div>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var W=[],stage=document.getElementById('stage'),prompt=document.getElementById('prompt'),qEl=document.getElementById('q'),hud=document.getElementById('hud'),msg=document.getElementById('msg');
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=null,raf=0;
+function start(){
+  stage.innerHTML='<div id="msg"></div>';msg=document.getElementById('msg');
+  prompt.hidden=false;
+  st={lives:3,score:0,right:0,target:0,t:0,bubs:[],dead:false};
+  next();
+  loop();
+}
+function next(){
+  if(st.dead)return;
+  var pick=W[Math.floor(Math.random()*W.length)];
+  st.target=pick;
+  qEl.textContent=pick.ar;
+  st.bubs.forEach(function(b){if(b.el.parentNode)b.el.parentNode.removeChild(b.el)});
+  st.bubs=[];
+  var others=shuffle(W.filter(function(w){return w.en!==pick.en})).slice(0,2);
+  var set=shuffle([pick].concat(others));
+  var w=stage.clientWidth||360,h=stage.clientHeight||400;
+  set.forEach(function(word,i){
+    var el=mk('button','bub',word.en);el.type='button';
+    var bw=Math.min(w-24, Math.max(120, word.en.length*13+40));
+    el.style.width=bw+'px';
+    var lane=(i%3), x=8+lane*((w-bw-16)/2);
+    el.style.left=Math.max(8,Math.min(x,w-bw-8))+'px';
+    el.style.top=(h-70)+'px';
+    el.addEventListener('click',function(){hit(word,el)});
+    stage.appendChild(el);
+    st.bubs.push({el:el,w:word,y:h-70,speed:0.55+Math.random()*0.25});
+  });
+  st.t=0;
+}
+function hit(word,el){
+  if(st.dead)return;
+  if(word.en===st.target.en){
+    st.score+=10;st.right++;snd('correct');el.classList.add('right');speak(word.en);
+    msg.textContent='';setTimeout(next,320);
+  }else{
+    st.lives--;snd('wrong');el.classList.add('wrong');
+    msg.textContent='لأ، دي "'+word.en+'" = '+word.ar;
+    hud.textContent='نقاط '+st.score+' · قلوب '+st.lives;
+    if(st.lives<=0)over();
+    setTimeout(function(){if(msg.textContent.indexOf(word.en)>=0)msg.textContent=''},1400);
+  }
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  var last=performance.now();
+  function tick(now){
+    if(st.dead)return;
+    var dt=Math.min(50,now-last);last=now;
+    for(var i=st.bubs.length-1;i>=0;i--){
+      var b=st.bubs[i];
+      b.y-=b.speed*dt*0.06;
+      b.el.style.transform='translateY('+(b.y-(stage.clientHeight-70))+'px)';
+      if(b.y< -20){
+        if(b.w.en===st.target.en){st.lives--;snd('wrong');msg.textContent='فاتت! الصح "'+st.target.en+'"';hud.textContent='نقاط '+st.score+' · قلوب '+st.lives;
+          if(st.lives<=0){over();return}
+          setTimeout(function(){msg.textContent='';next()},900);
+        }else{
+          b.el.remove();st.bubs.splice(i,1);
+          if(!st.bubs.some(function(x){return x.w.en===st.target.en}))next();
+          continue;
+        }
+        return;
+      }
+    }
+    hud.textContent='نقاط '+st.score+' · قلوب '+st.lives;
+    raf=requestAnimationFrame(tick);
+  }
+  raf=requestAnimationFrame(tick);
+}
+function over(){
+  st.dead=true;cancelAnimationFrame(raf);prompt.hidden=true;
+  stage.innerHTML='';
+  var c=mk('div','card');c.style.marginTop='40px';
+  c.appendChild(mk('div','title','خلصت الجولة'));
+  c.appendChild(mk('div','sub','نقاطك: '+st.score+' · كلمات صح: '+st.right));
+  var b=mk('button','btn','العب تاني');b.type='button';b.style.marginTop='12px';
+  b.addEventListener('click',function(){snd('tap');start()});c.appendChild(b);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.display='block';a.style.lineHeight='54px';a.style.marginTop='10px';a.style.textDecoration='none';a.style.textAlign='center';c.appendChild(a);
+  stage.appendChild(c);
+  hud.textContent='';
+}
+function menu(){
+  prompt.hidden=true;
+  stage.innerHTML='';
+  var c=mk('div','card');c.style.marginTop='18px';
+  c.appendChild(mk('div','title','كلمات بتطير'));
+  c.appendChild(mk('div','sub','كلمة عربية فوق، والكلمات الإنجليزية بتطلع لفوق. دوس على الكلمة الصح قبل ما تفوت. عندك ٣ قلوب.'));
+  var b=mk('button','btn','يلا نبدأ');b.type='button';b.style.marginTop='14px';
+  b.addEventListener('click',function(){snd('tap');start()});c.appendChild(b);
+  stage.appendChild(c);
+}
+fetch('/games/flying-words/words.json').then(function(r){return r.json()}).then(function(d){
+  W=(d||[]).filter(function(w){return w.en&&w.ar});
+  if(W.length<20)throw 0;
+  menu();
+}).catch(function(){stage.innerHTML='';stage.appendChild(mk('div','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>
