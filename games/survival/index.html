@@ -78,7 +78,7 @@ function start(){
   var lv=state.lv,timer=LV[lv].t;
   var w=POOL[Math.floor(Math.random()*POOL.length)];
   var mode=Math.random()<0.5?'en2ar':'ar2en';
-  var others=shuffle(POOL.filter(function(x){return x.en!==w.en})).slice(0,3);
+  var others=shuffle(POOL.filter(function(x){return x.en!==w.en&&x.ar!==w.ar})).slice(0,3);
   var opts=shuffle([w].concat(others));
   app.textContent='';
   var c=el('section','card prompt');
