@@ -47,7 +47,7 @@ var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
 function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-var W={},GN={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var W={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
 var PTS=[10,20,30,50,100,200,400,800,1600,3200,6400,12500,25000,50000,100000];
 var SAFE={4:1,9:1}; // rung indexes (0-based) that are safe havens
 var st=null;
@@ -58,7 +58,7 @@ function menu(){
   c.appendChild(mk('div','title','من سيربح المليون'));
   c.appendChild(mk('div','sub','١٥ سؤال، كل ما تطلع درجة النقاط بتزيد. عندك ٣ وسائل مساعدة: ٥٠:٥٠، تصويت الجمهور، ومساعده صاحبك. الغلط بيرجّعك لآخر محطة أمان.'));
   var chips=mk('div','chips');
-  ['prep2','prep3','prim6'].forEach(function(g){
+  ['prep1','prep2','prep3','prim6'].forEach(function(g){
     if(!W[g]||W[g].length<20)return;
     var b=mk('button','chip',GN[g]||g);b.type='button';
     b.addEventListener('click',function(){snd('tap');start(g)});

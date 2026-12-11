@@ -41,7 +41,7 @@ function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTi
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 var RM=document.documentElement.classList.contains('rm');
-var W={},GN={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var W={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
 var GOAL=10;
 var st=null,cv=null,ctx=null,track=null,raf=0,dpr=1,Wpx=360,Hpx=300;
 
@@ -195,7 +195,7 @@ function menu(){
   c.appendChild(mk('div','title','سباق العربيات'));
   c.appendChild(mk('div','sub','جاوب صح وعربيتك تتقدم خطوة، وأي غلطة الخصم بيسبقك. أول واحد يوصل ١٠ خطوات يكسب.'));
   var chips=mk('div','chips');
-  ['prep2','prep3','prim6'].forEach(function(g){
+  ['prep1','prep2','prep3','prim6'].forEach(function(g){
     if(!W[g]||!W[g].length)return;
     var b=mk('button','chip',GN[g]||g);b.type='button';
     b.addEventListener('click',function(){snd('tap');start(g)});

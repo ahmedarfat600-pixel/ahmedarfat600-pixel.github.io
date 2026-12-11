@@ -1,0 +1,178 @@
+{
+ "prep2": {
+  "lessons": 42,
+  "units": {
+   "1": {
+    "lessons": 7,
+    "words": 38,
+    "sentences": 31
+   },
+   "2": {
+    "lessons": 7,
+    "words": 26,
+    "sentences": 52
+   },
+   "3": {
+    "lessons": 6,
+    "words": 42,
+    "sentences": 40
+   },
+   "4": {
+    "lessons": 6,
+    "words": 32,
+    "sentences": 39
+   },
+   "5": {
+    "lessons": 7,
+    "words": 24,
+    "sentences": 51
+   },
+   "6": {
+    "lessons": 6,
+    "words": 43,
+    "sentences": 28
+   },
+   "U-R1": {
+    "lessons": 1,
+    "words": 5,
+    "sentences": 1
+   },
+   "U-R2": {
+    "lessons": 2,
+    "words": 11,
+    "sentences": 2
+   }
+  },
+  "words": 446
+ },
+ "prep3": {
+  "lessons": 42,
+  "units": {
+   "1": {
+    "lessons": 7,
+    "words": 50,
+    "sentences": 55
+   },
+   "2": {
+    "lessons": 6,
+    "words": 44,
+    "sentences": 40
+   },
+   "3": {
+    "lessons": 7,
+    "words": 39,
+    "sentences": 53
+   },
+   "4": {
+    "lessons": 6,
+    "words": 37,
+    "sentences": 31
+   },
+   "5": {
+    "lessons": 6,
+    "words": 35,
+    "sentences": 43
+   },
+   "6": {
+    "lessons": 6,
+    "words": 22,
+    "sentences": 29
+   },
+   "U-R1": {
+    "lessons": 1,
+    "words": 6,
+    "sentences": 6
+   },
+   "U-R2": {
+    "lessons": 3,
+    "words": 13,
+    "sentences": 6
+   }
+  },
+  "words": 489
+ },
+ "prim6": {
+  "lessons": 230,
+  "units": {
+   "1": {
+    "lessons": 55,
+    "words": 134,
+    "sentences": 121
+   },
+   "2": {
+    "lessons": 54,
+    "words": 99,
+    "sentences": 115
+   },
+   "3": {
+    "lessons": 36,
+    "words": 82,
+    "sentences": 99
+   },
+   "4": {
+    "lessons": 34,
+    "words": 66,
+    "sentences": 73
+   },
+   "5": {
+    "lessons": 36,
+    "words": 90,
+    "sentences": 63
+   },
+   "6": {
+    "lessons": 15,
+    "words": 43,
+    "sentences": 39
+   }
+  },
+  "words": 713
+ },
+ "prep1": {
+  "units": {
+   "1": {
+    "title": "Life in a Digital World",
+    "titleAr": "الحياة في العالم الرقمي",
+    "words": 14,
+    "quiz": 5,
+    "order": 2
+   },
+   "2": {
+    "title": "Learning to Learn",
+    "titleAr": "تعلّم كيف تتعلم",
+    "words": 10,
+    "quiz": 5,
+    "order": 2
+   },
+   "3": {
+    "title": "Role Models",
+    "titleAr": "القدوة",
+    "words": 11,
+    "quiz": 5,
+    "order": 2
+   },
+   "4": {
+    "title": "Smart Choices",
+    "titleAr": "اختيارات ذكية",
+    "words": 18,
+    "quiz": 5,
+    "order": 2
+   },
+   "5": {
+    "title": "Future Dreams",
+    "titleAr": "أحلام المستقبل",
+    "words": 20,
+    "quiz": 5,
+    "order": 2
+   },
+   "6": {
+    "title": "Global Citizens",
+    "titleAr": "مواطنون عالميون",
+    "words": 16,
+    "quiz": 5,
+    "order": 2
+   }
+  },
+  "words": 84,
+  "lessons": null
+ }
+}
