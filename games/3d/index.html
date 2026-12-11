@@ -1,0 +1,138 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>غرفة الكلمات 3D</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;overflow-x:hidden}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hud{font-weight:800;font-size:15px;color:#5b3bb8}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:4px 0 10px}
+.prompt{margin:6px 12px 0;background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:18px;padding:10px 14px;text-align:center;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.prompt b{display:block;font-size:13px;color:var(--mut);font-weight:800}
+.prompt span{display:block;font-size:22px;font-weight:800;color:#5b36c4;margin-top:2px}
+.stage{position:relative;flex:none;height:340px;margin-top:8px;perspective:900px;perspective-origin:50% 50%;touch-action:pan-y;overflow:hidden}
+.ring{position:absolute;left:50%;top:52%;width:0;height:0;transform-style:preserve-3d;will-change:transform}
+.c3d{position:absolute;left:-75px;top:-55px;width:150px;height:110px;transform-style:preserve-3d;transition:opacity .2s ease;transform-origin:50% 50%}
+.c3d .f{position:absolute;inset:0;border-radius:18px;display:flex;align-items:center;justify-content:center;padding:8px;backface-visibility:hidden;border:2px solid rgba(124,92,214,.22);background:linear-gradient(180deg,#fff,#f3edff);box-shadow:0 6px 18px rgba(90,54,196,.16);font-weight:800;font-size:17px;color:#3b2570;text-align:center;direction:ltr;line-height:1.2;overflow:hidden;word-break:break-word;font-size:16px}
+.c3d .b{position:absolute;inset:0;border-radius:18px;display:flex;align-items:center;justify-content:center;padding:8px;backface-visibility:hidden;transform:rotateY(180deg);border:2px solid #9be3bf;background:linear-gradient(180deg,#e9fbf2,#d5f6e5);box-shadow:0 6px 18px rgba(31,140,88,.18);font-weight:800;font-size:17px;color:#14603c;text-align:center;line-height:1.3}
+.c3d.done .in{transform:rotateY(180deg)}
+.c3d .in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .45s ease}
+.c3d.wrong .f{border-color:#ed313e;background:linear-gradient(180deg,#fff,#ffe9ea)}
+.hint{margin:0 12px 6px;text-align:center;color:var(--mut);font-weight:700;font-size:13px}
+.done-box{margin:8px 12px;background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:18px;padding:16px;text-align:center}
+.btn{display:inline-block;margin-top:10px;padding:12px 20px;border-radius:16px;border:0;background:#5b36c4;color:#fff;font-weight:800;font-size:16px;text-decoration:none}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5}
+html.rm .c3d,html.rm .c3d .in{transition:none!important}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><div id="hud"></div></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),hud=document.getElementById('hud');
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var W=[],st=null,RING=null,rot=0,rot0=0,dx0=0,dragging=false,moved=0;
+var N=8,ROUNDS=6,STEP=360/N;
+function start(){
+  var pool=shuffle(W.slice()).slice(0,N);
+  st={pool:pool,found:0,score:0,round:1,ask:null};
+  build();nextAsk();
+}
+function build(){
+  app.textContent='';
+  var pr=mk('div','prompt');pr.id='pr';
+  pr.appendChild(mk('b',null,'فين الكلمة اللي معناها:'));
+  pr.appendChild(mk('span',null,'—'));
+  app.appendChild(pr);
+  var stage=mk('div','stage');stage.id='stage';
+  var ring=mk('div','ring');ring.id='ring';
+  st.pool.forEach(function(w,i){
+    var c=mk('div','c3d');
+    c.style.transform='rotateY('+(i*STEP)+'deg) translateZ(170px)';c.dataset.i=i;
+    var inn=mk('div','in');
+    var f=mk('div','f',w.en),b=mk('div','b',w.ar);
+    inn.appendChild(f);inn.appendChild(b);c.appendChild(inn);
+    c.dataset.en=w.en;c.dataset.ar=w.ar;
+    ring.appendChild(c);
+  });
+  stage.appendChild(ring);
+  app.appendChild(stage);
+  app.appendChild(mk('div','hint','لف الغرفة بإصبعك، ودوس على الكلمة الصح.'));
+  RING=ring;rot=0;apply();
+  bindDrag(stage);
+  hudUp();
+}
+function apply(){
+  if(!RING)return;
+  RING.style.transform='rotateY('+rot+'deg)';
+  var cs=RING.children;
+  for(var i=0;i<cs.length;i++){
+    var a=((i*STEP)+rot)*Math.PI/180;var f=Math.cos(a);
+    var el=cs[i];
+    if(f>0.34){el.style.opacity=String(Math.min(1,0.55+f*0.55));el.style.pointerEvents='auto';el.style.zIndex=String(Math.round(f*100))}
+    else{el.style.opacity='0';el.style.pointerEvents='none'}
+  }
+}
+function hudUp(){hud.textContent=st.found+' من '+N+' · '+st.score+' نقطة'}
+function nextAsk(){
+  var left=st.pool.filter(function(w){return !w.done});
+  if(!left.length)return finish();
+  var pick=left[Math.floor(Math.random()*left.length)];
+  st.ask=pick;
+  var pr=document.getElementById('pr');
+  pr.lastChild.textContent=pick.ar;
+  hudUp();
+}
+function bindDrag(stage){
+  stage.addEventListener('pointerdown',function(e){dragging=true;dx0=e.clientX;rot0=rot;moved=0;stage.setPointerCapture&&stage.setPointerCapture(e.pointerId)});
+  stage.addEventListener('pointermove',function(e){
+    if(!dragging)return;
+    var d=e.clientX-dx0;moved=Math.max(moved,Math.abs(d));
+    rot=rot0+d*0.45;apply();
+  });
+  function up(e){
+    if(!dragging)return;dragging=false;
+    var snap=Math.round(rot/STEP)*STEP;rot=snap;apply();
+    if(moved<8){var el=document.elementFromPoint(e.clientX,e.clientY);var t=el&&el.closest?el.closest('.c3d'):null;if(t)pickCard(t)}
+  }
+  stage.addEventListener('pointerup',up);
+  stage.addEventListener('pointercancel',function(){dragging=false});
+}
+function pickCard(card){
+  if(!st||!st.ask)return;
+  if(card.classList.contains('done'))return;
+  if(card.dataset.en===st.ask.en){
+    snd('correct');card.classList.add('done');speak(st.ask.en);
+    st.ask.done=1;st.found++;st.score+=10;hudUp();
+    setTimeout(nextAsk,650);
+  }else{
+    snd('wrong');card.classList.add('wrong');
+    setTimeout(function(){card.classList.remove('wrong')},600);
+  }
+}
+function finish(){
+  var box=mk('div','done-box');
+  var t=mk('div');t.style.fontWeight='800';t.style.fontSize='20px';t.textContent='خلصت الغرفة! '+st.score+' نقطة';
+  box.appendChild(t);
+  var again=mk('button','btn','غرفة تانية');again.type='button';
+  again.addEventListener('click',function(){snd('tap');start()});
+  box.appendChild(again);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.marginInlineStart='8px';
+  box.appendChild(a);
+  app.appendChild(box);
+}
+fetch('/games/flying-words/words.json').then(function(r){return r.json()}).then(function(d){
+  W=(d||[]).filter(function(w){return w&&w.en&&w.ar&&String(w.en).length<18});
+  if(W.length<12)throw 0;
+  start();
+}).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>

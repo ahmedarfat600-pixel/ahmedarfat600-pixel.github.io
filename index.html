@@ -169,6 +169,11 @@ function build(){
   b9.appendChild(mk('strong',null,'قصة تفاعلية'));
   b9.appendChild(mk('span',null,'كمّل قصة من كتابك'));
   grid.appendChild(b9);
+  var b10=mk('a','gx-tile');b10.href='/games/3d/';
+  b10.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>'));
+  b10.appendChild(mk('strong',null,'غرفة الكلمات 3D'));
+  b10.appendChild(mk('span',null,'لف الغرفة بإصبعك ودوس على الكلمة الصح'));
+  grid.appendChild(b10);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }
