@@ -123,7 +123,7 @@ function grade(){
 }
 function gLabel(g){for(var i=0;i<GR.length;i++)if(GR[i][0]===g)return GR[i][1];return ''}
 function setGrade(g){try{localStorage.setItem(GK,g)}catch(e){}}
-function sheet(){
+function sheet(cb){
   var old=document.getElementById('ga-sheet');if(old)return;
   var w=mk('div');w.id='ga-sheet';
   var p=mk('div','ga-panel');
@@ -132,7 +132,7 @@ function sheet(){
   var cur=grade();
   GR.forEach(function(g){
     var b=mk('button','ga-opt'+(cur===g[0]?' is-on':''),g[1]);b.type='button';
-    b.addEventListener('click',function(){setGrade(g[0]);close();location.hash='#/'+g[0];renderChip()});
+    b.addEventListener('click',function(){setGrade(g[0]);close();if(cb)cb(g[0]);else{location.hash='#/'+g[0];renderChip()}});
     p.appendChild(b);
   });
   var x=mk('button','ga-x','بعدين');x.type='button';
@@ -158,6 +158,27 @@ function renderChip(){
   if(first&&first.parentNode)first.parentNode.insertBefore(el,first);
   else host.insertBefore(el,host.firstChild);
 }
+
+function notice(msg,opts){
+  var w=mk('div');w.id='ga-sheet';
+  var p=mk('div','ga-panel');
+  p.appendChild(mk('h3',null,'كروت الكلمات'));
+  p.appendChild(mk('p',null,msg));
+  (opts||[]).forEach(function(o){
+    var b=mk('button','ga-opt',o[1]);b.type='button';
+    b.addEventListener('click',function(){w.remove();location.href=o[0]});
+    p.appendChild(b);
+  });
+  var x=mk('button','ga-x','قفل');x.type='button';x.addEventListener('click',function(){w.remove()});p.appendChild(x);
+  w.appendChild(p);document.body.appendChild(w);
+  w.addEventListener('click',function(e){if(e.target===w)w.remove()});
+}
+function goCards(g){
+  if(g==='prim6'){location.href='/cards.html?b=p6';return}
+  if(g==='prep1'){location.href='/cards.html?b=gem';return}
+  notice('كروت الكلمات دلوقتي فيها كتاب جيم والمعاصر (أولى إعدادي) وكلمات سنة ستة ابتدائي. كروت '+gLabel(g)+' لسه بتتجهز.',[['/cards.html?b=gem','افتح كروت أولى إعدادي'],['/cards.html?b=p6','افتح كروت سنة ستة']]);
+}
+
 function buildNav(){
   var row=document.querySelector('nav.hub-nav2 .hub-nav2-row');
   if(!row)return;
@@ -207,6 +228,8 @@ function boot(){
     if(g&&g.id!=='ga-g')activate(false);
     var a=t.closest('a[href^="#/prep1"],a[href^="#/prep2"],a[href^="#/prep3"],a[href^="#/prim6"]');
     if(a&&!grade()&&(a.textContent||'').indexOf('سنتك')>=0){e.preventDefault();e.stopPropagation();sheet()}
+    var cd=t.closest('a[href^="/cards.html"]');
+    if(cd){e.preventDefault();e.stopPropagation();var g=grade();if(g)goCards(g);else sheet(goCards)}
   },true);
   window.addEventListener('hashchange',function(){setTimeout(renderChip,150);if(H().indexOf('#/foundations')!==0)activate(false)});
   var n=0,t=setInterval(function(){buildNav();renderChip();if(document.getElementById('ga-g')&&document.getElementById('ga-sub'))clearInterval(t);if(++n>40)clearInterval(t)},350);
