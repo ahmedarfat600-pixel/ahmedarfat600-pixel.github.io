@@ -1,0 +1,214 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>سباق العربيات</title>
+<style>
+:root{--p:#7c5cd6;--ink:#251f21;--mut:#6b5b8f;--bg:#f7f4ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo Bhaijaan 2",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;overflow-x:hidden}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 2px}
+#back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;text-decoration:none;font-weight:800;font-size:20px}
+#hud{font-weight:800;font-size:15px;color:#5b3bb8;text-align:center;line-height:1.3}
+main{flex:1;display:flex;flex-direction:column;padding:4px 12px 14px}
+#wrap{position:relative;margin-top:6px;border-radius:20px;overflow:hidden;background:#eae2ff;border:2px solid rgba(124,92,214,.18)}
+canvas{display:block;width:100%;height:auto}
+.q{margin-top:10px;background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:18px;padding:12px 14px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.q b{display:block;font-size:13px;color:var(--mut);font-weight:800}
+.q span{display:block;font-size:21px;font-weight:800;color:#5b36c4;margin-top:2px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.opt{min-height:52px;padding:8px 10px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-size:15px;font-weight:800;color:#3b2570;direction:ltr;cursor:pointer}
+.opt.right{background:#c9efdc;border-color:#1f8c58}
+.opt.wrong{background:#fcd3d6;border-color:#ed313e}
+.fb{margin-top:8px;font-weight:800;font-size:14px;min-height:20px;color:#1f8c58}
+.fb.no{color:#c8102e}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{min-height:44px;padding:8px 14px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:15px;color:#4b2e8f;cursor:pointer}
+.card{background:#fff;border:2px solid rgba(124,92,214,.18);border-radius:22px;padding:16px;box-shadow:0 3px 0 rgba(124,92,214,.12)}
+.title{font-weight:800;font-size:20px;color:#3b2570}
+.sub{color:#6b5b8f;font-weight:700;font-size:14px;line-height:1.6;margin-top:6px}
+.btn{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:16px;border:0;background:#5b36c4;color:#fff;font:inherit;font-weight:800;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:#fff;color:#4b2e8f;border:2px solid #d9cdf5;margin-inline-start:8px}
+html.rm .opt,html.rm .chip{transition:none!important}
+</style></head><body>
+<div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><div id="hud"></div></div>
+<main id="app"></main>
+<script>
+(function(){
+try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
+var app=document.getElementById('app'),hud=document.getElementById('hud');
+var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
+function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var RM=document.documentElement.classList.contains('rm');
+var W={},GN={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var GOAL=10;
+var st=null,cv=null,ctx=null,track=null,raf=0,dpr=1,Wpx=360,Hpx=300;
+
+function pathPoint(t){
+  // stadium oval: rounded rectangle perimeter, t in [0,1)
+  var pad=34, r=44, x0=pad, y0=pad, x1=Wpx-pad, y1=Hpx-pad;
+  var w=x1-x0, h=y1-y0, straight=w-2*r, arc=Math.PI*r;
+  var per=2*straight+2*arc;
+  var d=t*per;
+  var cx,cy,ang;
+  if(d<straight){cx=x0+r+d;cy=y0;ang=0;return {x:cx,y:cy,a:ang}}
+  d-=straight;
+  if(d<arc){var u=d/arc;ang=-Math.PI/2+u*Math.PI;cx=x1-r+Math.cos(ang)*r;cy=y0+r+Math.sin(ang)*r;return {x:cx,y:cy,a:ang+Math.PI/2}}
+  d-=arc;
+  if(d<straight){cx=x1-r-d;cy=y1;ang=Math.PI;return {x:cx,y:cy,a:ang}}
+  d-=straight;
+  var u2=d/arc;ang=Math.PI/2+u2*Math.PI;cx=x0+r+Math.cos(ang)*r;cy=y1-r+Math.sin(ang)*r;
+  return {x:cx,y:cy,a:ang+Math.PI/2};
+}
+function buildTrack(){
+  track=document.createElement('canvas');track.width=Wpx*dpr;track.height=Hpx*dpr;
+  var c=track.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);
+  c.fillStyle='#dff3e4';c.fillRect(0,0,Wpx,Hpx);
+  // road
+  c.strokeStyle='#cfc6e8';c.lineWidth=64;c.lineJoin='round';
+  var pad=34,r=44,x0=pad,y0=pad,x1=Wpx-pad,y1=Hpx-pad;
+  c.beginPath();c.moveTo(x0+r,y0);c.lineTo(x1-r,y0);c.arcTo(x1,y0,x1,y0+r,r);c.lineTo(x1,y1-r);c.arcTo(x1,y1,x1-r,y1,r);c.lineTo(x0+r,y1);c.arcTo(x0,y1,x0,y1-r,r);c.lineTo(x0,y0+r);c.arcTo(x0,y0,x0+r,y0,r);c.closePath();c.stroke();
+  // center dashes
+  c.strokeStyle='#fff';c.lineWidth=3;c.setLineDash([9,11]);c.stroke();c.setLineDash([]);
+  // start/finish line
+  var p=pathPoint(0);c.save();c.translate(p.x,p.y);c.rotate(p.a);
+  for(var i=-3;i<4;i++){c.fillStyle=(i%2===0)?'#3b2570':'#fff';c.fillRect(i*6-3,-22,6,44)}
+  c.restore();
+  return track;
+}
+function roundRect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function drawCar(c,pos,col,isYou,off){
+  var p=pathPoint(pos);
+  c.save();c.translate(p.x,p.y);c.rotate(p.a);c.translate(0,off||0);
+  c.fillStyle=col;roundRect(c,-15,-9,30,18,5);c.fill();
+  c.fillStyle='#ffffffcc';roundRect(c,-2,-7,8,14,2);c.fill();
+  c.fillStyle='#251f21';c.fillRect(-11,-11,7,3);c.fillRect(-11,8,7,3);c.fillRect(7,-11,7,3);c.fillRect(7,8,7,3);
+  if(isYou){c.fillStyle='#fff';c.beginPath();c.arc(0,0,3,0,6.28);c.fill()}
+  c.restore();
+}
+function render(){
+  if(!ctx)return;
+  ctx.clearRect(0,0,Wpx,Hpx);
+  if(track)ctx.drawImage(track,0,0,Wpx,Hpx);
+  var youP=st.dispYou, rivP=st.dispRiv;
+  drawCar(ctx,rivP,'#e0457b',false,-13);
+  drawCar(ctx,youP,'#5b36c4',true,13);
+  raf=requestAnimationFrame(step);
+}
+var last=0;
+function step(ts){
+  var dt=Math.min(0.05,(ts-last)/1000||0.016);last=ts;
+  if(st){
+    var k=RM?1:Math.min(1,dt*6);
+    st.dispYou+=(st.you-st.dispYou)*k;
+    st.dispRiv+=(st.riv-st.dispRiv)*k;
+    if(Math.abs(st.you-st.dispYou)<0.0005)st.dispYou=st.you;
+    if(Math.abs(st.riv-st.dispRiv)<0.0005)st.dispRiv=st.riv;
+  }
+  render();
+}
+function start(g){
+  var pool=W[g]||[];
+  st={g:g,you:0,riv:0,dispYou:0,dispRiv:-0.012,score:0,asked:0,pool:shuffle(pool.slice()),i:0,busy:false};
+  buildUI();
+  nextQ();
+}
+function buildUI(){
+  app.textContent='';
+  var wrap=mk('div');wrap.id='wrap';
+  cv=mk('canvas');wrap.appendChild(cv);app.appendChild(wrap);
+  ctx=cv.getContext('2d');
+  var rect=wrap.getBoundingClientRect();
+  Wpx=Math.max(300,Math.round(rect.width||360));Hpx=Math.round(Wpx*0.78);
+  dpr=Math.min(2,window.devicePixelRatio||1);
+  cv.width=Math.round(Wpx*dpr);cv.height=Math.round(Hpx*dpr);
+  cv.style.height=Hpx+'px';
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  buildTrack();
+  var q=mk('div','q');q.id='q';
+  q.appendChild(mk('b',null,'معنى الكلمة:'));
+  q.appendChild(mk('span',null,'—'));
+  app.appendChild(q);
+  var opts=mk('div','opts');opts.id='opts';app.appendChild(opts);
+  var fb=mk('div','fb');fb.id='fb';app.appendChild(fb);
+  hudUp();
+  if(!raf){last=0;raf=requestAnimationFrame(step)}
+}
+function hudUp(){
+  hud.textContent='أنت '+st.you+' · الخصم '+st.riv+' (من '+GOAL+')';
+}
+function nextQ(){
+  if(st.i>=st.pool.length)st.pool=shuffle(W[st.g].slice()),st.i=0;
+  var w=st.pool[st.i++];
+  st.ask=w;
+  var sameAr={};W[st.g].forEach(function(x){if(x.ar===w.ar)sameAr[x.en]=1});
+  var others=shuffle(W[st.g].filter(function(x){return x.en!==w.en&&x.ar!==w.ar&&!sameAr[x.en]})).slice(0,3);
+  var opts=shuffle([w].concat(others));
+  document.querySelector('.q span').textContent=w.ar;
+  var box=document.getElementById('opts');box.textContent='';
+  opts.forEach(function(o){
+    var b=mk('button','opt',o.en);b.type='button';
+    b.addEventListener('click',function(){answer(b,o===w)});
+    box.appendChild(b);
+  });
+  document.getElementById('fb').textContent='';
+  document.getElementById('fb').className='fb';
+  st.busy=false;
+}
+function answer(btn,ok){
+  if(st.busy)return;st.busy=true;
+  var fb=document.getElementById('fb');
+  if(ok){
+    snd('correct');btn.classList.add('right');st.you++;st.score+=10;
+    fb.textContent='صح! عربيتك اتقدمت';fb.className='fb';
+  }else{
+    snd('wrong');btn.classList.add('wrong');st.riv++;
+    fb.textContent='غلط — الخصم سبقك خطوة';fb.className='fb no';
+    var cs=document.querySelectorAll('.opt');
+    for(var i=0;i<cs.length;i++){if(cs[i].textContent===st.ask.en)cs[i].classList.add('right')}
+  }
+  hudUp();
+  if(st.you>=GOAL||st.riv>=GOAL){setTimeout(finish,700);return}
+  setTimeout(nextQ,ok?650:1200);
+}
+function finish(){
+  var win=st.you>=GOAL;
+  if(win)snd('correct');else snd('wrong');
+  cancelAnimationFrame(raf);raf=0;
+  var box=mk('div','card');box.style.marginTop='10px';
+  box.appendChild(mk('div','title',win?'كسبت السباق!':'الخصم وصل الأول'));
+  box.appendChild(mk('div','sub','أنت '+st.you+' · الخصم '+st.riv+' · '+st.score+' نقطة'));
+  var again=mk('button','btn','سباق تاني');again.type='button';
+  again.addEventListener('click',function(){snd('tap');menu()});
+  box.appendChild(again);
+  var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';
+  box.appendChild(a);
+  app.appendChild(box);
+  hud.textContent=win?'فزت':'خسرت';
+}
+function menu(){
+  cancelAnimationFrame(raf);raf=0;ctx=null;cv=null;
+  hud.textContent='';
+  app.textContent='';
+  var c=mk('div','card');
+  c.appendChild(mk('div','title','سباق العربيات'));
+  c.appendChild(mk('div','sub','جاوب صح وعربيتك تتقدم خطوة، وأي غلطة الخصم بيسبقك. أول واحد يوصل ١٠ خطوات يكسب.'));
+  var chips=mk('div','chips');
+  ['prep2','prep3','prim6'].forEach(function(g){
+    if(!W[g]||!W[g].length)return;
+    var b=mk('button','chip',GN[g]||g);b.type='button';
+    b.addEventListener('click',function(){snd('tap');start(g)});
+    chips.appendChild(b);
+  });
+  c.appendChild(chips);
+  app.appendChild(c);
+}
+fetch('/games/race/words.json').then(function(r){return r.json()}).then(function(d){
+  W=d||{};
+  var any=false;for(var k in W){if(W[k]&&W[k].length>20)any=true}
+  if(!any)throw 0;
+  menu();
+}).catch(function(){app.textContent='';app.appendChild(mk('div','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});
+})();
+</script></body></html>

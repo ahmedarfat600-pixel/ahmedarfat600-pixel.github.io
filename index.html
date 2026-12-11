@@ -174,6 +174,11 @@ function build(){
   b10.appendChild(mk('strong',null,'غرفة الكلمات 3D'));
   b10.appendChild(mk('span',null,'لف الغرفة بإصبعك ودوس على الكلمة الصح'));
   grid.appendChild(b10);
+  var b11=mk('a','gx-tile');b11.href='/games/race/';
+  b11.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15l2-5a2 2 0 012-1h10a2 2 0 012 1l2 5"/><path d="M3 15h18v4H3z"/><path d="M7 19v2M17 19v2"/></svg>'));
+  b11.appendChild(mk('strong',null,'سباق العربيات'));
+  b11.appendChild(mk('span',null,'جاوب صح وعربيتك تتقدم'));
+  grid.appendChild(b11);
   sec.appendChild(grid);
   if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
 }
