@@ -36,6 +36,7 @@ html.rm .shake,html.rm .hit{animation:none}
 </style></head><body>
 <div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hearts"></span></div>
 <main id="app"></main>
+<script src="/games/picker.js"></script>
 <script>
 (function(){
 try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
@@ -45,10 +46,24 @@ var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
 function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-var st=null,Q=[],BANKS={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
-function start(g){
-  var src=(BANKS[g]||[]).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
-  if(src.length<10)src=Q;
+function genQs(words){
+  var pool=(words||[]).filter(function(w){return w&&w.en&&w.ar});
+  var out=[];
+  pool.forEach(function(w){
+    var others=pool.filter(function(x){return x.en!==w.en&&x.ar!==w.ar});
+    if(others.length<3)return;
+    var d=shuffle(others.slice()).slice(0,3);
+    var en2ar=Math.random()<0.5;
+    var opts=en2ar?[w.ar].concat(d.map(function(x){return x.ar})):[w.en].concat(d.map(function(x){return x.en}));
+    shuffle(opts);
+    out.push({q:(en2ar?'اختار المعنى الصح: ':'اختار الكلمة الإنجليزية: ')+(en2ar?w.en:w.ar),o:opts,a:opts.indexOf(en2ar?w.ar:w.en)});
+  });
+  return out;
+}
+var st=null,Q=[],BANK=[],L={},BANKS={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+function start(mode){
+  var src=(mode==='challenge'?Q:(BANK.length>=4?BANK:Q)).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
+  if(src.length<4)src=Q;
   st={hp:HP,lives:3,score:0,pool:shuffle(src.slice()).slice(0,12),i:0};
   ask();
 }
@@ -119,22 +134,19 @@ function menu(){
   var c=mk('section','card');
   c.appendChild(mk('div','title','معركة الزعيم'));
   c.appendChild(mk('div','sub','الزعيم عنده ١٠٠ نقطة حياة. كل إجابة صح بتاخد منه ٢٠. عندك ٣ قلوب — كل غلطة بتاخد قلب.'));
-  c.appendChild(mk('div','sub','اختار صفك:'));
-  var chips=mk('div');chips.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:8px';
-  ['prep1','prep2','prep3','prim6','challenge'].forEach(function(g){
-    if(!BANKS[g]||BANKS[g].length<10)return;
-    var b=mk('button',null,g==='challenge'?'تحدي (أسئلة أصعب)':(GN[g]||g));b.type='button';
-    b.style.cssText='min-height:44px;padding:8px 14px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:15px;color:#4b2e8f';
-    b.addEventListener('click',function(){snd('tap');start(g)});
-    chips.appendChild(b);
-  });
-  c.appendChild(chips);
+  var host=mk('div');c.appendChild(host);
+  fgPick(host,L,function(words,label){snd('tap');BANK=genQs(words);start('pick')});
+  if(BANKS.challenge&&BANKS.challenge.length>=10){
+    var ch=mk('button','btn ghost','تحدي (أسئلة أصعب)');ch.type='button';ch.style.marginTop='12px';
+    ch.addEventListener('click',function(){snd('tap');start('challenge')});
+    c.appendChild(ch);
+  }
   app.appendChild(c);
 }
-fetch('/games/boss-battle/questions-by-grade.json').then(function(r){return r.json()}).then(function(d){
-  BANKS=d||{};
+Promise.all([fetch('/games/boss-battle/questions-by-grade.json').then(function(r){return r.json()}),fetch('/games/words-by-lesson.json').then(function(r){return r.json()})]).then(function(res){
+  BANKS=res[0]||{};L=res[1]||{};
   Q=(BANKS.challenge||[]).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
-  var any=false;for(var k in BANKS){if(BANKS[k].length>=10)any=true}
+  var any=false;for(var k in L){if(L[k]&&L[k].length)any=true}
   if(!any)throw 0;
   menu();
 }).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل الأسئلة دلوقتي. جرّب تاني بعد شوية.'))});
