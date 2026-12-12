@@ -12,4 +12,23 @@
 <div class="card"><h2>ويندوز</h2><p>نزّل الملف وشغّله من الفلاشة من غير تثبيت (لو ويندوز حذّر دوس More info ثم Run anyway).</p><p><a class="btn" href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.5.1/Faslna-Portable.exe">تحميل برنامج ويندوز مباشرة (318 ميجا)</a></p><p>لو الملف ده مافتحش خالص، نزّل النسخة المضغوطة، فكّها في أي فولدر على الديسكتوب، وبعدين شغّل <b>Faslna.exe</b> اللي جوه الفولدر.</p><p><a class="btn" href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.5.1/Faslna-Windows.zip">تحميل النسخة المضغوطة (342 ميجا)</a></p></div>
 <div class="card"><h2>آيفون</h2><p>مفيش ملف تحميل للآيفون. بيتثبّت من سفاري وبيشتغل من غير نت بعد أول فتحة. <a href="/iphone.html">شوف الخطوات بالتفصيل</a>.</p></div>
 <div class="note"><strong>نسخة قديمة (1.2.0):</strong> <a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/tag/v1.2.0">v1.2.0 القديمة</a> (<a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.2.0/Faslna.apk">أندرويد قديم</a> / <a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.2.0/Faslna-Portable.exe">ويندوز قديم</a>).</div>
-<div class="note"><strong>نسخة قديمة (1.1.8):</strong> متسابش إلا لو عندك مشكلة مع الجديدة. <a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/tag/v1.1.8">v1.1.8 القديمة</a> (<a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.1.8/Faslna.apk">أندرويد قديم</a> / <a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.1.8/Faslna-Portable.exe">ويندوز قديم</a>).</div></main></body></html>
+<div class="note"><strong>نسخة قديمة (1.1.8):</strong> متسابش إلا لو عندك مشكلة مع الجديدة. <a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/tag/v1.1.8">v1.1.8 القديمة</a> (<a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.1.8/Faslna.apk">أندرويد قديم</a> / <a href="https://github.com/ahmedarfat600-pixel/faslna-eg/releases/download/v1.1.8/Faslna-Portable.exe">ويندوز قديم</a>).</div><div class="card"><h2>نزّل كل الصوت للاستخدام من غير نت</h2><p>الصوت بينزل لوحده أول مرة تشغّله. لو عايز كل الصوت على الجهاز من الأول (نت ضعيف، أو هتستخدم المنصة في مكان مفيهوش نت)، دوس الزرار ده واستنى لحد ما يخلص.</p><p><button class="btn" id="dl" style="border:0;cursor:pointer;font:inherit;font-size:15px">نزّل كل الصوت للاستخدام من غير نت</button></p><div id="dls" style="font-weight:700;color:#5a3fb5;margin-top:8px"></div></div>
+<script>
+(function(){
+var btn=document.getElementById('dl'),out=document.getElementById('dls'),nf=navigator.serviceWorker;
+if(!nf||!nf.ready){btn.disabled=true;out.textContent='المتصفح ده مش بيدعم الحفظ أوفلاين.';return}
+nf.register('/sw.js').catch(function(){});
+nf.addEventListener('message',function(e){var d=e.data||{};
+  if(d.type==='prefetch-progress')out.textContent='بننزّل الصوت... '+d.done+' من '+d.total;
+  if(d.type==='prefetch-done')out.textContent=d.ok?('خلص — كل الصوت على الجهاز ('+d.done+' ملف). المنصة بقت شغالة من غير نت.'):('نزّلنا '+d.done+' من '+d.total+' ملف. جرّب الزرار تاني عشان نكمّل.');
+});
+nf.ready.then(function(reg){
+  btn.addEventListener('click',function(){
+    var c=nf.controller||reg.active;
+    if(!c){out.textContent='استنى ثانية وحاول تاني.';return}
+    out.textContent='بنبدأ...';c.postMessage({type:'prefetch-audio'});
+  });
+});
+})();
+</script>
+</main></body></html>

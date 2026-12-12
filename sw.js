@@ -1,4 +1,4 @@
-const C='fasluna-v302';
+const C='fasluna-v303';
 const AV='3';                       // audio cache version. Bump ONLY when audio bytes change.
 const A='fasluna-audio-'+AV;
 const ACHG=['/words/club.mp3','/words/dolphins.mp3','/words/falcon.mp3','/words/fossils.mp3','/words/jupiter.mp3','/words/leaky.mp3','/words/lizard.mp3','/words/mercury.mp3','/words/neptune.mp3','/words/pigeon.mp3','/words/sandstorm.mp3','/words/saturn.mp3','/words/skating.mp3','/words/thunderstorm.mp3','/words/uranus.mp3','/words/wildfires.mp3'];   // audio files whose bytes changed since the previous AV        // audio lives in its own cache so a shell bump never re-downloads it
@@ -27,22 +27,37 @@ async function audioUrls(){
 self.addEventListener('install',e=>{e.waitUntil((async()=>{
   const c=await caches.open(C);
   await addAll(c,CORE);
-  const ac=await caches.open(A);
-  if(!(await ac.match('/__audio-ready'))){
-    const urls=await audioUrls();
-    const others=(await caches.keys()).filter(k=>AUDIO_RE.test(k)&&k!==A);
-    if(others.length){                                   // audio version changed:
-      const chg=urls.filter(u=>ACHG.indexOf(u)>=0), rest=urls.filter(u=>ACHG.indexOf(u)<0);
-      await addAllRF(ac,rest,6);                          // unchanged files: copy from the old audio cache
-      await addAllF(ac,chg,4);                            // only the changed files come from the network
-    }
-    else { await addAllRF(ac,urls,6); }                   // first split: reuse what is already on the device
-    const got=(await ac.keys()).length;
-    if(got>=urls.length*0.9) await ac.put('/__audio-ready',new Response(String(urls.length)));
-  }
   self.skipWaiting()})())});
 
-async function warmVideos(){const c=await caches.open(C);for(const v of VIDS){for(const ext of ['jpg','mp4']){const u='/videos/'+v+'.'+ext;if(!(await c.match(u))){try{const r=await fetch(u);if(r.status===200)await c.put(u,r)}catch(_){}}}}}
+// ---- audio: nothing is downloaded at install. Files are cached as they are played
+//      (see audioHit below); the full library only comes down when someone asks for it
+//      from the install page, which posts 'prefetch-audio' to this worker.
+async function prefetchAudio(client){
+  const urls=await audioUrls();
+  const ac=await caches.open(A);
+  const have=new Set((await ac.keys()).map(r=>new URL(r.url).pathname));
+  const todo=urls.filter(u=>!have.has(u));
+  const total=urls.length;let done=have.size;
+  const send=()=>{try{client.postMessage({type:'prefetch-progress',done:Math.min(done,total),total:total})}catch(_){}};
+  send();
+  const others=(await caches.keys()).filter(k=>AUDIO_RE.test(k)&&k!==A);
+  const q=todo.slice();
+  async function w(){while(q.length){
+    const u=q.shift();
+    try{
+      let copied=false;
+      if(ACHG.indexOf(u)<0){for(const k of others){const c=await caches.open(k);const m=await c.match(u);if(m){await ac.put(u,m);copied=true;break}}}
+      if(!copied){const r=await fetch(u,{cache:'reload'});if(r.status===200)await ac.put(u,r)}
+    }catch(_){}
+    done++;if(done%20===0||!q.length)send();
+  }}
+  await Promise.all([w(),w(),w(),w(),w(),w()]);
+  const got=(await ac.keys()).length;
+  if(got>=urls.length*0.9)await ac.put('/__audio-ready',new Response(String(urls.length)));
+  try{client.postMessage({type:'prefetch-done',done:got,total:total,ok:got>=urls.length*0.9})}catch(_){}
+}
+self.addEventListener('message',e=>{const d=e.data||{};if(d.type==='prefetch-audio'){e.waitUntil(prefetchAudio(e.source||(e.ports&&e.ports[0])||{postMessage:function(){}}))}});
+
 
 // ---- prune: old shells are drained (audio entries are no longer kept there),
 //      the current audio cache and one previous one are kept for rollback ----
@@ -63,19 +78,13 @@ async function prune(){try{
   const old=(await caches.keys()).filter(k=>AUDIO_RE.test(k)&&k!==A).sort();
   while(old.length>1){await caches.delete(old.shift())}
 }catch(_){}}
-self.addEventListener('activate',e=>{e.waitUntil(prune().then(()=>self.clients.claim()).then(()=>warmVideos()))});
+self.addEventListener('activate',e=>{e.waitUntil(prune().then(()=>self.clients.claim()))});
 
-async function vid(r,u){const m=await caches.match(u);if(!m)return fetch(r);const b=await m.blob();const h=r.headers.get('range');if(!h)return new Response(b,{status:200,headers:{'Content-Type':'video/mp4','Content-Length':b.size,'Accept-Ranges':'bytes'}});const x=/bytes=(\d*)-(\d*)/.exec(h);const s=x[1]?+x[1]:0;let en=x[2]?+x[2]:b.size-1;if(en>=b.size)en=b.size-1;return new Response(b.slice(s,en+1),{status:206,headers:{'Content-Type':'video/mp4','Content-Range':'bytes '+s+'-'+en+'/'+b.size,'Content-Length':en-s+1,'Accept-Ranges':'bytes'}})}
-self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.location.origin))return;
-const u=new URL(r.url);if(u.pathname.startsWith('/__/'))return;
-if(u.pathname.startsWith('/videos/')&&u.pathname.endsWith('.mp4')){e.respondWith(vid(r,u.pathname));return}
-if(u.pathname.startsWith('/peer-audio/')||u.pathname.startsWith('/peer/')){e.respondWith(caches.open('fasluna-peer').then(c=>c.match(u.pathname)).then(m=>m||fetch(r)));return}
-if(u.pathname.startsWith('/audio/')||u.pathname.startsWith('/words/')||u.pathname.startsWith('/assets/')||u.pathname.startsWith('/videos/')){e.respondWith(caches.match(u.pathname).then(m=>m||fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(u.pathname,c2))}return res})));return}
-e.respondWith(fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(r,c2))}return res}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('/index.html'))))});
+async function vid(r,u){let m=await caches.match(u);if(!m){const r2=await fetch(r);if(r2.status===200){const cc=await caches.open(C);cc.put(u,r2.clone());const b2=await r2.blob();return new Response(b2,{status:200,headers:{'Content-Type':'video/mp4','Content-Length':b2.size,'Accept-Ranges':'bytes'}})}return r2}const b=await m.blob();const h=r.headers.get('range');if(!h)return new Response(b,{status:200,headers:{'Content-Type':'video/mp4','Content-Length':b.size,'Accept-Ranges':'bytes'}});const x=/bytes=(\d*)-(\d*)/.exec(h);const s=x[1]?+x[1]:0;let en=x[2]?+x[2]:b.size-1;if(en>=b.size)en=b.size-1;return new Response(b.slice(s,en+1),{status:206,headers:{'Content-Type':'video/mp4','Content-Range':'bytes '+s+'-'+en+'/'+b.size,'Content-Length':en-s+1,'Accept-Ranges':'bytes'}})}
 
 async function audioHit(u,r){
   const ac=await caches.open(A);let m=await ac.match(u);
-  if(!m){const ks=(await caches.keys()).filter(k=>AUDIO_RE.test(k)&&k!==A);
+  if(!m&&ACHG.indexOf(u)<0){const ks=(await caches.keys()).filter(k=>AUDIO_RE.test(k)&&k!==A);
     for(const k of ks){const c=await caches.open(k);m=await c.match(u);if(m)break}}
   if(m)return m;
   const res=await fetch(r);
