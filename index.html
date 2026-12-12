@@ -3,6 +3,24 @@ function fix(n){var v=n.nodeValue;if(!v)return;var o=v.replace(RE,function(m){re
 function walk(r){if(r.nodeType===3){fix(r);return}var t=document.createTreeWalker(r,4,null),a=[],q;while(q=t.nextNode())a.push(q);a.forEach(fix)}
 function go(){walk(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="characterData")fix(m.target);else m.addedNodes.forEach(function(a){if(a.nodeType===1||a.nodeType===3)walk(a)})})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
 if(document.body)go();else document.addEventListener("DOMContentLoaded",go)}catch(e){}})();</script>
+<script>
+/* firestore read/write batching: site docs cached a day, progress writes debounced */
+(function(){
+var DAY=864e5;
+function key(p){return 'fc:'+p}
+window.__fcSub=function(Y,path,cb){
+  var v=null,has=false,t=0;
+  try{var j=JSON.parse(localStorage.getItem(key(path))||'null');if(j&&j.has){v=j.v;has=true;t=j.t||0}}catch(e){}
+  if(has&&Date.now()-t<DAY){try{cb(v)}catch(e){}return function(){}}
+  try{return Y.sub(path,function(x){try{localStorage.setItem(key(path),JSON.stringify({v:x,has:true,t:Date.now()}))}catch(e){};cb(x)},function(){if(has){try{cb(v)}catch(e){}}})}catch(e){return function(){}}
+};
+var Q={},T=null,lastY=null;
+function flush(){if(!lastY)return;var ks=Object.keys(Q);for(var i=0;i<ks.length;i++){var p=ks[i],val=Q[p];delete Q[p];try{lastY.set(p,val)}catch(e){}}}
+window.__fcSet=function(Y,path,val){lastY=Y;Q[path]=val;if(T)clearTimeout(T);T=setTimeout(flush,4000);return Promise.resolve()};
+window.addEventListener('pagehide',flush);
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
+})();
+</script>
 <script type="module" crossorigin src="/assets/main-50be02fd.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/style-1e914d46.js">
   <link rel="stylesheet" crossorigin href="/assets/style-90398f2f.css">
