@@ -1,4 +1,4 @@
-const C='fasluna-v304';
+const C='fasluna-v305';
 const AV='3';                       // audio cache version. Bump ONLY when audio bytes change.
 const A='fasluna-audio-'+AV;
 const ACHG=['/words/club.mp3','/words/dolphins.mp3','/words/falcon.mp3','/words/fossils.mp3','/words/jupiter.mp3','/words/leaky.mp3','/words/lizard.mp3','/words/mercury.mp3','/words/neptune.mp3','/words/pigeon.mp3','/words/sandstorm.mp3','/words/saturn.mp3','/words/skating.mp3','/words/thunderstorm.mp3','/words/uranus.mp3','/words/wildfires.mp3'];   // audio files whose bytes changed since the previous AV        // audio lives in its own cache so a shell bump never re-downloads it
@@ -10,8 +10,12 @@ const VIDS=["s1c1", "s1c2", "s1c3", "s2c1", "s2c2", "s2c3"];
 // never installs a stale copy out of the browser's HTTP cache; emoji/fonts may come from cache
 async function addAll(c,urls){await Promise.all(urls.map(async u=>{try{
   if(/^\/(emoji|fonts)\//.test(u)){await c.add(u);return}
-  const r=await fetch(u,{cache:'reload'});if(r.status===200)await c.put(u,r)
+  const r=await fetch(u,{cache:'reload'});
+  if(r.status===200)await c.put(u,r.redirected?await plain(u,r):r)
 }catch(_){}}))}
+// a host that rewrites /x.html -> /x answers with a redirected Response, which the
+// Cache API refuses to store; rebuild it as a plain one under the key we asked for
+async function plain(u,r){const b=await r.blob();return new Response(b,{status:200,statusText:'OK',headers:{'content-type':r.headers.get('content-type')||'application/octet-stream','content-length':String(b.size)}})}
 // fill with a small worker pool; reuse an entry that already exists in ANY cache
 async function addAllRF(c,urls,n){const q=urls.slice();async function w(){while(q.length){const u=q.shift();try{const m=await caches.match(u);if(m){await c.put(u,m);continue}const r=await fetch(u,{cache:'reload'});if(r.status===200)await c.put(u,r)}catch(_){}}}await Promise.all(Array.from({length:n},w))}
 // fill straight from the network, never reusing a cached copy (used when audio bytes changed)
@@ -97,5 +101,5 @@ if(u.pathname.startsWith('/videos/')&&u.pathname.endsWith('.mp4')){e.respondWith
 if(u.pathname.startsWith('/peer-audio/')||u.pathname.startsWith('/peer/')){e.respondWith(caches.open('fasluna-peer').then(c=>c.match(u.pathname)).then(m=>m||fetch(r)));return}
 if(u.pathname.startsWith('/audio/')||u.pathname.startsWith('/words/')){e.respondWith(audioHit(u.pathname,r));return}
 if(u.pathname.startsWith('/assets/')||u.pathname.startsWith('/videos/')){e.respondWith(caches.match(u.pathname).then(m=>m||fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(u.pathname,c2))}return res})));return}
-e.respondWith(fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(r,c2))}return res}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('/index.html'))))});
+e.respondWith(fetch(r).then(async res=>{if(res.status===200){const key=r.url;const rr=res.clone();caches.open(C).then(async x=>{try{await x.put(key,rr.redirected?await plain(key,rr):rr)}catch(_){}})}return res}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('/index.html')||caches.match('/'))))});
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{for(const c of l){if('focus' in c)return c.focus()}return self.clients.openWindow('/')}))});
