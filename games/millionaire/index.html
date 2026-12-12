@@ -1,6 +1,7 @@
 <!doctype html><html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>من سيربح المليون · فصلنا</title>
+<meta name="faslna-game" content="millionaire">
 <meta name="theme-color" content="#F4EFFE">
 <link rel="manifest" href="/manifest.webmanifest">
 <style>
@@ -188,7 +189,7 @@ html.rm .qcard::after{animation:none;opacity:.4}
 html.rm .shake,html.rm .pop,html.rm .glow,html.rm .sheet,html.rm .sheet .inner,html.rm .bubble,html.rm .bar{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){.qcard::after{animation:none}}
 </style></head><body>
-<div id="app"></div>
+<div id="app"></div><script src="/games/lesson-note.js"></script>
 <script>
 (function(){
 'use strict';
@@ -200,7 +201,6 @@ var ARD='٠١٢٣٤٥٦٧٨٩';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return ARD[+d]})}
 function nz(n){return (+n===0)?'صفر':ar(n)}
 function arv(v){return /^[0-9]+$/.test(String(v))?ar(v):String(v)}
-function wcount(n){if(n===1)return 'كلمة واحدة';if(n===2)return 'كلمتين';if(n<=10)return ar(n)+' كلمات';return ar(n)+' كلمة'}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
@@ -299,11 +299,14 @@ function poolFor(g,u,lesson){
       }
     }
   }
+  let fromGrade=0;
   if(own.length<NQ){
     pull(lessonsOf(g,u).filter(function(l){return l!==lesson}));
-    if(own.length+add.length<NQ)pull(DATA[g].filter(function(l){return String(l.u)!==String(u)}));
+    const unitCount=add.length;
+    pull(DATA[g].filter(l=>String(l.u)!==String(u)));
+    fromGrade=add.length-unitCount;
   }
-  return {own:own,add:add};
+  return {own:own,add:add,fromGrade};
 }
 
 function questionsFor(g,lesson){
@@ -368,7 +371,7 @@ function renderStart(){
   app.appendChild(pickerCard());
   var les=lessonAt(SEL.g,SEL.l),pp=poolFor(SEL.g,SEL.u,les);
   if(pp.add.length>0){
-    app.appendChild(el('div','note','الدرس ده فيه '+wcount(pp.own.length)+' — كمّلنا من باقي الوحدة لحد '+ar(NQ)+'، وكل كلمات الدرس موجودة.'));
+    app.appendChild(el('div','note',faslnaLessonNote(pp.own.length,pp.add.length,pp.fromGrade,NQ)));
   }else if(pp.own.length>NQ){
     app.appendChild(el('div','note','الدرس ده فيه '+ar(pp.own.length)+' كلمة — الجولة دي بتاخد '+ar(NQ)+' منهم، والجولة اللي بعدها الباقي.'));
   }
@@ -723,8 +726,24 @@ function finish(kind){
 }
 
 /* ---------------- boot ---------------- */
+const WORDS='/games/words-by-lesson.json';
+async function cachePage(){
+ if(!('serviceWorker' in navigator)||!('caches' in window))return;
+ try{const c=await caches.open('faslna-game-pages-v1'),u=location.origin+location.pathname,r=await fetch(u,{cache:'no-cache'});
+ await c.add('/games/lesson-note.js').catch(()=>{});
+ if(r.ok&&r.headers.get('content-type')?.includes('text/html')){const b=await r.text();if(b.includes('<meta name="faslna-game"'))await c.put(u,new Response(b,{headers:{'content-type':'text/html; charset=utf-8'}}));}
+ }catch(_){}
+ try{if(!await navigator.serviceWorker.getRegistration('/'))await navigator.serviceWorker.register('/sw.js',{scope:'/'});}catch(_){}
+}
+
+async function loadWords(){
+ const c=await ('caches' in window?caches.open('faslna-game-words-v1').catch(()=>null):null);
+ try{const r=await fetch(WORDS);if(!r.ok)throw Error('words');const copy=r.clone(),d=await r.json();if(c)await c.put(WORDS,copy).catch(()=>{});return d;}
+ catch(e){const r=c&&await c.match(WORDS);if(r)return r.json();throw e;}
+}
 function boot(){
-  fetch('/games/words-by-lesson.json').then(function(r){return r.json()}).then(function(d){
+  cachePage();
+  loadWords().then(function(d){
     DATA=d||{};indexData();
     var last=get(LASTK);
     if(last){
