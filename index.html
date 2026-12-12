@@ -14,6 +14,10 @@ window.__fcSub=function(Y,path,cb){
   if(has&&Date.now()-t<DAY){try{cb(v)}catch(e){}return function(){}}
   try{return Y.sub(path,function(x){try{localStorage.setItem(key(path),JSON.stringify({v:x,has:true,t:Date.now()}))}catch(e){};cb(x)},function(){if(has){try{cb(v)}catch(e){}}})}catch(e){return function(){}}
 };
+window.__fcSubAdmin=function(Y,path,cb){
+  try{var s=JSON.parse(localStorage.getItem('loc:session')||'null');if(s&&String(s.uid||'').indexOf('local-')===0)return function(){}}catch(e){}
+  return window.__fcSub(Y,path,cb);
+};
 var Q={},T=null,lastY=null;
 function flush(){if(!lastY)return;var ks=Object.keys(Q);for(var i=0;i<ks.length;i++){var p=ks[i],val=Q[p];delete Q[p];try{lastY.set(p,val)}catch(e){}}}
 window.__fcSet=function(Y,path,val){lastY=Y;Q[path]=val;if(T)clearTimeout(T);T=setTimeout(flush,4000);return Promise.resolve()};
