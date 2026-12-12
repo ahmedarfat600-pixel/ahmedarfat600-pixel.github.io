@@ -1,7 +1,7 @@
 /* shared grade -> unit -> lesson picker for the word games */
 (function(){
 var GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
-var MIN_LESSON=6;
+var MIN_LESSON=6,MIN_WORDS=15;
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function btn(label,small){
   var b=el('button',null,label);b.type='button';
@@ -11,6 +11,15 @@ function btn(label,small){
 function on(b){b.style.background='#7c5cd6';b.style.color='#fff';b.style.borderColor='#7c5cd6'}
 function off(b){b.style.background='#fff';b.style.color='#4b2e8f';b.style.borderColor='#d9cdf5'}
 function row(){var d=el('div');d.style.cssText='display:flex;flex-wrap:wrap;gap:6px;margin-top:8px';return d}
+function topUp(words,lessons,u,grade){
+  var out=words.slice(),seen={};
+  out.forEach(function(w){seen[w.en.toLowerCase()]=1});
+  function add(list){list.forEach(function(w){if(out.length>=MIN_WORDS)return;var k=w.en.toLowerCase();if(seen[k])return;seen[k]=1;out.push(w)})}
+  var sameUnit=[];lessons.forEach(function(l){if(String(l.u)!==String(u))return;sameUnit=sameUnit.concat(l.words)});
+  add(sameUnit);
+  if(out.length<MIN_WORDS){var all=[];lessons.forEach(function(l){all=all.concat(l.words)});add(all)}
+  return out;
+}
 function unitWords(lessons,u){var out=[],seen={};lessons.forEach(function(l){if(String(l.u)!==String(u))return;l.words.forEach(function(w){var k=w.en.toLowerCase();if(seen[k])return;seen[k]=1;out.push(w)})});return out}
 function label(l){
   if(!l.l||l.k==='unit')return 'وحدة '+l.u+(l.titleAr?(' · '+l.titleAr):(l.t?(' · '+l.t):''));
@@ -31,12 +40,24 @@ window.fgPick=function(host,data,onDone){
     lRow.textContent='';lTitle.hidden=false;lRow.hidden=false;
     var lessons=data[grade].filter(function(l){return String(l.u)===String(unit)});
     var all=btn('كل دروس الوحدة',true);
-    all.addEventListener('click',function(){onDone(unitWords(data[grade],unit),GN[grade]+' · وحدة '+unit)});
+    all.addEventListener('click',function(){
+      var w=unitWords(data[grade],unit);
+      onDone(topUp(w,data[grade],unit,grade),GN[grade]+' · وحدة '+unit);
+    });
     lRow.appendChild(all);
     lessons.forEach(function(l){
       if(l.words.length<MIN_LESSON)return;
       var b=btn(label(l),true);
-      b.addEventListener('click',function(){onDone(l.words.slice(),GN[grade]+' · '+label(l))});
+      b.addEventListener('click',function(){
+        var own=l.words.slice(),words=topUp(own,data[grade],unit,grade);
+        var lab=GN[grade]+' · '+label(l);
+        if(words.length>own.length){
+          var note=el('div',null,'الدرس ده قصير ('+own.length+' كلمة) — بنكمّل الكلمات من باقي دروس الوحدة عشان اللعبة تبقى '+words.length+' كلمة.');
+          note.style.cssText='font-weight:800;color:#5b3bb8;font-size:13px;margin-top:8px;line-height:1.6';
+          host.appendChild(note);
+          setTimeout(function(){onDone(words,lab)},1200);
+        }else onDone(words,lab);
+      });
       lRow.appendChild(b);
     });
     if(lRow.children.length===1){
@@ -56,7 +77,7 @@ window.fgPick=function(host,data,onDone){
       var all=btn('كل الصف',true);
       all.addEventListener('click',function(){
         var out=[],s2={};data[g].forEach(function(l){l.words.forEach(function(w){var k=w.en.toLowerCase();if(s2[k])return;s2[k]=1;out.push(w)})});
-        onDone(out,GN[g]);
+        onDone(topUp(out,data[g],'',g),GN[g]);
       });
       uRow.appendChild(all);
       units.forEach(function(u){

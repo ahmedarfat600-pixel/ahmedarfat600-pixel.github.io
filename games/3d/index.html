@@ -52,8 +52,13 @@ function menu(){
   app.appendChild(c);
 }
 function start(words){
-  var pool=shuffle((words||[]).slice()).slice(0,N);
-  st={pool:pool,found:0,score:0,round:1,ask:null};
+  var all=shuffle((words||[]).slice());
+  st={all:all,left:all.slice(),pool:[],found:0,score:0,round:1,ask:null,total:all.length};
+  nextBatch();
+}
+function nextBatch(){
+  st.pool=st.left.splice(0,N);
+  st.found=0;
   build();nextAsk();
 }
 function build(){
@@ -91,10 +96,13 @@ function apply(){
     else{el.style.opacity='0';el.style.pointerEvents='none'}
   }
 }
-function hudUp(){hud.textContent=st.found+' من '+N+' · '+st.score+' نقطة'}
+function hudUp(){var done=st.total-st.left.length-st.pool.length+st.found;hud.textContent=done+' من '+st.total+' · '+st.score+' نقطة'}
 function nextAsk(){
   var left=st.pool.filter(function(w){return !w.done});
-  if(!left.length)return finish();
+  if(!left.length){
+    if(st.left.length){st.round++;snd('levelup');setTimeout(nextBatch,500);return}
+    return finish();
+  }
   var pick=left[Math.floor(Math.random()*left.length)];
   st.ask=pick;
   var pr=document.getElementById('pr');

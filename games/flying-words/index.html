@@ -41,13 +41,14 @@ var st=null,raf=0,W=[],L={};
 function start(){
   stage.innerHTML='<div id="msg"></div>';msg=document.getElementById('msg');
   prompt.hidden=false;
-  st={lives:3,score:0,right:0,target:0,t:0,bubs:[],dead:false};
+  st={lives:3,score:0,right:0,target:0,t:0,bubs:[],dead:false,queue:shuffle(W.slice())};
   next();
   loop();
 }
 function next(){
   if(st.dead)return;
-  var pick=W[Math.floor(Math.random()*W.length)];
+  if(!st.queue||!st.queue.length)st.queue=shuffle(W.slice());
+  var pick=st.queue.shift();
   st.target=pick;
   qEl.textContent=pick.ar;
   st.bubs.forEach(function(b){if(b.el.parentNode)b.el.parentNode.removeChild(b.el)});

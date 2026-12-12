@@ -40,14 +40,16 @@ function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 var st=null,W=[],L={};
 function start(){
-  st={rounds:0,score:0,left:0};
+  var order=shuffle(W.slice());
+  st={rounds:0,score:0,left:0,queue:order,total:order.length,seen:0};
   nextRound();
 }
 function nextRound(){
-  if(st.rounds>=3)return end();
+  if(!st.queue.length)return end();
   st.rounds++;
   var picks=[];var seenAr={};
-  shuffle(W.slice()).forEach(function(w){if(picks.length>=PER)return;if(seenAr[w.ar])return;seenAr[w.ar]=1;picks.push(w)});
+  while(st.queue.length&&picks.length<PER){var w=st.queue.shift();if(seenAr[w.ar])continue;seenAr[w.ar]=1;picks.push(w)}
+  st.seen+=picks.length;
   var tiles=[];
   picks.forEach(function(p,i){
     tiles.push({k:'en',id:i,txt:p.en,p:p});
@@ -55,7 +57,7 @@ function nextRound(){
   });
   tiles=shuffle(tiles);
   st.tiles=tiles;st.done=0;st.sel=null;
-  hud.textContent='جولة '+st.rounds+' من ٣ · '+st.score+' نقطة';
+  hud.textContent='جولة '+st.rounds+' · '+st.seen+' من '+st.total+' كلمة · '+st.score+' نقطة';
   app.textContent='';
   var c=mk('section','card');
   c.appendChild(mk('div','title','وصل الكلمتين'));

@@ -77,7 +77,8 @@ function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()
 
 function start(){
   var lv=state.lv,timer=LV[lv].t;
-  var w=POOL[Math.floor(Math.random()*POOL.length)];
+  if(!state.queue||!state.queue.length)state.queue=shuffle(POOL.slice());
+  var w=state.queue.shift();
   var mode=Math.random()<0.5?'en2ar':'ar2en';
   var others=shuffle(POOL.filter(function(x){return x.en!==w.en&&x.ar!==w.ar})).slice(0,3);
   var opts=shuffle([w].concat(others));
