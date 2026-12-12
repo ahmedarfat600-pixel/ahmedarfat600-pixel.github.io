@@ -22,12 +22,13 @@ nf.addEventListener('message',function(e){var d=e.data||{};
   if(d.type==='prefetch-progress')out.textContent='بننزّل الصوت... '+d.done+' من '+d.total;
   if(d.type==='prefetch-done')out.textContent=d.ok?('خلص — كل الصوت على الجهاز ('+d.done+' ملف). المنصة بقت شغالة من غير نت.'):('نزّلنا '+d.done+' من '+d.total+' ملف. جرّب الزرار تاني عشان نكمّل.');
 });
-nf.ready.then(function(reg){
-  btn.addEventListener('click',function(){
+btn.addEventListener('click',function(){
+  out.textContent='بنبدأ...';
+  nf.ready.then(function(reg){
     var c=nf.controller||reg.active;
-    if(!c){out.textContent='استنى ثانية وحاول تاني.';return}
-    out.textContent='بنبدأ...';c.postMessage({type:'prefetch-audio'});
-  });
+    if(!c){out.textContent='التطبيق لسه بيثبّت — استنى ثانية وحاول تاني.';return}
+    c.postMessage({type:'prefetch-audio'});
+  }).catch(function(){out.textContent='مش قادر أبدأ التحميل. جرّب تحدّث الصفحة.'});
 });
 })();
 </script>
