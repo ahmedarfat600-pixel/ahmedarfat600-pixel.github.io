@@ -32,6 +32,7 @@ html.rm .opt,html.rm .chip{transition:none!important}
 </style></head><body>
 <div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><div id="hud"></div></div>
 <main id="app"></main>
+<script src="/games/picker.js"></script>
 <script>
 (function(){
 try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
@@ -41,7 +42,7 @@ function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTi
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 var RM=document.documentElement.classList.contains('rm');
-var W={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var L={};
 var GOAL=10;
 var st=null,cv=null,ctx=null,track=null,raf=0,dpr=1,Wpx=360,Hpx=300;
 
@@ -108,9 +109,9 @@ function step(ts){
   }
   render();
 }
-function start(g){
-  var pool=W[g]||[];
-  st={g:g,you:0,riv:0,dispYou:0,dispRiv:-0.012,score:0,asked:0,pool:shuffle(pool.slice()),i:0,busy:false};
+function start(words,label){
+  var pool=words||[];
+  st={lbl:label||'',you:0,riv:0,dispYou:0,dispRiv:-0.012,score:0,asked:0,pool:shuffle(pool.slice()),i:0,busy:false};
   buildUI();
   nextQ();
 }
@@ -139,11 +140,11 @@ function hudUp(){
   hud.textContent='أنت '+st.you+' · الخصم '+st.riv+' (من '+GOAL+')';
 }
 function nextQ(){
-  if(st.i>=st.pool.length)st.pool=shuffle(W[st.g].slice()),st.i=0;
+  if(st.i>=st.pool.length)st.pool=shuffle(st.pool.slice()),st.i=0;
   var w=st.pool[st.i++];
   st.ask=w;
-  var sameAr={};W[st.g].forEach(function(x){if(x.ar===w.ar)sameAr[x.en]=1});
-  var others=shuffle(W[st.g].filter(function(x){return x.en!==w.en&&x.ar!==w.ar&&!sameAr[x.en]})).slice(0,3);
+  var sameAr={};st.pool.forEach(function(x){if(x.ar===w.ar)sameAr[x.en]=1});
+  var others=shuffle(st.pool.filter(function(x){return x.en!==w.en&&x.ar!==w.ar&&!sameAr[x.en]})).slice(0,3);
   var opts=shuffle([w].concat(others));
   document.querySelector('.q span').textContent=w.ar;
   var box=document.getElementById('opts');box.textContent='';
@@ -194,19 +195,13 @@ function menu(){
   var c=mk('div','card');
   c.appendChild(mk('div','title','سباق العربيات'));
   c.appendChild(mk('div','sub','جاوب صح وعربيتك تتقدم خطوة، وأي غلطة الخصم بيسبقك. أول واحد يوصل ١٠ خطوات يكسب.'));
-  var chips=mk('div','chips');
-  ['prep1','prep2','prep3','prim6'].forEach(function(g){
-    if(!W[g]||!W[g].length)return;
-    var b=mk('button','chip',GN[g]||g);b.type='button';
-    b.addEventListener('click',function(){snd('tap');start(g)});
-    chips.appendChild(b);
-  });
-  c.appendChild(chips);
+  var host=mk('div');c.appendChild(host);
+  fgPick(host,L,function(words,label){snd('tap');start(words,label)});
   app.appendChild(c);
 }
-fetch('/games/race/words.json').then(function(r){return r.json()}).then(function(d){
-  W=d||{};
-  var any=false;for(var k in W){if(W[k]&&W[k].length>20)any=true}
+fetch('/games/words-by-lesson.json').then(function(r){return r.json()}).then(function(d){
+  L=d||{};
+  var any=false;for(var k in L){if(L[k]&&L[k].length)any=true}
   if(!any)throw 0;
   menu();
 }).catch(function(){app.textContent='';app.appendChild(mk('div','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});

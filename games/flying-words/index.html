@@ -26,6 +26,7 @@ body{height:100dvh;display:flex;flex-direction:column}
 <div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hud"></span></div>
 <div id="prompt" hidden><div class="k">اختار الكلمة اللي معناها</div><div class="q" id="q"></div></div>
 <div id="stage"><div id="msg"></div></div>
+<script src="/games/picker.js"></script>
 <script>
 (function(){
 try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
@@ -36,7 +37,7 @@ function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').repla
 function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-var st=null,raf=0,W=[],W2={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var st=null,raf=0,W=[],L={};
 function start(){
   stage.innerHTML='<div id="msg"></div>';msg=document.getElementById('msg');
   prompt.hidden=false;
@@ -131,20 +132,13 @@ function menu(){
   c.appendChild(mk('div','title','كلمات بتطير'));
   c.appendChild(mk('div','sub','كلمة عربية فوق، والكلمات الإنجليزية بتطلع لفوق. دوس على الكلمة الصح قبل ما تفوت. عندك ٣ قلوب.'));
   c.appendChild(mk('div','sub','اختار صفك الأول:'));
-  var chips=mk('div');chips.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:12px';
-  ['prep1','prep2','prep3','prim6'].forEach(function(g){
-    if(!W2[g]||W2[g].length<20)return;
-    var gb=mk('button',null,GN[g]);gb.type='button';
-    gb.style.cssText='min-height:44px;padding:8px 14px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:15px;color:#4b2e8f';
-    gb.addEventListener('click',function(){snd('tap');W=W2[g];start()});
-    chips.appendChild(gb);
-  });
-  c.appendChild(chips);
+  var host=mk('div');c.appendChild(host);
+  fgPick(host,L,function(words,label){snd('tap');W=words;start()});
   stage.appendChild(c);
 }
-fetch('/games/words-by-grade.json').then(function(r){return r.json()}).then(function(d){
-  W2=d||{};
-  var any=false;for(var k in W2){if(W2[k]&&W2[k].length>20)any=true}
+fetch('/games/words-by-lesson.json').then(function(r){return r.json()}).then(function(d){
+  L=d||{};
+  var any=false;for(var k in L){if(L[k]&&L[k].length)any=true}
   if(!any)throw 0;
   menu();
 }).catch(function(){stage.innerHTML='';stage.appendChild(mk('div','card','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'))});

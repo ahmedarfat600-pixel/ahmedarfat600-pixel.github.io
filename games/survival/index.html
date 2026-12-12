@@ -54,13 +54,14 @@ html.rm .fx-pop,html.rm .fx-shake{animation:none}
 <div id="bar"><i></i></div>
 <main id="app"></main>
 <div id="flash"></div>
+<script src="/games/picker.js"></script>
 <script>
 (function(){
 var RM='faslna-rm';
 try{if(localStorage.getItem(RM)==='1'||(localStorage.getItem(RM)===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
 var K='fd-g-survival';
 var app=document.getElementById('app'),heartsEl=document.getElementById('hearts'),scoreEl=document.getElementById('score'),barEl=document.querySelector('#bar i'),flash=document.getElementById('flash');
-var POOL=[],GR={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'},state=null,LV={easy:{t:12000,n:'سهل'},mid:{t:9000,n:'متوسط'},hard:{t:6000,n:'صعب'}};
+var POOL=[],L={},CHOSEN='',GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'},state=null,LV={easy:{t:12000,n:'سهل'},mid:{t:9000,n:'متوسط'},hard:{t:6000,n:'صعب'}};
 function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 var A={},cur=null,on=true;
@@ -168,15 +169,17 @@ function menu(){
   var c=el('section','card center');
   c.appendChild(el('div','title','نجاة الكلمات'));
   c.appendChild(el('div','sub','٣ قلوب. كل إجابة صح بتزوّد النقاط، وكل غلطة بتاخد قلب. الوقت بيقلّي كل ما تكمّل.'));
-  c.appendChild(el('div','sub','اختار صفك:'));
-  var gr=el('div','lv');gr.style.flexWrap='wrap';
-  ['prep1','prep2','prep3','prim6'].forEach(function(g){
-    if(!GR[g]||GR[g].length<8)return;
-    var gb=el('button',(state&&state.g===g)?'on':'',GN[g]);
-    gb.addEventListener('click',function(){snd('tap');state={g:g,lv:(state&&state.lv)||'easy'};POOL=GR[g];menu()});
-    gr.appendChild(gb);
-  });
-  c.appendChild(gr);
+  if(POOL.length){
+    var lbl=el('div','sub','اخترت: '+CHOSEN);
+    lbl.style.cssText='font-weight:800;color:#5b3bb8;font-size:14px;margin-top:8px';
+    c.appendChild(lbl);
+    var chg=el('button','btn ghost','تغيير الدرس');chg.type='button';chg.style.marginTop='8px';
+    chg.addEventListener('click',function(){snd('tap');POOL=[];CHOSEN='';menu()});
+    c.appendChild(chg);
+  }else{
+    var host=el('div');c.appendChild(host);
+    fgPick(host,L,function(words,label){snd('tap');POOL=words;CHOSEN=label;menu()});
+  }
   c.appendChild(el('div','sub','اختار السرعة:'));
   var lv=el('div','lv');
   ['easy','mid','hard'].forEach(function(k){
@@ -186,7 +189,7 @@ function menu(){
   });
   c.appendChild(lv);
   var go=el('button','btn','يلا نبدأ');go.style.marginTop='14px';
-  go.addEventListener('click',function(){if(!state||!state.g)return;snd('tap');POOL=GR[state.g];run(state.lv||'easy')});
+  go.addEventListener('click',function(){if(!POOL.length)return;snd('tap');run((state&&state.lv)||'easy')});
   c.appendChild(go);
   var best=load().best||0;
   if(best)c.appendChild(el('div','sub','أفضل نتيجة: '+best));
@@ -194,11 +197,11 @@ function menu(){
   hearts(3);setScore(0);
 }
 function boot(){
-  fetch('/games/words-by-grade.json').then(function(r){return r.json()}).then(function(d){
-    GR=d||{};
-    var any=false;for(var k in GR){if(GR[k]&&GR[k].length>8)any=true}
+  fetch('/games/words-by-lesson.json').then(function(r){return r.json()}).then(function(d){
+    L=d||{};
+    var any=false;for(var k in L){if(L[k]&&L[k].length)any=true}
     if(!any)throw 0;
-    POOL=GR.prep1||[];
+    POOL=[];
     menu();
   }).catch(function(){
     app.textContent='';app.appendChild(el('section','card center','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'));
