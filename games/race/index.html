@@ -414,7 +414,7 @@ function startRace(){const qs=questionsFor(SEL.g,lessonAt(SEL.g,SEL.l),4);if(qs.
  who.append(el('small',null,'محاولة كل '+ar(G.opp.pace/1000)+' ث'));nb.innerHTML='<span class="nl">نيترو</span><div class="nb"><div class="nf"></div></div>';f.append(who,nb);G.nb=nb;
  app.replaceChildren(topRow(true),drawTrack(false),q,opts,fb,f);showQ();motor(true);scheduleOpp(G);}
 function showQ(){G.locked=false;G.qStart=performance.now();const q=G.qs[G.i];G.fb.className='fb';G.fb.textContent='';
- G.q.replaceChildren(el('div','qh',G.tie?'سؤال التعادل':'معنى الكلمة'),el('div','qt',q.w.ar),el('div','qs',G.tie?'أول إجابة صح تكسب':'السؤال '+ar(G.count+1)+' · باقي '+ar(STEPS-G.me)+' للوصول'));
+ G.q.replaceChildren(el('div','qh',G.tie?'سؤال التعادل':'معنى الكلمة'),el('div','qt',q.w.ar),el('div','qs',G.tie?'أول إجابة صح تكسب':'الكلمة '+ar(G.i+1)+' من '+ar(G.qs.length)+' · باقي '+ar(STEPS-G.me)+' للوصول'));
  G.opts.replaceChildren(...q.opts.map(o=>{const b=button('','opt',()=>answer(b,o===q.w));b.append(el('span','wd',o.en));b.dataset.right=o===q.w?'1':'0';return b;}));}
 function move(k,delta){G[k]=Math.min(STEPS,G[k]+delta);const c=G[k+'Car'];c.style.setProperty('--p',G[k]/STEPS);c.classList.remove('spin','hop');void c.offsetWidth;c.classList.add('spin','hop');G.tally.querySelectorAll('b')[k==='me'?0:1].textContent=nz(G[k]);}
 function scheduleOpp(r){clearTimeout(r.bot);r.bot=setTimeout(()=>{if(G!==r||!r.live)return;
@@ -440,7 +440,7 @@ function finish(win){const r=G;if(!r?.live)return;r.live=false;clearTimeout(r.bo
  setTimeout(()=>{if(G===r)showEnd(win,r)},rm?350:1200);}
 function seconds(s){return s===null?'لسه مفيش':ar(Math.max(.1,s).toFixed(1).replace(/\.0$/,'').replace('.','٫'))+' ث';}
 function showEnd(win,r){app.className='race-end';const e=el('div','end'),car=el('div','win');car.innerHTML=carSvg(win?'me':'op');e.append(car,el('h1','head',win?'كسبت السباق!':r.opp.name+' وصل خط النهاية قبلك'),el('div','best',nz(r.score)+' نقطة'));
- const stats=el('div','cards3');for(const [k,v] of [['الوقت الكلي',seconds(r.elapsed)],['إجابات صح',nz(r.right)+' من '+nz(r.count)],['أسرع إجابة',seconds(r.fast)]]){const c=el('div','c');c.append(el('div','v',v),el('div','k',k));stats.append(c);}e.append(stats,el('div','sub','عربيتك وصلت '+nz(r.me)+' من ١٠ خطوات'+(r.nitroSteps?'، منها '+ar(r.nitroSteps)+' بالنيترو.':'.')));
+ const stats=el('div','cards3');for(const [k,v] of [['الوقت الكلي',seconds(r.elapsed)],['إجابات صح',nz(r.right)+' من '+nz(r.count)],['أسرع إجابة',seconds(r.fast)]]){const c=el('div','c');c.append(el('div','v',v),el('div','k',k));stats.append(c);}e.append(stats,el('div','sub','بنك كلمات السباق: '+ar(r.qs.length)+' كلمة'),el('div','sub','عربيتك وصلت '+nz(r.me)+' من ١٠ خطوات'+(r.nitroSteps?'، منها '+ar(r.nitroSteps)+' بالنيترو.':'.')));
  if(r.wrong.length){const w=el('section','wrongs');w.append(el('h3',null,'الكلمات اللي غلطت فيها'));for(const x of r.wrong){const row=el('div','w');row.append(el('span','ar',x.ar),el('span','en',x.en));w.append(row);}e.append(w);}
  e.append(button('العب تاني ضد نفس الخصم','big',countdown),button('غيّر الخصم','ghost',renderStart));const a=el('a','ghost','ارجع للألعاب');a.href='/#/games';e.append(a);app.replaceChildren(topRow(false),e);}
 addEventListener('pagehide',()=>{if(G){G.live=false;clearTimeout(G.bot);}motor(false);});
