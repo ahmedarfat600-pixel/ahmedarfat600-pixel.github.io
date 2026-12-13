@@ -38,7 +38,12 @@ window.fgPick=function(host,data,onDone){
   [uTitle,uRow,lTitle,lRow].forEach(function(n){n.style.cssText='font-weight:800;color:#6b5b8f;font-size:13px;margin-top:10px';if(n===uRow||n===lRow)n.style.cssText='display:flex;flex-wrap:wrap;gap:6px;margin-top:6px';n.hidden=true;host.appendChild(n)});
   function drawLessons(){
     lRow.textContent='';lTitle.hidden=false;lRow.hidden=false;
-    var lessons=data[grade].filter(function(l){return String(l.u)===String(unit)});
+    var lessons=data[grade].filter(function(l){return String(l.u)===String(unit)}).slice().sort(function(a,b){
+      var la=parseInt(a.l,10),lb=parseInt(b.l,10);
+      if(isNaN(la))la=0;if(isNaN(lb))lb=0;
+      if(la!==lb)return la-lb;
+      return String(a.t||'').localeCompare(String(b.t||''),'ar');
+    });
     var all=btn('كل دروس الوحدة',true);
     all.addEventListener('click',function(){
       var w=unitWords(data[grade],unit);

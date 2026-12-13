@@ -74,6 +74,8 @@ function build(){
     c.style.transform='rotateY('+(i*STEP)+'deg) translateZ(170px)';c.dataset.i=i;
     var inn=mk('div','in');
     var f=mk('div','f',w.en),b=mk('div','b',w.ar);
+    var n=String(w.en).length;if(n>17)f.style.fontSize=(n>21?'12.5px':'14px');
+    if(String(w.ar).length>20)b.style.fontSize='15px';
     inn.appendChild(f);inn.appendChild(b);c.appendChild(inn);
     c.dataset.en=w.en;c.dataset.ar=w.ar;
     ring.appendChild(c);
@@ -148,7 +150,7 @@ function finish(){
   app.appendChild(box);
 }
 fetch('/games/words-by-lesson.json').then(function(r){return r.json()}).then(function(d){
-  L={};(function(){for(var k in (d||{})){L[k]=(d[k]||[]).map(function(l){return {id:l.id,u:l.u,l:l.l,t:l.t,titleAr:l.titleAr,k:l.k,words:(l.words||[]).filter(function(w){return w&&w.en&&w.ar&&String(w.en).length<18})}})}})();
+  L={};(function(){for(var k in (d||{})){L[k]=(d[k]||[]).map(function(l){return {id:l.id,u:l.u,l:l.l,t:l.t,titleAr:l.titleAr,k:l.k,words:(l.words||[]).filter(function(w){return w&&w.en&&w.ar})}})}})();
   var any=false;for(var k2 in L){if(L[k2].length)any=true}
   if(!any)throw 0;
   menu();
