@@ -36,6 +36,7 @@ html.rm .shake,html.rm .hit{animation:none}
 </style></head><body>
 <div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hearts"></span></div>
 <main id="app"></main>
+<script src="/games/lesson-note.js"></script>
 <script src="/games/picker.js"></script>
 <script>
 (function(){
@@ -56,21 +57,34 @@ function genQs(words){
     var en2ar=Math.random()<0.5;
     var opts=en2ar?[w.ar].concat(d.map(function(x){return x.ar})):[w.en].concat(d.map(function(x){return x.en}));
     shuffle(opts);
-    out.push({q:(en2ar?'اختار المعنى الصح: ':'اختار الكلمة الإنجليزية: ')+(en2ar?w.en:w.ar),o:opts,a:opts.indexOf(en2ar?w.ar:w.en)});
+    out.push({k:w.en,q:(en2ar?'اختار المعنى الصح: ':'اختار الكلمة الإنجليزية: ')+(en2ar?w.en:w.ar),o:opts,a:opts.indexOf(en2ar?w.ar:w.en)});
   });
   return out;
 }
-var st=null,Q=[],BANK=[],L={},BANKS={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var st=null,Q=[],BANK=[],L={},BANKS={},SEEN={},GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+function qkey(x){return (x&&(x.k||x.q))||''}
+function lessonTotal(){var n=0;BANK.forEach(function(x){if(x&&x.k)n++});return n}
+function lessonSeen(){var n=0;BANK.forEach(function(x){if(x&&x.k&&SEEN[x.k])n++});return n}
 function start(mode){
-  var src=(mode==='challenge'?Q:(BANK.length>=4?BANK:Q)).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
-  if(src.length<4)src=Q;
-  st={hp:HP,lives:3,score:0,pool:shuffle(src.slice()).slice(0,12),i:0};
+  var lesson=(mode!=='challenge'&&BANK.length>=4);
+  var base=(lesson?BANK:Q).filter(function(x){return x&&x.q&&x.o&&x.o.length>=3&&typeof x.a==='number'});
+  var pool;
+  if(lesson){
+    var unseen=base.filter(function(x){return !SEEN[qkey(x)]});
+    if(!unseen.length){SEEN={};unseen=base.slice()}
+    pool=shuffle(unseen.slice()).slice(0,12);
+  }else{
+    pool=shuffle(base.slice()).slice(0,12);
+  }
+  if(!lesson&&pool.length<4)pool=shuffle(Q.slice()).slice(0,12);
+  st={hp:HP,lives:3,score:0,pool:pool,i:0,lesson:lesson};
   ask();
 }
 function hearts(){heartsEl.textContent='';for(var i=0;i<3;i++)heartsEl.appendChild(document.createTextNode(i<st.lives?'♥':'♡'))}
 function ask(){
   if(st.i>=st.pool.length)return win();
   var q=st.pool[st.i];
+  if(st.lesson&&q.k)SEEN[q.k]=1;
   app.textContent='';
   var b=mk('section','card boss');
   var face=mk('div','face');
@@ -122,6 +136,11 @@ function end(title,msg,btnLabel){
   var c=mk('section','card');c.style.textAlign='center';
   c.appendChild(mk('div','title',title));
   c.appendChild(mk('div','sub',msg));
+  if(st&&st.lesson){
+    var tot=lessonTotal(),got=lessonSeen();
+    var cl=mk('div','sub',(got>=tot?'غطّينا كل كلمات الدرس ده ('+tot+' كلمة) — الجولة الجاية بتبدأ من الأول.':'غطّينا '+got+' من '+tot+' كلمة في الدرس ده — الجولة الجاية بتكمّل اللي فاضل.'));
+    cl.style.marginTop='8px';c.appendChild(cl);
+  }
   var b=mk('button','btn',btnLabel);b.type='button';b.style.marginTop='14px';
   b.addEventListener('click',function(){snd('tap');start()});c.appendChild(b);
   var a=mk('a','btn ghost','رجوع للألعاب');a.href='/#/games';a.style.display='block';a.style.lineHeight='54px';a.style.marginTop='10px';a.style.textDecoration='none';a.style.textAlign='center';c.appendChild(a);
@@ -135,7 +154,7 @@ function menu(){
   c.appendChild(mk('div','title','معركة الزعيم'));
   c.appendChild(mk('div','sub','الزعيم عنده ١٠٠ نقطة حياة. كل إجابة صح بتاخد منه ٢٠. عندك ٣ قلوب — كل غلطة بتاخد قلب.'));
   var host=mk('div');c.appendChild(host);
-  fgPick(host,L,function(words,label){snd('tap');BANK=genQs(words);start('pick')});
+  fgPick(host,L,function(words,label){snd('tap');SEEN={};BANK=genQs(words);start('pick')});
   if(BANKS.challenge&&BANKS.challenge.length>=10){
     var ch=mk('button','btn ghost','تحدي (أسئلة أصعب)');ch.type='button';ch.style.marginTop='12px';
     ch.addEventListener('click',function(){snd('tap');start('challenge')});
