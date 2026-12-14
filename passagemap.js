@@ -122,6 +122,9 @@
         var one = byUnit[lessons[0]].slice();
         if (one.length > 1) {
           one.sort(function (a, b) { return (b.x || '').length - (a.x || '').length; });
+          /* the reading is the long text of the lesson; a model or a short
+             dialogue in the same lesson is not the passage to show */
+          if ((one[0].x || '').length >= (one[1].x || '').length * 1.4) one = one.slice(0, 1);
         }
         list = one;
       } else if (false) {
