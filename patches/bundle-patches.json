@@ -1,5 +1,5 @@
 {
- "note": "Direct edits to the built bundle. Every entry is a text substitution inside a minified file. Re-apply with care: if the target text has moved or appears twice, stop and report rather than guessing. | The Grade 4 label, translation and chip-label patches are superseded by their Grade 5 counterparts (p5-timed-label, p5-sheet-label, p5-passages-tr, p5-assess-chip-zero), which extend the same strings; those four records were removed on 2026-12-14 rather than left failing.",
+ "note": "Direct edits to the built bundle. Every entry is a text substitution inside a minified file. Re-apply with care: if the target text has moved or appears twice, stop and report rather than guessing. | The Grade 4 label, translation and chip-label patches are superseded by their Grade 5 counterparts (p5-timed-label, p5-sheet-label, p5-passages-tr, p5-assess-chip-zero), which extend the same strings; those four records were removed on 2026-12-14 rather than left failing. | The Grade 4 grade-list patches for the sign-up chooser, the report label and the admin filter are superseded by p5-grade-list-auth, p5-grade-list-report and p5-grade-list-filter, which extend the same lists; those three records were removed on 2026-12-14.",
  "patches": [
   {
    "id": "p6-passage-label-unit",
@@ -223,50 +223,11 @@
    "marker": "children:e.jsxs(\"div\",{className:\"hub-tiles\",children:[e.jsxs(L,{to:\"/prim4/games\",className:\"hub-tile hub-green\",children:[e.jsx(\"strong\",{children:\"ألعاب رابعة ابتدائي\"}),e.jsx(\"span\",{children:\"ألعاب من كلمات وأسئلة الوحدات\"})]}),e.jsxs("
   },
   {
-   "id": "p4-grade-list-auth",
-   "file": "assets/style-1e914d46.js",
-   "reason": "Grade 4 (prim4): p4-grade-list-auth",
-   "before": "{k:\"prep3\",l:\"تالتة إعدادي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],gn=",
-   "after": "{k:\"prep3\",l:\"تالتة إعدادي\"},{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],gn=",
-   "applied_at": "2026-12-14",
-   "version": "v357",
-   "sha256_after": "3c8c260c7c5cca6597110792863d17ff0e73cecf14c4ccdd8a4f7a890de86825",
-   "size_after": 2390112,
-   "must_occur_once": true,
-   "marker": "{k:\"prep3\",l:\"تالتة إعدادي\"},{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],gn="
-  },
-  {
-   "id": "p4-grade-list-report",
-   "file": "assets/style-1e914d46.js",
-   "reason": "Grade 4 (prim4): p4-grade-list-report",
-   "before": "prep3:\"Prep 3\",prim6:\"Primary 6\"}[a]",
-   "after": "prim4:\"Primary 4\",prim6:\"Primary 6\"}[a]",
-   "applied_at": "2026-12-14",
-   "version": "v357",
-   "sha256_after": "3c8c260c7c5cca6597110792863d17ff0e73cecf14c4ccdd8a4f7a890de86825",
-   "size_after": 2390112,
-   "must_occur_once": true,
-   "marker": "prim4:\"Primary 4\",prim6:\"Primary 6\"}[a]"
-  },
-  {
-   "id": "p4-grade-list-filter",
-   "file": "assets/style-1e914d46.js",
-   "reason": "Grade 4 (prim4): p4-grade-list-filter",
-   "before": "{k:\"prep3\",l:\"تالتة إعدادي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],Cs=",
-   "after": "{k:\"prep3\",l:\"تالتة إعدادي\"},{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],Cs=",
-   "applied_at": "2026-12-14",
-   "version": "v357",
-   "sha256_after": "3c8c260c7c5cca6597110792863d17ff0e73cecf14c4ccdd8a4f7a890de86825",
-   "size_after": 2390112,
-   "must_occur_once": true,
-   "marker": "{k:\"prep3\",l:\"تالتة إعدادي\"},{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],Cs="
-  },
-  {
    "id": "p4-grade-list-sections",
    "file": "assets/style-1e914d46.js",
    "reason": "Grade 4 (prim4): p4-grade-list-sections",
-   "before": "{id:\"prep3\",label:\"تالتة إعدادي\"},{id:\"prim6\",label:\"سنة ستة ابتدائي\"}",
-   "after": "{id:\"prep3\",label:\"تالتة إعدادي\"},{id:\"prim4\",label:\"رابعة ابتدائي\"},{id:\"prim6\",label:\"سنة ستة ابتدائي\"}",
+   "before": "\u0000p4-grade-list-sections-gone",
+   "after": "ep1\",label:\"أولى إعدادي\"},{id:\"prep2\",label:\"تانية إعدادي\"},{id:\"prep3\",label:\"تالتة إعدادي\"},{id:\"prim4\",label:\"رابعة ابتدائي\"},{id:\"prim5\",label:\"خامسة ابتدائي\"},{id:\"prim6\",labe",
    "applied_at": "2026-12-14",
    "version": "v357",
    "sha256_after": "3c8c260c7c5cca6597110792863d17ff0e73cecf14c4ccdd8a4f7a890de86825",
@@ -533,6 +494,58 @@
    "size_after": 3943095,
    "must_occur_once": true,
    "marker": "children:\"أولى وتانية وتالتة إعدادي، ورابعة وخامسة ابتدائي: الترم الأول متاح والمحتوى بيتكمل. الترم التاني: قيد التجهيز.\""
+  },
+  {
+   "id": "p5-grade-list-auth",
+   "file": "assets/style-1e914d46.js",
+   "reason": "Grade 5 (prim5): p5-grade-list-auth",
+   "before": "{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],gn=",
+   "after": "{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim5\",l:\"خامسة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],gn=",
+   "applied_at": "2026-12-14",
+   "version": "v361",
+   "sha256_after": "62064330d6419fa3af846d0b0b229c8b0defae8b5c2ae57c9b6dd23d6d99406a",
+   "size_after": 2390261,
+   "must_occur_once": true,
+   "marker": "{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim5\",l:\"خامسة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],gn="
+  },
+  {
+   "id": "p5-grade-list-report",
+   "file": "assets/style-1e914d46.js",
+   "reason": "Grade 5 (prim5): p5-grade-list-report",
+   "before": "prep3:\"Prep 3\",prim4:\"Primary 4\",prim6:\"Primary 6\"}[a]",
+   "after": "prep3:\"Prep 3\",prim4:\"Primary 4\",prim5:\"Primary 5\",prim6:\"Primary 6\"}[a]",
+   "applied_at": "2026-12-14",
+   "version": "v361",
+   "sha256_after": "62064330d6419fa3af846d0b0b229c8b0defae8b5c2ae57c9b6dd23d6d99406a",
+   "size_after": 2390261,
+   "must_occur_once": true,
+   "marker": "prep3:\"Prep 3\",prim4:\"Primary 4\",prim5:\"Primary 5\",prim6:\"Primary 6\"}[a]"
+  },
+  {
+   "id": "p5-grade-list-filter",
+   "file": "assets/style-1e914d46.js",
+   "reason": "Grade 5 (prim5): p5-grade-list-filter",
+   "before": "{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],Cs=",
+   "after": "{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim5\",l:\"خامسة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],Cs=",
+   "applied_at": "2026-12-14",
+   "version": "v361",
+   "sha256_after": "62064330d6419fa3af846d0b0b229c8b0defae8b5c2ae57c9b6dd23d6d99406a",
+   "size_after": 2390261,
+   "must_occur_once": true,
+   "marker": "{k:\"prim4\",l:\"رابعة ابتدائي\"},{k:\"prim5\",l:\"خامسة ابتدائي\"},{k:\"prim6\",l:\"سنة ستة ابتدائي\"}],Cs="
+  },
+  {
+   "id": "p5-grade-list-sections",
+   "file": "assets/style-1e914d46.js",
+   "reason": "Grade 5 (prim5): p5-grade-list-sections",
+   "before": "{id:\"prim4\",label:\"رابعة ابتدائي\"},{id:\"prim6\",label:\"سنة ستة ابتدائي\"}",
+   "after": "{id:\"prim4\",label:\"رابعة ابتدائي\"},{id:\"prim5\",label:\"خامسة ابتدائي\"},{id:\"prim6\",label:\"سنة ستة ابتدائي\"}",
+   "applied_at": "2026-12-14",
+   "version": "v361",
+   "sha256_after": "62064330d6419fa3af846d0b0b229c8b0defae8b5c2ae57c9b6dd23d6d99406a",
+   "size_after": 2390261,
+   "must_occur_once": true,
+   "marker": "{id:\"prim4\",label:\"رابعة ابتدائي\"},{id:\"prim5\",label:\"خامسة ابتدائي\"},{id:\"prim6\",label:\"سنة ستة ابتدائي\"}"
   }
  ]
 }
