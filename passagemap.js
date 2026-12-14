@@ -51,7 +51,7 @@
     h.textContent = 'القطعة: ' + entry.title + (entry.page ? ' — صفحة ' + entry.page + ' في كتاب الطالب' : '');
     style(h, { fontWeight: '800', fontSize: '14px', color: '#8a6d1f', marginBottom: '8px' });
     d.appendChild(h);
-    var ps = String(entry.text || '').split(/\n{2,}/);
+    var ps = String(entry.text || '').split(/\n+/);
     for (var i = 0; i < ps.length; i++) {
       var seg = ps[i].trim();
       if (!seg) continue;
