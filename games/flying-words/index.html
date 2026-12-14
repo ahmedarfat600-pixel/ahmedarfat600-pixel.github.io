@@ -148,7 +148,7 @@ function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 let fxOn=get('fd-fx')!=='0';
 /* ---------------- data + selection ---------------- */
 var DATA=null,SEL=null;
-var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي'};
+var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي'};
 const NQ=15,LASTK='fas-fly-last';
 function gLabel(g){return GRADES[g]||g}
 function unitsOf(g){var out=[],seen={};DATA[g].forEach(function(l){if(!seen[l.u]){seen[l.u]=1;out.push(l.u)}});return out}
