@@ -1,7 +1,7 @@
-/* فصلنا passage map: on a question sheet that belongs to a reading lesson, show that
-   lesson's passage above its questions. Data comes from passage-map.json (scraped from
-   the app's own passage screens). Only inserted when exactly one passage matches
-   grade + unit + lesson; anything ambiguous is left untouched. */
+/* فصلنا passage map: put a reading lesson's passage directly above the questions
+   of the sheet that asks about it. Data: passage-map.json (English text only),
+   scraped from the app's own passage screens. Inserted only on a confident match;
+   anything ambiguous is left untouched. */
 (function () {
   if (window.__fdPassageMap) return;
   window.__fdPassageMap = 1;
@@ -26,40 +26,59 @@
     var chips = document.querySelectorAll('.hub-chips button');
     var on = null;
     for (var i = 0; i < chips.length; i++) {
-      if (chips[i].className.indexOf('is-on') >= 0 || chips[i].className.indexOf('on') >= 0) { on = chips[i]; break; }
+      var c = chips[i].className || '';
+      if (c.indexOf('is-on') >= 0 || /(^|\s)on(\s|$)/.test(c)) { on = chips[i]; break; }
     }
     if (!on && chips.length) on = chips[0];
     if (!on) return null;
     var t = on.innerText || '';
     var n = /(\d+)/.exec(t);
     if (!n) return null;
-    var review = /مراجعة|review/i.test(t);
-    return (review ? 'r' : 'u') + n[1];
+    return (/مراجعة|review/i.test(t) ? 'r' : 'u') + n[1];
   }
 
-  function style(el, s) { for (var k in s) el.style[k] = s[k]; }
+  function words(s) {
+    var out = {}, m, re = /[A-Za-z]{4,}/g;
+    while ((m = re.exec(s || ''))) out[m[0].toLowerCase()] = 1;
+    return out;
+  }
+
+  function score(passageText, sheetText) {
+    var pw = words(passageText), sw = words(sheetText), n = 0;
+    for (var k in pw) if (sw[k]) n++;
+    return n;
+  }
+
+  function pick(list, sheetText) {
+    if (!list || !list.length) return null;
+    if (list.length === 1) return list[0];
+    var best = null, bestS = -1, secondS = -1;
+    for (var i = 0; i < list.length; i++) {
+      var s = score(list[i].x, sheetText);
+      if (s > bestS) { secondS = bestS; bestS = s; best = list[i]; }
+      else if (s > secondS) secondS = s;
+    }
+    if (bestS >= 5 && bestS >= secondS * 1.6) return best;
+    return null;
+  }
 
   function block(entry) {
     var d = document.createElement('div');
     d.setAttribute('data-fd-passage', '1');
     d.setAttribute('dir', 'ltr');
-    style(d, { background: '#fffaf0', border: '2px solid #f0e2c4', borderRadius: '16px',
-      padding: '14px 16px', margin: '10px 0 14px', textAlign: 'left', color: '#2b2340',
-      fontFamily: 'inherit', lineHeight: '1.75' });
+    d.style.cssText = 'background:#fffaf0;border:2px solid #f0e2c4;border-radius:16px;padding:14px 16px;' +
+      'margin:10px 0 14px;text-align:left;color:#2b2340;line-height:1.75';
     var h = document.createElement('div');
     h.setAttribute('dir', 'rtl');
-    h.textContent = 'القطعة: ' + entry.title + (entry.page ? ' — صفحة ' + entry.page + ' في كتاب الطالب' : '');
-    style(h, { fontWeight: '800', fontSize: '14px', color: '#8a6d1f', marginBottom: '8px' });
+    h.textContent = 'القطعة: ' + entry.t + (entry.p ? ' — صفحة ' + entry.p : '');
+    h.style.cssText = 'font-weight:800;font-size:14px;color:#8a6d1f;margin-bottom:8px';
     d.appendChild(h);
-    var ps = String(entry.text || '').split(/\n+/);
+    var ps = String(entry.x || '').split(/\n{2,}/);
     for (var i = 0; i < ps.length; i++) {
-      var seg = ps[i].trim();
-      if (!seg) continue;
-      var ar = (seg.match(/[\u0600-\u06FF]/g) || []).length;
-      if (ar > seg.length * 0.35) continue;
+      if (!ps[i].trim()) continue;
       var p = document.createElement('p');
-      p.textContent = seg;
-      style(p, { margin: '0 0 10px', fontSize: '15px' });
+      p.textContent = ps[i].trim();
+      p.style.cssText = 'margin:0 0 10px;font-size:15px';
       d.appendChild(p);
     }
     return d;
@@ -71,26 +90,34 @@
     if (!g || !map[g]) return;
     var uk = unitKey();
     if (!uk) return;
-    var byLesson = map[g][uk];
-    if (!byLesson) return;
+    var byUnit = map[g][uk];
+    if (!byUnit) return;
     var sheets = document.querySelectorAll('.hub-sheet');
     for (var i = 0; i < sheets.length; i++) {
       var s = sheets[i];
       var btn = s.querySelector(':scope > button.hub-sheet-btn');
       if (!btn) continue;
-      var m = /Lesson\s*(\d+)/i.exec(btn.innerText || '');
-      if (!m) continue;
-      var list = byLesson[m[1]];
-      if (!list || list.length !== 1) continue;
-      var entry = list[0];
+      if (s.querySelector('[data-fd-passage]')) continue;
+      var head = btn.innerText || '';
+      var m = /Lesson\s*(\d+)/i.exec(head);
+      var reading = /reading|passage|comprehension|القطعة|فهم القطعة/i.test(head);
+      var list = null;
+      if (Array.isArray(byUnit)) {
+        list = byUnit;
+      } else if (m && byUnit[m[1]]) {
+        list = byUnit[m[1]];
+      }
+      if (!list) continue;
       var body = null;
       for (var j = 0; j < s.children.length; j++) {
-        if (s.children[j] !== btn && s.children[j].querySelector && s.children[j].querySelector('.hub-q')) body = s.children[j];
+        var kid = s.children[j];
+        if (kid !== btn && kid.querySelector && kid.querySelector('.hub-q')) body = kid;
       }
       if (!body || body.offsetParent === null) continue;
-      var bodyTxt = (body.innerText || '');
-      if (!/passage|according to|the text|the writer|القطعة|Read the/i.test(bodyTxt)) continue;
-      if (s.querySelector('[data-fd-passage]')) continue;
+      var bodyTxt = body.innerText || '';
+      if (!reading && !/passage|according to|the text|the writer|القطعة/i.test(bodyTxt)) continue;
+      var entry = pick(list, head + ' ' + bodyTxt);
+      if (!entry) continue;
       s.insertBefore(block(entry), body);
     }
   }
