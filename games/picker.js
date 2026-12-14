@@ -118,10 +118,10 @@ window.fgPick=function(host,data,onDone){
       var ws=dedupe(list);
       if(!ws.length)return;
       var num=parseInt(key,10);
-      var main=isNaN(num)?'ملحق الكتاب':'درس '+key;
-      var b=lessonBtn(main,ws.length+' كلمة');
+      var name=isNaN(num)?(/story/i.test(key)?'القصة':'ملحق الكتاب'):'درس '+key;
+      var b=lessonBtn(name,ws.length+' كلمة');
       b.addEventListener('click',function(){
-        play(ws,GN[grade]+' · وحدة '+unit+' · '+(isNaN(num)?'ملحق الكتاب':'درس '+key));
+        play(ws,GN[grade]+' · وحدة '+unit+' · '+name);
       });
       g.appendChild(b);
     });
