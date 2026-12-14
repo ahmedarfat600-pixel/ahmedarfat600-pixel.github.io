@@ -10,6 +10,7 @@
   css.textContent =
     '.fgroup.fd-pl{display:flex;flex-direction:column}' +
     '.fgroup.fd-pl>*{order:3}' +
+    '.fgroup.fd-pl>h2,.fgroup.fd-pl>.hub-chips,.fgroup.fd-pl>.fgroup-label{order:0}' +
     '.fgroup.fd-pl>.hub-unit{order:1}' +
     '.fgroup.fd-pl>.hub-passage{order:2}' +
     '.fgroup.fd-pl>.hub-writing.fd-lib{order:5}';
