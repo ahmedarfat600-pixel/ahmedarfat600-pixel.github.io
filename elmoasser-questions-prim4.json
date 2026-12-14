@@ -1,0 +1,1661 @@
+[
+ {
+  "u": 1,
+  "l": 3,
+  "q": "They ... their cars every Friday.",
+  "o": [
+   "wash",
+   "washed",
+   "washing",
+   "washes"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "The girls ... their mother every day.",
+  "o": [
+   "helps",
+   "helping",
+   "is helping",
+   "help"
+  ],
+  "a": 3,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Laila ... plenty of water every morning.",
+  "o": [
+   "drinks",
+   "to drink",
+   "drinking",
+   "drink"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "I ... early every night.",
+  "o": [
+   "slept",
+   "sleeps",
+   "sleep",
+   "sleeping"
+  ],
+  "a": 2,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "My brother ... football every day.",
+  "o": [
+   "played",
+   "playing",
+   "plays",
+   "play"
+  ],
+  "a": 2,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Children ... to school early every day.",
+  "o": [
+   "go",
+   "to go",
+   "goes",
+   "going"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "She ... her backpack every day.",
+  "o": [
+   "carries",
+   "carrying",
+   "carry",
+   "carried"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "She ... [do] her homework in the afternoon.",
+  "o": [
+   "is",
+   "does",
+   "do",
+   "doing"
+  ],
+  "a": 1,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "He ... [wake] up at 6:30 a.m.",
+  "o": [
+   "wakes",
+   "waking",
+   "is",
+   "wake"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Mariam ... [are] my best friend.",
+  "o": [
+   "do",
+   "are",
+   "is",
+   "am"
+  ],
+  "a": 2,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "They ... [is] healthy and strong.",
+  "o": [
+   "is",
+   "are",
+   "am",
+   "do"
+  ],
+  "a": 1,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Healthy foods ... [gives] me energy.",
+  "o": [
+   "giving",
+   "is",
+   "give",
+   "gives"
+  ],
+  "a": 2,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Farmers ... [grows] many crops in Egypt.",
+  "o": [
+   "is",
+   "grows",
+   "grow",
+   "growing"
+  ],
+  "a": 2,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Some children ... [plays] sports after school.",
+  "o": [
+   "is",
+   "playing",
+   "plays",
+   "play"
+  ],
+  "a": 3,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "The nurse ... [help] sick people.",
+  "o": [
+   "helps",
+   "helping",
+   "is",
+   "help"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "We ... [washes] our hands before eating.",
+  "o": [
+   "wash",
+   "is",
+   "washes",
+   "washing"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "He ... [read] stories in English class.",
+  "o": [
+   "reading",
+   "is",
+   "reads",
+   "read"
+  ],
+  "a": 2,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "She ... [sleep] for 9 hours every night.",
+  "o": [
+   "sleep",
+   "is",
+   "sleeps",
+   "sleeping"
+  ],
+  "a": 2,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "I ... [visits] the library every week.",
+  "o": [
+   "is",
+   "visiting",
+   "visits",
+   "visit"
+  ],
+  "a": 3,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "They ... [eating] a healthy breakfast every day.",
+  "o": [
+   "eat",
+   "eats",
+   "eating",
+   "is"
+  ],
+  "a": 0,
+  "sb": 34
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "A clever boy has a sharp ... .",
+  "o": [
+   "mind",
+   "sleep",
+   "food",
+   "body"
+  ],
+  "a": 0,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "She ... her grandparents every month.",
+  "o": [
+   "visit",
+   "visited",
+   "visiting",
+   "visits"
+  ],
+  "a": 3,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Her ... habits help her feel good.",
+  "o": [
+   "difficult",
+   "unhealthy",
+   "healthy",
+   "slow"
+  ],
+  "a": 2,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "We ... some exercises in the morning.",
+  "o": [
+   "does",
+   "do",
+   "done",
+   "doing"
+  ],
+  "a": 1,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "It's important to ... plenty of water.",
+  "o": [
+   "drink",
+   "wash",
+   "brush",
+   "follow"
+  ],
+  "a": 0,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Amir ... a shower every day.",
+  "o": [
+   "taking",
+   "took",
+   "takes",
+   "take"
+  ],
+  "a": 2,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "This text is about Sarah's ... .",
+  "o": [
+   "healthy habits",
+   "favorite story",
+   "favorite clothes",
+   "bedroom"
+  ],
+  "a": 0,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "The opposite of the underlined word \"early\" is ... .",
+  "o": [
+   "simple",
+   "strong",
+   "late",
+   "sharp"
+  ],
+  "a": 2,
+  "sb": 35
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "My grandfather ... [drink] coffee in the morning.",
+  "o": [
+   "drink",
+   "drinking",
+   "drinks",
+   "is"
+  ],
+  "a": 2,
+  "sb": 36
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Salma and I ... [takes] the school bus every morning.",
+  "o": [
+   "takes",
+   "take",
+   "is",
+   "taking"
+  ],
+  "a": 1,
+  "sb": 36
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "She ... [make] a cake every day.",
+  "o": [
+   "makes",
+   "make",
+   "is",
+   "making"
+  ],
+  "a": 0,
+  "sb": 36
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Tourists often ... [rides] camels near Giza.",
+  "o": [
+   "is",
+   "riding",
+   "rides",
+   "ride"
+  ],
+  "a": 3,
+  "sb": 36
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "I want to have a sandwich. I'm really ... .",
+  "o": [
+   "thirsty",
+   "free",
+   "strong",
+   "hungry"
+  ],
+  "a": 3,
+  "sb": 39
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "There's a ... of perfume in the air.",
+  "o": [
+   "voice",
+   "taste",
+   "smell",
+   "sound"
+  ],
+  "a": 2,
+  "sb": 39
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "Don't be ... . Share your toys with your friends.",
+  "o": [
+   "tall",
+   "fast",
+   "friendly",
+   "greedy"
+  ],
+  "a": 3,
+  "sb": 39
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "A/An ... means someone who has something.",
+  "o": [
+   "teacher",
+   "character",
+   "owner",
+   "coach"
+  ],
+  "a": 2,
+  "sb": 39
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "\"...\" means a light, ringing sound.",
+  "o": [
+   "Noise",
+   "Dark",
+   "Jingling",
+   "Taste"
+  ],
+  "a": 2,
+  "sb": 39
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "The yummy smell came from a ... nearby.",
+  "o": [
+   "TV",
+   "coin",
+   "restaurant",
+   "soup"
+  ],
+  "a": 2,
+  "sb": 39
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "We can't eat in the restaurant for free, we must ... for our food.",
+  "o": [
+   "stop",
+   "pay",
+   "laugh",
+   "taste"
+  ],
+  "a": 1,
+  "sb": 39
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Hany went ... and changed into his best clothes.",
+  "o": [
+   "feed",
+   "heat",
+   "home",
+   "plate"
+  ],
+  "a": 2,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "The children ... their cat in the morning.",
+  "o": [
+   "plate",
+   "home",
+   "heat",
+   "feed"
+  ],
+  "a": 3,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "I washed the ... after dinner.",
+  "o": [
+   "heat",
+   "plate",
+   "home",
+   "feed"
+  ],
+  "a": 1,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Which group does \"pot\" belong to?",
+  "o": [
+   "short vowels",
+   "long vowels"
+  ],
+  "a": 0,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Which group does \"hat\" belong to?",
+  "o": [
+   "short vowels",
+   "long vowels"
+  ],
+  "a": 0,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Which group does \"pen\" belong to?",
+  "o": [
+   "short vowels",
+   "long vowels"
+  ],
+  "a": 0,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Which group does \"feed\" belong to?",
+  "o": [
+   "long vowels",
+   "short vowels"
+  ],
+  "a": 0,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Which group does \"home\" belong to?",
+  "o": [
+   "long vowels",
+   "short vowels"
+  ],
+  "a": 0,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Which group does \"plate\" belong to?",
+  "o": [
+   "long vowels",
+   "short vowels"
+  ],
+  "a": 0,
+  "sb": 43
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Omar ... to eat. He is hungry.",
+  "o": [
+   "to want",
+   "don't want",
+   "want",
+   "wants"
+  ],
+  "a": 3,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "My father ... to work every day.",
+  "o": [
+   "drive",
+   "to drive",
+   "drives",
+   "driving"
+  ],
+  "a": 2,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "We heard a ... sound when he shook his coins.",
+  "o": [
+   "crying",
+   "crashing",
+   "jingling",
+   "shouting"
+  ],
+  "a": 2,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Nora ... her mom every Friday.",
+  "o": [
+   "helping",
+   "help",
+   "helped",
+   "helps"
+  ],
+  "a": 3,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "... people always want more than what is needed.",
+  "o": [
+   "Funny",
+   "Clever",
+   "Helpful",
+   "Greedy"
+  ],
+  "a": 3,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "It's good to ... food with friends.",
+  "o": [
+   "share",
+   "brush",
+   "wash",
+   "play"
+  ],
+  "a": 0,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "She ... [wear] her uniform to school every day.",
+  "o": [
+   "wears",
+   "wearing",
+   "is",
+   "wear"
+  ],
+  "a": 0,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "He ... [wash] his car on weekends.",
+  "o": [
+   "washes",
+   "is",
+   "washing",
+   "wash"
+  ],
+  "a": 0,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "We ... [helps] mom clean our apartment.",
+  "o": [
+   "helping",
+   "help",
+   "is",
+   "helps"
+  ],
+  "a": 1,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "She ... [live] in Alexandria.",
+  "o": [
+   "living",
+   "live",
+   "is",
+   "lives"
+  ],
+  "a": 3,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "They ... [visits] their grandparents every month.",
+  "o": [
+   "visits",
+   "is",
+   "visit",
+   "visiting"
+  ],
+  "a": 2,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "The baby ... [cry] when he is hungry.",
+  "o": [
+   "cries",
+   "crying",
+   "is",
+   "cry"
+  ],
+  "a": 0,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "You ... [spends] your money on sweets.",
+  "o": [
+   "spending",
+   "spend",
+   "is",
+   "spends"
+  ],
+  "a": 1,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "The restaurant ... [open] at 9 a.m.",
+  "o": [
+   "open",
+   "opens",
+   "is",
+   "opening"
+  ],
+  "a": 1,
+  "sb": 44
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "Omar paid with the sound of ... .",
+  "o": [
+   "coins",
+   "laughter",
+   "his voice",
+   "shoes"
+  ],
+  "a": 0,
+  "sb": 45
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "The owner told Omar he must ... .",
+  "o": [
+   "pay",
+   "work",
+   "leave",
+   "eat"
+  ],
+  "a": 0,
+  "sb": 45
+ },
+ {
+  "u": 1,
+  "l": 6,
+  "q": "She got ... at 7:00 to be ready for the party.",
+  "o": [
+   "lost",
+   "dressed",
+   "sleep",
+   "exercise"
+  ],
+  "a": 1,
+  "sb": 47
+ },
+ {
+  "u": 1,
+  "l": 6,
+  "q": "You can have a ... between breakfast and lunch.",
+  "o": [
+   "dinner",
+   "breath",
+   "color",
+   "snack"
+  ],
+  "a": 3,
+  "sb": 47
+ },
+ {
+  "u": 1,
+  "l": 6,
+  "q": "The two pictures aren't different, they are the ... .",
+  "o": [
+   "strong",
+   "late",
+   "clever",
+   "same"
+  ],
+  "a": 3,
+  "sb": 47
+ },
+ {
+  "u": 1,
+  "l": 6,
+  "q": "I follow the same ... every day.",
+  "o": [
+   "home",
+   "sense",
+   "routine",
+   "sleep"
+  ],
+  "a": 2,
+  "sb": 47
+ },
+ {
+  "u": 1,
+  "l": 6,
+  "q": "I ... useful subjects at school.",
+  "o": [
+   "shake",
+   "make",
+   "sit",
+   "study"
+  ],
+  "a": 3,
+  "sb": 47
+ },
+ {
+  "u": 1,
+  "l": 6,
+  "q": "Sleeping early keeps me ... .",
+  "o": [
+   "tired",
+   "healthy",
+   "late",
+   "unhealthy"
+  ],
+  "a": 1,
+  "sb": 47
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "The main idea of the text is about ... .",
+  "o": [
+   "Sleeping",
+   "Daily routine",
+   "Sports",
+   "Jobs"
+  ],
+  "a": 1,
+  "sb": 50
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "The underlined word \"early\" is the opposite of ... .",
+  "o": [
+   "healthy",
+   "late",
+   "near",
+   "close"
+  ],
+  "a": 1,
+  "sb": 50
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "I always ... [eats] breakfast at 7 o'clock.",
+  "o": [
+   "eat",
+   "eats",
+   "eating",
+   "is"
+  ],
+  "a": 0,
+  "sb": 50
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "Marwan ... [play] sports at the club.",
+  "o": [
+   "playing",
+   "plays",
+   "play",
+   "is"
+  ],
+  "a": 1,
+  "sb": 50
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "I ... [likes] my school.",
+  "o": [
+   "likes",
+   "liking",
+   "is",
+   "like"
+  ],
+  "a": 3,
+  "sb": 50
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "They ... [travels] to Aswan by plane.",
+  "o": [
+   "is",
+   "travels",
+   "traveling",
+   "travel"
+  ],
+  "a": 3,
+  "sb": 50
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Having a daily routine is ... .",
+  "o": [
+   "unhappy",
+   "unhealthy",
+   "bad",
+   "important"
+  ],
+  "a": 3,
+  "sb": 51
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "They ... their bikes in the park.",
+  "o": [
+   "riding",
+   "ride",
+   "to ride",
+   "rides"
+  ],
+  "a": 1,
+  "sb": 51
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Fruit is my favorite healthy ... .",
+  "o": [
+   "subject",
+   "routine",
+   "soup",
+   "snack"
+  ],
+  "a": 3,
+  "sb": 51
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "My sister and I ... TV in the evening.",
+  "o": [
+   "watch",
+   "watches",
+   "watching",
+   "watched"
+  ],
+  "a": 0,
+  "sb": 51
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "They ... the books in the morning.",
+  "o": [
+   "read",
+   "reading",
+   "reads",
+   "to read"
+  ],
+  "a": 0,
+  "sb": 51
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "I have a healthy ... , including milk and fruit.",
+  "o": [
+   "exercise",
+   "breakfast",
+   "sport",
+   "book"
+  ],
+  "a": 1,
+  "sb": 51
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "I ... my tongue to taste food.",
+  "o": [
+   "use",
+   "uses",
+   "using",
+   "to use"
+  ],
+  "a": 0,
+  "sb": 60
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "She doesn't have enough money to ... for her dress.",
+  "o": [
+   "sit",
+   "grow",
+   "pay",
+   "solve"
+  ],
+  "a": 2,
+  "sb": 60
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "We can ... flowers in the garden with our noses.",
+  "o": [
+   "smell",
+   "hear",
+   "taste",
+   "touch"
+  ],
+  "a": 0,
+  "sb": 60
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "When someone is ... , they want more than they need.",
+  "o": [
+   "scared",
+   "worried",
+   "healthy",
+   "greedy"
+  ],
+  "a": 3,
+  "sb": 60
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "My mother always ... the dishes after lunch.",
+  "o": [
+   "washed",
+   "wash",
+   "washing",
+   "washes"
+  ],
+  "a": 3,
+  "sb": 60
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Every morning, Eman and her friends ... to school.",
+  "o": [
+   "walking",
+   "walked",
+   "walks",
+   "walk"
+  ],
+  "a": 3,
+  "sb": 60
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "The monkey saw a bird with a broken ... .",
+  "o": [
+   "wing",
+   "beak",
+   "feather",
+   "leg"
+  ],
+  "a": 0,
+  "sb": 61
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "The underlined word \"kind\" means ... .",
+  "o": [
+   "dangerous",
+   "strong",
+   "brave",
+   "friendly"
+  ],
+  "a": 3,
+  "sb": 61
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Every morning, she ... [eat] a healthy breakfast with her family.",
+  "o": [
+   "eats",
+   "eat",
+   "eating",
+   "is"
+  ],
+  "a": 0,
+  "sb": 61
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "We ... [visits] our cousins every summer.",
+  "o": [
+   "visits",
+   "is",
+   "visiting",
+   "visit"
+  ],
+  "a": 3,
+  "sb": 61
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Some children run and ... [jumps] very well.",
+  "o": [
+   "jump",
+   "is",
+   "jumps",
+   "jumping"
+  ],
+  "a": 0,
+  "sb": 61
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "This salad ... [taste] really good. I like it.",
+  "o": [
+   "taste",
+   "is",
+   "tasting",
+   "tastes"
+  ],
+  "a": 3,
+  "sb": 61
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "I can ... the soup with my tongue.",
+  "o": [
+   "watch",
+   "taste",
+   "smell",
+   "hear"
+  ],
+  "a": 1,
+  "sb": 62
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "We ... the teacher's voice in class.",
+  "o": [
+   "taste",
+   "see",
+   "hear",
+   "smell"
+  ],
+  "a": 2,
+  "sb": 62
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Noha washes her face and ... dressed for school.",
+  "o": [
+   "getting",
+   "get",
+   "gets",
+   "got"
+  ],
+  "a": 2,
+  "sb": 62
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Sama went to the ... to have chicken and pasta.",
+  "o": [
+   "hospital",
+   "restaurant",
+   "factory",
+   "museum"
+  ],
+  "a": 1,
+  "sb": 62
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "A farmer ... a lot of vegetables every year.",
+  "o": [
+   "grows",
+   "grow",
+   "grew",
+   "growing"
+  ],
+  "a": 0,
+  "sb": 62
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Heba ... the park every day.",
+  "o": [
+   "cleaned",
+   "clean",
+   "to clean",
+   "cleans"
+  ],
+  "a": 3,
+  "sb": 62
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "A healthy lunch may have chicken, vegetables, fruits, and ... .",
+  "o": [
+   "rice",
+   "water",
+   "pizza",
+   "candy"
+  ],
+  "a": 0,
+  "sb": 63
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "A healthy lunch helps children feel ... .",
+  "o": [
+   "tired",
+   "sad",
+   "sleepy",
+   "strong"
+  ],
+  "a": 3,
+  "sb": 63
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "He ... [eat] healthy food every day.",
+  "o": [
+   "is",
+   "eats",
+   "eat",
+   "eating"
+  ],
+  "a": 1,
+  "sb": 63
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "We ... [studies] English every day.",
+  "o": [
+   "is",
+   "study",
+   "studying",
+   "studies"
+  ],
+  "a": 1,
+  "sb": 63
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "The nurse ... [help] sick people.",
+  "o": [
+   "is",
+   "help",
+   "helping",
+   "helps"
+  ],
+  "a": 3,
+  "sb": 63
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Every morning, I ... [brushing] my teeth.",
+  "o": [
+   "brush",
+   "brushes",
+   "brushing",
+   "is"
+  ],
+  "a": 0,
+  "sb": 63
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Shady eats a good breakfast every morning to have energy. At school, he [1] ... with his [2] ... during break time.",
+  "o": [
+   "sharp",
+   "friends",
+   "breakfast",
+   "plays"
+  ],
+  "a": 3,
+  "sb": 36,
+  "block": "Read and complete the text with the words in the box (friends - sharp - breakfast - plays - sleeps)"
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Shady eats a good breakfast every morning to have energy. At school, he [1] ... with his [2] ... during break time.",
+  "o": [
+   "plays",
+   "friends",
+   "sharp",
+   "sleeps"
+  ],
+  "a": 1,
+  "sb": 36,
+  "block": "Read and complete the text with the words in the box (friends - sharp - breakfast - plays - sleeps)"
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "He [3] ... for nine hours every night to keep his mind [4] ... and his body healthy.",
+  "o": [
+   "sleeps",
+   "plays",
+   "friends",
+   "sharp"
+  ],
+  "a": 0,
+  "sb": 36,
+  "block": "Read and complete the text with the words in the box (friends - sharp - breakfast - plays - sleeps)"
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "He [3] ... for nine hours every night to keep his mind [4] ... and his body healthy.",
+  "o": [
+   "friends",
+   "sharp",
+   "plays",
+   "breakfast"
+  ],
+  "a": 1,
+  "sb": 36,
+  "block": "Read and complete the text with the words in the box (friends - sharp - breakfast - plays - sleeps)"
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "Goha walked to the market. He [1] ... something delicious.",
+  "o": [
+   "smelled",
+   "restaurant",
+   "money",
+   "owner"
+  ],
+  "a": 0,
+  "sb": 45,
+  "block": "Read and complete the text with the words in the box (coins - restaurant - owner - smelled - money)"
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "He stopped near the [2] ... window and closed his eyes.",
+  "o": [
+   "restaurant",
+   "coins",
+   "owner",
+   "smelled"
+  ],
+  "a": 0,
+  "sb": 45,
+  "block": "Read and complete the text with the words in the box (coins - restaurant - owner - smelled - money)"
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "The smell made him feel full. When the [3] ... came, Goha gave him the sound of [4] ... instead of real money.",
+  "o": [
+   "owner",
+   "restaurant",
+   "coins",
+   "money"
+  ],
+  "a": 0,
+  "sb": 45,
+  "block": "Read and complete the text with the words in the box (coins - restaurant - owner - smelled - money)"
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "q": "The smell made him feel full. When the [3] ... came, Goha gave him the sound of [4] ... instead of real money.",
+  "o": [
+   "coins",
+   "owner",
+   "restaurant",
+   "smelled"
+  ],
+  "a": 0,
+  "sb": 45,
+  "block": "Read and complete the text with the words in the box (coins - restaurant - owner - smelled - money)"
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "My brother and I play football every day. He wakes up early and [1] ... his teeth.",
+  "o": [
+   "routines",
+   "brushes",
+   "watches",
+   "breakfast"
+  ],
+  "a": 1,
+  "sb": 51,
+  "block": "Read and complete the text with the words in the box (routines - brushes - breakfast - helps - watches)"
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "Then, he eats [2] ... .",
+  "o": [
+   "routines",
+   "breakfast",
+   "brushes",
+   "watches"
+  ],
+  "a": 1,
+  "sb": 51,
+  "block": "Read and complete the text with the words in the box (routines - brushes - breakfast - helps - watches)"
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "After school, he [3] ... our father. We enjoy watching TV together at night. These are our daily habits and [4] ... .",
+  "o": [
+   "watches",
+   "routines",
+   "breakfast",
+   "helps"
+  ],
+  "a": 3,
+  "sb": 51,
+  "block": "Read and complete the text with the words in the box (routines - brushes - breakfast - helps - watches)"
+ },
+ {
+  "u": 1,
+  "l": 5,
+  "q": "After school, he [3] ... our father. We enjoy watching TV together at night. These are our daily habits and [4] ... .",
+  "o": [
+   "routines",
+   "breakfast",
+   "helps",
+   "brushes"
+  ],
+  "a": 0,
+  "sb": 51,
+  "block": "Read and complete the text with the words in the box (routines - brushes - breakfast - helps - watches)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Today is a beautiful day. We are at the [1] ... on a school trip.",
+  "o": [
+   "senses",
+   "park",
+   "taste",
+   "learn"
+  ],
+  "a": 1,
+  "sb": 60,
+  "block": "Sample Test 1 on Unit 1 - Read and complete (learn - senses - park - smell - taste)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "We want to [2] ... more about things around us.",
+  "o": [
+   "learn",
+   "park",
+   "taste",
+   "senses"
+  ],
+  "a": 0,
+  "sb": 60,
+  "block": "Sample Test 1 on Unit 1 - Read and complete (learn - senses - park - smell - taste)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "We use our [3] ... to help us understand more. We can see the sunlight with our eyes. We can [4] ... the flowers.",
+  "o": [
+   "taste",
+   "smell",
+   "senses",
+   "learn"
+  ],
+  "a": 2,
+  "sb": 60,
+  "block": "Sample Test 1 on Unit 1 - Read and complete (learn - senses - park - smell - taste)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "We use our [3] ... to help us understand more. We can see the sunlight with our eyes. We can [4] ... the flowers.",
+  "o": [
+   "senses",
+   "park",
+   "learn",
+   "smell"
+  ],
+  "a": 3,
+  "sb": 60,
+  "block": "Sample Test 1 on Unit 1 - Read and complete (learn - senses - park - smell - taste)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Sara eats many kinds of food to stay healthy. Every day, she eats [1] ... like apples and bananas.",
+  "o": [
+   "fruits",
+   "energy",
+   "food",
+   "help"
+  ],
+  "a": 0,
+  "sb": 62,
+  "block": "Sample Test 2 on Unit 1 - Read and complete (food - fruits - vegetables - energy - help)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "She also enjoys [2] ... such as carrots and peas.",
+  "o": [
+   "food",
+   "fruits",
+   "vegetables",
+   "help"
+  ],
+  "a": 2,
+  "sb": 62,
+  "block": "Sample Test 2 on Unit 1 - Read and complete (food - fruits - vegetables - energy - help)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Her mother says it is important to eat from all [3] ... groups. Sara drinks milk, too. She feels strong and full of [4] ... .",
+  "o": [
+   "energy",
+   "help",
+   "vegetables",
+   "food"
+  ],
+  "a": 3,
+  "sb": 62,
+  "block": "Sample Test 2 on Unit 1 - Read and complete (food - fruits - vegetables - energy - help)"
+ },
+ {
+  "u": 1,
+  "l": "Review",
+  "q": "Her mother says it is important to eat from all [3] ... groups. Sara drinks milk, too. She feels strong and full of [4] ... .",
+  "o": [
+   "vegetables",
+   "help",
+   "energy",
+   "food"
+  ],
+  "a": 2,
+  "sb": 62,
+  "block": "Sample Test 2 on Unit 1 - Read and complete (food - fruits - vegetables - energy - help)"
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Yara and Rana ... [helps] their mother in the kitchen.",
+  "o": [
+   "helps",
+   "helped",
+   "helping",
+   "help"
+  ],
+  "a": 3,
+  "sb": 34
+ }
+]
