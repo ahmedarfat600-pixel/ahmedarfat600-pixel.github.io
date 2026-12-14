@@ -58,7 +58,7 @@
       if (s > bestS) { secondS = bestS; second = best; bestS = s; best = list[i]; }
       else if (s > secondS) { secondS = s; second = list[i]; }
     }
-    if (bestS >= 5 && bestS >= secondS * 1.6) return best;
+    if (bestS >= 4 && bestS >= secondS * 1.4) return best;
     /* a sheet covering two lessons: if the best match also has clearly the longer
        reading text, it is the comprehension passage and the other is the short one */
     if (bestS >= 3 && bestS >= secondS * 1.2 && second && best.x.length >= second.x.length * 1.4) return best;
@@ -109,6 +109,10 @@
       var list = null;
       if (Array.isArray(byUnit)) {
         list = byUnit;
+      } else if (lessons.length === 1 && byUnit[lessons[0]] && byUnit[lessons[0]].length === 1) {
+        /* the sheet names one lesson and that lesson has exactly one passage:
+           the label decides, no word-overlap needed */
+        list = byUnit[lessons[0]];
       } else if (lessons.length) {
         var acc = [];
         for (var li = 0; li < lessons.length; li++) {
