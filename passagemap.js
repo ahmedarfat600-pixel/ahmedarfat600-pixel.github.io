@@ -6,7 +6,7 @@
   if (window.__fdPassageMap) return;
   window.__fdPassageMap = 1;
 
-  var map = null, loading = null;
+  var map = null, loading = null, used = {};
   function load() {
     if (!loading) {
       loading = fetch('/passage-map.json')
@@ -138,6 +138,13 @@
       if (!reading && !/passage|according to|the text|the writer|القطعة/i.test(bodyTxt)) continue;
       var entry = pick(list, head + ' ' + bodyTxt, /^\s*\d+\s*Lesson/i.test(head));
       if (!entry) continue;
+      /* one passage belongs to one question set: never show the same passage
+         above two different sheets of the same unit */
+      var key = g + '|' + uk + '|' + entry.t;
+      used[key] = used[key] || {};
+      var owners = Object.keys(used[key]);
+      if (owners.length && owners.indexOf(head) < 0) continue;
+      used[key][head] = 1;
       s.insertBefore(block(entry), body);
     }
   }
