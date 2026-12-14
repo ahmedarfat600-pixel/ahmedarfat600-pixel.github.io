@@ -306,6 +306,10 @@ function unitsOf(g){var out=[],seen={};DATA[g].forEach(function(l){if(!seen[l.u]
 function lessonsOf(g,u){return DATA[g].filter(function(l){return String(l.u)===String(u)})}
 function lessonById(g,id){var r=null;DATA[g].forEach(function(l){if(l.id===id)r=l});return r}
 function lessonAt(g,i){var a=DATA[g]||[];return a[i]||null}
+function unitName(u){return u==='ALL'?'كل الصف':/^U-R/.test(String(u))?'مراجعة '+u:'وحدة '+arv(u)}
+function noteKind(l){return l&&l.unitAll?(l.u==='ALL'?'grade':'unit'):'lesson'}
+function noteC(l){var k=noteKind(l);return k==='grade'?'الصف ده':k==='unit'?'الوحدة دي':'الدرس ده'}
+function noteD(l){var k=noteKind(l);return k==='grade'?'الصف كله':k==='unit'?'الوحدة دي':'الدرس ده'}
 function addUnitLessons(){Object.keys(DATA).forEach(function(g){var arr=DATA[g]||[];if(arr.some(function(l){return l.unitAll}))return;var seenU={},us=[];arr.forEach(function(l){if(!seenU[l.u]){seenU[l.u]=1;us.push(l.u)}});us.forEach(function(u){var seen={},ws=[];arr.forEach(function(l){if(String(l.u)!==String(u))return;(l.words||[]).forEach(function(w){if(!w||!w.en||!w.ar)return;var k=String(w.en).toLowerCase();if(seen[k])return;seen[k]=1;ws.push(w)})});if(ws.length)arr.push({id:'unit-'+u,u:u,l:'',t:'',sb:'',k:'unit',unitAll:true,words:ws})});var sg={},wg=[];arr.forEach(function(l){if(l.unitAll)return;(l.words||[]).forEach(function(w){if(!w||!w.en||!w.ar)return;var k=String(w.en).toLowerCase();if(sg[k])return;sg[k]=1;wg.push(w)})});if(wg.length)arr.push({id:'grade-'+g,u:'ALL',l:'',t:'',sb:'',k:'unit',unitAll:true,words:wg})})}
 function indexData(){addUnitLessons();Object.keys(DATA).forEach(function(g){(DATA[g]||[]).forEach(function(l,i){l.i=i})})}
 function lName(l){if(l.unitAll)return l.u==='ALL'?'كل الصف':'كل دروس الوحدة';var t=l.t||'';if(t.length>24)t=t.slice(0,24)+'…';return 'درس '+ar(l.l)+(t?(' · '+t):'')}
@@ -376,9 +380,9 @@ function renderStart(){
   app.appendChild(pickerCard());
   var les=lessonAt(SEL.g,SEL.l),wf=wordsFor(SEL.g,les),pp=poolFor(SEL.g,les.u,les);
   if(pp.add.length>0){
-    app.appendChild(el('div','note',faslnaLessonNote(pp.own.length,pp.add.length,pp.fromGrade,NQ)));
+    app.appendChild(el('div','note',faslnaLessonNote(pp.own.length,pp.add.length,pp.fromGrade,NQ,noteKind(lessonAt(SEL.g,SEL.l)))));
   }else{
-    app.appendChild(el('div','note','الجولة دي فيها كل كلمات الدرس: '+ar(wf.pool.length)+' كلمة.'));
+    app.appendChild(el('div','note','الجولة دي فيها كل كلمات '+noteC(les)+': '+ar(wf.pool.length)+' كلمة.'));
   }
 
   var sp=el('div','pick clay');sp.style.padding='10px 12px';
@@ -400,7 +404,7 @@ function pickerCard(){
   var c=el('div','pickline clay');
   var les=lessonAt(SEL.g,SEL.l);
   var who=el('div','who');
-  who.textContent=gLabel(SEL.g)+(SEL.u==='ALL'?' · ':' · وحدة '+arv(SEL.u)+' · ')+(les.l?('درس '+ar(les.l)):(SEL.u==='ALL'?'كل الصف':'الوحدة كلها'));
+  who.textContent=gLabel(SEL.g)+' · '+(SEL.u==='ALL'?'':unitName(SEL.u)+' · ')+(les.l?('درس '+ar(les.l)):(SEL.u==='ALL'?'كل الصف':'الوحدة كلها'));
   if(les.t)who.appendChild(el('small',null,les.t));
   c.appendChild(who);
   var ch=el('button','linkbtn','تغيير');ch.type='button';
@@ -435,7 +439,7 @@ function openPicker(){
     inner.appendChild(el('div','lbl dyn','الوحدة'));
     var ur=el('div','chips dyn');
     us.forEach(function(uu){
-      var b=el('button','chip'+(String(uu)===String(u)?' on':''),(uu==='ALL'?'كل الصف':'وحدة '+arv(uu)));b.type='button';
+      var b=el('button','chip'+(String(uu)===String(u)?' on':''),unitName(uu));b.type='button';
       b.addEventListener('click',function(){u=uu;draw()});
       ur.appendChild(b);
     });
