@@ -85,6 +85,8 @@
         if (s.children[j] !== btn && s.children[j].querySelector && s.children[j].querySelector('.hub-q')) body = s.children[j];
       }
       if (!body || body.offsetParent === null) continue;
+      var bodyTxt = (body.innerText || '');
+      if (!/passage|according to|the text|the writer|القطعة|Read the/i.test(bodyTxt)) continue;
       if (s.querySelector('[data-fd-passage]')) continue;
       s.insertBefore(block(entry), body);
     }
