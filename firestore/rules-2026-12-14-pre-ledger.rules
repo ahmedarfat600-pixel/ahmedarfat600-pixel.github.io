@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function email() { return request.auth.token.email.lower(); }
+    function isAdmin() {
+      return signedIn() && request.auth.token.email_verified && (
+        email() == 'ahmedarfat600@gmail.com' ||
+        (exists(/databases/$(database)/documents/site/admins) &&
+         email() in get(/databases/$(database)/documents/site/admins).data.emails));
+    }
+    match /site/{doc} { allow read: if true; allow write: if isAdmin(); }
+    match /users/{uid} { allow read, write: if signedIn() && request.auth.uid == uid; allow read, write: if isAdmin(); }
+    match /codes/{code} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow update: if signedIn() && resource.data.uid == request.auth.uid && request.resource.data.uid == request.auth.uid;
+      allow write: if isAdmin();
+    }
+    match /parents/{uid} { allow read, write: if signedIn() && request.auth.uid == uid; allow read, write: if isAdmin(); }
+    match /submissions/{id} {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow update: if signedIn() && resource.data.uid == request.auth.uid && request.resource.data.uid == request.auth.uid;
+      allow read, write: if isAdmin();
+    }
+    match /matches/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.host == request.auth.uid && request.resource.data.uids == [request.auth.uid] && request.resource.data.st in ['open', 'lobby'] && request.resource.data.max <= 4;
+      allow update: if signedIn() && (request.auth.uid in resource.data.uids ||
+        (resource.data.st in ['open', 'lobby'] && !(request.auth.uid in resource.data.uids) && request.auth.uid in request.resource.data.uids &&
+         request.resource.data.uids.size() == resource.data.uids.size() + 1 && request.resource.data.uids.size() <= resource.data.max));
+      allow delete: if signedIn() && resource.data.host == request.auth.uid;
+    }
+    match /study/{uid} { allow read, write: if signedIn() && request.auth.uid == uid; allow read: if isAdmin(); }
+    match /profiles/{uid} { allow read: if signedIn(); allow write: if signedIn() && request.auth.uid == uid; allow write: if isAdmin(); }
+  }
+}
+
