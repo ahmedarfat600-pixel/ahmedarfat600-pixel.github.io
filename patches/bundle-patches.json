@@ -266,7 +266,7 @@
    "file": "assets/main-50be02fd.js",
    "reason": "Grade 4 (prim4): p4-assess-chip-order",
    "before": "\u0000p4-assess-chip-order-gone",
-   "after": "/^\\d+$/.test(String(x.n))?0:String(x.n)===\"0\"?6:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revision 3$/i.test(String(x.n))?4:5;const ",
+   "after": "t((a,b)=>{const R=x=>/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?0:String(x.n)===\"0\"?6:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revision 3$/i.test(String(x.n))?4:5;const ",
    "applied_at": "2026-12-14",
    "version": "v358",
    "sha256_after": "1a41ce2ef65973bc4f64b12ba0daa2a16231c298fe18381d3ab11b905c278a57",
@@ -292,7 +292,7 @@
    "file": "assets/main-50be02fd.js",
    "reason": "Grade 4 (prim4): the monthly review record is keyed 1-3, rank it right after the units",
    "before": "\u0000p4-assess-chip-order-1-3-gone",
-   "after": "$/.test(String(x.n))?0:String(x.n)===\"0\"?6:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision ",
+   "after": "b)=>{const R=x=>/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?0:String(x.n)===\"0\"?6:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revisio",
    "applied_at": "2026-12-14",
    "version": "v359",
    "sha256_after": "1a41ce2ef65973bc4f64b12ba0daa2a16231c298fe18381d3ab11b905c278a57",
@@ -546,6 +546,45 @@
    "size_after": 2390261,
    "must_occur_once": true,
    "marker": "{id:\"prim4\",label:\"رابعة ابتدائي\"},{id:\"prim5\",label:\"خامسة ابتدائي\"},{id:\"prim6\",label:\"سنة ستة ابتدائي\"}"
+  },
+  {
+   "id": "p5-component-grade-prop",
+   "file": "assets/main-50be02fd.js",
+   "reason": "Grade 5 (prim5): the Grade 5 page passed the Grade 4 grade key to the passages, worksheets, timed, sheet and games components",
+   "before": "function K5({v:w}){const{profile:t,isAdmin:s}=D();window.__P5W||(window.__P5W=P5W,window.__P5T=Object.fromEntries(P5W.map(x=>[x.n,x.title])),window.__P5PP=P5PP);return e.jsxs(e.Fragment,{children:[e.jsxs(\"div\",{className:\"hub-subnav\",\"aria-label\":\"أقسام خامسة ابتدائي\",style:{flexWrap:\"wrap\",overflow:\"visible\"},children:[e.jsx(L,{to:\"/prim5\",end:!0,children:\"خامسة ابتدائي\"}),e.jsx(L,{to:\"/prim5/passages\",children:\"قطع القراءة\"}),e.jsx(L,{to:\"/prim5/words\",children:\"كروت الكلمات\"}),e.jsx(L,{to:\"/prim5/games\",children:\"الألعاب\"}),e.jsx(L,{to:\"/prim5/exam\",children:\"امتحان تجريبي\"}),e.jsx(L,{to:\"/prim5/assess\",children:\"كراسة التقييمات\"}),e.jsx(L,{to:\"/prim5/timed\",children:\"امتحان بوقت\"}),e.jsx(L,{to:\"/prim5/sheet\",children:\"ورقة عمل PDF\"})]}),w===\"passages\"?e.jsx(KPP,{g:\"p4\"}):w===\"words\"?e.jsx(K5W,{}):w===\"games\"?e.jsxs(e.Fragment,{children:[e.jsx(K5G,{}),e.jsx(PsX,{g:\"p4\"})]}):w===\"assess\"?e.jsx(KAS,{g:\"p4\"}):w===\"timed\"?e.jsx(KTM,{g:\"p4\"}):w===\"sheet\"?e.jsx(KWS,{g:\"p4\"}):w===\"exam\"?e.jsx(K5X,{}):e.jsx(K5H,{}),e.jsx(js,{grade:\"prim5\"})]})}",
+   "after": "function K5({v:w}){const{profile:t,isAdmin:s}=D();window.__P5W||(window.__P5W=P5W,window.__P5T=Object.fromEntries(P5W.map(x=>[x.n,x.title])),window.__P5PP=P5PP);return e.jsxs(e.Fragment,{children:[e.jsxs(\"div\",{className:\"hub-subnav\",\"aria-label\":\"أقسام خامسة ابتدائي\",style:{flexWrap:\"wrap\",overflow:\"visible\"},children:[e.jsx(L,{to:\"/prim5\",end:!0,children:\"خامسة ابتدائي\"}),e.jsx(L,{to:\"/prim5/passages\",children:\"قطع القراءة\"}),e.jsx(L,{to:\"/prim5/words\",children:\"كروت الكلمات\"}),e.jsx(L,{to:\"/prim5/games\",children:\"الألعاب\"}),e.jsx(L,{to:\"/prim5/exam\",children:\"امتحان تجريبي\"}),e.jsx(L,{to:\"/prim5/assess\",children:\"كراسة التقييمات\"}),e.jsx(L,{to:\"/prim5/timed\",children:\"امتحان بوقت\"}),e.jsx(L,{to:\"/prim5/sheet\",children:\"ورقة عمل PDF\"})]}),w===\"passages\"?e.jsx(KPP,{g:\"p5\"}):w===\"words\"?e.jsx(K5W,{}):w===\"games\"?e.jsxs(e.Fragment,{children:[e.jsx(K5G,{}),e.jsx(PsX,{g:\"p5\"})]}):w===\"assess\"?e.jsx(KAS,{g:\"p5\"}):w===\"timed\"?e.jsx(KTM,{g:\"p5\"}):w===\"sheet\"?e.jsx(KWS,{g:\"p5\"}):w===\"exam\"?e.jsx(K5X,{}):e.jsx(K5H,{}),e.jsx(js,{grade:\"prim5\"})]})}",
+   "applied_at": "2026-12-14",
+   "version": "v362",
+   "sha256_after": "aa38fab059aba4772c1b2119de4303ceed47c0cfa52fc136880584dfb8fa2ac7",
+   "size_after": 3943095,
+   "must_occur_once": true,
+   "marker": "function K5({v:w}){const{profile:t,isAdmin:s}=D();window.__P5W||(window.__P5W=P5W,window.__P5T=Object.fromEntries(P5W.map(x=>[x.n,x.title])),window.__P5PP=P5PP);return e.jsxs(e.Fragment,{children:[e.jsxs(\"div\",{className:\"hub-subnav\",\"aria-"
+  },
+  {
+   "id": "p5-assess-zero-last",
+   "file": "assets/main-50be02fd.js",
+   "reason": "Grade 5 (prim5): p5-assess-zero-last",
+   "before": "R=x=>/^\\d+$/.test(String(x.n))?0:",
+   "after": "R=x=>/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?0:",
+   "applied_at": "2026-12-14",
+   "version": "v363",
+   "sha256_after": "8d3b89bfc7872b721d4821e8743c625349a566a4e49703cfdca033c3c0ba9130",
+   "size_after": 3943172,
+   "must_occur_once": true,
+   "marker": "R=x=>/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?0:"
+  },
+  {
+   "id": "p5-passage-unit-sort",
+   "file": "assets/main-50be02fd.js",
+   "reason": "Grade 5 (prim5): p5-passage-unit-sort",
+   "before": "\u0000p5-passage-unit-sort-gone",
+   "after": " L=w===\"p6\"?P6PP:w===\"p4\"?P4PP:w===\"p5\"?P5PP:w===\"p2\"?P2PP:P3PP,us=[];L.forEach(q=>{us.includes(q.u)||us.push(q.u)});us.every(x=>/^\\d+$/.test(String(x)))&&us.sort((x,y)=>x-y);const[o,so]=h.useState({}),[n,t]=h.useState(ou||us[0]),sh=L.filte",
+   "applied_at": "2026-12-14",
+   "version": "v363",
+   "sha256_after": "8d3b89bfc7872b721d4821e8743c625349a566a4e49703cfdca033c3c0ba9130",
+   "size_after": 3943172,
+   "must_occur_once": true,
+   "marker": "L.forEach(q=>{us.includes(q.u)||us.push(q.u)});us.every(x=>/^\\d+$/.test(String(x)))&&us.sort((x,y)=>x-y);"
   }
  ]
 }
