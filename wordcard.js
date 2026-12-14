@@ -39,6 +39,9 @@
     if (!node || node.nodeType !== 3) return null;
     var parent = node.parentElement;
     if (!parent || parent.closest(SKIP)) return null;
+    /* inside a question's answer options: the wrong spellings and wrong words
+       there are deliberate, so the card stays closed and reveals nothing */
+    if (parent.closest('.hub-opts, .hub-opt, .opt')) return null;
     var text = node.nodeValue || '';
     if (!/[A-Za-z]/.test(text)) return null;
     var re = /[A-Za-z][A-Za-z'\u2019-]*/g, m = null;
