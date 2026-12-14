@@ -99,7 +99,7 @@
     'nada noura zeina lina leila layla omar nader gamal hany azer magdi yacoub mostafa said benban galala ' +
     'fuji japan morocco egypt sudan sinai nile zamalek maadi helwan minya sohag qena luxor aswan damietta ' +
     'portsaid ismailia suez tanta mansoura zagazig beni banha khalili khan').split(' ');
-  var IRREG = { born: 'bear', took: 'take', bought: 'buy', said: 'say', went: 'go', saw: 'see', made: 'make',
+  var IRREG = { took: 'take', bought: 'buy', said: 'say', went: 'go', saw: 'see', made: 'make',
     gave: 'give', came: 'come', knew: 'know', thought: 'think', told: 'tell', found: 'find', ran: 'run',
     ate: 'eat', wrote: 'write', spoke: 'speak', broke: 'break', chose: 'choose', drove: 'drive', felt: 'feel',
     kept: 'keep', left: 'leave', lost: 'lose', met: 'meet', paid: 'pay', sent: 'send', sat: 'sit',
