@@ -1,6 +1,6 @@
 /* shared grade -> unit -> lesson picker for the word games */
 (function(){
-var GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي'};
+var GN={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي'};
 var MIN_WORDS=15;
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function btn(label,small){

@@ -300,7 +300,7 @@ function medalSvg(gold){
 
 /* ---------------- data + selection ---------------- */
 var DATA=null,SEL=null;
-var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي'};
+var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي'};
 function gLabel(g){return GRADES[g]||g}
 function unitsOf(g){var out=[],seen={};DATA[g].forEach(function(l){if(!seen[l.u]){seen[l.u]=1;out.push(l.u)}});return out}
 function lessonsOf(g,u){return DATA[g].filter(function(l){return String(l.u)===String(u)})}
