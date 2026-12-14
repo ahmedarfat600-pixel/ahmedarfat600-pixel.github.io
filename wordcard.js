@@ -95,6 +95,14 @@
     } catch (e) {}
   }
 
+  function proper(word) {
+    if (!/^[A-Z]/.test(word)) return false;
+    var body = document.body.innerText || '';
+    var low = word.toLowerCase();
+    var re = new RegExp('(^|[^A-Za-z])' + low.replace(/[^a-z]/g, '.') + '($|[^A-Za-z])');
+    return !re.test(body);
+  }
+
   function show(word, rect) {
     close();
     openWord = word;
@@ -123,7 +131,7 @@
     top.appendChild(w); top.appendChild(x);
     var m = document.createElement('div');
     if (ar) { m.className = 'fdwc-ar'; m.textContent = ar; }
-    else { m.className = 'fdwc-ar na'; m.textContent = 'المعنى مش متاح لسه'; }
+    else { m.className = 'fdwc-ar na'; m.textContent = proper(word) ? 'اسم علم' : 'المعنى مش متاح لسه'; }
     var b = document.createElement('button'); b.className = 'fdwc-play'; b.type = 'button';
     b.textContent = '🔊 اسمع';
     card.appendChild(top); card.appendChild(m); card.appendChild(b);
