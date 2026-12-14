@@ -357,11 +357,11 @@
    "file": "assets/main-50be02fd.js",
    "reason": "Grade 4 (prim4): p4-assess-chip-order",
    "before": "children:d.map(x=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n===x.n",
-   "after": "children:[...d].sort((a,b)=>{const R=x=>/^\\d+$/.test(String(x.n))?0:/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revision 3$/i.test(String(x.n))?4:5;const ra=R(a),rb=R(b);if(ra!==rb)return ra-rb;if(ra===0)return a.n-b.n;return String(a.n).localeCompare(String(b.n))}).map(x=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n===x.n",
+   "after": "children:[...d].sort((a,b)=>{const R=x=>/^\\d+$/.test(String(x.n))?0:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revision 3$/i.test(String(x.n))?4:5;const ra=R(a),rb=R(b);if(ra!==rb)return ra-rb;if(ra===0)return a.n-b.n;return String(a.n).localeCompare(String(b.n))}).map(x=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n===x.n",
    "applied_at": "2026-12-14",
    "version": "v358",
-   "sha256_after": "6e3042b3dd28831fcaf4d0e4af85b42395f20677f58c0defc048fd42d37156c8",
-   "size_after": 3773562,
+   "sha256_after": "1a41ce2ef65973bc4f64b12ba0daa2a16231c298fe18381d3ab11b905c278a57",
+   "size_after": 3773589,
    "must_occur_once": true,
    "marker": "children:[...d].sort((a,b)=>{const R=x=>/^\\d+$/.test(String(x.n))?0:/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revision 3$/i.test(String(x.n))?4:5;const ra=R(a)"
   },
@@ -377,6 +377,19 @@
    "size_after": 3773562,
    "must_occur_once": true,
    "marker": "className:\"hub-subnav\",\"aria-label\":\"أقسام رابعة ابتدائي\",style:{flexWrap:\"wrap\",overflow:\"visible\"}"
+  },
+  {
+   "id": "p4-assess-chip-order-1-3",
+   "file": "assets/main-50be02fd.js",
+   "reason": "Grade 4 (prim4): the monthly review record is keyed 1-3, rank it right after the units",
+   "before": "/monthly/i.test(String(x.n))?1:",
+   "after": "/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:",
+   "applied_at": "2026-12-14",
+   "version": "v359",
+   "sha256_after": "1a41ce2ef65973bc4f64b12ba0daa2a16231c298fe18381d3ab11b905c278a57",
+   "size_after": 3773589,
+   "must_occur_once": true,
+   "marker": "/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:"
   }
  ]
 }
