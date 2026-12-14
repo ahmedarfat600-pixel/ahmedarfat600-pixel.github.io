@@ -9,8 +9,8 @@
       "after": "(w===\"p6\"?\" - وحدة \"+q.u:\" - درس \"+q.l+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
       "applied_at": "2026-12-14",
       "version": "v343",
-      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
-      "size_after": 3637186,
+      "sha256_after": "8018b97c3b960867d7683b25921aaf988d7a649f7d876f9d2f9086cac1e3306b",
+      "size_after": 3637402,
       "must_occur_once": true,
       "marker": "\" - وحدة \"+q.u"
     },
@@ -22,8 +22,8 @@
       "after": "\"Looking Forward\"]},{id:\"s6\",img:\"/media/stories/water-savers/ch1.jpg\",dir:\"/media/stories/water-savers/\",nums:[\"١\",\"٢\",\"٣\"],title:\"The Water Savers\",ar:\"منقذو المياه (سنة ستة ابتدائي)\",chaps:[\"الفصل ١\",\"الفصل ٢\",\"الفصل ٣\"]}];",
       "applied_at": "2026-12-14",
       "version": "v344",
-      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
-      "size_after": 3637186,
+      "sha256_after": "8018b97c3b960867d7683b25921aaf988d7a649f7d876f9d2f9086cac1e3306b",
+      "size_after": 3637402,
       "must_occur_once": true,
       "marker": "id:\"s6\""
     },
@@ -35,8 +35,8 @@
       "after": "children:[\"الفصل \",a.nums?a.nums[r]:r+1]",
       "applied_at": "2026-12-14",
       "version": "v344",
-      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
-      "size_after": 3637186,
+      "sha256_after": "8018b97c3b960867d7683b25921aaf988d7a649f7d876f9d2f9086cac1e3306b",
+      "size_after": 3637402,
       "must_occur_once": true,
       "marker": "a.nums?a.nums[r]"
     },
@@ -48,10 +48,23 @@
       "after": "poster:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})(),src:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".mp4\"):(\"/videos/\"+n+\".mp4\")})()",
       "applied_at": "2026-12-14",
       "version": "v344",
-      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
-      "size_after": 3637186,
+      "sha256_after": "8018b97c3b960867d7683b25921aaf988d7a649f7d876f9d2f9086cac1e3306b",
+      "size_after": 3637402,
       "must_occur_once": true,
       "marker": "a.dir+\"ch\"+o.slice(1)+\".mp4\""
+    },
+    {
+      "id": "story-poster-hold",
+      "file": "assets/main-50be02fd.js",
+      "reason": "A cold first play showed a black box while the chapter buffered: .fdv-v paints background:#000 whenever no frame is decoded. Painting the chapter poster as the video's background keeps the poster on screen until the first frame actually arrives.",
+      "before": "playsInline:!0,poster:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})(),src:",
+      "after": "playsInline:!0,style:{backgroundImage:\"url(\"+(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})()+\")\",backgroundSize:\"cover\",backgroundPosition:\"center\"},poster:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})(),src:",
+      "applied_at": "2026-12-14",
+      "version": "v345",
+      "sha256_after": "8018b97c3b960867d7683b25921aaf988d7a649f7d876f9d2f9086cac1e3306b",
+      "size_after": 3637402,
+      "must_occur_once": true,
+      "marker": "style:{backgroundImage:\"url(\"+"
     }
   ]
 }
