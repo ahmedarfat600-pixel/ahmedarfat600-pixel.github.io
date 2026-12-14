@@ -99,13 +99,18 @@
       if (!btn) continue;
       if (s.querySelector('[data-fd-passage]')) continue;
       var head = btn.innerText || '';
-      var m = /Lesson\s*(\d+)/i.exec(head);
+      var mm = /Lessons?\s*([0-9][0-9\s&,and]*)/i.exec(head);
+      var lessons = mm ? (mm[1].match(/\d+/g) || []) : [];
       var reading = /reading|passage|comprehension|القطعة|فهم القطعة/i.test(head);
       var list = null;
       if (Array.isArray(byUnit)) {
         list = byUnit;
-      } else if (m && byUnit[m[1]]) {
-        list = byUnit[m[1]];
+      } else if (lessons.length) {
+        var acc = [];
+        for (var li = 0; li < lessons.length; li++) {
+          if (byUnit[lessons[li]]) acc = acc.concat(byUnit[lessons[li]]);
+        }
+        if (acc.length) list = acc;
       }
       if (!list) continue;
       var body = null;
