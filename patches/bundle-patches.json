@@ -9,10 +9,49 @@
       "after": "(w===\"p6\"?\" - وحدة \"+q.u:\" - درس \"+q.l+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
       "applied_at": "2026-12-14",
       "version": "v343",
-      "sha256_after": "5ab79b8170b37efd833abfc544a9155c7e9ee45bc0a599bdba907b099fdec9a0",
-      "size_after": 3636697,
+      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
+      "size_after": 3637186,
       "must_occur_once": true,
       "marker": "\" - وحدة \"+q.u"
+    },
+    {
+      "id": "p6-water-savers-card",
+      "file": "assets/main-50be02fd.js",
+      "reason": "Add the approved sixth Grade 6 story card (The Water Savers, unit 6 lesson 1) to the stories list.",
+      "before": "\"Looking Forward\"]}];",
+      "after": "\"Looking Forward\"]},{id:\"s6\",img:\"/media/stories/water-savers/ch1.jpg\",dir:\"/media/stories/water-savers/\",nums:[\"١\",\"٢\",\"٣\"],title:\"The Water Savers\",ar:\"منقذو المياه (سنة ستة ابتدائي)\",chaps:[\"الفصل ١\",\"الفصل ٢\",\"الفصل ٣\"]}];",
+      "applied_at": "2026-12-14",
+      "version": "v344",
+      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
+      "size_after": 3637186,
+      "must_occur_once": true,
+      "marker": "id:\"s6\""
+    },
+    {
+      "id": "story-chapter-arabic-digits",
+      "file": "assets/main-50be02fd.js",
+      "reason": "Let a story supply its own chapter labels, so the new card can show الفصل ١/٢/٣ while the older cards keep their digits.",
+      "before": "children:[\"الفصل \",r+1]",
+      "after": "children:[\"الفصل \",a.nums?a.nums[r]:r+1]",
+      "applied_at": "2026-12-14",
+      "version": "v344",
+      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
+      "size_after": 3637186,
+      "must_occur_once": true,
+      "marker": "a.nums?a.nums[r]"
+    },
+    {
+      "id": "story-media-folder",
+      "file": "assets/main-50be02fd.js",
+      "reason": "Let a story keep its videos and posters in its own folder (media/stories/water-savers/) instead of /videos/sXcY.",
+      "before": "poster:`/videos/${n}.jpg`,src:`/videos/${n}.mp4`",
+      "after": "poster:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})(),src:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".mp4\"):(\"/videos/\"+n+\".mp4\")})()",
+      "applied_at": "2026-12-14",
+      "version": "v344",
+      "sha256_after": "ed18b9504d3dbc0a40d957d5e3ea562b57e47207b2b7da6fae915916fbe526d3",
+      "size_after": 3637186,
+      "must_occur_once": true,
+      "marker": "a.dir+\"ch\"+o.slice(1)+\".mp4\""
     }
   ]
 }
