@@ -99,7 +99,14 @@
     'nada noura zeina lina leila layla omar nader gamal hany azer magdi yacoub mostafa said benban galala ' +
     'fuji japan morocco egypt sudan sinai nile zamalek maadi helwan minya sohag qena luxor aswan damietta ' +
     'portsaid ismailia suez tanta mansoura zagazig beni banha khalili khan').split(' ');
-  var IRREG = { took: 'take', bought: 'buy', said: 'say', went: 'go', saw: 'see', made: 'make',
+  var IRREG = { took: 'take', bought: 'buy', has: 'have', have: 'have', am: 'be', is: 'be', are: 'be',
+    was: 'be', were: 'be', been: 'be', did: 'do', does: 'do', done: 'do', children: 'child',
+    women: 'woman', men: 'man', feet: 'foot', teeth: 'tooth', mice: 'mouse', people: 'person',
+    geese: 'goose', going: 'go', gone: 'go', known: 'know', shown: 'show', grown: 'grow',
+    drawn: 'draw', blown: 'blow', flown: 'fly', thrown: 'throw', broken: 'break', spoken: 'speak',
+    chosen: 'choose', driven: 'drive', eaten: 'eat', fallen: 'fall', forgotten: 'forget',
+    hidden: 'hide', ridden: 'ride', risen: 'rise', shaken: 'shake', stolen: 'steal',
+    taken: 'take', written: 'write', worn: 'wear', worn2: 'wear', said: 'say', went: 'go', saw: 'see', made: 'make',
     gave: 'give', came: 'come', knew: 'know', thought: 'think', told: 'tell', found: 'find', ran: 'run',
     ate: 'eat', wrote: 'write', spoke: 'speak', broke: 'break', chose: 'choose', drove: 'drive', felt: 'feel',
     kept: 'keep', left: 'leave', lost: 'lose', met: 'meet', paid: 'pay', sent: 'send', sat: 'sit',
@@ -120,6 +127,7 @@
   function lookup(word) {
     if (!dict) return null;
     var w = word.toLowerCase();
+    if (w.length > 3 && /['\u2019]s$/.test(w)) w = w.slice(0, -2);
     if (dict[w]) return dict[w];
     if (IRREG[w] && dict[IRREG[w]]) return dict[IRREG[w]];
     for (var i = 0; i < SUFFIX.length; i++) {
