@@ -49,8 +49,15 @@
     return n;
   }
 
-  function pick(list, sheetText) {
+  function pick(list, sheetText, lessonSheet) {
     if (!list || !list.length) return null;
+    if (lessonSheet) {
+      var kept = [];
+      for (var q = 0; q < list.length; q++) {
+        if (!/test|sample|exam|azhar/i.test(list[q].t || '')) kept.push(list[q]);
+      }
+      if (kept.length) list = kept;
+    }
     if (list.length === 1) return list[0];
     var best = null, bestS = -1, secondS = -1, second = null;
     for (var i = 0; i < list.length; i++) {
@@ -129,7 +136,7 @@
       if (!body || body.offsetParent === null) continue;
       var bodyTxt = body.innerText || '';
       if (!reading && !/passage|according to|the text|the writer|القطعة/i.test(bodyTxt)) continue;
-      var entry = pick(list, head + ' ' + bodyTxt);
+      var entry = pick(list, head + ' ' + bodyTxt, /^\s*\d+\s*Lesson/i.test(head));
       if (!entry) continue;
       s.insertBefore(block(entry), body);
     }
