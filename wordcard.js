@@ -199,6 +199,11 @@
     else if (card) close();
   }, true);
 
+  /* load the dictionary up front so the first tap already knows the meaning */
+  if (document.readyState === 'complete') loadDict();
+  else window.addEventListener('load', loadDict);
+  setTimeout(loadDict, 1200);
+
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && card) close(); });
   window.addEventListener('scroll', function () { if (card) close(); }, { passive: true });
 })();
