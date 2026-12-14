@@ -119,7 +119,12 @@
       } else if (lessons.length === 1 && byUnit[lessons[0]]) {
         /* the sheet names one lesson: that lesson's passages are the candidates,
            and inside one lesson the longest text is the reading itself */
-        var one = byUnit[lessons[0]].slice();
+        var one = [];
+        for (var ci = 0; ci < byUnit[lessons[0]].length; ci++) {
+          var cand = byUnit[lessons[0]][ci];
+          if (/writing|model|task/i.test(cand.t || '')) continue;
+          one.push(cand);
+        }
         if (one.length > 1) {
           one.sort(function (a, b) { return (b.x || '').length - (a.x || '').length; });
           /* the reading is the long text of the lesson; a model or a short
