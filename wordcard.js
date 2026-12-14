@@ -95,12 +95,45 @@
     } catch (e) {}
   }
 
-  function proper(word) {
-    if (!/^[A-Z]/.test(word)) return false;
-    var body = document.body.innerText || '';
-    var low = word.toLowerCase();
-    var re = new RegExp('(^|[^A-Za-z])' + low.replace(/[^a-z]/g, '.') + '($|[^A-Za-z])');
-    return !re.test(body);
+  var NAMES = ('salma tarek ayman ahmed joury talia maged luxor alexandria giza cairo fayoum aswan ' +
+    'nada noura zeina lina leila layla omar nader gamal hany azer magdi yacoub mostafa said benban galala ' +
+    'fuji japan morocco egypt sudan sinai nile zamalek maadi helwan minya sohag qena luxor aswan damietta ' +
+    'portsaid ismailia suez tanta mansoura zagazig beni banha khalili khan').split(' ');
+  var IRREG = { born: 'bear', took: 'take', bought: 'buy', said: 'say', went: 'go', saw: 'see', made: 'make',
+    gave: 'give', came: 'come', knew: 'know', thought: 'think', told: 'tell', found: 'find', ran: 'run',
+    ate: 'eat', wrote: 'write', spoke: 'speak', broke: 'break', chose: 'choose', drove: 'drive', felt: 'feel',
+    kept: 'keep', left: 'leave', lost: 'lose', met: 'meet', paid: 'pay', sent: 'send', sat: 'sit',
+    slept: 'sleep', spent: 'spend', stood: 'stand', swam: 'swim', taught: 'teach', understood: 'understand',
+    won: 'win', wore: 'wear', began: 'begin', became: 'become', brought: 'bring', built: 'build', caught: 'catch',
+    chose2: 'choose', drank: 'drink', fell: 'fall', flew: 'fly', forgot: 'forget', grew: 'grow', heard: 'hear',
+    held: 'hold', hid: 'hide', hit: 'hit', hurt: 'hurt', lent: 'lend', lay: 'lie', led: 'lead', meant: 'mean',
+    rode: 'ride', rose: 'rise', sold: 'sell', sang: 'sing', sank: 'sink', shook: 'shake', shut: 'shut',
+    spoke2: 'speak', stole: 'steal', stuck: 'stick', swept: 'sweep', threw: 'throw', woke: 'wake' };
+
+  function isName(word) {
+    return NAMES.indexOf(word.toLowerCase().replace(/[^a-z]/g, '')) >= 0;
+  }
+
+  /* look a word up, falling back to the base form its suffixes point at */
+  var SUFFIX = ['', 's', 'es', 'ed', 'ing', 'd', 'al', 'ly', 'tion', 'sion', 'ment', 'ness', 'ful', 'less',
+    'able', 'ible', 'ive', 'er', 'est', 'y', 'ies', 'ied', 'ally', 'ically', 'ally'];
+  function lookup(word) {
+    if (!dict) return null;
+    var w = word.toLowerCase();
+    if (dict[w]) return dict[w];
+    if (IRREG[w] && dict[IRREG[w]]) return dict[IRREG[w]];
+    for (var i = 0; i < SUFFIX.length; i++) {
+      var suf = SUFFIX[i];
+      if (!suf) continue;
+      if (w.length > suf.length + 2 && w.slice(-suf.length) === suf) {
+        var base = w.slice(0, -suf.length);
+        if (dict[base]) return dict[base];
+        if (dict[base + 'e']) return dict[base + 'e'];
+        if (dict[base + 'y']) return dict[base + 'y'];
+      }
+    }
+    if (/ies$/.test(w) && dict[w.slice(0, -3) + 'y']) return dict[w.slice(0, -3) + 'y'];
+    return null;
   }
 
   function show(word, rect) {
@@ -120,8 +153,7 @@
     card.setAttribute('dir', 'rtl');
     var ar = null;
     if (dict) {
-      var k = word.toLowerCase();
-      var e = dict[k] || dict[k.replace(/s$/, '')] || dict[k.replace(/es$/, '')] || dict[k.replace(/ed$/, '')] || dict[k.replace(/ing$/, '')];
+      var e = lookup(word);
       if (e) ar = e.ar;
     }
     var top = document.createElement('div'); top.className = 'fdwc-top';
@@ -131,7 +163,7 @@
     top.appendChild(w); top.appendChild(x);
     var m = document.createElement('div');
     if (ar) { m.className = 'fdwc-ar'; m.textContent = ar; }
-    else { m.className = 'fdwc-ar na'; m.textContent = proper(word) ? 'اسم علم' : 'المعنى مش متاح لسه'; }
+    else { m.className = 'fdwc-ar na'; m.textContent = isName(word) ? 'اسم علم' : 'المعنى مش متاح لسه'; }
     var b = document.createElement('button'); b.className = 'fdwc-play'; b.type = 'button';
     b.textContent = '🔊 اسمع';
     card.appendChild(top); card.appendChild(m); card.appendChild(b);
@@ -141,8 +173,9 @@
     card.addEventListener('click', function (ev) { ev.stopPropagation(); });
     loadDict().then(function () {
       if (!card || openWord !== word) return;
-      var e2 = dict[word.toLowerCase()];
+      var e2 = lookup(word);
       if (e2 && e2.ar) { m.className = 'fdwc-ar'; m.textContent = e2.ar; }
+      else if (isName(word)) { m.className = 'fdwc-ar na'; m.textContent = 'اسم علم'; }
     });
   }
 
