@@ -52,13 +52,17 @@
   function pick(list, sheetText) {
     if (!list || !list.length) return null;
     if (list.length === 1) return list[0];
-    var best = null, bestS = -1, secondS = -1;
+    var best = null, bestS = -1, secondS = -1, second = null;
     for (var i = 0; i < list.length; i++) {
       var s = score(list[i].x, sheetText);
-      if (s > bestS) { secondS = bestS; bestS = s; best = list[i]; }
-      else if (s > secondS) secondS = s;
+      if (s > bestS) { secondS = bestS; second = best; bestS = s; best = list[i]; }
+      else if (s > secondS) { secondS = s; second = list[i]; }
     }
     if (bestS >= 5 && bestS >= secondS * 1.6) return best;
+    /* a sheet covering two lessons: if the best match also has clearly the longer
+       reading text, it is the comprehension passage and the other is the short one */
+    if (bestS >= 3 && bestS >= secondS * 1.2 && second && best.x.length >= second.x.length * 1.4) return best;
+    if (bestS >= 3 && !second) return best;
     return null;
   }
 
