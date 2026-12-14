@@ -53,9 +53,12 @@
     d.appendChild(h);
     var ps = String(entry.text || '').split(/\n{2,}/);
     for (var i = 0; i < ps.length; i++) {
-      if (!ps[i].trim()) continue;
+      var seg = ps[i].trim();
+      if (!seg) continue;
+      var ar = (seg.match(/[\u0600-\u06FF]/g) || []).length;
+      if (ar > seg.length * 0.35) continue;
       var p = document.createElement('p');
-      p.textContent = ps[i].trim();
+      p.textContent = seg;
       style(p, { margin: '0 0 10px', fontSize: '15px' });
       d.appendChild(p);
     }
