@@ -382,7 +382,7 @@ function ask(){
   app.appendChild(topRow(true));
   document.getElementById('sc').textContent=nz(st.right);
   var pr=el('div','prog');pr.innerHTML='<i></i>';pr.firstChild.style.width=Math.round(st.i/st.items.length*100)+'%';app.appendChild(pr);
-  var info=el('div','tiny',ar(st.i+1)+' من '+ar(st.items.length)+' · صح '+nz(st.right));info.style.textAlign='center';app.appendChild(info);
+  var info=el('div','tiny','جملة '+ar(st.i+1)+' من '+ar(st.items.length));info.style.textAlign='center';app.appendChild(info);
   var c=el('section','lcard');
   var play=el('button','bigplay');play.type='button';play.innerHTML=svgIcon('sound').replace(/#6C4BD8/g,'#fff')+'<span>اسمع الجملة</span>';
   play.addEventListener('click',function(){snd('tap',.3);speak(it.s)});c.appendChild(play);
