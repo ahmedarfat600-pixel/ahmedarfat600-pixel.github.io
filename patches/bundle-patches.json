@@ -1,0 +1,18 @@
+{
+  "note": "Direct edits to the built bundle. Every entry is a text substitution inside a minified file. Re-apply with care: if the target text has moved or appears twice, stop and report rather than guessing.",
+  "patches": [
+    {
+      "id": "p6-passage-label-unit",
+      "file": "assets/main-50be02fd.js",
+      "reason": "Grade 6 passage card label printed the lesson number as the unit; every card read the wrong unit (unit 6 cards with lesson 1 showed 'وحدة 1').",
+      "before": "(w===\"p6\"?\" - وحدة \"+q.l:\" - درس \"+q.l+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
+      "after": "(w===\"p6\"?\" - وحدة \"+q.u:\" - درس \"+q.l+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
+      "applied_at": "2026-12-14",
+      "version": "v343",
+      "sha256_after": "5ab79b8170b37efd833abfc544a9155c7e9ee45bc0a599bdba907b099fdec9a0",
+      "size_after": 3636697,
+      "must_occur_once": true,
+      "marker": "\" - وحدة \"+q.u"
+    }
+  ]
+}
