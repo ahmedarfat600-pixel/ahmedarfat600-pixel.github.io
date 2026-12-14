@@ -116,7 +116,15 @@
       var list = null;
       if (Array.isArray(byUnit)) {
         list = byUnit;
-      } else if (lessons.length === 1 && byUnit[lessons[0]] && byUnit[lessons[0]].length === 1) {
+      } else if (lessons.length === 1 && byUnit[lessons[0]]) {
+        /* the sheet names one lesson: that lesson's passages are the candidates,
+           and inside one lesson the longest text is the reading itself */
+        var one = byUnit[lessons[0]].slice();
+        if (one.length > 1) {
+          one.sort(function (a, b) { return (b.x || '').length - (a.x || '').length; });
+        }
+        list = one;
+      } else if (false) {
         /* the sheet names one lesson and that lesson has exactly one passage:
            the label decides, no word-overlap needed */
         list = byUnit[lessons[0]];
