@@ -9,7 +9,7 @@
   var map = null, loading = null;
   function load() {
     if (!loading) {
-      loading = fetch('/passage-map.json', { cache: 'force-cache' })
+      loading = fetch('/passage-map.json')
         .then(function (r) { return r.json(); })
         .then(function (j) { map = j || {}; return map; })
         .catch(function () { map = {}; return map; });
@@ -123,6 +123,7 @@
   }
 
   load().then(apply);
+  document.addEventListener('click', function () { setTimeout(apply, 120); }, true);
   try {
     new MutationObserver(apply).observe(document.body, { childList: true, subtree: true });
   } catch (e) {}
