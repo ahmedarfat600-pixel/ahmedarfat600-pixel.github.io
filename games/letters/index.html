@@ -404,8 +404,10 @@ function ask(){
     });
     app.appendChild(opts);
   }else{
-    var picks=shuffle(words).slice(0,4);
-    var target=picks[Math.floor(Math.random()*picks.length)];
+    var target=words[Math.floor(Math.random()*words.length)];
+    var picks=[target];
+    shuffle(KEYS.filter(function(k){return k!==letter})).slice(0,3).forEach(function(k){var ws=L[k];picks.push(ws[Math.floor(Math.random()*ws.length)])});
+    picks=shuffle(picks);
     c.appendChild(el('div','q','اختار الكلمة اللي بتبدأ بحرف'));
     c.appendChild(el('div','bigl',letter.toUpperCase()));
     app.appendChild(c);
