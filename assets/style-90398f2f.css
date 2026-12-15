@@ -304,3 +304,16 @@ button:active,a:active,[role=button]:active,.hub-opt:active,.hub-chip:active,.hu
 #fx-rm{position:fixed;left:14px;bottom:70px;z-index:9998;min-width:44px;min-height:44px;border-radius:50%;border:3px solid #7c5cd6;background:#fff7de;color:#5b36c4;font-size:11px;font-weight:800;line-height:1;display:grid;place-items:center;font-family:inherit}
 html.reduce-motion *,html.reduce-motion *::before,html.reduce-motion *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+
+/* v424 card grid: the listen button sits inside the card, the section title splits its
+   Arabic label from the English name, and the floating buttons clear the cards. */
+.hub-card{padding:8px 8px 10px;gap:8px;height:auto;min-height:0}
+.hub-card>.hub-listen{margin:6px 0 0;align-self:flex-start;max-width:100%}
+.hub-card-face{flex:0 0 auto}
+.lv-h .lv-h-ar{display:block}
+.lv-h .lv-h-en{display:block;direction:ltr;text-align:right;font-weight:600;font-size:13px;color:#4b5563;margin-top:2px}
+.lv-box{padding-bottom:96px}
+.lv-sec{padding-bottom:8px}
+.dark-toggle{left:auto;right:10px;top:10px;bottom:auto}
+html:not(.on-home) .dark-toggle{left:auto;right:8px;top:8px;bottom:auto}
+#fx-rm{left:auto;right:14px}
