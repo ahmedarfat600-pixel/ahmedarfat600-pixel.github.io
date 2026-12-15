@@ -1147,6 +1147,19 @@
    "size_after": 95618,
    "must_occur_once": true,
    "marker": "#fx-tg{right:58px!important;top:8px!important;bottom:auto!important;left:auto!important}"
+  },
+  {
+   "id": "css-no-pic-v427",
+   "file": "assets/style-90398f2f.css",
+   "reason": "a card with no picture draws no picture frame; the word sits on the card alone",
+   "before": "\u0000css-nopic-gone",
+   "after": ".hub-em:not([src]),.hub-em[src=\"\"]{display:none}",
+   "applied_at": "2026-12-15",
+   "version": "v427",
+   "sha256_after": "e7cc1518a3f98311700be0b59a7dc7487496892511ab5c138c843bfb654aa240",
+   "size_after": 95935,
+   "must_occur_once": true,
+   "marker": ".hub-em:not([src]),.hub-em[src=\"\"]{display:none}"
   }
  ]
 }

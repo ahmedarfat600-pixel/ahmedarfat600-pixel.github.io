@@ -323,3 +323,9 @@ html:not(.on-home) .dark-toggle{left:auto;right:8px;top:8px;bottom:auto}
 #fx-tg{right:58px!important;top:8px!important;bottom:auto!important;left:auto!important}
 html.is-scrolling #fx-tg{opacity:0;pointer-events:none}
 html.is-scrolling .dark-toggle{opacity:0;pointer-events:none}
+
+/* v427: a card with no picture draws no picture frame - the word sits on the card alone. */
+.hub-em:not([src]),.hub-em[src=""]{display:none}
+.hub-card-face{background:transparent}
+.hub-card-face:has(img.hub-em[src]:not([src=""])){background:#fffc}
+.hub-card-face:has(img.hub-em[src]:not([src=""])){min-height:72px}
