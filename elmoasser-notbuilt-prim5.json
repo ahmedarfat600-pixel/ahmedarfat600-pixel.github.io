@@ -1,0 +1,814 @@
+[
+ {
+  "u": 1,
+  "l": 1,
+  "q": "The Nile River is the shortest river in the world.",
+  "sb": "28",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 1,
+  "q": "There are different kinds of fish live in the Nile River.",
+  "sb": "28",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 1,
+  "q": "Different fish eat water insects.",
+  "sb": "28",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 1,
+  "q": "We need to keep the Nile River clean and safe.",
+  "sb": "28",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "There are many animals in the desert.",
+  "sb": "34",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Snakes are beautiful.",
+  "sb": "34",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Snakes eat lizards and small rats.",
+  "sb": "34",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 2,
+  "q": "Owls come out during the day.",
+  "sb": "34",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 1,
+  "q": "Summarize the text in one sentence",
+  "sb": "27",
+  "reason": "typed checker cannot fairly mark a summary"
+ },
+ {
+  "u": 2,
+  "l": 1,
+  "q": "Playing sports is very important for everyone.",
+  "sb": "69",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 2,
+  "l": 1,
+  "q": "Playing sports makes our body weak.",
+  "sb": "69",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 2,
+  "l": 1,
+  "q": "Swimming makes your ears strong.",
+  "sb": "69",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 2,
+  "l": 1,
+  "q": "You should eat fruits before exercising.",
+  "sb": "69",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 2,
+  "l": 1,
+  "q": "Summarize the text in one sentence.",
+  "sb": "69",
+  "reason": "typed checker cannot fairly mark a summary"
+ },
+ {
+  "u": 2,
+  "l": 2,
+  "q": "Summarize the first paragraph in one sentence.",
+  "sb": "76",
+  "reason": "typed checker cannot fairly mark a summary"
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Trees are very important for our Earth.",
+  "sb": "41",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Trees help clean the water.",
+  "sb": "41",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "People and animals need oxygen to breathe.",
+  "sb": "41",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "q": "Many animals make their homes in factories.",
+  "sb": "41",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 1,
+  "q": "There was a flood in our city last month.",
+  "sb": "114",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 1,
+  "q": "The water covered the streets.",
+  "sb": "114",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 1,
+  "q": "My uncle's house was damaged.",
+  "sb": "114",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 1,
+  "q": "My uncle had to stay with us for a few days.",
+  "sb": "114",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 2,
+  "q": "Ancient Egypt had weather that made farming impossible.",
+  "sb": "123",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 2,
+  "q": "Sometimes, the weather brought problems.",
+  "sb": "123",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 2,
+  "q": "The Nile's water became high during droughts.",
+  "sb": "123",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 2,
+  "q": "The Ancient Egyptians made irrigation systems to bring water to their fields.",
+  "sb": "123",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 3,
+  "q": "Give a suitable title to the text.",
+  "sb": "131",
+  "reason": "open-ended, no single printed answer"
+ },
+ {
+  "u": 3,
+  "l": 3,
+  "q": "In a quiet city, there were two frogs who were best friends.",
+  "sb": "132",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 3,
+  "q": "They lived together in a big pond.",
+  "sb": "132",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 3,
+  "q": "The pond was near the edge of the village.",
+  "sb": "132",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 3,
+  "q": "They loved the pond very much.",
+  "sb": "132",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 4,
+  "q": "Lily noticed the clouds were floating upside down.",
+  "sb": "138",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 4,
+  "q": "Lily worried her flowers wouldn't get water.",
+  "sb": "138",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 4,
+  "q": "Lily whispered gently to the clouds, asking them to flip.",
+  "sb": "138",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 4,
+  "q": "Kindness can solve big problems.",
+  "sb": "138",
+  "reason": "listening task, needs the book's audio"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "The Nile River flooded every year in Ancient Egypt.",
+  "sb": "147",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 5 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "The water brought rich soil to the land.",
+  "sb": "147",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 5 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "Sometimes, the floods were too strong and damaged farms.",
+  "sb": "147",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 5 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "The Ancient Egyptians built canals to control the water.",
+  "sb": "147",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 5 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "Summarize the text in one sentence.",
+  "sb": "148",
+  "reason": "summary item, cannot be marked by the typed checker",
+  "tag": "Sample Test 5 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "Last week, the weather was good.",
+  "sb": "149",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 6 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "The water covered the streets.",
+  "sb": "149",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 6 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "Dalia's grandfather's house was damaged.",
+  "sb": "149",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 6 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "The water flooded his bedroom.",
+  "sb": "149",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 6 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "Summarize the first paragraph in one sentence.",
+  "sb": "150",
+  "reason": "summary item, cannot be marked by the typed checker",
+  "tag": "Sample Test 6 on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "Last ______, there was a terrible heat wave.",
+  "sb": "151",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "It was very ______ for many days.",
+  "sb": "151",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "The land became very ______.",
+  "sb": "151",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "______ weather can damage homes and farms.",
+  "sb": "151",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "______ you at school yesterday?",
+  "sb": "151",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "He ______ for the exams last week.",
+  "sb": "151",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "I heard that a ______ is spreading in the forest in the U.S.A.",
+  "sb": "151",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "Extreme weather includes floods, ______ and droughts.",
+  "sb": "152",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 2 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "A ______ happens when there's too much water covering dry land.",
+  "sb": "152",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 2 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "q": "These types of weather can be ______.",
+  "sb": "152",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 2 for Al-Azhar students on Unit 3"
+ },
+ {
+  "u": 4,
+  "l": 1,
+  "q": "Every Sunday, Amir hangs out with his friends.",
+  "sb": "160",
+  "reason": "listening task, needs the book's audio",
+  "tag": "El-Moasser Exercises, Unit 4 Lesson 1"
+ },
+ {
+  "u": 4,
+  "l": 1,
+  "q": "They go to the club to play sports.",
+  "sb": "160",
+  "reason": "listening task, needs the book's audio",
+  "tag": "El-Moasser Exercises, Unit 4 Lesson 1"
+ },
+ {
+  "u": 4,
+  "l": 1,
+  "q": "In the afternoon, they have lunch.",
+  "sb": "160",
+  "reason": "listening task, needs the book's audio",
+  "tag": "El-Moasser Exercises, Unit 4 Lesson 1"
+ },
+ {
+  "u": 4,
+  "l": 1,
+  "q": "They like going to the supermarket for coffee and cake.",
+  "sb": "160",
+  "reason": "listening task, needs the book's audio",
+  "tag": "El-Moasser Exercises, Unit 4 Lesson 1"
+ },
+ {
+  "u": 4,
+  "l": 4,
+  "q": "Summarize the text in one sentence.",
+  "sb": "176",
+  "reason": "summary item, cannot be marked by the typed checker",
+  "tag": "El-Moasser Exercises, Unit 4 Lessons 4&5"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Life in a village is noisy.",
+  "sb": "185",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 7 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "People live in cozy cottages.",
+  "sb": "185",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 7 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "There is a market in the main square.",
+  "sb": "185",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 7 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Farmers keep their animals in the markets.",
+  "sb": "185",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 7 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Mazen's favorite place is the coffee shop.",
+  "sb": "187",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 8 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Mazen goes there with his dad on Mondays.",
+  "sb": "187",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 8 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Mazen usually has a piece of chocolate cake.",
+  "sb": "187",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 8 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "The coffee shop is a noisy place.",
+  "sb": "187",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 8 on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "My uncle lives in a small ______.",
+  "sb": "189",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "He lives in a ______ cottage with a big garden.",
+  "sb": "189",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "At night, my uncle walks near the ______.",
+  "sb": "189",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 1 for Al-Azhar students on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Amr loves to have fun with his friends at the ______.",
+  "sb": "190",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 2 for Al-Azhar students on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Amr enjoys going to the ______.",
+  "sb": "190",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 2 for Al-Azhar students on Unit 4"
+ },
+ {
+  "u": 4,
+  "l": 0,
+  "q": "Amr enjoys buying ______ with his family.",
+  "sb": "190",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Sample Test 2 for Al-Azhar students on Unit 4"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The Nile is the most important water source in Egypt.",
+  "sb": "197",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Unit 5 Lesson 1 SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The Nile gives us water for drinking and farming.",
+  "sb": "197",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Unit 5 Lesson 1 SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The land near the Nile is poor.",
+  "sb": "197",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Unit 5 Lesson 1 SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The Nile helps us grow crops.",
+  "sb": "197",
+  "reason": "listening task, needs the book's audio",
+  "tag": "Unit 5 Lesson 1 SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "q": "Summarize the text in one sentence.",
+  "sb": "217",
+  "reason": "summary item - the typed checker cannot mark a free summary",
+  "tag": "Unit 5 General Exercises on Lessons 4&5"
+ },
+ {
+  "u": 5,
+  "l": "3-5",
+  "q": "Accumulative dictation - write the words dictated for lessons 3 and 4&5 (cargo, mud, shore, bathe, sweat, still and their Arabic)",
+  "sb": "219",
+  "reason": "listening/dictation task, needs the guide's audio",
+  "tag": "Unit 5 Accumulative dictation (Lessons 3,4&5)"
+ },
+ {
+  "u": 5,
+  "l": "3-5",
+  "q": "The boys were ______ after playing football.",
+  "sb": "219",
+  "reason": "complete-the-sentence from a word box - no typed slot in the contract",
+  "tag": "Unit 5 Accumulative dictation (Lessons 3,4&5) Ex 1 (box: digger - thirsty - load - path)"
+ },
+ {
+  "u": 5,
+  "l": "3-5",
+  "q": "A ______ is a machine or tool used for digging.",
+  "sb": "219",
+  "reason": "complete-the-sentence from a word box - no typed slot in the contract",
+  "tag": "Unit 5 Accumulative dictation (Lessons 3,4&5) Ex 1 (box: digger - thirsty - load - path)"
+ },
+ {
+  "u": 5,
+  "l": "3-5",
+  "q": "To ______ is to put things onto ships.",
+  "sb": "219",
+  "reason": "complete-the-sentence from a word box - no typed slot in the contract",
+  "tag": "Unit 5 Accumulative dictation (Lessons 3,4&5) Ex 1 (box: digger - thirsty - load - path)"
+ },
+ {
+  "u": 5,
+  "l": "3-5",
+  "q": "A ______ is a route or way for traveling.",
+  "sb": "219",
+  "reason": "complete-the-sentence from a word box - no typed slot in the contract",
+  "tag": "Unit 5 Accumulative dictation (Lessons 3,4&5) Ex 1 (box: digger - thirsty - load - path)"
+ },
+ {
+  "u": 5,
+  "l": "3-5",
+  "q": "Conjugation of verbs table - complete present/past pairs: admire/admired, bother/?, sail/sailed, fall/?, destroy/?, float/?, freeze, stare/stared",
+  "sb": "219",
+  "reason": "verb-conjugation table fill - no typed slot in the contract",
+  "tag": "Unit 5 Accumulative dictation (Lessons 3,4&5) Ex 2"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Water is one of the most important natural resources.",
+  "sb": "227",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 9 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Water is important for all living things.",
+  "sb": "227",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 9 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Without water, life will be great.",
+  "sb": "227",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 9 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "We use water for drinking, cooking and washing.",
+  "sb": "227",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 9 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "We find minerals underground.",
+  "sb": "229",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 10 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Iron is used to make cars and ships.",
+  "sb": "229",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 10 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Jewelry is made of gold.",
+  "sb": "229",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 10 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Minerals take a few months to form.",
+  "sb": "229",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Sample Test 10 on Unit 5"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "We find minerals under the earth.",
+  "sb": "231",
+  "reason": "True/False on the passage - the guide prints no answer, and a T/F row has no typed slot in the contract",
+  "tag": "Al-Azhar Sample Test 1 for Al-Azhar students on Unit 5 Ex 5A"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Gold is perfect for wires.",
+  "sb": "231",
+  "reason": "True/False on the passage - the guide prints no answer, and a T/F row has no typed slot in the contract",
+  "tag": "Al-Azhar Sample Test 1 for Al-Azhar students on Unit 5 Ex 5A"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "The Nile River is one of the longest rivers in the world.",
+  "sb": "232",
+  "reason": "True/False on the passage - the guide prints no answer, and a T/F row has no typed slot in the contract",
+  "tag": "Al-Azhar Sample Test 2 for Al-Azhar students on Unit 5 Ex 5A"
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "q": "Animals look for water to stay dangerous.",
+  "sb": "232",
+  "reason": "True/False on the passage - the guide prints no answer, and a T/F row has no typed slot in the contract",
+  "tag": "Al-Azhar Sample Test 2 for Al-Azhar students on Unit 5 Ex 5A"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The Nile is the most important water source in Egypt.",
+  "sb": "197",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L1 General Exercises SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The Nile gives us water for drinking and farming.",
+  "sb": "197",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L1 General Exercises SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The land near the Nile is poor.",
+  "sb": "197",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L1 General Exercises SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 1,
+  "q": "The Nile helps us grow crops.",
+  "sb": "197",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L1 General Exercises SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 2,
+  "q": "Ali reads that Egypt has minerals.",
+  "sb": "205",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L2 General Exercises SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 2,
+  "q": "Egypt's forests contain gold and iron.",
+  "sb": "205",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L2 General Exercises SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 2,
+  "q": "We can use gold to make jewelry.",
+  "sb": "205",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L2 General Exercises SB, AB & Previous Exams"
+ },
+ {
+  "u": 5,
+  "l": 2,
+  "q": "Minerals help our country grow.",
+  "sb": "205",
+  "reason": "listening True/False, needs the book's audio",
+  "tag": "Unit 5 L2 General Exercises SB, AB & Previous Exams"
+ }
+]

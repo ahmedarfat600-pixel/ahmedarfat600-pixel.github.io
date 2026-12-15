@@ -1,0 +1,1343 @@
+[
+ {
+  "u": 1,
+  "l": 1,
+  "en": "water weeds",
+  "ar": "الأعشاب المائية",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "camel",
+  "ar": "جمل",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "en": "selfish",
+  "ar": "أناني",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 1,
+  "en": "hunt",
+  "ar": "يصطاد / يطارد",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "snake",
+  "ar": "ثعبان",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "en": "ingredients",
+  "ar": "مكونات",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "The Nile River",
+  "ar": "نهر النيل",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "en": "trunk",
+  "ar": "جذع (شجرة)",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "en": "recipe",
+  "ar": "وصفة طبخ",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 1,
+  "en": "insects",
+  "ar": "حشرات",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "en": "branch",
+  "ar": "فرع / غصن",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "en": "crown",
+  "ar": "تاج",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 1,
+  "en": "crocodile",
+  "ar": "تمساح",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 3,
+  "en": "shade",
+  "ar": "ظل",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": true
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "energy",
+  "ar": "طاقة",
+  "sb": "56",
+  "source": "El-Moasser Unit 1 review, guide's own Arabic",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "large",
+  "ar": "كبير [الحجم]",
+  "sb": "94",
+  "source": "El-Moasser Unit 2 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "en": "lentils",
+  "ar": "عدس",
+  "sb": "94",
+  "source": "El-Moasser Unit 2 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "en": "chickpeas",
+  "ar": "حمص",
+  "sb": "94",
+  "source": "El-Moasser Unit 2 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 4,
+  "en": "koshari",
+  "ar": "كشري",
+  "sb": "94",
+  "source": "El-Moasser Unit 2 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "flavor",
+  "ar": "طعم / مذاق",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "blood vessels",
+  "ar": "الاوعية الدموية",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "flow",
+  "ar": "يتدفق",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "lungs",
+  "ar": "الرئتين",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "emergencies",
+  "ar": "حالات الطوارئ",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "fit",
+  "ar": "لائق بدنياً",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "diagnose",
+  "ar": "يشخص [المرض]",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "nutrients",
+  "ar": "عناصر غذائية",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "paramedics",
+  "ar": "مسعفون",
+  "sb": "138",
+  "source": "El-Moasser Unit 3 Rewind vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "flood",
+  "ar": "فيضان - يفيض",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "rich soil",
+  "ar": "تربة خصبة",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "pond",
+  "ar": "بركة مياه",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "wildfire",
+  "ar": "حريق الغابات",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "canal",
+  "ar": "ممر مائي [قناة]",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "spread",
+  "ar": "ينتشر",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "drought",
+  "ar": "جفاف",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "survive",
+  "ar": "يبقى على قيد الحياة",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "well",
+  "ar": "بئر",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "heat wave",
+  "ar": "موجة حارة",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "control",
+  "ar": "يتحكم",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "extreme",
+  "ar": "قاسٍ - شديد",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "irrigation",
+  "ar": "الري",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "leap",
+  "ar": "يقفز",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "thunderstorm",
+  "ar": "عاصفة رعدية",
+  "sb": "145",
+  "source": "El-Moasser Unit 3 Review vocabulary table (15 most important words)",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "fox",
+  "ar": "ثعلب",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "lizard",
+  "ar": "سحلية",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 1,
+  "l": 0,
+  "en": "leaves",
+  "ar": "أوراق الشجرة",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "sport",
+  "ar": "رياضة",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "vitamins",
+  "ar": "فيتامينات",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "cell",
+  "ar": "خلية",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "lungs",
+  "ar": "الرئتين",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "habit",
+  "ar": "عادة",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "hero",
+  "ar": "بطل",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "muscles",
+  "ar": "العضلات",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "organ",
+  "ar": "عضو",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "diagnose",
+  "ar": "يشخص المرض",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "mental health",
+  "ar": "الصحة العقلية",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "blood vessels",
+  "ar": "الأوعية الدموية",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 2,
+  "l": 0,
+  "en": "treatment",
+  "ar": "علاج",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "sandstorm",
+  "ar": "عاصفة رملية",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "flies",
+  "ar": "ذباب",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "mud bricks",
+  "ar": "قوالب من الطوب اللبن",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "frog",
+  "ar": "ضفدع",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "whisper",
+  "ar": "همسة",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "basin",
+  "ar": "حوض مائي",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 3,
+  "l": 0,
+  "en": "safely",
+  "ar": "بأمان",
+  "sb": "153",
+  "source": "El-Moasser Review on Units 1,2&3 vocabulary table",
+  "in_book_vocab": false
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "tear",
+  "ar": "دمعه",
+  "sb": "214",
+  "source": "El-Moasser Key vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "sweat",
+  "ar": "عرق",
+  "sb": "214",
+  "source": "El-Moasser Key vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "bathe",
+  "ar": "يستحم",
+  "sb": "214",
+  "source": "El-Moasser Key vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "still",
+  "ar": "ساكن",
+  "sb": "214",
+  "source": "El-Moasser Key vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "thirsty",
+  "ar": "عطشان",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "dirty",
+  "ar": "غير نظيف",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "quiet",
+  "ar": "هادئ",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "shape",
+  "ar": "شكل",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "lake",
+  "ar": "بحيرة",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "wild",
+  "ar": "شديد / قاسي",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "clouds",
+  "ar": "سحب",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "treasured",
+  "ar": "مقدر / غالي",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "en": "crashing",
+  "ar": "عنيف / مضطرب",
+  "sb": "214",
+  "source": "El-Moasser Extra vocabulary",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "sunlight",
+  "ar": "ضوء الشمس",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "electrical wires",
+  "ar": "أسلاك كهربائية",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "path",
+  "ar": "طريق / مسار",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "cotton",
+  "ar": "قطن",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "mineral resources",
+  "ar": "موارد معدنية",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "sail",
+  "ar": "يبحر",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "natural resources",
+  "ar": "الموارد الطبيعية",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "water",
+  "ar": "مياه",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "cargo",
+  "ar": "حمولة / شحنة",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "electricity",
+  "ar": "كهرباء",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "digger",
+  "ar": "آلة الحفار",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "fuel",
+  "ar": "وقود",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "minerals",
+  "ar": "معادن",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "give up",
+  "ar": "يستسلم",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "review",
+  "en": "miners",
+  "ar": "عمال المنجم",
+  "sb": "225",
+  "source": "El-Moasser Review through the Exam on Unit 5 - 15 key words",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "flood",
+  "ar": "فيضان",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "nutrients",
+  "ar": "عناصر غذائية",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "cottage",
+  "ar": "كوخ / بيت ريفي",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "emergencies",
+  "ar": "حالات الطوارئ",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "restaurant",
+  "ar": "مطعم",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "crowding",
+  "ar": "ازدحام",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "stressed",
+  "ar": "متوتر",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "bakery",
+  "ar": "مخبز",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "diagnose",
+  "ar": "يشخص [المرض]",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "sandstorm",
+  "ar": "عاصفة رملية",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "barn",
+  "ar": "حظيرة",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 5,
+  "l": "rewind",
+  "en": "paramedics",
+  "ar": "مسعفون",
+  "sb": "218",
+  "source": "El-Moasser Unit 5 Rewind - Vocabulary (revision of earlier units)",
+  "in_book_vocab": null
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "canoe",
+  "ar": "قارب صغير",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "The Earth",
+  "ar": "كوكب الأرض",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "Everglades",
+  "ar": "منتزه إيفرجلادز",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "alligator",
+  "ar": "تمساح",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "owl",
+  "ar": "بومة",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "National Park",
+  "ar": "منتزه وطني",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "shell",
+  "ar": "صدفة",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "scientist",
+  "ar": "عالم",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "swamp",
+  "ar": "مستنقع",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "splash",
+  "ar": "برش",
+  "sb": "235",
+  "source": "El-Moasser Unit 6 Picture Dictionary",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "native",
+  "ar": "السكان الأصليون",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "science",
+  "ar": "العلوم",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "scientist",
+  "ar": "عالم",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "share",
+  "ar": "ينشر",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "wisdom",
+  "ar": "حكمة",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "wind",
+  "ar": "رياح",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "thought",
+  "ar": "فكر / اعتقد",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "real",
+  "ar": "حقيقي",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "elders",
+  "ar": "كبار السن",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "tribe",
+  "ar": "قبيلة",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "disappointed",
+  "ar": "خائب الأمل",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "alone",
+  "ar": "بمفرده",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "understand",
+  "ar": "يفهم",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "choice",
+  "ar": "اختيار",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "packed",
+  "ar": "حزم الأمتعة",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "canoe",
+  "ar": "قارب صغير",
+  "sb": "236",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "struggled",
+  "ar": "كافح",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "shelter",
+  "ar": "مأوى",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "swamp",
+  "ar": "مستنقع",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "strange",
+  "ar": "غريب",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "alligators",
+  "ar": "تماسيح",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "owls",
+  "ar": "بوم",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "pay attention",
+  "ar": "ينتبه",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "wasting",
+  "ar": "إهدار الطاقة",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "energy",
+  "ar": "طاقة",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "shells",
+  "ar": "صدف",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "danger",
+  "ar": "خطر",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "attack",
+  "ar": "يهجم",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "fire",
+  "ar": "نار",
+  "sb": "237",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "afraid",
+  "ar": "خائف",
+  "sb": "238",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "sounds",
+  "ar": "أصوات",
+  "sb": "238",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "movements",
+  "ar": "حركات",
+  "sb": "238",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "connected",
+  "ar": "مرتبط",
+  "sb": "238",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ },
+ {
+  "u": 6,
+  "l": "story",
+  "en": "balance",
+  "ar": "توازن",
+  "sb": "238",
+  "source": "El-Moasser Unit 6 story glossary printed on the page",
+  "in_book_vocab": true
+ }
+]
