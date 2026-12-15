@@ -333,3 +333,7 @@ html.is-scrolling .dark-toggle{opacity:0;pointer-events:none}
 /* v428: the two floating buttons live in the header corner only while the page is at the top;
    once the reader scrolls into the content they step out of the way. */
 html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-events:none}
+
+/* v431: the two round buttons get a strip of their own at the top, so a page title never
+   starts underneath them. */
+#root{padding-top:52px}

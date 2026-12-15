@@ -1173,6 +1173,19 @@
    "size_after": 96193,
    "must_occur_once": true,
    "marker": "html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-events:none}"
+  },
+  {
+   "id": "css-topstrip-v431",
+   "file": "assets/style-90398f2f.css",
+   "reason": "reserve a top strip for the two round buttons so a page title starts below them",
+   "before": "\u0000css-topstrip-gone",
+   "after": "#root{padding-top:52px}",
+   "applied_at": "2026-12-15",
+   "version": "v431",
+   "sha256_after": "9eb7da95422ec012d2c802d7e366afd431c77fd97390aa0d8e778c60af916a56",
+   "size_after": 96338,
+   "must_occur_once": true,
+   "marker": "#root{padding-top:52px}"
   }
  ]
 }
