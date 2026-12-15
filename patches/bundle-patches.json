@@ -1071,6 +1071,17 @@
       "version": "v414",
       "must_occur_once": true,
       "marker": "vw[\"p\"+i]&&PSEG(q).length===PTR(q).length&&PTR(q)[j]?e.jsx(\"div\",{className:\"lv-ar\",children:PTR(q)[j]}):null"
+    },
+    {
+      "id": "mo-passage-title-clamp",
+      "file": "assets/main-50be02fd.js",
+      "reason": "the fallback title was cut to eight words; use the whole first sentence so a card title is never chopped mid-phrase",
+      "before": "\u0000clamp-gone",
+      "after": "const f=String(PSEG(q)[0]||\"\").trim();t=f.length>120?f.slice(0,120).replace(/\\s+\\S*$/,\"\")+\" …\":f",
+      "applied_at": "2026-12-15",
+      "version": "v416",
+      "must_occur_once": true,
+      "marker": "const f=String(PSEG(q)[0]||\"\").trim()"
     }
   ]
 }
