@@ -1134,6 +1134,19 @@
    "size_after": 95260,
    "must_occur_once": true,
    "marker": ".hub-card{padding:8px 8px 10px;gap:8px;height:auto;min-height:0}"
+  },
+  {
+   "id": "css-fab-v425",
+   "file": "assets/style-90398f2f.css",
+   "reason": "sound toggle joins the dark-mode button in the header corner; both fade while scrolling",
+   "before": "\u0000css-fab-gone",
+   "after": "#fx-tg{right:58px!important;top:8px!important;bottom:auto!important;left:auto!important}",
+   "applied_at": "2026-12-15",
+   "version": "v425",
+   "sha256_after": "ed1692caf3b55d33592d83259ef242505c7884526a88c9078c4d2c198cd3b934",
+   "size_after": 95618,
+   "must_occur_once": true,
+   "marker": "#fx-tg{right:58px!important;top:8px!important;bottom:auto!important;left:auto!important}"
   }
  ]
 }

@@ -317,3 +317,9 @@ html.reduce-motion *,html.reduce-motion *::before,html.reduce-motion *::after{an
 .dark-toggle{left:auto;right:10px;top:10px;bottom:auto}
 html:not(.on-home) .dark-toggle{left:auto;right:8px;top:8px;bottom:auto}
 #fx-rm{left:auto;right:14px}
+
+/* v425: the sound toggle joins the dark-mode button in the header corner, and both fade
+   while the page scrolls so neither ever sits on a card. */
+#fx-tg{right:58px!important;top:8px!important;bottom:auto!important;left:auto!important}
+html.is-scrolling #fx-tg{opacity:0;pointer-events:none}
+html.is-scrolling .dark-toggle{opacity:0;pointer-events:none}
