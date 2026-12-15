@@ -700,12 +700,12 @@
       "before": "\u0000lab-gone",
       "after": "children:PT(q)})",
       "applied_at": "2026-12-15",
-      "version": "v414",
+      "version": "v415",
       "sha256_after": "1154d6c02fd473caf16426b9e69cce307223fa9ec28a56a7812d5a33a5c740dc",
       "size_after": 3947529,
       "must_occur_once": true,
-      "marker": "e.jsx(\"strong\",{className:\"lv-h\",children:PT(q)}),e.jsx(\"div\",{className:\"hub-qline\",children:pg(q.sb)?klab(q)+\" · \"+pg(q.sb):klab(q)})",
-      "note": "retargeted in v414: the guide heading was still printed as the title; now PT(q) derives the passage name and the qline carries the section plus the page"
+      "marker": "e.jsx(\"strong\",{className:\"lv-h\",dir:\"ltr\",style:{textAlign:\"left\"},children:PT(q)})",
+      "note": "retargeted in v414: the guide heading was still printed as the title; now PT(q) derives the passage name and the qline carries the section plus the page | v415: the English title is set dir=ltr so the full stop does not jump to the front of the line"
     },
     {
       "id": "mo-typed-answers",
