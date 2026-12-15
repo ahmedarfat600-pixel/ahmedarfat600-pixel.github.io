@@ -1186,6 +1186,27 @@
    "size_after": 96338,
    "must_occur_once": true,
    "marker": "#root{padding-top:52px}"
+  },
+  {
+   "id": "exam-units-kemu",
+   "file": "assets/main-50be02fd.js",
+   "before": "const rows=isNB?D0:D0.filter(x=>String(x.u)===cur);",
+   "after": "const emu=(u===undefined&&window.__emu&&window.__emu.g===g&&Array.isArray(window.__emu.u))?window.__emu.u.map(String):null;const rows=isNB?D0:D0.filter(x=>emu?emu.includes(String(x.u)):String(x.u)===cur);",
+   "note": "v436: exam page bank follows the selected units. KEM gets no u prop there, so it read window.__emu set by the exam page. Words page still passes u and is untouched."
+  },
+  {
+   "id": "exam5-units-wire",
+   "file": "assets/main-50be02fd.js",
+   "before": "function K5X(){const[n,t]=h.useState([1,2,3]),[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort())",
+   "after": "function K5X(){const[n,t]=h.useState(P5W.map(m=>m.n));window.__emu={g:\"p5\",u:n};const[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.length===P5W.length?[m]:(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort()))",
+   "note": "v436: Grade 5 exam opens with every unit selected, the first tap on a unit chip narrows to that unit alone (later taps add or remove), and the bank list below follows the selection."
+  },
+  {
+   "id": "exam4-units-wire",
+   "file": "assets/main-50be02fd.js",
+   "before": "function K4X(){const[n,t]=h.useState([1,2,3]),[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort())",
+   "after": "function K4X(){const[n,t]=h.useState(P4W.map(m=>m.n));window.__emu={g:\"p4\",u:n};const[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.length===P4W.length?[m]:(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort()))",
+   "note": "v436: Grade 4 exam opens with every unit selected, the first tap on a unit chip narrows to that unit alone (later taps add or remove), and the bank list below follows the selection."
   }
  ]
 }
