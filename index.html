@@ -344,4 +344,5 @@ document.addEventListener('click',function(e){
 var n=0,t=setInterval(function(){build();if(++n>80)clearInterval(t)},200);
 })();</script>
 
+<script id="scroll-hide-fabs">(function(){function f(){var y=window.scrollY||document.documentElement.scrollTop||0;document.documentElement.classList.toggle("page-scrolled",y>60)}window.addEventListener("scroll",f,{passive:true});window.addEventListener("hashchange",function(){setTimeout(f,300)});f()})()</script>
 </body></html>

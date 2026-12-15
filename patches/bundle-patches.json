@@ -1160,6 +1160,19 @@
    "size_after": 95935,
    "must_occur_once": true,
    "marker": ".hub-em:not([src]),.hub-em[src=\"\"]{display:none}"
+  },
+  {
+   "id": "css-fab-scroll-v428",
+   "file": "assets/style-90398f2f.css",
+   "reason": "floating buttons step out of the way once the page is scrolled",
+   "before": "\u0000css-fabscroll-gone",
+   "after": "html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-events:none}",
+   "applied_at": "2026-12-15",
+   "version": "v428",
+   "sha256_after": "aa5aedae6f5eb932d910e8638026f056b67bbf3525c9a337ac9991d493f9141e",
+   "size_after": 96193,
+   "must_occur_once": true,
+   "marker": "html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-events:none}"
   }
  ]
 }
