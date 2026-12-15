@@ -6,13 +6,14 @@
    "file": "assets/main-50be02fd.js",
    "reason": "Grade 6 passage card label printed the lesson number as the unit; every card read the wrong unit (unit 6 cards with lesson 1 showed 'وحدة 1').",
    "before": "(w===\"p6\"?\" - وحدة \"+q.l:\" - درس \"+q.l+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
-   "after": "(w===\"p6\"?\" - وحدة \"+q.u:\" - درس \"+q.l+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
+   "after": "(w===\"p6\"?\" - وحدة \"+q.u:(String(q.l==null?\"\":q.l).trim()?\" - درس \"+q.l:\"\")+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
    "applied_at": "2026-12-14",
    "version": "v343",
    "sha256_after": "8018b97c3b960867d7683b25921aaf988d7a649f7d876f9d2f9086cac1e3306b",
    "size_after": 3637402,
    "must_occur_once": true,
-   "marker": "\" - وحدة \"+q.u"
+   "marker": "\" - وحدة \"+q.u",
+   "note": "v437: when a row has no lesson the label prints the section and the page only, never a dangling \"درس\" with nothing after it."
   },
   {
    "id": "p6-water-savers-card",
