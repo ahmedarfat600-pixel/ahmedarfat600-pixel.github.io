@@ -773,7 +773,7 @@
    "file": "assets/main-50be02fd.js",
    "reason": "El-Moasser lesson chips: numeric lessons in order, then Review last, instead of the file order",
    "before": "\u0000lsrt-gone",
-   "after": "\u0000lsrt-new",
+   "after": "const lsrt=",
    "applied_at": "2026-12-15",
    "version": "v376",
    "sha256_after": "54b0c68ab8610e66c9c6d390d2cf6eeb5e124c86d96d1e8df77a51beb460fc9d",
