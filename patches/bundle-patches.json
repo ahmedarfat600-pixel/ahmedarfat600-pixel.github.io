@@ -1208,6 +1208,41 @@
    "before": "function K4X(){const[n,t]=h.useState([1,2,3]),[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort())",
    "after": "function K4X(){const[n,t]=h.useState(P4W.map(m=>m.n));window.__emu={g:\"p4\",u:n};const[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.length===P4W.length?[m]:(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort()))",
    "note": "v436: Grade 4 exam opens with every unit selected, the first tap on a unit chip narrows to that unit alone (later taps add or remove), and the bank list below follows the selection."
+  },
+  {
+   "id": "sa-lenient-helper",
+   "file": "assets/main-50be02fd.js",
+   "before": "const Q=n=>n.toLowerCase().replace(/[^a-z ]/g,\"\").trim();function Ee(",
+   "after": "const Q=n=>n.toLowerCase().replace(/[^a-z ]/g,\"\").trim();function FNRM(s){return String(s==null?\"\":s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc\\u060c]/g,\"'\").replace(/[.!?\\u061f]+$/,\"\").replace(/\\s+/g,\" \").trim().replace(/^(because|\\u0644\\u0623\\u0646|\\u0644\\u0627\\u0646)\\s+/,\"\")}function FANS(a,v){const b=FNRM(v);if(!b)return 0;const arr=(Array.isArray(a)?a:[a]).map(FNRM).filter(Boolean);if(!arr.length)return 2;if(arr.indexOf(b)>-1)return 1;const wds=x=>x.split(\" \").filter(Boolean);for(let i=0;i<arr.length;i++){const tw=wds(arr[i]),bw=wds(b);if(!tw.length)continue;const hit=tw.filter(w=>bw.indexOf(w)>-1).length;if(bw.length>=2&&bw.every(w=>tw.indexOf(w)>-1))return 2;if(hit===tw.length||hit/Math.max(tw.length,bw.length)>=.7)return 2}return 0}",
+   "note": "v440: one shared short-answer comparator for both grades. Trims, collapses spaces, ignores capitals, a trailing full stop or question mark and a leading \"because\", and accepts a stored list of answers. A pupil answer made only of words from the stored answer, or with 70 percent of the words in common, comes back unsure (2) so the pupil sees the stored answer beside their own words."
+  },
+  {
+   "id": "sa-chk-questions",
+   "file": "assets/main-50be02fd.js",
+   "before": "const chk=(x,v)=>{const a=norm(x.a),b=norm(v);if(!b)return !1;return x.t===\"punct\"?b===a:b.toLowerCase()===a.toLowerCase()};",
+   "after": "const chk=(x,v)=>{const a=norm(x.a),b=norm(v);if(!b)return !1;if(x.t===\"punct\")return b===a;return FANS(x.a,v)===1};",
+   "note": "v440: the question-bank checker uses the lenient comparator."
+  },
+  {
+   "id": "sa-chk-notebook",
+   "file": "assets/main-50be02fd.js",
+   "before": "const chk2=(x,v)=>{const a=nrm(x.a),b=nrm(v);if(!b)return !1;return x.t===\"punct\"?b===a:b.toLowerCase()===a.toLowerCase()};",
+   "after": "const chk2=(x,v)=>{const a=nrm(x.a),b=nrm(v);if(!b)return !1;if(x.t===\"punct\")return b===a;return FANS(x.a,v)===1};",
+   "note": "v440: the notebook and dictation checker uses the lenient comparator."
+  },
+  {
+   "id": "sa-ui-questions",
+   "file": "assets/main-50be02fd.js",
+   "before": "onClick:()=>{const v=txt[x.i]||\"\";if(chk(x,v))setSt2({...st2,[x.i]:\"right\"});else setSt2({...st2,[x.i]:st2[x.i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[x.i]===\"again\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}),st2[x.i]===\"wrong\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}),done(x)&&e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الكتاب: \",e.jsx(\"bdi\",{dir:\"ltr\",children:x.a})]})",
+   "after": "onClick:()=>{const v=txt[x.i]||\"\";const rr=FANS(x.a,v);if(rr===1)setSt2({...st2,[x.i]:\"right\"});else if(rr===2)setSt2({...st2,[x.i]:\"unsure\"});else setSt2({...st2,[x.i]:st2[x.i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[x.i]===\"again\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}),st2[x.i]===\"wrong\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}),st2[x.i]===\"unsure\"&&e.jsxs(\"div\",{className:\"hub-empty\",children:[\"قارن إجابتك بإجابة الكتاب. كتبت: \",e.jsx(\"bdi\",{dir:\"ltr\",children:txt[x.i]||\"\"}),\" والإجابة: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a}),\" \",e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[x.i]:\"right\"}),children:\"إجابتي صح\"})]}),done(x)&&e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الكتاب: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a})]})",
+   "note": "v440: an unsure answer shows the stored answer beside the pupil's own words with an \"إجابتي صح\" button instead of being marked wrong."
+  },
+  {
+   "id": "sa-ui-notebook",
+   "file": "assets/main-50be02fd.js",
+   "before": "onClick:()=>{const v=txt[\"n\"+i]||\"\";if(chk2(x,v))setSt2({...st2,[\"n\"+i]:\"right\"});else setSt2({...st2,[\"n\"+i]:st2[\"n\"+i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[\"n\"+i]===\"again\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}):null,st2[\"n\"+i]===\"wrong\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}):null,(st2[\"n\"+i]===\"right\"||st2[\"n\"+i]===\"wrong\")?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الدليل: \",e.jsx(\"bdi\",{dir:\"ltr\",children:x.a})]}):null",
+   "after": "onClick:()=>{const v=txt[\"n\"+i]||\"\";const rr=FANS(x.a,v);if(rr===1)setSt2({...st2,[\"n\"+i]:\"right\"});else if(rr===2)setSt2({...st2,[\"n\"+i]:\"unsure\"});else setSt2({...st2,[\"n\"+i]:st2[\"n\"+i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[\"n\"+i]===\"again\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}):null,st2[\"n\"+i]===\"wrong\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}):null,st2[\"n\"+i]===\"unsure\"?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"قارن إجابتك بإجابة الدليل. كتبت: \",e.jsx(\"bdi\",{dir:\"ltr\",children:txt[\"n\"+i]||\"\"}),\" والإجابة: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a}),\" \",e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[\"n\"+i]:\"right\"}),children:\"إجابتي صح\"})]}):null,(st2[\"n\"+i]===\"right\"||st2[\"n\"+i]===\"wrong\")?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الدليل: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a})]}):null",
+   "note": "v440: same unsure treatment in the notebook and dictation block."
   }
  ]
 }
