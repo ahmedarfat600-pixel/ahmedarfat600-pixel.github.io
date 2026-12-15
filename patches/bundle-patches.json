@@ -697,14 +697,14 @@
    "file": "assets/main-50be02fd.js",
    "reason": "El-Moasser passages: the guide section heading was shown as the passage title; show the lesson and the guide title, or نقاط الدرس when the guide only has a heading",
    "before": "\u0000lab-gone",
-   "after": "/main points/i.test(String(q.t))?\"نقاط \"+klab(q):klab(q)+\" - \"+q.t",
+   "after": "children:String(q.t||\"\")",
    "applied_at": "2026-12-15",
    "version": "v365",
    "sha256_after": "1154d6c02fd473caf16426b9e69cce307223fa9ec28a56a7812d5a33a5c740dc",
    "size_after": 3947529,
    "must_occur_once": true,
    "marker": "e.jsx(\"strong\",{className:\"lv-h\",children:/main points/i.test(String(q.t))?\"نقاط \"+lab(q.l):lab(q.l)+\" - \"+q.t})",
-   "note": "retargeted in v379 when passage headers moved from lab(l) to klab(section row)"
+   "note": "retargeted in v412: the card title is the passage own name, with the section label on a line beneath"
   },
   {
    "id": "mo-typed-answers",
