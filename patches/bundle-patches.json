@@ -1258,6 +1258,13 @@
    "before": "e.jsx(\"div\",{className:\"hub-chips\",children:P4W.map(m=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n.includes(m.n),className:`hub-chip hub-${m.color}${n.includes(m.n)?\" is-on\":\"\"}`,onClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n))})",
    "after": "e.jsx(\"div\",{className:\"hub-chips\",style:{flexWrap:\"wrap\"},children:[P4W.map(m=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n.includes(m.n),className:`hub-chip hub-${m.color}${n.includes(m.n)?\" is-on\":\"\"}`,onClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n)),e.jsx(\"button\",{type:\"button\",\"aria-pressed\":n.includes(\"pre\"),className:\"hub-chip hub-orange\"+(n.includes(\"pre\")?\" is-on\":\"\"),onClick:()=>a(\"pre\"),children:\"تقويم قبلي\"},\"pre\")]})",
    "note": "v451: Grade 4 exam page gets a تقويم قبلي chip next to the six unit chips; it selects the pre-assessment rows only. The row is told to wrap so the seventh chip drops to a second line instead of pushing the page wider."
+  },
+  {
+   "id": "pre-cur-follows-selection",
+   "file": "assets/main-50be02fd.js",
+   "before": "const cur=un===null||un===undefined?us[0]:String(un);",
+   "after": "const cur=un===null||un===undefined?(window.__emu&&window.__emu.g===g&&Array.isArray(window.__emu.u)&&window.__emu.u.length?String(window.__emu.u[0]):us[0]):String(un);",
+   "note": "v452: on the exam page the unit chips inside the bank highlight the unit that is actually selected, instead of always unit 1."
   }
  ]
 }
