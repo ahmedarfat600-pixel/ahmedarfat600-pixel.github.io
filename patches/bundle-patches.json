@@ -673,13 +673,14 @@
    "file": "assets/main-50be02fd.js",
    "reason": "El-Moasser block: mo-exam-start-p4",
    "before": "\u0000mo-exam-start-p4-gone",
-   "after": "nClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n))}),e.jsx(q,{type:\"button\",onClick:()=>{n.length&&(o(mk()),l({}))},children:\"ابدأ الامتحان\"}),e.jsx(KEM,{g:\"p4\",ki",
+   "after": "nClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n)),e.jsx(\"button\",{type:\"button\",\"aria-pressed\":n.includes(\"pre\"),className:\"hub-chip hub-orange\"+(n.includes(\"pre\")?\" is-on\":\"\"),onClick:()=>a(\"pre\"),children:\"تقويم قبلي\"},\"pre\")]}),e.jsx(q,{type:\"button\",onClick:()=>{n.length&&(o(mk()),l({}))},children:\"ابدأ الامتحان\"}),e.jsx(KEM,{g:\"p4\",ki",
    "applied_at": "2026-12-15",
    "version": "v364",
    "sha256_after": "a5e6d31e022856e5aeaecd08735db9c9b361da35c564c492b6c0222af9b843e1",
    "size_after": 3947478,
    "must_occur_once": true,
-   "marker": "function K4X(){const[n,t]=h.useState([1,2,3]),[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort()),mk=()=>V(P4X.filter(x=>KLQ(x)&&n.includes(x.u))).slice(0,10).map(x=>{const r=V(x.o.map((y,z)="
+   "marker": "function K4X(){const[n,t]=h.useState([1,2,3]),[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort()),mk=()=>V(P4X.filter(x=>KLQ(x)&&n.includes(x.u))).slice(0,10).map(x=>{const r=V(x.o.map((y,z)=",
+   "note": "v451: retargeted when the Grade 4 exam chip row gained the تقويم قبلي chip."
   },
   {
    "id": "mo-exam-start-p5",
@@ -1192,8 +1193,8 @@
    "id": "exam-units-kemu",
    "file": "assets/main-50be02fd.js",
    "before": "const rows=isNB?D0:D0.filter(x=>String(x.u)===cur);",
-   "after": "const emu=(u===undefined&&window.__emu&&window.__emu.g===g&&Array.isArray(window.__emu.u))?window.__emu.u.map(String):null;const rows=isNB?D0:D0.filter(x=>emu?emu.includes(String(x.u)):String(x.u)===cur);",
-   "note": "v436: exam page bank follows the selected units. KEM gets no u prop there, so it read window.__emu set by the exam page. Words page still passes u and is untouched."
+   "after": "const emu=(u===undefined&&un===null&&window.__emu&&window.__emu.g===g&&Array.isArray(window.__emu.u))?window.__emu.u.map(String):null;const rows=isNB?D0:D0.filter(x=>emu?emu.includes(String(x.u)):String(x.u)===cur);",
+   "note": "v436: exam page bank follows the selected units. v451: the selection only drives the bank while the reader has not picked a unit by hand, so the unit chips inside the bank work again."
   },
   {
    "id": "exam5-units-wire",
@@ -1243,6 +1244,20 @@
    "before": "onClick:()=>{const v=txt[\"n\"+i]||\"\";if(chk2(x,v))setSt2({...st2,[\"n\"+i]:\"right\"});else setSt2({...st2,[\"n\"+i]:st2[\"n\"+i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[\"n\"+i]===\"again\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}):null,st2[\"n\"+i]===\"wrong\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}):null,(st2[\"n\"+i]===\"right\"||st2[\"n\"+i]===\"wrong\")?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الدليل: \",e.jsx(\"bdi\",{dir:\"ltr\",children:x.a})]}):null",
    "after": "onClick:()=>{const v=txt[\"n\"+i]||\"\";const rr=FANS(x.a,v);if(rr===1)setSt2({...st2,[\"n\"+i]:\"right\"});else if(rr===2)setSt2({...st2,[\"n\"+i]:\"unsure\"});else setSt2({...st2,[\"n\"+i]:st2[\"n\"+i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[\"n\"+i]===\"again\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}):null,st2[\"n\"+i]===\"wrong\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}):null,st2[\"n\"+i]===\"unsure\"?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"قارن إجابتك بإجابة الدليل. كتبت: \",e.jsx(\"bdi\",{dir:\"ltr\",children:txt[\"n\"+i]||\"\"}),\" والإجابة: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a}),\" \",e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[\"n\"+i]:\"right\"}),children:\"إجابتي صح\"})]}):null,(st2[\"n\"+i]===\"right\"||st2[\"n\"+i]===\"wrong\")?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الدليل: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a})]}):null",
    "note": "v440: same unsure treatment in the notebook and dictation block."
+  },
+  {
+   "id": "pre-units-numeric",
+   "file": "assets/main-50be02fd.js",
+   "before": "const us=[...new Set(D0.map(x=>String(x.u)))].sort((a,b)=>a-b);",
+   "after": "const us=[...new Set(D0.map(x=>String(x.u)))].filter(x=>/^\\d+$/.test(x)).sort((a,b)=>a-b);",
+   "note": "v451: the KEM unit chips list only real unit numbers, so the pre-assessment section never shows up as a unit chip."
+  },
+  {
+   "id": "pre-chip-p4",
+   "file": "assets/main-50be02fd.js",
+   "before": "e.jsx(\"div\",{className:\"hub-chips\",children:P4W.map(m=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n.includes(m.n),className:`hub-chip hub-${m.color}${n.includes(m.n)?\" is-on\":\"\"}`,onClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n))})",
+   "after": "e.jsx(\"div\",{className:\"hub-chips\",style:{flexWrap:\"wrap\"},children:[P4W.map(m=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n.includes(m.n),className:`hub-chip hub-${m.color}${n.includes(m.n)?\" is-on\":\"\"}`,onClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n)),e.jsx(\"button\",{type:\"button\",\"aria-pressed\":n.includes(\"pre\"),className:\"hub-chip hub-orange\"+(n.includes(\"pre\")?\" is-on\":\"\"),onClick:()=>a(\"pre\"),children:\"تقويم قبلي\"},\"pre\")]})",
+   "note": "v451: Grade 4 exam page gets a تقويم قبلي chip next to the six unit chips; it selects the pre-assessment rows only. The row is told to wrap so the seventh chip drops to a second line instead of pushing the page wider."
   }
  ]
 }
