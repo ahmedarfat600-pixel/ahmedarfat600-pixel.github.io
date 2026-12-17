@@ -337,3 +337,8 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
 /* v431: the two round buttons get a strip of their own at the top, so a page title never
    starts underneath them. */
 #root{padding-top:52px}
+
+.ws-wrap{margin:10px 0 4px;display:flex;flex-direction:column;gap:6px}
+.ws-wrap input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:14px;border:2px solid #d9d0f0;font-size:16px;font-family:inherit;background:#fff;color:#241a3d}
+.ws-wrap input:focus{outline:none;border-color:#7c4dff}
+.ws-count{font-size:14px;color:#5b3df5;font-weight:700;min-height:18px}

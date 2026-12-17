@@ -1977,7 +1977,7 @@ function wn(){var r;const{isOwnerUser:n}=He(),t=(r=D().profile)==null?void 0:r.g
 function nv(p){
   var items=p.items||[];
   var byTo={};items.forEach(function(i){byTo[i.to]=i});
-  var G=[{k:"g",label:"الصفوف",to:["/foundations","/prep1","/prep2","/prep3","/prim6"]},
+  var G=[{k:"g",label:"الصفوف",to:["/foundations","/prim4","/prim5","/prep1","/prep2","/prep3","/prim6"]},
          {k:"c",label:"المحتوى",to:["/mindmaps","/materials","/dictionary"]},
          {k:"p",label:"التمرين",to:["/daily","/arena","/weekly","/ai"]},
          {k:"s",label:"الفصل",to:["/schedule","/news","/remind"]},
