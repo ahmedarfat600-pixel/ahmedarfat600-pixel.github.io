@@ -342,3 +342,9 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
 .ws-wrap input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:14px;border:2px solid #d9d0f0;font-size:16px;font-family:inherit;background:#fff;color:#241a3d}
 .ws-wrap input:focus{outline:none;border-color:#7c4dff}
 .ws-count{font-size:14px;color:#5b3df5;font-weight:700;min-height:18px}
+
+.ws-res{display:flex;flex-direction:column;gap:6px;margin-top:4px;max-height:52vh;overflow:auto}
+.ws-row{display:flex;align-items:center;gap:8px;background:#f7f4ff;border:1px solid #e2d9fb;border-radius:12px;padding:8px 10px}
+.ws-row .ws-en{font-weight:700;color:#241a3d;flex:0 0 auto}
+.ws-row .ws-ar{flex:1 1 auto;color:#4b2e8f;font-size:14px}
+.ws-row .hub-chip{margin:0;padding:6px 12px;font-size:13px}

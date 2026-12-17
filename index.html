@@ -346,62 +346,87 @@ var n=0,t=setInterval(function(){build();if(++n>80)clearInterval(t)},200);
 
 <script id="scroll-hide-fabs">(function(){function f(){var y=window.scrollY||document.documentElement.scrollTop||0;document.documentElement.classList.toggle("page-scrolled",y>60)}window.addEventListener("scroll",f,{passive:true});window.addEventListener("hashchange",function(){setTimeout(f,300)});f()})()</script>
 <script id="word-search">(function(){
-var busy=false;
 function norm(s){return String(s||"").toLowerCase().replace(/[\u064b-\u0652\u0640]/g,"").replace(/\s+/g," ").trim()}
-function dict(){
-  var d=window.__wsDict;
-  if(d)return d;
-  d={};
+function gradeId(){
+  if(/#\/prim4/.test(location.hash))return "prim4";
+  if(/#\/prim5/.test(location.hash))return "prim5";
+  if(/#\/prep1/.test(location.hash))return "prep1";
+  if(/#\/prep2/.test(location.hash))return "prep2";
+  if(/#\/prep3/.test(location.hash))return "prep3";
+  if(/#\/prim6/.test(location.hash))return "prim6";
+  return "";
+}
+function allWords(){
+  var g=gradeId();
+  if(window.__wsAll&&window.__wsAllG===g)return window.__wsAll;
+  var out=[];
   try{
     ["__P2W","__P3W","__P4W","__P5W","__P6W"].forEach(function(k){
       var arr=window[k];if(!arr||!arr.length)return;
       for(var i=0;i<arr.length;i++){var u=arr[i];var ws=(u&&u.words)||[];
-        for(var j=0;j<ws.length;j++){var w=ws[j];if(w&&w.en)d[String(w.en).toLowerCase()]=String(w.ar||"")}}
+        for(var j=0;j<ws.length;j++){var w=ws[j];if(w&&w.en)out.push({en:String(w.en),ar:String(w.ar||""),u:u.n})}}
     });
   }catch(e){}
-  if(Object.keys(d).length)window.__wsDict=d;
-  return d;
+  window.__wsAll=out;window.__wsAllG=g;return out;
 }
-function apply(inp){
-  var q=norm(inp.value);var shown=0,total=0;var D=dict();
-  var boxes=document.querySelectorAll('#root .hub-cards');
-  for(var b=0;b<boxes.length;b++){
-    var cards=boxes[b].children;
-    for(var i=0;i<cards.length;i++){
-      var c=cards[i]; if(!c.classList||!c.classList.contains('hub-card'))continue;
-      total++;
-      var en="";var w=c.querySelector(".hub-word");if(w)en=w.textContent||"";
-      var ar=(en&&D[String(en).toLowerCase()])||"";
-      var ok=!q||norm(c.innerText+" "+ar).indexOf(q)>-1;
-      c.style.display=ok?"":"none";
-      if(ok)shown++;
-    }
-  }
+function loadJson(g){
+  if(!g)return;
+  if(window.__wsJsonG===g)return;
+  window.__wsJsonG=g;
+  ["vocabulary","definitions"].forEach(function(kind){
+    fetch("/elmoasser-"+kind+"-"+g+".json",{cache:"force-cache"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      if(!d)return;
+      var rows=Array.isArray(d)?d:(d.rows||d.items||[]);
+      var all=allWords();
+      rows.forEach(function(r){
+        var en=r.en||r.word||"";if(!en)return;
+        if(!all.some(function(x){return x.en===en}))all.push({en:String(en),ar:String(r.ar||""),u:r.u});
+      });
+      var inp=document.getElementById('ws-input');
+      if(inp&&inp.value)render(inp);
+    }).catch(function(){});
+  });
+}
+function say(t){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(t));u.lang="en-US";u.rate=.85;s.speak(u)}catch(e){}}
+function render(inp){
+  var q=norm(inp.value);
+  var panel=document.getElementById('ws-res');if(!panel)return;
   var cnt=document.getElementById('ws-count');
-  if(cnt)cnt.textContent=q?("ظهر "+shown+" من "+total+" كلمة"):"";
-  var empty=document.getElementById('ws-empty');
-  if(empty)empty.style.display=(q&&shown===0)?"block":"none";
+  if(!q){panel.innerHTML="";panel.style.display="none";if(cnt)cnt.textContent="";return}
+  var words=allWords(),hits=[];
+  for(var i=0;i<words.length&&hits.length<40;i++){
+    var w=words[i];
+    if(norm(w.en).indexOf(q)>-1||norm(w.ar).indexOf(q)>-1){if(!hits.some(function(x){return x.en===w.en}))hits.push(w)}
+  }
+  if(cnt)cnt.textContent=hits.length?("لقيت "+hits.length+" كلمة"+(hits.length>=40?" (أول 40)":"")):"مفيش كلمة بالبحث ده";
+  panel.style.display="block";panel.innerHTML="";
+  hits.forEach(function(w){
+    var row=document.createElement('div');row.className='ws-row';
+    var en=document.createElement('bdi');en.setAttribute('dir','ltr');en.className='ws-en';en.textContent=w.en;
+    var ar=document.createElement('span');ar.className='ws-ar';ar.textContent=w.ar;
+    var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange';b.textContent='اسمع';
+    b.addEventListener('click',function(){say(w.en)});
+    row.appendChild(en);row.appendChild(ar);row.appendChild(b);panel.appendChild(row);
+  });
 }
 function build(){
   var root=document.getElementById('root');if(!root)return;
   var hs=root.querySelectorAll('h1,h2,h3,.hub-h'),h=null;
   for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("بطاقات الكلمات")>-1){h=hs[i];break}}
   var old=document.getElementById('ws-wrap');
-  if(!h){if(old)old.remove();var e0=document.getElementById('ws-empty');if(e0)e0.remove();return}
+  if(!h){if(old)old.remove();var p0=document.getElementById('ws-res');if(p0)p0.remove();return}
   if(old&&old.parentNode&&old.parentNode.contains(h))return;
   if(old)old.remove();
   var wrap=document.createElement('div');wrap.id='ws-wrap';wrap.className='ws-wrap';
   var inp=document.createElement('input');inp.type='search';inp.id='ws-input';
-  inp.placeholder='دوّر على كلمة بالإنجليزي أو بالعربي';inp.setAttribute('aria-label','بحث في كروت الكلمات');
+  inp.placeholder='دوّر على كلمة في المنهج كله، إنجليزي أو عربي';inp.setAttribute('aria-label','بحث في كلمات المنهج');
   var cnt=document.createElement('div');cnt.id='ws-count';cnt.className='ws-count';
-  var empty=document.createElement('div');empty.id='ws-empty';empty.className='hub-empty';
-  empty.textContent='مفيش كلمة بالبحث ده في الوحدة دي.';empty.style.display='none';
-  wrap.appendChild(inp);wrap.appendChild(cnt);
-  var anchor=h.parentNode;anchor.insertBefore(wrap,h.nextSibling);anchor.insertBefore(empty,wrap.nextSibling);
-  inp.addEventListener('input',function(){apply(inp)});
+  var res=document.createElement('div');res.id='ws-res';res.className='ws-res';res.style.display='none';
+  wrap.appendChild(inp);wrap.appendChild(cnt);wrap.appendChild(res);
+  var anchor=h.parentNode;anchor.insertBefore(wrap,h.nextSibling);
+  inp.addEventListener('input',function(){render(inp)});
 }
 function gradeKey(){
-  var h=document.querySelector('#root h1, #root h2');var t=document.body.innerText||"";
   var g=/#\/prim4/.test(location.hash)?"p4":/#\/prim5/.test(location.hash)?"p5":/#\/prep1/.test(location.hash)?"q1":/#\/prep2/.test(location.hash)?"q2":/#\/prep3/.test(location.hash)?"q3":/#\/prim6/.test(location.hash)?"p6":"";
   return g?("ws-unit-"+g):"";
 }
@@ -410,27 +435,22 @@ function restoreUnit(){
   if(window.__wsRestored===k)return;
   var saved=null;try{saved=localStorage.getItem(k)}catch(e){}
   if(!saved)return;
-  var box=document.querySelector('#root .hub-chips');
-  if(!box)return;
-  var btn=null;var kids=box.querySelectorAll('button');
+  var box=document.querySelector('#root .hub-chips');if(!box)return;
+  var kids=box.querySelectorAll('button'),btn=null;
   for(var i=0;i<kids.length;i++){if((kids[i].innerText||"").trim()==="وحدة "+saved){btn=kids[i];break}}
   if(!btn)return;
   window.__wsRestored=k;
   if(!btn.classList.contains('is-on'))btn.click();
 }
 function saveUnit(e){
-  var b=e.target&&e.target.closest?e.target.closest('#root .hub-chips button'):null;
-  if(!b)return;
+  var b=e.target&&e.target.closest?e.target.closest('#root .hub-chips button'):null;if(!b)return;
   var m=(b.innerText||"").match(/وحدة\s*(\d+)/);if(!m)return;
-  var k=gradeKey();if(!k)return;
-  try{localStorage.setItem(k,m[1])}catch(err){}
+  var k=gradeKey();if(!k)return;try{localStorage.setItem(k,m[1])}catch(err){}
 }
 document.addEventListener('click',saveUnit,true);
-function tick(){build();restoreUnit();var inp=document.getElementById('ws-input');if(inp&&document.activeElement!==inp&&inp.value)apply(inp)}
+function tick(){build();restoreUnit();loadJson(gradeId())}
 var t=setInterval(tick,400);setTimeout(function(){clearInterval(t)},90000);
-window.addEventListener('hashchange',function(){setTimeout(tick,500)});
-document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-input')apply(e.target)},{passive:true});
-var mo=new MutationObserver(function(){if(busy)return;busy=true;setTimeout(function(){busy=false;tick()},250)});
-var r=document.getElementById('root');if(r)mo.observe(r,{childList:true,subtree:true});
+window.addEventListener('hashchange',function(){window.__wsRestored=null;setTimeout(tick,500)});
+document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-input')render(e.target)},{passive:true});
 })()</script>
 </body></html>
