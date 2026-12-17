@@ -393,24 +393,30 @@ function render(inp){
   var panel=document.getElementById('ws-res');if(!panel)return;
   var cnt=document.getElementById('ws-count');
   if(!q){panel.innerHTML="";panel.style.display="none";if(cnt)cnt.textContent="";return}
-  var words=allWords(),hits=[];
-  function score(w){
-    var en=norm(w.en),ar=norm(w.ar);
-    if(en===q)return 0;
-    if(en.indexOf(q)===0)return 1;
-    if((" "+en).indexOf(" "+q)>-1)return 2;
-    if(ar.indexOf(q)===0)return 3;
-    if(en.indexOf(q)>-1)return 4;
-    if(ar.indexOf(q)>-1)return 5;
-    return 99;
+  var words=allWords();
+  var SUF=["s","es","ies","'s","ed","d","ing","er","est","ly"];
+  function isForm(en){
+    if(en===q)return 1;
+    if(en.indexOf(q)===0){var rest=en.slice(q.length);if(SUF.indexOf(rest)>-1)return 2}
+    if(en.indexOf(q+"s")===0&&en.length<=q.length+1)return 2;
+    return 0;
   }
+  var exact=[],forms=[],contains=[];
   for(var i=0;i<words.length;i++){
-    var w=words[i];var sc=score(w);
-    if(sc<99&&!hits.some(function(x){return x.en===w.en})){w.sc=sc;hits.push(w)}
+    var w=words[i],en=norm(w.en),ar=norm(w.ar);
+    var f=isForm(en);
+    if(f===1)exact.push(w);
+    else if(f===2)forms.push(w);
+    else if(ar===q||ar.indexOf(q)===0)forms.push(w);
+    else if(en.indexOf(q)>-1||ar.indexOf(q)>-1)contains.push(w);
   }
-  hits.sort(function(a,b){return a.sc-b.sc||a.en.length-b.en.length});
+  var seen={},hits=[];
+  function push(arr){arr.forEach(function(w){if(!seen[w.en]){seen[w.en]=1;hits.push(w)}})}
+  push(exact);push(forms);
+  var onlyContains=false;
+  if(!hits.length){onlyContains=true;push(contains)}
   hits=hits.slice(0,40);
-  if(cnt)cnt.textContent=hits.length?("لقيت "+hits.length+" كلمة"+(hits.length>=40?" (أول 40)":"")):"مفيش كلمة بالبحث ده";
+  if(cnt)cnt.textContent=hits.length?(onlyContains?("مفيش كلمة بالاسم ده. كلمات فيها نفس الحروف: "+hits.length):("لقيت "+hits.length+" كلمة")):"مفيش كلمة بالبحث ده";
   panel.style.display="block";panel.innerHTML="";
   hits.forEach(function(w){
     var row=document.createElement('div');row.className='ws-row';
