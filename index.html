@@ -394,10 +394,22 @@ function render(inp){
   var cnt=document.getElementById('ws-count');
   if(!q){panel.innerHTML="";panel.style.display="none";if(cnt)cnt.textContent="";return}
   var words=allWords(),hits=[];
-  for(var i=0;i<words.length&&hits.length<40;i++){
-    var w=words[i];
-    if(norm(w.en).indexOf(q)>-1||norm(w.ar).indexOf(q)>-1){if(!hits.some(function(x){return x.en===w.en}))hits.push(w)}
+  function score(w){
+    var en=norm(w.en),ar=norm(w.ar);
+    if(en===q)return 0;
+    if(en.indexOf(q)===0)return 1;
+    if((" "+en).indexOf(" "+q)>-1)return 2;
+    if(ar.indexOf(q)===0)return 3;
+    if(en.indexOf(q)>-1)return 4;
+    if(ar.indexOf(q)>-1)return 5;
+    return 99;
   }
+  for(var i=0;i<words.length;i++){
+    var w=words[i];var sc=score(w);
+    if(sc<99&&!hits.some(function(x){return x.en===w.en})){w.sc=sc;hits.push(w)}
+  }
+  hits.sort(function(a,b){return a.sc-b.sc||a.en.length-b.en.length});
+  hits=hits.slice(0,40);
   if(cnt)cnt.textContent=hits.length?("لقيت "+hits.length+" كلمة"+(hits.length>=40?" (أول 40)":"")):"مفيش كلمة بالبحث ده";
   panel.style.display="block";panel.innerHTML="";
   hits.forEach(function(w){
