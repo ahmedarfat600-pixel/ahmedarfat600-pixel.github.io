@@ -1447,6 +1447,13 @@
    "before": "const isLes=g=>rk(g.section)===10&&g.ln!=null;",
    "after": "const isLes=g=>(rk(g.section)===10)&&g.ln!=null,CHIPLAB=g=>{const t=String(g.section||\"\");const k=klab(g)||\"\";const L=k||t;if(/correct order|order to form|Sentence Building/i.test(L))return \"ترتيب الجمل\";if(/Determine the meaning|meaning of words/i.test(L))return \"معاني الكلمات\";if(/Demonstrate the relationship|relationship between ideas/i.test(L))return \"ربط الأفكار\";if(/Conjugation/i.test(L))return \"تصريف الأفعال\";if(/Build Your Topic/i.test(L))return \"بناء موضوع\";if(/^Practice (\\d+)/i.test(L))return \"تدريب \"+L.match(/\\d+/)[0];if(/^(أكتوبر|نوفمبر) · نموذج/.test(L))return \"نماذج \"+(/^أكتوبر/.test(L)?\"أكتوبر\":\"نوفمبر\");if(/^تدريب قراءة/.test(L))return \"تدريب قراءة\";if(/^مهارة \\d/.test(L))return \"مهارات القراءة\";if(/^تدريب الكتابة/.test(L))return \"تدريب الكتابة\";if(/^كويز (كلمات|لغة|نطق|كتابة)/.test(L))return \"كويزات\";if(k&&/[\\u0600-\\u06FF]/.test(k))return k;return \"تمارين\"},isRev=g=>/^(أسبوع|إملا|Writing Practice|نماذج أكتوبر|نماذج نوفمبر)/.test(CHIPLAB(g));",
    "note": "v464: chips carry a short Arabic label while content headings keep klab, so the book wording is untouched. Long English headings share one short name per family; named tests, unit models, exercises and Al-Azhar sets keep their own names; weekly, dictation, writing practice and the monthly model papers sit behind the toggle."
+  },
+  {
+   "id": "chip-carries-raw-section",
+   "file": "assets/main-50be02fd.js",
+   "before": "return e.jsx(\"button\",{type:\"button\",\"aria-pressed\":cur===l,className:\"hub-chip hub-orange\"+(cur===l?\" is-on\":\"\"),onClick:()=>pick(l),children:CHIPLAB(g)},l)};",
+   "after": "return e.jsx(\"button\",{type:\"button\",\"aria-pressed\":cur===l,className:\"hub-chip hub-orange\"+(cur===l?\" is-on\":\"\"),title:String(g.section||\"\"),onClick:()=>pick(l),children:CHIPLAB(g)},l)};",
+   "note": "v465: each section chip carries the book section text on its title attribute so the page can print the book heading above the items without renaming anything in the content."
   }
  ]
 }

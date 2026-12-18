@@ -512,4 +512,33 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setTimeout(dedupe,1200);setTimeout(dedupe,3000);
 })();
 </script>
+<script>
+/* v465: when a section chip is opened, print the book's own section heading above the items.
+   The heading text comes from the chip's title attribute, which carries the raw section as the
+   data has it. If the block already shows that heading, nothing is added. */
+(function(){
+  function raw(c){return (c&&c.getAttribute('title')||'').trim()}
+  function alreadyShown(scope,txt){return (scope.innerText||'').indexOf(txt)>=0}
+  function place(c){
+    var t=raw(c);if(!t)return;
+    var wrap=c.closest('.hub-chips');if(!wrap)return;
+    var scope=wrap.parentElement;if(!scope)return;
+    var first=null,qs=scope.querySelectorAll('.hub-q');
+    for(var i=0;i<qs.length;i++){var r=qs[i].getBoundingClientRect();if(r.height>0){first=qs[i];break}}
+    if(!first)return;
+    var old=scope.querySelector('.sec-book-head');if(old)old.parentNode.removeChild(old);
+    if(alreadyShown(scope,t))return;
+    var h=document.createElement('div');
+    h.className='sec-book-head';h.setAttribute('dir','ltr');
+    h.style.cssText='margin:12px 2px 4px;font:600 13px/1.5 system-ui;color:#7048e8;opacity:.9;text-align:left';
+    h.textContent=t;
+    first.parentNode.insertBefore(h,first);
+  }
+  document.addEventListener('click',function(e){
+    var c=e.target&&e.target.closest?e.target.closest('.hub-chip[title]'):null;
+    if(!c)return;
+    setTimeout(function(){place(c)},420);
+  },true);
+})();
+</script>
 </body></html>
