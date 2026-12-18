@@ -1314,6 +1314,34 @@
    "before": "h.useEffect(()=>{Xe.list(\"profiles\").then(s).catch(()=>s([]))},[]);",
    "after": "h.useEffect(()=>{Xe.list(\"board\").then(function(b){if(b&&b.length){s(b);return}Xe.list(\"profiles\").then(function(p){s(p);try{if(n.isAdmin&&p&&p.length){p.forEach(function(r){var d={};[\"name\",\"grade\",\"points\",\"weekId\",\"weekPoints\",\"hidden\"].forEach(function(k){if(r.data&&k in r.data)d[k]=r.data[k]});Xe.set(\"board/\"+r.id,d,!0)})}}catch(_){}}).catch(function(){s([])})}).catch(function(){Xe.list(\"profiles\").then(s).catch(function(){s([])})})},[]);",
    "note": "v457: the home leaderboard reads board/ first, fills it from profiles/ once when an admin loads it and board is empty, and falls back to profiles/ if board is empty."
+  },
+  {
+   "id": "exam-typed-no-options",
+   "file": "assets/main-50be02fd.js",
+   "before": "const typed=x=>x&&(x.t===\"punct\"||x.t===\"short\");const chk=",
+   "after": "const typed=x=>x&&(x.t===\"punct\"||x.t===\"short\"||!Array.isArray(x.o));const chk=",
+   "note": "v458: a bank row with no options array (form, reorder, correct, or blank-fill rows) now renders as a written-answer question instead of crashing the exam with x.o.map undefined."
+  },
+  {
+   "id": "bank-typed-no-options",
+   "file": "assets/main-50be02fd.js",
+   "before": "const isT=x=>x&&(x.t===\"punct\"||x.t===\"short\");const chk2=",
+   "after": "const isT=x=>x&&(x.t===\"punct\"||x.t===\"short\"||!Array.isArray(x.o));const chk2=",
+   "note": "v458: same guard for the question-bank block so written rows do not reach the options renderer."
+  },
+  {
+   "id": "ze-guard-missing-target",
+   "file": "assets/main-50be02fd.js",
+   "before": "function ze({target:n,kind:t}){const s=h.useMemo(",
+   "after": "function ze({target:n,kind:t}){if(typeof n!==\"string\"||!n)return null;const s=h.useMemo(",
+   "note": "v458: the word-order widget returns nothing when a row has no target sentence instead of crashing the page with target.split of undefined."
+  },
+  {
+   "id": "topics-segments-guard",
+   "file": "assets/main-50be02fd.js",
+   "before": "q.x.map((sx,j)=>e.jsx(\"div\",{className:\"pp-seg\",children:e.jsx(\"div\",{dir:\"ltr\",children:sx})},j))",
+   "after": "(Array.isArray(q.x)?q.x:[]).map((sx,j)=>e.jsx(\"div\",{className:\"pp-seg\",children:e.jsx(\"div\",{dir:\"ltr\",children:sx})},j))",
+   "note": "v458: a topics row with no segments array renders empty instead of crashing the page with q.x.map of undefined."
   }
  ]
 }
