@@ -471,4 +471,45 @@ var t=setInterval(tick,400);setTimeout(function(){clearInterval(t)},90000);
 window.addEventListener('hashchange',function(){window.__wsRestored=null;setTimeout(tick,500)});
 document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-input')render(e.target)},{passive:true});
 })()</script>
+<script>
+/* v463: one chip per practice section per unit. Chips that several blocks show with the same
+   name are collapsed to the first one, and a tap on it selects that section in every block
+   that carries it, so the items sit together down the page. Unit and lesson chips are left
+   alone. */
+(function(){
+  var SKIP=/^(وحدة|درس|تقويم قبلي|إخفاء|أقسام|الرئيسية|الصفوف|المحتوى|التمرين|الفصل|حسابي|الأساسيات|التنبيهات)/;
+  function lab(el){return (el.textContent||'').replace(/s+/g,' ').trim()}
+  function dedupe(){
+    var seen={};
+    var chips=document.querySelectorAll('.hub-chips .hub-chip');
+    for(var i=0;i<chips.length;i++){
+      var c=chips[i],t=lab(c);
+      if(!t||SKIP.test(t))continue;
+      if(seen[t]){c.style.display='none';c.setAttribute('data-secdup','1')}
+      else seen[t]=1;
+    }
+  }
+  var fwd=false;
+  document.addEventListener('click',function(e){
+    if(fwd)return;
+    var c=e.target&&e.target.closest?e.target.closest('.hub-chips .hub-chip'):null;
+    if(!c)return;
+    var t=lab(c);
+    if(!t||SKIP.test(t))return;
+    var chips=document.querySelectorAll('.hub-chips .hub-chip');
+    var others=[];
+    for(var i=0;i<chips.length;i++){var x=chips[i];if(x!==c&&lab(x)===t&&x.style.display==='none')others.push(x)}
+    if(!others.length)return;
+    fwd=true;
+    try{for(var j=0;j<others.length;j++)others[j].click()}catch(err){}
+    fwd=false;
+  },true);
+  function boot(){
+    dedupe();
+    try{new MutationObserver(function(){dedupe()}).observe(document.body,{childList:true,subtree:true})}catch(err){}
+  }
+  if(document.body)boot();else document.addEventListener('DOMContentLoaded',boot);
+  setTimeout(dedupe,1200);setTimeout(dedupe,3000);
+})();
+</script>
 </body></html>

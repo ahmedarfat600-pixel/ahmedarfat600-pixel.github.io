@@ -1356,6 +1356,90 @@
    "before": "onClick:()=>setSt2({...st2,exp:!st2.exp})",
    "after": "onClick:()=>setSt2({...st2,exp:!open})",
    "note": "v462: the toggle now collapses the extra sections list, since it starts open."
+  },
+  {
+   "id": "section-key-helper",
+   "file": "assets/main-50be02fd.js",
+   "before": "const grp=rs=>{const m=new Map();rs.forEach(x=>{const k=String(x.section||x.l);",
+   "after": "const SK=(x,i)=>klab(x)||String(x[\"section\"]||x.l);const grp=rs=>{const m=new Map();rs.forEach(x=>{const k=SK(x,0);",
+   "note": "v463: section keys are built from the display label (SK) so two blocks carrying a section with the same name in the same unit collapse into one chip and their items sit together in book order."
+  },
+  {
+   "id": "section-key-row-1",
+   "file": "assets/main-50be02fd.js",
+   "before": "[0].l):null);const lrows=rows.filter(x=>String(x.section||x.l)===lc);return box(\"استماع من \",\"اسمع الن",
+   "after": "[0].l):null);const lrows=rows.filter(x=>SK(x,1)===lc);return box(\"استماع من \",\"اسمع الن",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-2",
+   "file": "assets/main-50be02fd.js",
+   "before": "[0].l):null);const srows=rows.filter(x=>String(x.section||x.l)===sc);return box(\"رتّب الجملة من \",\"جمل",
+   "after": "[0].l):null);const srows=rows.filter(x=>SK(x,2)===sc);return box(\"رتّب الجملة من \",\"جمل",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-3",
+   "file": "assets/main-50be02fd.js",
+   "before": "[0].l):null);const nrows=rows.filter(x=>String(x.section||x.l)===nc);return box(\"مش مبني من \",\"الأسئلة",
+   "after": "[0].l):null);const nrows=rows.filter(x=>SK(x,3)===nc);return box(\"مش مبني من \",\"الأسئلة",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-4",
+   "file": "assets/main-50be02fd.js",
+   "before": "wl[0].l):null);const wl2=rows.filter(x=>String(x.section||x.l)===wc);return box(\"كتابة من \",\"اكتب الفق",
+   "after": "wl[0].l):null);const wl2=rows.filter(x=>SK(x,4)===wc);return box(\"كتابة من \",\"اكتب الفق",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-5",
+   "file": "assets/main-50be02fd.js",
+   "before": "[0].l):null);const crows=rows.filter(x=>String(x.section||x.l)===cc);return box(\"تصحيح من \",\"جملة فيها",
+   "after": "[0].l):null);const crows=rows.filter(x=>SK(x,5)===cc);return box(\"تصحيح من \",\"جملة فيها",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-6",
+   "file": "assets/main-50be02fd.js",
+   "before": "[0].l):null);const drows=rows.filter(x=>String(x.section||x.l)===dc);return box(\"تعريفات من \",\"كلمات م",
+   "after": "[0].l):null);const drows=rows.filter(x=>SK(x,6)===dc);return box(\"تعريفات من \",\"كلمات م",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-7",
+   "file": "assets/main-50be02fd.js",
+   "before": "[0].l):null);const mrows=rows.filter(x=>String(x.section||x.l)===mc);return box(\"نقاط من \",\"جمل من صفح",
+   "after": "[0].l):null);const mrows=rows.filter(x=>SK(x,7)===mc);return box(\"نقاط من \",\"جمل من صفح",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-8",
+   "file": "assets/main-50be02fd.js",
+   "before": "bg[0].l):null);const nbr=rows.filter(x=>String(x.section||x.l)===nbc);const nrm=s=>String(s).replace(/",
+   "after": "bg[0].l):null);const nbr=rows.filter(x=>SK(x,8)===nbc);const nrm=s=>String(s).replace(/",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-9",
+   "file": "assets/main-50be02fd.js",
+   "before": "[0].l):null);const xrows=rows.filter(x=>String(x.section||x.l)===xc);return box(\"تعبيرات من \",\"تعبيرات",
+   "after": "[0].l):null);const xrows=rows.filter(x=>SK(x,9)===xc);return box(\"تعبيرات من \",\"تعبيرات",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-row-10",
+   "file": "assets/main-50be02fd.js",
+   "before": "s[0].l):null);const list=rows.filter(x=>String(x.section||x.l)===cl);const norm=s=>String(s).replace(/",
+   "after": "s[0].l):null);const list=rows.filter(x=>SK(x,10)===cl);const norm=s=>String(s).replace(/",
+   "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
+  },
+  {
+   "id": "section-key-chip-row",
+   "file": "assets/main-50be02fd.js",
+   "before": "lter(g=>!isLes(g));const mk=g=>{const l=String(g.section||g.l);return e.jsx(\"button\",{type:\"button\",\"a",
+   "after": "lter(g=>!isLes(g));const mk=g=>{const l=SK(g,99);return e.jsx(\"button\",{type:\"button\",\"a",
+   "note": "v463: the chip row keys off the same label so chip and selection stay in step."
   }
  ]
 }
