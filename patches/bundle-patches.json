@@ -1344,27 +1344,6 @@
    "note": "v458: a topics row with no segments array renders empty instead of crashing the page with q.x.map of undefined."
   },
   {
-   "id": "sections-open-by-default",
-   "file": "assets/main-50be02fd.js",
-   "before": "const open=!!st2.exp||R.some(g=>String(g.section||g.l)===cur);",
-   "after": "const open=st2.exp!==!1;",
-   "note": "v462: the practice sections (Al-Azhar tests, models, weekly assessments, skills, writing practice) are visible chips by default instead of hiding behind the other-sections toggle."
-  },
-  {
-   "id": "sections-toggle-collapse",
-   "file": "assets/main-50be02fd.js",
-   "before": "onClick:()=>setSt2({...st2,exp:!st2.exp})",
-   "after": "onClick:()=>setSt2({...st2,exp:!open})",
-   "note": "v462: the toggle now collapses the extra sections list, since it starts open."
-  },
-  {
-   "id": "section-key-helper",
-   "file": "assets/main-50be02fd.js",
-   "before": "const grp=rs=>{const m=new Map();rs.forEach(x=>{const k=String(x.section||x.l);",
-   "after": "const SK=(x,i)=>klab(x)||String(x[\"section\"]||x.l);const grp=rs=>{const m=new Map();rs.forEach(x=>{const k=SK(x,0);",
-   "note": "v463: section keys are built from the display label (SK) so two blocks carrying a section with the same name in the same unit collapse into one chip and their items sit together in book order."
-  },
-  {
    "id": "section-key-row-1",
    "file": "assets/main-50be02fd.js",
    "before": "[0].l):null);const lrows=rows.filter(x=>String(x.section||x.l)===lc);return box(\"استماع من \",\"اسمع الن",
@@ -1435,11 +1414,39 @@
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
-   "id": "section-key-chip-row",
+   "id": "section-key-uses-chip-label",
    "file": "assets/main-50be02fd.js",
-   "before": "lter(g=>!isLes(g));const mk=g=>{const l=String(g.section||g.l);return e.jsx(\"button\",{type:\"button\",\"a",
-   "after": "lter(g=>!isLes(g));const mk=g=>{const l=SK(g,99);return e.jsx(\"button\",{type:\"button\",\"a",
-   "note": "v463: the chip row keys off the same label so chip and selection stay in step."
+   "before": "const SK=(x,i)=>klab(x)||String(x[\"section\"]||x.l);",
+   "after": "const SK=(x,i)=>CHIPLAB(x)||String(x[\"section\"]||x.l);",
+   "note": "v464: section keys follow the chip label, so sections that share a short name merge into one chip and select together."
+  },
+  {
+   "id": "chiprow-split-practice-revision",
+   "file": "assets/main-50be02fd.js",
+   "before": "const L=groups.filter(isLes),R=groups.filter(g=>!isLes(g));",
+   "after": "const L=groups.filter(isLes),R=groups.filter(g=>!isLes(g)),RV=R.filter(isRev),RP=R.filter(g=>!isRev(g));",
+   "note": "v464: the non-lesson chips are split into practice (visible) and revision (behind the toggle)."
+  },
+  {
+   "id": "chiprow-open-declared-first",
+   "file": "assets/main-50be02fd.js",
+   "before": "children:CHIPLAB(g)},l)};if(!L.length)return e.jsxs(",
+   "after": "children:CHIPLAB(g)},l)};const open=!!st2.exp;if(!L.length)return e.jsxs(",
+   "note": "v464: the open flag is declared before the no-lesson branch so both branches read the same state."
+  },
+  {
+   "id": "chiprow-open-single-declaration",
+   "file": "assets/main-50be02fd.js",
+   "before": "]});const open=!!st2.exp;return e.jsxs(e.Fragment,{children:[e.jsx(\"div\",{className:\"hub-chips\",children:L.map(mk)})",
+   "after": "]});return e.jsxs(e.Fragment,{children:[e.jsx(\"div\",{className:\"hub-chips\",children:L.map(mk)})",
+   "note": "v464: the second declaration is removed now that open is declared once at the top of chipRow."
+  },
+  {
+   "id": "chip-label-short-arabic",
+   "file": "assets/main-50be02fd.js",
+   "before": "const isLes=g=>rk(g.section)===10&&g.ln!=null;",
+   "after": "const isLes=g=>(rk(g.section)===10)&&g.ln!=null,CHIPLAB=g=>{const t=String(g.section||\"\");const k=klab(g)||\"\";const L=k||t;if(/correct order|order to form|Sentence Building/i.test(L))return \"ترتيب الجمل\";if(/Determine the meaning|meaning of words/i.test(L))return \"معاني الكلمات\";if(/Demonstrate the relationship|relationship between ideas/i.test(L))return \"ربط الأفكار\";if(/Conjugation/i.test(L))return \"تصريف الأفعال\";if(/Build Your Topic/i.test(L))return \"بناء موضوع\";if(/^Practice (\\d+)/i.test(L))return \"تدريب \"+L.match(/\\d+/)[0];if(/^(أكتوبر|نوفمبر) · نموذج/.test(L))return \"نماذج \"+(/^أكتوبر/.test(L)?\"أكتوبر\":\"نوفمبر\");if(/^تدريب قراءة/.test(L))return \"تدريب قراءة\";if(/^مهارة \\d/.test(L))return \"مهارات القراءة\";if(/^تدريب الكتابة/.test(L))return \"تدريب الكتابة\";if(/^كويز (كلمات|لغة|نطق|كتابة)/.test(L))return \"كويزات\";if(k&&/[\\u0600-\\u06FF]/.test(k))return k;return \"تمارين\"},isRev=g=>/^(أسبوع|إملا|Writing Practice|نماذج أكتوبر|نماذج نوفمبر)/.test(CHIPLAB(g));",
+   "note": "v464: chips carry a short Arabic label while content headings keep klab, so the book wording is untouched. Long English headings share one short name per family; named tests, unit models, exercises and Al-Azhar sets keep their own names; weekly, dictation, writing practice and the monthly model papers sit behind the toggle."
   }
  ]
 }
