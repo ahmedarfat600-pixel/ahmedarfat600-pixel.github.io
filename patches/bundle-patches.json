@@ -1342,6 +1342,20 @@
    "before": "q.x.map((sx,j)=>e.jsx(\"div\",{className:\"pp-seg\",children:e.jsx(\"div\",{dir:\"ltr\",children:sx})},j))",
    "after": "(Array.isArray(q.x)?q.x:[]).map((sx,j)=>e.jsx(\"div\",{className:\"pp-seg\",children:e.jsx(\"div\",{dir:\"ltr\",children:sx})},j))",
    "note": "v458: a topics row with no segments array renders empty instead of crashing the page with q.x.map of undefined."
+  },
+  {
+   "id": "sections-open-by-default",
+   "file": "assets/main-50be02fd.js",
+   "before": "const open=!!st2.exp||R.some(g=>String(g.section||g.l)===cur);",
+   "after": "const open=st2.exp!==!1;",
+   "note": "v462: the practice sections (Al-Azhar tests, models, weekly assessments, skills, writing practice) are visible chips by default instead of hiding behind the other-sections toggle."
+  },
+  {
+   "id": "sections-toggle-collapse",
+   "file": "assets/main-50be02fd.js",
+   "before": "onClick:()=>setSt2({...st2,exp:!st2.exp})",
+   "after": "onClick:()=>setSt2({...st2,exp:!open})",
+   "note": "v462: the toggle now collapses the extra sections list, since it starts open."
   }
  ]
 }
