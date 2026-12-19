@@ -634,12 +634,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     }
     var host=anchor;
     while(host&&host.parentElement&&host.parentElement!==document.body){host=host.parentElement}
-    if(anchor&&anchor.parentElement){
-      var target=anchor;
-      while(target.parentElement&&target.parentElement!==document.body&&!target.parentElement.querySelector('input'))target=target.parentElement;
-      target.parentElement.insertBefore(strip(),target);
-      return;
-    }
+    if(anchor&&anchor.parentElement){anchor.parentElement.insertBefore(strip(),anchor);return}
     var main=document.querySelector('main')||document.body;
     main.insertBefore(strip(),main.firstChild);
   }
