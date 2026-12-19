@@ -1459,7 +1459,7 @@
    "id": "ministry-badge-from-row",
    "file": "assets/main-50be02fd.js",
    "before": "className:\"hub-qtitle\",children:[e.jsx(\"span\",{className:\"hub-badge\",children:x+1}),e.jsx(\"bdi\",{dir:\"ltr\",className:\"hub-en\",children:x.q})]",
-   "after": "}),e.jsxs(\"div\",{className:\"hub-qtitle\",children:[e.jsx(\"span\",{className:\"hub-badge\",children:i+1}),x&&x.src?e.jsx(\"span\",{className:\"hub-badge\",style:{background:\"#e8590c\",color:\"#fff\",fontSize:12},children:\"من الوزارة\"+(String(x.src).replace(/^w\\s*[:·\\-–]?\\s*/i,\"\")?\" · \"+String(x.src).replace(/^w\\s*[:·\\-–]?\\s*/i,\"\"):\"\")}):null,e.jsx(\"bdi\",{dir:\"ltr\",class",
+   "after": null,
    "note": "v480: question-row number badges also render a من الوزارة badge from the row object when it carries src; the page code after the w prints after the label. 13 sites (4 with the x row variable, 7 with m, 1 with y, 1 with x.i). Replaces the page-script attempt v476/v477."
   }
  ]
