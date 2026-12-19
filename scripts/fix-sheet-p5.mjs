@@ -240,22 +240,32 @@ for (const s of sheet) {
 }
 
 // ---------- 6. group labels from the rows ----------
-const groupByRow = new Map();
-for (const r of rows) if (r.group) { const k = norm(r.q); if (k && !groupByRow.has(k)) groupByRow.set(k, String(r.group)); }
+// a group label belongs to its own printed page only: the same sentence can appear on another page
+const groupByPageRow = new Map();
+for (const r of rows) {
+  if (!r.group) continue;
+  const pg = rowPage(r); if (!pg) continue;
+  const k = norm(r.q); if (!k) continue;
+  if (!groupByPageRow.has(pg)) groupByPageRow.set(pg, new Map());
+  const m = groupByPageRow.get(pg);
+  if (!m.has(k)) m.set(k, String(r.group));
+}
+const groupFor = (page, q) => { const m = groupByPageRow.get(String(page)); return m ? m.get(norm(q)) : undefined; };
 let labelled = 0;
 for (const s of sheet) {
   (s.blocks || []).forEach((b, i) => {
     const found = new Set();
-    for (const e of (keyEntries[s.n][i] || [])) { const g = groupByRow.get(norm(e.q)); if (g) found.add(g); }
+    const page = pageOf(b.h);
+    for (const e of (keyEntries[s.n][i] || [])) { const g = groupFor(page, e.q); if (g) found.add(g); }
     for (const line of String(b.t).split('\n')) {
       const m = line.match(/^\s*\d+[\)\.]\s*(.*)$/);
-      if (m) { const g = groupByRow.get(norm(m[1])); if (g) found.add(g); }
+      if (m) { const g = groupFor(page, m[1]); if (g) found.add(g); }
     }
     if (found.size !== 1) {
       // no key on this card: read the label off the rows whose sentences sit in its text
       const flat = norm(String(b.t));
       const byText = new Set();
-      for (const r of rows) if (r.group && flat.includes(norm(r.q).slice(0, 40))) byText.add(String(r.group));
+      for (const r of rows) if (r.group && rowPage(r) === String(page) && flat.includes(norm(r.q).slice(0, 40))) byText.add(String(r.group));
       if (byText.size === 1) found.add([...byText][0]);
     }
     if (found.size !== 1) return;
