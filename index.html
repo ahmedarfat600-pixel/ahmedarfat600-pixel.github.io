@@ -649,4 +649,71 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   try{new MutationObserver(function(){if(!document.getElementById('home-grades')&&onHome())setTimeout(tick,200)}).observe(document.body,{childList:true,subtree:true})}catch(e){}
 })();
 </script>
+<script>
+/* v476: rows that carry src:"w" in the grade's content files get a من الوزارة badge next to
+   their number, in the same orange as the المعاصر badge. A page code after the w (src:"w:MB29")
+   prints after the label. Rows without src get no badge. */
+(function(){
+  var files={},maps={};
+  function gradeKey(){var m=(location.hash||'').match(/#\/(prim\d)/);return m?m[1]:null}
+  function norm(t){return String(t||'').replace(/\s+/g,' ').trim().slice(0,42).toLowerCase()}
+  function load(kind,g){var key=kind+'-'+g;if(files[key])return files[key];
+    files[key]=fetch('/elmoasser-'+kind+'-'+g+'.json').then(function(r){return r.ok?r.json():[]}).then(function(j){return Array.isArray(j)?j:(j&&(j.records||j.items||j.rows))||[]}).catch(function(){return []});
+    return files[key]}
+  function srcMap(g){
+    if(maps[g])return maps[g];
+    var kinds=['questions','bank','expressions','typed','writing','definitions','mainpoints'];
+    maps[g]=Promise.all(kinds.map(function(k){return load(k,g)})).then(function(all){
+      var m={};all.forEach(function(rows){(rows||[]).forEach(function(r){if(r&&r.q&&r.src)m[norm(r.q)]=String(r.src)})});return m});
+    return maps[g]}
+  function label(src){
+    var s=String(src||'').trim();
+    var m=s.match(/^w\s*[:·\-–]?\s*(.*)$/i);
+    var rest=m?(m[1]||'').trim():'';
+    return 'من الوزارة'+(rest?' · '+rest:'');
+  }
+  function make(src){
+    var b=document.createElement('span');
+    b.className='hub-badge src-w';
+    b.setAttribute('dir','rtl');
+    b.setAttribute('data-src',src);
+    b.style.cssText='background:#e8590c;color:#fff;font-size:12px;margin-inline-start:6px';
+    b.textContent=label(src);
+    return b;
+  }
+  function keyOf(it){
+    if(it.__sk)return it.__sk;
+    var en=it.querySelector('.hub-en');
+    it.__sk=norm(en?en.textContent:it.innerText);
+    return it.__sk;
+  }
+  function paint(){
+    var g=gradeKey();if(!g)return;
+    var items=[].slice.call(document.querySelectorAll('.hub-q'));
+    if(!items.length)return;
+    srcMap(g).then(function(map){
+      items.forEach(function(it){
+        var t=it.querySelector('.hub-qtitle');if(!t)return;
+        var k=keyOf(it),s=map[k];
+        if(!s){for(var kk in map){if(k&&kk.indexOf(k)===0){s=map[kk];break}}}
+        var ex=t.querySelector('.src-w');
+        if(!s){if(ex&&ex.parentNode)ex.parentNode.removeChild(ex);return}
+        if(ex){if(ex.getAttribute('data-src')!==s){ex.setAttribute('data-src',s);ex.textContent=label(s)}return}
+        var num=t.querySelector('.hub-badge');
+        var b=make(s);
+        if(num&&num.nextSibling)t.insertBefore(b,num.nextSibling);else t.appendChild(b);
+      });
+    });
+  }
+  var tmr=null;
+  function soon(){if(tmr)clearTimeout(tmr);tmr=setTimeout(paint,420)}
+  document.addEventListener('click',function(e){
+    var c=e.target&&e.target.closest?e.target.closest('.hub-chip,.hub-subnav,.hub-chips'):null;
+    if(c)setTimeout(paint,500);
+  },true);
+  window.addEventListener('hashchange',function(){setTimeout(paint,600)});
+  try{new MutationObserver(function(){soon()}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+  setTimeout(paint,1500);setTimeout(paint,3500);
+})();
+</script>
 </body></html>
