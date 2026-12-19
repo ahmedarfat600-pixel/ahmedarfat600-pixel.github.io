@@ -6298,7 +6298,8 @@
   "src": "w:MA12",
   "o": "order",
   "a": "You need to make crispy onions.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 1,
@@ -6312,7 +6313,8 @@
   "src": "w:MA12",
   "o": "order",
   "a": "First, cut onions into thin slices.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 1,
@@ -6326,7 +6328,8 @@
   "src": "w:MA12",
   "o": "punct",
   "a": "Is the desert hot and dry?",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 2,
@@ -7432,7 +7435,8 @@
   "src": "w:MA61",
   "o": "punct",
   "a": "Where are you going after school?",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 6,
@@ -7630,7 +7634,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 9",
   "src": "w:MA9",
   "a": "Insects",
-  "t": "short"
+  "t": "short",
+  "group": "Group (C)"
  },
  {
   "u": 1,
@@ -7825,7 +7830,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 28",
   "src": "w:MA28",
   "a": "well",
-  "t": "short"
+  "t": "short",
+  "group": "Group (C)"
  },
  {
   "u": 3,
@@ -7968,7 +7974,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 39",
   "src": "w:MA39",
   "a": "at",
-  "t": "short"
+  "t": "short",
+  "group": "Group (A)"
  },
  {
   "u": 4,
@@ -7981,7 +7988,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 39",
   "src": "w:MA39",
   "a": "bakery",
-  "t": "short"
+  "t": "short",
+  "group": "Group (B)"
  },
  {
   "u": 4,
@@ -7994,7 +8002,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 39",
   "src": "w:MA39",
   "a": "in",
-  "t": "short"
+  "t": "short",
+  "group": "Group (B)"
  },
  {
   "u": 4,
@@ -8231,7 +8240,8 @@
   "src": "w:MA9",
   "o": "punct",
   "a": "Owls come out at night when it is cooler.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 1,
@@ -8301,7 +8311,8 @@
   "src": "w:MA12",
   "o": "order",
   "a": "What is a flyer?",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 1,
@@ -8315,7 +8326,8 @@
   "src": "w:MA12",
   "o": "order",
   "a": "Add the pasta and lentils on top.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 1,
@@ -8329,7 +8341,8 @@
   "src": "w:MA12",
   "o": "order",
   "a": "Next, fry onions in oil.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 1,
@@ -8343,7 +8356,8 @@
   "src": "w:MA12",
   "o": "order",
   "a": "Koshari has many simple ingredients.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 1,
@@ -8357,7 +8371,8 @@
   "src": "w:MA12",
   "o": "punct",
   "a": "Koshari is a tasty Egyptian meal.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 1,
@@ -8371,7 +8386,8 @@
   "src": "w:MA13",
   "o": "punct",
   "a": "First, you cook rice, then you boil lentils.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 1,
@@ -8385,7 +8401,8 @@
   "src": "w:MA13",
   "o": "order",
   "a": "Pour all the red sauce over it.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 1,
@@ -8399,7 +8416,8 @@
   "src": "w:MA13",
   "o": "order",
   "a": "This mix of foods makes very yummy Koshari.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 1,
@@ -8413,7 +8431,8 @@
   "src": "w:MA13",
   "o": "punct",
   "a": "We need rice, pasta, lentils and chickpeas.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 1,
@@ -8610,7 +8629,8 @@
   "src": "w:MA28",
   "o": "punct",
   "a": "Ancient Egyptians faced floods, droughts and sandstorms.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 1,
@@ -8778,7 +8798,8 @@
   "src": "w:MA39",
   "o": "punct",
   "a": "Can you help me with this project?",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 1,
@@ -8890,7 +8911,8 @@
   "src": "w:MA61",
   "o": "punct",
   "a": "She bought apples, oranges and bananas.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 1,
@@ -8904,7 +8926,8 @@
   "src": "w:MA61",
   "o": "punct",
   "a": "Can you help me with this task?",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 1,

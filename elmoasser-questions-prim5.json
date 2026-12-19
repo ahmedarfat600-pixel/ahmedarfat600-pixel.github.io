@@ -16301,25 +16301,6 @@
  {
   "u": 3,
   "l": "3",
-  "q": "The ______ made the plants ______.",
-  "sb": "MB51",
-  "section": "General Exercises on Lesson 3",
-  "tag": "Fill in the blanks · MB51",
-  "ln": null,
-  "source": "Ministry student book Grade 5 Term 1, printed 51",
-  "o": [
-   "meet",
-   "boat",
-   "weak",
-   "floods"
-  ],
-  "a": 3,
-  "mark": "page-settled",
-  "src": "w:MB51"
- },
- {
-  "u": 3,
-  "l": "3",
   "q": "The floods made the plants ______.",
   "sb": "MB51",
   "section": "General Exercises on Lesson 3",
@@ -17917,7 +17898,8 @@
    "natural resources"
   ],
   "a": 4,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 5,
@@ -17937,7 +17919,8 @@
    "natural resources"
   ],
   "a": 0,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 5,
@@ -17957,7 +17940,8 @@
    "natural resources"
   ],
   "a": 1,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 5,
@@ -17977,7 +17961,8 @@
    "natural resources"
   ],
   "a": 2,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 5,
@@ -17997,7 +17982,8 @@
    "natural resources"
   ],
   "a": 3,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 6,
@@ -18016,7 +18002,8 @@
    "earth"
   ],
   "a": 3,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 6,
@@ -18035,7 +18022,8 @@
    "earth"
   ],
   "a": 1,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 6,
@@ -18054,7 +18042,8 @@
    "earth"
   ],
   "a": 0,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 5,
@@ -18816,7 +18805,8 @@
    "earth"
   ],
   "a": 2,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (A)"
  },
  {
   "u": 6,
@@ -18835,7 +18825,8 @@
    "survive"
   ],
   "a": 2,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 6,
@@ -18854,7 +18845,8 @@
    "survive"
   ],
   "a": 3,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 6,
@@ -18873,20 +18865,8 @@
    "survive"
   ],
   "a": 1,
-  "mark": "page-settled"
- },
- {
-  "u": 6,
-  "l": "0",
-  "q": "she bought apples oranges and bananas",
-  "sb": "MA61",
-  "section": "General Exercises on the story",
-  "tag": "General Exercises on the story · MA61",
-  "ln": null,
-  "source": "Ministry assessments book Grade 5 Term 1, printed 61",
-  "src": "w:MA61",
-  "a": "She bought apples, oranges and bananas.",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (B)"
  },
  {
   "u": 6,
@@ -18905,7 +18885,8 @@
    "alligators"
   ],
   "a": 2,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 6,
@@ -18924,7 +18905,8 @@
    "alligators"
   ],
   "a": 3,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 6,
@@ -18943,7 +18925,8 @@
    "alligators"
   ],
   "a": 0,
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 6,
@@ -18962,20 +18945,8 @@
    "alligators"
   ],
   "a": 1,
-  "mark": "page-settled"
- },
- {
-  "u": 6,
-  "l": "0",
-  "q": "can you help me with this task",
-  "sb": "MA61",
-  "section": "General Exercises on the story",
-  "tag": "General Exercises on the story · MA61",
-  "ln": null,
-  "source": "Ministry assessments book Grade 5 Term 1, printed 61",
-  "src": "w:MA61",
-  "a": "Can you help me with this task?",
-  "mark": "page-settled"
+  "mark": "page-settled",
+  "group": "Group (C)"
  },
  {
   "u": 5,
@@ -20147,7 +20118,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 28",
   "src": "w:MA28",
   "mark": "page-settled",
-  "a": "salty"
+  "a": "salty",
+  "group": "Group (C)"
  },
  {
   "u": 3,
@@ -20160,7 +20132,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 28",
   "src": "w:MA28",
   "mark": "page-settled",
-  "a": "bigger river"
+  "a": "bigger river",
+  "group": "Group (C)"
  },
  {
   "u": 3,
@@ -20173,7 +20146,8 @@
   "source": "Ministry assessments book Grade 5 Term 1, printed 28",
   "src": "w:MA28",
   "mark": "page-settled",
-  "a": "Is it safe to go outside during a sandstorm?"
+  "a": "Is it safe to go outside during a sandstorm?",
+  "group": "Group (C)"
  },
  {
   "u": 3,
@@ -21836,7 +21810,8 @@
    "under the earth",
    "wisely"
   ],
-  "a": 3
+  "a": 3,
+  "group": "Group (B)"
  },
  {
   "u": 5,
@@ -21856,7 +21831,8 @@
    "under the earth",
    "wisely"
   ],
-  "a": 0
+  "a": 0,
+  "group": "Group (B)"
  },
  {
   "u": 5,
@@ -21876,7 +21852,8 @@
    "under the earth",
    "wisely"
   ],
-  "a": 2
+  "a": 2,
+  "group": "Group (B)"
  },
  {
   "u": 5,
@@ -21897,7 +21874,8 @@
    "digger",
    "cargo"
   ],
-  "a": 3
+  "a": 3,
+  "group": "Group (C)"
  },
  {
   "u": 5,
@@ -21917,7 +21895,8 @@
    "digger",
    "cargo"
   ],
-  "a": 4
+  "a": 4,
+  "group": "Group (C)"
  },
  {
   "u": 5,
@@ -21937,7 +21916,8 @@
    "digger",
    "cargo"
   ],
-  "a": 0
+  "a": 0,
+  "group": "Group (C)"
  },
  {
   "u": 5,
@@ -21957,7 +21937,8 @@
    "digger",
    "cargo"
   ],
-  "a": 1
+  "a": 1,
+  "group": "Group (C)"
  },
  {
   "u": 6,
@@ -22247,6 +22228,148 @@
   "src": "w:MB86",
   "mark": "page-settled",
   "note": "printed as 'Complete the sentences using the words in Exercise 2' - written item"
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "q": "The big ship was trying to ______ its cargo.",
+  "sb": "MA49",
+  "section": "General Exercises on Lesson 3",
+  "tag": "Read and complete the text with words in the box · MA49",
+  "ln": null,
+  "source": "Ministry assessments book Grade 5 Term 1, printed 49",
+  "src": "w:MA49",
+  "o": [
+   "Digger",
+   "load",
+   "give up",
+   "cargo",
+   "path"
+  ],
+  "a": 1,
+  "mark": "page-settled"
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "q": "Since these minerals are ______ and take millions of years to form.",
+  "sb": "MA55",
+  "section": "General Exercises on Lesson 1",
+  "tag": "Read and complete the text with words in the box · MA55",
+  "ln": null,
+  "source": "Ministry assessments book Grade 5 Term 1, printed 55",
+  "src": "w:MA55",
+  "o": [
+   "Gold",
+   "non-renewable",
+   "iron",
+   "under the earth",
+   "wisely"
+  ],
+  "a": 1,
+  "mark": "page-settled",
+  "group": "Group (B)"
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "q": "We must use them ______ and avoid waste.",
+  "sb": "MA55",
+  "section": "General Exercises on Lesson 1",
+  "tag": "Read and complete the text with words in the box · MA55",
+  "ln": null,
+  "source": "Ministry assessments book Grade 5 Term 1, printed 55",
+  "src": "w:MA55",
+  "o": [
+   "Gold",
+   "non-renewable",
+   "iron",
+   "under the earth",
+   "wisely"
+  ],
+  "a": 4,
+  "mark": "page-settled",
+  "group": "Group (B)"
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "q": "The little digger watched the big ______ get stuck in the thick mud.",
+  "sb": "MA55",
+  "section": "General Exercises on Lesson 1",
+  "tag": "Read and complete the text with words in the box · MA55",
+  "ln": null,
+  "source": "Ministry assessments book Grade 5 Term 1, printed 55",
+  "src": "w:MA55",
+  "o": [
+   "give up",
+   "path",
+   "ship",
+   "digger",
+   "cargo"
+  ],
+  "a": 2,
+  "mark": "page-settled",
+  "group": "Group (C)"
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "q": "Billie watched the ______ closely and saw how they survived.",
+  "sb": "MA60",
+  "section": "General Exercises on the story",
+  "tag": "Read and complete the text with words in the box · MA60",
+  "ln": null,
+  "source": "Ministry assessments book Grade 5 Term 1, printed 60",
+  "src": "w:MA60",
+  "o": [
+   "alligators",
+   "survived",
+   "attack",
+   "shells",
+   "animals"
+  ],
+  "a": 4,
+  "mark": "page-settled"
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "q": "He warned that if the ______ keeps losing its forests, many animals will not survive.",
+  "sb": "MA61",
+  "section": "General Exercises on the story",
+  "tag": "Read and complete the text with words in the box · MA61",
+  "ln": null,
+  "source": "Ministry assessments book Grade 5 Term 1, printed 61",
+  "src": "w:MA61",
+  "o": [
+   "earth",
+   "disappointed",
+   "scientist",
+   "survive"
+  ],
+  "a": 0,
+  "mark": "page-settled",
+  "group": "Group (B)"
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "q": "In the village ______ people gather for a weekly meeting.",
+  "sb": "MA62",
+  "section": "Review",
+  "tag": "Read and complete the text with the words in the box · MA62",
+  "ln": null,
+  "source": "Ministry assessments book Grade 5 Term 1, printed 62",
+  "src": "w:MA62",
+  "o": [
+   "cottages",
+   "square",
+   "meeting",
+   "animals"
+  ],
+  "a": 1,
+  "mark": "page-settled"
  },
  {
   "u": 1,
