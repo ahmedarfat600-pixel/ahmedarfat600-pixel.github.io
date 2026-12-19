@@ -49,7 +49,8 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
   if (/(\.{4,}|_{3,})!/.test(t)) bangFixed++;
   t = t.replace(/(\.{4,}|_{3,})!/g, '$1');
   const STRAY_NOTE = /^\s*(?:Picture items|Items? to be completed|To be completed)\b.*$/i;
-  t = t.split('\n').map(l => l.replace(/[ \t]+$/g, '')).filter(l => l.trim() !== '' && !NOTE_LINE.test(l) && !STRAY_NOTE.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  const NOTE_ANY = /^\s*\(.*\b(booklet|prints|items?|continues?|continuing|recorded|note|sic|headed|platform|page)\b.*\)\s*$/i;
+  t = t.split('\n').map(l => l.replace(/[ \t]+$/g, '')).filter(l => l.trim() !== '' && !NOTE_LINE.test(l) && !STRAY_NOTE.test(l) && !NOTE_ANY.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
   const lines = t.split('\n');
   const seen = new Set();
   const kept = [lines[0]];
@@ -63,7 +64,7 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
       kept.push(`${n}) ${m[2]}`);
     } else kept.push(line);
   }
-  t = kept.join('\n');
+  t = kept.join('\n').replace(/^\s*Group \([A-C]\):\s*/i, '');
   if (t !== before) { b.t = t; notesRemoved++; }
 }
 
@@ -358,6 +359,12 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
   const before = String(b.h);
   const after = before.replace(TITLE_NOTE, '').replace(/\s{2,}/g, ' ').replace(/\s+·\s*$/, '').trim();
   if (after !== before) { b.h = after; titlesCleaned++; }
+}
+
+// the group label lives in the card title only, never at the start of the body
+for (const s of sheet) for (const b of (s.blocks || [])) {
+  const stripped = String(b.t).replace(/^\s*Group \([A-C]\):\s*/i, '');
+  if (stripped !== String(b.t)) b.t = stripped;
 }
 
 // ---------- 7. drop duplicate cards, keeping each key with its own card ----------
