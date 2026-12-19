@@ -120,6 +120,16 @@
    "k": "w",
    "q": "Koshari / meal / a / tasty / is / Egyptian.",
    "a": "Koshari is a tasty Egyptian meal."
+  },
+  {
+   "k": "w",
+   "q": "frogs / Two / a / small / pond / lived / in.",
+   "a": "Two frogs lived in a small pond."
+  },
+  {
+   "k": "w",
+   "q": "Water / essential / for / is / life.",
+   "a": "Water is essential for life."
   }
  ],
  "0.5": [
@@ -127,6 +137,11 @@
    "k": "w",
    "q": "the nile river is very long and important to egypt",
    "a": "The Nile River is very long and important to Egypt."
+  },
+  {
+   "k": "w",
+   "q": "what is adel's favorite snack",
+   "a": "What is Adel's favorite snack?"
   }
  ],
  "0.7": [
@@ -295,6 +310,11 @@
    "k": "w",
    "q": "koshari is a tasty egyptian meal",
    "a": "Koshari is a tasty Egyptian meal."
+  },
+  {
+   "k": "w",
+   "q": "ancient egyptians faced floods droughts and sandstorms",
+   "a": "Ancient Egyptians faced floods, droughts and sandstorms."
   }
  ],
  "0.16": [
@@ -541,6 +561,16 @@
    "k": "w",
    "q": "eat / water weeds / Small / fish.",
    "a": "Small fish eat water weeds."
+  },
+  {
+   "k": "w",
+   "q": "small / eat / and / fish / Birds / insects.",
+   "a": "Birds eat small fish and insects."
+  },
+  {
+   "k": "w",
+   "q": "protect / We / the / must / River / Nile.",
+   "a": "We must protect the Nile River."
   }
  ],
  "1.5": [
@@ -768,6 +798,11 @@
    "k": "w",
    "q": "snakes eat rats lizards and small animals",
    "a": "Snakes eat rats, lizards and small animals."
+  },
+  {
+   "k": "w",
+   "q": "owls come out at night when it is cooler",
+   "a": "Owls come out at night when it is cooler."
   }
  ],
  "1.18": [
@@ -905,6 +940,26 @@
    "k": "w",
    "q": "Koshari / meal / a / tasty / is / Egyptian.",
    "a": "Koshari is a tasty Egyptian meal."
+  },
+  {
+   "k": "w",
+   "q": "cook / rice / First / you.",
+   "a": "First, you cook rice."
+  },
+  {
+   "k": "w",
+   "q": "pasta / prepare / small / In / another / pot.",
+   "a": "In another pot, prepare small pasta."
+  },
+  {
+   "k": "w",
+   "q": "boil / Then / lentils / water / in.",
+   "a": "Then boil lentils in water."
+  },
+  {
+   "k": "w",
+   "q": "sauce / red / make / You / also / need / to.",
+   "a": "You also need to make red sauce."
   }
  ],
  "1.24": [
@@ -956,6 +1011,16 @@
    "k": "w",
    "q": "onions / cut / First, / slices / into / thin.",
    "a": "First, cut onions into thin slices."
+  },
+  {
+   "k": "w",
+   "q": "is / a / flyer / What?",
+   "a": "What is a flyer?"
+  },
+  {
+   "k": "w",
+   "q": "on / pasta / and / lentils / Add / top / the.",
+   "a": "Add the pasta and lentils on top."
   }
  ],
  "1.27": [
@@ -963,6 +1028,11 @@
    "k": "w",
    "q": "is the desert hot and dry",
    "a": "Is the desert hot and dry?"
+  },
+  {
+   "k": "w",
+   "q": "koshari is a tasty egyptian meal",
+   "a": "Koshari is a tasty Egyptian meal."
   }
  ],
  "1.28": [
@@ -975,6 +1045,16 @@
    "k": "w",
    "q": "onions / cut / First, / slices / into / thin.",
    "a": "First, cut onions into thin slices."
+  },
+  {
+   "k": "w",
+   "q": "fry / Next, / onions / oil / in.",
+   "a": "Next, fry onions in oil."
+  },
+  {
+   "k": "w",
+   "q": "has / many / Koshari / ingredients / simple.",
+   "a": "Koshari has many simple ingredients."
   }
  ],
  "1.29": [
@@ -982,6 +1062,11 @@
    "k": "w",
    "q": "do you like crispy onions",
    "a": "Do you like crispy onions?"
+  },
+  {
+   "k": "w",
+   "q": "first you cook rice then you boil lentils",
+   "a": "First, you cook rice, then you boil lentils."
   }
  ],
  "1.30": [
@@ -989,6 +1074,16 @@
    "k": "w",
    "q": "chickpeas / Then / add / some.",
    "a": "Then add some chickpeas."
+  },
+  {
+   "k": "w",
+   "q": "sauce / red / the / Pour / all / it / over.",
+   "a": "Pour all the red sauce over it."
+  },
+  {
+   "k": "w",
+   "q": "yummy / mix / of / foods / makes / This / very / Koshari.",
+   "a": "This mix of foods makes very yummy Koshari."
   }
  ],
  "1.31": [
@@ -996,6 +1091,11 @@
    "k": "w",
    "q": "do you know what crocodiles eat",
    "a": "Do you know what crocodiles eat?"
+  },
+  {
+   "k": "w",
+   "q": "we need rice pasta lentils and chickpeas",
+   "a": "We need rice, pasta, lentils and chickpeas."
   }
  ],
  "2.1": [
@@ -1060,6 +1160,26 @@
    "k": "w",
    "q": "healthy / stay / us / Sports / help",
    "a": "Sports help us stay healthy."
+  },
+  {
+   "k": "w",
+   "q": "muscles / Football / grow / your / helps",
+   "a": "Football helps grow your muscles."
+  },
+  {
+   "k": "w",
+   "q": "give / energy / us / Eating / more / fruits",
+   "a": "Eating more fruits give us energy."
+  },
+  {
+   "k": "w",
+   "q": "helps / Exercise / lose / you / weight",
+   "a": "Exercise helps you lose weight."
+  },
+  {
+   "k": "w",
+   "q": "does / help / How / the body / swimming",
+   "a": "How does swimming help the body?"
   }
  ],
  "2.5": [
@@ -1417,6 +1537,16 @@
    "k": "w",
    "q": "what is adel's favorite snack",
    "a": "What is Adel's favorite snack?"
+  },
+  {
+   "k": "w",
+   "q": "bassem ate an apple yesterday",
+   "a": "Bassem ate an apple yesterday."
+  },
+  {
+   "k": "w",
+   "q": "i don't have any food in the fridge",
+   "a": "I don't have any food in the fridge."
   }
  ],
  "2.21": [
@@ -1614,6 +1744,21 @@
    "k": "w",
    "q": "flooded / The / streets / rain / heavy / after / the.",
    "a": "The streets flooded after the heavy rain."
+  },
+  {
+   "k": "w",
+   "q": "quickly / forests / Wildfires / dry / spread / in.",
+   "a": "Wildfires spread quickly in dry forests."
+  },
+  {
+   "k": "w",
+   "q": "a / no / means / rain / Drought / long / is / time / there / for.",
+   "a": "Drought means there is no rain for a long time."
+  },
+  {
+   "k": "w",
+   "q": "safe / Is / to / outside / go / a / sandstorm / during / it?",
+   "a": "Is it safe to go outside during a sandstorm?"
   }
  ],
  "3.5": [
@@ -1780,6 +1925,26 @@
    "k": "w",
    "q": "frogs / Two / a / small / pond / lived / in.",
    "a": "Two frogs lived in a small pond."
+  },
+  {
+   "k": "w",
+   "q": "best / friends / were / They.",
+   "a": "They were best friends."
+  },
+  {
+   "k": "w",
+   "q": "pond / The / dry / up / started / to.",
+   "a": "The pond started to dry up."
+  },
+  {
+   "k": "w",
+   "q": "new / a / home / look / for / decided / They / to.",
+   "a": "They decided to look for a new home."
+  },
+  {
+   "k": "w",
+   "q": "well / a / saw / deep / They.",
+   "a": "They saw a deep well."
   }
  ],
  "3.11": [
@@ -1873,6 +2038,11 @@
    "k": "w",
    "q": "is it safe to go outside during a sandstorm",
    "a": "Is it safe to go outside during a sandstorm?"
+  },
+  {
+   "k": "w",
+   "q": "ancient egyptians faced floods droughts and sandstorms",
+   "a": "Ancient Egyptians faced floods, droughts and sandstorms."
   }
  ],
  "3.17": [
@@ -1880,6 +2050,26 @@
    "k": "w",
    "q": "changes / nature / in / is / Unit 3 / about.",
    "a": "Unit 3 is about changes in nature."
+  },
+  {
+   "k": "w",
+   "q": "is / a / What / moral / story / in / a?",
+   "a": "What is a moral in a story?"
+  },
+  {
+   "k": "w",
+   "q": "characters / story / The / has / and / a / setting.",
+   "a": "The story has characters and a setting."
+  },
+  {
+   "k": "w",
+   "q": "fiction / story / A / made-up / is / a.",
+   "a": "A story is a made-up fiction."
+  },
+  {
+   "k": "w",
+   "q": "weather / extreme / about / learn / We / must.",
+   "a": "We must learn about extreme weather."
   }
  ],
  "3.18": [
@@ -2370,6 +2560,26 @@
    "k": "w",
    "q": "too much stress can hurt your heart",
    "a": "can hurt"
+  },
+  {
+   "k": "w",
+   "q": "what is the size of your heart",
+   "a": "What is the size of your heart?"
+  },
+  {
+   "k": "w",
+   "q": "each animal has an important role in nature",
+   "a": "Each animal has an important role in nature."
+  },
+  {
+   "k": "w",
+   "q": "one frog said this well looks like a great place",
+   "a": "One frog said this well looks like a great place."
+  },
+  {
+   "k": "w",
+   "q": "what did the other frog think about the well",
+   "a": "What did the other frog think about the well?"
   }
  ],
  "4.1": [
@@ -2455,6 +2665,21 @@
    "k": "w",
    "q": "serves / fresh food / delicious / The restaurant",
    "a": "The restaurant serves delicious fresh food."
+  },
+  {
+   "k": "w",
+   "q": "tennis / He / at / the club / plays.",
+   "a": "He plays tennis at the club."
+  },
+  {
+   "k": "w",
+   "q": "exciting / has / The theme park / rides",
+   "a": "The theme park has exciting rides."
+  },
+  {
+   "k": "w",
+   "q": "buy / bread / I / and cakes / can / at the bakery",
+   "a": "I can buy bread and cakes at the bakery."
   }
  ],
  "4.6": [
@@ -2631,6 +2856,11 @@
    "k": "w",
    "q": "farmers keep animals in the barns",
    "a": "Farmers keep animals in the barns."
+  },
+  {
+   "k": "w",
+   "q": "can you help me with this project",
+   "a": "Can you help me with this project?"
   }
  ],
  "4.15": [
@@ -2796,6 +3026,16 @@
    "k": "w",
    "q": "and fresh air / have / green / Most villages / fields.",
    "a": "Most villages have green fields and fresh air."
+  },
+  {
+   "k": "w",
+   "q": "busy / Cities / and / full of people / are often.",
+   "a": "Cities are often busy and full of people."
+  },
+  {
+   "k": "w",
+   "q": "is / of Egypt / Cairo / The capital.",
+   "a": "Cairo is the capital of Egypt."
   }
  ],
  "4.24": [
@@ -3135,6 +3375,11 @@
    "k": "w",
    "q": "fertile land helps farmers grow cotton",
    "a": "Fertile land helps farmers grow cotton."
+  },
+  {
+   "k": "w",
+   "q": "gold is shiny valuable and soft",
+   "a": "Gold is shiny, valuable and soft."
   }
  ],
  "5.16": [
@@ -3207,6 +3452,26 @@
    "k": "w",
    "q": "size doesnt matter what matters is helping others",
    "a": "Size doesn't matter. What matters is helping others."
+  },
+  {
+   "k": "w",
+   "q": "water is essential for life it has no shape",
+   "a": "Water is essential for life. It has no shape."
+  },
+  {
+   "k": "w",
+   "q": "plants animals and people need water",
+   "a": "Plants, animals and people need water."
+  },
+  {
+   "k": "w",
+   "q": "can water clean cool and grow things",
+   "a": "Can water clean, cool and grow things?"
+  },
+  {
+   "k": "w",
+   "q": "we must use our resources wisely",
+   "a": "We must use our resources wisely."
   }
  ],
  "5.22": [
@@ -3436,8 +3701,8 @@
  "6.16": [
   {
    "k": "w",
-   "q": "where are you going after school",
-   "a": "Where are you going after school?"
+   "q": "she bought apples oranges and bananas",
+   "a": "She bought apples, oranges and bananas."
   }
  ],
  "6.17": [
@@ -3456,8 +3721,8 @@
  "6.18": [
   {
    "k": "w",
-   "q": "where are you going after school",
-   "a": "Where are you going after school?"
+   "q": "can you help me with this task",
+   "a": "Can you help me with this task?"
   }
  ],
  "6.19": [
@@ -3576,6 +3841,26 @@
    "k": "w",
    "q": "important / Minerals / for / building / are / strong bones",
    "a": "Minerals are important for building strong bones."
+  },
+  {
+   "k": "w",
+   "q": "provide / for transportation / Fossil fuels / and factories / energy",
+   "a": "Fossil fuels provide energy for transportation and factories."
+  },
+  {
+   "k": "w",
+   "q": "sells / bread / The bakery / every morning / fresh",
+   "a": "The bakery sells fresh bread every morning."
+  },
+  {
+   "k": "w",
+   "q": "live / swamps / and hunt / Alligators / fish / in",
+   "a": "Alligators live and hunt fish in swamps."
+  },
+  {
+   "k": "w",
+   "q": "many / has / rides / The theme park / fun",
+   "a": "The theme park has many fun rides."
   }
  ],
  "6.24": [
@@ -3613,6 +3898,11 @@
    "k": "w",
    "q": "the swamp was dark and cold",
    "a": "The swamp was dark and cold."
+  },
+  {
+   "k": "w",
+   "q": "alligators were swimming near the boat",
+   "a": "Alligators were swimming near the boat."
   }
  ],
  "6.26": [
