@@ -61,21 +61,578 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   function lbl(){var on=document.documentElement.classList.contains('reduce-motion');b.innerHTML='<b>تقليل الحركة</b><span>'+(on?'شغال':'مقفول')+'</span>';b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label','تقليل الحركة: '+(on?'شغال':'مقفول'));b.title=b.getAttribute('aria-label')}
   b.addEventListener('click',function(ev){ev.stopPropagation();var on=document.documentElement.classList.toggle('reduce-motion');try{localStorage.setItem(RMK,on?'1':'0')}catch(e){}lbl()});
   // the toggle lives inside the account sheet (حسابي), never floating over the page
-  function findAnchor(){
+  function place(){var sh=document.querySelector('.kac-sheet');if(!sh)return;if(b.parentNode!==sh){sh.appendChild(b);lbl()}}
+  document.addEventListener('click',function(){setTimeout(place,80)},true);
+  document.addEventListener('hashchange',function(){setTimeout(place,250)});
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',place);else place();
+  // sounds: one file at a time, lazy, only after the first tap, and only when sound is on
+  var A={},cur=null;
+  function sndOn(){try{return localStorage.getItem('fd-fx')!=='0'}catch(e){return true}}
+  function play(name){
+    if(!sndOn())return;
+    try{
+      if(cur&&!cur.paused){cur.pause();cur.currentTime=0}
+      var a=A[name]||(A[name]=new Audio('/fx/'+name+'.mp3'));
+      a.volume=name==='wrong'?0.35:name==='tap'?0.3:0.55;
+      a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a;
+    }catch(e){}
+  }
+  window.FX={tap:function(){play('tap')},correct:function(){play('correct')},wrong:function(){play('wrong')},levelup:function(){play('levelup')}};
+  // keep the sound control off primary actions: it tries the bottom-right corner first,
+  // then the bottom-left one above the dark toggle, and only lifts if both are taken
+  var spots=[{r:'10px',l:'auto',b:'calc(10px + env(safe-area-inset-bottom))'},
+             {r:'auto',l:'10px',b:'calc(70px + env(safe-area-inset-bottom))'},
+             {r:'10px',l:'auto',b:'calc(70px + env(safe-area-inset-bottom))'},
+             {r:'auto',l:'10px',b:'calc(126px + env(safe-area-inset-bottom))'},
+             {r:'10px',l:'auto',b:'calc(126px + env(safe-area-inset-bottom))'}];
+  var spot=-1,pt2=0;
+  function busy(el){
+    var tr=el.getBoundingClientRect(),all=document.querySelectorAll('button,a[href],[role=button],input,select,textarea');
+    for(var i=0;i<all.length;i++){
+      var e=all[i];if(e===el||el.contains(e))continue;
+      var st=getComputedStyle(e);if(st.visibility==='hidden'||st.display==='none')continue;
+      var r=e.getBoundingClientRect();if(!r.width||!r.height)continue;
+      if(!(r.right<tr.left||r.left>tr.right||r.bottom<tr.top||r.top>tr.bottom))return true;
+    }
+    return false;
+  }
+  function notch(on){
+    var st=document.getElementById('fx-notch');
+    if(on&&!st){st=document.createElement('style');st.id='fx-notch';
+      st.textContent='@media (max-width:640px){#root .hub-tiles{padding-inline-start:56px}}';
+      document.head.appendChild(st)}
+    else if(!on&&st)st.remove();
+  }
+  function place2(){
+    var el=document.getElementById('fx-tg');if(!el)return;
+    for(var k=0;k<spots.length;k++){
+      if(spot===-2){el.style.position='fixed';el.style.margin='';if(el.parentNode!==document.body)document.body.appendChild(el)}
+      el.style.right=spots[k].r;el.style.left=spots[k].l;el.style.bottom=spots[k].b;
+      if(!busy(el)){spot=k;notch(false);return}
+    }
+    // no free corner on this page: dock the control at the end of the content
+    // instead of covering a card, and restore it to a corner when there is room
+    if(el.parentNode!==document.body)document.body.appendChild(el);
+    el.style.position='static';el.style.margin='14px auto 24px';el.style.display='flex';
+    spot=-2;
+  }
+  var tick2=0;
+  function soon2(){clearTimeout(pt2);pt2=setTimeout(place2,150);clearInterval(tick2);var k=0;tick2=setInterval(function(){place2();if(++k>12)clearInterval(tick2)},600)}
+  addEventListener('scroll',soon2,{passive:true});
+  addEventListener('resize',soon2);
+  if(window.MutationObserver){
+    var attach=function(){var rt=document.getElementById('root');if(!rt)return false;new MutationObserver(soon2).observe(rt,{childList:true,subtree:true});return true};
+    if(!attach()){var tries=0,at=setInterval(function(){if(attach()||++tries>40)clearInterval(at)},250)}
+  }
+  addEventListener('hashchange',soon2);
+  setTimeout(place2,700);setTimeout(place2,1800);
+  window.__fxPlace=place2;
+})();
+</script>
+<style id="gx-css">.gx-sec{margin-top:18px}.gx-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gx-tile{display:block;text-decoration:none;border-radius:20px;padding:14px;border:2px solid rgba(124,92,214,.18);background:#fff;box-shadow:0 3px 0 rgba(124,92,214,.12)}.gx-tile strong{display:block;font-size:16px;color:#251f21}.gx-tile span{display:block;font-size:13px;color:#6b5b8f;font-weight:700;margin-top:2px;line-height:1.5}.gx-tile .gx-ic{width:36px;height:36px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#efe8ff;margin-bottom:8px}.gx-tile .gx-ic svg{width:22px;height:22px;stroke:#5b36c4;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}html.dark .gx-tile{background:#221a38;border-color:#3a2f5c}html.dark .gx-tile strong{color:#f0eaff}html.dark .gx-tile span{color:#a99fc4}html.dark .gx-tile .gx-ic{background:#2f2450}html.dark .gx-tile .gx-ic svg{stroke:#cbb6ff}</style>
+<script id="gx-js">(function(){
+if(window.__gx)return;window.__gx=1;
+var H=function(){return (location.hash||'#/').split('?')[0]||'#/'};
+function mk(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function build(){
+  var old=document.getElementById('gx-sec');
+  if(H()!=='#/games'){if(old)old.remove();return}
+  if(old)return;
+  var secs=document.querySelectorAll('#root section.fgroup');
+  if(!secs.length)return;
+  var last=secs[secs.length-1];
+  var sec=mk('section','fgroup gx-sec');
+  sec.id='gx-sec';
+  sec.appendChild(mk('div','fgroup-label','ألعاب جديدة'));
+  sec.appendChild(mk('h2','hub-h','ألعاب لكل الصفوف'));
+  var grid=mk('div','gx-tiles');
+  var a=mk('a','gx-tile');
+  a.href='/games/survival/';
+  var ic=mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-9.3A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7 3.7C19 15.5 12 20 12 20z"/></svg>');
+  a.appendChild(ic);
+  a.appendChild(mk('strong',null,'نجاة الكلمات'));
+  a.appendChild(mk('span',null,'٣ قلوب · كل إجابة صح بتزوّد النقاط'));
+  grid.appendChild(a);
+  var b2=mk('a','gx-tile');b2.href='/games/word-order/';
+  var ic2=mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg>');
+  b2.appendChild(ic2);
+  b2.appendChild(mk('strong',null,'رتّب الجملة'));
+  b2.appendChild(mk('span',null,'جمل من كتابك · رتّب الكلمات'));
+  grid.appendChild(b2);
+  var b3=mk('a','gx-tile');b3.href='/games/word-sort/';
+  b3.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6M4 12h10M4 17h7"/><path d="M17 5l3 3-3 3"/></svg>'));
+  b3.appendChild(mk('strong',null,'صنّف الكلمة'));
+  b3.appendChild(mk('span',null,'اسم · فعل · صفة'));
+  grid.appendChild(b3);
+  var b4=mk('a','gx-tile');b4.href='/games/flying-words/';
+  b4.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="14" r="3"/><circle cx="16" cy="8" r="2.5"/><path d="M12 20h6"/></svg>'));
+  b4.appendChild(mk('strong',null,'كلمات بتطير'));
+  b4.appendChild(mk('span',null,'دوس على الكلمة الصح قبل ما تفوت'));
+  grid.appendChild(b4);
+  var b5=mk('a','gx-tile');b5.href='/games/boss-battle/';
+  b5.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 11h.01M15 11h.01"/></svg>'));
+  b5.appendChild(mk('strong',null,'معركة الزعيم'));
+  b5.appendChild(mk('span',null,'١٠٠ حياة · كل إجابة صح بتضرب'));
+  grid.appendChild(b5);
+  var b6=mk('a','gx-tile');b6.href='/games/match-pairs/';
+  b6.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H6a4 4 0 000 8h3"/><path d="M15 7h3a4 4 0 010 8h-3"/><path d="M8 12h8"/></svg>'));
+  b6.appendChild(mk('strong',null,'وصل الكلمتين'));
+  b6.appendChild(mk('span',null,'الكلمة ومعناها · ٣ جولات'));
+  grid.appendChild(b6);
+  var b7=mk('a','gx-tile');b7.href='/games/listen-type/';
+  b7.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9c1.5 1.5 1.5 4.5 0 6"/></svg>'));
+  b7.appendChild(mk('strong',null,'اسمع واكتب الجملة'));
+  b7.appendChild(mk('span',null,'إملاء من جمل الكتاب'));
+  grid.appendChild(b7);
+  var b8=mk('a','gx-tile');b8.href='/games/letters/';
+  b8.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4z"/><path d="M13 5h7v14h-7z"/><path d="M6.5 9h2M15.5 9h2"/></svg>'));
+  b8.appendChild(mk('strong',null,'تحدي الحروف'));
+  b8.appendChild(mk('span',null,'حروف وأصوات · للتأسيس'));
+  grid.appendChild(b8);
+  var b9=mk('a','gx-tile');b9.href='/games/story/';
+  b9.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v16H6.5A2.5 2.5 0 004 21.5z"/><path d="M8 7h8M8 11h6"/></svg>'));
+  b9.appendChild(mk('strong',null,'قصة تفاعلية'));
+  b9.appendChild(mk('span',null,'كمّل قصة من كتابك'));
+  grid.appendChild(b9);
+  var b10=mk('a','gx-tile');b10.href='/games/3d/';
+  b10.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>'));
+  b10.appendChild(mk('strong',null,'غرفة الكلمات 3D'));
+  b10.appendChild(mk('span',null,'لف الغرفة بإصبعك ودوس على الكلمة الصح'));
+  grid.appendChild(b10);
+  var b11=mk('a','gx-tile');b11.href='/games/race/';
+  b11.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15l2-5a2 2 0 012-1h10a2 2 0 012 1l2 5"/><path d="M3 15h18v4H3z"/><path d="M7 19v2M17 19v2"/></svg>'));
+  b11.appendChild(mk('strong',null,'سباق العربيات'));
+  b11.appendChild(mk('span',null,'جاوب صح وعربيتك تتقدم'));
+  grid.appendChild(b11);
+  var b12=mk('a','gx-tile');b12.href='/games/millionaire/';
+  b12.appendChild(mk('div','gx-ic','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9 1 5.5-5-2.6-5 2.6 1-5.5-4-3.9 5.5-.8z"/></svg>'));
+  b12.appendChild(mk('strong',null,'من سيربح المليون'));
+  b12.appendChild(mk('span',null,'١٥ درجة · ٣ وسائل مساعدة'));
+  grid.appendChild(b12);
+  sec.appendChild(grid);
+  if(last.parentNode)last.parentNode.insertBefore(sec,last.nextSibling);
+}
+function go(){build()}
+window.addEventListener('hashchange',function(){setTimeout(go,220)});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(go,400)});else setTimeout(go,400);
+var n=0,t=setInterval(function(){go();if(++n>20)clearInterval(t)},700);
+})();</script>
+<style id="mm6-css">
+#mm6-wrap{margin-top:10px}
+#mm6-wrap .mm6-unit-row{margin:6px 0 10px}
+#mm6-words{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+#mm6-words .hub-chip{min-height:44px;display:inline-flex;align-items:center;gap:6px}
+#mm6-words .hub-chip img{width:18px;height:18px}
+#mm6-meaning{margin-top:10px;padding:10px 12px;border-radius:14px;background:#f3effb;border:2px solid rgba(124,92,214,.2);font-weight:800;font-size:15px;color:#4b2e8f;min-height:44px;display:flex;align-items:center;gap:8px;direction:rtl}
+html.dark #mm6-meaning{background:#2a2140;border-color:#3a2f5c;color:#d9cff5}
+</style>
+<script id="mm6-js">(function(){
+if(window.__mm6)return;window.__mm6=1;
+var D=null,cur=0;
+function H(){return (location.hash||'#/').split('?')[0]||'#/'}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function say(w){
+  var m=document.getElementById('mm6-meaning');
+  if(m){m.textContent='';var b=document.createElement('bdi');b.setAttribute('dir','ltr');b.textContent=w.en;m.appendChild(b);m.appendChild(document.createTextNode(' — '+w.ar))}
+  try{if(window.__spk)window.__spk(w.en);else{var a=new Audio('/words/'+slug(w.en)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){})}}catch(e){}
+}
+function wheel(u){
+  var old=document.getElementById('mm6-wheel');if(old)old.remove();
+  var box=mk('div','mm-wheel');box.id='mm6-wheel';
+  var n=Math.min(12,u.words.length);
+  var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('aria-hidden','true');
+  for(var i=0;i<n;i++){
+    var ang=(-90+i*360/n)*Math.PI/180;
+    var ln=document.createElementNS('http://www.w3.org/2000/svg','line');
+    ln.setAttribute('x1','50');ln.setAttribute('y1','50');
+    ln.setAttribute('x2',String(50+38*Math.cos(ang)));ln.setAttribute('y2',String(50+38*Math.sin(ang)));
+    svg.appendChild(ln);
+  }
+  box.appendChild(svg);
+  var c=mk('div','mm-center');var bd=document.createElement('bdi');bd.setAttribute('dir','ltr');bd.textContent=u.title;c.appendChild(bd);box.appendChild(c);
+  for(var j=0;j<n;j++){
+    var a2=(-90+j*360/n)*Math.PI/180;
+    var b=mk('button','mm-node');b.type='button';
+    b.setAttribute('aria-label',u.words[j].en);
+    b.style.left=(50+38*Math.cos(a2))+'%';b.style.top=(50+38*Math.sin(a2))+'%';
+    b.style.background='#e6dcff';b.style.border='2px solid #fff';
+    if(u.words[j].i){var im=document.createElement('img');im.alt='';im.draggable=false;im.src='/emoji/'+u.words[j].i;b.appendChild(im)}
+    var t=document.createElement('bdi');t.setAttribute('dir','ltr');t.textContent=u.words[j].en;b.appendChild(t);
+    (function(w){b.addEventListener('click',function(){say(w)})})(u.words[j]);
+    box.appendChild(b);
+  }
+  var host=document.getElementById('mm6-words');
+  if(host&&host.parentNode)host.parentNode.insertBefore(box,host);
+  else{var w2=document.getElementById('mm6-wrap');if(w2)w2.appendChild(box)}
+  return box;
+}
+function list(u){
+  var host=document.getElementById('mm6-words');
+  if(!host){host=mk('div');host.id='mm6-words';var w=document.getElementById('mm6-wrap');w.appendChild(host)}
+  host.textContent='';
+  u.words.forEach(function(w){
+    var b=mk('button','hub-chip hub-purple');
+    if(w.i){var im=document.createElement('img');im.alt='';im.src='/emoji/'+w.i;b.appendChild(im)}
+    var bd=document.createElement('bdi');bd.setAttribute('dir','ltr');bd.textContent=w.en;b.appendChild(bd);
+    b.addEventListener('click',function(){say(w)});
+    host.appendChild(b);
+  });
+}
+function render(){
+  var wrap=document.getElementById('mm6-wrap');
+  if(!wrap||!D)return;
+  var u=D.units[cur];
+  var row=wrap.querySelector('.mm6-unit-row');
+  row.textContent='';
+  D.units.forEach(function(uu,idx){
+    var b=mk('button','hub-chip hub-'+uu.color+(idx===cur?' is-on':''));
+    b.type='button';b.appendChild(document.createTextNode('وحدة '));
+    var bd=document.createElement('bdi');bd.setAttribute('dir','ltr');bd.textContent=String(uu.n);b.appendChild(bd);
+    b.addEventListener('click',function(){cur=idx;render()});
+    row.appendChild(b);
+  });
+  list(u);wheel(u);
+}
+function build(){
+  if(H()!=='#/mindmaps'){var w=document.getElementById('mm6-wrap');if(w)w.remove();return}
+  var rows=document.querySelectorAll('#root .hub-chips');
+  if(!rows.length)return;
+  var g=rows[0];
+  if(!g.querySelector('[data-mm6]')){
+    var b=mk('button','hub-chip hub-teal','ستة ابتدائي');b.type='button';b.setAttribute('data-mm6','1');
+    b.addEventListener('click',function(){on()});
+    g.appendChild(b);
+  }
+  if(!D)fetch('/mindmaps-p6.json').then(function(r){return r.json()}).then(function(d){D=d;if(document.querySelector('[data-mm6][aria-pressed="true"]'))render()}).catch(function(){});
+}
+function on(){
+  var chips=document.querySelectorAll('#root .hub-chips');
+  if(chips[0])[].forEach.call(chips[0].children,function(c){c.classList.remove('is-on');c.setAttribute('aria-pressed','false')});
+  var me=document.querySelector('[data-mm6]');if(me){me.classList.add('is-on');me.setAttribute('aria-pressed','true')}
+  var unitRow=chips[1];if(unitRow)unitRow.style.display='none';
+  var sec=chips[0].closest('section')||chips[0].parentNode;
+  if(sec){[].forEach.call(sec.children,function(ch){
+    if(ch.id==='mm6-wrap'||ch===chips[0]||ch.classList.contains('fgroup-label')||ch.tagName==='H2'||ch.classList.contains('fpara'))return;
+    if(ch.dataset&&ch.dataset.mm6hid)return;
+    ch.dataset.mm6hid='1';ch.style.display='none';
+  })}
+  var wrap=document.getElementById('mm6-wrap');
+  if(!wrap){
+    wrap=mk('div');wrap.id='mm6-wrap';
+    var row=mk('div','hub-chips mm6-unit-row');row.setAttribute('role','group');row.setAttribute('aria-label','الوحدة');wrap.appendChild(row);
+    var mean=mk('div','');mean.id='mm6-meaning';mean.textContent='دوس على أي كلمة تسمعها وتشوف معناها';
+    var anchor=unitRow||oldWheel||chips[0];
+    if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(wrap,anchor.nextSibling);
+    wrap.appendChild(mean);
+  }
+  if(D)render();else fetch('/mindmaps-p6.json').then(function(r){return r.json()}).then(function(d){D=d;render()}).catch(function(){});
+}
+function off(){
+  var wrap=document.getElementById('mm6-wrap');if(wrap)wrap.remove();
+  var unitRow=document.querySelectorAll('#root .hub-chips')[1];if(unitRow)unitRow.style.display='';
+  [].forEach.call(document.querySelectorAll('[data-mm6hid]'),function(ch){ch.style.display='';delete ch.dataset.mm6hid});
+}
+function retry(){var n=0,t=setInterval(function(){if(H()==='#/mindmaps')build();if(++n>40)clearInterval(t)},150)}
+window.addEventListener('hashchange',function(){setTimeout(function(){if(H()==='#/mindmaps'){build();retry()}else off()},200)});
+document.addEventListener('click',function(e){
+  var t=e.target;if(!t||!t.closest)return;
+  var c=t.closest('#root .hub-chips button');
+  if(c&&!c.hasAttribute('data-mm6')&&c.parentNode&&c.parentNode===document.querySelectorAll('#root .hub-chips')[0]){off()}
+},true);
+var n=0,t=setInterval(function(){build();if(++n>80)clearInterval(t)},200);
+})();</script>
+
+<script id="scroll-hide-fabs">(function(){function f(){var y=window.scrollY||document.documentElement.scrollTop||0;document.documentElement.classList.toggle("page-scrolled",y>60)}window.addEventListener("scroll",f,{passive:true});window.addEventListener("hashchange",function(){setTimeout(f,300)});f()})()</script>
+<script id="word-search">(function(){
+function norm(s){return String(s||"").toLowerCase().replace(/[\u064b-\u0652\u0640]/g,"").replace(/\s+/g," ").trim()}
+function gradeId(){
+  if(/#\/prim4/.test(location.hash))return "prim4";
+  if(/#\/prim5/.test(location.hash))return "prim5";
+  if(/#\/prep1/.test(location.hash))return "prep1";
+  if(/#\/prep2/.test(location.hash))return "prep2";
+  if(/#\/prep3/.test(location.hash))return "prep3";
+  if(/#\/prim6/.test(location.hash))return "prim6";
+  return "";
+}
+function allWords(){
+  var g=gradeId();
+  if(window.__wsAll&&window.__wsAllG===g)return window.__wsAll;
+  var out=[];
+  try{
+    ["__P2W","__P3W","__P4W","__P5W","__P6W"].forEach(function(k){
+      var arr=window[k];if(!arr||!arr.length)return;
+      for(var i=0;i<arr.length;i++){var u=arr[i];var ws=(u&&u.words)||[];
+        for(var j=0;j<ws.length;j++){var w=ws[j];if(w&&w.en)out.push({en:String(w.en),ar:String(w.ar||""),u:u.n})}}
+    });
+  }catch(e){}
+  window.__wsAll=out;window.__wsAllG=g;return out;
+}
+function loadJson(g){
+  if(!g)return;
+  if(window.__wsJsonG===g)return;
+  window.__wsJsonG=g;
+  ["vocabulary","definitions"].forEach(function(kind){
+    fetch("/elmoasser-"+kind+"-"+g+".json",{cache:"force-cache"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      if(!d)return;
+      var rows=Array.isArray(d)?d:(d.rows||d.items||[]);
+      var all=allWords();
+      rows.forEach(function(r){
+        var en=r.en||r.word||"";if(!en)return;
+        if(!all.some(function(x){return x.en===en}))all.push({en:String(en),ar:String(r.ar||""),u:r.u});
+      });
+      var inp=document.getElementById('ws-input');
+      if(inp&&inp.value)render(inp);
+    }).catch(function(){});
+  });
+}
+function say(t){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(t));u.lang="en-US";u.rate=.85;s.speak(u)}catch(e){}}
+function render(inp){
+  var q=norm(inp.value);
+  var panel=document.getElementById('ws-res');if(!panel)return;
+  var cnt=document.getElementById('ws-count');
+  if(!q){panel.innerHTML="";panel.style.display="none";if(cnt)cnt.textContent="";return}
+  var words=allWords();
+  var SUF=["s","es","ies","'s","ed","d","ing","er","est","ly"];
+  function isForm(en){
+    if(en===q)return 1;
+    if(en.indexOf(q)===0){var rest=en.slice(q.length);if(SUF.indexOf(rest)>-1)return 2}
+    if(en.indexOf(q+"s")===0&&en.length<=q.length+1)return 2;
+    return 0;
+  }
+  var exact=[],forms=[],contains=[];
+  for(var i=0;i<words.length;i++){
+    var w=words[i],en=norm(w.en),ar=norm(w.ar);
+    var f=isForm(en);
+    if(f===1)exact.push(w);
+    else if(f===2)forms.push(w);
+    else if(ar===q||ar.indexOf(q)===0)forms.push(w);
+    else if(en.indexOf(q)>-1||ar.indexOf(q)>-1)contains.push(w);
+  }
+  var seen={},hits=[];
+  function push(arr){arr.forEach(function(w){if(!seen[w.en]){seen[w.en]=1;hits.push(w)}})}
+  push(exact);push(forms);
+  var onlyContains=false;
+  if(!hits.length){onlyContains=true;push(contains)}
+  hits=hits.slice(0,40);
+  if(cnt)cnt.textContent=hits.length?(onlyContains?("مفيش كلمة بالاسم ده. كلمات فيها نفس الحروف: "+hits.length):("لقيت "+hits.length+" كلمة")):"مفيش كلمة بالبحث ده";
+  panel.style.display="block";panel.innerHTML="";
+  hits.forEach(function(w){
+    var row=document.createElement('div');row.className='ws-row';
+    var en=document.createElement('bdi');en.setAttribute('dir','ltr');en.className='ws-en';en.textContent=w.en;
+    var ar=document.createElement('span');ar.className='ws-ar';ar.textContent=w.ar;
+    var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange';b.textContent='اسمع';
+    b.addEventListener('click',function(){say(w.en)});
+    row.appendChild(en);row.appendChild(ar);row.appendChild(b);panel.appendChild(row);
+  });
+}
+function build(){
+  var root=document.getElementById('root');if(!root)return;
+  var hs=root.querySelectorAll('h1,h2,h3,.hub-h'),h=null;
+  for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("بطاقات الكلمات")>-1){h=hs[i];break}}
+  var old=document.getElementById('ws-wrap');
+  if(!h){if(old)old.remove();var p0=document.getElementById('ws-res');if(p0)p0.remove();return}
+  if(old&&old.parentNode&&old.parentNode.contains(h))return;
+  if(old)old.remove();
+  var wrap=document.createElement('div');wrap.id='ws-wrap';wrap.className='ws-wrap';
+  var inp=document.createElement('input');inp.type='search';inp.id='ws-input';
+  inp.placeholder='دوّر على كلمة في المنهج كله، إنجليزي أو عربي';inp.setAttribute('aria-label','بحث في كلمات المنهج');
+  var cnt=document.createElement('div');cnt.id='ws-count';cnt.className='ws-count';
+  var res=document.createElement('div');res.id='ws-res';res.className='ws-res';res.style.display='none';
+  wrap.appendChild(inp);wrap.appendChild(cnt);wrap.appendChild(res);
+  var anchor=h.parentNode;anchor.insertBefore(wrap,h.nextSibling);
+  inp.addEventListener('input',function(){render(inp)});
+}
+function gradeKey(){
+  var g=/#\/prim4/.test(location.hash)?"p4":/#\/prim5/.test(location.hash)?"p5":/#\/prep1/.test(location.hash)?"q1":/#\/prep2/.test(location.hash)?"q2":/#\/prep3/.test(location.hash)?"q3":/#\/prim6/.test(location.hash)?"p6":"";
+  return g?("ws-unit-"+g):"";
+}
+function restoreUnit(){
+  var k=gradeKey();if(!k)return;
+  if(window.__wsRestored===k)return;
+  var saved=null;try{saved=localStorage.getItem(k)}catch(e){}
+  if(!saved)return;
+  var box=document.querySelector('#root .hub-chips');if(!box)return;
+  var kids=box.querySelectorAll('button'),btn=null;
+  for(var i=0;i<kids.length;i++){if((kids[i].innerText||"").trim()==="وحدة "+saved){btn=kids[i];break}}
+  if(!btn)return;
+  window.__wsRestored=k;
+  if(!btn.classList.contains('is-on'))btn.click();
+}
+function saveUnit(e){
+  var b=e.target&&e.target.closest?e.target.closest('#root .hub-chips button'):null;if(!b)return;
+  var m=(b.innerText||"").match(/وحدة\s*(\d+)/);if(!m)return;
+  var k=gradeKey();if(!k)return;try{localStorage.setItem(k,m[1])}catch(err){}
+}
+document.addEventListener('click',saveUnit,true);
+function tick(){build();restoreUnit();loadJson(gradeId())}
+var t=setInterval(tick,400);setTimeout(function(){clearInterval(t)},90000);
+window.addEventListener('hashchange',function(){window.__wsRestored=null;setTimeout(tick,500)});
+document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-input')render(e.target)},{passive:true});
+})()</script>
+<script>
+/* v463: one chip per practice section per unit. Chips that several blocks show with the same
+   name are collapsed to the first one, and a tap on it selects that section in every block
+   that carries it, so the items sit together down the page. Unit and lesson chips are left
+   alone. */
+(function(){
+  var SKIP=/^(وحدة|درس|تقويم قبلي|إخفاء|أقسام|الرئيسية|الصفوف|المحتوى|التمرين|الفصل|حسابي|الأساسيات|التنبيهات)/;
+  function lab(el){return (el.textContent||'').replace(/s+/g,' ').trim()}
+  function dedupe(){
+    var seen={};
+    var chips=document.querySelectorAll('.hub-chips .hub-chip');
+    for(var i=0;i<chips.length;i++){
+      var c=chips[i],t=lab(c);
+      if(!t||SKIP.test(t))continue;
+      if(seen[t]){c.style.display='none';c.setAttribute('data-secdup','1')}
+      else seen[t]=1;
+    }
+  }
+  var fwd=false;
+  document.addEventListener('click',function(e){
+    if(fwd)return;
+    var c=e.target&&e.target.closest?e.target.closest('.hub-chips .hub-chip'):null;
+    if(!c)return;
+    var t=lab(c);
+    if(!t||SKIP.test(t))return;
+    var chips=document.querySelectorAll('.hub-chips .hub-chip');
+    var others=[];
+    for(var i=0;i<chips.length;i++){var x=chips[i];if(x!==c&&lab(x)===t&&x.style.display==='none')others.push(x)}
+    if(!others.length)return;
+    fwd=true;
+    try{for(var j=0;j<others.length;j++)others[j].click()}catch(err){}
+    fwd=false;
+  },true);
+  function boot(){
+    dedupe();
+    try{new MutationObserver(function(){dedupe()}).observe(document.body,{childList:true,subtree:true})}catch(err){}
+  }
+  if(document.body)boot();else document.addEventListener('DOMContentLoaded',boot);
+  setTimeout(dedupe,1200);setTimeout(dedupe,3000);
+})();
+</script>
+<script>
+/* v466: when a section chip opens, print the book heading above the items and, inside a merged
+   chip, repeat the heading each time the section changes, using the grade's question file so the
+   items keep the book order. Nothing in the content is renamed. */
+(function(){
+  var files={},maps={};
+  function gradeKey(){var m=(location.hash||'').match(/#\/(prim\d)/);return m?m[1]:null}
+  function norm(t){return String(t||'').replace(/\s+/g,' ').trim().slice(0,42).toLowerCase()}
+  function load(kind,g){var key=kind+'-'+g;if(files[key])return files[key];
+    files[key]=fetch('/elmoasser-'+kind+'-'+g+'.json').then(function(r){return r.ok?r.json():[]}).then(function(j){return Array.isArray(j)?j:(j&&(j.records||j.items||j.rows))||[]}).catch(function(){return []});
+    return files[key]}
+  function buildMap(g){
+    if(maps[g])return maps[g];
+    var kinds=['questions','bank','expressions','typed','writing','definitions','mainpoints'];
+    maps[g]=Promise.all(kinds.map(function(k){return load(k,g)})).then(function(all){
+      var m={};all.forEach(function(rows){(rows||[]).forEach(function(r){if(r&&r.q&&r.section)m[norm(r.q)]=String(r.section)})});return m});
+    return maps[g]}
+  function head(txt){var h=document.createElement('div');h.className='sec-book-head';h.setAttribute('dir','ltr');
+    h.style.cssText='margin:12px 2px 4px;font:600 13px/1.5 system-ui;color:#7048e8;opacity:.9;text-align:left';
+    h.textContent=txt;return h}
+  function clear(scope){[].slice.call(scope.querySelectorAll('.sec-book-head')).forEach(function(x){if(x.parentNode)x.parentNode.removeChild(x)})}
+  function place(c){
+    var g=gradeKey();var wrap=c.closest('.hub-chips');if(!wrap)return;
+    var scope=wrap.parentElement;if(!scope)return;
+    var items=[].slice.call(scope.querySelectorAll('.hub-q'));if(!items.length)return;
+    clear(scope);
+    var t=(c.getAttribute('title')||'').trim();
+    if(t)items[0].parentNode.insertBefore(head(t),items[0]);
+    if(!g)return;
+    buildMap(g).then(function(map){
+      var last='',used=0;
+      items.forEach(function(it){
+        var k=norm(it.innerText),sec=map[k];
+        if(!sec){for(var kk in map){if(k&&kk.indexOf(k)===0){sec=map[kk];break}}}
+        if(!sec||sec===last)return;
+        last=sec;used++;
+        it.parentNode.insertBefore(head(sec),it);
+      });
+      if(used>1){var f=scope.querySelector('.sec-book-head');if(f&&f.nextElementSibling&&f.nextElementSibling.className==='sec-book-head'&&f.parentNode)f.parentNode.removeChild(f)}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var c=e.target&&e.target.closest?e.target.closest('.hub-chip[title]'):null;
+    if(!c)return;
+    setTimeout(function(){place(c)},420);
+  },true);
+})();
+</script>
+<script>
+/* v469: tell the service worker which grade this pupil is in, so only that grade's data is
+   precached. Opening the other grade caches it on demand. */
+(function(){
+  function currentGrade(){
+    try{
+      for(var i=0;i<localStorage.length;i++){
+        var k=localStorage.key(i);var v=localStorage.getItem(k)||'';
+        if(k.indexOf('profiles/')>=0){var m=v.match(/"grade"\s*:\s*"(prim\d)"/);if(m)return m[1]}
+      }
+    }catch(e){}
+    return null;
+  }
+  function hashGrade(){var m=(location.hash||'').match(/#\/(prim\d)\b/);return m?m[1]:null}
+  function send(g){
+    if(!g)return;
+    try{
+      if(navigator.serviceWorker&&navigator.serviceWorker.controller){
+        navigator.serviceWorker.controller.postMessage({type:'cache-grade',grade:g});
+      }
+    }catch(e){}
+  }
+  var last='';
+  function tick(){
+    var g=hashGrade()||currentGrade();
+    if(g&&g!==last){last=g;send(g)}
+  }
+  if(navigator.serviceWorker){navigator.serviceWorker.ready.then(function(){tick()}).catch(function(){})}
+  setTimeout(tick,1200);setTimeout(tick,3500);
+  window.addEventListener('hashchange',function(){setTimeout(tick,400)});
+})();
+</script>
+<script>
+/* v470: put the two primary grades on the home page, plainly named, so a visitor does not have
+   to know the route. Tapping one remembers the choice and, once the pupil is signed in, opens
+   that grade. */
+(function(){
+  var GRADES=[['رابعة ابتدائي','#/prim4'],['خامسة ابتدائي','#/prim5']];
+  var KEY='fasluna:pick';
+  function onHome(){var h=location.hash||'';return h===''||h==='#'||h==='#/'}
+  function signedIn(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k.indexOf('profiles/')>=0)return true}}catch(e){}return false}
+  function strip(){
+    var w=document.createElement('div');
+    w.id='home-grades';
+    w.setAttribute('dir','rtl');
+    w.style.cssText='margin:14px 0 6px;padding:14px 12px;border-radius:18px;background:#f3f0ff;border:1px solid #d0bfff';
+    var h=document.createElement('div');
+    h.textContent='اختار صفك';
+    h.style.cssText='font:800 16px system-ui;color:#5f3dc4;margin-bottom:10px;text-align:center';
+    w.appendChild(h);
+    var row=document.createElement('div');
+    row.style.cssText='display:flex;gap:10px;justify-content:center;flex-wrap:wrap';
+    GRADES.forEach(function(g){
+      var b=document.createElement('a');
+      b.href=g[1];
+      b.textContent=g[0];
+      b.style.cssText='display:inline-block;padding:12px 18px;border-radius:14px;background:#7048e8;color:#fff;font:800 16px system-ui;text-decoration:none';
+      b.addEventListener('click',function(){try{localStorage.setItem(KEY,g[1])}catch(e){}});
+      row.appendChild(b);
+    });
+    w.appendChild(row);
+    return w;
+  }
+  function place(){
+    if(!onHome()){var old=document.getElementById('home-grades');if(old)old.remove();return}
+    if(document.getElementById('home-grades'))return;
     var nodes=[].slice.call(document.querySelectorAll('h1,h2,h3,div,p'));
     var anchor=null,bestLen=1e9;
     for(var i=0;i<nodes.length;i++){
       var t=(nodes[i].textContent||'').trim();
       if((/^(أهلاً|اهلا|أهلا)/.test(t)||t.indexOf('سجّل دخولك')>=0)&&t.length<bestLen){anchor=nodes[i];bestLen=t.length}
     }
-    if(anchor)return anchor;
-    var inp=document.querySelector('input:not([type=hidden])');
-    if(inp){var el=inp;for(var j=0;j<6&&el.parentElement&&el.parentElement!==document.body;j++)el=el.parentElement;if(el&&el.parentElement&&el.parentElement!==document.body)return el}
-    return null;
-  }
-  function place(){
-    if(!onHome()){var old=document.getElementById('home-grades');if(old)old.remove();return}
-    var anchor=findAnchor();
+    if(!anchor){var inp=document.querySelector('input:not([type=hidden])');if(inp){var el=inp;for(var j=0;j<6&&el.parentElement&&el.parentElement!==document.body;j++)el=el.parentElement;if(el&&el.parentElement&&el.parentElement!==document.body)anchor=el}}
     if(!anchor)return;
     var cur=document.getElementById('home-grades');
     if(cur){if(cur.nextSibling!==anchor)anchor.parentElement.insertBefore(cur,anchor);return}
