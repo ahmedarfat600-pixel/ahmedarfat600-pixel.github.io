@@ -664,7 +664,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     if(maps[g])return maps[g];
     var kinds=['questions','bank','expressions','typed','writing','definitions','mainpoints'];
     maps[g]=Promise.all(kinds.map(function(k){return load(k,g)})).then(function(all){
-      var m={};all.forEach(function(rows){(rows||[]).forEach(function(r){if(r&&r.q&&r.src)m[norm(r.q)]=String(r.src)})});return m});
+      var m={};all.forEach(function(rows){(rows||[]).forEach(function(r){if(!r||!r.q)return;var k=norm(r.q);if(!m[k])m[k]=[];m[k].push(r.src?String(r.src):null)})});return m});
     return maps[g]}
   function label(src){
     var s=String(src||'').trim();
@@ -692,10 +692,15 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var items=[].slice.call(document.querySelectorAll('.hub-q'));
     if(!items.length)return;
     srcMap(g).then(function(map){
+      /* the nth row on the page with a given question text is the nth row with that text in the
+         loaded file, so two identical sentences keep their own tag */
+      var seen={};
       items.forEach(function(it){
         var t=it.querySelector('.hub-qtitle');if(!t)return;
-        var k=keyOf(it),s=map[k];
-        if(!s){for(var kk in map){if(k&&kk.indexOf(k)===0){s=map[kk];break}}}
+        var k=keyOf(it),list=map[k];
+        if(!list){for(var kk in map){if(k&&kk.indexOf(k)===0){list=map[kk];k=kk;break}}}
+        var idx=seen[k]||0;seen[k]=idx+1;
+        var s=list&&idx<list.length?list[idx]:null;
         var ex=t.querySelector('.src-w');
         if(!s){if(ex&&ex.parentNode)ex.parentNode.removeChild(ex);return}
         if(ex){if(ex.getAttribute('data-src')!==s){ex.setAttribute('data-src',s);ex.textContent=label(s)}return}
