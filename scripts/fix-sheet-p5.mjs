@@ -200,16 +200,24 @@ const patched = [], patchMissed = [], patchedBlocks = [];
 for (const pt of patchFiles) {
   const page = String(pt.printed_page || pageOf(pt.h));
   const wantBox = isWordBox(pt.old_t);
-  let best = null, bestScore = -1;
   const taken = new Set(patchedBlocks);
+  const candidates = [];
   for (const s2 of sheet) for (const b of (s2.blocks || [])) {
     if (pageOf(b.h) !== page) continue;
     if (taken.has(b)) continue;
     if (wantBox && !isWordBox(origText.get(b) || b.t)) continue;
-    const sc = overlap(pt.old_t, origText.get(b) || b.t);
+    candidates.push(b);
+  }
+  // anchor on the patched text when it names the card (a patch whose old text was copied from
+  // the neighbouring card still lands on the right one), otherwise anchor on the old text
+  let best = null, bestScore = -1;
+  const newBody = String(pt.t).replace(/^\s*Group \([A-C]\):\s*/i, '');
+  for (const b of candidates) {
+    const cur = String(b.t).replace(/^\s*Group \([A-C]\):\s*/i, '');
+    const sc = Math.max(overlap(newBody, cur), overlap(pt.old_t, origText.get(b) || cur));
     if (sc > bestScore) { bestScore = sc; best = b; }
   }
-  if (!best || bestScore < 0.5) { patchMissed.push(pt.id + ' (' + bestScore.toFixed(2) + ')'); continue; }
+  if (!best || bestScore < 0.45) { patchMissed.push(pt.id + ' (' + bestScore.toFixed(2) + ')'); continue; }
   best.t = pt.t;
   patchedBlocks.push(best);
   patched.push(pt.id);
