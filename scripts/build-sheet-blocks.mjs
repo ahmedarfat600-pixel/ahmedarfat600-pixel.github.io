@@ -31,11 +31,13 @@ function itemsFor(page, kind) {
     .map(({ r }) => String(r.q).replace(/\s+/g, ' ').trim());
 }
 
-const EDITORIAL = /\((?:[^()]*\b(?:OCR|garbled|illegible|could not be read|not questions|printed in the display font|the box prints|note)\b[^()]*)\)/gi;
+const EDITORIAL = /\((?:[^()]*\b(?:OCR|garbled|illegible|could not be read|not questions|printed in the display font|the box prints|note|legible|unreadable)\b[^()]*)\)/gi;
+const EDITORIAL_SQ = /\[[^\[\]]*\b(?:OCR|garbled|illegible|legible|unreadable|could not be read|printed in the display font)\b[^\[\]]*\]/gi;
+const EDITORIAL_TAIL = /\n?\(The [^\n]*(?:OCR|display font)[^\n]*$/i;
 let notes = 0;
 for (const s2 of sheet) for (const b of (s2.blocks || [])) {
   const before = String(b.t);
-  const after = before.replace(EDITORIAL, '').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  const after = before.replace(EDITORIAL_TAIL, '').replace(EDITORIAL, '').replace(EDITORIAL_SQ, '').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
   if (after !== before) { b.t = after; notes++; }
 }
 let blocks = 0, changed = 0, filled = 0, single = [];
