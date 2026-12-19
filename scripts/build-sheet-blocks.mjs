@@ -31,6 +31,13 @@ function itemsFor(page, kind) {
     .map(({ r }) => String(r.q).replace(/\s+/g, ' ').trim());
 }
 
+const EDITORIAL = /\((?:[^()]*\b(?:OCR|garbled|illegible|could not be read|not questions|printed in the display font|the box prints|note)\b[^()]*)\)/gi;
+let notes = 0;
+for (const s2 of sheet) for (const b of (s2.blocks || [])) {
+  const before = String(b.t);
+  const after = before.replace(EDITORIAL, '').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  if (after !== before) { b.t = after; notes++; }
+}
 let blocks = 0, changed = 0, filled = 0, single = [];
 const changedList = [];
 for (const s of sheet) {
@@ -43,8 +50,8 @@ for (const s of sheet) {
     const items = itemsFor(page, kind);
     if (!items.length) continue;
     const have = countItems(b.t);
-    if (items.length <= have) continue;
     const title = String(b.t).split('\n')[0].trim();
+    if (items.length === have && String(b.t) === title + '\n' + items.map((q, i) => `${i + 1}) ${q}`).join('\n')) continue;
     const rebuilt = title + '\n' + items.map((q, i) => `${i + 1}) ${q}`).join('\n');
     changedList.push({ header: b.h, kind, page, before: have, after: items.length });
     b.t = rebuilt;
@@ -59,7 +66,7 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
 }
 if (write) fs.writeFileSync(path.join(ROOT, sheetFile), JSON.stringify(sheet));
 console.log(JSON.stringify({
-  sheet: sheetFile, rows: rowsFile, blocks, changed, itemsAdded: filled,
+  sheet: sheetFile, rows: rowsFile, blocks, editorialNotesRemoved: notes, changed, itemsAdded: filled,
   guardSingleItemBlocks: single.length,
   changedBlocks: changedList.slice(0, 10),
   guardSamples: single.slice(0, 10)
