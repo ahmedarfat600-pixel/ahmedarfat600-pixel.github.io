@@ -721,4 +721,127 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setTimeout(paint,1500);setTimeout(paint,3500);
 })();
 </script>
+<script>
+/* v479: rows whose options are empty are short-answer items: an answer box, تحقق, lenient marking
+   with the book answer shown beside the pupil's when the app is unsure, and the printed page. */
+(function(){
+  var files={},maps={};
+  function gradeKey(){var m=(location.hash||'').match(/#\/(prim\d)/);return m?m[1]:null}
+  function norm(t){return String(t||'').replace(/\s+/g,' ').trim().slice(0,42).toLowerCase()}
+  function Q(t){return String(t||'').toLowerCase().replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim()}
+  function load(kind,g){var key=kind+'-'+g;if(files[key])return files[key];
+    files[key]=fetch('/elmoasser-'+kind+'-'+g+'.json').then(function(r){return r.ok?r.json():[]}).then(function(j){return Array.isArray(j)?j:(j&&(j.records||j.items||j.rows))||[]}).catch(function(){return []});
+    return files[key]}
+  function rowMap(g){
+    if(maps[g])return maps[g];
+    var kinds=['questions','bank','expressions','typed','writing','definitions','mainpoints'];
+    maps[g]=Promise.all(kinds.map(function(k){return load(k,g)})).then(function(all){
+      var m={};all.forEach(function(rows){(rows||[]).forEach(function(r){
+        if(!r||!r.q)return;var k=norm(r.q);if(!m[k])m[k]=[];
+        m[k].push({a:(r.a===undefined?null:r.a),sb:r.sb,type:r.type||''});
+      })});return m});
+    return maps[g]}
+  /* the same comparison the typed rows use, copied verbatim so both mark alike:
+     1 = right, 2 = unsure (show the book answer beside the pupil's), 0 = wrong */
+  function FNRM(s){return String(s==null?'':s).toLowerCase().replace(/[\u2018\u2019\u02bc\u060c]/g,"'").replace(/[.!?\u061f]+$/,'').replace(/\s+/g,' ').trim().replace(/^(because|لأن|لان)\s+/,'')}
+  function FANS(a,v){
+    var b=FNRM(v);if(!b)return 0;
+    var arr=(Array.isArray(a)?a:[a]).map(FNRM).filter(Boolean);
+    if(!arr.length)return 2;
+    if(arr.indexOf(b)>-1)return 1;
+    var wds=function(x){return x.split(' ').filter(Boolean)};
+    for(var i=0;i<arr.length;i++){
+      var tw=wds(arr[i]),bw=wds(b);if(!tw.length)continue;
+      var hit=tw.filter(function(w){return bw.indexOf(w)>-1}).length;
+      if(bw.length>=2&&bw.every(function(w){return tw.indexOf(w)>-1}))return 2;
+      if(hit===tw.length||hit/Math.max(tw.length,bw.length)>=0.7)return 2;
+    }
+    return 0;
+  }
+  function line(cls,txt){var p=document.createElement('p');p.className='hub-why '+cls;p.setAttribute('dir','rtl');p.textContent=txt;return p}
+  function answerLine(cls,label,answer){
+    var p=document.createElement('p');p.className='hub-why '+cls;p.setAttribute('dir','rtl');
+    p.appendChild(document.createTextNode(label+' '));
+    var b=document.createElement('bdi');b.setAttribute('dir','ltr');b.textContent=answer;p.appendChild(b);
+    return p;
+  }
+  function build(row,it){
+    var t=it.querySelector('.hub-qtitle');if(!t)return;
+    var sb=String(row.sb==null?'':row.sb).trim();
+    if(/^\d+$/.test(sb)){
+      var pg=document.createElement('div');pg.className='hub-qline';pg.setAttribute('dir','rtl');
+      pg.style.cssText='white-space:nowrap;font-size:12px;opacity:.8';
+      pg.textContent='صفحة '+sb;t.appendChild(pg);
+    }
+    var inp=document.createElement('input');
+    inp.className='hub-line';inp.setAttribute('dir','ltr');inp.setAttribute('aria-label','اكتب إجابتك');
+    it.appendChild(inp);
+    inp.addEventListener('input',function(){
+      var has=String(inp.value||'').trim()!=='';
+      it.setAttribute('data-answered',has?'1':'0');
+      if(has)it.classList.add('is-answered');else it.classList.remove('is-answered');
+    });
+    var book=(row.a===null||row.a===undefined)?'':String(row.a).trim();
+    var box=document.createElement('div');box.className='hub-actions';
+    if(book){
+      var b=document.createElement('button');b.type='button';b.className='hub-listen';b.textContent='تحقق';
+      var tries=0;
+      b.addEventListener('click',function(){
+        var old=it.querySelector('.sa-res');if(old&&old.parentNode)old.parentNode.removeChild(old);
+        var v=FANS(book,inp.value);
+        var out;
+        if(v===1)out=line('ok','صح! برافو');
+        else if(v===2){
+          out=document.createElement('p');out.className='hub-why ok';out.setAttribute('dir','rtl');
+          out.appendChild(document.createTextNode('قارن إجابتك بإجابة الكتاب. كتبت: '));
+          var mine=document.createElement('bdi');mine.setAttribute('dir','ltr');mine.textContent=inp.value;out.appendChild(mine);
+          out.appendChild(document.createTextNode(' والإجابة: '));
+          var theirs=document.createElement('bdi');theirs.setAttribute('dir','ltr');theirs.textContent=book;out.appendChild(theirs);
+        }
+        else {tries++;out=line('no',tries<2?'جرّب تاني':'مش صح')}
+        out.className+=' sa-res';
+        inp.parentNode.insertBefore(out,inp.nextSibling);
+      });
+      box.appendChild(b);
+    } else {
+      var n=document.createElement('p');n.className='hub-empty';n.setAttribute('dir','rtl');
+      n.textContent='الكتاب مش مطبوع فيه إجابة للسؤال ده.';
+      n.className+=' sa-note';
+      box.appendChild(n);
+    }
+    it.appendChild(box);
+  }
+  function paint(){
+    var g=gradeKey();if(!g)return;
+    var items=[].slice.call(document.querySelectorAll('.hub-q'));
+    if(!items.length)return;
+    rowMap(g).then(function(map){
+      var seen={};
+      items.forEach(function(it){
+        var opts=it.querySelector('.hub-opts');
+        if(opts&&opts.querySelector('button'))return;      /* multiple choice, leave alone */
+        if(it.getAttribute('data-sa'))return;              /* already built */
+        var en=it.querySelector('.hub-en');
+        var k=norm(en?en.textContent:it.innerText);
+        var list=map[k];
+        if(!list){for(var kk in map){if(k&&kk.indexOf(k)===0){list=map[kk];k=kk;break}}}
+        var idx=seen[k]||0;seen[k]=idx+1;
+        var row=list&&idx<list.length?list[idx]:null;
+        if(opts&&opts.parentNode)opts.parentNode.removeChild(opts);
+        it.setAttribute('data-sa','1');
+        build(row||{a:null,sb:''},it);
+      });
+    });
+  }
+  var tmr=null;
+  function soon(){if(tmr)clearTimeout(tmr);tmr=setTimeout(paint,450)}
+  document.addEventListener('click',function(e){
+    var c=e.target&&e.target.closest?e.target.closest('.hub-chip,.hub-subnav,.hub-chips'):null;
+    if(c)setTimeout(paint,550);
+  },true);
+  window.addEventListener('hashchange',function(){setTimeout(paint,700)});
+  try{new MutationObserver(function(){soon()}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+  setTimeout(paint,1600);setTimeout(paint,3800);
+})();
+</script>
 </body></html>

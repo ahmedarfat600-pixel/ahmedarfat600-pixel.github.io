@@ -1,1 +1,5556 @@
-{}
+{
+"1.0": [
+{
+"k": "m",
+"q": "... help us stay safe and learn.",
+"o": [
+"books",
+"neighbors",
+"senses",
+"toys"
+],
+"a": 2
+}
+],
+"1.1": [
+{
+"k": "m",
+"q": "If we smell smoke, we know there's a ... .",
+"o": [
+"tree",
+"flower",
+"fire",
+"bird"
+],
+"a": 2
+}
+],
+"1.2": [
+{
+"k": "m",
+"q": "We ... the teacher's voice in class.",
+"o": [
+"see",
+"hear",
+"taste",
+"smell"
+],
+"a": 1
+}
+],
+"1.3": [
+{
+"k": "m",
+"q": "I can ... soft things with my fingers.",
+"o": [
+"touch",
+"hear",
+"smell",
+"see"
+],
+"a": 0
+}
+],
+"1.4": [
+{
+"k": "m",
+"q": "You use your ... to read a book.",
+"o": [
+"arms",
+"ears",
+"eyes",
+"nose"
+],
+"a": 2
+}
+],
+"1.10": [
+{
+"k": "f",
+"q": "My grandfather ... (drink) coffee in the morning.",
+"a": [
+"drinks"
+]
+}
+],
+"1.11": [
+{
+"k": "f",
+"q": "We ... (washes) our hands before eating.",
+"a": [
+"wash"
+]
+}
+],
+"1.12": [
+{
+"k": "f",
+"q": "Salma and I ... (takes) the school bus every morning.",
+"a": [
+"take"
+]
+}
+],
+"1.13": [
+{
+"k": "f",
+"q": "He ... (read) stories in English class.",
+"a": [
+"reads"
+]
+}
+],
+"1.14": [
+{
+"k": "f",
+"q": "She ... (clean) her room every Friday.",
+"a": [
+"cleans"
+]
+}
+],
+"1.16": [
+{
+"k": "m",
+"q": "Omar paid with the sound of ... .",
+"o": [
+"laughter",
+"coins",
+"his voice",
+"shoes"
+],
+"a": 2
+}
+],
+"1.17": [
+{
+"k": "m",
+"q": "The owner told Omar he must ... .",
+"o": [
+"work",
+"eat",
+"pay",
+"leave"
+],
+"a": 2
+}
+],
+"1.19": [
+{
+"k": "w",
+"q": "let's share this food",
+"a": "Let's share this food."
+}
+],
+"1.20": [
+{
+"k": "w",
+"q": "was - owner - The - greedy.",
+"a": "The owner was greedy."
+}
+],
+"1.22": [
+{
+"k": "w",
+"q": "was - He - through - walking - the - market.",
+"a": "He was walking through the market."
+}
+],
+"1.24": [
+{
+"k": "w",
+"q": "you - If - want - food, - have - you - should - money.",
+"a": "If you want food, you should have money."
+}
+],
+"1.25": [
+{
+"k": "m",
+"q": "Nilly passed a pizza shop. She was very (1) ... but had no money.",
+"o": [
+"owner",
+"smelling",
+"hungry",
+"sound",
+"laughed"
+],
+"a": 2
+}
+],
+"1.26": [
+{
+"k": "m",
+"q": "The (2) ... said, \"You must pay for (3) ... my pizza!\"",
+"o": [
+"owner",
+"smelling",
+"hungry",
+"sound",
+"laughed"
+],
+"a": 1
+}
+],
+"1.27": [
+{
+"k": "m",
+"q": "Nilly clapped her hands and said, \"Take the (4) ... as payment!\"",
+"o": [
+"owner",
+"smelling",
+"hungry",
+"sound",
+"laughed"
+],
+"a": 3
+}
+],
+"1.28": [
+{
+"k": "m",
+"q": "The owner (5) ... .",
+"o": [
+"owner",
+"smelling",
+"hungry",
+"sound",
+"laughed"
+],
+"a": 4
+}
+],
+"1.29": [
+{
+"k": "m",
+"q": "Our (1) ... help us listen to teachers in class.",
+"o": [
+"smell",
+"ears",
+"senses",
+"touch",
+"taste"
+],
+"a": 1
+}
+],
+"1.30": [
+{
+"k": "m",
+"q": "With our nose, we (2) ... clean air.",
+"o": [
+"smell",
+"ears",
+"senses",
+"touch",
+"taste"
+],
+"a": 0
+}
+],
+"1.31": [
+{
+"k": "m",
+"q": "We (3) ... our books with our hands.",
+"o": [
+"smell",
+"ears",
+"senses",
+"touch",
+"taste"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "... and (4) ... lunch with our tongue.",
+"o": [
+"smell",
+"ears",
+"senses",
+"touch",
+"taste"
+],
+"a": 4
+}
+],
+"1.32": [
+{
+"k": "m",
+"q": "Our (5) ... help us learn.",
+"o": [
+"smell",
+"ears",
+"senses",
+"touch",
+"taste"
+],
+"a": 2
+}
+],
+"1.33": [
+{
+"k": "m",
+"q": "Shady eats a good (1) ... every morning to have energy.",
+"o": [
+"friends",
+"sharp",
+"breakfast",
+"plays",
+"sleeps"
+],
+"a": 2
+}
+],
+"1.34": [
+{
+"k": "m",
+"q": "At school, he (2) ... during break time.",
+"o": [
+"friends",
+"sharp",
+"breakfast",
+"plays",
+"sleeps"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "He is with his (3) ... during break time.",
+"o": [
+"friends",
+"sharp",
+"breakfast",
+"plays",
+"sleeps"
+],
+"a": 0
+}
+],
+"1.35": [
+{
+"k": "m",
+"q": "He (4) ... for nine hours every night.",
+"o": [
+"friends",
+"sharp",
+"breakfast",
+"plays",
+"sleeps"
+],
+"a": 4
+},
+{
+"k": "m",
+"q": "... to keep his mind (5) ... and his body healthy.",
+"o": [
+"friends",
+"sharp",
+"breakfast",
+"plays",
+"sleeps"
+],
+"a": 1
+}
+],
+"1.37": [
+{
+"k": "m",
+"q": "At night, (1) ... I take a shower.",
+"o": [
+"Then",
+"After that",
+"first",
+"Next",
+"Finally"
+],
+"a": 2
+}
+],
+"1.38": [
+{
+"k": "m",
+"q": "(2) ... I have dinner with my family.",
+"o": [
+"Then",
+"After that",
+"first",
+"Next",
+"Finally"
+],
+"a": 3
+}
+],
+"1.39": [
+{
+"k": "m",
+"q": "(3) ... I do my homework.",
+"o": [
+"Then",
+"After that",
+"first",
+"Next",
+"Finally"
+],
+"a": 1
+}
+],
+"1.40": [
+{
+"k": "m",
+"q": "(4) ... I brush my teeth and read a book.",
+"o": [
+"Then",
+"After that",
+"first",
+"Next",
+"Finally"
+],
+"a": 0
+}
+],
+"1.41": [
+{
+"k": "m",
+"q": "(5) ... I go to bed at nine o'clock because sleeping early keeps me healthy.",
+"o": [
+"Then",
+"After that",
+"first",
+"Next",
+"Finally"
+],
+"a": 4
+}
+],
+"1.43": [
+{
+"k": "m",
+"q": "A healthy lunch may have chicken, vegetables, fruit, and ... .",
+"o": [
+"water",
+"pizza",
+"rice",
+"candy"
+],
+"a": 2
+}
+],
+"1.44": [
+{
+"k": "m",
+"q": "A healthy lunch helps children feel ... .",
+"o": [
+"strong",
+"sad",
+"tired",
+"sleepy"
+],
+"a": 0
+}
+],
+"1.46": [
+{
+"k": "m",
+"q": "To stay strong and active, we need to eat food from all (1) ... .",
+"o": [
+"vegetables",
+"fruit",
+"groups",
+"milk",
+"eggs"
+],
+"a": 2
+}
+],
+"1.47": [
+{
+"k": "m",
+"q": "We should eat rice and bread. We also need proteins such as beans or (2) ... .",
+"o": [
+"vegetables",
+"fruit",
+"groups",
+"milk",
+"eggs"
+],
+"a": 4
+}
+],
+"1.48": [
+{
+"k": "m",
+"q": "For strong bones, drink (3) ... every day.",
+"o": [
+"vegetables",
+"fruit",
+"groups",
+"milk",
+"eggs"
+],
+"a": 3
+}
+],
+"1.49": [
+{
+"k": "m",
+"q": "Don't forget your (4) ... at least once a day.",
+"o": [
+"vegetables",
+"fruit",
+"groups",
+"milk",
+"eggs"
+],
+"a": 0
+}
+],
+"1.53": [
+{
+"k": "m",
+"q": "... my teeth before I go to bed.",
+"o": [
+"brush",
+"brushing",
+"brushes",
+"brushed"
+],
+"a": 0
+}
+],
+"1.54": [
+{
+"k": "m",
+"q": "We ... with our ears.",
+"o": [
+"hear",
+"see",
+"taste",
+"walk"
+],
+"a": 0
+}
+],
+"1.55": [
+{
+"k": "m",
+"q": "... her backpack every day.",
+"o": [
+"carries",
+"carry",
+"carried",
+"carrying"
+],
+"a": 0
+}
+],
+"1.56": [
+{
+"k": "m",
+"q": "The yummy smell came from a ... nearby.",
+"o": [
+"garden",
+"TV",
+"school",
+"restaurant"
+],
+"a": 3
+}
+],
+"1.57": [
+{
+"k": "m",
+"q": "... the soup with my tongue.",
+"o": [
+"smell",
+"hear",
+"taste",
+"watch"
+],
+"a": 2
+}
+],
+"1.58": [
+{
+"k": "m",
+"q": "He gave the man the ... of his coins.",
+"o": [
+"look",
+"food",
+"sound",
+"share"
+],
+"a": 2
+}
+],
+"1.59": [
+{
+"k": "m",
+"q": "... food with friends.",
+"o": [
+"share",
+"brush",
+"take",
+"play"
+],
+"a": 0
+}
+],
+"1.60": [
+{
+"k": "m",
+"q": "... the books in the morning.",
+"o": [
+"to read",
+"read",
+"reading",
+"reads"
+],
+"a": 1
+}
+],
+"1.61": [
+{
+"k": "m",
+"q": "... vitamins every morning.",
+"o": [
+"touches",
+"takes",
+"hears",
+"helps"
+],
+"a": 1
+}
+],
+"1.62": [
+{
+"k": "m",
+"q": "My sister and I ... TV in the evening.",
+"o": [
+"watch",
+"watches",
+"watching",
+"watched"
+],
+"a": 0
+}
+],
+"1.63": [
+{
+"k": "m",
+"q": "I see with my eyes. I hear with my (1) ... .",
+"o": [
+"eyes",
+"ears",
+"smell",
+"tongue",
+"senses"
+],
+"a": 1
+}
+],
+"1.64": [
+{
+"k": "m",
+"q": "I (2) ... with my nose.",
+"o": [
+"eyes",
+"ears",
+"smell",
+"tongue",
+"senses"
+],
+"a": 2
+}
+],
+"1.65": [
+{
+"k": "m",
+"q": "I taste with my (3) ... .",
+"o": [
+"eyes",
+"ears",
+"smell",
+"tongue",
+"senses"
+],
+"a": 3
+}
+],
+"1.66": [
+{
+"k": "m",
+"q": "I touch with my hands. These five (4) ... help me understand the world around me.",
+"o": [
+"eyes",
+"ears",
+"smell",
+"tongue",
+"senses"
+],
+"a": 4
+}
+],
+"1.67": [
+{
+"k": "m",
+"q": "He wakes up early and (1) ... his teeth.",
+"o": [
+"routines",
+"brushes",
+"breakfast",
+"helps",
+"watches"
+],
+"a": 1
+}
+],
+"1.68": [
+{
+"k": "m",
+"q": "Then he eats (2) ... .",
+"o": [
+"routines",
+"brushes",
+"breakfast",
+"helps",
+"watches"
+],
+"a": 2
+}
+],
+"1.69": [
+{
+"k": "m",
+"q": "After school, he (3) ... our father.",
+"o": [
+"routines",
+"brushes",
+"breakfast",
+"helps",
+"watches"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "We enjoy watching TV together at night. These are our daily habits and (4) ... .",
+"o": [
+"routines",
+"brushes",
+"breakfast",
+"helps",
+"watches"
+],
+"a": 0
+}
+],
+"1.70": [
+{
+"k": "m",
+"q": "Goha walked to the market. He (1) ... something delicious.",
+"o": [
+"smelled",
+"restaurant",
+"owner",
+"coins",
+"money"
+],
+"a": 0
+}
+],
+"1.71": [
+{
+"k": "m",
+"q": "He stopped near the (2) ... window and closed his eyes.",
+"o": [
+"smelled",
+"restaurant",
+"owner",
+"coins",
+"money"
+],
+"a": 1
+}
+],
+"1.72": [
+{
+"k": "m",
+"q": "The smell made him feel full. When the (3) ... came,",
+"o": [
+"smelled",
+"restaurant",
+"owner",
+"coins",
+"money"
+],
+"a": 2
+},
+{
+"k": "m",
+"q": "Goha gave him the sound of (4) ... instead of real money.",
+"o": [
+"smelled",
+"restaurant",
+"owner",
+"coins",
+"money"
+],
+"a": 3
+}
+],
+"1.73": [
+{
+"k": "m",
+"q": "Habiba wakes up early every day. She eats fruit and takes her (1) ... .",
+"o": [
+"vitamins",
+"studies",
+"plays",
+"help",
+"wakes"
+],
+"a": 0
+}
+],
+"1.74": [
+{
+"k": "m",
+"q": "Then she (2) ... English before going to school.",
+"o": [
+"vitamins",
+"studies",
+"plays",
+"help",
+"wakes"
+],
+"a": 1
+}
+],
+"1.75": [
+{
+"k": "m",
+"q": "Her brother (3) ... games after breakfast.",
+"o": [
+"vitamins",
+"studies",
+"plays",
+"help",
+"wakes"
+],
+"a": 2
+}
+],
+"1.76": [
+{
+"k": "m",
+"q": "They both (4) ... their parents and watch cartoons at night before sleeping happily.",
+"o": [
+"vitamins",
+"studies",
+"plays",
+"help",
+"wakes"
+],
+"a": 3
+}
+],
+"1.77": [
+{
+"k": "m",
+"q": "Sara eats many kinds of food to stay healthy. Every day, she eats (1) ... like apples and bananas.",
+"o": [
+"routines",
+"food",
+"fruit",
+"vegetables",
+"energy"
+],
+"a": 2
+}
+],
+"1.78": [
+{
+"k": "m",
+"q": "She also enjoys (2) ... such as carrots and peas.",
+"o": [
+"routines",
+"food",
+"fruit",
+"vegetables",
+"energy"
+],
+"a": 3
+}
+],
+"1.79": [
+{
+"k": "m",
+"q": "Her mother says it is important to eat from all (3) ... groups.",
+"o": [
+"routines",
+"food",
+"fruit",
+"vegetables",
+"energy"
+],
+"a": 1
+}
+],
+"1.80": [
+{
+"k": "m",
+"q": "Sara drinks milk, too. She feels strong and full of (4) ... .",
+"o": [
+"routines",
+"food",
+"fruit",
+"vegetables",
+"energy"
+],
+"a": 4
+}
+],
+"2.0": [
+{
+"k": "m",
+"q": "Ali likes to ... .",
+"o": [
+"feed cats",
+"collect clothes",
+"clean trash",
+"plant trees"
+],
+"a": 1
+}
+],
+"2.2": [
+{
+"k": "m",
+"q": "Farida has ... sister/s.",
+"o": [
+"one",
+"three",
+"two",
+"no"
+],
+"a": 2
+}
+],
+"2.3": [
+{
+"k": "w",
+"q": "How does Farida help her community?",
+"a": "She cleans trash from their street and plants trees in the park."
+}
+],
+"2.4": [
+{
+"k": "m",
+"q": "... clothes and give them to people who need them.",
+"o": [
+"plant",
+"sleep",
+"collect",
+"help"
+],
+"a": 2
+}
+],
+"2.5": [
+{
+"k": "m",
+"q": "It's important to help our ... .",
+"o": [
+"neighbors",
+"schools",
+"toys",
+"clothes"
+],
+"a": 0
+}
+],
+"2.6": [
+{
+"k": "m",
+"q": "Many people like to ... at the community park.",
+"o": [
+"plant",
+"volunteer",
+"collect",
+"give"
+],
+"a": 1
+}
+],
+"2.7": [
+{
+"k": "m",
+"q": "We will go to the ... to help the environment.",
+"o": [
+"school",
+"house",
+"neighbors",
+"community park"
+],
+"a": 3
+}
+],
+"2.8": [
+{
+"k": "m",
+"q": "Soad is a kind girl, she likes to ... animals.",
+"o": [
+"write",
+"feed",
+"collect",
+"plant"
+],
+"a": 1
+}
+],
+"2.11": [
+{
+"k": "w",
+"q": "1 - (Do) Sally like ice-cream?",
+"a": "does"
+}
+],
+"2.12": [
+{
+"k": "f",
+"q": "2 - We (studies) English every day.",
+"a": [
+"study"
+]
+}
+],
+"2.13": [
+{
+"k": "w",
+"q": "3 - (Do) Adam to school on foot?",
+"a": "does"
+}
+],
+"2.16": [
+{
+"k": "m",
+"q": "... is very bad near schools.",
+"o": [
+"Traffic",
+"trash",
+"walk",
+"problems",
+"school bus"
+],
+"a": 0
+}
+],
+"2.17": [
+{
+"k": "m",
+"q": "Our community has many ... .",
+"o": [
+"Traffic",
+"trash",
+"walk",
+"problems",
+"school bus"
+],
+"a": 3
+}
+],
+"2.18": [
+{
+"k": "m",
+"q": "Please, put ... in bins.",
+"o": [
+"Traffic",
+"trash",
+"walk",
+"problems",
+"school bus"
+],
+"a": 1
+}
+],
+"2.19": [
+{
+"k": "m",
+"q": "... instead of cars.",
+"o": [
+"Traffic",
+"trash",
+"walk",
+"problems",
+"school bus"
+],
+"a": 4
+}
+],
+"2.20": [
+{
+"k": "m",
+"q": "... or cycle for short distances.",
+"o": [
+"Traffic",
+"trash",
+"walk",
+"problems",
+"school bus"
+],
+"a": 2
+}
+],
+"2.21": [
+{
+"k": "m",
+"q": "Every summer, I travel to my grandfather's house. He lives in Luxor. It is a governorate in ... Egypt.",
+"o": [
+"galabeyas",
+"Upper",
+"sugar cane",
+"colorful",
+"kind"
+],
+"a": 1
+}
+],
+"2.22": [
+{
+"k": "m",
+"q": "Men there wear ... .",
+"o": [
+"galabeyas",
+"Upper",
+"sugar cane",
+"colorful",
+"kind"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "Women there wear ... dresses.",
+"o": [
+"galabeyas",
+"Upper",
+"sugar cane",
+"colorful",
+"kind"
+],
+"a": 3
+}
+],
+"2.23": [
+{
+"k": "m",
+"q": "Farmers grow ... .",
+"o": [
+"galabeyas",
+"Upper",
+"sugar cane",
+"colorful",
+"kind"
+],
+"a": 2
+}
+],
+"2.24": [
+{
+"k": "m",
+"q": "People there are very ... .",
+"o": [
+"galabeyas",
+"Upper",
+"sugar cane",
+"colorful",
+"kind"
+],
+"a": 4
+}
+],
+"2.25": [
+{
+"k": "w",
+"q": "two - Egypt - regions - has - special",
+"a": "Egypt has two special regions."
+}
+],
+"2.27": [
+{
+"k": "w",
+"q": "She [don]'t like milk.",
+"a": "doesn't"
+}
+],
+"2.28": [
+{
+"k": "w",
+"q": "He [don]'t play football.",
+"a": "doesn't"
+}
+],
+"2.29": [
+{
+"k": "w",
+"q": "They [doesn]'t go to school on Friday.",
+"a": "don"
+}
+],
+"2.30": [
+{
+"k": "w",
+"q": "Does she [plays] the piano?",
+"a": "play"
+}
+],
+"2.31": [
+{
+"k": "w",
+"q": "[Do] he watch TV every day?",
+"a": "Does"
+}
+],
+"2.32": [
+{
+"k": "w",
+"q": "grow - in - cotton - Farmers - and rice - Delta.",
+"a": "Farmers grow cotton and rice in the Delta."
+}
+],
+"2.33": [
+{
+"k": "w",
+"q": "She doesn't [likes] apples.",
+"a": "like"
+}
+],
+"2.34": [
+{
+"k": "w",
+"q": "They [doesn]'t study English.",
+"a": "don"
+}
+],
+"2.35": [
+{
+"k": "w",
+"q": "[Do] she go to bed early?",
+"a": "Does"
+}
+],
+"2.37": [
+{
+"k": "w",
+"q": "[Does] they live near the school?",
+"a": "Do"
+}
+],
+"2.38": [
+{
+"k": "w",
+"q": "has - Egypt - regions - two - special.",
+"a": "Egypt has two special regions."
+}
+],
+"2.39": [
+{
+"k": "w",
+"q": "My brother [don]'t help me with homework.",
+"a": "doesn"
+}
+],
+"2.40": [
+{
+"k": "w",
+"q": "Does she [walks] to school every day?",
+"a": "walk"
+}
+],
+"2.41": [
+{
+"k": "w",
+"q": "We [doesn]'t need a computer.",
+"a": "don"
+}
+],
+"2.42": [
+{
+"k": "w",
+"q": "Does Ali [plays] football on Friday?",
+"a": "play"
+}
+],
+"2.43": [
+{
+"k": "w",
+"q": "The baby [don]'t sleeps at night.",
+"a": "doesn't sleep"
+}
+],
+"2.44": [
+{
+"k": "w",
+"q": "wear - Men - in - Egypt - Upper - galabeyas.",
+"a": "Men in Upper Egypt wear galabeyas."
+}
+],
+"2.46": [
+{
+"k": "f",
+"q": "Hala (like) dirty places.",
+"a": [
+"dislikes"
+]
+}
+],
+"2.47": [
+{
+"k": "f",
+"q": "It is (legal) to drive fast.",
+"a": [
+"illegal"
+]
+}
+],
+"2.48": [
+{
+"k": "f",
+"q": "Ahmed (appears) after eating all sweets.",
+"a": [
+"disappears"
+]
+}
+],
+"2.49": [
+{
+"k": "f",
+"q": "The verb make has an (regular) past form.",
+"a": [
+"irregular"
+]
+}
+],
+"2.52": [
+{
+"k": "m",
+"q": "My old school is still ... today.",
+"o": [
+"plays",
+"stands",
+"writes",
+"does"
+],
+"a": 1
+}
+],
+"2.53": [
+{
+"k": "m",
+"q": "We can take ... from the train station.",
+"o": [
+"car",
+"taxi",
+"train",
+"bus"
+],
+"a": 1
+}
+],
+"2.54": [
+{
+"k": "m",
+"q": "We go to the market to buy ... .",
+"o": [
+"books",
+"computers",
+"beds",
+"fruits"
+],
+"a": 3
+}
+],
+"2.55": [
+{
+"k": "m",
+"q": "... to school to stop air pollution.",
+"o": [
+"Walk",
+"Read",
+"Wear",
+"Ask"
+],
+"a": 0
+}
+],
+"2.56": [
+{
+"k": "m",
+"q": "My mother told me ... about her family.",
+"o": [
+"foods",
+"letters",
+"stories",
+"books"
+],
+"a": 2
+}
+],
+"2.57": [
+{
+"k": "w",
+"q": "hana walks to school every day",
+"a": "Hana walks to school every day."
+}
+],
+"2.62": [
+{
+"k": "m",
+"q": "You should throw trash in the ... .",
+"o": [
+"book",
+"bin",
+"pen",
+"pin"
+],
+"a": 1
+}
+],
+"2.63": [
+{
+"k": "m",
+"q": "It is ... to smoke here.",
+"o": [
+"legal",
+"illegal",
+"like",
+"dislike"
+],
+"a": 1
+}
+],
+"2.64": [
+{
+"k": "m",
+"q": "... you study English every day?",
+"o": [
+"Are",
+"Does",
+"Do",
+"Is"
+],
+"a": 2
+}
+],
+"2.65": [
+{
+"k": "m",
+"q": "He ... go to school by bus.",
+"o": [
+"isn't",
+"aren't",
+"do",
+"doesn't"
+],
+"a": 3
+}
+],
+"2.66": [
+{
+"k": "m",
+"q": "They ... the street on Sundays.",
+"o": [
+"feed",
+"clean",
+"help",
+"collect"
+],
+"a": 1
+}
+],
+"2.67": [
+{
+"k": "m",
+"q": "The bus helps ... traffic.",
+"o": [
+"reduce",
+"increase",
+"plant",
+"work"
+],
+"a": 0
+}
+],
+"2.68": [
+{
+"k": "m",
+"q": "He ... go to school on Friday.",
+"o": [
+"isn't",
+"don't",
+"doesn't",
+"aren't"
+],
+"a": 2
+}
+],
+"2.69": [
+{
+"k": "m",
+"q": "Traffic is bad ... schools.",
+"o": [
+"near",
+"away",
+"in",
+"on"
+],
+"a": 0
+}
+],
+"2.70": [
+{
+"k": "m",
+"q": "The cat always ... after eating all the food.",
+"o": [
+"appears",
+"disappears",
+"dislikes",
+"likes"
+],
+"a": 1
+}
+],
+"2.71": [
+{
+"k": "m",
+"q": "She ... cats in the street.",
+"o": [
+"walks",
+"sleeps",
+"feeds",
+"wears"
+],
+"a": 2
+}
+],
+"2.72": [
+{
+"k": "m",
+"q": "My name is Hassan. I'm in grade four. My brother and I (1) ... to help in the park.",
+"o": [
+"plant",
+"collect",
+"volunteer",
+"clean",
+"happy"
+],
+"a": 2
+}
+],
+"2.73": [
+{
+"k": "m",
+"q": "We (2) ... the park.",
+"o": [
+"plant",
+"collect",
+"volunteer",
+"clean",
+"happy"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "... and (3) ... bottles.",
+"o": [
+"plant",
+"collect",
+"volunteer",
+"clean",
+"happy"
+],
+"a": 1
+}
+],
+"2.74": [
+{
+"k": "m",
+"q": "We (4) ... trees and flowers.",
+"o": [
+"plant",
+"collect",
+"volunteer",
+"clean",
+"happy"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "We feel (5) ... when we help.",
+"o": [
+"plant",
+"collect",
+"volunteer",
+"clean",
+"happy"
+],
+"a": 4
+}
+],
+"2.75": [
+{
+"k": "m",
+"q": "My community has many (1) ... .",
+"o": [
+"buses",
+"move",
+"cars",
+"near",
+"problems"
+],
+"a": 4
+}
+],
+"2.76": [
+{
+"k": "m",
+"q": "Cars (2) ... slowly in the morning.",
+"o": [
+"buses",
+"move",
+"cars",
+"near",
+"problems"
+],
+"a": 1
+},
+{
+"k": "m",
+"q": "... (3) ... schools.",
+"o": [
+"buses",
+"move",
+"cars",
+"near",
+"problems"
+],
+"a": 3
+}
+],
+"2.77": [
+{
+"k": "m",
+"q": "So, we should use (4) ... .",
+"o": [
+"buses",
+"move",
+"cars",
+"near",
+"problems"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "... instead of (5) ... .",
+"o": [
+"buses",
+"move",
+"cars",
+"near",
+"problems"
+],
+"a": 2
+}
+],
+"2.78": [
+{
+"k": "f",
+"q": "We don't (puts) trash in bins.",
+"a": [
+"don't put"
+]
+}
+],
+"2.79": [
+{
+"k": "f",
+"q": "Do you (studys) Arabic every day?",
+"a": [
+"study"
+]
+}
+],
+"2.80": [
+{
+"k": "f",
+"q": "Cars (not move) quickly in the morning.",
+"a": [
+"don't move"
+]
+}
+],
+"2.81": [
+{
+"k": "f",
+"q": "I (like) loud sounds.",
+"a": [
+"like"
+]
+}
+],
+"2.82": [
+{
+"k": "f",
+"q": "It's (legal) to drive very fast.",
+"a": [
+"illegal"
+]
+}
+],
+"2.83": [
+{
+"k": "f",
+"q": "No, she doesn't (has) any books.",
+"a": [
+"have"
+]
+}
+],
+"2.84": [
+{
+"k": "f",
+"q": "Sun (not appears) at night.",
+"a": [
+"doesn't appear"
+]
+}
+],
+"2.85": [
+{
+"k": "w",
+"q": "(Do) Ramy study English every day?",
+"a": "Does"
+}
+],
+"2.86": [
+{
+"k": "f",
+"q": "Ali (write) his homework in the evening.",
+"a": [
+"writes"
+]
+}
+],
+"2.87": [
+{
+"k": "w",
+"q": "2- does Ahmed like cats",
+"a": "Does Ahmed like cats?"
+}
+],
+"3.0": [
+{
+"k": "m",
+"q": "The ... has a spotted coat.",
+"o": [
+"forest",
+"Giraffe",
+"forest park",
+"Monkeys",
+"fur"
+],
+"a": 1
+}
+],
+"3.1": [
+{
+"k": "m",
+"q": "My dad is a ... guide, he shows visitors the animals.",
+"o": [
+"forest",
+"Giraffe",
+"forest park",
+"Monkeys",
+"fur"
+],
+"a": 2
+}
+],
+"3.2": [
+{
+"k": "m",
+"q": "... are very good at climbing trees.",
+"o": [
+"forest",
+"Giraffe",
+"forest park",
+"Monkeys",
+"fur"
+],
+"a": 3
+}
+],
+"3.3": [
+{
+"k": "m",
+"q": "The ... is an amazing place you can see animals up close.",
+"o": [
+"forest",
+"Giraffe",
+"forest park",
+"Monkeys",
+"fur"
+],
+"a": 0
+}
+],
+"3.4": [
+{
+"k": "m",
+"q": "The bear has a thick ... .",
+"o": [
+"forest",
+"Giraffe",
+"forest park",
+"Monkeys",
+"fur"
+],
+"a": 4
+}
+],
+"3.7": [
+{
+"k": "m",
+"q": "Giraffes need taller ... .",
+"o": [
+"seats",
+"senses",
+"trees",
+"fans"
+],
+"a": 2
+}
+],
+"3.8": [
+{
+"k": "m",
+"q": "Elephants need ... spaces than monkeys.",
+"o": [
+"smaller",
+"heavier",
+"bigger",
+"taller"
+],
+"a": 2
+}
+],
+"3.9": [
+{
+"k": "w",
+"q": "What do zoo animals need?",
+"a": "Zoo animals need special attention."
+}
+],
+"3.10": [
+{
+"k": "w",
+"q": "Why do lions eat a lot of food?",
+"a": "To stay stronger than other animals."
+}
+],
+"3.11": [
+{
+"k": "f",
+"q": "Ahmed is (short) than Ali.",
+"a": [
+"shorter"
+]
+}
+],
+"3.12": [
+{
+"k": "f",
+"q": "Sally is (lazy) than Rana.",
+"a": [
+"lazier"
+]
+}
+],
+"3.13": [
+{
+"k": "f",
+"q": "Elephants are (big) than cats.",
+"a": [
+"bigger"
+]
+}
+],
+"3.14": [
+{
+"k": "f",
+"q": "Cats are (safe) than lions.",
+"a": [
+"safer"
+]
+}
+],
+"3.15": [
+{
+"k": "f",
+"q": "Today is (hot) than yesterday.",
+"a": [
+"hotter"
+]
+}
+],
+"3.16": [
+{
+"k": "m",
+"q": "The old lion ... to be very sick.",
+"o": [
+"mistakes",
+"cave",
+"pretended",
+"sick",
+"come out"
+],
+"a": 2
+}
+],
+"3.17": [
+{
+"k": "m",
+"q": "Many animals came into the lion's ... to visit him.",
+"o": [
+"mistakes",
+"cave",
+"pretended",
+"sick",
+"come out"
+],
+"a": 1
+},
+{
+"k": "m",
+"q": "... but they didn't ... .",
+"o": [
+"mistakes",
+"cave",
+"pretended",
+"sick",
+"come out"
+],
+"a": 4
+}
+],
+"3.18": [
+{
+"k": "m",
+"q": "The fox was very clever: he learned from the ... of others.",
+"o": [
+"mistakes",
+"cave",
+"pretended",
+"sick",
+"come out"
+],
+"a": 0
+}
+],
+"3.19": [
+{
+"k": "m",
+"q": "The lion could hunt animals.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"3.20": [
+{
+"k": "m",
+"q": "The fox saw footprints coming out of the cave.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"3.21": [
+{
+"k": "m",
+"q": "The fox was a foolish animal.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"3.22": [
+{
+"k": "m",
+"q": "We should learn from the mistakes of others.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"3.23": [
+{
+"k": "m",
+"q": "The lion was really sick.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"3.25": [
+{
+"k": "w",
+"q": "Some animals are in danger because of ... .",
+"a": "b and c together"
+}
+],
+"3.26": [
+{
+"k": "m",
+"q": "... is an example for an endangered animal.",
+"o": [
+"Dog",
+"Cat",
+"Giant panda",
+"Rabbit"
+],
+"a": 2
+}
+],
+"3.27": [
+{
+"k": "w",
+"q": "How can we protect endangered animals?",
+"a": "By protecting their homes, planting trees, keeping the environment clean and not hunting animals."
+}
+],
+"3.28": [
+{
+"k": "w",
+"q": "Write a suitable title for the passage.",
+"a": "Endangered animals"
+}
+],
+"3.29": [
+{
+"k": "w",
+"q": "2- are you happy",
+"a": "Are you happy?"
+}
+],
+"3.34": [
+{
+"k": "w",
+"q": "4- (Do) Ramy study English every day?",
+"a": "Does"
+}
+],
+"3.35": [
+{
+"k": "f",
+"q": "5- Ali (write) his homework in the evening.",
+"a": [
+"writes"
+]
+}
+],
+"3.37": [
+{
+"k": "w",
+"q": "2- (Does) they play football every day?",
+"a": "Do"
+}
+],
+"3.39": [
+{
+"k": "f",
+"q": "4- Ahmed isn't (tall) than Ali.",
+"a": [
+"taller"
+]
+}
+],
+"3.40": [
+{
+"k": "f",
+"q": "5- Bears are (lazy) than monkeys.",
+"a": [
+"lazier"
+]
+}
+],
+"3.43": [
+{
+"k": "w",
+"q": "3- (Does) you like ice-cream?",
+"a": "Do"
+}
+],
+"3.44": [
+{
+"k": "f",
+"q": "4- The plane is (fast) than the train.",
+"a": [
+"faster"
+]
+}
+],
+"3.46": [
+{
+"k": "m",
+"q": "Giraffes eat green ... .",
+"o": [
+"fish",
+"leaves",
+"meat",
+"paper"
+],
+"a": 1
+}
+],
+"3.47": [
+{
+"k": "m",
+"q": "Elephants need ... spaces.",
+"o": [
+"bigger",
+"smaller",
+"heavier",
+"thinner"
+],
+"a": 0
+}
+],
+"3.48": [
+{
+"k": "m",
+"q": "Rabbits eat fresh ... .",
+"o": [
+"fruits",
+"insects",
+"birds",
+"vegetables"
+],
+"a": 3
+}
+],
+"3.49": [
+{
+"k": "m",
+"q": "The monkey has a ... tail.",
+"o": [
+"short",
+"lazy",
+"long",
+"loud"
+],
+"a": 2
+}
+],
+"3.51": [
+{
+"k": "m",
+"q": "Sally is a ... girl.",
+"o": [
+"fattest",
+"fatter",
+"nice",
+"taller"
+],
+"a": 2
+}
+],
+"3.52": [
+{
+"k": "m",
+"q": "The zebra has a ... coat.",
+"o": [
+"spotted",
+"striped",
+"gray",
+"yellow"
+],
+"a": 1
+}
+],
+"3.53": [
+{
+"k": "m",
+"q": "A/An ... is one who shows visitors the animals.",
+"o": [
+"doctor",
+"engineer",
+"vet",
+"forest guide"
+],
+"a": 3
+}
+],
+"3.54": [
+{
+"k": "m",
+"q": "Lions ... at night.",
+"o": [
+"play",
+"walk",
+"sleep",
+"hunt"
+],
+"a": 3
+}
+],
+"3.55": [
+{
+"k": "m",
+"q": "Pets need ... care from their owners.",
+"o": [
+"monthly",
+"weekly",
+"daily",
+"yearly"
+],
+"a": 2
+}
+],
+"3.56": [
+{
+"k": "f",
+"q": "English is (easy) than French.",
+"a": [
+"easier"
+]
+}
+],
+"3.58": [
+{
+"k": "f",
+"q": "Ahmed isn't (tall) than Ali.",
+"a": [
+"taller"
+]
+}
+],
+"3.59": [
+{
+"k": "f",
+"q": "Bears are (lazy) than monkeys.",
+"a": [
+"lazier"
+]
+}
+],
+"3.60": [
+{
+"k": "f",
+"q": "Fruit is (healthy) than sweets.",
+"a": [
+"healthier"
+]
+}
+],
+"3.62": [
+{
+"k": "w",
+"q": "(Does) you like ice-cream?",
+"a": "Do"
+}
+],
+"3.63": [
+{
+"k": "f",
+"q": "The plane is (fast) than the train.",
+"a": [
+"faster"
+]
+}
+],
+"3.64": [
+{
+"k": "f",
+"q": "Sama is (lazy) than Hana.",
+"a": [
+"lazier"
+]
+}
+],
+"3.65": [
+{
+"k": "f",
+"q": "10- The lion is (strongest) than rabbit.",
+"a": [
+"stronger"
+]
+}
+],
+"3.67": [
+{
+"k": "w",
+"q": "how old are you",
+"a": "How old are you?"
+}
+],
+"1-3.0": [
+{
+"k": "m",
+"q": "... than the mouse.",
+"o": [
+"big",
+"bigger",
+"biggest",
+"as big"
+],
+"a": 1
+}
+],
+"1-3.1": [
+{
+"k": "m",
+"q": "We ... flowers and trees in the park.",
+"o": [
+"does",
+"plant",
+"feed",
+"wear"
+],
+"a": 1
+}
+],
+"1-3.2": [
+{
+"k": "m",
+"q": "I use my ... to taste food.",
+"o": [
+"tongue",
+"ears",
+"arms",
+"eyes"
+],
+"a": 0
+}
+],
+"1-3.3": [
+{
+"k": "m",
+"q": "Fruit is a/an ... food.",
+"o": [
+"unhealthy",
+"bad",
+"healthy",
+"harmful"
+],
+"a": 2
+}
+],
+"1-3.4": [
+{
+"k": "m",
+"q": "Sara ... to her village every week to visit her mother.",
+"o": [
+"traveled",
+"travels",
+"travelling",
+"travel"
+],
+"a": 1
+}
+],
+"1-3.5": [
+{
+"k": "f",
+"q": "Nora (wash) her car every day.",
+"a": [
+"washes"
+]
+}
+],
+"1-3.6": [
+{
+"k": "f",
+"q": "Nashwa is (thin) than Hala.",
+"a": [
+"thinner"
+]
+}
+],
+"1-3.7": [
+{
+"k": "w",
+"q": "(Does) you play football?",
+"a": "Do"
+}
+],
+"1-3.8": [
+{
+"k": "f",
+"q": "Hany doesn't (reads) well.",
+"a": [
+"read"
+]
+}
+],
+"1-3.9": [
+{
+"k": "f",
+"q": "Do you (gets) up late?",
+"a": [
+"get"
+]
+}
+],
+"1-3.10": [
+{
+"k": "w",
+"q": "We (doesn't) go to the club on Friday.",
+"a": "don't"
+}
+],
+"1-3.11": [
+{
+"k": "f",
+"q": "Dina is (pretty) than Amira.",
+"a": [
+"prettier"
+]
+}
+],
+"1-3.13": [
+{
+"k": "m",
+"q": "(4) ... I have my breakfast.",
+"o": [
+"brush",
+"wash",
+"Then",
+"dressed",
+"Next"
+],
+"a": 2
+}
+],
+"1-3.14": [
+{
+"k": "m",
+"q": "(5) ..., I go to school.",
+"o": [
+"brush",
+"wash",
+"Then",
+"dressed",
+"Next"
+],
+"a": 4
+}
+],
+"1-3.15": [
+{
+"k": "m",
+"q": "Ahmed lives in ... .",
+"o": [
+"Giza",
+"Luxor",
+"Cairo",
+"Sohag"
+],
+"a": 2
+}
+],
+"1-3.16": [
+{
+"k": "m",
+"q": "Ahmed is always ... for work.",
+"o": [
+"busy",
+"late",
+"lazy",
+"slow"
+],
+"a": 1
+}
+],
+"1-3.17": [
+{
+"k": "w",
+"q": "How did Ahmed and his neighbors solve the traffic problem?",
+"a": "They decided to use buses or bicycles instead of their private cars."
+}
+],
+"1-3.18": [
+{
+"k": "w",
+"q": "do you like healthy food",
+"a": "Do you like healthy food?"
+}
+],
+"4.1": [
+{
+"k": "m",
+"q": "... is a very long river in Egypt.",
+"o": [
+"bazaar",
+"museum",
+"Nile",
+"tower"
+],
+"a": 2
+}
+],
+"4.2": [
+{
+"k": "m",
+"q": "Do tourists ... the Egyptian Museum.",
+"o": [
+"ride",
+"visit",
+"walk",
+"build"
+],
+"a": 1
+}
+],
+"4.3": [
+{
+"k": "m",
+"q": "People buy ... from the bazaar.",
+"o": [
+"gifts",
+"history",
+"camels",
+"pyramids"
+],
+"a": 0
+}
+],
+"4.4": [
+{
+"k": "m",
+"q": "A/An ... is a place with water and trees in the desert.",
+"o": [
+"tower",
+"bazaar",
+"museum",
+"oasis"
+],
+"a": 3
+}
+],
+"4.5": [
+{
+"k": "m",
+"q": "You can look down from the ... Tower.",
+"o": [
+"Egyptian",
+"Cairo",
+"Siwa",
+"Giza"
+],
+"a": 1
+}
+],
+"4.6": [
+{
+"k": "m",
+"q": "Ali is a tour (1) ... in Egypt. He takes tourists to see the (2) ... .",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 1
+}
+],
+"4.7": [
+{
+"k": "m",
+"q": "They stop to take (3) ... with their cameras.",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 0
+}
+],
+"4.8": [
+{
+"k": "m",
+"q": "Many visitors want to (4) ...",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "... a (5) ... near the pyramids.",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 4
+}
+],
+"4.9": [
+{
+"k": "w",
+"q": "learn – in – We – the – history – museum",
+"a": "We learn the history in the museum."
+}
+],
+"4.10": [
+{
+"k": "f",
+"q": "The flower is growing ... (on) the pot.",
+"a": [
+"in"
+]
+}
+],
+"4.11": [
+{
+"k": "f",
+"q": "The sandwich is ... (next) the juice and the salad.",
+"a": [
+"next to"
+]
+}
+],
+"4.12": [
+{
+"k": "f",
+"q": "She stands ... (in) of the board.",
+"a": [
+"in front"
+]
+}
+],
+"4.14": [
+{
+"k": "f",
+"q": "My shoes are ... (in) to the bed.",
+"a": [
+"next"
+]
+}
+],
+"4.15": [
+{
+"k": "w",
+"q": "10, 100, 1,000, ...",
+"a": "10,000, 100,000"
+}
+],
+"4.16": [
+{
+"k": "m",
+"q": "The number 1,000 is one ... .",
+"o": [
+"thousand",
+"million",
+"hundred",
+"billion"
+],
+"a": 0
+}
+],
+"4.17": [
+{
+"k": "m",
+"q": "120,000 is read as one hundred ... thousand.",
+"o": [
+"billion",
+"million",
+"twenty",
+"ten"
+],
+"a": 2
+}
+],
+"4.18": [
+{
+"k": "m",
+"q": "2,500,000,000 is read as two ... five hundred million.",
+"o": [
+"thousand",
+"billion",
+"hundred",
+"million"
+],
+"a": 1
+}
+],
+"4.19": [
+{
+"k": "m",
+"q": "560,000 is five hundred and sixty ... .",
+"o": [
+"hundred",
+"million",
+"thousand",
+"billion"
+],
+"a": 2
+}
+],
+"4.20": [
+{
+"k": "m",
+"q": "In 5,000,000,500, the last 5 is in the ... place.",
+"o": [
+"ones",
+"hundred",
+"billion",
+"million"
+],
+"a": 0
+}
+],
+"4.21": [
+{
+"k": "w",
+"q": "bat - bear - bin - pan",
+"a": "pan"
+}
+],
+"4.22": [
+{
+"k": "w",
+"q": "pear - bin - pin - pan",
+"a": "pear"
+}
+],
+"4.23": [
+{
+"k": "w",
+"q": "page - pay - pan - bat",
+"a": "bat"
+}
+],
+"4.24": [
+{
+"k": "w",
+"q": "box - bus - pen - bun",
+"a": "pen"
+}
+],
+"4.25": [
+{
+"k": "w",
+"q": "boat - bag - bat - pot",
+"a": "pot"
+}
+],
+"4.26": [
+{
+"k": "w",
+"q": "6,900,567,423",
+"a": "six billion, nine hundred million, five hundred and sixty-seven thousand, four hundred and twenty-three"
+}
+],
+"4.27": [
+{
+"k": "m",
+"q": "The Pyramids are very ... .",
+"o": [
+"short",
+"famous",
+"new",
+"quiet"
+],
+"a": 1
+}
+],
+"4.28": [
+{
+"k": "m",
+"q": "Many tourists take ... near the Pyramids.",
+"o": [
+"books",
+"food",
+"pictures",
+"tickets"
+],
+"a": 2
+}
+],
+"4.30": [
+{
+"k": "w",
+"q": "ali bought john a gift",
+"a": "Ali bought John a gift."
+}
+],
+"4.31": [
+{
+"k": "m",
+"q": "We go to the library to ... books.",
+"o": [
+"eat",
+"borrow",
+"throw",
+"sell"
+],
+"a": 1
+}
+],
+"4.32": [
+{
+"k": "m",
+"q": "You must be quiet inside the ... .",
+"o": [
+"shop",
+"school",
+"library",
+"street"
+],
+"a": 2
+}
+],
+"4.34": [
+{
+"k": "w",
+"q": "heba bought gifts from the bazaar",
+"a": "Heba bought gifts from the bazaar."
+}
+],
+"4.35": [
+{
+"k": "m",
+"q": "Sami went to the Cairo ... on Friday.",
+"o": [
+"Tower",
+"Museum",
+"River",
+"Hospital"
+],
+"a": 0
+}
+],
+"4.36": [
+{
+"k": "m",
+"q": "They saw the whole ... from the top.",
+"o": [
+"desert",
+"bazaar",
+"city",
+"building"
+],
+"a": 2
+}
+],
+"4.38": [
+{
+"k": "w",
+"q": "we went to Siwa Oasis",
+"a": "We went to Siwa Oasis."
+}
+],
+"4.39": [
+{
+"k": "m",
+"q": "St. Catherine Mountain is in South Sinai. It is a (1) ... place.",
+"o": [
+"colorful",
+"famous",
+"monastery",
+"top",
+"climb"
+],
+"a": 1
+},
+{
+"k": "w",
+"q": "St. Catherine – is – Mountain",
+"a": "St. Catherine Mountain is in South Sinai."
+}
+],
+"4.40": [
+{
+"k": "m",
+"q": "People come to (2) ... the mountain.",
+"o": [
+"colorful",
+"famous",
+"monastery",
+"top",
+"climb"
+],
+"a": 4
+}
+],
+"4.41": [
+{
+"k": "m",
+"q": "They see (3) ... rocks, green plants, and sometimes animals.",
+"o": [
+"colorful",
+"famous",
+"monastery",
+"top",
+"climb"
+],
+"a": 0
+}
+],
+"4.42": [
+{
+"k": "m",
+"q": "When they reach the (4) ... ,",
+"o": [
+"colorful",
+"famous",
+"monastery",
+"top",
+"climb"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "... they visit the old (5) ... .",
+"o": [
+"colorful",
+"famous",
+"monastery",
+"top",
+"climb"
+],
+"a": 2
+}
+],
+"4.43": [
+{
+"k": "w",
+"q": "weather - cold - is - the - in - morning - The.",
+"a": "The weather is cold in the morning."
+}
+],
+"4.46": [
+{
+"k": "m",
+"q": "Dates grow on palm trees.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"4.47": [
+{
+"k": "m",
+"q": "You should wear a jacket during the day.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"4.48": [
+{
+"k": "m",
+"q": "Siwa Oasis has sweet dates and olive oil.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"4.50": [
+{
+"k": "m",
+"q": "Tourists can swim and take photos at the Salt ... .",
+"o": [
+"Sea",
+"Lake",
+"Water",
+"River"
+],
+"a": 1
+}
+],
+"4.51": [
+{
+"k": "m",
+"q": "Sweet ... are fresh from palm trees.",
+"o": [
+"apples",
+"bananas",
+"dates",
+"lemons"
+],
+"a": 2
+}
+],
+"4.52": [
+{
+"k": "m",
+"q": "It's a good idea to bring a ... at night in Siwa Oasis.",
+"o": [
+"hat",
+"jacket",
+"swimming suit",
+"T-shirt"
+],
+"a": 1
+}
+],
+"4.53": [
+{
+"k": "m",
+"q": "People wear light ... during the day in Siwa.",
+"o": [
+"clothes",
+"shoes",
+"bags",
+"hats"
+],
+"a": 0
+}
+],
+"4.54": [
+{
+"k": "m",
+"q": "You can see palm ... around the lake and desert.",
+"o": [
+"branches",
+"leaves",
+"trees",
+"plants"
+],
+"a": 2
+}
+],
+"4.59": [
+{
+"k": "m",
+"q": "Tourists can ... a camel near the pyramids.",
+"o": [
+"drink",
+"guide",
+"see",
+"ride"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "Many visitors want to (4) ... a camel near the Pyramids.",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "Many visitors want to ride a (5) ... near the Pyramids.",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 4
+}
+],
+"4.60": [
+{
+"k": "m",
+"q": "A/An ... is a place with water and trees in the desert.",
+"o": [
+"tower",
+"bazaar",
+"museum",
+"oasis"
+],
+"a": 3
+}
+],
+"4.61": [
+{
+"k": "m",
+"q": "The ... is very tall. We can see Cairo from the top.",
+"o": [
+"Pyramid",
+"Tower",
+"bazaar",
+"oasis"
+],
+"a": 1
+}
+],
+"4.62": [
+{
+"k": "m",
+"q": "People buy ... from the bazaar.",
+"o": [
+"gifts",
+"books",
+"camels",
+"Pyramids"
+],
+"a": 0
+}
+],
+"4.63": [
+{
+"k": "m",
+"q": "The Nile ... is the longest river in Egypt.",
+"o": [
+"pyramids",
+"Museum",
+"River",
+"boat"
+],
+"a": 2
+}
+],
+"4.64": [
+{
+"k": "m",
+"q": "Ahmed is a tour (1) ... in Egypt.",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 1
+},
+{
+"k": "m",
+"q": "He takes tourists to see the (2) ... .",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 2
+}
+],
+"4.65": [
+{
+"k": "m",
+"q": "They stop to take (3) ... with their cameras.",
+"o": [
+"pictures",
+"guide",
+"Pyramids",
+"ride",
+"camel"
+],
+"a": 0
+}
+],
+"4.67": [
+{
+"k": "m",
+"q": "We went to Khan Al-Khalili ... .",
+"o": [
+"river",
+"school",
+"Bazaar",
+"museum"
+],
+"a": 2
+}
+],
+"4.68": [
+{
+"k": "m",
+"q": "There were many shops selling ... and clothes.",
+"o": [
+"gifts",
+"boats",
+"trees",
+"tickets"
+],
+"a": 0
+}
+],
+"4.69": [
+{
+"k": "w",
+"q": "What did you buy?",
+"a": "I bought a nice ring for my sister."
+}
+],
+"4.70": [
+{
+"k": "f",
+"q": "1. I took a photo ... (in) of the Cairo Tower.",
+"a": [
+"in"
+]
+},
+{
+"k": "f",
+"q": "2. The chair is ... (next) the two beds.",
+"a": [
+"next to"
+]
+},
+{
+"k": "f",
+"q": "3. The Photo is ... (under) the wall.",
+"a": [
+"under"
+]
+},
+{
+"k": "f",
+"q": "4. The bag is ... (behind) to the door.",
+"a": [
+"behind"
+]
+},
+{
+"k": "f",
+"q": "5. The boy hides ... (on) the bed.",
+"a": [
+"on"
+]
+}
+],
+"4.71": [
+{
+"k": "w",
+"q": "1. The nile is a very long river",
+"a": "The Nile is a very long river."
+},
+{
+"k": "w",
+"q": "2. tourists ride camels near the pyramids",
+"a": "Tourists ride camels near the pyramids."
+},
+{
+"k": "w",
+"q": "3. St. Catherine Mountain is in egypt",
+"a": "St. Catherine Mountain is in Egypt."
+},
+{
+"k": "w",
+"q": "4. where is the cat",
+"a": "Where is the cat?"
+},
+{
+"k": "w",
+"q": "5. why do tourists go to Khan Al Khalili",
+"a": "Why do tourists go to Khan Al Khalili?"
+}
+],
+"5.0": [
+{
+"k": "w",
+"q": "\"I wear a white uniform and a cap. I keep people safe. Who am I?\"",
+"a": "a doctor"
+}
+],
+"5.1": [
+{
+"k": "w",
+"q": "is - wearing - a blue",
+"a": "The nurse is wearing a blue uniform."
+}
+],
+"5.2": [
+{
+"k": "m",
+"q": "Amr works in a hospital. He is a (1) ... who wears a white coat.",
+"o": [
+"hospital",
+"doctor",
+"patients",
+"white",
+"care"
+],
+"a": 1
+},
+{
+"k": "m",
+"q": "Amr works in a hospital. He is a doctor who wears a (2) ... coat.",
+"o": [
+"hospital",
+"doctor",
+"patients",
+"white",
+"care"
+],
+"a": 3
+}
+],
+"5.3": [
+{
+"k": "m",
+"q": "Every day he gives (3) ... to many sick children.",
+"o": [
+"hospital",
+"doctor",
+"patients",
+"white",
+"care"
+],
+"a": 4
+}
+],
+"5.4": [
+{
+"k": "m",
+"q": "He checks on the (4) ... to make sure they feel better.",
+"o": [
+"hospital",
+"doctor",
+"patients",
+"white",
+"care"
+],
+"a": 2
+}
+],
+"5.5": [
+{
+"k": "m",
+"q": "He loves his job at the (5) ... .",
+"o": [
+"hospital",
+"doctor",
+"patients",
+"white",
+"care"
+],
+"a": 0
+}
+],
+"5.6": [
+{
+"k": "m",
+"q": "Mentor",
+"o": [
+"books",
+"camera",
+"microphone"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "Voice-over actor",
+"o": [
+"books",
+"camera",
+"microphone"
+],
+"a": 2
+},
+{
+"k": "m",
+"q": "Wildlife photographer",
+"o": [
+"books",
+"camera",
+"microphone"
+],
+"a": 1
+}
+],
+"5.7": [
+{
+"k": "m",
+"q": "Sama loves ... stories using her puppets.",
+"o": [
+"writing",
+"watching",
+"telling",
+"shouting"
+],
+"a": 2
+}
+],
+"5.8": [
+{
+"k": "m",
+"q": "Hana feels ... when her students get good marks.",
+"o": [
+"cold",
+"happy",
+"tired",
+"loud"
+],
+"a": 1
+}
+],
+"5.9": [
+{
+"k": "m",
+"q": "Voice-over actors often make cartoons sound more ... .",
+"o": [
+"real",
+"boring",
+"quiet",
+"far"
+],
+"a": 0
+}
+],
+"5.10": [
+{
+"k": "m",
+"q": "Safi does many puppet ... for children.",
+"o": [
+"photos",
+"plays",
+"shows",
+"dances"
+],
+"a": 2
+}
+],
+"5.11": [
+{
+"k": "m",
+"q": "Amr is a wildlife ... who loves taking pictures.",
+"o": [
+"actor",
+"photographer",
+"singer",
+"mentor"
+],
+"a": 1
+}
+],
+"5.12": [
+{
+"k": "f",
+"q": "It is the ... (tall) tree in the garden.",
+"a": [
+"tallest"
+]
+}
+],
+"5.13": [
+{
+"k": "f",
+"q": "The elephant is the ... (big) animal.",
+"a": [
+"biggest"
+]
+}
+],
+"5.14": [
+{
+"k": "f",
+"q": "It was the ... (funny) day of the week.",
+"a": [
+"funniest"
+]
+}
+],
+"5.15": [
+{
+"k": "f",
+"q": "My room is the ... (clean) room in the house.",
+"a": [
+"cleanest"
+]
+}
+],
+"5.16": [
+{
+"k": "f",
+"q": "This is the ... (longer) one.",
+"a": [
+"longest"
+]
+}
+],
+"5.18": [
+{
+"k": "m",
+"q": "Seleem was famous for building ... houses.",
+"o": [
+"tall",
+"strong",
+"old",
+"glass"
+],
+"a": 1
+}
+],
+"5.19": [
+{
+"k": "m",
+"q": "The king gave the house as a ... .",
+"o": [
+"prize",
+"gift",
+"room",
+"job"
+],
+"a": 1
+}
+],
+"5.21": [
+{
+"k": "w",
+"q": "sami was a skilled carpenter",
+"a": "Sami was a skilled carpenter."
+}
+],
+"5.23": [
+{
+"k": "w",
+"q": "What did the king give Seleem?",
+"a": "The king gave him the house as a gift."
+}
+],
+"5.24": [
+{
+"k": "w",
+"q": "Was Seleem wrong or right?",
+"a": "Seleem was wrong."
+}
+],
+"5.25": [
+{
+"k": "f",
+"q": "This is the ... (nice) puppet show.",
+"a": [
+"nicest"
+]
+}
+],
+"5.26": [
+{
+"k": "f",
+"q": "My bag is ... (heavy) than yours.",
+"a": [
+"heavier"
+]
+}
+],
+"5.27": [
+{
+"k": "f",
+"q": "The giraffe is the ... (taller) animal.",
+"a": [
+"tallest"
+]
+}
+],
+"5.28": [
+{
+"k": "f",
+"q": "It was the ... (hot) day in the year.",
+"a": [
+"hottest"
+]
+}
+],
+"5.29": [
+{
+"k": "f",
+"q": "Khan Al-Khalili is the ... (busy) market.",
+"a": [
+"busiest"
+]
+}
+],
+"5.30": [
+{
+"k": "f",
+"q": "The Cairo Tower is the ... (tall) building.",
+"a": [
+"tallest"
+]
+}
+],
+"5.31": [
+{
+"k": "f",
+"q": "The lion is the ... (strong) animal.",
+"a": [
+"strongest"
+]
+}
+],
+"5.32": [
+{
+"k": "f",
+"q": "My sister is the ... (happy) one in my family.",
+"a": [
+"happiest"
+]
+},
+{
+"k": "f",
+"q": "My grandfather is the ... (older) one in my family.",
+"a": [
+"oldest"
+]
+}
+],
+"5.33": [
+{
+"k": "f",
+"q": "She is the ... (fast) girl in the class.",
+"a": [
+"fastest"
+]
+}
+],
+"5.34": [
+{
+"k": "f",
+"q": "This is the ... (nice) toy in the shop.",
+"a": [
+"nicest"
+]
+}
+],
+"5.36": [
+{
+"k": "f",
+"q": "The photographer took the ... (great) photos at the party.",
+"a": [
+"greatest"
+]
+}
+],
+"5.37": [
+{
+"k": "f",
+"q": "The Summer is ... (hottest) than winter.",
+"a": [
+"hotter"
+]
+}
+],
+"5.38": [
+{
+"k": "f",
+"q": "The cheetah is the ... (fast) animal.",
+"a": [
+"fastest"
+]
+}
+],
+"5.39": [
+{
+"k": "f",
+"q": "She watched the ... (big) show.",
+"a": [
+"biggest"
+]
+}
+],
+"5.40": [
+{
+"k": "w",
+"q": "A firefighter helping someone from fire.",
+"a": "Hero"
+}
+],
+"5.41": [
+{
+"k": "w",
+"q": "A person is throwing trash on the ground.",
+"a": "Not hero"
+}
+],
+"5.42": [
+{
+"k": "w",
+"q": "A nurse is taking care of sick children.",
+"a": "Hero"
+}
+],
+"5.43": [
+{
+"k": "m",
+"q": "Omar works at a fire station. Every morning, he checks the fire (1) ... and his equipment.",
+"o": [
+"protective",
+"alarm",
+"truck",
+"danger",
+"helmet"
+],
+"a": 2
+}
+],
+"5.44": [
+{
+"k": "m",
+"q": "He wears a (2) ... .",
+"o": [
+"protective",
+"alarm",
+"truck",
+"danger",
+"helmet"
+],
+"a": 4
+},
+{
+"k": "m",
+"q": "He wears a thick (3) ... uniform.",
+"o": [
+"protective",
+"alarm",
+"truck",
+"danger",
+"helmet"
+],
+"a": 0
+}
+],
+"5.45": [
+{
+"k": "m",
+"q": "When the (4) ... rings, he moves quickly to help people.",
+"o": [
+"protective",
+"alarm",
+"truck",
+"danger",
+"helmet"
+],
+"a": 1
+},
+{
+"k": "m",
+"q": "When the alarm rings, he moves quickly to help people in (5) ... .",
+"o": [
+"protective",
+"alarm",
+"truck",
+"danger",
+"helmet"
+],
+"a": 3
+}
+],
+"5.46": [
+{
+"k": "w",
+"q": "Weather - is - morning - in - the - cold - the.",
+"a": "The weather is cold in the morning."
+}
+],
+"5.47": [
+{
+"k": "w",
+"q": "happy - They - to - feel - help - people.",
+"a": "They feel happy to help people."
+}
+],
+"5.48": [
+{
+"k": "w",
+"q": "The fire - is - clean - truck - always.",
+"a": "The fire truck is always clean."
+}
+],
+"5.49": [
+{
+"k": "w",
+"q": "special - uses - He - to - tools - fight - fire.",
+"a": "He uses special tools to fight fire."
+}
+],
+"5.51": [
+{
+"k": "m",
+"q": "Use a ... to help you measure paper before cutting.",
+"o": [
+"marker",
+"glue",
+"ruler",
+"jacket"
+],
+"a": 2
+}
+],
+"5.52": [
+{
+"k": "m",
+"q": "You can make origami art that shows a ... .",
+"o": [
+"story",
+"job",
+"game",
+"house"
+],
+"a": 0
+}
+],
+"5.53": [
+{
+"k": "m",
+"q": "To make origami art, you need colored paper, scissors, and ... .",
+"o": [
+"books",
+"markers",
+"bottles",
+"folders"
+],
+"a": 1
+}
+],
+"5.54": [
+{
+"k": "m",
+"q": "Origami can be used to make shapes, animals, or ... .",
+"o": [
+"scissors",
+"jobs",
+"objects",
+"glue"
+],
+"a": 2
+}
+],
+"5.55": [
+{
+"k": "m",
+"q": "Use ... to stick small pieces of paper.",
+"o": [
+"water",
+"scissors",
+"glue",
+"tape"
+],
+"a": 2
+}
+],
+"5.59": [
+{
+"k": "m",
+"q": "Sara is a doctor. She helps ... people and checks their health.",
+"o": [
+"poor",
+"sick",
+"busy",
+"old"
+],
+"a": 1
+}
+],
+"5.60": [
+{
+"k": "m",
+"q": "Ali is an engineer. He ... new buildings.",
+"o": [
+"builds",
+"washes",
+"cleans",
+"paints"
+],
+"a": 0
+}
+],
+"5.61": [
+{
+"k": "m",
+"q": "A/An ... stops fires and saves people.",
+"o": [
+"police officer",
+"firefighter",
+"engineer",
+"nurse"
+],
+"a": 1
+}
+],
+"5.62": [
+{
+"k": "m",
+"q": "The firefighter's job is important because he ... people.",
+"o": [
+"saves",
+"sells",
+"sends",
+"sees"
+],
+"a": 0
+}
+],
+"5.63": [
+{
+"k": "m",
+"q": "The police officer wears a white ... and a cap.",
+"o": [
+"coat",
+"uniform",
+"vest",
+"helmet"
+],
+"a": 1
+}
+],
+"5.64": [
+{
+"k": "m",
+"q": "Sami decided to repair the house. He worked slowly, board by (1) ... .",
+"o": [
+"hammered",
+"best",
+"beautiful",
+"board",
+"work"
+],
+"a": 3
+}
+],
+"5.65": [
+{
+"k": "m",
+"q": "He made the house strong and (2) ... .",
+"o": [
+"hammered",
+"best",
+"beautiful",
+"board",
+"work"
+],
+"a": 2
+}
+],
+"5.66": [
+{
+"k": "m",
+"q": "Sami promised to always give his (3) ... .",
+"o": [
+"hammered",
+"best",
+"beautiful",
+"board",
+"work"
+],
+"a": 1
+}
+],
+"5.67": [
+{
+"k": "m",
+"q": "With each nail he (4) ..., he felt proud.",
+"o": [
+"hammered",
+"best",
+"beautiful",
+"board",
+"work"
+],
+"a": 0
+}
+],
+"5.68": [
+{
+"k": "m",
+"q": "Dalia's job is to help students as a ... .",
+"o": [
+"mentor",
+"singer",
+"nurse",
+"driver"
+],
+"a": 0
+}
+],
+"5.69": [
+{
+"k": "m",
+"q": "Children trust Dalia because she is ... .",
+"o": [
+"loud",
+"calm",
+"funny",
+"quiet"
+],
+"a": 1
+}
+],
+"5.70": [
+{
+"k": "w",
+"q": "What does Dalia help children with?",
+"a": "Dalia helps children with reading and writing."
+}
+],
+"5.71": [
+{
+"k": "f",
+"q": "The firefighter is the ... (brave) hero in our town.",
+"a": [
+"bravest"
+]
+}
+],
+"5.72": [
+{
+"k": "f",
+"q": "The engineer designed the ... (strong) bridge in the city.",
+"a": [
+"strongest"
+]
+}
+],
+"5.73": [
+{
+"k": "f",
+"q": "The police officer is the ... (fast) at catching thieves.",
+"a": [
+"fastest"
+]
+}
+],
+"5.74": [
+{
+"k": "f",
+"q": "This tree is the ... (tall) one in the park.",
+"a": [
+"tallest"
+]
+}
+],
+"5.75": [
+{
+"k": "f",
+"q": "The fire station is the ... (big) building in our area.",
+"a": [
+"biggest"
+]
+}
+],
+"5.76": [
+{
+"k": "w",
+"q": "august is the hottest month of the year",
+"a": "August is the hottest month of the year."
+}
+],
+"5.77": [
+{
+"k": "w",
+"q": "why does Sama like her job",
+"a": "Why does Sama like her job?"
+}
+],
+"5.78": [
+{
+"k": "w",
+"q": "where is the fire station",
+"a": "Where is the fire station?"
+}
+],
+"5.79": [
+{
+"k": "w",
+"q": "sami repaired the house board by board",
+"a": "Sami repaired the house board by board."
+}
+],
+"5.80": [
+{
+"k": "w",
+"q": "my bag is very heavy",
+"a": "My bag is very heavy."
+}
+],
+"6.0": [
+{
+"k": "m",
+"q": "Wanda was a quiet girl and sat in the front of the class.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"6.1": [
+{
+"k": "m",
+"q": "Wanda wore the same dress every day.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"6.2": [
+{
+"k": "m",
+"q": "Peggy and Maddie didn't annoy Wanda.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"6.3": [
+{
+"k": "w",
+"q": "What color is Wanda's dress?",
+"a": "Blue"
+}
+],
+"6.4": [
+{
+"k": "m",
+"q": "Wanda ... to the big city.",
+"o": [
+"played",
+"worked",
+"moved",
+"returned"
+],
+"a": 2
+}
+],
+"6.5": [
+{
+"k": "m",
+"q": "Peggy and Maddie wrote a ... to Wanda.",
+"o": [
+"story",
+"letter",
+"book",
+"notebook"
+],
+"a": 1
+}
+],
+"6.6": [
+{
+"k": "m",
+"q": "Wanda won the ... competition.",
+"o": [
+"drawing",
+"writing",
+"reading",
+"cooking"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "Wanda won the drawing competition.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"6.7": [
+{
+"k": "m",
+"q": "Wanda always wore the same ... dress every day.",
+"o": [
+"red",
+"black",
+"white",
+"blue"
+],
+"a": 3
+}
+],
+"6.8": [
+{
+"k": "m",
+"q": "Miss Mason chose ... girl(s) to win the competition.",
+"o": [
+"two",
+"three",
+"one",
+"four"
+],
+"a": 2
+}
+],
+"6.10": [
+{
+"k": "m",
+"q": "Wanda's dad phoned Miss Mason.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"6.11": [
+{
+"k": "m",
+"q": "Wanda received the medal.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"6.12": [
+{
+"k": "w",
+"q": "\"I will choose one boy and one girl as winners\".",
+"a": "Miss Mason"
+}
+],
+"6.13": [
+{
+"k": "m",
+"q": "Wanda ... to the big city.",
+"o": [
+"played",
+"worked",
+"moved",
+"returned"
+],
+"a": 2
+}
+],
+"6.14": [
+{
+"k": "m",
+"q": "Peggy and Maddie ... Wanda.",
+"o": [
+"annoyed",
+"said",
+"wrote",
+"slept"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "... annoyed Wanda.",
+"o": [
+"Miss Mason",
+"Peggy",
+"Wanda's dad",
+"Wanda's mother"
+],
+"a": 1
+}
+],
+"6.15": [
+{
+"k": "m",
+"q": "Wanda had ... dress/es.",
+"o": [
+"three",
+"five",
+"one",
+"two"
+],
+"a": 2
+},
+{
+"k": "m",
+"q": "Wanda had one ... dress.",
+"o": [
+"green",
+"blue",
+"black",
+"white"
+],
+"a": 1
+}
+],
+"6.16": [
+{
+"k": "m",
+"q": "Wanda's ... wrote to Miss Mason.",
+"o": [
+"brother",
+"sister",
+"father",
+"baby"
+],
+"a": 2
+}
+],
+"6.17": [
+{
+"k": "m",
+"q": "Maddie was afraid of losing Peggy's ... .",
+"o": [
+"phone",
+"help",
+"watch",
+"friendship"
+],
+"a": 3
+}
+],
+"6.18": [
+{
+"k": "m",
+"q": "Wanda's dad wrote a ... to Miss Mason.",
+"o": [
+"letter",
+"book",
+"phone",
+"message"
+],
+"a": 0
+}
+],
+"6.21": [
+{
+"k": "m",
+"q": "Wanda sat in the front of the class.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"6.22": [
+{
+"k": "m",
+"q": "Peggy was a popular girl at the school.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"6.23": [
+{
+"k": "m",
+"q": "Wanda ... to the big city.",
+"o": [
+"played",
+"worked",
+"moved",
+"returned"
+],
+"a": 2
+}
+],
+"6.24": [
+{
+"k": "m",
+"q": "Wanda's dad wrote a ... to Miss Mason.",
+"o": [
+"letter",
+"book",
+"phone",
+"message"
+],
+"a": 0
+}
+],
+"6.25": [
+{
+"k": "m",
+"q": "Wanda had one blue ... .",
+"o": [
+"skirt",
+"shirt",
+"dress",
+"blouse"
+],
+"a": 2
+}
+],
+"6.26": [
+{
+"k": "m",
+"q": "Maddie was afraid of losing Peggy's ... .",
+"o": [
+"phone",
+"help",
+"watch",
+"friendship"
+],
+"a": 3
+}
+],
+"6.27": [
+{
+"k": "m",
+"q": "... annoyed Wanda.",
+"o": [
+"Miss Mason",
+"Peggy",
+"Wanda's dad",
+"Wanda's mother"
+],
+"a": 1
+}
+],
+"6.28": [
+{
+"k": "m",
+"q": "Wanda was a ... girl and sat in the front of the class.",
+"o": [
+"busy",
+"lazy",
+"bad",
+"quiet"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "Wanda was a quiet girl.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"6.30": [
+{
+"k": "m",
+"q": "Wanda always wore a red dress every day.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"6.31": [
+{
+"k": "m",
+"q": "Peggy and Maddie annoyed Wanda.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"6.32": [
+{
+"k": "m",
+"q": "Wanda's brother sent a letter to Miss Mason.",
+"o": [
+"True",
+"False"
+],
+"a": 1
+}
+],
+"6.35": [
+{
+"k": "m",
+"q": "Peggy laughed at Wanda's hundred ... .",
+"o": [
+"books",
+"dresses",
+"pens",
+"coats"
+],
+"a": 1
+}
+],
+"6.36": [
+{
+"k": "m",
+"q": "Miss Mason received a letter from Wanda's ... .",
+"o": [
+"mother",
+"father",
+"sister",
+"friend"
+],
+"a": 1
+}
+],
+"6.37": [
+{
+"k": "m",
+"q": "Peggy wrote a/an ... to Wanda.",
+"o": [
+"story",
+"bag",
+"e-mail",
+"letter"
+],
+"a": 3
+}
+],
+"6.38": [
+{
+"k": "m",
+"q": "... won the drawing competition.",
+"o": [
+"Peggy",
+"Maddie",
+"Wanda",
+"Miss Mason"
+],
+"a": 2
+}
+],
+"6.39": [
+{
+"k": "m",
+"q": "Wanda ... to the big city.",
+"o": [
+"moved",
+"played",
+"wrote",
+"asked"
+],
+"a": 0
+}
+],
+"6.40": [
+{
+"k": "m",
+"q": "Wanda had one blue ... .",
+"o": [
+"skirt",
+"shirt",
+"dress",
+"blouse"
+],
+"a": 2
+},
+{
+"k": "m",
+"q": "Wanda had one ... dress.",
+"o": [
+"green",
+"blue",
+"black",
+"white"
+],
+"a": 1
+}
+],
+"6.41": [
+{
+"k": "m",
+"q": "Maddie was afraid of losing Peggy's ... .",
+"o": [
+"phone",
+"help",
+"watch",
+"friendship"
+],
+"a": 3
+}
+],
+"6.43": [
+{
+"k": "m",
+"q": "Miss Mason chose ... girl(s) to win the competition.",
+"o": [
+"two",
+"three",
+"one",
+"four"
+],
+"a": 2
+}
+],
+"6.44": [
+{
+"k": "m",
+"q": "Wanda was ... at her new school.",
+"o": [
+"happy",
+"sad",
+"angry",
+"tired"
+],
+"a": 0
+}
+],
+"6.45": [
+{
+"k": "m",
+"q": "Wanda sat in the ... of the classroom.",
+"o": [
+"front",
+"back",
+"right",
+"left"
+],
+"a": 1
+}
+],
+"6.46": [
+{
+"k": "w",
+"q": "\"I will choose one boy and one girl as winners\".",
+"a": "Miss Mason"
+}
+],
+"6.47": [
+{
+"k": "w",
+"q": "\"We need to write to Wanda and apologize\".",
+"a": "Maddie"
+}
+],
+"6.48": [
+{
+"k": "w",
+"q": "\"I'm happy at my new school\".",
+"a": "Wanda"
+}
+],
+"6.49": [
+{
+"k": "w",
+"q": "\"We are sorry for our behavior\".",
+"a": "Peggy and Maddie"
+}
+],
+"6.50": [
+{
+"k": "w",
+"q": "\"Thank you for your letter\".",
+"a": "Wanda"
+}
+],
+"6.51": [
+{
+"k": "w",
+"q": "How did Wanda feel when she won the medal?",
+"a": "Wanda felt happy and proud."
+}
+],
+"Final Revision 1.0": [
+{
+"k": "m",
+"q": "A/An ... designs buildings.",
+"o": [
+"doctor",
+"farmer",
+"engineer",
+"vet"
+],
+"a": 2
+}
+],
+"Final Revision 1.1": [
+{
+"k": "m",
+"q": "Is Ramy ... than Heba?",
+"o": [
+"tall",
+"tallest",
+"taller",
+"a tall"
+],
+"a": 2
+}
+],
+"Final Revision 1.2": [
+{
+"k": "m",
+"q": "... you get up early?",
+"o": [
+"Are",
+"Is",
+"Do",
+"Am"
+],
+"a": 2
+}
+],
+"Final Revision 1.3": [
+{
+"k": "m",
+"q": "... is bad near schools.",
+"o": [
+"Traffic",
+"Water",
+"Fire",
+"Food"
+],
+"a": 0
+}
+],
+"Model Exam.1": [
+{
+"k": "m",
+"q": "He wears thin (3) ... uniform with bright yellow (4) ...",
+"o": [
+"stripes",
+"firefighter",
+"fire",
+"protective",
+"helmet"
+],
+"a": 0
+},
+{
+"k": "m",
+"q": "and a heavy (5) ... to keep him safe.",
+"o": [
+"stripes",
+"firefighter",
+"fire",
+"protective",
+"helmet"
+],
+"a": 4
+}
+],
+"Model Exam.2": [
+{
+"k": "m",
+"q": "Sara is a/an ... .",
+"o": [
+"nurse",
+"voice-over actor",
+"engineer",
+"vet"
+],
+"a": 1
+}
+],
+"Model Exam.3": [
+{
+"k": "m",
+"q": "Sara makes voices for ... .",
+"o": [
+"books",
+"stories",
+"cartoons",
+"cars"
+],
+"a": 2
+}
+],
+"Model Exam.4": [
+{
+"k": "w",
+"q": "What is Sara's job?",
+"a": "Sara is a voice-over actor."
+}
+],
+"Model Exam.5": [
+{
+"k": "f",
+"q": "Hany is (strong) than Samy.",
+"a": [
+"stronger"
+]
+}
+],
+"Model Exam.6": [
+{
+"k": "w",
+"q": "(Does) they play football?",
+"a": "Do"
+}
+],
+"Model Exam.7": [
+{
+"k": "f",
+"q": "Ahmed is the (tall) boy in his class.",
+"a": [
+"tallest"
+]
+}
+],
+"Model Exam.8": [
+{
+"k": "f",
+"q": "She doesn't (reads) Arabic well.",
+"a": [
+"read"
+]
+}
+],
+"Model Exam.9": [
+{
+"k": "w",
+"q": "habiba is a good girl",
+"a": "Habiba is a good girl."
+}
+],
+"Model Exam.11": [
+{
+"k": "m",
+"q": "We help our school and keep it clean. On Tuesday, we (1) ... the school playground.",
+"o": [
+"trees",
+"clean",
+"recycle",
+"help",
+"school"
+],
+"a": 1
+}
+],
+"Model Exam.12": [
+{
+"k": "m",
+"q": "We also (2) ... bottles and plastic to protect nature.",
+"o": [
+"trees",
+"clean",
+"recycle",
+"help",
+"school"
+],
+"a": 2
+}
+],
+"Model Exam.13": [
+{
+"k": "m",
+"q": "Some students plant (3) ... around the building.",
+"o": [
+"trees",
+"clean",
+"recycle",
+"help",
+"school"
+],
+"a": 0
+}
+],
+"Model Exam.14": [
+{
+"k": "m",
+"q": "We all (4) ... each other to make our school better.",
+"o": [
+"trees",
+"clean",
+"recycle",
+"help",
+"school"
+],
+"a": 3
+},
+{
+"k": "m",
+"q": "We all help each other to make our (5) ... better.",
+"o": [
+"trees",
+"clean",
+"recycle",
+"help",
+"school"
+],
+"a": 4
+}
+],
+"Model Exam.15": [
+{
+"k": "m",
+"q": "Habiba drew a ... with smoke.",
+"o": [
+"house",
+"factory",
+"book",
+"park"
+],
+"a": 1
+}
+],
+"Model Exam.16": [
+{
+"k": "m",
+"q": "Our teacher ... the project.",
+"o": [
+"ate",
+"wrote",
+"liked",
+"read"
+],
+"a": 2
+}
+],
+"Model Exam.17": [
+{
+"k": "w",
+"q": "What was the class project about?",
+"a": "The class project was about clean air."
+}
+],
+"Model Exam.18": [
+{
+"k": "f",
+"q": "This dog is (fast) than the other one.",
+"a": [
+"faster"
+]
+}
+],
+"Model Exam.19": [
+{
+"k": "f",
+"q": "Yassin (visit) the museum last week.",
+"a": [
+"visited"
+]
+}
+],
+"Model Exam.20": [
+{
+"k": "w",
+"q": "hamza is a clever boy",
+"a": "Hamza is a clever boy."
+}
+],
+"Model Exam.22": [
+{
+"k": "m",
+"q": "Heba went to the ... .",
+"o": [
+"Pyramids",
+"Cairo Tower",
+"Egyptian Museum",
+"zoo"
+],
+"a": 2
+}
+],
+"Model Exam.23": [
+{
+"k": "m",
+"q": "They were very ... .",
+"o": [
+"angry",
+"happy",
+"sad",
+"lazy"
+],
+"a": 1
+}
+],
+"Model Exam.24": [
+{
+"k": "w",
+"q": "What did they see there?",
+"a": "They saw many treasures and statues."
+}
+],
+"Model Exam.25": [
+{
+"k": "f",
+"q": "Hany is the (strong) one in the class.",
+"a": [
+"strongest"
+]
+}
+],
+"Model Exam.26": [
+{
+"k": "w",
+"q": "(Do) Ahmed study French every day?",
+"a": "Does"
+}
+],
+"Model Exam.27": [
+{
+"k": "f",
+"q": "Ahmed is (short) than Samir.",
+"a": [
+"shorter"
+]
+}
+],
+"Model Exam.28": [
+{
+"k": "w",
+"q": "She (don't read) Arabic well.",
+"a": "doesn't read"
+}
+],
+"Model Exam.29": [
+{
+"k": "w",
+"q": "rana is a beautiful girl",
+"a": "Rana is a beautiful girl."
+}
+],
+"Final Revision 2.0": [
+{
+"k": "m",
+"q": "My sister ... English every day.",
+"o": [
+"speaks",
+"speak",
+"speaking",
+"spoke"
+],
+"a": 0
+}
+],
+"Final Revision 2.1": [
+{
+"k": "m",
+"q": "Orange juice gives Sarah ... in the morning.",
+"o": [
+"color",
+"sugar",
+"energy",
+"fun"
+],
+"a": 2
+}
+],
+"Final Revision 2.2": [
+{
+"k": "m",
+"q": "I ... with my eye.",
+"o": [
+"smell",
+"see",
+"touch",
+"hear"
+],
+"a": 1
+}
+],
+"Final Revision 2.3": [
+{
+"k": "m",
+"q": "Adam is the ... boy in the class.",
+"o": [
+"taller",
+"a tall",
+"tallest",
+"shorter"
+],
+"a": 2
+}
+],
+"Final Revision 2.4": [
+{
+"k": "m",
+"q": "We ... our neighbors.",
+"o": [
+"plant",
+"write",
+"sell",
+"help"
+],
+"a": 3
+}
+],
+"Final Revision 2.5": [
+{
+"k": "m",
+"q": "... you like sweets?",
+"o": [
+"Do",
+"Does",
+"Is",
+"Are"
+],
+"a": 0
+}
+],
+"Final Revision 3.0": [
+{
+"k": "m",
+"q": "Farida is the ... girl in my class.",
+"o": [
+"tall",
+"taller",
+"tallest",
+"a tall"
+],
+"a": 2
+}
+],
+"Final Revision 3.1": [
+{
+"k": "m",
+"q": "... play football on weekend.",
+"o": [
+"am",
+"are",
+"do",
+"don't"
+],
+"a": 2
+}
+],
+"Final Revision 3.2": [
+{
+"k": "m",
+"q": "I ... with my ear.",
+"o": [
+"smell",
+"hear",
+"touch",
+"smell"
+],
+"a": 1
+}
+],
+"Final Revision 3.3": [
+{
+"k": "m",
+"q": "Sameh is a/an ..., he works in a hospital.",
+"o": [
+"teacher",
+"doctor",
+"engineer",
+"student"
+],
+"a": 1
+}
+],
+"Final Revision 3.4": [
+{
+"k": "m",
+"q": "She doesn't ... English.",
+"o": [
+"study",
+"studies",
+"studying",
+"studied"
+],
+"a": 0
+}
+],
+"Final Revision 3.5": [
+{
+"k": "m",
+"q": "Ali ... dogs in the street.",
+"o": [
+"plants",
+"sells",
+"does",
+"feeds"
+],
+"a": 3
+}
+],
+"Final Revision 3.6": [
+{
+"k": "m",
+"q": "My name is Hany. I'm a (1) ... photographer.",
+"o": [
+"animals",
+"monkeys",
+"wildlife",
+"market",
+"take"
+],
+"a": 2
+}
+],
+"Final Revision 3.7": [
+{
+"k": "m",
+"q": "I (2) ... pictures of (3) ... , birds and plants in nature.",
+"o": [
+"animals",
+"monkeys",
+"wildlife",
+"market",
+"take"
+],
+"a": 4
+},
+{
+"k": "m",
+"q": "I take pictures of (3) ... , birds and plants in nature. I have lots of pictures.",
+"o": [
+"animals",
+"monkeys",
+"wildlife",
+"market",
+"take"
+],
+"a": 0
+}
+],
+"Final Revision 3.8": [
+{
+"k": "m",
+"q": "My favorite animals are (3) ... . They climb trees and they are funny.",
+"o": [
+"animals",
+"monkeys",
+"wildlife",
+"market",
+"take"
+],
+"a": 1
+}
+],
+"1.21": [
+{
+"k": "w",
+"q": "didn't - have - Goha - money - food.",
+"a": "Goha didn't have money for food."
+}
+],
+"1.23": [
+{
+"k": "w",
+"q": "clever - was - at - Goha - the - end.",
+"a": "Goha was clever at the end."
+}
+],
+"1.36": [
+{
+"k": "w",
+"q": "Sort: cake - bike - fish - bed - team - road - man - dog - cup - cube (short and long vowels)",
+"a": "Short vowels: fish, bed, man, dog, cup. Long vowels: cake, bike, team, road, cube."
+}
+],
+"2.1": [
+{
+"k": "m",
+"q": "Ali likes to ... .",
+"o": [
+"feed cats",
+"collect clothes",
+"clean trash",
+"plant trees"
+],
+"a": 1
+}
+],
+"2.45": [
+{
+"k": "w",
+"q": "flower - fish - violin - father - vase - van (/f/ /v/)",
+"a": "/f/: flower, fish, father. /v/: violin, vase, van."
+}
+],
+"3.31": [
+{
+"k": "f",
+"q": "Hala is (short) than Amira.",
+"a": [
+"shorter"
+]
+}
+],
+"3.32": [
+{
+"k": "f",
+"q": "Sally is (lazy) than Ali.",
+"a": [
+"lazier"
+]
+}
+],
+"3.33": [
+{
+"k": "f",
+"q": "My class is (big) than your class.",
+"a": [
+"bigger"
+]
+}
+],
+"3.36": [
+{
+"k": "f",
+"q": "Amira is (easy) than Prem.",
+"a": [
+"easier"
+]
+}
+],
+"3.38": [
+{
+"k": "f",
+"q": "He is (tall) than Ali.",
+"a": [
+"taller"
+]
+}
+],
+"3.41": [
+{
+"k": "f",
+"q": "Fruit is (healthy) than sweets.",
+"a": [
+"healthier"
+]
+}
+],
+"3.45": [
+{
+"k": "f",
+"q": "Salma is (lazy) than Rana.",
+"a": [
+"lazier"
+]
+}
+],
+"3.50": [
+{
+"k": "m",
+"q": "... than Nashwa.",
+"o": [
+"shortest",
+"short",
+"shorter",
+"a short"
+],
+"a": 2
+}
+],
+"3.57": [
+{
+"k": "f",
+"q": "Hana is (taller) than Rana.",
+"a": [
+"than"
+]
+}
+],
+"3.61": [
+{
+"k": "f",
+"q": "Dina is (pretty) than Amira.",
+"a": [
+"prettier"
+]
+}
+],
+"1-3.12": [
+{
+"k": "w",
+"q": "First, I wake up at 6:00. I ... my teeth and get ... for school.",
+"a": "1 wash, 2 brush, 3 dressed, 4 Then, 5 Next"
+}
+],
+"4.13": [
+{
+"k": "f",
+"q": "The tree is ... (under) the wall.",
+"a": [
+"on"
+]
+}
+],
+"5.35": [
+{
+"k": "f",
+"q": "My grandfather is the ... (older) one in my family.",
+"a": [
+"oldest"
+]
+}
+],
+"6.9": [
+{
+"k": "m",
+"q": "Wanda won the drawing competition.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"Model Exam.0": [
+{
+"k": "m",
+"q": "Omar is a (1) ... at the fire station.",
+"o": [
+"stripes",
+"firefighter",
+"fire",
+"protective",
+"helmet"
+],
+"a": 1
+}
+],
+"1.5": [
+{
+"k": "f",
+"q": "Samir can hear the birds in the garden. He sees (1) ... flying near the flowers.",
+"a": [
+"butterflies"
+]
+}
+],
+"1.6": [
+{
+"k": "f",
+"q": "He can (2) ... their beautiful wings.",
+"a": [
+"see"
+]
+}
+],
+"1.7": [
+{
+"k": "f",
+"q": "His sister (3) ... the sweet (4) ... in the air.",
+"a": [
+"smells",
+"flowers"
+]
+}
+],
+"1.8": [
+{
+"k": "f",
+"q": "Birds sing loudly, so she can (5) ... them in the tree.",
+"a": [
+"hear"
+]
+}
+],
+"2.50": [
+{
+"k": "f",
+"q": "She is (responsible) for the mistake.",
+"a": [
+"irresponsible"
+]
+}
+],
+"3.42": [
+{
+"k": "f",
+"q": "Bears are (big) than cats.",
+"a": [
+"bigger"
+]
+}
+],
+"4.33": [
+{
+"k": "w",
+"q": "What can people do at the library?",
+"a": "They can read or borrow books."
+}
+],
+"4.37": [
+{
+"k": "w",
+"q": "Who did Sami go with?",
+"a": "He went with his brother."
+}
+],
+"4.66": [
+{
+"k": "f",
+"q": "Many visitors want to (4) ... a (5) ... near the Pyramids.",
+"a": [
+"ride",
+"camel"
+]
+}
+],
+"6.19": [
+{
+"k": "m",
+"q": "Wanda had one ... dress.",
+"o": [
+"green",
+"blue",
+"black",
+"white"
+],
+"a": 1
+}
+],
+"6.20": [
+{
+"k": "m",
+"q": "... annoyed Wanda.",
+"o": [
+"Miss Mason",
+"Peggy",
+"Wanda's dad",
+"Wanda's mother"
+],
+"a": 1
+}
+],
+"6.29": [
+{
+"k": "m",
+"q": "Wanda was a quiet girl.",
+"o": [
+"True",
+"False"
+],
+"a": 0
+}
+],
+"6.33": [
+{
+"k": "w",
+"q": "\"I'm happy at my new school\".",
+"a": "Wanda"
+}
+],
+"6.42": [
+{
+"k": "m",
+"q": "Wanda had one ... dress.",
+"o": [
+"green",
+"blue",
+"black",
+"white"
+],
+"a": 1
+}
+],
+"4.29": [
+{
+"k": "w",
+"q": "Why do tourists like visiting the Pyramids?",
+"a": "Because people love learning how the Pyramids were built using big stones, and tourists take pictures and enjoy camel rides there."
+}
+]
+}
