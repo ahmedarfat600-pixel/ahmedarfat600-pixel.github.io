@@ -43,13 +43,14 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
   t = t.replace(/(\.{4,}|_{3,})!/g, '$1');
   if (/(\.{4,}|_{3,})!/.test(before)) bangFixed++;
   // drop lines that only held a removed note
-  t = t.split('\n').map(l => l.replace(/[ \t]+$/g, '')).filter(l => l.trim() !== '').join('\n').replace(/\n{3,}/g, '\n\n').trim();
-  // repeated numbered items inside one block
+  const NOTE_LINE = /^\s*\(.*\b(OCR|garbled|illegible|could not be read|not questions|printed in the display font|the box prints|note|legible|unreadable|Headed|Recorded|platform|sic|Continues|not built|held pronunciation|sits with)\b.*\)\s*$/i;
+  t = t.split('\n').map(l => l.replace(/[ \t]+$/g, '')).filter(l => l.trim() !== '' && !NOTE_LINE.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  // repeated numbered items inside one block (the first line is the instruction, never renumber it)
   const lines = t.split('\n');
   const seen = new Set();
-  const kept = [];
+  const kept = [lines[0]];
   let n = 0;
-  for (const line of lines) {
+  for (const line of lines.slice(1)) {
     const m = line.match(/^\s*(\d+)[\)\.]\s*(.*)$/);
     if (m) {
       const key = norm(m[2]);
@@ -157,6 +158,8 @@ for (const s of sheet) {
       if (gi < 0) { clozeUnmatched++; continue; }
       used.add(gi);
       const mine = groups[gi];
+      const printedGaps = countGaps(String(b.t).replace(/\[[^\]]*\]/, ''));
+      if (mine.length < printedGaps) continue;   // never print fewer gaps than the book page has
       const title = String(b.t).split('\n')[0].trim();
       let n = 0;
       const passage = mine.map(r => String(r.q).replace(/(_{3,}|\.{4,})/g, () => `(${++n}) .............`)).join(' ');
@@ -164,6 +167,22 @@ for (const s of sheet) {
       if (next !== String(b.t)) { b.t = next; clozeRebuilt++; }
     }
   }
+}
+
+// ---------- 3b. where the key holds more items than the card prints, print the key's items ----------
+let keyPrinted = 0;
+for (const s of sheet) {
+  const kindCount = new Map();
+  (s.blocks || []).forEach(b => { const k = kindOf(b.t); if (k) { const p = pageOf(b.h) || '?'; kindCount.set(p + '|' + k, (kindCount.get(p + '|' + k) || 0) + 1); } });
+  (s.blocks || []).forEach((b, i) => {
+    const kind = kindOf(b.t); if (!kind) return;
+    if (kindCount.get((pageOf(b.h) || '?') + '|' + kind) !== 1) return;  // several cards of this kind on the page: their keys overlap, leave the print alone
+    const entries = ans[s.n + '.' + i] || [];
+    if (entries.length <= countItems(b.t)) return;
+    const title = String(b.t).split('\n')[0].trim();
+    b.t = title + '\n' + entries.map((e, j) => `${j + 1}) ${String(e.q).replace(/^\s*\d+[\.\)]\s*/, '')}`).join('\n');
+    keyPrinted++;
+  });
 }
 
 // ---------- 4. group labels from the rows ----------
