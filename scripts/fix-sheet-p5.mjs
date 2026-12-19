@@ -75,7 +75,8 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
   t = t.replace(EDITORIAL, '').replace(EDITORIAL_SQ, '');
   if (/(\.{4,}|_{3,})!/.test(t)) bangFixed++;
   t = t.replace(/(\.{4,}|_{3,})!/g, '$1');
-  t = t.split('\n').map(l => l.replace(/[ \t]+$/g, '')).filter(l => l.trim() !== '' && !NOTE_LINE.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  const STRAY_NOTE = /^\s*(?:Picture items|Items? to be completed|To be completed)\b.*$/i;
+  t = t.split('\n').map(l => l.replace(/[ \t]+$/g, '')).filter(l => l.trim() !== '' && !NOTE_LINE.test(l) && !STRAY_NOTE.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
   const lines = t.split('\n');
   const seen = new Set();
   const kept = [lines[0]];
@@ -180,8 +181,11 @@ for (const s of sheet) {
       if (gi < 0) { clozeUnmatched++; continue; }
       used.add(gi);
       const mine = groups[gi];
-      const printedGaps = countGaps(String(b.t).replace(/\[[^\]]*\]/, ''));
+      const printedPassage = String(b.t).split('\n').slice(1).join(' ').replace(/\[[^\]]*\]/, '');
+      const printedGaps = countGaps(printedPassage);
       if (mine.length < printedGaps) continue;
+      const rowPassage = mine.map(r => String(r.q)).join(' ');
+      if (mine.length === printedGaps && printedPassage.length > rowPassage.length * 1.05) continue;  // the rows are thinner than the book page: keep the book's text
       const title = String(b.t).split('\n')[0].trim();
       let n = 0;
       const passage = mine.map(r => String(r.q).replace(/(_{3,}|\.{4,})/g, () => `(${++n}) .............`)).join(' ');
@@ -238,6 +242,13 @@ for (const s of sheet) {
     for (const line of String(b.t).split('\n')) {
       const m = line.match(/^\s*\d+[\)\.]\s*(.*)$/);
       if (m) { const g = groupByRow.get(norm(m[1])); if (g) found.add(g); }
+    }
+    if (found.size !== 1) {
+      // no key on this card: read the label off the rows whose sentences sit in its text
+      const flat = norm(String(b.t));
+      const byText = new Set();
+      for (const r of rows) if (r.group && flat.includes(norm(r.q).slice(0, 40))) byText.add(String(r.group));
+      if (byText.size === 1) found.add([...byText][0]);
     }
     if (found.size !== 1) return;
     const g = [...found][0];

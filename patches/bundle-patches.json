@@ -1503,6 +1503,20 @@
    "reason": "Pass the block text into the interactive view so the word-box renderer can draw the passage and its gaps.",
    "before": "e.jsx(KAI,{its:AN[n+\".\"+i],key:g+n+i})",
    "after": "e.jsx(KAI,{its:AN[n+\".\"+i],txt:b.t,key:g+n+i})"
+  },
+  {
+   "id": "option-letter-beyond-d",
+   "file": "assets/main-50be02fd.js",
+   "reason": "A question with five choices printed the fifth as \"undefined)\" because the option letter was read from the four-letter string \"abcd\". Options past d now fall back to their number.",
+   "before": "children:\"abcd\"[j]+\") \"+o",
+   "after": "children:(\"abcdefgh\"[j]||String(j+1))+\") \"+o"
+  },
+  {
+   "id": "answer-letter-beyond-d",
+   "file": "assets/main-50be02fd.js",
+   "reason": "Same fault in the feedback line: a five-choice question showed \"الإجابة الصح: undefined)\".",
+   "before": "children:ok(it,i)?\"إجابة صح.\":\"الإجابة الصح: \"+\"abcd\"[it.a]+\") \"+it.o[it.a]",
+   "after": "children:ok(it,i)?\"إجابة صح.\":\"الإجابة الصح: \"+(\"abcdefgh\"[it.a]||String(it.a+1))+\") \"+it.o[it.a]"
   }
  ]
 }
