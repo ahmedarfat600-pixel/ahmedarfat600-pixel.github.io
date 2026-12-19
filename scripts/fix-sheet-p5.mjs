@@ -16,8 +16,9 @@ const rows = ['elmoasser-typed-prim5.json', 'elmoasser-questions-prim5.json'].fl
   const j = JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
   return Array.isArray(j) ? j : (j.rows || []);
 });
-const patchFile = fs.existsSync(path.join(ROOT, 'g5-wb-passage-patches.json'))
-  ? JSON.parse(fs.readFileSync(path.join(ROOT, 'g5-wb-passage-patches.json'), 'utf8')) : [];
+const patchFiles = ['g5-wb-passage-patches.json', 'g5-card-text-patches-2.json']
+  .filter(f => fs.existsSync(path.join(ROOT, f)))
+  .flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')));
 
 const norm = t => String(t || '').toLowerCase().replace(/[\u2018\u2019\u02bc]/g, "'").replace(/[.!?\u061f]+$/g, '').replace(/\s+/g, ' ').trim();
 const toks = t => new Set(norm(t).replace(/[^a-z0-9 ]+/g, ' ').split(' ').filter(w => w.length > 2));
@@ -31,6 +32,9 @@ const hasOpts = r => Array.isArray(r.o) && r.o.length > 0;
 const isGap = t => /_{3,}|\.{4,}/.test(String(t));
 const isWordBox = t => /\[[^\]]*\|[^\]]*\]/.test(String(t));
 const rowPage = r => { const m = String(r.tag || '').match(/MA(\d+)/); return m ? m[1] : null; };
+
+const origText = new Map();
+for (const s of sheet) for (const b of (s.blocks || [])) origText.set(b, String(b.t));
 
 // ---------- 0. attach the key to blocks by content ----------
 // keyEntries[i] holds the entries for sheet block i
@@ -187,18 +191,23 @@ for (const s of sheet) {
   }
 }
 
-// ---------- 4. passage patches from the content side ----------
-const patched = [], patchMissed = [];
-for (const pt of patchFile) {
+// ---------- 4. card-text patches from the content side ----------
+const patched = [], patchMissed = [], patchedBlocks = [];
+for (const pt of patchFiles) {
   const page = String(pt.printed_page || pageOf(pt.h));
+  const wantBox = isWordBox(pt.old_t);
   let best = null, bestScore = -1;
+  const taken = new Set(patchedBlocks);
   for (const s2 of sheet) for (const b of (s2.blocks || [])) {
-    if (pageOf(b.h) !== page || !isWordBox(b.t)) continue;
-    const sc = overlap(pt.old_t, b.t);
+    if (pageOf(b.h) !== page) continue;
+    if (taken.has(b)) continue;
+    if (wantBox && !isWordBox(origText.get(b) || b.t)) continue;
+    const sc = overlap(pt.old_t, origText.get(b) || b.t);
     if (sc > bestScore) { bestScore = sc; best = b; }
   }
-  if (!best) { patchMissed.push(pt.id); continue; }
+  if (!best || bestScore < 0.5) { patchMissed.push(pt.id + ' (' + bestScore.toFixed(2) + ')'); continue; }
   best.t = pt.t;
+  patchedBlocks.push(best);
   patched.push(pt.id);
 }
 
