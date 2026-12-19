@@ -7,6 +7,7 @@ import path from 'path';
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');
+const contentMode = args.includes('--content');  // the sheet already carries the content side's card texts
 const ROOT = process.cwd();
 const sheetPath = path.join(ROOT, 'assess-p5.json');
 const ansPath = path.join(ROOT, 'assess-p5-ans.json');
@@ -66,7 +67,11 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
   if (t !== before) { b.t = t; notesRemoved++; }
 }
 
+// counters shared with the report
+let rebuilt = 0, itemsAdded = 0, clozeRebuilt = 0, clozeUnmatched = 0;
+const patched = [], patchMissed = [], patchedBlocks = [];
 // ---------- 2. rebuild reorder / punctuate blocks from the rows ----------
+if (!contentMode) {
 function rowsOnPage(page) {
   const seen = new Set();
   return rows.map((r, i) => ({ r, i }))
@@ -96,7 +101,6 @@ function assign(page, kind, blockCount) {
   if (blockCount === 1) return [pick];
   return pick.map(x => [x]);
 }
-let rebuilt = 0, itemsAdded = 0;
 for (const s of sheet) {
   const byPageKind = new Map();
   (s.blocks || []).forEach((b, i) => {
@@ -123,8 +127,9 @@ for (const s of sheet) {
   }
 }
 
+}
 // ---------- 3. rebuild word-box (cloze) blocks from the rows ----------
-let clozeRebuilt = 0, clozeUnmatched = 0;
+if (!contentMode) {
 for (const s of sheet) {
   const byPage = new Map();
   (s.blocks || []).forEach((b, i) => {
@@ -167,9 +172,11 @@ for (const s of sheet) {
   }
 }
 
+}
 // ---------- 4. card-text patches from the content side ----------
-const patched = [], patchMissed = [], patchedBlocks = [];
+{
 for (const pt of patchFiles) {
+  if (contentMode && !isWordBox(pt.old_t)) continue;   // the sheet already carries the card text patches
   const page = String(pt.printed_page || pageOf(pt.h));
   const wantBox = isWordBox(pt.old_t);
   const taken = new Set(patchedBlocks);
@@ -195,6 +202,7 @@ for (const pt of patchFiles) {
   patched.push(pt.id);
 }
 
+}
 // ---------- 0. attach the key to blocks by content ----------
 // Ids drift whenever a card is dropped or rewritten, so each key is matched to the card whose text
 // it actually belongs to: same kind of exercise, the passage's opening sentence counts double, and
@@ -273,6 +281,23 @@ for (const s of sheet) {
   for (const id of ids) if (!usedK.has(id)) keyUnmapped.push(id);
 }
 
+// ---------- 4b. a key of the wrong kind sits on a card of the wrong kind: move it to its own kind ----------
+let keysMoved = 0;
+for (const s of sheet) {
+  const cards = (s.blocks || []).map((b, i) => ({ b, i, kind: kindOf(b.t), page: pageOf(b.h) }));
+  for (const c of cards) {
+    const e = keyEntries[s.n][c.i];
+    if (!e || !e.length) continue;
+    const keyKind = e.every(x => x.k === 'w' && !Array.isArray(x.o)) ? (e.some(x => / \/ /.test(String(x.q))) ? 'order' : 'punct') : null;
+    if (!keyKind || c.kind === keyKind) continue;
+    const target = cards.find(o => o !== c && o.kind === keyKind && o.page === c.page && !(keyEntries[s.n][o.i] || []).length);
+    if (!target) continue;
+    keyEntries[s.n][target.i] = e;
+    keyEntries[s.n][c.i] = null;
+    keysMoved++;
+  }
+}
+
 // ---------- 5. a punctuate or order card prints exactly the items its key holds ----------
 let keyPrinted = 0, cardsWithoutKey = [];
 for (const s of sheet) {
@@ -309,6 +334,8 @@ for (const s of sheet) {
       const m = line.match(/^\s*\d+[\)\.]\s*(.*)$/);
       if (m) { const g = groupFor(page, m[1]); if (g) found.add(g); }
     }
+    const pref = String(b.t).match(/^\s*(Group \([A-C]\))\s*:/i);
+    if (pref) found.add(pref[1].replace(/^group/i, 'Group'));
     if (found.size !== 1) {
       // no key on this card: read the label off the rows whose sentences sit in its text
       const flat = norm(String(b.t));
@@ -376,7 +403,7 @@ console.log(JSON.stringify({
   keyMapped, keyUnmapped,
   notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
   passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
-  keyPrinted, labelled, titlesCleaned, dropped,
+  keyPrinted, keysMoved, labelled, titlesCleaned, dropped,
   guardSingleItemBlocks: single.length, guardIds: single,
   wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
