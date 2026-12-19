@@ -1,10 +1,6 @@
-// Rebuilds the Grade 5 booklet sheet (assess-p5.json + assess-p5-ans.json) from the verified row files:
-// - strips editorial notes from block text
-// - fixes the stray exclamation and dedupes repeated cards / repeated items
-// - rebuilds reorder / punctuate blocks from the rows
-// - rebuilds word-box (cloze) blocks from the rows, with every gap present and the box kept
-// - puts the book's group label (Group (A)/(B)/(C)) on the card header
-// - keeps answer keys attached to the right blocks after any card is dropped
+// Rebuilds the Grade 5 booklet sheet (assess-p5.json + assess-p5-ans.json) from the verified row files.
+// The answer key is attached to the blocks by matching its entries to the block text, not by id,
+// so cards can be rewritten or dropped without the keys sliding onto the wrong card.
 // Usage: node scripts/fix-sheet-p5.mjs [--write]
 import fs from 'fs';
 import path from 'path';
@@ -15,13 +11,17 @@ const ROOT = process.cwd();
 const sheetPath = path.join(ROOT, 'assess-p5.json');
 const ansPath = path.join(ROOT, 'assess-p5-ans.json');
 const sheet = JSON.parse(fs.readFileSync(sheetPath, 'utf8'));
-const ans = JSON.parse(fs.readFileSync(ansPath, 'utf8'));
+const keyFile = JSON.parse(fs.readFileSync(ansPath, 'utf8'));
 const rows = ['elmoasser-typed-prim5.json', 'elmoasser-questions-prim5.json'].flatMap(f => {
   const j = JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
   return Array.isArray(j) ? j : (j.rows || []);
 });
+const patchFile = fs.existsSync(path.join(ROOT, 'g5-wb-passage-patches.json'))
+  ? JSON.parse(fs.readFileSync(path.join(ROOT, 'g5-wb-passage-patches.json'), 'utf8')) : [];
 
 const norm = t => String(t || '').toLowerCase().replace(/[\u2018\u2019\u02bc]/g, "'").replace(/[.!?\u061f]+$/g, '').replace(/\s+/g, ' ').trim();
+const toks = t => new Set(norm(t).replace(/[^a-z0-9 ]+/g, ' ').split(' ').filter(w => w.length > 2));
+const overlap = (a, b) => { const A = toks(a), B = toks(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.max(1, A.size); };
 const countGaps = t => (String(t).match(/\.{4,}|_{3,}/g) || []).length;
 const countItems = t => ((String(t).match(/(^|\n)\s*\d+[\)\.]/g) || []).length);
 const kindOf = t => (/correct order/i.test(String(t)) ? 'order' : /Punctuate/i.test(String(t)) ? 'punct' : null);
@@ -32,20 +32,46 @@ const isGap = t => /_{3,}|\.{4,}/.test(String(t));
 const isWordBox = t => /\[[^\]]*\|[^\]]*\]/.test(String(t));
 const rowPage = r => { const m = String(r.tag || '').match(/MA(\d+)/); return m ? m[1] : null; };
 
+// ---------- 0. attach the key to blocks by content ----------
+// keyEntries[i] holds the entries for sheet block i
+const keyEntries = sheet.map(s => (s.blocks || []).map(() => null));
+let keyMapped = 0, keyUnmapped = [];
+for (const s of sheet) {
+  const blocks = (s.blocks || []).map((b, i) => ({ i, text: String(b.t) }));
+  const ids = Object.keys(keyFile).filter(id => String(id).split('.')[0] === String(s.n));
+  const pairs = [];
+  for (const id of ids) {
+    const entries = keyFile[id];
+    for (const bl of blocks) {
+      let sc = 0;
+      for (const e of entries) { const v = overlap(e.q, bl.text); if (v > sc) sc = v; }
+      pairs.push({ id, i: bl.i, sc });
+    }
+  }
+  pairs.sort((a, b) => b.sc - a.sc);
+  const usedK = new Set(), usedB = new Set();
+  for (const p of pairs) {
+    if (p.sc < 0.4) continue;
+    if (usedK.has(p.id) || usedB.has(p.i)) continue;
+    usedK.add(p.id); usedB.add(p.i);
+    keyEntries[s.n][p.i] = keyFile[p.id];
+    keyMapped++;
+  }
+  for (const id of ids) if (!usedK.has(id)) keyUnmapped.push(id);
+}
+
 // ---------- 1. clean block text ----------
 const EDITORIAL = /\((?:[^()]*\b(?:OCR|garbled|illegible|could not be read|not questions|printed in the display font|the box prints|note|legible|unreadable|Headed|Recorded|platform|sic|Continues|not built|held pronunciation|sits with)\b[^()]*)\)/gi;
 const EDITORIAL_SQ = /\[[^\[\]]*\b(?:OCR|garbled|illegible|legible|unreadable|could not be read|printed in the display font)\b[^\[\]]*\]/gi;
+const NOTE_LINE = /^\s*\(.*\b(OCR|garbled|illegible|could not be read|not questions|printed in the display font|the box prints|note|legible|unreadable|Headed|Recorded|platform|sic|Continues|not built|held pronunciation|sits with)\b.*\)\s*$/i;
 let notesRemoved = 0, bangFixed = 0, itemsDeduped = 0;
 for (const s of sheet) for (const b of (s.blocks || [])) {
   let t = String(b.t);
   const before = t;
   t = t.replace(EDITORIAL, '').replace(EDITORIAL_SQ, '');
+  if (/(\.{4,}|_{3,})!/.test(t)) bangFixed++;
   t = t.replace(/(\.{4,}|_{3,})!/g, '$1');
-  if (/(\.{4,}|_{3,})!/.test(before)) bangFixed++;
-  // drop lines that only held a removed note
-  const NOTE_LINE = /^\s*\(.*\b(OCR|garbled|illegible|could not be read|not questions|printed in the display font|the box prints|note|legible|unreadable|Headed|Recorded|platform|sic|Continues|not built|held pronunciation|sits with)\b.*\)\s*$/i;
   t = t.split('\n').map(l => l.replace(/[ \t]+$/g, '')).filter(l => l.trim() !== '' && !NOTE_LINE.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
-  // repeated numbered items inside one block (the first line is the instruction, never renumber it)
   const lines = t.split('\n');
   const seen = new Set();
   const kept = [lines[0]];
@@ -53,9 +79,9 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
   for (const line of lines.slice(1)) {
     const m = line.match(/^\s*(\d+)[\)\.]\s*(.*)$/);
     if (m) {
-      const key = norm(m[2]);
-      if (seen.has(key)) { itemsDeduped++; continue; }
-      seen.add(key); n++;
+      const k = norm(m[2]);
+      if (seen.has(k)) { itemsDeduped++; continue; }
+      seen.add(k); n++;
       kept.push(`${n}) ${m[2]}`);
     } else kept.push(line);
   }
@@ -63,7 +89,7 @@ for (const s of sheet) for (const b of (s.blocks || [])) {
   if (t !== before) { b.t = t; notesRemoved++; }
 }
 
-// ---------- 2. rebuild reorder / punctuate blocks from rows ----------
+// ---------- 2. rebuild reorder / punctuate blocks from the rows ----------
 function rowsOnPage(page) {
   const seen = new Set();
   return rows.map((r, i) => ({ r, i }))
@@ -111,27 +137,25 @@ for (const s of sheet) {
       const have = countItems(entry.b.t);
       if (items.length < have) return;
       const title = String(entry.b.t).split('\n')[0].trim();
-      const rebuiltText = title + '\n' + items.map((q, i2) => `${i2 + 1}) ${q}`).join('\n');
-      if (rebuiltText === String(entry.b.t)) return;
+      const next = title + '\n' + items.map((q, i2) => `${i2 + 1}) ${q}`).join('\n');
+      if (next === String(entry.b.t)) return;
       itemsAdded += Math.max(0, items.length - have);
-      entry.b.t = rebuiltText;
+      entry.b.t = next;
       rebuilt++;
     });
   }
 }
 
 // ---------- 3. rebuild word-box (cloze) blocks from the rows ----------
-// each passage is its own exercise: group the page's gap rows by their word list AND their tag,
-// then pair the page's word-box cards with those groups in page order.
 let clozeRebuilt = 0, clozeUnmatched = 0;
 for (const s of sheet) {
   const byPage = new Map();
-  for (const b of (s.blocks || [])) {
-    if (!isWordBox(b.t)) continue;
-    const page = pageOf(b.h); if (!page) continue;
+  (s.blocks || []).forEach((b, i) => {
+    if (!isWordBox(b.t)) return;
+    const page = pageOf(b.h); if (!page) return;
     if (!byPage.has(page)) byPage.set(page, []);
     byPage.get(page).push(b);
-  }
+  });
   for (const [page, list] of byPage) {
     const groups = [];
     const seen = new Map();
@@ -142,24 +166,18 @@ for (const s of sheet) {
       groups[seen.get(k)].push(r);
     }
     const used = new Set();
-    const pickFor = (b) => {
-      const m = String(b.t).match(/\[([^\]]*\|[^\]]*)\]/);
-      const words = m ? m[1].split('|').map(norm).sort().join('|') : '';
-      for (let i = 0; i < groups.length; i++) {
-        if (used.has(i)) continue;
-        if (groups[i][0].o.map(norm).sort().join('|') === words) return i;
-      }
-      for (let i = 0; i < groups.length; i++) if (!used.has(i)) return i;
-      return -1;
-    };
-    // first pass: match by word list, second pass: leftovers in order
+    const wordKey = b => { const m = String(b.t).match(/\[([^\]]*\|[^\]]*)\]/); return m ? m[1].split('|').map(norm).sort().join('|') : ''; };
     for (const b of list) {
-      const gi = pickFor(b);
+      // pair the card with its own passage: the word list decides, and a used group is never reused
+      let gi = -1;
+      const w = wordKey(b);
+      for (let i = 0; i < groups.length; i++) if (!used.has(i) && groups[i][0].o.map(norm).sort().join('|') === w) { gi = i; break; }
+      if (gi < 0) for (let i = 0; i < groups.length; i++) if (!used.has(i)) { gi = i; break; }
       if (gi < 0) { clozeUnmatched++; continue; }
       used.add(gi);
       const mine = groups[gi];
       const printedGaps = countGaps(String(b.t).replace(/\[[^\]]*\]/, ''));
-      if (mine.length < printedGaps) continue;   // never print fewer gaps than the book page has
+      if (mine.length < printedGaps) continue;
       const title = String(b.t).split('\n')[0].trim();
       let n = 0;
       const passage = mine.map(r => String(r.q).replace(/(_{3,}|\.{4,})/g, () => `(${++n}) .............`)).join(' ');
@@ -169,15 +187,30 @@ for (const s of sheet) {
   }
 }
 
-// ---------- 3b. where the key holds more items than the card prints, print the key's items ----------
+// ---------- 4. passage patches from the content side ----------
+const patched = [], patchMissed = [];
+for (const pt of patchFile) {
+  const page = String(pt.printed_page || pageOf(pt.h));
+  let best = null, bestScore = -1;
+  for (const s2 of sheet) for (const b of (s2.blocks || [])) {
+    if (pageOf(b.h) !== page || !isWordBox(b.t)) continue;
+    const sc = overlap(pt.old_t, b.t);
+    if (sc > bestScore) { bestScore = sc; best = b; }
+  }
+  if (!best) { patchMissed.push(pt.id); continue; }
+  best.t = pt.t;
+  patched.push(pt.id);
+}
+
+// ---------- 5. where the key holds more items than the card prints, print the key's items ----------
 let keyPrinted = 0;
 for (const s of sheet) {
   const kindCount = new Map();
   (s.blocks || []).forEach(b => { const k = kindOf(b.t); if (k) { const p = pageOf(b.h) || '?'; kindCount.set(p + '|' + k, (kindCount.get(p + '|' + k) || 0) + 1); } });
   (s.blocks || []).forEach((b, i) => {
     const kind = kindOf(b.t); if (!kind) return;
-    if (kindCount.get((pageOf(b.h) || '?') + '|' + kind) !== 1) return;  // several cards of this kind on the page: their keys overlap, leave the print alone
-    const entries = ans[s.n + '.' + i] || [];
+    if (kindCount.get((pageOf(b.h) || '?') + '|' + kind) !== 1) return;
+    const entries = keyEntries[s.n][i] || [];
     if (entries.length <= countItems(b.t)) return;
     const title = String(b.t).split('\n')[0].trim();
     b.t = title + '\n' + entries.map((e, j) => `${j + 1}) ${String(e.q).replace(/^\s*\d+[\.\)]\s*/, '')}`).join('\n');
@@ -185,67 +218,72 @@ for (const s of sheet) {
   });
 }
 
-// ---------- 4. group labels from the rows ----------
+// ---------- 6. group labels from the rows ----------
 const groupByRow = new Map();
 for (const r of rows) if (r.group) { const k = norm(r.q); if (k && !groupByRow.has(k)) groupByRow.set(k, String(r.group)); }
 let labelled = 0;
 for (const s of sheet) {
-  for (const b of (s.blocks || [])) {
-    const entries = ans[s.n + '.' + (s.blocks || []).indexOf(b)] || [];
+  (s.blocks || []).forEach((b, i) => {
     const found = new Set();
-    for (const e of entries) { const g = groupByRow.get(norm(e.q)); if (g) found.add(g); }
+    for (const e of (keyEntries[s.n][i] || [])) { const g = groupByRow.get(norm(e.q)); if (g) found.add(g); }
     for (const line of String(b.t).split('\n')) {
       const m = line.match(/^\s*\d+[\)\.]\s*(.*)$/);
       if (m) { const g = groupByRow.get(norm(m[1])); if (g) found.add(g); }
     }
-    if (found.size !== 1) continue;
+    if (found.size !== 1) return;
     const g = [...found][0];
-    if (String(b.h).includes(g)) continue;
+    if (String(b.h).includes(g)) return;
     b.h = String(b.h).replace(/\s*·\s*Group \([A-C]\)\s*$/, '') + ' · ' + g;
     labelled++;
-  }
+  });
 }
 
-// ---------- 5. drop duplicate cards, then renumber keys ----------
+// ---------- 7. drop duplicate cards, keeping each key with its own card ----------
 let dropped = 0;
 for (const s of sheet) {
   const seen = new Map();
-  const keep = [];
-  const oldIndex = [];
+  const keep = [], keepKey = [];
   (s.blocks || []).forEach((b, i) => {
     const k = norm(String(b.t).replace(/\n/g, ' '));
     if (seen.has(k)) { dropped++; return; }
     seen.set(k, i);
-    keep.push(b); oldIndex.push(i);
+    keep.push(b); keepKey.push(keyEntries[s.n][i] || null);
   });
   s.blocks = keep;
-  s.__oldIndex = oldIndex;
-}
-const newAns = {};
-for (const s of sheet) {
-  const old = s.__oldIndex;
-  (s.blocks || []).forEach((b, i) => {
-    const from = ans[s.n + '.' + old[i]];
-    if (from) newAns[s.n + '.' + i] = from;
-  });
-  delete s.__oldIndex;
-}
-for (const k of Object.keys(newAns)) {
-  newAns[k] = newAns[k].map(e => ({ ...e, q: String(e.q).replace(/^\s*\d+[\.\)]\s*/, '') }));
+  keyEntries[s.n] = keepKey;
 }
 
+const newAns = {};
+for (const s of sheet) (s.blocks || []).forEach((b, i) => {
+  const e = keyEntries[s.n][i];
+  if (e) newAns[s.n + '.' + i] = e.map(x => ({ ...x, q: String(x.q).replace(/^\s*\d+[\.\)]\s*/, '') }));
+});
+
+// ---------- 8. report ----------
 const blocks = sheet.reduce((a, x) => a + (x.blocks || []).length, 0);
 const entries = Object.values(newAns).reduce((a, x) => a + x.length, 0);
 const single = [];
 for (const s of sheet) for (const b of (s.blocks || [])) {
   if (!kindOf(b.t)) continue;
-  const id = s.n + '.' + (s.blocks || []).indexOf(b);
-  if (countItems(b.t) < 2) single.push(id);
+  if (countItems(b.t) < 2) single.push(s.n + '.' + (s.blocks || []).indexOf(b));
 }
+const wbCheck = [];
+let wbCards = 0;
+for (const s of sheet) (s.blocks || []).forEach((b, i) => {
+  if (!isWordBox(b.t)) return;
+  wbCards++;
+  const blanks = countGaps(String(b.t).replace(/\[[^\]]*\]/, ''));
+  const qs = (newAns[s.n + '.' + i] || []).filter(e => /_{3,}|\\.{4,}/.test(String(e.q))).length;
+  if (blanks !== qs) wbCheck.push({ id: s.n + '.' + i, page: pageOf(b.h), blanks, questions: qs });
+});
 console.log(JSON.stringify({
-  blocks, entries, keyedBlocks: Object.keys(newAns).length,
-  notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, labelled, dropped,
-  guardSingleItemBlocks: single.length, guardIds: single
+  blocks, keyedBlocks: Object.keys(newAns).length, entries,
+  keyMapped, keyUnmapped,
+  notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
+  passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
+  keyPrinted, labelled, dropped,
+  guardSingleItemBlocks: single.length, guardIds: single,
+  wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
 
 if (write) {
