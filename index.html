@@ -592,4 +592,66 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   window.addEventListener('hashchange',function(){setTimeout(tick,400)});
 })();
 </script>
+<script>
+/* v470: put the two primary grades on the home page, plainly named, so a visitor does not have
+   to know the route. Tapping one remembers the choice and, once the pupil is signed in, opens
+   that grade. */
+(function(){
+  var GRADES=[['رابعة ابتدائي','#/prim4'],['خامسة ابتدائي','#/prim5']];
+  var KEY='fasluna:pick';
+  function onHome(){var h=location.hash||'';return h===''||h==='#'||h==='#/'}
+  function signedIn(){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k.indexOf('profiles/')>=0)return true}}catch(e){}return false}
+  function strip(){
+    var w=document.createElement('div');
+    w.id='home-grades';
+    w.setAttribute('dir','rtl');
+    w.style.cssText='margin:14px 0 6px;padding:14px 12px;border-radius:18px;background:#f3f0ff;border:1px solid #d0bfff';
+    var h=document.createElement('div');
+    h.textContent='اختار صفك';
+    h.style.cssText='font:800 16px system-ui;color:#5f3dc4;margin-bottom:10px;text-align:center';
+    w.appendChild(h);
+    var row=document.createElement('div');
+    row.style.cssText='display:flex;gap:10px;justify-content:center;flex-wrap:wrap';
+    GRADES.forEach(function(g){
+      var b=document.createElement('a');
+      b.href=g[1];
+      b.textContent=g[0];
+      b.style.cssText='display:inline-block;padding:12px 18px;border-radius:14px;background:#7048e8;color:#fff;font:800 16px system-ui;text-decoration:none';
+      b.addEventListener('click',function(){try{localStorage.setItem(KEY,g[1])}catch(e){}});
+      row.appendChild(b);
+    });
+    w.appendChild(row);
+    return w;
+  }
+  function place(){
+    if(!onHome()){var old=document.getElementById('home-grades');if(old)old.remove();return}
+    if(document.getElementById('home-grades'))return;
+    var nodes=[].slice.call(document.querySelectorAll('h1,h2,h3,div,p'));
+    var anchor=null;
+    for(var i=0;i<nodes.length;i++){
+      var t=(nodes[i].textContent||'').trim();
+      if(t.indexOf('أهلاً بيك')===0||t.indexOf('أهلاً بيك')>=0){anchor=nodes[i];break}
+    }
+    var host=anchor;
+    while(host&&host.parentElement&&host.parentElement!==document.body){host=host.parentElement}
+    if(anchor&&anchor.parentElement){
+      var target=anchor;
+      while(target.parentElement&&target.parentElement!==document.body&&!target.parentElement.querySelector('input'))target=target.parentElement;
+      target.parentElement.insertBefore(strip(),target);
+      return;
+    }
+    var main=document.querySelector('main')||document.body;
+    main.insertBefore(strip(),main.firstChild);
+  }
+  function resume(){
+    if(!onHome()||!signedIn())return;
+    var pick=null;try{pick=localStorage.getItem(KEY)}catch(e){}
+    if(pick){try{localStorage.removeItem(KEY)}catch(e){}location.hash=pick}
+  }
+  function tick(){place();resume()}
+  setTimeout(tick,900);setTimeout(tick,2200);setTimeout(tick,4000);
+  window.addEventListener('hashchange',function(){setTimeout(tick,400)});
+  try{new MutationObserver(function(){if(!document.getElementById('home-grades')&&onHome())setTimeout(tick,200)}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+})();
+</script>
 </body></html>
