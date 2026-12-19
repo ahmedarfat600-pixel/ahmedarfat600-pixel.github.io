@@ -37,7 +37,10 @@ const origText = new Map();
 for (const s of sheet) for (const b of (s.blocks || [])) origText.set(b, String(b.t));
 
 // ---------- 0. attach the key to blocks by content ----------
-// keyEntries[i] holds the entries for sheet block i
+// Ids drift whenever a card is dropped or rewritten, so each key is matched to the card whose text
+// it actually belongs to: same kind of exercise, the passage's opening sentence counts double, and
+// a tie goes to the card nearest the key's own id.
+const cosine = (a, b) => { const A = toks(a), B = toks(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.sqrt(Math.max(1, A.size) * Math.max(1, B.size)); };
 const keyEntries = sheet.map(s => (s.blocks || []).map(() => null));
 let keyMapped = 0, keyUnmapped = [];
 for (const s of sheet) {
@@ -46,13 +49,21 @@ for (const s of sheet) {
   const pairs = [];
   for (const id of ids) {
     const entries = keyFile[id];
+    if (!Array.isArray(entries) || !entries.length) continue;
+    const keyIdx = Number(String(id).split('.')[1]);
+    const hasGap = entries.some(e => /_{3,}|\.{4,}/.test(String(e.q)) && Array.isArray(e.o) && e.o.length > 1);
+    const allW = entries.every(e => e.k === 'w' && !Array.isArray(e.o));
+    const isOrder = allW && entries.some(e => / \/ /.test(String(e.q)));
+    const kindFilter = hasGap ? (t => isWordBox(t)) : allW ? (t => kindOf(t) === (isOrder ? 'order' : 'punct')) : (() => true);
     for (const bl of blocks) {
-      let sc = 0;
-      for (const e of entries) { const v = overlap(e.q, bl.text); if (v > sc) sc = v; }
-      pairs.push({ id, i: bl.i, sc });
+      if (!kindFilter(bl.text)) continue;
+      let mx = 0;
+      for (const e of entries) { const v = cosine(e.q, bl.text); if (v > mx) mx = v; }
+      const first = cosine(entries[0].q, bl.text);
+      pairs.push({ id, i: bl.i, sc: 2 * first + mx, dist: Math.abs(bl.i - keyIdx) });
     }
   }
-  pairs.sort((a, b) => b.sc - a.sc);
+  pairs.sort((a, b) => (b.sc - a.sc) || (a.dist - b.dist));
   const usedK = new Set(), usedB = new Set();
   for (const p of pairs) {
     if (p.sc < 0.4) continue;
@@ -60,6 +71,25 @@ for (const s of sheet) {
     usedK.add(p.id); usedB.add(p.i);
     keyEntries[s.n][p.i] = keyFile[p.id];
     keyMapped++;
+  }
+  // second pass: a key still unplaced goes to a card of the same shape whose gap count matches
+  for (const id of ids) {
+    if (usedK.has(id)) continue;
+    const entries = keyFile[id];
+    if (!Array.isArray(entries) || !entries.length) continue;
+    const keyIdx = Number(String(id).split('.')[1]);
+    const want = entries.filter(e => /_{3,}|\.{4,}/.test(String(e.q))).length;
+    let best = null, bestSc = 0.3;
+    for (const bl of blocks) {
+      if (usedB.has(bl.i)) continue;
+      if (!/\[[^\]]*\|[^\]]*\]/.test(bl.text)) continue;
+      if (countGaps(String(bl.text).replace(/\[[^\]]*\]/, '')) !== want) continue;
+      let sc = 0;
+      for (const e of entries) { const v = cosine(e.q, bl.text); if (v > sc) sc = v; }
+      sc += cosine(entries[0].q, bl.text);
+      if (sc > bestSc) { bestSc = sc; best = bl; }
+    }
+    if (best) { usedK.add(id); usedB.add(best.i); keyEntries[s.n][best.i] = entries; keyMapped++; }
   }
   for (const id of ids) if (!usedK.has(id)) keyUnmapped.push(id);
 }
