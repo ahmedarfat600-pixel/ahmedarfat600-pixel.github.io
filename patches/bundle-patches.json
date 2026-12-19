@@ -1479,7 +1479,7 @@
   {
    "id": "no-notbuilt-box-in-pupil-view",
    "file": "assets/main-50be02fd.js",
-   "before": "if(kind===\"notbuilt\"){",
+   "before": "if(kind===\"notbuilt\"){const RL=",
    "after": "if(kind===\"notbuilt\"){return null;const RL=s=>{const m={\"listening task, needs the book's audio\":\"مهمة استماع، محتاجة صو",
    "note": "v488: the not-built box, which listed missing items with an internal reason each, is no longer rendered in the pupil view. The notbuilt JSON stays in the data for the teacher."
   }
