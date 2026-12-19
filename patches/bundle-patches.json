@@ -1468,6 +1468,20 @@
    "before": "e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[\"l\"+i]:!st2[\"l\"+i]}),children:st2[\"l\"+i]?\"إخفاء النص (للمدرس)\":\"النص (للمدرس)\"})",
    "after": "children:\"▶ اسمع\"}),x.audio_seconds?e.jsx(\"span\",{className:\"hub-empty\",style:{margin:0},children:x.audio_seconds+\" ثانية\"}):null,null]}),null,tf.length?tf.map((y,j)=>e.jsxs(\"div\",{className:\"hub-q\",s",
    "note": "v487: the listening row no longer offers the teacher-only script toggle or prints x.script to a pupil; the row keeps the audio play button only."
+  },
+  {
+   "id": "no-not-printed-tail",
+   "file": "assets/main-50be02fd.js",
+   "before": "x.printed===!1?\" · مش مطبوع في الدليل\":\"\"",
+   "after": "pg(x.sb),\"\"]}),e.jsx(\"div\",{dir:\"ltr\",className:\"hub-en\",children:x.q}),e.jsxs(\"div\",{dir:\"ltr\",style:{display:\"flex\",gap:8,marginTop:8,alig",
+   "note": "v488: a passages row no longer appends the app's own \"not printed in the guide\" tail to its page line."
+  },
+  {
+   "id": "no-notbuilt-box-in-pupil-view",
+   "file": "assets/main-50be02fd.js",
+   "before": "if(kind===\"notbuilt\"){",
+   "after": "if(kind===\"notbuilt\"){return null;const RL=s=>{const m={\"listening task, needs the book's audio\":\"مهمة استماع، محتاجة صو",
+   "note": "v488: the not-built box, which listed missing items with an internal reason each, is no longer rendered in the pupil view. The notbuilt JSON stays in the data for the teacher."
   }
  ]
 }
