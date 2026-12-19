@@ -1482,6 +1482,13 @@
    "before": "if(kind===\"notbuilt\"){const RL=",
    "after": "if(kind===\"notbuilt\"){return null;const RL=s=>{const m={\"listening task, needs the book's audio\":\"مهمة استماع، محتاجة صو",
    "note": "v488: the not-built box, which listed missing items with an internal reason each, is no longer rendered in the pupil view. The notbuilt JSON stays in the data for the teacher."
+  },
+  {
+   "id": "sheet-promise-matches-what-is-offered",
+   "file": "assets/main-50be02fd.js",
+   "before": "e.jsx(E,{children:\"ده محتوى كتاب «Performance Tasks and Assessments» زي ما هو، من غير إجابات لأن الكتاب مفيهوش مفتاح إجابات.",
+   "after": "الأوراق هنا للطباعة والمراجعة بس دلوقتي، من غير تصحيح تلقائي، لأن مفتاح إجابات الكتاب لسه مش متضاف. افتح الدرس واضغط «اط",
+   "note": "v493: the booklet page now promises self-correcting interactive sheets only when the answer key has entries; with an empty key it says the sheets are print-only. Restores itself when the Grade 5 key lands."
   }
  ]
 }
