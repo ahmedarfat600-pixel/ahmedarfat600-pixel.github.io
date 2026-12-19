@@ -627,10 +627,10 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     if(!onHome()){var old=document.getElementById('home-grades');if(old)old.remove();return}
     if(document.getElementById('home-grades'))return;
     var nodes=[].slice.call(document.querySelectorAll('h1,h2,h3,div,p'));
-    var anchor=null;
+    var anchor=null,bestLen=1e9;
     for(var i=0;i<nodes.length;i++){
       var t=(nodes[i].textContent||'').trim();
-      if(/^(أهلاً|اهلا|أهلا)/.test(t)||t.indexOf('سجّل دخولك')>=0){anchor=nodes[i];break}
+      if((/^(أهلاً|اهلا|أهلا)/.test(t)||t.indexOf('سجّل دخولك')>=0)&&t.length<bestLen){anchor=nodes[i];bestLen=t.length}
     }
     var host=anchor;
     while(host&&host.parentElement&&host.parentElement!==document.body){host=host.parentElement}
