@@ -1646,5 +1646,120 @@
   "ln": null,
   "tag": "General Exercises on Lessons 4&5 · MA22",
   "src": "w:MA22"
+ },
+ {
+  "u": 5,
+  "l": "4-5",
+  "prompt": "Write a paragraph of about FORTY (40) words using the following guiding elements: Treasures of Egypt - name the famous treasures - why they are important - how we can keep them safe",
+  "elements": [
+   "Treasures of Egypt",
+   "why they are important",
+   "how we can keep them safe"
+  ],
+  "model": [
+   "Egypt has many famous treasures, like the Pyramids, the Nile and the gold of its deserts.",
+   "They are important because they bring tourists and help our country grow.",
+   "We can keep them safe by not damaging them and by keeping our country clean."
+  ],
+  "sb": "MA52",
+  "section": "General Exercises on Lessons 4&5",
+  "model_source": "written for the app from the printed guiding elements (the ministry book prints no model paragraph)",
+  "auto_marked": false,
+  "ln": null,
+  "tag": "General Exercises on Lessons 4&5 · MA52",
+  "src": "w:MA52"
+ },
+ {
+  "u": 6,
+  "l": "0",
+  "prompt": "Write a paragraph of about FORTY (40) words using the following guiding elements: nice experience, new place, happy - \"A journey to a place you like\"",
+  "elements": [
+   "nice experience",
+   "new place",
+   "happy"
+  ],
+  "title": "A journey to a place you like",
+  "model": [
+   "Last year I had a nice experience when I travelled to a new place by the sea.",
+   "The weather was warm and the people were kind, so I felt very happy there.",
+   "I want to go back again one day because I loved that journey."
+  ],
+  "sb": "MA59",
+  "section": "General Exercises on the story",
+  "model_source": "written for the app from the printed guiding elements (the ministry book prints no model paragraph)",
+  "auto_marked": false,
+  "ln": null,
+  "tag": "General Exercises on the story · MA59",
+  "src": "w:MA59"
+ },
+ {
+  "u": 6,
+  "l": "0",
+  "prompt": "Write a paragraph of about FORTY (40) words using the following guiding elements: new experience, interesting place, good weather - \"A journey to an amazing place\"",
+  "elements": [
+   "new experience",
+   "interesting place",
+   "good weather"
+  ],
+  "title": "A journey to an amazing place",
+  "model": [
+   "I had a new experience when I visited an interesting place with my family.",
+   "The weather was good and we walked around all day without getting tired.",
+   "It was an amazing journey, and I hope to visit it again next year."
+  ],
+  "sb": "MA59",
+  "section": "General Exercises on the story",
+  "model_source": "written for the app from the printed guiding elements (the ministry book prints no model paragraph)",
+  "auto_marked": false,
+  "ln": null,
+  "tag": "General Exercises on the story · MA59",
+  "src": "w:MA59"
+ },
+ {
+  "u": 6,
+  "l": "0",
+  "prompt": "Write a paragraph of about FORTY (40) words using the following guiding elements: new experience, friends, interesting - \"A journey to a favorite place\"",
+  "elements": [
+   "new experience",
+   "friends",
+   "interesting"
+  ],
+  "title": "A journey to a favorite place",
+  "model": [
+   "My favorite place is a small village near the sea, and I go there with my friends.",
+   "Every visit is a new experience because we always find something interesting to do.",
+   "We swim, play and take photos, and we come home with many happy memories."
+  ],
+  "sb": "MA59",
+  "section": "General Exercises on the story",
+  "model_source": "written for the app from the printed guiding elements (the ministry book prints no model paragraph)",
+  "auto_marked": false,
+  "ln": null,
+  "tag": "General Exercises on the story · MA59",
+  "src": "w:MA59"
+ },
+ {
+  "u": 6,
+  "l": "0",
+  "prompt": "Write a paragraph of about FORTY (40) words using the following guiding elements: Give us oxygen - Make shade - Give food - Make places beautiful - \"Trees are important\"",
+  "elements": [
+   "Give us oxygen",
+   "Make shade",
+   "Give food",
+   "Make places beautiful"
+  ],
+  "title": "Trees are important",
+  "model": [
+   "Trees are important because they give us oxygen to breathe and make shade on hot days.",
+   "They give us food like fruit and nuts, and they make places beautiful.",
+   "We should plant more trees and take care of them."
+  ],
+  "sb": "MA66",
+  "section": "General Exercises on the story",
+  "model_source": "written for the app from the printed guiding elements (the ministry book prints no model paragraph)",
+  "auto_marked": false,
+  "ln": null,
+  "tag": "General Exercises on the story · MA66",
+  "src": "w:MA66"
  }
 ]

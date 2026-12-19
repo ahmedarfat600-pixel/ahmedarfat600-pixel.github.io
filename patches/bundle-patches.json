@@ -1461,6 +1461,13 @@
    "before": "className:\"hub-qtitle\",children:[e.jsx(\"span\",{className:\"hub-badge\",children:x+1}),e.jsx(\"bdi\",{dir:\"ltr\",className:\"hub-en\",children:x.q})]",
    "after": "ildren:x.i+1}),x&&x.src?e.jsx(\"span\",{className:\"hub-badge\",style:{background:\"#e8590c\",color:\"#fff\",fontSize:12,padding:\"3px 9px\",borderRadius:9,whiteSpace:\"nowrap\",width:\"auto\",height:\"auto\",minWidth:0,lineHeight:1.5},children:\"من الوزارة\"+(String(x.src).replace(/^w\\s*[:·\\-–]?\\s*/i,\"\")?\" · \"+String(x.src).replace(/^w\\s*[:·\\-–]?\\s*/i,\"\"):\"\")}):null,e.jsx(\"bdi\",{dir:\"ltr\",className:\"hub-en\",childr",
    "note": "v480: question-row number badges also render a من الوزارة badge from the row object when it carries src; the page code after the w prints after the label. 13 sites (4 with the x row variable, 7 with m, 1 with y, 1 with x.i). Replaces the page-script attempt v476/v477."
+  },
+  {
+   "id": "no-teacher-script-in-listening",
+   "file": "assets/main-50be02fd.js",
+   "before": "e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[\"l\"+i]:!st2[\"l\"+i]}),children:st2[\"l\"+i]?\"إخفاء النص (للمدرس)\":\"النص (للمدرس)\"})",
+   "after": "children:\"▶ اسمع\"}),x.audio_seconds?e.jsx(\"span\",{className:\"hub-empty\",style:{margin:0},children:x.audio_seconds+\" ثانية\"}):null,null]}),null,tf.length?tf.map((y,j)=>e.jsxs(\"div\",{className:\"hub-q\",s",
+   "note": "v487: the listening row no longer offers the teacher-only script toggle or prints x.script to a pupil; the row keeps the audio play button only."
   }
  ]
 }
