@@ -560,4 +560,36 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   },true);
 })();
 </script>
+<script>
+/* v469: tell the service worker which grade this pupil is in, so only that grade's data is
+   precached. Opening the other grade caches it on demand. */
+(function(){
+  function currentGrade(){
+    try{
+      for(var i=0;i<localStorage.length;i++){
+        var k=localStorage.key(i);var v=localStorage.getItem(k)||'';
+        if(k.indexOf('profiles/')>=0){var m=v.match(/"grade"\s*:\s*"(prim\d)"/);if(m)return m[1]}
+      }
+    }catch(e){}
+    return null;
+  }
+  function hashGrade(){var m=(location.hash||'').match(/#\/(prim\d)\b/);return m?m[1]:null}
+  function send(g){
+    if(!g)return;
+    try{
+      if(navigator.serviceWorker&&navigator.serviceWorker.controller){
+        navigator.serviceWorker.controller.postMessage({type:'cache-grade',grade:g});
+      }
+    }catch(e){}
+  }
+  var last='';
+  function tick(){
+    var g=hashGrade()||currentGrade();
+    if(g&&g!==last){last=g;send(g)}
+  }
+  if(navigator.serviceWorker){navigator.serviceWorker.ready.then(function(){tick()}).catch(function(){})}
+  setTimeout(tick,1200);setTimeout(tick,3500);
+  window.addEventListener('hashchange',function(){setTimeout(tick,400)});
+})();
+</script>
 </body></html>
