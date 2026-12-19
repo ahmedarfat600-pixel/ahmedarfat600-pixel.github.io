@@ -247,6 +247,15 @@ for (const s of sheet) {
   });
 }
 
+// ---------- 6b. a title is only the printed page and the book's own heading ----------
+const TITLE_NOTE = /\(\s*(?:headed|headed on the page|sic|note|our note|recorded|platform|not built|continues|printed)[^)]*\)/gi;
+let titlesCleaned = 0;
+for (const s of sheet) for (const b of (s.blocks || [])) {
+  const before = String(b.h);
+  const after = before.replace(TITLE_NOTE, '').replace(/\s{2,}/g, ' ').replace(/\s+·\s*$/, '').trim();
+  if (after !== before) { b.h = after; titlesCleaned++; }
+}
+
 // ---------- 7. drop duplicate cards, keeping each key with its own card ----------
 let dropped = 0;
 for (const s of sheet) {
@@ -290,7 +299,7 @@ console.log(JSON.stringify({
   keyMapped, keyUnmapped,
   notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
   passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
-  keyPrinted, labelled, dropped,
+  keyPrinted, labelled, titlesCleaned, dropped,
   guardSingleItemBlocks: single.length, guardIds: single,
   wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
