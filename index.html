@@ -630,7 +630,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var anchor=null;
     for(var i=0;i<nodes.length;i++){
       var t=(nodes[i].textContent||'').trim();
-      if(t.indexOf('أهلاً بيك')===0||t.indexOf('أهلاً بيك')>=0){anchor=nodes[i];break}
+      if(/^(أهلاً|اهلا|أهلا)/.test(t)||t.indexOf('سجّل دخولك')>=0){anchor=nodes[i];break}
     }
     var host=anchor;
     while(host&&host.parentElement&&host.parentElement!==document.body){host=host.parentElement}
