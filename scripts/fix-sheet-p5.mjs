@@ -388,6 +388,30 @@ for (const s of sheet) (s.blocks || []).forEach((b, i) => {
   if (e) newAns[s.n + '.' + i] = e.map(x => ({ ...x, q: String(x.q).replace(/^\s*\d+[\.\)]\s*/, '') }));
 });
 
+// ---------- 7b. a gap question must not print the answer to its sibling ----------
+// where one item's stem spells out another item's answer, the sibling's blank prints as dots,
+// exactly as the page prints it.
+let stemsMasked = 0;
+for (const s of sheet) (s.blocks || []).forEach((b, i) => {
+  const e = newAns[s.n + '.' + i];
+  if (!e || e.length < 2) return;
+  const box = String(b.t).match(/\[([^\]]*\|[^\]]*)\]/);
+  if (!box) return;
+  const words = box[1].split('|').map(x => x.trim().toLowerCase()).filter(Boolean);
+  const answers = e.map(x => Array.isArray(x.o) && x.o.length ? String(x.o[x.a] || '').trim() : '').filter(Boolean);
+  e.forEach((it, j) => {
+    let q = String(it.q);
+    for (const a of answers) {
+      if (!a || a.length < 3) continue;
+      if (String(it.o && it.o[it.a] || '').trim().toLowerCase() === a.toLowerCase()) continue;   // its own answer is not in its stem
+      if (!words.includes(a.toLowerCase())) continue;
+      const re = new RegExp('(^|[^A-Za-z])' + a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?=[^A-Za-z]|$)', 'i');
+      if (re.test(q)) { q = q.replace(re, (m0, pre) => pre + '…………'); stemsMasked++; }
+    }
+    if (q !== String(it.q)) it.q = q;
+  });
+});
+
 // ---------- 8. report ----------
 const blocks = sheet.reduce((a, x) => a + (x.blocks || []).length, 0);
 const entries = Object.values(newAns).reduce((a, x) => a + x.length, 0);
@@ -410,7 +434,7 @@ console.log(JSON.stringify({
   keyMapped, keyUnmapped,
   notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
   passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
-  keyPrinted, keysMoved, labelled, titlesCleaned, dropped,
+  keyPrinted, keysMoved, stemsMasked, labelled, titlesCleaned, dropped,
   guardSingleItemBlocks: single.length, guardIds: single,
   wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
