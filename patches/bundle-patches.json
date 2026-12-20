@@ -1531,6 +1531,13 @@
    "reason": "Draws the instruction line above the items in the interactive view.",
    "before": "return e.jsxs(\"div\",{children:[e.jsx(\"div\",{className:\"hub-credit\",children:\"صح: \"+right",
    "after": "return e.jsxs(\"div\",{children:[instr?e.jsx(\"div\",{className:\"hub-credit\",dir:\"ltr\",style:{textAlign:\"left\",marginBottom:6,fontWeight:700},children:instr}):null,e.jsx(\"div\",{className:\"hub-credit\",children:\"صح: \"+right"
+  },
+  {
+   "id": "sw-register-versioned",
+   "file": "assets/main-50be02fd.js",
+   "reason": "Registers the worker under a per-release script URL with updateViaCache none, so an old worker cannot keep answering out of the HTTP cache, and rechecks on tab focus.",
+   "before": "navigator.serviceWorker.register(\"/sw.js\").catch(()=>{})",
+   "after": "navigator.serviceWorker.register(\"/sw.js?v=\"+(window.__V||\"0\"),{updateViaCache:\"none\"}).then(r=>{try{r.update()}catch(e){}}).catch(()=>{});document.addEventListener(\"visibilitychange\",function(){if(!document.hidden)try{navigator.serviceWorker.getRegistration().then(r=>{if(r)r.update()})}catch(e){}})"
   }
  ]
 }

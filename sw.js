@@ -1,4 +1,4 @@
-const C='fasluna-v517';
+const C='fasluna-v518';
 const AV='3';                       // audio cache version. Bump ONLY when audio bytes change.
 const A='fasluna-audio-'+AV;
 const ACHG=['/words/club.mp3','/words/dolphins.mp3','/words/falcon.mp3','/words/fossils.mp3','/words/jupiter.mp3','/words/leaky.mp3','/words/lizard.mp3','/words/mercury.mp3','/words/neptune.mp3','/words/pigeon.mp3','/words/sandstorm.mp3','/words/saturn.mp3','/words/skating.mp3','/words/thunderstorm.mp3','/words/uranus.mp3','/words/wildfires.mp3'];   // audio files whose bytes changed since the previous AV        // audio lives in its own cache so a shell bump never re-downloads it
@@ -70,21 +70,11 @@ async function cacheGrade(g){try{const c=await caches.open(C);await addAllRF(c,S
 // ---- prune: old shells are drained (audio entries are no longer kept there),
 //      the current audio cache and one previous one are kept for rollback ----
 async function prune(){try{
-  const ks=await caches.keys();
-  const nc=await caches.open(C);
-  const have=new Set((await nc.keys()).map(r=>new URL(r.url).pathname));
-  for(const k of ks){
-    if(k===C||k===A||k==='fasluna-peer')continue;
-    if(AUDIO_RE.test(k))continue;                       // handled below
-    if(!/^fasluna-v\d+$/.test(k))continue;              // never delete caches we do not own
-    const oc=await caches.open(k);const rs=await oc.keys();let keep=0;
-    for(const r of rs){const p=new URL(r.url).pathname;
-      if(p.startsWith('/audio/')||p.startsWith('/words/')){await oc.delete(r);continue}   // audio belongs to A now
-      if(!have.has(p)&&!/^\/assets\/main-/.test(p)&&p!=='/'&&p!=='/index.html')keep++;else await oc.delete(r)}
-    if(!keep)await caches.delete(k)
-  }
-  const old=(await caches.keys()).filter(k=>AUDIO_RE.test(k)&&k!==A).sort();
-  while(old.length>1){await caches.delete(old.shift())}
+  // one release owns the shell: every cache that is not the current shell, the current
+  // audio cache or the peer-audio cache is deleted on activate. An old release therefore
+  // cannot keep answering a returning pupil after the new worker takes over.
+  const keep={};keep[C]=1;keep[A]=1;keep['fasluna-peer']=1;
+  for(const k of await caches.keys()){if(!keep[k])await caches.delete(k)}
 }catch(_){}}
 self.addEventListener('activate',e=>{e.waitUntil(prune().then(()=>self.clients.claim()))});
 
