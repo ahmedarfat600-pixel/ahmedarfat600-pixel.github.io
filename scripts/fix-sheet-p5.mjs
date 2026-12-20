@@ -299,6 +299,32 @@ for (const s of sheet) {
   }
 }
 
+// ---------- 4c. a reorder card is rebuilt from its own printed page's rows ----------
+// the content side left some reorder cards holding a single stray item, or the exercise's own
+// instruction line, with no key at all. The page's rows are the truth: same printed page,
+// slash-separated, no options. Only a page with one reorder card is touched.
+let reorderRebuilt = [];
+for (const s of sheet) {
+  const orderBlocks = (s.blocks || []).filter(b => kindOf(b.t) === 'order' && pageOf(b.h));
+  const perPage = new Map();
+  for (const b of orderBlocks) { const pg = pageOf(b.h); perPage.set(pg, (perPage.get(pg) || 0) + 1); }
+  (s.blocks || []).forEach((b, i) => {
+    if (kindOf(b.t) !== 'order') return;
+    const page = pageOf(b.h); if (!page) return;
+    if ((perPage.get(page) || 0) > 1) return;
+    const seen = new Set();
+    const items = rows
+      .filter(r => rowPage(r) === page && !hasOpts(r) && isSlash(r.q))
+      .map(r => ({ q: String(r.q).replace(/\s+/g, ' ').trim(), a: String(r.a || '').replace(/\s+/g, ' ').trim() }))
+      .filter(x => { const k = norm(x.q); if (!k || seen.has(k)) return false; seen.add(k); return true; });
+    if (items.length < 2) return;
+    const cur = (keyEntries[s.n][i] || []).length;
+    if (items.length <= cur) return;
+    keyEntries[s.n][i] = items.map(x => ({ k: 'f', q: x.q, a: [x.a] }));
+    reorderRebuilt.push(s.n + '.' + i + ' p' + page + ' ' + cur + '->' + items.length);
+  });
+}
+
 // ---------- 5. a punctuate or order card prints exactly the items its key holds ----------
 let keyPrinted = 0, cardsWithoutKey = [];
 for (const s of sheet) {
@@ -434,7 +460,7 @@ console.log(JSON.stringify({
   keyMapped, keyUnmapped,
   notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
   passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
-  keyPrinted, keysMoved, stemsMasked, labelled, titlesCleaned, dropped,
+  keyPrinted, keysMoved, stemsMasked, reorderRebuilt, labelled, titlesCleaned, dropped,
   guardSingleItemBlocks: single.length, guardIds: single,
   wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
