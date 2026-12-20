@@ -299,6 +299,23 @@ for (const s of sheet) {
   }
 }
 
+// ---------- 4b2. a card line the rows do not support is put back to the rows' wording ----------
+// printed 69 item 4 printed "We have a first lesson ... Monday." while the key, built from the page's
+// rows, said "We have a test ... Monday.". The card and the key must print the same sentence.
+const CARD_FIXES = [
+  { page: '69', from: 'We have a first lesson', to: 'We have a test' }
+];
+let cardFixes = 0;
+for (const s of sheet) {
+  for (const b of (s.blocks || [])) {
+    const pg = pageOf(b.h); if (!pg) continue;
+    for (const f of CARD_FIXES) {
+      if (f.page !== pg) continue;
+      if (String(b.t).includes(f.from)) { b.t = String(b.t).split(f.from).join(f.to); cardFixes++; }
+    }
+  }
+}
+
 // ---------- 4c. a reorder card is rebuilt from its own printed page's rows ----------
 // the content side left some reorder cards holding a single stray item, or the exercise's own
 // instruction line, with no key at all. The page's rows are the truth: same printed page,
@@ -505,7 +522,7 @@ console.log(JSON.stringify({
   keyMapped, keyUnmapped,
   notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
   passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
-  keyPrinted, keysMoved, stemsMasked, reorderRebuilt, keyRebuilt, kindFixed, labelled, titlesCleaned, dropped,
+  keyPrinted, keysMoved, stemsMasked, reorderRebuilt, keyRebuilt, cardFixes, kindFixed, labelled, titlesCleaned, dropped,
   guardSingleItemBlocks: single.length, guardIds: single,
   wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
