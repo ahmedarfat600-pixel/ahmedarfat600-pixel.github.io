@@ -303,7 +303,10 @@ for (const s of sheet) {
 // printed 69 item 4 printed "We have a first lesson ... Monday." while the key, built from the page's
 // rows, said "We have a test ... Monday.". The card and the key must print the same sentence.
 const CARD_FIXES = [
-  { page: '69', from: 'We have a first lesson', to: 'We have a test' }
+  { page: '69', from: 'We have a first lesson', to: 'We have a test' },
+  // printed 4: the warm-up box prints a second line under its question, "You are a ......",
+  // which the card did not carry at all. The page is the authority; the blank stays a blank.
+  { page: '4', from: "Do you know who I'm?", to: "Do you know who I'm?\nYou are a ......................" }
 ];
 let cardFixes = 0;
 for (const s of sheet) {
@@ -311,6 +314,7 @@ for (const s of sheet) {
     const pg = pageOf(b.h); if (!pg) continue;
     for (const f of CARD_FIXES) {
       if (f.page !== pg) continue;
+      if (String(b.t).includes(f.to)) continue;              // already applied, keep it idempotent
       if (String(b.t).includes(f.from)) { b.t = String(b.t).split(f.from).join(f.to); cardFixes++; }
     }
   }
