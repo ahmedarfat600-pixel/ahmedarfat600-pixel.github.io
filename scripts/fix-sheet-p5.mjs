@@ -325,6 +325,36 @@ for (const s of sheet) {
   });
 }
 
+// ---------- 4d. a key that belongs to no line of its card is rebuilt from the page's rows ----------
+// content matching can slide a neighbouring exercise's entries onto a card (printed 68 card B held
+// the reorder entries instead of its own three questions). If not one entry appears in the card
+// text, and the page's rows answer at least two of the card's own lines, the rows win.
+let keyRebuilt = [];
+for (const s of sheet) {
+  (s.blocks || []).forEach((b, i) => {
+    const entries = keyEntries[s.n][i] || [];
+    if (!entries.length) return;
+    const page = pageOf(b.h); if (!page) return;
+    const text = norm(b.t);
+    const hit = entries.filter(e => text.includes(norm(e.q).slice(0, 40))).length;
+    if (hit > 0) return;
+    const items = String(b.t).split('\n').slice(1)
+      .map(l => l.replace(/^\s*\d+[\)\.]\s*/, '').replace(/\[[^\]]*\]/g, '').trim())
+      .filter(x => x.length > 8);
+    if (items.length < 2) return;
+    const built = [];
+    for (const it of items) {
+      const key = norm(it).slice(0, 40);
+      const row = rows.find(r => rowPage(r) === page && !hasOpts(r) && r.a &&
+        (norm(r.q) === norm(it) || norm(r.q).startsWith(key) || key.startsWith(norm(r.q).slice(0, 40))));
+      if (row) built.push({ k: 'f', q: it, a: [String(row.a).replace(/\s+/g, ' ').trim()] });
+    }
+    if (built.length < 2) return;
+    keyEntries[s.n][i] = built;
+    keyRebuilt.push(s.n + '.' + i + ' p' + page + ' ' + entries.length + '->' + built.length);
+  });
+}
+
 // ---------- 5. a punctuate or order card prints exactly the items its key holds ----------
 let keyPrinted = 0, cardsWithoutKey = [];
 for (const s of sheet) {
@@ -460,7 +490,7 @@ console.log(JSON.stringify({
   keyMapped, keyUnmapped,
   notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
   passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
-  keyPrinted, keysMoved, stemsMasked, reorderRebuilt, labelled, titlesCleaned, dropped,
+  keyPrinted, keysMoved, stemsMasked, reorderRebuilt, keyRebuilt, labelled, titlesCleaned, dropped,
   guardSingleItemBlocks: single.length, guardIds: single,
   wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
