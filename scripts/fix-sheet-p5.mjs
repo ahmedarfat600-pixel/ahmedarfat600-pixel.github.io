@@ -355,6 +355,21 @@ for (const s of sheet) {
   });
 }
 
+// ---------- 4e. a "choice" entry with no options is a free answer, not a choice ----------
+// printed 69's punctuate entries were typed as multiple choice with an empty option list, so the
+// interactive view drew nothing to answer and no key. With no options there is nothing to pick.
+let kindFixed = 0;
+for (const s of sheet) {
+  (s.blocks || []).forEach((b, i) => {
+    const entries = keyEntries[s.n][i] || [];
+    entries.forEach(e => {
+      if (e && e.k === 'm' && (!Array.isArray(e.o) || e.o.length === 0) && typeof e.a === 'string') {
+        e.k = 'f'; e.a = [e.a]; delete e.o; kindFixed++;
+      }
+    });
+  });
+}
+
 // ---------- 5. a punctuate or order card prints exactly the items its key holds ----------
 let keyPrinted = 0, cardsWithoutKey = [];
 for (const s of sheet) {
@@ -490,7 +505,7 @@ console.log(JSON.stringify({
   keyMapped, keyUnmapped,
   notesRemoved, bangFixed, itemsDeduped, rebuilt, itemsAdded, clozeRebuilt, clozeUnmatched,
   passagePatchesApplied: patched, passagePatchesMissed: patchMissed,
-  keyPrinted, keysMoved, stemsMasked, reorderRebuilt, keyRebuilt, labelled, titlesCleaned, dropped,
+  keyPrinted, keysMoved, stemsMasked, reorderRebuilt, keyRebuilt, kindFixed, labelled, titlesCleaned, dropped,
   guardSingleItemBlocks: single.length, guardIds: single,
   wordBoxCards: wbCards, wordBoxMismatch: wbCheck.length, wordBoxMismatchDetail: wbCheck
 }, null, 1));
