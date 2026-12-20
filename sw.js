@@ -1,4 +1,4 @@
-const C='fasluna-v511';
+const C='fasluna-v512';
 const AV='3';                       // audio cache version. Bump ONLY when audio bytes change.
 const A='fasluna-audio-'+AV;
 const ACHG=['/words/club.mp3','/words/dolphins.mp3','/words/falcon.mp3','/words/fossils.mp3','/words/jupiter.mp3','/words/leaky.mp3','/words/lizard.mp3','/words/mercury.mp3','/words/neptune.mp3','/words/pigeon.mp3','/words/sandstorm.mp3','/words/saturn.mp3','/words/skating.mp3','/words/thunderstorm.mp3','/words/uranus.mp3','/words/wildfires.mp3'];   // audio files whose bytes changed since the previous AV        // audio lives in its own cache so a shell bump never re-downloads it
@@ -104,7 +104,7 @@ const u=new URL(r.url);if(u.pathname.startsWith('/__/')||u.pathname==='/__audio-
 if(u.pathname.startsWith('/videos/')&&u.pathname.endsWith('.mp4')){e.respondWith(vid(r,u.pathname));return}
 if(u.pathname.startsWith('/peer-audio/')||u.pathname.startsWith('/peer/')){e.respondWith(caches.open('fasluna-peer').then(c=>c.match(u.pathname)).then(m=>m||fetch(r)));return}
 if(u.pathname.startsWith('/audio/')||u.pathname.startsWith('/words/')){e.respondWith(audioHit(u.pathname,r));return}
-if(/\.json$/.test(u.pathname)){e.respondWith(caches.match(u.pathname,{ignoreSearch:true}).then(m=>m||fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(u.pathname,c2))}return res}).catch(()=>new Response('[]',{headers:{'content-type':'application/json'}}))));return}
+if(/\.json$/.test(u.pathname)){const ver=u.searchParams.get('v')||'';const key=u.pathname+(ver?'?v='+ver:'');e.respondWith(caches.match(key).then(m=>m||fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(key,c2))}return res}).catch(()=>m||new Response('[]',{headers:{'content-type':'application/json'}}))));return}
 if(u.pathname.startsWith('/assets/')||u.pathname.startsWith('/videos/')){e.respondWith(caches.match(u.pathname).then(m=>m||fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(u.pathname,c2))}return res})));return}
 e.respondWith(fetch(r).then(async res=>{if(res.status===200){const key=r.url;const rr=res.clone();caches.open(C).then(async x=>{try{await x.put(key,rr.redirected?await plain(key,rr):rr)}catch(_){}})}return res}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('/index.html')||caches.match('/'))))});
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{for(const c of l){if('focus' in c)return c.focus()}return self.clients.openWindow('/')}))});
