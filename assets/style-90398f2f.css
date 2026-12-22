@@ -351,3 +351,8 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
 
 /* print always stays light: the dark mode is a screen filter, so it is switched off on paper */
 @media print{html.dark{filter:none!important;background:#fff!important}html.dark body{background:#fff!important;color:#000!important}}
+
+/* dark mode contrast fixes: the inverted page turns these light chips into washed-out
+   lilac with white text, so they are flipped back to their own colours */
+.dark .hub-nav2,.dark .hub-subnav,.dark .welcome,.dark .hub-credit,.dark .hub-g,.dark .auth-tabs{filter:invert(1) hue-rotate(180deg)}
+@media print{html.dark{filter:none!important}html.dark .hub-nav2,html.dark .hub-subnav,html.dark .welcome,html.dark .hub-credit,html.dark .hub-g,html.dark .auth-tabs{filter:none!important}}
