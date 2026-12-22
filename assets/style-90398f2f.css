@@ -372,3 +372,6 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
 /* the sub-tab row wraps onto a second line instead of scrolling off the edge, so no chip
    is clipped on a phone; the chips themselves are untouched */
 .hub-subnav{flex-wrap:wrap!important;overflow-x:visible!important;row-gap:6px}
+
+/* the grade pill row wraps too, so «خامسة ابتدائي» is not cut off at the left edge */
+.hub-nav2-row{flex-wrap:wrap!important;overflow-x:visible!important;row-gap:6px}
