@@ -828,7 +828,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   window.addEventListener('beforeprint',function(){B.classList.remove('fd-dark');D.classList.remove('fd-on');D.style.removeProperty('filter');});
   window.addEventListener('afterprint',apply);
   window.addEventListener('hashchange',function(){setTimeout(apply,30)});
-  new MutationObserver(function(){apply()}).observe(D,{attributes:true,attributeFilter:['class']});
+  new MutationObserver(function(){apply()}).observe(D,{attributes:true,attributeFilter:['class','style']});
   new MutationObserver(function(){apply()}).observe(B,{childList:true});
   if(document.readyState!=='loading')apply();else document.addEventListener('DOMContentLoaded',apply);
 })();

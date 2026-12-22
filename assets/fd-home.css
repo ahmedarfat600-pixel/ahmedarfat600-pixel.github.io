@@ -24,7 +24,7 @@ html.fd-on img,html.fd-on video,html.fd-on canvas,html.fd-on svg image{filter:no
     radial-gradient(40% 26% at 12% 32%,rgba(90,52,192,.30),transparent 74%),
     radial-gradient(60% 35% at 50% 100%,rgba(247,164,29,.10),transparent 75%),
     linear-gradient(180deg,#0a0518 0%,#07030f 55%,#05020c 100%);}
-.fd-dark .fcard,.fd-dark .hub-nav2,.fd-dark .hub-subnav,.fd-dark .fgroup,.fd-dark .fclosing,.fd-dark .kac,.fd-dark .dark-toggle{position:relative;z-index:1}
+.fd-dark .fcard,.fd-dark .hub-nav2,.fd-dark .hub-subnav,.fd-dark .fgroup,.fd-dark .fclosing{position:relative;z-index:1}
 .fd-dark .fcard{background:transparent}
 /* nav pills */
 .fd-dark .hub-g,.fd-dark .hub-subnav a,.fd-dark .hub-subnav button{background:var(--fd-surface);border:1px solid var(--fd-line-soft);color:var(--fd-ink-dim);box-shadow:none}
@@ -97,3 +97,6 @@ html.fd-on img,html.fd-on video,html.fd-on canvas,html.fd-on svg image{filter:no
 /* the app injects its own sheet after this one, so match its weight and specificity */
 html.dark.fd-on{filter:none!important}
 html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on svg image{filter:none!important}
+/* the app's own dark pass re-inverts these containers; inside fd-dark that would flip our dark surfaces back to light */
+.fd-dark .hub-nav2,.fd-dark .hub-subnav,.fd-dark .welcome,.fd-dark .hub-credit,.fd-dark .hub-g,.fd-dark .auth-tabs,.fd-dark .hub-nav2-row{filter:none!important}
+.fd-dark .hub-nav2 a,.fd-dark .hub-nav2 button,.fd-dark .hub-nav2 [class*="hub-sub"] a{background:#150e2e!important;color:#f7f3ff!important;border:1px solid rgba(255,255,255,.18)!important}
