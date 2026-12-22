@@ -525,7 +525,7 @@ function renderBlock(b){
       t.appendChild(el('span','en',l.en));
       var ar=el('span','ar',l.ar);ar.style.display='none';
       t.appendChild(ar);
-      r.appendChild(t);r.appendChild(playBtn(l.en));
+      r.appendChild(t);if(l.a!==0)r.appendChild(playBtn(l.en));
       lines.appendChild(r);
       r._ar=ar;
     });
@@ -549,7 +549,7 @@ function renderBlock(b){
       var body=el('div','body');
       body.appendChild(el('span','en',l.en));
       body.appendChild(el('span','ar',l.ar));
-      r.appendChild(body);r.appendChild(playBtn(l.en));
+      r.appendChild(body);if(l.a!==0)r.appendChild(playBtn(l.en));
       g.appendChild(r);
     });
     d.appendChild(g);
