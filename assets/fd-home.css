@@ -142,3 +142,13 @@ html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on
 .fd-dark .gbtn{background:var(--fd-surface)!important;color:var(--fd-ink)!important;border:1px solid var(--fd-line-soft)!important}
 /* close the light seam where the hero meets the card: the auth wrapper was painting a light strip */
 .fd-dark .auth,.fd-dark .auth-blob,.fd-dark .auth-blob a,.fd-dark .auth-blob b{background:transparent!important;background-image:none!important}
+/* one level per screen: content pages drop the repeated grade and section rows, keep a breadcrumb */
+.fd-flat .hub-nav2 .hub-nav2-row + .hub-nav2-row{display:none!important}
+.fd-flat .hub-subnav{display:none!important}
+.fd-crumb{display:flex;align-items:center;gap:8px;margin:6px 0 10px;font-size:14px;color:var(--fd-ink-dim);position:relative;z-index:1}
+.fd-crumb a{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px;border-radius:999px;text-decoration:none;background:var(--fd-surface-solid);border:1px solid var(--fd-line-soft);color:var(--fd-ink)}
+.fd-crumb span{font-weight:700;color:var(--fd-ink)}
+.fd-crumb i{font-style:normal;opacity:.6}
+body:not(.fd-dark) .fd-crumb{color:#6b5b8a}
+body:not(.fd-dark) .fd-crumb a{background:#f3effb;border-color:#e0d6f5;color:#4b2e8f}
+body:not(.fd-dark) .fd-crumb span{color:#2b1f45}
