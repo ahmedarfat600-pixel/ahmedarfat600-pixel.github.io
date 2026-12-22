@@ -129,3 +129,14 @@ html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on
 .fd-dark .hub-sec strong,.fd-dark .hub-sec b{color:#f7f3ff!important}
 .fd-dark .hub-sec span,.fd-dark .hub-sec p,.fd-dark .hub-sec small{color:#b3a6dc!important}
 .fd-dark .hub-secnum{background-image:none!important;background-color:#2a1d52!important;color:#f7f3ff!important;border:1px solid rgba(255,255,255,.18)!important}
+/* ---------- the sign-in card on the landing route (hash '' = home route) ---------- */
+.fd-dark .auth-card{background:var(--fd-surface)!important;border:1.5px solid var(--fd-line-soft)!important;box-shadow:var(--fd-shadow)!important;border-radius:var(--fd-r)!important}
+.fd-dark .auth-card h1,.fd-dark .auth-card h2,.fd-dark .auth-card strong,.fd-dark .auth-card b{color:var(--fd-ink)!important}
+.fd-dark .auth-card p,.fd-dark .auth-card span,.fd-dark .auth-card label,.fd-dark .auth-card small{color:var(--fd-ink-dim)!important}
+.fd-dark .auth-card input,.fd-dark .auth-card select,.fd-dark .auth-card textarea{background:#0f0a22!important;color:var(--fd-ink)!important;border:1px solid var(--fd-line-soft)!important}
+.fd-dark .auth-tabs{background:transparent!important}
+.fd-dark .auth-tabs button,.fd-dark .auth-tabs a{background:var(--fd-surface)!important;color:var(--fd-ink)!important;border:1px solid var(--fd-line-soft)!important}
+.fd-dark .auth-tabs button.is-on,.fd-dark .auth-tabs button[aria-selected="true"]{background-color:#6a3fd1!important;color:#fff!important}
+.fd-dark .auth-card div[class=""],.fd-dark .auth-card > div:not([class]){background:var(--fd-surface-solid)!important;border:1px solid var(--fd-line-soft)!important;color:var(--fd-ink)!important;border-radius:16px!important}
+.fd-dark .auth-card div[class=""] strong,.fd-dark .auth-card div[class=""] p{color:var(--fd-ink)!important}
+.fd-dark .gbtn{background:var(--fd-surface)!important;color:var(--fd-ink)!important;border:1px solid var(--fd-line-soft)!important}
