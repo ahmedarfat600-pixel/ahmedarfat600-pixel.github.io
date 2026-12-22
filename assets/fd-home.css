@@ -1,0 +1,105 @@
+/* faslna · fd-dark layer, screen 1: home (classes hub).
+   Tokens and palette come from the faslna dark theme layer (fd-dark).
+   Additive only: every rule needs .fd-dark on body, so the light design is untouched. */
+html.dark.fd-on{filter:none!important}
+html.fd-on img,html.fd-on video,html.fd-on canvas,html.fd-on svg image{filter:none!important}
+.fd-dark{
+  --fd-ink:#f7f3ff;--fd-ink-dim:#b3a6dc;--fd-ink-soft:#8f82bd;
+  --fd-bg:#07030f;
+  --fd-surface:linear-gradient(180deg,rgba(30,21,62,.90),rgba(13,8,30,.92));
+  --fd-surface-solid:#150e2e;
+  --fd-line:rgba(255,255,255,.42);--fd-line-soft:rgba(255,255,255,.18);
+  --fd-violet:#7c5cd6;--fd-violet-2:#a06bff;
+  --fd-gold:#f7a41d;--fd-gold-2:#ffd15c;
+  --fd-r:20px;
+  --fd-shadow:0 14px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14);
+  color:var(--fd-ink);background:var(--fd-bg);
+}
+/* the dark watermark is deliberate art: keep it, but quieter on a near-black sheet */
+.dark body::before,.dark.fd-dark::before{opacity:.02}
+.fd-dark .fd-bg{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(70% 40% at 50% 0%,rgba(124,92,214,.45),transparent 70%),
+    radial-gradient(45% 30% at 82% 18%,rgba(160,107,255,.28),transparent 72%),
+    radial-gradient(40% 26% at 12% 32%,rgba(90,52,192,.30),transparent 74%),
+    radial-gradient(60% 35% at 50% 100%,rgba(247,164,29,.10),transparent 75%),
+    linear-gradient(180deg,#0a0518 0%,#07030f 55%,#05020c 100%);}
+.fd-dark .fcard,.fd-dark .hub-nav2,.fd-dark .hub-subnav,.fd-dark .fgroup,.fd-dark .fclosing{position:relative;z-index:1}
+.fd-dark .fcard{background:transparent}
+/* nav pills */
+.fd-dark .hub-g,.fd-dark .hub-subnav a,.fd-dark .hub-subnav button{background:var(--fd-surface);border:1px solid var(--fd-line-soft);color:var(--fd-ink-dim);box-shadow:none}
+.fd-dark .hub-g[aria-current],.fd-dark .hub-g.is-on,.fd-dark .hub-subnav .is-on{background:linear-gradient(180deg,#2a1d52,#1a1136);color:#efe8ff;border-color:var(--fd-line)}
+/* welcome strip */
+.fd-dark .welcome{background:linear-gradient(180deg,rgba(124,92,214,.28),rgba(59,31,140,.22));border:1px solid var(--fd-line-soft);color:var(--fd-ink)}
+/* section labels + headings */
+.fd-dark .fgroup-label{color:var(--fd-ink-dim)}
+.fd-dark .fgroup h2,.fd-dark h2{color:var(--fd-ink)}
+/* tiles */
+.fd-dark .hub-tile{background:var(--fd-surface);border:1.5px solid var(--fd-line-soft);box-shadow:var(--fd-shadow);color:var(--fd-ink);border-radius:var(--fd-r)}
+.fd-dark .hub-tile strong{color:var(--fd-ink)}
+.fd-dark .hub-tile span{color:var(--fd-ink-dim)}
+.fd-dark .hub-purple{border-color:rgba(160,107,255,.42)}
+.fd-dark .hub-purple strong{color:#d9c8ff}
+.fd-dark .hub-teal{border-color:rgba(60,214,198,.38)}
+.fd-dark .hub-teal strong{color:#a8f0e6}
+.fd-dark .hub-orange{border-color:rgba(247,164,29,.42)}
+.fd-dark .hub-orange strong{color:#ffd79a}
+.fd-dark .hub-green{border-color:rgba(46,224,106,.36)}
+.fd-dark .hub-green strong{color:#b6f7cb}
+.fd-dark .hub-blue{border-color:rgba(96,165,250,.40)}
+.fd-dark .hub-blue strong{color:#c3ddff}
+.fd-dark .hub-yellow{border-color:rgba(255,209,92,.40)}
+.fd-dark .hub-yellow strong{color:#ffe9b0}
+.fd-dark .hub-pink{border-color:rgba(244,114,182,.38)}
+.fd-dark .hub-pink strong{color:#ffc7e0}
+/* credit card + closing */
+.fd-dark .hub-credit{background:linear-gradient(180deg,rgba(247,164,29,.16),rgba(247,164,29,.07))!important;border:1.5px solid rgba(247,164,29,.45)!important;color:#ffe9b0!important;box-shadow:var(--fd-shadow)!important}
+.fd-dark .hub-credit strong{color:#ffd15c}
+.fd-dark .fclosing{color:var(--fd-ink-soft)}
+.fd-dark footer,.fd-dark .fclosing a{color:var(--fd-ink-soft)}
+/* floating controls */
+.fd-dark .kac-btn{background:var(--fd-surface-solid);color:var(--fd-ink);border:1px solid var(--fd-line-soft)}
+.fd-dark .dark-toggle{background:var(--fd-surface-solid);color:var(--fd-ink);border:1px solid var(--fd-line-soft)}
+/* word of the day, stories, chips, header, anonymous sheet card */
+.fd-dark .wotd{background:linear-gradient(135deg,rgba(124,92,214,.26),rgba(46,224,106,.10));border:1px solid var(--fd-line-soft);color:var(--fd-ink);box-shadow:var(--fd-shadow)}
+.fd-dark .wotd strong,.fd-dark .wotd b{color:var(--fd-ink)}
+.fd-dark .wotd span,.fd-dark .wotd p{color:var(--fd-ink-dim)}
+.fd-dark .hub-story{background:var(--fd-surface);border:1px solid var(--fd-line-soft);box-shadow:var(--fd-shadow)}
+.fd-dark .hub-story strong,.fd-dark .hub-story b{color:var(--fd-ink)}
+.fd-dark .hub-story span,.fd-dark .hub-story p,.fd-dark .hub-story div{color:var(--fd-ink-dim)}
+.fd-dark .hub-story .hub-chip,.fd-dark .hub-chip{background:var(--fd-surface-solid);border-color:var(--fd-line-soft);color:var(--fd-ink);box-shadow:0 2px 0 rgba(0,0,0,.35)}
+.fd-dark .hub-chip.hub-pink{background:linear-gradient(180deg,#2a1d3e,#1c1330);border-color:rgba(244,114,182,.38);color:#ffc7e0}
+.fd-dark .hub-chip.hub-purple{background:linear-gradient(180deg,#251a45,#171030);border-color:rgba(160,107,255,.42);color:#d9c8ff}
+.fd-dark .hub-chip.hub-teal{background:linear-gradient(180deg,#122e2b,#0d1f1e);border-color:rgba(60,214,198,.38);color:#a8f0e6}
+.fd-dark .hub-chip.hub-orange{background:linear-gradient(180deg,#33240f,#241809);border-color:rgba(247,164,29,.42);color:#ffd79a}
+.fd-dark .hub-chip.hub-green{background:linear-gradient(180deg,#122c1c,#0c1e13);border-color:rgba(46,224,106,.36);color:#b6f7cb}
+.fd-dark .hub-chip.hub-blue{background:linear-gradient(180deg,#132238,#0d1826);border-color:rgba(96,165,250,.40);color:#c3ddff}
+.fd-dark .hub-chip.hub-yellow{background:linear-gradient(180deg,#332a10,#241d09);border-color:rgba(255,209,92,.40);color:#ffe9b0}
+.fd-dark .fhead strong,.fd-dark .fhead h1{color:var(--fd-ink)}
+.fd-dark .fhead span,.fd-dark .fhead p{color:var(--fd-ink-dim)}
+.fd-dark .fcard > div:not([class]){background:var(--fd-surface);border:1.5px solid var(--fd-line-soft);border-radius:var(--fd-r);box-shadow:var(--fd-shadow);color:var(--fd-ink)}
+.fd-dark .fcard > div:not([class]) strong{color:var(--fd-ink)}
+/* second pass: the app paints some pills with light gradients, so these need !important */
+.fd-dark .hub-nav2-row a,.fd-dark .hub-nav2-row button,.fd-dark .hub-subnav a,.fd-dark .hub-subnav button{
+  background:var(--fd-surface)!important;border:1px solid var(--fd-line-soft)!important;
+  color:var(--fd-ink)!important;box-shadow:none!important}
+.fd-dark .hub-nav2-row a.is-on,.fd-dark .hub-nav2-row button.is-on,.fd-dark .hub-subnav a.is-on{
+  background:linear-gradient(180deg,#2a1d52,#1a1136)!important;color:#efe8ff!important;border-color:var(--fd-line)!important}
+.fd-dark .welcome,.fd-dark .welcome *{color:var(--fd-ink)!important}
+.fd-dark .fcard > div[class=""],.fd-dark .fcard > div:not([class]){
+  background:var(--fd-surface)!important;border:1.5px solid var(--fd-line-soft)!important;
+  border-radius:var(--fd-r)!important;box-shadow:var(--fd-shadow)!important;color:var(--fd-ink)!important}
+.fd-dark .fcard > div[class=""] strong,.fd-dark .fcard > div:not([class]) strong{color:var(--fd-ink)!important}
+/* third pass: the class row inside the nav uses its own subnav class, so cover the whole nav area */
+.fd-dark .hub-nav2 a,.fd-dark .hub-nav2 button,.fd-dark .hub-nav2 [class*="hub-sub"] a,.fd-dark .hub-nav2 [class*="hub-sub"] button{
+  background:var(--fd-surface)!important;border:1px solid var(--fd-line-soft)!important;
+  color:var(--fd-ink)!important;box-shadow:none!important}
+/* the app injects its own sheet after this one, so match its weight and specificity */
+html.dark.fd-on{filter:none!important}
+html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on svg image{filter:none!important}
+/* the app's own dark pass re-inverts these containers; inside fd-dark that would flip our dark surfaces back to light */
+.fd-dark .hub-nav2,.fd-dark .hub-subnav,.fd-dark .welcome,.fd-dark .hub-credit,.fd-dark .hub-g,.fd-dark .auth-tabs,.fd-dark .hub-nav2-row{filter:none!important}
+.fd-dark .hub-nav2 a,.fd-dark .hub-nav2 button,.fd-dark .hub-nav2 [class*="hub-sub"] a{background:#150e2e!important;color:#f7f3ff!important;border:1px solid rgba(255,255,255,.18)!important}
+/* Main's hypothesis: these pills carry a background-image layer over the colour */
+.fd-dark .hub-nav2 a,.fd-dark .hub-nav2 button,.fd-dark .hub-nav2-row a,.fd-dark .hub-nav2-row button,.fd-dark .hub-subnav a,.fd-dark .hub-subnav button,.fd-dark .hub-g{
+  background-image:none!important;background-color:#150e2e!important;color:#f7f3ff!important;border-color:rgba(255,255,255,.18)!important}
