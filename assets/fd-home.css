@@ -152,3 +152,13 @@ html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on
 body:not(.fd-dark) .fd-crumb{color:#6b5b8a}
 body:not(.fd-dark) .fd-crumb a{background:#f3effb;border-color:#e0d6f5;color:#4b2e8f}
 body:not(.fd-dark) .fd-crumb span{color:#2b1f45}
+/* content pages: one compact title line, and the decorative hero moves to the foot of the page */
+.fd-compact .fhead{padding:4px 0 0!important}
+.fd-compact .fhead p{display:none!important}
+.fd-compact .fhead h1,.fd-compact .fhead strong{font-size:20px!important;line-height:1.3!important}
+.fd-compact .fcard{display:flex;flex-direction:column}
+.fd-compact .fcard > .hub-hero{order:97;margin-top:16px!important}
+.fd-compact .fcard > .hub-credit{order:98}
+.fd-compact .fcard > .fclosing{order:99}
+.fd-compact .fcard > *:has(.hub-hero){order:97}
+.fd-compact .fcard > *:has(.hub-credit){order:98}
