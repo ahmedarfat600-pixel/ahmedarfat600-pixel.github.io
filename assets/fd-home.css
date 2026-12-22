@@ -100,3 +100,6 @@ html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on
 /* the app's own dark pass re-inverts these containers; inside fd-dark that would flip our dark surfaces back to light */
 .fd-dark .hub-nav2,.fd-dark .hub-subnav,.fd-dark .welcome,.fd-dark .hub-credit,.fd-dark .hub-g,.fd-dark .auth-tabs,.fd-dark .hub-nav2-row{filter:none!important}
 .fd-dark .hub-nav2 a,.fd-dark .hub-nav2 button,.fd-dark .hub-nav2 [class*="hub-sub"] a{background:#150e2e!important;color:#f7f3ff!important;border:1px solid rgba(255,255,255,.18)!important}
+/* Main's hypothesis: these pills carry a background-image layer over the colour */
+.fd-dark .hub-nav2 a,.fd-dark .hub-nav2 button,.fd-dark .hub-nav2-row a,.fd-dark .hub-nav2-row button,.fd-dark .hub-subnav a,.fd-dark .hub-subnav button,.fd-dark .hub-g{
+  background-image:none!important;background-color:#150e2e!important;color:#f7f3ff!important;border-color:rgba(255,255,255,.18)!important}
