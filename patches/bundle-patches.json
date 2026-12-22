@@ -3,7 +3,7 @@
  "patches": [
   {
    "id": "p6-passage-label-unit",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 6 passage card label printed the lesson number as the unit; every card read the wrong unit (unit 6 cards with lesson 1 showed 'وحدة 1').",
    "before": "(w===\"p6\"?\" - وحدة \"+q.l:\" - درس \"+q.l+\" - صفحة \"+q.sb+\" في كتاب الطالب\")",
    "after": "(w===\"p6\"?\" - وحدة \"+q.u:(String(q.l==null?\"\":q.l).trim()?\" - درس \"+q.l:\"\")+\" - صفحة \\u200e\"+q.sb+\"\\u200e\"+\" في كتاب الطالب\")",
@@ -17,7 +17,7 @@
   },
   {
    "id": "p6-water-savers-card",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Add the approved sixth Grade 6 story card (The Water Savers, unit 6 lesson 1) to the stories list.",
    "before": "\"Looking Forward\"]}];",
    "after": "\"Looking Forward\"]},{id:\"s6\",img:\"/media/stories/water-savers/ch1.jpg\",dir:\"/media/stories/water-savers/\",nums:[\"١\",\"٢\",\"٣\"],title:\"The Water Savers\",ar:\"منقذو المياه (سنة ستة ابتدائي)\",chaps:[\"الفصل ١\",\"الفصل ٢\",\"الفصل ٣\"]}];",
@@ -30,7 +30,7 @@
   },
   {
    "id": "story-chapter-arabic-digits",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Let a story supply its own chapter labels, so the new card can show الفصل ١/٢/٣ while the older cards keep their digits.",
    "before": "children:[\"الفصل \",r+1]",
    "after": "children:[\"الفصل \",a.nums?a.nums[r]:r+1]",
@@ -43,7 +43,7 @@
   },
   {
    "id": "story-media-folder",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Let a story keep its videos and posters in its own folder (media/stories/water-savers/) instead of /videos/sXcY.",
    "before": "poster:`/videos/${n}.jpg`,src:`/videos/${n}.mp4`",
    "after": "poster:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})(),src:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".mp4\"):(\"/videos/\"+n+\".mp4\")})()",
@@ -56,7 +56,7 @@
   },
   {
    "id": "story-poster-hold",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "A cold first play showed a black box while the chapter buffered: .fdv-v paints background:#000 whenever no frame is decoded. Painting the chapter poster as the video's background keeps the poster on screen until the first frame actually arrives.",
    "before": "playsInline:!0,poster:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})(),src:",
    "after": "playsInline:!0,style:{backgroundImage:\"url(\"+(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})()+\")\",backgroundSize:\"cover\",backgroundPosition:\"center\"},poster:(function(){var a=fe.find(function(x){return x.id===s})||{};return a.dir?(a.dir+\"ch\"+o.slice(1)+\".jpg\"):(\"/videos/\"+n+\".jpg\")})(),src:",
@@ -69,7 +69,7 @@
   },
   {
    "id": "p4-data-and-components",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-data-and-components",
    "before": "\u0000p4-data-gone",
    "after": "levant\", \"irregular\", \"illegal\", \"irresponsible\"], \"a\": 2}];function K4H(){return e.jsxs($,{label:\"رابعة ابتدائي\",heading:\"رابعة ابتدائي\",children:[e.jsx(E,{children:\"٦ وحدات: كلمات وقطع قراءة وألعاب وامتحانات. المحتوى على ترتيب كتاب الصف الرابع الابتدائي، ومع",
@@ -82,7 +82,7 @@
   },
   {
    "id": "p4-games-quiz",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-games-quiz",
    "before": "\u0000p4-games-quiz-gone",
    "after": "h\"&&e.jsx(Ys,{words:l})]},`${n}-${s}`)]})}function PsX({g}){const U=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p5\"?P5W:g===\"p3\"?P3W:P2W,LV=g===\"p6\"?P6LV:g===\"p4\"?P4LV:g===\"",
@@ -95,7 +95,7 @@
   },
   {
    "id": "p4-timed-data",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-timed-data",
    "before": "\u0000p4-timed-data-gone",
    "after": "ck:()=>pr(i),children:\"اطبع / احفظ PDF\"})]})]})]},i))]})]})}function KTM({g:g}){const ctx=D(),W=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p5\"?P5W:g===\"p2\"?P2W:P3W,X=g===\"p6\"?P6X:g===\"p4\"?P4X:",
@@ -108,7 +108,7 @@
   },
   {
    "id": "p4-sheet-data",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-sheet-data",
    "before": "\u0000p4-sheet-data-gone",
    "after": "د\"})]})}\nconst KLQ=x=>!/^\\(?Listening\\)?\\s*:?\\s/i.test(x.q);function KWS({g:g}){const ctx=D(),W=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p5\"?P5W:g===\"p2\"?P2W:P3W,X=g===\"p6\"?P6X:g===\"p4\"?P4X:",
@@ -121,7 +121,7 @@
   },
   {
    "id": "p4-passages-data",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-passages-data",
    "before": "\u0000p4-passages-data-gone",
    "after": "ت\"], [\"imagination\", \"خيال\"]]}];function KPP({g:w,only:ou}){const L=w===\"p6\"?P6PP:w===\"p4\"?P4PP:w===\"p5\"?P5PP:w===\"p2\"?P2PP:P3PP,us=[];L.forEach(q=>{us.includes",
@@ -134,7 +134,7 @@
   },
   {
    "id": "p4-assess-label",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-assess-label",
    "before": "\u0000p4-assess-label-gone",
    "after": "tListener(\"afterprint\",rm);window.print()};return e.jsxs($,{label:g===\"p2\"?\"تانية إعدادي\":g===\"p3\"?\"تالتة إعدادي\":g===\"p4\"?\"رابعة ابتدائي\":\"خامسة ابتدائي\",headi",
@@ -147,7 +147,7 @@
   },
   {
    "id": "p4-assess-open",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-assess-open",
    "before": "fetch(\"/assess-\"+g+\".json\").then(r=>r.json()).then(setD)",
    "after": "fetch(\"/assess-\"+g+\".json\").then(r=>r.json()).then(j=>{setD(j),j&&j[0]&&setN(j[0].n)})",
@@ -160,7 +160,7 @@
   },
   {
    "id": "p4-routes",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-routes",
    "before": "\u0000p4-routes-gone",
    "after": ".jsx(K6,{v:\"timed\"})}),e.jsx(N,{path:\"/prim6/sheet\",element:e.jsx(K6,{v:\"sheet\"})}),e.jsx(N,{path:\"/prim4\",element:e.jsx(K4,{})}),e.jsx(N,{path:\"/prim4/passages\",element:e.jsx(K4,{v:\"passages\"})}),e.jsx(N,{path:\"/prim4/words\",element:e.jsx(",
@@ -173,7 +173,7 @@
   },
   {
    "id": "p4-nav",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-nav",
    "before": "\u0000p4-nav-gone",
    "after": "p1\",label:\"أولى إعدادي\"},{to:\"/prep2\",label:\"تانية إعدادي\"},{to:\"/prep3\",label:\"تالتة إعدادي\"},{to:\"/prim4\",label:\"رابعة ابتدائي\"},{to:\"/prim5\",label:\"خامسة ابتدائي\"},{to:\"/prim6\",label:\"سنة ستة ابتدا",
@@ -186,7 +186,7 @@
   },
   {
    "id": "p4-home-tile",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-home-tile",
    "before": "\"كتاب المعاصر: الوحدات بتتضاف تدريجياً\"})]}),i(\"prim6\")&&e.jsxs(L,{to:\"/prim6\",className:\"hub-tile hub-green\",children:[e.jsx(\"strong\",{children:[\"سنة ستة ابتدائي\",o===\"prim6\"?\" (سنتك)\":\"\"]}),e.jsx(\"span\",{children:\"٦ وحدات: كلمات وقطع وألعاب وامتحانات\"})]})",
    "after": "\"كتاب المعاصر: الوحدات بتتضاف تدريجياً\"})]}),i(\"prim4\")&&e.jsxs(L,{to:\"/prim4\",className:\"hub-tile hub-green\",children:[e.jsx(\"strong\",{children:[\"رابعة ابتدائي\",o===\"prim4\"?\" (سنتك)\":\"\"]}),e.jsx(\"span\",{children:\"٦ وحدات: كلمات وقطع وألعاب وامتحانات\"})]}),i(\"prim6\")&&e.jsxs(L,{to:\"/prim6\",className:\"hub-tile hub-green\",children:[e.jsx(\"strong\",{children:[\"سنة ستة ابتدائي\",o===\"prim6\"?\" (سنتك)\":\"\"]}),e.jsx(\"span\",{children:\"٦ وحدات: كلمات وقطع وألعاب وامتحانات\"})]})",
@@ -199,7 +199,7 @@
   },
   {
    "id": "p4-grade-map",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-grade-map",
    "before": "var SGR={prep1:\"أولى إعدادي\",prep2:\"تانية إعدادي\",prep3:\"تالتة إعدادي\",prim6:\"ستة ابتدائي\"}",
    "after": "var SGR={prep1:\"أولى إعدادي\",prep2:\"تانية إعدادي\",prep3:\"تالتة إعدادي\",prim4:\"رابعة ابتدائي\",prim6:\"ستة ابتدائي\"}",
@@ -212,7 +212,7 @@
   },
   {
    "id": "p4-games-hub",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-games-hub",
    "before": "children:e.jsxs(\"div\",{className:\"hub-tiles\",children:[e.jsxs(L,{to:\"/prep1/games\"",
    "after": "children:e.jsxs(\"div\",{className:\"hub-tiles\",children:[e.jsxs(L,{to:\"/prim4/games\",className:\"hub-tile hub-green\",children:[e.jsx(\"strong\",{children:\"ألعاب رابعة ابتدائي\"}),e.jsx(\"span\",{children:\"ألعاب من كلمات وأسئلة الوحدات\"})]}),e.jsxs(L,{to:\"/prep1/games\"",
@@ -238,7 +238,7 @@
   },
   {
    "id": "p4-intro-primary",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-intro-primary",
    "before": "intro:\"منصة فصلنا: منهج إنجليزي للمرحلة الإعدادية بالألعاب والأسئلة التفاعلية. من إعداد أ. أحمد عبدالرحمن، مدرس متخصص في اللغة الإنجليزية.\"",
    "after": "intro:\"منصة فصلنا: منهج إنجليزي للمرحلة الابتدائية والإعدادية بالألعاب والأسئلة التفاعلية. من إعداد أ. أحمد عبدالرحمن، مدرس متخصص في اللغة الإنجليزية.\"",
@@ -251,7 +251,7 @@
   },
   {
    "id": "p4-passage-title-clean",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-passage-title-clean",
    "before": "e.jsx(\"bdi\",{dir:\"ltr\",className:\"pp-title\",children:q.t})",
    "after": "e.jsx(\"bdi\",{dir:\"ltr\",className:\"pp-title\",children:String(q.t).replace(/\\s*\\(text:[^)]*\\)$/,\"\")})",
@@ -264,7 +264,7 @@
   },
   {
    "id": "p4-assess-chip-order",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-assess-chip-order",
    "before": "\u0000p4-assess-chip-order-gone",
    "after": "t((a,b)=>{const R=x=>/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?0:String(x.n)===\"0\"?6:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revision 3$/i.test(String(x.n))?4:5;const ",
@@ -277,7 +277,7 @@
   },
   {
    "id": "p4-subnav-wrap",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): p4-subnav-wrap",
    "before": "\"aria-label\":\"أقسام رابعة ابتدائي\",children:[",
    "after": "\"aria-label\":\"أقسام رابعة ابتدائي\",style:{flexWrap:\"wrap\",overflow:\"visible\"},children:[",
@@ -290,7 +290,7 @@
   },
   {
    "id": "p4-assess-chip-order-1-3",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 (prim4): the monthly review record is keyed 1-3, rank it right after the units",
    "before": "\u0000p4-assess-chip-order-1-3-gone",
    "after": "b)=>{const R=x=>/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?0:String(x.n)===\"0\"?6:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:/^final revision 1$/i.test(String(x.n))?2:/^final revision 2$/i.test(String(x.n))?3:/^final revisio",
@@ -303,7 +303,7 @@
   },
   {
    "id": "p5-data-and-components",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-data-and-components",
    "before": "\u0000p5-data-and-components-gone",
    "after": "{which:\"p6\"}),e.jsx(K6H,{})]}),e.jsx(js,{grade:\"prim6\"})]})}const P5W=[{\"n\": 1, \"color\": \"blue\", \"title\": \"Food, Nature, and Culture\", \"titleAr\": \"الطعام والطبيعة والثقافة\", \"words\": [{\"en\": \"water weeds\", \"ar\": \"حشائش مائية (نباتات تنمو في",
@@ -316,7 +316,7 @@
   },
   {
    "id": "p5-games-quiz",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-games-quiz",
    "before": "const U=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p3\"?P3W:P2W",
    "after": "const U=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p5\"?P5W:g===\"p3\"?P3W:P2W",
@@ -329,7 +329,7 @@
   },
   {
    "id": "p5-games-quiz2",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-games-quiz2",
    "before": "LV=g===\"p6\"?P6LV:g===\"p4\"?P4LV:g===\"p3\"?P3LV:P2LV,XQ=g===\"p6\"?P6X:g===\"p4\"?P4X:g===\"p3\"?P3X:P2X",
    "after": "LV=g===\"p6\"?P6LV:g===\"p4\"?P4LV:g===\"p5\"?P5LV:g===\"p3\"?P3LV:P2LV,XQ=g===\"p6\"?P6X:g===\"p4\"?P4X:g===\"p5\"?P5X:g===\"p3\"?P3X:P2X",
@@ -342,7 +342,7 @@
   },
   {
    "id": "p5-timed-data",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-timed-data",
    "before": "function KTM({g:g}){const ctx=D(),W=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p2\"?P2W:P3W,X=g===\"p6\"?P6X:g===\"p4\"?P4X:g===\"p2\"?P2X:P3X",
    "after": "function KTM({g:g}){const ctx=D(),W=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p5\"?P5W:g===\"p2\"?P2W:P3W,X=g===\"p6\"?P6X:g===\"p4\"?P4X:g===\"p5\"?P5X:g===\"p2\"?P2X:P3X",
@@ -355,7 +355,7 @@
   },
   {
    "id": "p5-sheet-data",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-sheet-data",
    "before": "function KWS({g:g}){const ctx=D(),W=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p2\"?P2W:P3W,X=g===\"p6\"?P6X:g===\"p4\"?P4X:g===\"p2\"?P2X:P3X",
    "after": "function KWS({g:g}){const ctx=D(),W=g===\"p6\"?P6W:g===\"p4\"?P4W:g===\"p5\"?P5W:g===\"p2\"?P2W:P3W,X=g===\"p6\"?P6X:g===\"p4\"?P4X:g===\"p5\"?P5X:g===\"p2\"?P2X:P3X",
@@ -368,7 +368,7 @@
   },
   {
    "id": "p5-timed-label",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-timed-label",
    "before": "g===\"p4\"?\"رابعة ابتدائي\":g===\"p2\"?\"تانية إعدادي\":\"تالتة إعدادي\";if(!ex)",
    "after": "g===\"p4\"?\"رابعة ابتدائي\":g===\"p5\"?\"خامسة ابتدائي\":g===\"p2\"?\"تانية إعدادي\":\"تالتة إعدادي\";if(!ex)",
@@ -381,7 +381,7 @@
   },
   {
    "id": "p5-sheet-label",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-sheet-label",
    "before": "g===\"p4\"?\"رابعة ابتدائي\":g===\"p2\"?\"تانية إعدادي\":\"تالتة إعدادي\",L4=",
    "after": "g===\"p4\"?\"رابعة ابتدائي\":g===\"p5\"?\"خامسة ابتدائي\":g===\"p2\"?\"تانية إعدادي\":\"تالتة إعدادي\",L4=",
@@ -394,7 +394,7 @@
   },
   {
    "id": "p5-passages-data",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-passages-data",
    "before": "const L=w===\"p6\"?P6PP:w===\"p4\"?P4PP:w===\"p2\"?P2PP:P3PP",
    "after": "const L=w===\"p6\"?P6PP:w===\"p4\"?P4PP:w===\"p5\"?P5PP:w===\"p2\"?P2PP:P3PP",
@@ -407,7 +407,7 @@
   },
   {
    "id": "p5-passages-tr",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-passages-tr",
    "before": "(w===\"p6\"?P6TR:w===\"p4\"?P4TR:w===\"p2\"?P2TR:P3TR)[L.indexOf(q)]",
    "after": "(w===\"p6\"?P6TR:w===\"p4\"?P4TR:w===\"p5\"?P5TR:w===\"p2\"?P2TR:P3TR)[L.indexOf(q)]",
@@ -420,7 +420,7 @@
   },
   {
    "id": "p5-assess-label",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-assess-label",
    "before": "label:g===\"p2\"?\"تانية إعدادي\":g===\"p3\"?\"تالتة إعدادي\":\"رابعة ابتدائي\"",
    "after": "label:g===\"p2\"?\"تانية إعدادي\":g===\"p3\"?\"تالتة إعدادي\":g===\"p4\"?\"رابعة ابتدائي\":\"خامسة ابتدائي\"",
@@ -433,7 +433,7 @@
   },
   {
    "id": "p5-assess-chip-zero",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-assess-chip-zero",
    "before": "children:/^\\d+$/.test(String(x.n))?[\"وحدة \",x.n]:x.title}",
    "after": "children:/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?[\"وحدة \",x.n]:x.title}",
@@ -446,7 +446,7 @@
   },
   {
    "id": "p5-assess-chip-last",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-assess-chip-last",
    "before": "?0:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:",
    "after": "?0:String(x.n)===\"0\"?6:/^1-3$/.test(String(x.n))||/monthly/i.test(String(x.n))?1:",
@@ -459,7 +459,7 @@
   },
   {
    "id": "p5-routes",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-routes",
    "before": "e.jsx(K4,{v:\"sheet\"})}),e.jsx(N,{path:\"/mindmaps\"",
    "after": "e.jsx(K4,{v:\"sheet\"})}),e.jsx(N,{path:\"/prim5\",element:e.jsx(K5,{})}),e.jsx(N,{path:\"/prim5/passages\",element:e.jsx(K5,{v:\"passages\"})}),e.jsx(N,{path:\"/prim5/words\",element:e.jsx(K5,{v:\"words\"})}),e.jsx(N,{path:\"/prim5/games\",element:e.jsx(K5,{v:\"games\"})}),e.jsx(N,{path:\"/prim5/exam\",element:e.jsx(K5,{v:\"exam\"})}),e.jsx(N,{path:\"/prim5/assess\",element:e.jsx(K5,{v:\"assess\"})}),e.jsx(N,{path:\"/prim5/timed\",element:e.jsx(K5,{v:\"timed\"})}),e.jsx(N,{path:\"/prim5/sheet\",element:e.jsx(K5,{v:\"sheet\"})}),e.jsx(N,{path:\"/mindmaps\"",
@@ -472,7 +472,7 @@
   },
   {
    "id": "p5-nav",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-nav",
    "before": "{to:\"/prim4\",label:\"رابعة ابتدائي\"},{to:\"/prim6\",label:\"سنة ستة ابتدائي\"}",
    "after": "{to:\"/prim4\",label:\"رابعة ابتدائي\"},{to:\"/prim5\",label:\"خامسة ابتدائي\"},{to:\"/prim6\",label:\"سنة ستة ابتدائي\"}",
@@ -485,7 +485,7 @@
   },
   {
    "id": "p5-footer",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-footer",
    "before": "children:\"أولى وتانية وتالتة إعدادي، الترم الأول: متاح والمحتوى بيتكمل. الترم التاني: قيد التجهيز.\"",
    "after": "children:\"أولى وتانية وتالتة إعدادي، ورابعة وخامسة ابتدائي: الترم الأول متاح والمحتوى بيتكمل. الترم التاني: قيد التجهيز.\"",
@@ -550,7 +550,7 @@
   },
   {
    "id": "p5-component-grade-prop",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): the Grade 5 page passed the Grade 4 grade key to the passages, worksheets, timed, sheet and games components",
    "before": "function K5({v:w}){const{profile:t,isAdmin:s}=D();window.__P5W||(window.__P5W=P5W,window.__P5T=Object.fromEntries(P5W.map(x=>[x.n,x.title])),window.__P5PP=P5PP);return e.jsxs(e.Fragment,{children:[e.jsxs(\"div\",{className:\"hub-subnav\",\"aria-label\":\"أقسام خامسة ابتدائي\",style:{flexWrap:\"wrap\",overflow:\"visible\"},children:[e.jsx(L,{to:\"/prim5\",end:!0,children:\"خامسة ابتدائي\"}),e.jsx(L,{to:\"/prim5/passages\",children:\"قطع القراءة\"}),e.jsx(L,{to:\"/prim5/words\",children:\"كروت الكلمات\"}),e.jsx(L,{to:\"/prim5/games\",children:\"الألعاب\"}),e.jsx(L,{to:\"/prim5/exam\",children:\"امتحان تجريبي\"}),e.jsx(L,{to:\"/prim5/assess\",children:\"كراسة التقييمات\"}),e.jsx(L,{to:\"/prim5/timed\",children:\"امتحان بوقت\"}),e.jsx(L,{to:\"/prim5/sheet\",children:\"ورقة عمل PDF\"})]}),w===\"passages\"?e.jsx(KPP,{g:\"p4\"}):w===\"words\"?e.jsx(K5W,{}):w===\"games\"?e.jsxs(e.Fragment,{children:[e.jsx(K5G,{}),e.jsx(PsX,{g:\"p4\"})]}):w===\"assess\"?e.jsx(KAS,{g:\"p4\"}):w===\"timed\"?e.jsx(KTM,{g:\"p4\"}):w===\"sheet\"?e.jsx(KWS,{g:\"p4\"}):w===\"exam\"?e.jsx(K5X,{}):e.jsx(K5H,{}),e.jsx(js,{grade:\"prim5\"})]})}",
    "after": "function K5({v:w}){const{profile:t,isAdmin:s}=D();window.__P5W||(window.__P5W=P5W,window.__P5T=Object.fromEntries(P5W.map(x=>[x.n,x.title])),window.__P5PP=P5PP);return e.jsxs(e.Fragment,{children:[e.jsxs(\"div\",{className:\"hub-subnav\",\"aria-label\":\"أقسام خامسة ابتدائي\",style:{flexWrap:\"wrap\",overflow:\"visible\"},children:[e.jsx(L,{to:\"/prim5\",end:!0,children:\"خامسة ابتدائي\"}),e.jsx(L,{to:\"/prim5/passages\",children:\"قطع القراءة\"}),e.jsx(L,{to:\"/prim5/words\",children:\"كروت الكلمات\"}),e.jsx(L,{to:\"/prim5/games\",children:\"الألعاب\"}),e.jsx(L,{to:\"/prim5/exam\",children:\"امتحان تجريبي\"}),e.jsx(L,{to:\"/prim5/assess\",children:\"كراسة التقييمات\"}),e.jsx(L,{to:\"/prim5/timed\",children:\"امتحان بوقت\"}),e.jsx(L,{to:\"/prim5/sheet\",children:\"ورقة عمل PDF\"})]}),w===\"passages\"?e.jsx(KPP,{g:\"p5\"}):w===\"words\"?e.jsx(K5W,{}):w===\"games\"?e.jsxs(e.Fragment,{children:[e.jsx(K5G,{}),e.jsx(PsX,{g:\"p5\"})]}):w===\"assess\"?e.jsx(KAS,{g:\"p5\"}):w===\"timed\"?e.jsx(KTM,{g:\"p5\"}):w===\"sheet\"?e.jsx(KWS,{g:\"p5\"}):w===\"exam\"?e.jsx(K5X,{}):e.jsx(K5H,{}),e.jsx(js,{grade:\"prim5\"})]})}",
@@ -563,7 +563,7 @@
   },
   {
    "id": "p5-assess-zero-last",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-assess-zero-last",
    "before": "R=x=>/^\\d+$/.test(String(x.n))?0:",
    "after": "R=x=>/^\\d+$/.test(String(x.n))&&String(x.n)!==\"0\"?0:",
@@ -576,7 +576,7 @@
   },
   {
    "id": "p5-passage-unit-sort",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 5 (prim5): p5-passage-unit-sort",
    "before": "\u0000p5-passage-unit-sort-gone",
    "after": " L=w===\"p6\"?P6PP:w===\"p4\"?P4PP:w===\"p5\"?P5PP:w===\"p2\"?P2PP:P3PP,us=[];L.forEach(q=>{us.includes(q.u)||us.push(q.u)});us.every(x=>/^\\d+$/.test(String(x)))&&us.sort((x,y)=>x-y);const[o,so]=h.useState({}),[n,t]=h.useState(ou||us[0]),sh=L.filte",
@@ -589,7 +589,7 @@
   },
   {
    "id": "mo-block-component",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-block-component",
    "before": "]})}\nconst P4W=",
    "after": "function KEM({g,u,kind}){const[D0,setD0]=h.useState(null),[un,setUn]=h.useState(u===undefined?null:u)",
@@ -603,7 +603,7 @@
   },
   {
    "id": "mo-passages-block",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-passages-block",
    "before": "children:x[1]})]},y))]})]},i))]})}",
    "after": "children:x[1]})]},y))]})]},i)),e.jsx(KEM,{g:w,u:n,kind:\"passages\"})]})}",
@@ -616,7 +616,7 @@
   },
   {
    "id": "mo-words-p4",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-words-p4",
    "before": "\u0000w4-gone",
    "after": "kind:\"expressions\"}),e.jsx(KEM,{g:\"p4\",u:n,kind:\"definitions\"}),e.jsx(KEM,{g:\"p4\",u:n,kind:\"mainpoints\"})",
@@ -630,7 +630,7 @@
   },
   {
    "id": "mo-words-p5",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-words-p5",
    "before": "\u0000w5-gone",
    "after": "kind:\"expressions\"}),e.jsx(KEM,{g:\"p5\",u:n,kind:\"definitions\"}),e.jsx(KEM,{g:\"p5\",u:n,kind:\"mainpoints\"})",
@@ -644,7 +644,7 @@
   },
   {
    "id": "mo-exam-p4",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-exam-p4",
    "before": "\u0000mo-exam-p4-gone",
    "after": "n:r>=9?\"ممتاز!\":r>=6?\"شاطر! كمّل\":\"راجع الوحدات وحاول تاني\"})]}),e.jsx(q,{type:\"button\",onClick:()=>o(null),children:\"امتحان جديد\"}),e.jsx(KEM,{g:\"p4\",kind:\"que",
@@ -657,7 +657,7 @@
   },
   {
    "id": "mo-exam-p5",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-exam-p5",
    "before": "\u0000mo-exam-p5-gone",
    "after": "n:r>=9?\"ممتاز!\":r>=6?\"شاطر! كمّل\":\"راجع الوحدات وحاول تاني\"})]}),e.jsx(q,{type:\"button\",onClick:()=>o(null),children:\"امتحان جديد\"}),e.jsx(KEM,{g:\"p5\",kind:\"que",
@@ -670,7 +670,7 @@
   },
   {
    "id": "mo-exam-start-p4",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-exam-start-p4",
    "before": "\u0000mo-exam-start-p4-gone",
    "after": "nClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n)),e.jsx(\"button\",{type:\"button\",\"aria-pressed\":n.includes(\"pre\"),className:\"hub-chip hub-orange\"+(n.includes(\"pre\")?\" is-on\":\"\"),onClick:()=>a(\"pre\"),children:\"تقويم قبلي\"},\"pre\")]}),e.jsx(q,{type:\"button\",onClick:()=>{n.length&&(o(mk()),l({}))},children:\"ابدأ الامتحان\"}),e.jsx(KEM,{g:\"p4\",ki",
@@ -684,7 +684,7 @@
   },
   {
    "id": "mo-exam-start-p5",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser block: mo-exam-start-p5",
    "before": "\u0000mo-exam-start-p5-gone",
    "after": "nClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n))}),e.jsx(q,{type:\"button\",onClick:()=>{n.length&&(o(mk()),l({}))},children:\"ابدأ الامتحان\"}),e.jsx(KEM,{g:\"p5\",ki",
@@ -697,7 +697,7 @@
   },
   {
    "id": "mo-passage-title",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser passage cards: title is the passage own name (the guide heading prefix and the source note in brackets stripped, first sentence when the guide only has a heading), with the section label and the page on the line beneath",
    "before": "\u0000lab-gone",
    "after": "children:PT(q)})",
@@ -711,7 +711,7 @@
   },
   {
    "id": "mo-typed-answers",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser typed answers: punct and short items get a box, two tries, then the guide version; options render however many the item carries",
    "before": "\u0000mo-typed-answers-gone",
    "after": "tD0]=h.useState(null),[un,setUn]=h.useState(u===undefined?null:u),[sel,setSel]=h.useState(null),[vw,setVw]=h.useState({}),[ans,setAns]=h.useState({}),[txt,setTx",
@@ -724,7 +724,7 @@
   },
   {
    "id": "mo-writing-exam-p4",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser writing block on the exam tab: mo-writing-exam-p4",
    "before": "\u0000mo-writing-exam-p4-gone",
    "after": "k:()=>{n.length&&(o(mk()),l({}))},children:\"ابدأ الامتحان\"}),e.jsx(KEM,{g:\"p4\",kind:\"questions\"}),e.jsx(KEM,{g:\"p4\",kind",
@@ -737,7 +737,7 @@
   },
   {
    "id": "mo-writing-exam-p5",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser writing block on the exam tab: mo-writing-exam-p5",
    "before": "\u0000mo-writing-exam-p5-gone",
    "after": "k:()=>{n.length&&(o(mk()),l({}))},children:\"ابدأ الامتحان\"}),e.jsx(KEM,{g:\"p5\",kind:\"questions\"}),e.jsx(KEM,{g:\"p5\",kind",
@@ -750,7 +750,7 @@
   },
   {
    "id": "mo-listening-match",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser listening: match the True/False rows to their set by the audio filename, then by tag",
    "before": "const tf=qx.filter(y=>String(y.tag||\"\")===String(x.items_tag||\"__none__\"));",
    "after": "const tf=qx.filter(y=>String(y.audio||\"\")==String(x.audio||\"__a__\")||(String(y.tag||\"\")===String(x.items_tag||\"__t__\")));",
@@ -763,7 +763,7 @@
   },
   {
    "id": "mo-gap-label",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser box items: show which gap the item is, الفراغ ٢ من ٤, using the g and of fields",
    "before": "e.jsx(\"bdi\",{dir:\"ltr\",className:\"hub-en\",children:x.q})]}),typed(x)?",
    "after": "e.jsx(\"bdi\",{dir:\"ltr\",className:\"hub-en\",children:x.q})]}),x.of?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"الفراغ \",AR(x.g),\" من \",AR(x.of)]}):null,typed(x)?",
@@ -776,7 +776,7 @@
   },
   {
    "id": "mo-lesson-chip-sort",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser lesson chips: numeric lessons in order, then Review last, instead of the file order",
    "before": "\u0000lsrt-gone",
    "after": "const lsrt=",
@@ -789,7 +789,7 @@
   },
   {
    "id": "mo-chip-order-by-ln",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "El-Moasser chips group by section and order by ln then the guide section order; labels from section so lesson 1 returns",
    "before": "\u0000grp-gone",
    "after": "const grp=rs=>",
@@ -800,7 +800,7 @@
   },
   {
    "id": "mo-notbuilt-section-level",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "not-built block shows whole sections that are not built, with the section label, printed page and Arabic reason",
    "before": "\u0000sec-gone",
    "after": "x.section_level?e.jsxs(\"div\"",
@@ -811,7 +811,7 @@
   },
   {
    "id": "mo-corrections-topics",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "two new El-Moasser blocks: correction notes (sentence, typed correction, then the guide answer and reason) and Important Topics model paragraphs (read only)",
    "before": "\u0000corr-gone",
    "after": "if(kind===\"corrections\"){",
@@ -822,7 +822,7 @@
   },
   {
    "id": "mo-block-mounts-corrections-topics",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "mount the correction and topics blocks for both grades wherever the El-Moasser exam blocks are listed",
    "before": "\u0000mount-gone",
    "after": "kind:\"topics\"}),e.jsx(KEM,{g:\"p5\",kind:\"weekly\"}),e.jsx(KEM,{g:\"p5\",kind:\"monthly\"}),e.jsx(KEM,{g:\"p5\",kind:\"readingskill\"}),e.jsx(KEM,{g:\"p5\",kind:\"notbuilt\"})]});const c=Object",
@@ -832,7 +832,7 @@
   },
   {
    "id": "mo-chip-label-whole-unit",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "a section labelled l=0-N is the whole unit; label the chip الوحدة كلها instead of دروس 0-5",
    "before": "\u0000l0-gone",
    "after": "if(/^0-\\d+$/.test(s2))return \"الوحدة كلها\";",
@@ -842,7 +842,7 @@
   },
   {
    "id": "mo-chip-order-legacy-files",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "files in the old shape (no section/ln) order their chips by lesson number, then review, instead of printed page order",
    "before": "\u0000legacy-gone",
    "after": "if(!a.section&&!b.section){const x=String(a.l)",
@@ -852,7 +852,7 @@
   },
   {
    "id": "mo-listen-section-label",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "listening set header shows the Arabic section label used on the chip instead of the raw English section name",
    "before": "children:[x.section||\"\",x.sb?",
    "after": "children:[klab(x),pg(x.sb)?",
@@ -863,7 +863,7 @@
   },
   {
    "id": "mo-chip-lessons-first",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "chips: lesson sections first in ln order, then the non-lesson sections in the guide order (Lessons 4 & 5, pop quiz, sample tests, Al-Azhar, previous exams, review, skills, story)",
    "before": "\u0000rk-gone",
    "after": "const ga=rk(a.section)===10&&a.ln!=null?0:1",
@@ -873,7 +873,7 @@
   },
   {
    "id": "mo-chip-label-ranks",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "chip labels follow the new section ranks: rank 11 is Lessons 4 & 5, rank 12 is the pop quiz",
    "before": "\u0000rank-gone",
    "after": "if(r===11)return \"دروس \"+(lm?lm[1]+\"-\"+lm[2]:\"4-5\");",
@@ -884,7 +884,7 @@
   },
   {
    "id": "mo-label-two-sections",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Arabic labels for Reading & Writing through the Exam and Writing / Think and Create; an empty section label falls back to الوحدة كلها",
    "before": "\u0000lbl-gone",
    "after": "القراءة والكتابة من خلال الامتحان",
@@ -894,7 +894,7 @@
   },
   {
    "id": "mo-definitions-mainpoints",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "definitions block (word, guide definition, Arabic, listen) and main points block (English line with translation reveal), both read only",
    "before": "\u0000def-gone",
    "after": "if(kind===\"definitions\"){const dg=grp(rows);",
@@ -904,7 +904,7 @@
   },
   {
    "id": "mo-mount-definitions-mainpoints",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "mount definitions and main points on the words tab next to the vocabulary block, per unit, both grades",
    "before": "\u0000dm-gone",
    "after": "kind:\"expressions\"}),e.jsx(KEM,{g:\"p5\",u:n,kind:\"definitions\"}),e.jsx(KEM,{g:\"p5\",u:n,kind:\"mainpoints\"})",
@@ -914,7 +914,7 @@
   },
   {
    "id": "mo-writing-model-optional",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "writing rows with no printed model show a prompt only, with no model button",
    "before": "\u0000wm-gone",
    "after": "مفيش نموذج مطبوع للعنوان ده",
@@ -924,7 +924,7 @@
   },
   {
    "id": "mo-notebook-three-blocks",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "weekly, monthly and reading-skill blocks: own files, chips are the printed labels with no unit chips, rows render as multiple choice, typed, or reorder sentences",
    "before": "\u0000nb3-gone",
    "after": "if(kind===\"weekly\"||kind===\"monthly\"||kind===\"readingskill\"){",
@@ -934,7 +934,7 @@
   },
   {
    "id": "mo-mount-notebook-three",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "mount the three notebook blocks for both grades",
    "before": "\u0000nb3m-gone",
    "after": "kind:\"topics\"}),e.jsx(KEM,{g:\"p5\",kind:\"weekly\"}),e.jsx(KEM,{g:\"p5\",kind:\"monthly\"}),e.jsx(KEM,{g:\"p5\",kind:\"readingskill\"}),e.jsx(KEM,{g:\"p5\",kind:\"notbuilt\"})]});const c=Object",
@@ -944,7 +944,7 @@
   },
   {
    "id": "mo-notebook-labels-specific",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "notebook chips carry their own week range, month and model number, skill number, or practice text number instead of one generic label",
    "before": "\u0000nbl-gone",
    "after": "if(/Weekly Assessments/i.test(t)){const n=(t.match(/\\d+/g)||[]);",
@@ -954,7 +954,7 @@
   },
   {
    "id": "mo-notebook-no-unit-filter",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "the notebook blocks show every week, month and skill; their rows are not filtered by unit",
    "before": "\u0000nbuf-gone",
    "after": "const isNB=kind===\"weekly\"",
@@ -964,7 +964,7 @@
   },
   {
    "id": "mo-rs-order",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "reading skill sections sort before the practice texts",
    "before": "\u0000rs-gone",
    "after": "if(/Reading Skill Practice/i.test(t))return 21;",
@@ -974,7 +974,7 @@
   },
   {
    "id": "mo-grade4-section-labels",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Grade 4 section labels: pop quizzes carry their lesson number, SB/AB sections and lesson vocabulary/language sections get their own Arabic labels",
    "before": "\u0000g4l-gone",
    "after": "if(/SB, AB/i.test(t))return \"الكتاب والتدريبات\"+add();",
@@ -984,7 +984,7 @@
   },
   {
    "id": "mo-expressions-block",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "expressions block: the guide important expressions as vocabulary-style cards with Arabic and listen",
    "before": "\u0000expr-gone",
    "after": "if(kind===\"expressions\"){const xg=grp(rows);",
@@ -994,7 +994,7 @@
   },
   {
    "id": "mo-mount-expressions",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "mount the expressions block on the words tab beside the vocabulary, per unit, both grades",
    "before": "\u0000exprm-gone",
    "after": "kind:\"expressions\"}),e.jsx(KEM,{g:\"p4\",u:n,kind:\"definitions\"})",
@@ -1004,7 +1004,7 @@
   },
   {
    "id": "mo-label-map-full",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "one section-label map covering both grades: lesson numbers on quizzes and practice sections, SB/AB, dictation, review-through-the-exam, so no chip reads in English and no two chips share a label",
    "before": "\u0000lblfull-gone",
    "after": "if(/SB, AB/i.test(t))return \"الكتاب والتدريبات\"+add();",
@@ -1014,7 +1014,7 @@
   },
   {
    "id": "mo-chip-expander",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "section chips: lesson chips stay in front, every other section sits behind one أقسام تانية expander, in every block with section chips",
    "before": "\u0000exp-gone",
    "after": "const chipRow=(groups,cur,pick)=>{",
@@ -1024,7 +1024,7 @@
   },
   {
    "id": "mo-page-number-guard",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "print صفحة only when sb is a number, in every block; a non-numeric sb prints nothing",
    "before": "\u0000pg-gone",
    "after": "const pg=v=>{const s=String(v==null?\"\":v)",
@@ -1034,7 +1034,7 @@
   },
   {
    "id": "mo-passage-string-shape",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "a passage stored as one string is split into sentences and paired with the [english, arabic] translation pairs; array passages render as before",
    "before": "\u0000pstr-gone",
    "after": "const PSEG=q=>{const raw=Array.isArray(q.x)?q.x:[q.x];",
@@ -1044,7 +1044,7 @@
   },
   {
    "id": "mo-passage-title-and-toggle",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "passage cards show the passage own name as the title with the section under it, and the translation toggle only appears when the row has a translation",
    "before": "\u0000ptt-gone",
    "after": "PTR(q).some(s=>String(s).trim())?e.jsx(\"button\"",
@@ -1054,7 +1054,7 @@
   },
   {
    "id": "mo-passage-ptr-shape",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "the translation reader assumed every tr entry was an [english, arabic] pair; rows that store a bare Arabic string came out as one letter, so the toggle showed nothing readable. Read both shapes per entry.",
    "before": "\u0000ptr-gone",
    "after": "const PTR=q=>{const t2=q.tr;const a=Array.isArray(t2)?t2:(typeof t2===\"string\"?[t2]:[]);return a.map(p=>Array.isArray(p)?String(p[1]==null?\"\":p[1]):String(p==null?\"\":p))};",
@@ -1065,7 +1065,7 @@
   },
   {
    "id": "mo-passage-ar-block",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "when a passage stores its translation as one paragraph rather than a line per sentence, showing it under the first sentence reads like the other lines have none; show it as one Arabic block after the English instead",
    "before": "\u0000arb-gone",
    "after": "vw[\"p\"+i]&&PSEG(q).length!==PTR(q).length?e.jsx(\"div\",{className:\"lv-ar\",style:{marginTop:10,lineHeight:1.9}",
@@ -1076,7 +1076,7 @@
   },
   {
    "id": "mo-passage-title-clamp",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "the fallback title was cut to eight words; use the whole first sentence so a card title is never chopped mid-phrase",
    "before": "\u0000clamp-gone",
    "after": "const f=String(PSEG(q)[0]||\"\").trim();t=f.length>120?f.slice(0,120).replace(/\\s+\\S*$/,\"\")+\" …\":f",
@@ -1087,7 +1087,7 @@
   },
   {
    "id": "lvh-helper",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "card grid: section title splits its Arabic label from the English name (lvh-helper)",
    "before": "\u0000lvh-helper-gone",
    "after": "const LVHT=t=>{const s=String(t==null?\"\":t);const i=s.search(/[A-Za-z]/);if(i<=0)return s;const ar=s.slice(0,i).trim(),en=s.slice(i).trim();return [e.jsx(\"span\",{className:\"lv-h-ar\",children:ar},0),e.jsx(\"span\",{className:\"lv-h-en\",dir:\"ltr\",children:en},1)]};",
@@ -1100,7 +1100,7 @@
   },
   {
    "id": "lvh-prep2",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "card grid: section title splits its Arabic label from the English name (lvh-prep2)",
    "before": "(P2LV[n-1]||[]).map((q,z)=>e.jsxs(\"div\",{className:\"lv-sec\",children:[e.jsx(\"strong\",{className:\"lv-h\",children:q.t}),",
    "after": "(P2LV[n-1]||[]).map((q,z)=>e.jsxs(\"div\",{className:\"lv-sec\",children:[e.jsx(\"strong\",{className:\"lv-h\",children:LVHT(q.t)}),",
@@ -1113,7 +1113,7 @@
   },
   {
    "id": "lvh-prep3",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "card grid: section title splits its Arabic label from the English name (lvh-prep3)",
    "before": "(P3LV[n-1]||[]).map((q,z)=>e.jsxs(\"div\",{className:\"lv-sec\",children:[e.jsx(\"strong\",{className:\"lv-h\",children:q.t}),",
    "after": "(P3LV[n-1]||[]).map((q,z)=>e.jsxs(\"div\",{className:\"lv-sec\",children:[e.jsx(\"strong\",{className:\"lv-h\",children:LVHT(q.t)}),",
@@ -1191,84 +1191,84 @@
   },
   {
    "id": "exam-units-kemu",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const rows=isNB?D0:D0.filter(x=>String(x.u)===cur);",
    "after": "const emu=(u===undefined&&un===null&&window.__emu&&window.__emu.g===g&&Array.isArray(window.__emu.u))?window.__emu.u.map(String):null;const rows=isNB?D0:D0.filter(x=>emu?emu.includes(String(x.u)):String(x.u)===cur);",
    "note": "v436: exam page bank follows the selected units. v451: the selection only drives the bank while the reader has not picked a unit by hand, so the unit chips inside the bank work again."
   },
   {
    "id": "exam5-units-wire",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "function K5X(){const[n,t]=h.useState([1,2,3]),[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort())",
    "after": "function K5X(){const[n,t]=h.useState(P5W.map(m=>m.n));window.__emu={g:\"p5\",u:n};const[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.length===P5W.length?[m]:(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort()))",
    "note": "v436: Grade 5 exam opens with every unit selected, the first tap on a unit chip narrows to that unit alone (later taps add or remove), and the bank list below follows the selection."
   },
   {
    "id": "exam4-units-wire",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "function K4X(){const[n,t]=h.useState([1,2,3]),[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort())",
    "after": "function K4X(){const[n,t]=h.useState(P4W.map(m=>m.n));window.__emu={g:\"p4\",u:n};const[s,o]=h.useState(null),[i,l]=h.useState({}),a=m=>t(n.length===P4W.length?[m]:(n.includes(m)?n.filter(u=>u!==m):[...n,m].sort()))",
    "note": "v436: Grade 4 exam opens with every unit selected, the first tap on a unit chip narrows to that unit alone (later taps add or remove), and the bank list below follows the selection."
   },
   {
    "id": "sa-lenient-helper",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const Q=n=>n.toLowerCase().replace(/[^a-z ]/g,\"\").trim();function Ee(",
    "after": "const Q=n=>n.toLowerCase().replace(/[^a-z ]/g,\"\").trim();function FNRM(s){return String(s==null?\"\":s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc\\u060c]/g,\"'\").replace(/[.!?\\u061f]+$/,\"\").replace(/\\s+/g,\" \").trim().replace(/^(because|\\u0644\\u0623\\u0646|\\u0644\\u0627\\u0646)\\s+/,\"\")}function FANS(a,v){const b=FNRM(v);if(!b)return 0;const arr=(Array.isArray(a)?a:[a]).map(FNRM).filter(Boolean);if(!arr.length)return 2;if(arr.indexOf(b)>-1)return 1;const wds=x=>x.split(\" \").filter(Boolean);for(let i=0;i<arr.length;i++){const tw=wds(arr[i]),bw=wds(b);if(!tw.length)continue;const hit=tw.filter(w=>bw.indexOf(w)>-1).length;if(bw.length>=2&&bw.every(w=>tw.indexOf(w)>-1))return 2;if(hit===tw.length||hit/Math.max(tw.length,bw.length)>=.7)return 2}return 0}",
    "note": "v440: one shared short-answer comparator for both grades. Trims, collapses spaces, ignores capitals, a trailing full stop or question mark and a leading \"because\", and accepts a stored list of answers. A pupil answer made only of words from the stored answer, or with 70 percent of the words in common, comes back unsure (2) so the pupil sees the stored answer beside their own words."
   },
   {
    "id": "sa-chk-questions",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const chk=(x,v)=>{const a=norm(x.a),b=norm(v);if(!b)return !1;return x.t===\"punct\"?b===a:b.toLowerCase()===a.toLowerCase()};",
    "after": "const chk=(x,v)=>{const a=norm(x.a),b=norm(v);if(!b)return !1;if(x.t===\"punct\")return b===a;return FANS(x.a,v)===1};",
    "note": "v440: the question-bank checker uses the lenient comparator."
   },
   {
    "id": "sa-chk-notebook",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const chk2=(x,v)=>{const a=nrm(x.a),b=nrm(v);if(!b)return !1;return x.t===\"punct\"?b===a:b.toLowerCase()===a.toLowerCase()};",
    "after": "const chk2=(x,v)=>{const a=nrm(x.a),b=nrm(v);if(!b)return !1;if(x.t===\"punct\")return b===a;return FANS(x.a,v)===1};",
    "note": "v440: the notebook and dictation checker uses the lenient comparator."
   },
   {
    "id": "sa-ui-questions",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "onClick:()=>{const v=txt[x.i]||\"\";if(chk(x,v))setSt2({...st2,[x.i]:\"right\"});else setSt2({...st2,[x.i]:st2[x.i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[x.i]===\"again\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}),st2[x.i]===\"wrong\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}),done(x)&&e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الكتاب: \",e.jsx(\"bdi\",{dir:\"ltr\",children:x.a})]})",
    "after": "onClick:()=>{const v=txt[x.i]||\"\";const rr=FANS(x.a,v);if(rr===1)setSt2({...st2,[x.i]:\"right\"});else if(rr===2)setSt2({...st2,[x.i]:\"unsure\"});else setSt2({...st2,[x.i]:st2[x.i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[x.i]===\"again\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}),st2[x.i]===\"wrong\"&&e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}),st2[x.i]===\"unsure\"&&e.jsxs(\"div\",{className:\"hub-empty\",children:[\"قارن إجابتك بإجابة الكتاب. كتبت: \",e.jsx(\"bdi\",{dir:\"ltr\",children:txt[x.i]||\"\"}),\" والإجابة: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a}),\" \",e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[x.i]:\"right\"}),children:\"إجابتي صح\"})]}),done(x)&&e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الكتاب: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a})]})",
    "note": "v440: an unsure answer shows the stored answer beside the pupil's own words with an \"إجابتي صح\" button instead of being marked wrong."
   },
   {
    "id": "sa-ui-notebook",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "onClick:()=>{const v=txt[\"n\"+i]||\"\";if(chk2(x,v))setSt2({...st2,[\"n\"+i]:\"right\"});else setSt2({...st2,[\"n\"+i]:st2[\"n\"+i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[\"n\"+i]===\"again\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}):null,st2[\"n\"+i]===\"wrong\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}):null,(st2[\"n\"+i]===\"right\"||st2[\"n\"+i]===\"wrong\")?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الدليل: \",e.jsx(\"bdi\",{dir:\"ltr\",children:x.a})]}):null",
    "after": "onClick:()=>{const v=txt[\"n\"+i]||\"\";const rr=FANS(x.a,v);if(rr===1)setSt2({...st2,[\"n\"+i]:\"right\"});else if(rr===2)setSt2({...st2,[\"n\"+i]:\"unsure\"});else setSt2({...st2,[\"n\"+i]:st2[\"n\"+i]===\"again\"?\"wrong\":\"again\"})},children:\"تحقق\"})]}),st2[\"n\"+i]===\"again\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"جرّب تاني\"}):null,st2[\"n\"+i]===\"wrong\"?e.jsx(\"div\",{className:\"hub-empty\",children:\"مش صح\"}):null,st2[\"n\"+i]===\"unsure\"?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"قارن إجابتك بإجابة الدليل. كتبت: \",e.jsx(\"bdi\",{dir:\"ltr\",children:txt[\"n\"+i]||\"\"}),\" والإجابة: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a}),\" \",e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[\"n\"+i]:\"right\"}),children:\"إجابتي صح\"})]}):null,(st2[\"n\"+i]===\"right\"||st2[\"n\"+i]===\"wrong\")?e.jsxs(\"div\",{className:\"hub-empty\",children:[\"إجابة الدليل: \",e.jsx(\"bdi\",{dir:\"ltr\",children:Array.isArray(x.a)?x.a.join(\" / \"):x.a})]}):null",
    "note": "v440: same unsure treatment in the notebook and dictation block."
   },
   {
    "id": "pre-units-numeric",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const us=[...new Set(D0.map(x=>String(x.u)))].sort((a,b)=>a-b);",
    "after": "const us=[...new Set(D0.map(x=>String(x.u)))].filter(x=>/^\\d+$/.test(x)).sort((a,b)=>a-b);",
    "note": "v451: the KEM unit chips list only real unit numbers, so the pre-assessment section never shows up as a unit chip."
   },
   {
    "id": "pre-chip-p4",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "e.jsx(\"div\",{className:\"hub-chips\",children:P4W.map(m=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n.includes(m.n),className:`hub-chip hub-${m.color}${n.includes(m.n)?\" is-on\":\"\"}`,onClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n))})",
    "after": "e.jsx(\"div\",{className:\"hub-chips\",style:{flexWrap:\"wrap\"},children:[P4W.map(m=>e.jsxs(\"button\",{type:\"button\",\"aria-pressed\":n.includes(m.n),className:`hub-chip hub-${m.color}${n.includes(m.n)?\" is-on\":\"\"}`,onClick:()=>a(m.n),children:[\"وحدة \",m.n]},m.n)),e.jsx(\"button\",{type:\"button\",\"aria-pressed\":n.includes(\"pre\"),className:\"hub-chip hub-orange\"+(n.includes(\"pre\")?\" is-on\":\"\"),onClick:()=>a(\"pre\"),children:\"تقويم قبلي\"},\"pre\")]})",
    "note": "v451: Grade 4 exam page gets a تقويم قبلي chip next to the six unit chips; it selects the pre-assessment rows only. The row is told to wrap so the seventh chip drops to a second line instead of pushing the page wider."
   },
   {
    "id": "pre-cur-follows-selection",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const cur=un===null||un===undefined?us[0]:String(un);",
    "after": "const cur=un===null||un===undefined?(window.__emu&&window.__emu.g===g&&Array.isArray(window.__emu.u)&&window.__emu.u.length?String(window.__emu.u[0]):us[0]):String(un);",
    "note": "v452: on the exam page the unit chips inside the bank highlight the unit that is actually selected, instead of always unit 1."
   },
   {
    "id": "nav-grades-4-5",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "{k:\"g\",label:\"الصفوف\",to:[\"/foundations\",\"/prep1\",\"/prep2\",\"/prep3\",\"/prim6\"]}",
    "after": "{k:\"g\",label:\"الصفوف\",to:[\"/foundations\",\"/prim4\",\"/prim5\",\"/prep1\",\"/prep2\",\"/prep3\",\"/prim6\"]}",
    "note": "v453: رابعة ابتدائي وخامسة ابتدائي are in the الصفوف group of the top nav; they were missing from it although the pages exist."
@@ -1310,234 +1310,241 @@
   },
   {
    "id": "board-leaderboard-home",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "h.useEffect(()=>{Xe.list(\"profiles\").then(s).catch(()=>s([]))},[]);",
    "after": "h.useEffect(()=>{Xe.list(\"board\").then(function(b){if(b&&b.length){s(b);return}Xe.list(\"profiles\").then(function(p){s(p);try{if(n.isAdmin&&p&&p.length){p.forEach(function(r){var d={};[\"name\",\"grade\",\"points\",\"weekId\",\"weekPoints\",\"hidden\"].forEach(function(k){if(r.data&&k in r.data)d[k]=r.data[k]});Xe.set(\"board/\"+r.id,d,!0)})}}catch(_){}}).catch(function(){s([])})}).catch(function(){Xe.list(\"profiles\").then(s).catch(function(){s([])})})},[]);",
    "note": "v457: the home leaderboard reads board/ first, fills it from profiles/ once when an admin loads it and board is empty, and falls back to profiles/ if board is empty."
   },
   {
    "id": "exam-typed-no-options",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const typed=x=>x&&(x.t===\"punct\"||x.t===\"short\");const chk=",
    "after": "const typed=x=>x&&(x.t===\"punct\"||x.t===\"short\"||!Array.isArray(x.o));const chk=",
    "note": "v458: a bank row with no options array (form, reorder, correct, or blank-fill rows) now renders as a written-answer question instead of crashing the exam with x.o.map undefined."
   },
   {
    "id": "bank-typed-no-options",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const isT=x=>x&&(x.t===\"punct\"||x.t===\"short\");const chk2=",
    "after": "const isT=x=>x&&(x.t===\"punct\"||x.t===\"short\"||!Array.isArray(x.o));const chk2=",
    "note": "v458: same guard for the question-bank block so written rows do not reach the options renderer."
   },
   {
    "id": "ze-guard-missing-target",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "function ze({target:n,kind:t}){const s=h.useMemo(",
    "after": "function ze({target:n,kind:t}){if(typeof n!==\"string\"||!n)return null;const s=h.useMemo(",
    "note": "v458: the word-order widget returns nothing when a row has no target sentence instead of crashing the page with target.split of undefined."
   },
   {
    "id": "topics-segments-guard",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "q.x.map((sx,j)=>e.jsx(\"div\",{className:\"pp-seg\",children:e.jsx(\"div\",{dir:\"ltr\",children:sx})},j))",
    "after": "(Array.isArray(q.x)?q.x:[]).map((sx,j)=>e.jsx(\"div\",{className:\"pp-seg\",children:e.jsx(\"div\",{dir:\"ltr\",children:sx})},j))",
    "note": "v458: a topics row with no segments array renders empty instead of crashing the page with q.x.map of undefined."
   },
   {
    "id": "section-key-row-1",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "[0].l):null);const lrows=rows.filter(x=>String(x.section||x.l)===lc);return box(\"استماع من \",\"اسمع الن",
    "after": "[0].l):null);const lrows=rows.filter(x=>SK(x,1)===lc);return box(\"استماع من \",\"اسمع الن",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-2",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "[0].l):null);const srows=rows.filter(x=>String(x.section||x.l)===sc);return box(\"رتّب الجملة من \",\"جمل",
    "after": "[0].l):null);const srows=rows.filter(x=>SK(x,2)===sc);return box(\"رتّب الجملة من \",\"جمل",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-3",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "[0].l):null);const nrows=rows.filter(x=>String(x.section||x.l)===nc);return box(\"مش مبني من \",\"الأسئلة",
    "after": "[0].l):null);const nrows=rows.filter(x=>SK(x,3)===nc);return box(\"مش مبني من \",\"الأسئلة",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-4",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "wl[0].l):null);const wl2=rows.filter(x=>String(x.section||x.l)===wc);return box(\"كتابة من \",\"اكتب الفق",
    "after": "wl[0].l):null);const wl2=rows.filter(x=>SK(x,4)===wc);return box(\"كتابة من \",\"اكتب الفق",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-5",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "[0].l):null);const crows=rows.filter(x=>String(x.section||x.l)===cc);return box(\"تصحيح من \",\"جملة فيها",
    "after": "[0].l):null);const crows=rows.filter(x=>SK(x,5)===cc);return box(\"تصحيح من \",\"جملة فيها",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-6",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "[0].l):null);const drows=rows.filter(x=>String(x.section||x.l)===dc);return box(\"تعريفات من \",\"كلمات م",
    "after": "[0].l):null);const drows=rows.filter(x=>SK(x,6)===dc);return box(\"تعريفات من \",\"كلمات م",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-7",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "[0].l):null);const mrows=rows.filter(x=>String(x.section||x.l)===mc);return box(\"نقاط من \",\"جمل من صفح",
    "after": "[0].l):null);const mrows=rows.filter(x=>SK(x,7)===mc);return box(\"نقاط من \",\"جمل من صفح",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-8",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "bg[0].l):null);const nbr=rows.filter(x=>String(x.section||x.l)===nbc);const nrm=s=>String(s).replace(/",
    "after": "bg[0].l):null);const nbr=rows.filter(x=>SK(x,8)===nbc);const nrm=s=>String(s).replace(/",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-9",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "[0].l):null);const xrows=rows.filter(x=>String(x.section||x.l)===xc);return box(\"تعبيرات من \",\"تعبيرات",
    "after": "[0].l):null);const xrows=rows.filter(x=>SK(x,9)===xc);return box(\"تعبيرات من \",\"تعبيرات",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-row-10",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "s[0].l):null);const list=rows.filter(x=>String(x.section||x.l)===cl);const norm=s=>String(s).replace(/",
    "after": "s[0].l):null);const list=rows.filter(x=>SK(x,10)===cl);const norm=s=>String(s).replace(/",
    "note": "v463: this row comparison uses the section label so a merged chip selects every row under that name."
   },
   {
    "id": "section-key-uses-chip-label",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const SK=(x,i)=>klab(x)||String(x[\"section\"]||x.l);",
    "after": "const SK=(x,i)=>CHIPLAB(x)||String(x[\"section\"]||x.l);",
    "note": "v464: section keys follow the chip label, so sections that share a short name merge into one chip and select together."
   },
   {
    "id": "chiprow-split-practice-revision",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const L=groups.filter(isLes),R=groups.filter(g=>!isLes(g));",
    "after": "const L=groups.filter(isLes),R=groups.filter(g=>!isLes(g)),RV=R.filter(isRev),RP=R.filter(g=>!isRev(g));",
    "note": "v464: the non-lesson chips are split into practice (visible) and revision (behind the toggle)."
   },
   {
    "id": "chiprow-open-declared-first",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "children:CHIPLAB(g)},l)};if(!L.length)return e.jsxs(",
    "after": "children:CHIPLAB(g)},l)};const open=!!st2.exp;if(!L.length)return e.jsxs(",
    "note": "v464: the open flag is declared before the no-lesson branch so both branches read the same state."
   },
   {
    "id": "chiprow-open-single-declaration",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "]});const open=!!st2.exp;return e.jsxs(e.Fragment,{children:[e.jsx(\"div\",{className:\"hub-chips\",children:L.map(mk)})",
    "after": "]});return e.jsxs(e.Fragment,{children:[e.jsx(\"div\",{className:\"hub-chips\",children:L.map(mk)})",
    "note": "v464: the second declaration is removed now that open is declared once at the top of chipRow."
   },
   {
    "id": "chip-label-short-arabic",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "const isLes=g=>rk(g.section)===10&&g.ln!=null;",
    "after": "const isLes=g=>(rk(g.section)===10)&&g.ln!=null,CHIPLAB=g=>{const t=String(g.section||\"\");const k=klab(g)||\"\";const L=k||t;if(/correct order|order to form|Sentence Building/i.test(L))return \"ترتيب الجمل\";if(/Determine the meaning|meaning of words/i.test(L))return \"معاني الكلمات\";if(/Demonstrate the relationship|relationship between ideas/i.test(L))return \"ربط الأفكار\";if(/Conjugation/i.test(L))return \"تصريف الأفعال\";if(/Build Your Topic/i.test(L))return \"بناء موضوع\";if(/^Practice (\\d+)/i.test(L))return \"تدريب \"+L.match(/\\d+/)[0];if(/^(أكتوبر|نوفمبر) · نموذج/.test(L))return \"نماذج \"+(/^أكتوبر/.test(L)?\"أكتوبر\":\"نوفمبر\");if(/^تدريب قراءة/.test(L))return \"تدريب قراءة\";if(/^مهارة \\d/.test(L))return \"مهارات القراءة\";if(/^تدريب الكتابة/.test(L))return \"تدريب الكتابة\";if(/^كويز (كلمات|لغة|نطق|كتابة)/.test(L))return \"كويزات\";if(k&&/[\\u0600-\\u06FF]/.test(k))return k;return \"تمارين\"},isRev=g=>/^(أسبوع|إملا|Writing Practice|نماذج أكتوبر|نماذج نوفمبر)/.test(CHIPLAB(g));",
    "note": "v464: chips carry a short Arabic label while content headings keep klab, so the book wording is untouched. Long English headings share one short name per family; named tests, unit models, exercises and Al-Azhar sets keep their own names; weekly, dictation, writing practice and the monthly model papers sit behind the toggle."
   },
   {
    "id": "chip-carries-raw-section",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "return e.jsx(\"button\",{type:\"button\",\"aria-pressed\":cur===l,className:\"hub-chip hub-orange\"+(cur===l?\" is-on\":\"\"),onClick:()=>pick(l),children:CHIPLAB(g)},l)};",
    "after": "return e.jsx(\"button\",{type:\"button\",\"aria-pressed\":cur===l,className:\"hub-chip hub-orange\"+(cur===l?\" is-on\":\"\"),title:String(g.section||\"\"),onClick:()=>pick(l),children:CHIPLAB(g)},l)};",
    "note": "v465: each section chip carries the book section text on its title attribute so the page can print the book heading above the items without renaming anything in the content."
   },
   {
    "id": "ministry-badge-from-row",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "className:\"hub-qtitle\",children:[e.jsx(\"span\",{className:\"hub-badge\",children:x+1}),e.jsx(\"bdi\",{dir:\"ltr\",className:\"hub-en\",children:x.q})]",
    "after": "ildren:x.i+1}),x&&x.src?e.jsx(\"span\",{className:\"hub-badge\",style:{background:\"#e8590c\",color:\"#fff\",fontSize:12,padding:\"3px 9px\",borderRadius:9,whiteSpace:\"nowrap\",width:\"auto\",height:\"auto\",minWidth:0,lineHeight:1.5},children:\"من الوزارة\"+(String(x.src).replace(/^w\\s*[:·\\-–]?\\s*/i,\"\")?\" · \"+String(x.src).replace(/^w\\s*[:·\\-–]?\\s*/i,\"\"):\"\")}):null,e.jsx(\"bdi\",{dir:\"ltr\",className:\"hub-en\",childr",
    "note": "v480: question-row number badges also render a من الوزارة badge from the row object when it carries src; the page code after the w prints after the label. 13 sites (4 with the x row variable, 7 with m, 1 with y, 1 with x.i). Replaces the page-script attempt v476/v477."
   },
   {
    "id": "no-teacher-script-in-listening",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "e.jsx(\"button\",{type:\"button\",className:\"hub-chip hub-orange\",onClick:()=>setSt2({...st2,[\"l\"+i]:!st2[\"l\"+i]}),children:st2[\"l\"+i]?\"إخفاء النص (للمدرس)\":\"النص (للمدرس)\"})",
    "after": "children:\"▶ اسمع\"}),x.audio_seconds?e.jsx(\"span\",{className:\"hub-empty\",style:{margin:0},children:x.audio_seconds+\" ثانية\"}):null,null]}),null,tf.length?tf.map((y,j)=>e.jsxs(\"div\",{className:\"hub-q\",s",
    "note": "v487: the listening row no longer offers the teacher-only script toggle or prints x.script to a pupil; the row keeps the audio play button only."
   },
   {
    "id": "no-not-printed-tail",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "x.printed===!1?\" · مش مطبوع في الدليل\":\"\"",
    "after": "pg(x.sb),\"\"]}),e.jsx(\"div\",{dir:\"ltr\",className:\"hub-en\",children:x.q}),e.jsxs(\"div\",{dir:\"ltr\",style:{display:\"flex\",gap:8,marginTop:8,alig",
    "note": "v488: a passages row no longer appends the app's own \"not printed in the guide\" tail to its page line."
   },
   {
    "id": "no-notbuilt-box-in-pupil-view",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "if(kind===\"notbuilt\"){const RL=",
    "after": "if(kind===\"notbuilt\"){return null;const RL=s=>{const m={\"listening task, needs the book's audio\":\"مهمة استماع، محتاجة صو",
    "note": "v488: the not-built box, which listed missing items with an internal reason each, is no longer rendered in the pupil view. The notbuilt JSON stays in the data for the teacher."
   },
   {
    "id": "sheet-promise-matches-what-is-offered",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "before": "e.jsx(E,{children:\"ده محتوى كتاب «Performance Tasks and Assessments» زي ما هو، من غير إجابات لأن الكتاب مفيهوش مفتاح إجابات.",
    "after": "الأوراق هنا للطباعة والمراجعة بس دلوقتي، من غير تصحيح تلقائي، لأن مفتاح إجابات الكتاب لسه مش متضاف. افتح الدرس واضغط «اط",
    "note": "v493: the booklet page now promises self-correcting interactive sheets only when the answer key has entries; with an empty key it says the sheets are print-only. Restores itself when the Grade 5 key lands."
   },
   {
    "id": "wordbox-interactive-passage",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "A word-box (cloze) item showed only its instruction and the word list in the interactive view, with no passage and no blanks, so it could not be answered. The card now prints the instruction, the box, then the passage with a blank for every gap, and the per-gap questions below it still correct themselves.",
    "before": "function KAI({its:its}){",
    "after": "function KAW({txt:txt,ans:ans}){const m=String(txt).match(/\\[([^\\]]*\\|[^\\]]*)\\]/);const words=m?m[1].split(\"|\").map(x=>x.trim()).filter(Boolean):[];const lines=String(txt).split(\"\\n\");const title=(lines[0]||\"\").trim();const body=lines.slice(1).join(\"\\n\").replace(m?m[0]:/^$/,\"\").trim();const parts=body.split(/(\\.{4,}|_{3,})/);const items=(ans||[]).filter(x=>/_{3,}|\\.{4,}/.test(String(x.q)));return e.jsxs(\"div\",{children:[e.jsx(\"div\",{className:\"hub-credit\",dir:\"ltr\",style:{textAlign:\"left\",marginBottom:6},children:title}),e.jsx(\"div\",{className:\"hub-chips\",style:{marginBottom:8,flexWrap:\"wrap\"},children:words.map((w,j)=>e.jsx(\"span\",{className:\"hub-chip hub-blue\",children:w},j))}),e.jsx(\"div\",{className:\"as-pre\",dir:\"ltr\",style:{whiteSpace:\"pre-wrap\"},children:parts.map((seg,j)=>/(\\.{4,}|_{3,})/.test(seg)?e.jsx(\"input\",{className:\"hub-line\",\"aria-label\":\"فراغ\",style:{display:\"inline-block\",width:110,margin:\"0 4px\"}},j):e.jsx(\"span\",{children:seg},j))}),items.length>0&&e.jsx(KAI,{its:items})]})}\nfunction KAI({its:its,txt:txt}){const ins=String(txt||\"\").split(\"\\n\")[0].trim();const instr=(/punctuate|correct order/i.test(ins)&&!(its[0]&&String(its[0].q).indexOf(ins.slice(0,20))>=0))?ins:\"\";if(txt&&/\\[[^\\]]*\\|[^\\]]*\\]/.test(String(txt))&&/(words? in the box|complete the text)/i.test(String(txt).split(\"\\n\")[0]))return e.jsx(KAW,{txt:txt,ans:its});"
   },
   {
    "id": "wordbox-interactive-wiring",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Pass the block text into the interactive view so the word-box renderer can draw the passage and its gaps.",
    "before": "e.jsx(KAI,{its:AN[n+\".\"+i],key:g+n+i})",
    "after": "e.jsx(KAI,{its:AN[n+\".\"+i],txt:b.t,key:g+n+i})"
   },
   {
    "id": "option-letter-beyond-d",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "A question with five choices printed the fifth as \"undefined)\" because the option letter was read from the four-letter string \"abcd\". Options past d now fall back to their number.",
    "before": "children:\"abcd\"[j]+\") \"+o",
    "after": "children:(\"abcdefgh\"[j]||String(j+1))+\") \"+o"
   },
   {
    "id": "answer-letter-beyond-d",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Same fault in the feedback line: a five-choice question showed \"الإجابة الصح: undefined)\".",
    "before": "children:ok(it,i)?\"إجابة صح.\":\"الإجابة الصح: \"+\"abcd\"[it.a]+\") \"+it.o[it.a]",
    "after": "children:ok(it,i)?\"إجابة صح.\":\"الإجابة الصح: \"+(\"abcdefgh\"[it.a]||String(it.a+1))+\") \"+it.o[it.a]"
   },
   {
    "id": "punct-instruction-in-interactive",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "The interactive view of a punctuate or order card showed only the bare items and no instruction, so a pupil was given two lowercase sentences with nothing telling them what to do. The book's instruction line now prints above the items, as on the printed card, and it is skipped when the key already carries it.",
    "before": "function KAI({its:its,txt:txt}){if(txt&&",
    "after": "function KAI({its:its,txt:txt}){const ins=String(txt||\"\").split(\"\\n\")[0].trim();const instr=(/punctuate|correct order/i.test(ins)&&!(its[0]&&String(its[0].q).indexOf(ins.slice(0,20))>=0))?ins:\"\";if(txt&&"
   },
   {
    "id": "punct-instruction-render",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Draws the instruction line above the items in the interactive view.",
    "before": "return e.jsxs(\"div\",{children:[e.jsx(\"div\",{className:\"hub-credit\",children:\"صح: \"+right",
    "after": "return e.jsxs(\"div\",{children:[instr?e.jsx(\"div\",{className:\"hub-credit\",dir:\"ltr\",style:{textAlign:\"left\",marginBottom:6,fontWeight:700},children:instr}):null,e.jsx(\"div\",{className:\"hub-credit\",children:\"صح: \"+right"
   },
   {
    "id": "sw-register-versioned",
-   "file": "assets/main-50be02fd.js",
+   "file": "assets/main-b63737c1.js",
    "reason": "Registers the worker under a per-release script URL with updateViaCache none, so an old worker cannot keep answering out of the HTTP cache, and rechecks on tab focus.",
    "before": "navigator.serviceWorker.register(\"/sw.js\").catch(()=>{})",
    "after": "navigator.serviceWorker.register(\"/sw.js?v=\"+(window.__V||\"0\"),{updateViaCache:\"none\"}).then(r=>{try{r.update()}catch(e){}}).catch(()=>{});document.addEventListener(\"visibilitychange\",function(){if(!document.hidden)try{navigator.serviceWorker.getRegistration().then(r=>{if(r)r.update()})}catch(e){}})"
+  },
+  {
+   "id": "fd-lvlmap-tab-reachable",
+   "file": "assets/main-b63737c1.js",
+   "reason": "The التأسيس tab strip only renders tabs whose id sits in one of its category lists; the new lvlmap tab had none, so it never appeared and a student could not reach the A1-C2 map. Put it in the first category, at the front.",
+   "before": "[\"map\",\"mission\",\"plan\",\"course\"]",
+   "after": "[\"lvlmap\",\"map\",\"mission\",\"plan\",\"course\"]"
   }
  ]
 }
