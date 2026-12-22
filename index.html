@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v549';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v550';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -817,6 +817,14 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   function isSection(){var a=segs();return a.length>1;}
   function unitRoute(){var a=segs();return (a.length===3&&/^\d+$/.test(a[2]))?{base:'#/'+a[0]+'/'+a[1],unit:parseInt(a[2],10)}:null;}
   var _rewriting=false, _pending=null;
+  var _bookFix=false;
+  function fixEmptyBook(){
+    var a=segs();
+    if(a.length!==2||a[1]!=='book')return;
+    var fg=document.querySelector('.fgroup');
+    var empty=!fg||(fg.innerText||'').replace(/\s+/g,'').length<30;
+    if(empty&&!_bookFix){_bookFix=true;location.replace('#/'+a[0]);setTimeout(function(){_bookFix=false;},400);}
+  }
   function applyUnit(){
     var u=unitRoute();
     if(!u&&_pending){u=_pending;}
@@ -874,7 +882,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     }
   }
   var _apply=apply;
-  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}};
+  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{fixEmptyBook()}catch(e){}};
   window.addEventListener('beforeprint',function(){B.classList.remove('fd-dark');D.classList.remove('fd-on');D.style.removeProperty('filter');});
   window.addEventListener('afterprint',apply);
   window.addEventListener('hashchange',function(){
