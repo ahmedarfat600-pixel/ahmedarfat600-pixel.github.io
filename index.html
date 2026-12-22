@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v542';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v543';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -811,8 +811,10 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
 (function(){
   var D=document.documentElement,B=document.body;
   function isHome(){var h=(location.hash||'').replace(/^#\/?/,'').split('?')[0];return h===''||h==='home'||h==='main';}
+  function isMap(){var h=(location.hash||'').replace(/^#\/?/,'').split('?')[0];return /^(prim[4-6]|prep[1-3])\/assess$/.test(h);}
+  function adopted(){return isHome()||isMap();}
   function apply(){
-    var on=D.classList.contains('dark')&&isHome();
+    var on=D.classList.contains('dark')&&adopted();
     if(on){
       if(!B.classList.contains('fd-dark'))B.classList.add('fd-dark');
       if(!B.querySelector('.fd-bg')){var d=document.createElement('div');d.className='fd-bg';d.setAttribute('aria-hidden','true');B.insertBefore(d,B.firstChild);}

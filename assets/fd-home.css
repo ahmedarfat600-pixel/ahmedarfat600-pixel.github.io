@@ -103,3 +103,29 @@ html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on
 /* Main's hypothesis: these pills carry a background-image layer over the colour */
 .fd-dark .hub-nav2 a,.fd-dark .hub-nav2 button,.fd-dark .hub-nav2-row a,.fd-dark .hub-nav2-row button,.fd-dark .hub-subnav a,.fd-dark .hub-subnav button,.fd-dark .hub-g{
   background-image:none!important;background-color:#150e2e!important;color:#f7f3ff!important;border-color:rgba(255,255,255,.18)!important}
+/* ---------- screen 2: the map (assessment hub) ---------- */
+.fd-dark .fgroup h2,.fd-dark .fgroup .fgroup-label{color:var(--fd-ink-dim)}
+.fd-dark .hub-sheet-btn,.fd-dark .hub-qline,.fd-dark .hub-unit,.fd-dark .hub-tile{
+  background:var(--fd-surface)!important;border:1.5px solid var(--fd-line-soft)!important;
+  color:var(--fd-ink)!important;box-shadow:var(--fd-shadow)!important;border-radius:var(--fd-r)!important}
+.fd-dark .hub-sheet-btn strong,.fd-dark .hub-unit strong{color:var(--fd-ink)!important}
+.fd-dark .hub-sheet-btn span,.fd-dark .hub-unit span,.fd-dark .hub-qline span{color:var(--fd-ink-dim)!important}
+.fd-dark .hub-sheet-btn[aria-current],.fd-dark .hub-sheet-btn.is-on{background:linear-gradient(180deg,#2a1d52,#1a1136)!important;border-color:var(--fd-line)!important}
+.fd-dark .hub-subnav a,.fd-dark .hub-subnav button{background-image:none!important;background-color:#150e2e!important;color:var(--fd-ink)!important;border:1px solid var(--fd-line-soft)!important}
+.fd-dark .hub-subnav a.is-on,.fd-dark .hub-subnav a[aria-current]{background-color:#6a3fd1!important;color:#fff!important}
+.fd-dark .as-pre{background:#fff!important;color:#111!important}
+/* map chips: same background-image trap as the nav pills */
+.fd-dark .hub-chip{background-image:none!important;background-color:#150e2e!important;border:1px solid rgba(255,255,255,.18)!important;color:#f7f3ff!important;box-shadow:var(--fd-shadow)!important}
+.fd-dark .hub-chip.hub-pink{color:#ffc7e0!important}
+.fd-dark .hub-chip.hub-blue{color:#c3ddff!important}
+.fd-dark .hub-chip.hub-teal{color:#a8f0e6!important}
+.fd-dark .hub-chip.hub-orange{color:#ffd79a!important}
+.fd-dark .hub-chip.hub-green{color:#b6f7cb!important}
+.fd-dark .hub-chip.hub-purple{color:#d9c8ff!important}
+.fd-dark .hub-chip.hub-yellow{color:#ffe9b0!important}
+.fd-dark .hub-chip.is-on,.fd-dark .hub-chip[aria-current]{background-color:#6a3fd1!important;color:#fff!important;border-color:rgba(255,255,255,.42)!important}
+/* lesson rows inside the assessment sheet */
+.fd-dark .hub-sheet,.fd-dark .hub-sec{background-image:none!important;background-color:#150e2e!important;border:1px solid rgba(255,255,255,.18)!important;color:#f7f3ff!important}
+.fd-dark .hub-sec strong,.fd-dark .hub-sec b{color:#f7f3ff!important}
+.fd-dark .hub-sec span,.fd-dark .hub-sec p,.fd-dark .hub-sec small{color:#b3a6dc!important}
+.fd-dark .hub-secnum{background-image:none!important;background-color:#2a1d52!important;color:#f7f3ff!important;border:1px solid rgba(255,255,255,.18)!important}
