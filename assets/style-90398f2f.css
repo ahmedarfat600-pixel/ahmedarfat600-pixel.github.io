@@ -375,3 +375,10 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
 
 /* the grade pill row wraps too, so «خامسة ابتدائي» is not cut off at the left edge */
 .hub-nav2-row{flex-wrap:wrap!important;overflow-x:visible!important;row-gap:6px}
+
+/* tighten the two chip rows so a hub shows its first card without scrolling on a phone:
+   the pills size to their own text, the rows lose their spare vertical space */
+.hub-nav2-row{gap:4px!important;row-gap:4px!important;padding-bottom:0!important}
+.hub-nav2-row a,.hub-nav2-row button{min-height:32px!important;padding:0 9px!important;font-size:13px!important}
+.hub-subnav{gap:4px!important;row-gap:4px!important;padding:2px 0 6px!important}
+.hub-subnav a{min-height:32px!important;padding:0 9px!important;font-size:13px!important}
