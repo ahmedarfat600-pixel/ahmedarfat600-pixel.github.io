@@ -170,3 +170,7 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 /* unit list and unit screen: one level per screen, built on the app's own per-unit render */
 .fd-unitlist .fgroup > *:nth-child(n+4){display:none!important}
 .fd-unitscreen .fgroup > *:nth-child(3){display:none!important}
+/* grade pages: the sections are the content; the unit row and the material wait until a section is opened */
+.fd-gradelist .hub-nav2 .hub-nav2-row + .hub-nav2-row{display:none!important}
+.fd-gradelist .fgroup > *:nth-child(n+3){display:none!important}
+.fd-gradelist .fgroup{display:none!important}
