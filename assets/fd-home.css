@@ -140,3 +140,5 @@ html.dark.fd-on img,html.dark.fd-on video,html.dark.fd-on canvas,html.dark.fd-on
 .fd-dark .auth-card div[class=""],.fd-dark .auth-card > div:not([class]){background:var(--fd-surface-solid)!important;border:1px solid var(--fd-line-soft)!important;color:var(--fd-ink)!important;border-radius:16px!important}
 .fd-dark .auth-card div[class=""] strong,.fd-dark .auth-card div[class=""] p{color:var(--fd-ink)!important}
 .fd-dark .gbtn{background:var(--fd-surface)!important;color:var(--fd-ink)!important;border:1px solid var(--fd-line-soft)!important}
+/* close the light seam where the hero meets the card: the auth wrapper was painting a light strip */
+.fd-dark .auth,.fd-dark .auth-blob,.fd-dark .auth-blob a,.fd-dark .auth-blob b{background:transparent!important;background-image:none!important}
