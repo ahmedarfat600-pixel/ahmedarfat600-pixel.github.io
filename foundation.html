@@ -285,7 +285,7 @@ function renderUnit(){
     tt.appendChild(el('b','',L.type));
     tt.appendChild(el('small','',L.name));
     row.appendChild(tt);
-    row.appendChild(el('span','st'+(st&&st.done?'':' no'),st?(ad(st.score)+'/'+ad(st.total)):'—'));
+    row.appendChild(el('span','st'+(st&&st.total?'':' no'),st&&st.total?(st.score+'/'+st.total):'لسه'));
     row.onclick=function(){location.hash='#lesson/'+L.n};
     app.appendChild(row);
   });
@@ -331,9 +331,9 @@ function record(p,total){
 }
 function updateScore(){
   var st=document.getElementById('scoreTxt');
-  if(!state.total){st.textContent='الدرس ده شرح من غير تمارين';return}
+  if(!state.total){st.textContent='الدرس ده مافيهوش درجات — اسمع واتمرن';return}
   var done=state.answered>=state.total;
-  st.textContent=done?('نتيجتك: '+ad(state.correct)+' من '+ad(state.total)):('جاوبت '+ad(state.answered)+' من '+ad(state.total));
+  st.textContent=done?('نتيجتك: '+state.correct+' من '+state.total):('جاوبت '+state.answered+' من '+state.total);
   if(done&&!state.scoreShown){state.scoreShown=true;record(state.correct,state.total)}
 }
 
