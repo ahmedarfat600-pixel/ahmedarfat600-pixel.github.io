@@ -774,4 +774,25 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setTimeout(paint,1600);setTimeout(paint,3800);
 })();
 </script>
+
+<script>
+/* خريطة التأسيس A1–C2: مربّع في الصفحة الرئيسية يفتح /foundation.html. إضافة فقط:
+   لو المربّع موجود من التطبيق نفسه، السكربت مبيعملش حاجة. */
+(function(){try{
+  function inject(){
+    var box=document.querySelector('.hub-tiles');
+    if(!box)return;
+    if(document.querySelector('a[href="/foundation.html"]'))return;
+    var a=document.createElement('a');
+    a.href='/foundation.html';
+    a.className='hub-tile hub-green';
+    var t=document.createElement('strong'); t.textContent='خريطة A1–C2';
+    var d=document.createElement('span'); d.textContent='الطريق كله من الحروف لحد C2: ٨٦ وحدة و١٠٣٢ درس';
+    a.appendChild(t); a.appendChild(d);
+    box.insertBefore(a,box.firstChild);
+  }
+  function go(){ inject(); try{new MutationObserver(inject).observe(document.body,{childList:true,subtree:true})}catch(e){} }
+  if(document.body)go(); else document.addEventListener('DOMContentLoaded',go);
+})()}catch(e){}
+</script>
 </body></html>
