@@ -123,6 +123,17 @@ textarea{width:100%;border:1px solid var(--line);background:var(--card);color:va
 .game .opts{grid-template-columns:repeat(3,1fr);display:grid}
 .game .opt{text-align:center;font-size:20px;font-weight:800;direction:ltr}
 .check{display:flex;gap:10px;align-items:center;margin-top:7px;background:var(--card2);border:1px solid var(--line);border-radius:13px;padding:10px 12px}
+.rec{background:var(--card2);border:1px solid var(--line);border-radius:15px;padding:12px;margin-bottom:9px}
+.rec .t{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.rec .t .en{font-weight:800;direction:ltr;font-size:16px}
+.rec .t .ar{color:var(--mut);font-size:13px;flex:1}
+.rec .lvl{height:8px;border-radius:8px;background:#2a2540;overflow:hidden;margin:8px 0}
+.rec .lvl i{display:block;height:100%;width:0;background:var(--acc)}
+.rec .row{display:flex;gap:8px;flex-wrap:wrap}
+.rec .msg{font-size:13px;color:var(--mut);margin-top:8px}
+.rec .msg b{color:var(--txt)}
+.rec .said{direction:ltr;display:inline-block;font-weight:700;color:var(--acc)}
+
 .check input{width:20px;height:20px;accent-color:var(--acc2)}
 .back{display:flex;gap:9px;align-items:center;margin-bottom:11px}
 .back button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:13px;padding:8px 14px;font:inherit;font-weight:800;cursor:pointer}
@@ -579,7 +590,108 @@ function renderBlock(b){
     });
     return d;
   }
+  if(b.k==='record'){
+    var d=el('div','blk');
+    d.appendChild(el('h3','','اسمعني وأنا بنطق — سجّل صوتك'));
+    d.appendChild(el('p','note','التسجيل بيفضل على جهازك ومش بيطلع منه.'));
+    b.items.forEach(function(it){d.appendChild(recordItem(it))});
+    return d;
+  }
   var d=el('div','blk');d.textContent=b.k;return d;
+}
+
+/* ---------- recording check ---------- */
+var REC=window.MediaRecorder&&navigator.mediaDevices&&navigator.mediaDevices.getUserMedia;
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function recordItem(it){
+  var q=el('div','rec');
+  var t=el('div','t');
+  t.appendChild(el('span','en',it.en));
+  t.appendChild(el('span','ar',it.ar||''));
+  var pb=txt('button','play','🔊');pb.onclick=function(){play(it.en)};
+  t.appendChild(pb);
+  q.appendChild(t);
+  var lvl=el('div','lvl');var li=el('i');lvl.appendChild(li);
+  var row=el('div','row');
+  var bRec=txt('button','btn','سجّل');
+  var bStop=txt('button','btn alt','وقف');bStop.disabled=true;
+  var bPlay=txt('button','btn alt','اسمع نفسك');bPlay.disabled=true;
+  row.appendChild(bRec);row.appendChild(bStop);row.appendChild(bPlay);
+  var msg=el('div','msg','');
+  q.appendChild(lvl);q.appendChild(row);q.appendChild(msg);
+  var mr=null,chunks=[],stream=null,url=null,rec=null,timer=null,fbTimer=null,got=false,srFailed=false;
+  if(!REC){
+    bRec.disabled=true;bStop.disabled=true;
+    msg.textContent='المتصفح ده مش بيسمح بالتسجيل. جرّب من كروم على الموبايل، أو من نفس اللينك على النت.';
+    return q;
+  }
+  function stopAll(){
+    try{if(mr&&mr.state!=='inactive')mr.stop()}catch(e){}
+    try{if(rec)rec.stop()}catch(e){}
+    if(timer){clearInterval(timer);timer=null}
+    if(fbTimer){clearTimeout(fbTimer);fbTimer=null}
+    if(stream){stream.getTracks().forEach(function(t){t.stop()});stream=null}
+    li.style.width='0';
+  }
+  function say(t){msg.innerHTML='';msg.appendChild(document.createTextNode(t))}
+  var BYEAR='مقدرتش أقارن نطقك أوتوماتيك دلوقتي. اسمع النموذج، واسمع تسجيلك، وقارن بنفسك — ده تمرين مش درجة.';
+  function noCompare(){if(!got)say(BYEAR)}
+  bRec.onclick=function(){
+    if(url){URL.revokeObjectURL(url);url=null}
+    bRec.disabled=true;bPlay.disabled=true;msg.textContent='بسجّل… اتكلم بوضوح.';
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
+      stream=st;
+      mr=new MediaRecorder(st);
+      chunks=[];
+      mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+      mr.onstop=function(){
+        var blob=new Blob(chunks,{type:'audio/webm'});
+        url=URL.createObjectURL(blob);
+        bPlay.disabled=false;bRec.disabled=false;bStop.disabled=true;
+        if(!got&&!srFailed){
+          if(rec&&navigator.onLine){say('سجلت. بستنى أعرف سمعت إيه…');if(fbTimer)clearTimeout(fbTimer);fbTimer=setTimeout(noCompare,3500)}
+          else say('تم التسجيل. مفيش مقارنة أوتوماتيك أوفلاين هنا — اسمع النموذج، واسمع تسجيلك، وقارن بنفسك. ده تمرين مش درجة.');
+        }
+      };
+      mr.start();
+      bStop.disabled=false;
+      var ac=new (window.AudioContext||window.webkitAudioContext)();
+      var src=ac.createMediaStreamSource(st),an=ac.createAnalyser();
+      an.fftSize=512;src.connect(an);
+      var buf=new Uint8Array(an.frequencyBinCount);
+      timer=setInterval(function(){
+        an.getByteTimeDomainData(buf);
+        var peak=0;for(var i=0;i<buf.length;i++){var v=Math.abs(buf[i]-128);if(v>peak)peak=v}
+        li.style.width=Math.min(100,Math.round(peak/128*140))+'%';
+      },100);
+      setTimeout(function(){if(mr&&mr.state==='recording')bStop.onclick()},6000);
+      if(SR&&navigator.onLine){
+        try{
+          rec=new SR();rec.lang='en-US';rec.interimResults=false;rec.maxAlternatives=1;
+          rec.onresult=function(e){
+            var said=(e.results[0]&&e.results[0][0]&&e.results[0][0].transcript)||'';
+            got=true;
+            if(!said.trim()){say('مس معايا كلام واضح في التسجيل. قرّب المايك من بقك وجرّب تاني، أو اسمع تسجيلك وقارن بنفسك.');return}
+            var ok=norm(said)===norm(it.en)||norm(said).indexOf(norm(it.en))>=0;
+            msg.innerHTML='';
+            msg.appendChild(document.createTextNode(ok?'سمعت نطقك صح: ':'سمعت: '));
+            var sp=document.createElement('span');sp.className='said';sp.textContent=said.trim();msg.appendChild(sp);
+            if(!ok){msg.appendChild(document.createElement('br'));msg.appendChild(document.createTextNode('جرّب تاني وأنا سامعك، وقارن بالنموذج الأول.'))}
+          };
+          rec.onerror=function(){srFailed=true;if(!got)noCompare()};
+          rec.start();
+        }catch(e){rec=null;noCompare()}
+      } else {
+        msg.innerHTML='';
+        msg.appendChild(document.createTextNode('مفيش مقارنة أوتوماتيك أوفلاين هنا. اسمع النموذج، واسمع تسجيلك، وقارن بنفسك — ده تمرين مش درجة.'));
+      }
+    }).catch(function(){
+      bRec.disabled=false;msg.textContent='مش قادر أوصل للمايك. اسمح بالمايك من إعدادات المتصفح، أو افتح الصفحة من https.';
+    });
+  };
+  bStop.onclick=function(){stopAll();bStop.disabled=true};
+  bPlay.onclick=function(){if(url){var a=new Audio(url);a.play()}};
+  return q;
 }
 
 function mcqItem(it){
