@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v553';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v554';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -839,7 +839,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var a2=segs();
     var gradePage=(a2.length===1&&/^(prim[4-6]|prep[1-3])$/.test(a2[0]));
     B.classList.toggle('fd-gradelist',!u&&gradePage);
-    B.classList.toggle('fd-compact',gradePage||!!u);
+    B.classList.toggle('fd-compact',gradePage||!!u||isSection());
     if(u){B.classList.add('fd-flat');}
     B.classList.toggle('fd-unitlist',!!u?false:isSection());
     B.classList.toggle('fd-unitscreen',!!u);
