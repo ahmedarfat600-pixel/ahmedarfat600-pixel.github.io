@@ -167,3 +167,6 @@ body:not(.fd-dark) .fd-crumb span{color:#2b1f45}
 .fd-navopen .hub-nav2{display:flex!important;flex-direction:column}
 .fd-crumb button.fd-navbtn{min-width:40px;min-height:40px;border-radius:999px;background:var(--fd-surface-solid);border:1px solid var(--fd-line-soft);color:var(--fd-ink);font-size:16px;line-height:1}
 body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e0d6f5;color:#4b2e8f}
+/* unit list and unit screen: one level per screen, built on the app's own per-unit render */
+.fd-unitlist .fgroup > *:nth-child(n+4){display:none!important}
+.fd-unitscreen .fgroup > *:nth-child(3){display:none!important}
