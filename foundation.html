@@ -645,7 +645,7 @@ function recordItem(it){
       chunks=[];
       mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
       mr.onstop=function(){
-        var blob=new Blob(chunks,{type:'audio/webm'});
+        var blob=new Blob(chunks,{type:(mr&&mr.mimeType)||'audio/webm'});
         url=URL.createObjectURL(blob);
         bPlay.disabled=false;bRec.disabled=false;bStop.disabled=true;
         if(!got&&!srFailed){
