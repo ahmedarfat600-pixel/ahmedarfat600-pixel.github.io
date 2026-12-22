@@ -69,3 +69,26 @@ re-derive them.
 These clips are matched by measurement, not by ear: same engine, same voice, same rate, same
 encode, same loudness, and the lead-silence gate above. Nobody has listened to a new clip next to
 the old ones. If the voice matters for a release, play it beside `words/apple.mp3` first.
+
+## File budget on the host (read before generating a batch)
+
+Cloudflare Pages caps a deployment at **20,000 files** on the free plan
+(<https://developers.cloudflare.com/pages/platform/limits/>; paid plans were raised to 100,000 in
+January 2026, we are on the free plan). GitHub Pages has no hard file cap but we publish the same
+tree to both, so the Pages cap is the one that governs.
+
+Measured on 2026-12-23, after the A1 batch of 421 clips landed:
+
+| item | count |
+|---|---|
+| files tracked in the repo | 15,964 |
+| word clips in `words/` | 13,368 |
+| headroom under the cap | 4,036 |
+
+What that means: the full bank of 9,348 word clips cannot ship as files. It would land around
+25,000 files, roughly 5,000 over the cap, and the deploy would start failing before the end of the
+batch, quietly, because Pages serves the last good deployment.
+
+Decision taken with Ahmed on 2026-12-23: **A1 and A2 get sound, everything above stays text-only.**
+A2 needs roughly 1,600 files, which leaves about 2,400 spare for the rest of the site. Do not
+generate audio for a level above A2 without first re-counting this table and getting a fresh yes.
