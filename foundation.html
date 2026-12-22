@@ -138,9 +138,10 @@ textarea{width:100%;border:1px solid var(--line);background:var(--card);color:va
 <script>
 (function(){
 "use strict";
-var MAP=null,UNIT=null,PROG={};
-try{PROG=JSON.parse(localStorage.getItem('fd-a1u1-progress')||'{}')||{}}catch(e){PROG={}}
-function saveProg(){try{localStorage.setItem('fd-a1u1-progress',JSON.stringify(PROG))}catch(e){}}
+var MAP=null,UNIT=null,PROG={},CURU=1,UNITS={};
+function loadProg(u){try{PROG=JSON.parse(localStorage.getItem('fd-a1u'+u+'-progress')||'{}')||{}}catch(e){PROG={}}}
+function saveProg(){try{localStorage.setItem('fd-a1u'+CURU+'-progress',JSON.stringify(PROG))}catch(e){}}
+loadProg(1);
 function el(t,c,h){var n=document.createElement(t);if(c)n.className=c;if(h!=null)n.innerHTML=h;return n}
 function txt(t,c,s){var n=document.createElement(t);if(c)n.className=c;if(s!=null)n.textContent=s;return n}
 function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
@@ -184,21 +185,27 @@ function pct(a,b){return b?Math.round(a*100/b):0}
 /* ---------- data ---------- */
 function boot(){
   fetch('/foundation-map.json').then(function(r){return r.json()}).then(function(m){
-    MAP=m;return fetch('/foundation-a1u1.json');
-  }).then(function(r){return r.json()}).then(function(u){
-    UNIT=u;route();
+    MAP=m;route();
   }).catch(function(e){
     document.getElementById('app').innerHTML='<p style="color:#c62828">مش قادر يحمّل الخريطة. اتأكد إنك على النت وجرب تاني.</p>';
   });
 }
+function loadUnit(n){
+  if(UNITS[n])return Promise.resolve(UNITS[n]);
+  return fetch('/foundation-a1u'+n+'.json').then(function(r){if(!r.ok)throw new Error('no unit');return r.json()}).then(function(u){UNITS[n]=u;return u});
+}
+function setUnit(n,u){CURU=n;UNIT=u;loadProg(n)}
+function unitErr(){document.getElementById('app').innerHTML='<p class="note">الوحدة دي لسه مش متاحة.</p>'}
 window.addEventListener('hashchange',route);
 function route(){
   var h=location.hash.replace(/^#/,'');
-  var m=h.match(/^lesson\/(\d+)$/);
-  if(m){renderLesson(+m[1]);return}
-  if(h==='unit/1'){renderUnit();return}
+  var m=h.match(/^lesson\/(?:(\d+)\/)?(\d+)$/);
+  if(m){var u=m[1]?+m[1]:1,ln=+m[2];
+    loadUnit(u).then(function(x){setUnit(u,x);renderLesson(ln)}).catch(unitErr);return}
+  var m2=h.match(/^unit\/(\d+)$/);
+  if(m2){var u2=+m2[1];
+    loadUnit(u2).then(function(x){setUnit(u2,x);renderUnit()}).catch(unitErr);return}
   renderMap();
-  if(h&&h.indexOf('lv=')===0){/* noop */}
 }
 
 /* ---------- map ---------- */
@@ -223,7 +230,7 @@ function renderMap(){
   var L=MAP.levels.filter(function(x){return x.code===curLevel})[0];
   var head=el('div','lvhead');
   head.appendChild(el('strong','',L.code+' — '+L.label));
-  head.appendChild(el('span','',ad(L.units_count)+' وحدة · '+ad(L.lessons_count)+' درس'));
+  head.appendChild(el('span','',L.units_count+' وحدة · '+L.lessons_count+' درس'));
   app.appendChild(head);
 
   L.units.forEach(function(u){
@@ -231,7 +238,7 @@ function renderMap(){
     var card=el('div','unit'+(ready?' ready':''));
     var top=el('div','top');
     var t=el('div','t');
-    t.appendChild(el('div','badge',ad(u.n)));
+    t.appendChild(el('div','badge',String(u.n)));
     t.appendChild(el('div','name',u.title));
     top.appendChild(t);
     if(ready){
@@ -245,16 +252,16 @@ function renderMap(){
     var slots=el('div','slots');
     u.lessons.forEach(function(l){
       var s=el('div','slot'+(l.ready?' open':''));
-      s.appendChild(el('span','n',ad(l.n)));
+      s.appendChild(el('span','n',String(l.n)));
       s.appendChild(document.createTextNode(l.type));
-      if(l.ready){s.onclick=function(){location.hash='#lesson/'+l.n}}
+      if(l.ready){s.onclick=function(){location.hash='#lesson/'+u.n+'/'+l.n}}
       slots.appendChild(s);
     });
     card.appendChild(slots);
     app.appendChild(card);
   });
 
-  var note=el('div','note','عدد الدروس في كل وحدة ١٢: كلمات ١، كلمات ٢، صوتيات، جرامر ١، جرامر ٢، استماع، قراءة، محادثة، كتابة، لعبة ومشروع، مراجعة، اختبار إتقان.');
+  var note=el('div','note','عدد الدروس في كل وحدة 12: كلمات 1، كلمات 2، صوتيات، جرامر 1، جرامر 2، استماع، قراءة، محادثة، كتابة، لعبة ومشروع، مراجعة، اختبار إتقان.');
   app.appendChild(note);
 }
 
@@ -262,7 +269,7 @@ function renderMap(){
 function renderUnit(){
   document.getElementById('scoreBar').classList.add('hide');
   var app=document.getElementById('app');app.innerHTML='';
-  document.getElementById('hTitle').textContent='A1 · الوحدة ١ — '+UNIT.title;
+  document.getElementById('hTitle').textContent='A1 · الوحدة '+CURU+' — '+UNIT.title;
   var back=el('div','back');
   var bb=txt('button','','→ الخريطة');bb.onclick=function(){location.hash=''};back.appendChild(bb);
   app.appendChild(back);
@@ -275,7 +282,7 @@ function renderUnit(){
   var done=UNIT.lessons.filter(function(l){return PROG[l.n]&&PROG[l.n].done}).length;
   var p=el('div','prog');var i=el('i');i.style.width=pct(done,UNIT.lessons.length)+'%';p.appendChild(i);
   app.appendChild(p);
-  app.appendChild(el('div','note',ad(done)+' من '+ad(UNIT.lessons.length)+' دروس خلصتها'));
+  app.appendChild(el('div','note',done+' من '+UNIT.lessons.length+' دروس خلصتها'));
 
   UNIT.lessons.forEach(function(L){
     var st=PROG[L.n];
@@ -286,7 +293,7 @@ function renderUnit(){
     tt.appendChild(el('small','',L.name));
     row.appendChild(tt);
     row.appendChild(el('span','st'+(st&&st.total?'':' no'),st&&st.total?(st.score+'/'+st.total):'لسه'));
-    row.onclick=function(){location.hash='#lesson/'+L.n};
+    row.onclick=function(){location.hash='#lesson/'+CURU+'/'+L.n};
     app.appendChild(row);
   });
 }
@@ -295,14 +302,14 @@ function renderUnit(){
 var state=null;
 function renderLesson(n){
   var L=UNIT.lessons.filter(function(x){return x.n===n})[0];
-  if(!L){location.hash='#unit/1';return}
+  if(!L){location.hash='#unit/'+CURU;return}
   var app=document.getElementById('app');app.innerHTML='';
   document.getElementById('hTitle').textContent='A1 · '+UNIT.title+' · '+L.type;
   var back=el('div','back');
-  var bb=txt('button','','→ الوحدة');bb.onclick=function(){location.hash='#unit/1'};back.appendChild(bb);
+  var bb=txt('button','','→ الوحدة');bb.onclick=function(){location.hash='#unit/'+CURU};back.appendChild(bb);
   app.appendChild(back);
   var head=el('div','lead');
-  head.appendChild(el('div','','<b>'+ad(L.n)+'. '+L.type+'</b> — '+L.name));
+  head.appendChild(el('div','','<b>'+L.n+'. '+L.type+'</b> — '+L.name));
   app.appendChild(head);
 
   var cnt=0;
@@ -315,7 +322,7 @@ function renderLesson(n){
   bar.classList.remove('hide');
   st.textContent='لسه ما جاوبتش';
   nb.textContent=n<UNIT.lessons.length?'الدرس اللي بعده':'الوحدة كلها';
-  nb.onclick=function(){location.hash=n<UNIT.lessons.length?('#lesson/'+(n+1)):'#unit/1'};
+  nb.onclick=function(){location.hash=n<UNIT.lessons.length?('#lesson/'+CURU+'/'+(n+1)):('#unit/'+CURU)};
 
   L.blocks.forEach(function(b){app.appendChild(renderBlock(b))});
   updateScore();
@@ -528,14 +535,14 @@ function renderBlock(b){
         if(!box._rec){box._rec=true;if(!state.total)record(gs,b.rounds.length)}
         box.innerHTML='';
         box.appendChild(el('div','big','🎉'));
-        box.appendChild(el('p','','خلصت اللعبة. نتيجتك '+ad(gs)+' من '+ad(b.rounds.length)+'.'));
+        box.appendChild(el('p','','خلصت اللعبة. نتيجتك '+gs+' من '+b.rounds.length+'.'));
         var again=txt('button','btn alt','العب تاني');
         again.onclick=function(){gi=0;gs=0;draw()};
         box.appendChild(again);
         return;
       }
       var r=b.rounds[gi];
-      counter.textContent='كلمة '+ad(gi+1)+' من '+ad(b.rounds.length)+' · نتيجتك '+ad(gs);
+      counter.textContent='كلمة '+(gi+1)+' من '+b.rounds.length+' · نتيجتك '+gs;
       wordBox.textContent='🔊';
       wordBox.onclick=function(){play(r.en)};
       opts.innerHTML='';
@@ -546,7 +553,7 @@ function renderBlock(b){
           if(answered)return;answered=true;
           if(o===r.ans){b2.classList.add('ok');gs++}else{b2.classList.add('no');
             Array.prototype.forEach.call(opts.children,function(c){if(c.textContent===r.ans)c.classList.add('ok')})}
-          counter.textContent='كلمة '+ad(gi+1)+' من '+ad(b.rounds.length)+' · نتيجتك '+ad(gs);
+          counter.textContent='كلمة '+(gi+1)+' من '+b.rounds.length+' · نتيجتك '+gs;
           nextBtn.disabled=false;
         };
         opts.appendChild(b2);
