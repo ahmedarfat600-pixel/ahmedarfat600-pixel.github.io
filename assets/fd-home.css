@@ -162,3 +162,8 @@ body:not(.fd-dark) .fd-crumb span{color:#2b1f45}
 .fd-compact .fcard > .fclosing{order:99}
 .fd-compact .fcard > *:has(.hub-hero){order:97}
 .fd-compact .fcard > *:has(.hub-credit){order:98}
+/* content screens: the top nav comes off; the breadcrumb carries a control that brings it back */
+.fd-compact .hub-nav2{display:none!important}
+.fd-navopen .hub-nav2{display:flex!important;flex-direction:column}
+.fd-crumb button.fd-navbtn{min-width:40px;min-height:40px;border-radius:999px;background:var(--fd-surface-solid);border:1px solid var(--fd-line-soft);color:var(--fd-ink);font-size:16px;line-height:1}
+body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e0d6f5;color:#4b2e8f}

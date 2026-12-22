@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v547';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v548';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -817,7 +817,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   function isSection(){var a=segs();return a.length>1;}
   function buildCrumb(){
     var old=document.querySelector('.fd-crumb'); if(old)old.parentNode.removeChild(old);
-    if(!isSection()){B.classList.remove('fd-flat');B.classList.remove('fd-compact');return;}
+    if(!isSection()){B.classList.remove('fd-flat');B.classList.remove('fd-compact');B.classList.remove('fd-navopen');return;}
     var rows=document.querySelectorAll('.hub-nav2 .hub-nav2-row');
     var grade=null;
     for(var i=0;i<rows.length;i++){var a=rows[i].querySelector('a.active,a[aria-current]');if(a){grade=a;break;}}
@@ -830,6 +830,9 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var el=document.createElement('div'); el.className='fd-crumb';
     var back=document.createElement('a'); back.href=gradeHref; back.setAttribute('aria-label','رجوع'); back.textContent='\u2190';
     el.appendChild(back);
+    var navbtn=document.createElement('button'); navbtn.type='button'; navbtn.className='fd-navbtn'; navbtn.setAttribute('aria-label','التنقل'); navbtn.textContent='\u2630';
+    navbtn.addEventListener('click',function(){B.classList.toggle('fd-navopen');});
+    el.appendChild(navbtn);
     if(gradeName){var g=document.createElement('span'); g.textContent=gradeName; el.appendChild(g);}
     if(secName){var sep=document.createElement('i'); sep.textContent='\u203a'; el.appendChild(sep); var s2=document.createElement('span'); s2.textContent=secName; el.appendChild(s2);}
     if(B.classList.contains('fd-compact')===false)B.classList.add('fd-compact');
