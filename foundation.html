@@ -63,8 +63,9 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:#5b3fc4;white
 .wcard .em img{width:38px;height:38px}
 .wcard .en{font-weight:800;direction:ltr;font-size:15px;color:#2b2550}
 .wcard .ar{font-size:12.5px;color:#5d5776}
-.abc{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-@media(min-width:560px){.abc{grid-template-columns:repeat(6,1fr)}}
+.abc{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
+@media(min-width:560px){.abc{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.abc{grid-template-columns:repeat(6,1fr)}}
 .lcard{border:2px solid #e3dbfa;border-radius:12px;background:#fdfcff;padding:6px 2px;text-align:center;font:inherit;cursor:pointer}
 .lcard .L{font-size:20px;font-weight:800;direction:ltr;color:#5b3fc4;line-height:1.2}
 .lcard .nm{font-size:10.5px;color:#6a62a0}
@@ -338,6 +339,7 @@ function renderBlock(b){
       c.appendChild(el('div','nm',L.name));
       if(L.i){var e2=emoji(L.i,'');e2.style.width='26px';e2.style.height='26px';e2.style.margin='0 auto';c.appendChild(e2)}
       c.appendChild(el('div','ex',L.ex));
+      if(L.tip){var tp=el('div','tip',L.tip);tp.style.fontSize='11px';tp.style.color='#6a62a0';tp.style.lineHeight='1.25';tp.style.marginTop='2px';c.appendChild(tp)}
       c.onclick=function(){play(L.l)};
       var pb=txt('button','play','🔊');pb.style.width='26px';pb.style.height='26px';pb.style.fontSize='12px';
       pb.onclick=function(ev){ev.stopPropagation();play(L.ex)};
@@ -346,6 +348,22 @@ function renderBlock(b){
     });
     d.appendChild(g);
     d.appendChild(el('p','note','اسم الحرف غير صوته: حرف b اسمه «بي» لكن صوته في ball هو «ب».'));
+    return d;
+  }
+  if(b.k==='pairs'){
+    var d=el('div','blk');d.appendChild(el('h3','','أصوات بتتلخبط — اسمع الفرق'));
+    UNIT.pairs.forEach(function(pr){
+      var r=el('div','sent');
+      var t=el('div','txt');
+      t.appendChild(el('span','en',pr.a+' / '+pr.b));
+      t.appendChild(el('span','ar',pr.ar+' — '+pr.note));
+      r.appendChild(t);
+      var b1=txt('button','play','🔊');b1.setAttribute('aria-label',pr.a);b1.onclick=function(){play(pr.a)};
+      var b2=txt('button','play','🔊');b2.setAttribute('aria-label',pr.b);b2.onclick=function(){play(pr.b)};
+      b2.style.marginInlineStart='4px';
+      r.appendChild(b1);r.appendChild(b2);
+      d.appendChild(r);
+    });
     return d;
   }
   if(b.k==='vowels'){
