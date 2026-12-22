@@ -1545,6 +1545,13 @@
    "reason": "The التأسيس tab strip only renders tabs whose id sits in one of its category lists; the new lvlmap tab had none, so it never appeared and a student could not reach the A1-C2 map. Put it in the first category, at the front.",
    "before": "[\"map\",\"mission\",\"plan\",\"course\"]",
    "after": "[\"lvlmap\",\"map\",\"mission\",\"plan\",\"course\"]"
+  },
+  {
+   "id": "dlg-level-chips-rtl",
+   "file": "assets/main-b63737c1.js",
+   "reason": "The dialogue tab's level row forced direction ltr, so on an Arabic page the progression read backwards with A1 at the left. The row now follows the page direction; the Latin code is unchanged.",
+   "before": "direction:\"ltr\"},children:[\"A1\",\"A2\",\"B1\",\"B2\",\"C1\",\"C2\"]",
+   "after": "direction:\"rtl\"},children:[\"A1\",\"A2\",\"B1\",\"B2\",\"C1\",\"C2\"]"
   }
  ]
 }
