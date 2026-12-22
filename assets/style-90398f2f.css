@@ -360,3 +360,11 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
 /* dark mode: illustrations and photos stay in colour but stop glaring on a dark page */
 .dark img,.dark video,.dark canvas{filter:invert(1) hue-rotate(180deg) brightness(.9)!important}
 @media print{html.dark img,html.dark video{filter:none!important}}
+
+/* print: only the worksheet should take up paper. The screen page stays in the layout with
+   visibility:hidden, which used to reserve its full height and push blank sheets out behind
+   the worksheet; hiding everything that does not contain the print block removes that height. */
+@media print{
+  body :not(:has(.as-print)):not(.as-print):not(.as-print *){display:none!important}
+  body,html{height:auto!important;min-height:0!important}
+}
