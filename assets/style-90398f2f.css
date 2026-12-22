@@ -356,3 +356,7 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
    lilac with white text, so they are flipped back to their own colours */
 .dark .hub-nav2,.dark .hub-subnav,.dark .welcome,.dark .hub-credit,.dark .hub-g,.dark .auth-tabs{filter:invert(1) hue-rotate(180deg)}
 @media print{html.dark{filter:none!important}html.dark .hub-nav2,html.dark .hub-subnav,html.dark .welcome,html.dark .hub-credit,html.dark .hub-g,html.dark .auth-tabs{filter:none!important}}
+
+/* dark mode: illustrations and photos stay in colour but stop glaring on a dark page */
+.dark img,.dark video,.dark canvas{filter:invert(1) hue-rotate(180deg) brightness(.9)!important}
+@media print{html.dark img,html.dark video{filter:none!important}}
