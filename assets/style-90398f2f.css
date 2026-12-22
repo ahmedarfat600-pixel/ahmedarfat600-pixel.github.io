@@ -348,3 +348,29 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
 .ws-row .ws-en{font-weight:700;color:#241a3d;flex:0 0 auto}
 .ws-row .ws-ar{flex:1 1 auto;color:#4b2e8f;font-size:14px}
 .ws-row .hub-chip{margin:0;padding:6px 12px;font-size:13px}
+
+/* ===== dark theme layer: screen views only, print is pinned light at the end ===== */
+:root{--dk-page:#131120;--dk-card:#1e1b2e;--dk-card2:#262238;--dk-line:rgba(255,255,255,.11);--dk-txt:#efeaff;--dk-mut:#b9b2d4;--dk-acc:#a78bfa}
+html{background:#131120}
+body{background:#131120!important;color:#efeaff!important}
+.fcard,.fgroup,.hub-story,.wotd,.hub-subnav,.hub-nav2,.hub-sheet,.hub-panel,.fbox,.frow,.hub-card{background:#1e1b2e!important;color:#efeaff!important;border-color:rgba(255,255,255,.11)!important}
+.fhead,.fpara,.hub-credit,.hub-unit strong,.hub-tile strong,.hub-qline,.fcard *{color:inherit}
+.hub-credit{color:#b9b2d4!important}
+.hub-tile,.hub-unit{border-color:rgba(255,255,255,.11)!important;color:#efeaff!important}
+.hub-tile.hub-purple,.hub-unit.hub-purple{background:#2a2140!important}
+.hub-tile.hub-blue,.hub-unit.hub-blue{background:#1b2740!important}
+.hub-tile.hub-teal,.hub-unit.hub-teal{background:#17332e!important}
+.hub-tile.hub-green,.hub-unit.hub-green{background:#17332e!important}
+.hub-tile.hub-yellow,.hub-unit.hub-yellow{background:#33290f!important}
+.hub-tile.hub-orange,.hub-unit.hub-orange{background:#33220f!important}
+.hub-tile.hub-pink,.hub-unit.hub-pink{background:#331b2b!important}
+.hub-tile span,.hub-unit small,.hub-tile small{color:#b9b2d4!important}
+.hub-nav2 a,.hub-subnav a,.hub-subnav button{color:#b9b2d4!important}
+.hub-nav2 a.active,.hub-subnav a.active,.hub-subnav button.active{color:#efeaff!important}
+input,textarea,select{background:#262238!important;color:#efeaff!important;border-color:rgba(255,255,255,.16)!important}
+button{color:inherit}
+@media print{
+  html,body{background:#fff!important;color:#000!important}
+  body *{box-shadow:none!important;text-shadow:none!important}
+  .fcard,.fgroup,.as-pre,.as-print,.hub-story,.wotd,.hub-subnav,.hub-nav2{background:#fff!important;color:#000!important;border-color:#000!important}
+}
