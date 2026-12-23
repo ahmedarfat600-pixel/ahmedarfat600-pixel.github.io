@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v612';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v613';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -361,15 +361,30 @@ function gradeId(){
 function allWords(){
   var g=gradeId();
   if(window.__wsAll&&window.__wsAllG===g)return window.__wsAll;
+  /* each grade reads its own words. The old version unioned every grade's array, so prep 1, 2 and 3
+     all showed primary 4 and 5's words and primary 6 showed none. */
   var out=[];
-  try{
-    ["__P2W","__P3W","__P4W","__P5W","__P6W"].forEach(function(k){
-      var arr=window[k];if(!arr||!arr.length)return;
-      for(var i=0;i<arr.length;i++){var u=arr[i];var ws=(u&&u.words)||[];
-        for(var j=0;j<ws.length;j++){var w=ws[j];if(w&&w.en)out.push({en:String(w.en),ar:String(w.ar||""),u:u.n})}}
-    });
-  }catch(e){}
-  window.__wsAll=out;window.__wsAllG=g;return out;
+  var OWN={prim4:"__P4W",prim5:"__P5W",prim6:"__P6U"};
+  var k=OWN[g];
+  if(k&&window[k]&&window[k].length){
+    for(var i=0;i<window[k].length;i++){var u=window[k][i];var ws=(u&&(u.words||u.vocab))||[];
+      for(var j=0;j<ws.length;j++){var w=ws[j];if(w&&w.en)out.push({en:String(w.en),ar:String(w.ar||""),u:u.n})}}
+  }
+  window.__wsAll=out;window.__wsAllG=g;
+  wsLoad(g);
+  return out;
+}
+function wsLoad(g){
+  if(!g||window.__wsFileG===g)return;
+  window.__wsFileG=g;
+  fetch("/words-"+g+".json",{cache:"force-cache"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(!d||!d.length)return;
+    if(window.__wsFileG!==g)return;
+    window.__wsAll=d.map(function(w){return {en:String(w.en||""),ar:String(w.ar||""),u:w.u}});
+    window.__wsAllG=g;
+    var inp=document.getElementById("ws-input");
+    if(inp&&typeof render==="function")render(inp);
+  }).catch(function(){});
 }
 function loadJson(g){
   if(!g)return;
