@@ -233,3 +233,15 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 /* the unit chips are the third strip he means: show them on the unit screen too */
 .fd-unitscreen .fgroup > .hub-chips{display:flex!important}
 .fd-unitlist .fgroup > *:nth-child(n+4){display:revert!important}
+/* the section row is the third strip: it stays on every page, exactly as on the grade page */
+.fd-flat .hub-subnav,.fd-compact .hub-subnav{display:flex!important}
+/* his word cards: three across at phone width, picture and padding shrink, the button stays tappable */
+@media (max-width:430px){
+  .fd-unitscreen .hub-cards{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+  .fd-unitscreen .hub-card{padding:6px!important;border-radius:14px!important}
+  .fd-unitscreen .hub-card-face{padding:4px!important;min-height:0!important;gap:2px!important}
+  .fd-unitscreen .hub-em{width:34px!important;height:34px!important}
+  .fd-unitscreen .hub-word{font-size:12.5px!important;line-height:1.25!important;overflow-wrap:anywhere}
+  .fd-unitscreen .hub-def{font-size:11px!important}
+  .fd-unitscreen .hub-listen{min-height:34px!important;font-size:12px!important;padding:0 6px!important;margin-top:4px!important;width:100%}
+}
