@@ -245,3 +245,10 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
   .fd-unitscreen .hub-def{font-size:11px!important}
   .fd-unitscreen .hub-listen{min-height:34px!important;font-size:12px!important;padding:0 6px!important;margin-top:4px!important;width:100%}
 }
+/* every strip is one line that scrolls sideways: nav row, grade row, section row, chips rows */
+.hub-subnav{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none}
+.hub-subnav::-webkit-scrollbar{display:none;width:0;height:0}
+.hub-subnav>*{flex:0 0 auto!important}
+.fgroup > .hub-chips{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none}
+.fgroup > .hub-chips::-webkit-scrollbar{display:none;width:0;height:0}
+.fgroup > .hub-chips>*{flex:0 0 auto!important}

@@ -25,7 +25,22 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v585';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v586';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>
+/* dragging a strip must never select anything: only a still, deliberate tap does.
+   Tracks the finger from down to up on every scrolling row and swallows the click
+   that follows a drag, so scrolling a row and then tapping still works. */
+(function(){
+  var x0=0,y0=0,moved=false,dragEnd=0;
+  function pt(e){var t=(e.touches&&e.touches[0])||(e.changedTouches&&e.changedTouches[0]);return t||null}
+  document.addEventListener('touchstart',function(e){var t=pt(e);if(!t)return;x0=t.clientX;y0=t.clientY;moved=false;},true);
+  document.addEventListener('touchmove',function(e){var t=pt(e);if(!t)return;if(Math.abs(t.clientX-x0)>10||Math.abs(t.clientY-y0)>10)moved=true;},true);
+  document.addEventListener('touchend',function(){if(moved){dragEnd=Date.now();moved=false;}},true);
+  document.addEventListener('click',function(e){
+    if(dragEnd&&Date.now()-dragEnd<600){dragEnd=0;e.stopPropagation();e.preventDefault();}
+  },true);
+})();
+</script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
