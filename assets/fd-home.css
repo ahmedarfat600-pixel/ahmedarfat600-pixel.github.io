@@ -207,3 +207,6 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-unitscreen.fd-lesson .fgroup > .fd-typerow{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none;gap:6px!important}
 .fd-unitscreen.fd-lesson .fgroup > .fd-typerow::-webkit-scrollbar{display:none;width:0;height:0}
 .fd-unitscreen.fd-lesson .fgroup > .fd-typerow > *{flex:0 0 auto!important}
+/* the menu control must actually open navigation: the top row comes back with the grade row */
+.fd-navopen .hub-nav2 .hub-nav2-row:first-child{display:flex!important}
+.fd-navopen .hub-nav2{gap:4px}
