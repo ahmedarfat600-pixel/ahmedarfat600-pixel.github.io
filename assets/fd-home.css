@@ -223,3 +223,13 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-dark .auth-hero p,.fd-dark .auth-hero span,.fd-dark .auth-hero small{color:var(--fd-ink-dim)!important}
 .fd-dark .auth-hero img,.fd-dark .auth-hero svg{filter:none!important}
 .fd-dark .auth-hero > *{background-image:none}
+/* he wants the home shape on every page: the nav strip, the section strip under it, then the
+   content. Both rows stay on every route, each one line that scrolls sideways. */
+.fd-compact .hub-nav2,.fd-flat .hub-nav2,.fd-gradelist .hub-nav2,.fd-unitlist .hub-nav2,.fd-unitscreen .hub-nav2,.fd-dark .hub-nav2{display:flex!important;flex-direction:column!important;gap:4px}
+.fd-compact .hub-nav2 .hub-nav2-row:first-child,.fd-flat .hub-nav2 .hub-nav2-row:first-child,.fd-gradelist .hub-nav2 .hub-nav2-row:first-child,.fd-unitlist .hub-nav2 .hub-nav2-row:first-child,.fd-unitscreen .hub-nav2 .hub-nav2-row:first-child{display:flex!important}
+.fd-compact .hub-nav2 .hub-nav2-row + .hub-nav2-row,.fd-flat .hub-nav2 .hub-nav2-row + .hub-nav2-row,.fd-gradelist .hub-nav2 .hub-nav2-row + .hub-nav2-row,.fd-unitlist .hub-nav2 .hub-nav2-row + .hub-nav2-row,.fd-unitscreen .hub-nav2 .hub-nav2-row + .hub-nav2-row{display:flex!important}
+/* the strips are the navigation now, so the crumb row goes */
+.fd-crumb{display:none!important}
+/* the unit chips are the third strip he means: show them on the unit screen too */
+.fd-unitscreen .fgroup > .hub-chips{display:flex!important}
+.fd-unitlist .fgroup > *:nth-child(n+4){display:revert!important}
