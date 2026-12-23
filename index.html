@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v607';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v608';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -949,6 +949,11 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
         r.style.setProperty('overflow-x','auto','important');
       }
     }
+    var nv=document.querySelector('.hub-nav2');
+    if(nv&&getComputedStyle(nv).display!=='none'){
+      var hh=Math.round(nv.getBoundingClientRect().height);
+      if(hh>0)document.documentElement.style.setProperty('--fd-stick',hh+'px');
+    }
   }
   /* word card grids: three across at phone width, set on the element so no rule can leave
      them single column (the app's stylesheet forces display:block on these in places) */
@@ -1073,9 +1078,10 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
       var img=c.querySelector('img.hub-em');
       if(img){
-        if(img.getAttribute('data-fdset')==='1')continue;
-        if(!img.getAttribute('src')||(img.complete&&img.naturalWidth===0)){
-          img.src='/emoji/'+src;img.style.display='';img.setAttribute('data-fdset','1');
+        if(!img.getAttribute('src')||img.getAttribute('data-fdset')!=='1'){
+          img.src='/emoji/'+src;img.style.removeProperty('display');img.setAttribute('data-fdset','1');
+        }else if(getComputedStyle(img).display==='none'){
+          img.style.removeProperty('display');
         }
       }else{
         var span=w.parentNode;if(!span)continue;

@@ -291,3 +291,9 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
   .hub-cards .hub-def{font-size:13.5px!important;color:#6b7280!important}
   .hub-cards .hub-listen{min-height:42px!important;font-size:14px!important;width:100%!important;margin-top:6px!important;border-radius:999px!important}
 }
+/* dark: the cards take the dark surface, and the section strip sits under the nav, not on it */
+.fd-dark .hub-card{background:var(--fd-surface)!important;border:1px solid var(--fd-line-soft)!important}
+.fd-dark .hub-card .hub-card-face span,.fd-dark .hub-card .hub-word{color:var(--fd-ink)!important}
+.fd-dark .hub-card .hub-def{color:var(--fd-ink-dim)!important}
+.fd-dark .hub-card .hub-listen{background:#2a1d52!important;color:#f7f3ff!important;border:1px solid var(--fd-line-soft)!important}
+.hub-subnav{top:var(--fd-stick,96px)!important}
