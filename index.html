@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v634';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v635';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1239,6 +1239,67 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setInterval(function(){try{dedupe()}catch(e){}},900);
   window.addEventListener('hashchange',function(){setTimeout(dedupe,600)});
   setTimeout(dedupe,1500);
+})();
+</script>
+<script>
+/* prep1's mind map renders the heading and nothing under it: the screen reads its units from a
+   variable that carries none for that grade. This fills the same screen with prep1's own units -
+   one chip per unit, and that unit's words as bubbles with their meanings. It only steps in when
+   the map body is empty, so primary 6's map and any grade that already draws one are untouched. */
+(function(){
+  var map=null,busy='';
+  function key(w){return String(w||'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').trim()}
+  function shape(w){return (map&&map[key(w)])||'1f4d6.svg'}
+  function speak(w){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(w));u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
+  function grade(){var m=location.hash.match(/prep[123]/);return m?m[0]:''}
+  function empty(){var h=document.querySelector('.fcard');if(!h)return false;
+    var chips=document.querySelectorAll('.hub-chips .hub-chip').length;
+    var cards=document.querySelectorAll('.hub-card').length;
+    var svg=document.querySelectorAll('svg circle,svg ellipse').length;
+    return chips<=3&&cards===0&&svg===0}
+  function build(){
+    if(location.hash.indexOf('mindmaps')<0)return;
+    if(!empty())return;
+    var host=document.getElementById('fd-prep1map');
+    var g=grade()||'prep1';
+    if(host&&host.getAttribute('data-g')===g)return;
+    if(busy===g)return;busy=g;
+    fetch('/words-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(rows){
+      if(!rows||!rows.length)return;
+      var units={},order=[];
+      rows.forEach(function(r){var u=r.u==null?'—':r.u;if(!units[u]){units[u]=[];order.push(u)}units[u].push(r)});
+      var anchor=document.querySelector('.fcard .fgroup')||document.querySelector('.fcard');
+      if(!anchor||!anchor.parentNode)return;
+      var box=document.createElement('div');box.id='fd-prep1map';box.className='fd-map';box.setAttribute('data-g',g);
+      var chips=document.createElement('div');chips.className='hub-chips';
+      var body=document.createElement('div');body.className='fd-map-body';
+      function draw(u){
+        body.innerHTML='';
+        (units[u]||[]).forEach(function(w){
+          var c=document.createElement('button');c.type='button';c.className='fd-bubble';c.setAttribute('data-w',w.en);
+          var im=document.createElement('img');im.src='/emoji/'+shape(w.en);im.alt='';im.loading='lazy';
+          var en=document.createElement('bdi');en.dir='ltr';en.className='fd-b-en';en.textContent=w.en;
+          var ar=document.createElement('span');ar.className='fd-b-ar';ar.textContent=w.ar||'';
+          c.appendChild(im);c.appendChild(en);if(w.ar)c.appendChild(ar);
+          body.appendChild(c);
+        });
+      }
+      order.forEach(function(u,i){
+        var b=document.createElement('button');b.type='button';b.className='hub-chip hub-purple'+(i===0?' is-on':'');
+        b.textContent='وحدة '+u;
+        b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');draw(u)});
+        chips.appendChild(b);
+      });
+      box.appendChild(chips);box.appendChild(body);
+      body.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.fd-bubble');if(t)speak(t.getAttribute('data-w'))});
+      anchor.parentNode.insertBefore(box,anchor.nextSibling);
+      draw(order[0]);
+    }).catch(function(){});
+  }
+  fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
+  setInterval(build,1200);
+  window.addEventListener('hashchange',function(){busy='';var h=document.getElementById('fd-prep1map');if(h)h.remove();setTimeout(build,700)});
+  setTimeout(build,1800);
 })();
 </script>
 </body></html>

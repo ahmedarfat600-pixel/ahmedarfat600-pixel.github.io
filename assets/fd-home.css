@@ -334,3 +334,12 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important}
 .fd-dark :has(> .hub-nav2){background:#150e2e!important}
 .hub-nav2-row,.hub-chips{padding-inline-start:14px!important;padding-inline-end:14px!important;scroll-padding-inline:14px!important}
+/* the mind map body built for a grade whose map renders empty */
+.fd-map{margin:14px 0}
+.fd-map-body{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.fd-bubble{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 8px;border-radius:18px;border:1.5px solid #e2d9f5;background:#fff;color:#251f21;font:inherit;text-align:center}
+.fd-bubble img{width:56px;height:56px}
+.fd-b-en{font-weight:700;font-size:16px}
+.fd-b-ar{font-size:14px;color:#4b2e8f}
+.fd-dark .fd-bubble{background:#241a4a;border-color:#3a2b63;color:#f6f2ff}
+.fd-dark .fd-b-ar{color:#cfc4ea}
