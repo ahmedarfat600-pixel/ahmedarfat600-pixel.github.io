@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v571';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v572';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -807,7 +807,6 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       var card0=document.querySelector('.fcard'); if(!card0)return;
       var gname=document.querySelector('.hub-nav2-row a.active')?document.querySelector('.hub-nav2-row a.active').textContent.trim():a0[0];
       var el0=document.createElement('div'); el0.className='fd-crumb';
-      var bk=document.createElement('a'); bk.href='#/'; bk.setAttribute('aria-label','رجوع'); bk.textContent='\u2190'; el0.appendChild(bk);
       var nb=document.createElement('button'); nb.type='button'; nb.className='fd-navbtn'; nb.setAttribute('aria-label','التنقل'); nb.textContent='\u2630';
       nb.addEventListener('click',function(){B.classList.toggle('fd-navopen');}); el0.appendChild(nb);
       var sp=document.createElement('span'); sp.textContent=gname; el0.appendChild(sp);
@@ -820,13 +819,10 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     for(var i=0;i<rows.length;i++){var a=rows[i].querySelector('a.active,a[aria-current]');if(a){grade=a;break;}}
     var sec=document.querySelector('.hub-subnav a.active,.hub-subnav a[aria-current],.hub-subnav .active');
     var gradeName=grade?grade.textContent.trim():'';
-    var gradeHref=grade?(grade.getAttribute('href')||'#'):'#/';
     var secName=sec?sec.textContent.trim():'';
     var card=document.querySelector('.fcard');
     if(!card)return;
     var el=document.createElement('div'); el.className='fd-crumb';
-    var back=document.createElement('a'); back.href=gradeHref; back.setAttribute('aria-label','رجوع'); back.textContent='\u2190';
-    el.appendChild(back);
     var navbtn=document.createElement('button'); navbtn.type='button'; navbtn.className='fd-navbtn'; navbtn.setAttribute('aria-label','التنقل'); navbtn.textContent='\u2630';
     navbtn.addEventListener('click',function(){B.classList.toggle('fd-navopen');});
     el.appendChild(navbtn);
@@ -943,7 +939,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var els=document.querySelectorAll('button,a,div,span');
     for(var i=0;i<els.length;i++){
       var e=els[i]; var t=(e.innerText||'').trim();
-      if(t==='R'&&e.children.length===0&&!(e.closest&&e.closest('.hub-chips'))){
+      if(t==='R'&&e.children.length===0&&!(e.closest&&e.closest('.hub-chips'))&&!(e.closest&&e.closest('.fd-lrow,.fd-lessons,.fd-crumb'))){
         if(on){e.style.setProperty('display','none','important');e.dataset.fdR='1';}
         else if(e.dataset.fdR){e.style.removeProperty('display');delete e.dataset.fdR;}
       }
