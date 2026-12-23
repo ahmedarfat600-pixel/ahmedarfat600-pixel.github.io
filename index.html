@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v598';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v599';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -888,7 +888,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     }
   }
   var _apply=apply;
-  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{applyLessonScreen()}catch(e){}try{stripRows()}catch(e){}try{markWordList()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
+  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{applyLessonScreen()}catch(e){}try{stripRows()}catch(e){}try{markWordList()}catch(e){}try{gridRows()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
   function unitBase(){var a=segs();if(a.length>=1)return '#/'+a[0];return null;}
   /* the unit row only acts on a real click: the browser already suppresses the click
      that would follow a scroll drag, so a drag can never select a unit */
@@ -948,6 +948,22 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
         r.style.setProperty('flex-wrap','nowrap','important');
         r.style.setProperty('overflow-x','auto','important');
       }
+    }
+  }
+  /* word card grids: three across at phone width, set on the element so no rule can leave
+     them single column (the app's stylesheet forces display:block on these in places) */
+  function gridRows(){
+    if(innerWidth>430)return;
+    var gs=document.querySelectorAll('.hub-cards');
+    for(var i=0;i<gs.length;i++){
+      var g=gs[i];
+      if(getComputedStyle(g).display==='none')continue;
+      if(!g.querySelector('.hub-word'))continue;
+      if(g.getAttribute('data-fdgrid')==='1')continue;
+      g.setAttribute('data-fdgrid','1');
+      g.style.setProperty('display','grid','important');
+      g.style.setProperty('grid-template-columns','repeat(3,minmax(0,1fr))','important');
+      g.style.setProperty('gap','8px','important');
     }
   }
   /* mark every words page, so its lists share one three column recipe */

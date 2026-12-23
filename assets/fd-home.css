@@ -267,11 +267,11 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
    curriculum list, and the per unit and per lesson lists. One recipe, so it cannot drift. */
 @media (max-width:430px){
   .fd-wordlist .hub-cards{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
-  .fd-wordlist .hub-cards .hub-card{padding:6px!important;border-radius:14px!important}
-  .fd-wordlist .hub-cards .hub-em{width:32px!important;height:32px!important}
-  .fd-wordlist .hub-cards .hub-word{font-size:12.5px!important;line-height:1.25!important;overflow-wrap:anywhere}
-  .fd-wordlist .hub-cards .hub-def{font-size:11px!important}
-  .fd-wordlist .hub-cards .hub-listen{min-height:34px!important;font-size:12px!important;width:100%!important;padding:0 6px!important}
+  .hub-cards .hub-card{padding:6px!important;border-radius:14px!important}
+  .hub-cards .hub-em{width:32px!important;height:32px!important}
+  .hub-cards .hub-word{font-size:12.5px!important;line-height:1.25!important;overflow-wrap:anywhere}
+  .hub-cards .hub-def{font-size:11px!important}
+  .hub-cards .hub-listen{min-height:34px!important;font-size:12px!important;width:100%!important;padding:0 6px!important}
   .ws-res{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;max-height:none!important;overflow:visible!important}
   .ws-row{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:4px!important;padding:8px 6px!important;text-align:center}
   .ws-row .ws-en{flex:0 0 auto!important;font-size:13px!important;line-height:1.2!important;overflow-wrap:anywhere;text-align:center}
