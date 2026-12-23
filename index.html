@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v647';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v648';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1278,14 +1278,16 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   }
 
   function oneTitle(){
-    var hs=document.querySelectorAll('.fcard h1,.fcard h2,.fcard .hub-h,.fcard .fd-crumb');
-    var seen={};
-    for(var i=0;i<hs.length;i++){
-      var t=(hs[i].textContent||'').trim();
-      if(!t)continue;
-      if(seen[t]&&!hs[i].closest('#fd-map')&&!hs[i].closest('#fd-book')){hs[i].style.setProperty('display','none','important')}
-      seen[t]=1;
-    }
+    /* prim4 and prim5 print their grade name twice: a small kicker and the big heading under it */
+    var names=['رابعة ابتدائي','خامسة ابتدائي','سادسة ابتدائي','أولى إعدادي','تانية إعدادي','تالتة إعدادي'];
+    var hits=[];
+    document.querySelectorAll('.fcard *').forEach(function(n){
+      if(n.closest('#fd-map')||n.closest('#fd-book'))return;
+      if(n.children.length)return;
+      var t=(n.textContent||'').trim();
+      if(names.indexOf(t)>=0)hits.push(n);
+    });
+    for(var i=0;i<hits.length-1;i++){hits[i].style.setProperty('display','none','important')}
   }
   function grade(){var m=location.hash.match(/^#\/(prim4|prim5|prim6|prep1|prep2|prep3)\/?$/);return m?m[1]:''}
   function draw(){
