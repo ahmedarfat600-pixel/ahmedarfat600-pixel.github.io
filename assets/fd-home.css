@@ -217,3 +217,9 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-unitscreen .fgroup > .hub-chips::-webkit-scrollbar{display:none;width:0;height:0}
 .fd-unitlist .fgroup > .hub-chips > *,
 .fd-unitscreen .fgroup > .hub-chips > *{flex:0 0 auto!important}
+/* ---------- the sign-in landing: the same dark layer as the rest of the app ---------- */
+.fd-dark .auth-hero{background:linear-gradient(165deg,rgba(124,92,214,.42),rgba(20,13,44,.94) 58%,rgba(247,164,29,.16))!important;border:1px solid var(--fd-line-soft)!important;border-radius:var(--fd-r)!important;box-shadow:var(--fd-shadow)!important;color:var(--fd-ink)!important}
+.fd-dark .auth-hero h1,.fd-dark .auth-hero h2,.fd-dark .auth-hero strong,.fd-dark .auth-hero b{color:var(--fd-ink)!important}
+.fd-dark .auth-hero p,.fd-dark .auth-hero span,.fd-dark .auth-hero small{color:var(--fd-ink-dim)!important}
+.fd-dark .auth-hero img,.fd-dark .auth-hero svg{filter:none!important}
+.fd-dark .auth-hero > *{background-image:none}
