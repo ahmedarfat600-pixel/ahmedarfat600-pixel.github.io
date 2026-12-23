@@ -25,23 +25,8 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v590';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
-<script>
-/* dragging a strip must never select anything: only a still, deliberate tap does.
-   Tracks the finger from down to up on every scrolling row and swallows the click
-   that follows a drag, so scrolling a row and then tapping still works. */
-(function(){
-  var x0=0,y0=0,moved=false,dragEnd=0;
-  function pt(e){var t=(e.touches&&e.touches[0])||(e.changedTouches&&e.changedTouches[0]);return t||null}
-  window.__fdDragAt=0;
-  document.addEventListener('touchstart',function(e){var t=pt(e);if(!t)return;x0=t.clientX;y0=t.clientY;moved=false;window.__fdDragAt=0;},true);
-  document.addEventListener('touchmove',function(e){var t=pt(e);if(!t)return;if(Math.abs(t.clientX-x0)>10||Math.abs(t.clientY-y0)>10)moved=true;},true);
-  document.addEventListener('touchend',function(){if(moved){dragEnd=Date.now();window.__fdDragAt=dragEnd;moved=false;}},true);
-  document.addEventListener('click',function(e){
-    if(dragEnd&&Date.now()-dragEnd<600){dragEnd=0;e.stopPropagation();e.preventDefault();}
-  },true);
-})();
-</script>
+<script>window.__V='fasluna-v591';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -898,8 +883,11 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   var _apply=apply;
   apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{applyLessonScreen()}catch(e){}try{stripRows()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
   function unitBase(){var a=segs();if(a.length>=1)return '#/'+a[0];return null;}
+  var _tx=0,_ty=0,_tm=0,_tmov=false;
+  document.addEventListener('touchstart',function(e){var t=e.touches&&e.touches[0];if(!t)return;_tx=t.clientX;_ty=t.clientY;_tm=Date.now();_tmov=false;},true);
+  document.addEventListener('touchmove',function(e){var t=e.touches&&e.touches[0];if(!t)return;if(Math.abs(t.clientX-_tx)>10||Math.abs(t.clientY-_ty)>10)_tmov=true;},true);
   function unitTap(ev){
-    if(window.__fdDragAt&&Date.now()-window.__fdDragAt<600)return;
+    if(ev.type==='touchend'&&(_tmov||Date.now()-_tm>700))return;
     if(!B.classList.contains('fd-unitlist'))return;
     var t=ev.target; if(!t)return;
     var row=document.querySelector('.fgroup > .hub-chips'); if(!row)return;
