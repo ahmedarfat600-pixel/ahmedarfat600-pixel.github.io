@@ -256,3 +256,10 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .hub-nav2{position:sticky!important;top:0;z-index:30;background:#fff;padding-top:6px;box-shadow:0 6px 14px rgba(20,10,50,.06)}
 .hub-subnav{position:sticky!important;top:var(--fd-stick,44px);z-index:29;background:#fff;padding-bottom:6px;box-shadow:0 6px 14px rgba(20,10,50,.04)}
 .fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#0a0518}
+/* the word search and its rows belong to the dark layer too */
+.fd-dark .ws-wrap input{background:#150e2e!important;color:var(--fd-ink)!important;border:1px solid var(--fd-line-soft)!important}
+.fd-dark .ws-count{color:var(--fd-ink-dim)!important}
+.fd-dark .ws-row{background:var(--fd-surface)!important;border:1px solid var(--fd-line-soft)!important;color:var(--fd-ink)!important}
+.fd-dark .ws-en{color:var(--fd-ink)!important}
+.fd-dark .ws-ar{color:var(--fd-ink-dim)!important}
+.fd-dark .ws-row .hub-chip{background:#2a1d52!important;color:#f7f3ff!important;border:1px solid var(--fd-line-soft)!important}
