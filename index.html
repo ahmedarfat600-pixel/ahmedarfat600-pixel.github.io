@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v637';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v638';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1232,7 +1232,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     /* the top row carries the site links and, on some screens, the section links in the same
        element, so المحتوى appears twice on one line. Keep the first, drop the repeat. */
     var seen={};
-    [].forEach.call(top.querySelectorAll('a,button'),function(a){
+    [].forEach.call(top.querySelectorAll('.hub-nav2-row a,.hub-nav2-row button,a,button'),function(a){
       var t=(a.textContent||'').trim();if(!t)return;
       if(seen[t]&&!a.getAttribute('data-fddup')){a.setAttribute('data-fddup','1');a.style.setProperty('display','none','important');return}
       seen[t]=1;
