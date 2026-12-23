@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v565';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v566';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -849,7 +849,8 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     if(list&&list.children[u.unit-1]&&!list.children[u.unit-1].classList.contains('is-on')){
       list.children[u.unit-1].click();
     }
-    var want=u.base+'?u='+u.unit;
+    var lm=(location.hash||'').match(/[?&]l=(\d+)/);
+    var want=u.base+'?u='+u.unit+(lm?'&l='+lm[1]:'');
     if(location.hash!==want){try{history.replaceState(null,'',want);}catch(e){}}
     _pending=null;
   }
@@ -970,7 +971,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       ll=document.createElement('div');ll.className='fd-lessons';ll.setAttribute('role','list');
       for(var j=0;j<lessonRow.children.length;j++){(function(idx,chip){
         var a=document.createElement('button');a.type='button';a.className='fd-lrow';a.setAttribute('role','listitem');
-        var sp=document.createElement('span');sp.textContent=(chip.innerText||'').trim();a.appendChild(sp);
+        var sp=document.createElement('span');sp.textContent=(chip.textContent||'').replace(/\s+/g,' ').trim();a.appendChild(sp);
         var ic=document.createElement('i');ic.textContent='\u2039';a.appendChild(ic);
         a.addEventListener('click',function(){
           var base=(location.hash||'').split('?')[0];
