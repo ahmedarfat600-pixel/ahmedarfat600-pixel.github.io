@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v588';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v589';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script>
 /* dragging a strip must never select anything: only a still, deliberate tap does.
    Tracks the finger from down to up on every scrolling row and swallows the click
@@ -933,7 +933,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   /* every strip is one flex line that scrolls: set it on the element itself, so no
      stylesheet order can leave a row wrapping */
   function stripRows(){
-    var rows=document.querySelectorAll('.fgroup > .hub-chips, .hub-subnav, .hub-nav2-row');
+    var rows=document.querySelectorAll('.hub-chips, .hub-subnav, .hub-nav2-row');
     for(var i=0;i<rows.length;i++){
       var r=rows[i];
       if(getComputedStyle(r).display==='none')continue;
