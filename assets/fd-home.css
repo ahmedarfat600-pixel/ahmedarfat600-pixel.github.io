@@ -353,5 +353,3 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-pass p{margin:6px 0;font-size:15px;line-height:1.6}
 .fd-pass-ar{color:#4b2e8f}
 .fd-dark .fd-pass-ar{color:#cfc4ea}
-/* the section row keeps its first chip inside the screen on these pages too */
-.fd-map .hub-chips,.fd-book-body .hub-chips{padding-inline:14px!important;margin-inline:-14px!important}
