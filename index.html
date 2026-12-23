@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v563';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v564';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -928,11 +928,15 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   document.addEventListener('click',unitTap,true);
   document.addEventListener('touchend',unitTap,true);
   function hideGradePicker(){
+    /* the card is titled «اختار صفك» on the home page and «اختر صفك» elsewhere: match both */
+    var bt=document.body.innerText||'';
+    if(bt.indexOf('اختار صفك')<0&&bt.indexOf('اختر صفك')<0)return;
     var all=document.querySelectorAll('body div, body section');
     for(var j=0;j<all.length;j++){
       var e2=all[j];
+      if(e2.dataset.fdGone)continue;
       var txt=(e2.innerText||'').trim();
-      if(txt.indexOf('اختر صفك')===0&&txt.length<120&&!e2.dataset.fdGone){
+      if((txt.indexOf('اختار صفك')===0||txt.indexOf('اختر صفك')===0)&&txt.length<120){
         e2.dataset.fdGone='1';
         if(e2.parentNode)e2.parentNode.removeChild(e2);
       }
