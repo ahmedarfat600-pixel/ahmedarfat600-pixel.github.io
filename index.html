@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v646';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v647';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1276,6 +1276,17 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
     }
   }
+
+  function oneTitle(){
+    var hs=document.querySelectorAll('.fcard h1,.fcard h2,.fcard .hub-h,.fcard .fd-crumb');
+    var seen={};
+    for(var i=0;i<hs.length;i++){
+      var t=(hs[i].textContent||'').trim();
+      if(!t)continue;
+      if(seen[t]&&!hs[i].closest('#fd-map')&&!hs[i].closest('#fd-book')){hs[i].style.setProperty('display','none','important')}
+      seen[t]=1;
+    }
+  }
   function grade(){var m=location.hash.match(/^#\/(prim4|prim5|prim6|prep1|prep2|prep3)\/?$/);return m?m[1]:''}
   function draw(){
     var g=grade(); if(!g)return;
@@ -1304,7 +1315,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
       order.forEach(function(u,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-purple'+(i===0?' is-on':'');
-        b.textContent='وحدة '+u+' · '+(units[u]||[]).length;
+        b.textContent=u+' · '+(units[u]||[]).length;
         b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(u)});
         chips.appendChild(b);
       });
@@ -1313,6 +1324,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       host.appendChild(box);
       paint(order[0]);
       hideNote();
+      oneTitle();
     }).catch(function(){busy=''});
   }
   fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
@@ -1378,7 +1390,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
       d.units.forEach(function(un,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange'+(i===0?' is-on':'');
-        b.textContent='وحدة '+(un.u||i+1)+' · '+((un.vocab||[]).length);
+        b.textContent=(un.u||i+1)+' · '+((un.vocab||[]).length);
         b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(un)});
         chips.appendChild(b);
       });
