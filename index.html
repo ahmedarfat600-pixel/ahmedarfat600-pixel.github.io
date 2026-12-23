@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v591';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v592';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -883,11 +883,10 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   var _apply=apply;
   apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{applyLessonScreen()}catch(e){}try{stripRows()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
   function unitBase(){var a=segs();if(a.length>=1)return '#/'+a[0];return null;}
-  var _tx=0,_ty=0,_tm=0,_tmov=false;
-  document.addEventListener('touchstart',function(e){var t=e.touches&&e.touches[0];if(!t)return;_tx=t.clientX;_ty=t.clientY;_tm=Date.now();_tmov=false;},true);
-  document.addEventListener('touchmove',function(e){var t=e.touches&&e.touches[0];if(!t)return;if(Math.abs(t.clientX-_tx)>10||Math.abs(t.clientY-_ty)>10)_tmov=true;},true);
+  /* the unit row only acts on a real click: the browser already suppresses the click
+     that would follow a scroll drag, so a drag can never select a unit */
   function unitTap(ev){
-    if(ev.type==='touchend'&&(_tmov||Date.now()-_tm>700))return;
+    if(ev.type!=='click')return;
     if(!B.classList.contains('fd-unitlist'))return;
     var t=ev.target; if(!t)return;
     var row=document.querySelector('.fgroup > .hub-chips'); if(!row)return;
@@ -900,9 +899,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     try{history.replaceState(null,'',base+'?u='+(idx+1));}catch(e){}
     setTimeout(function(){try{apply()}catch(e){}},40);
   }
-  var _tapped=false;
   document.addEventListener('click',unitTap,true);
-  document.addEventListener('touchend',unitTap,true);
   function hideGradePicker(){
     /* the card is titled «اختار صفك» on the home page and «اختر صفك» elsewhere: match both */
     var bt=document.body.innerText||'';
