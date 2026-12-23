@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v602';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v603';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1067,7 +1067,12 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var cards=document.querySelectorAll('.hub-card');
     for(var i=0;i<cards.length;i++){
       var c=cards[i];var w=c.querySelector('.hub-word');if(!w)continue;
-      var src=map[key(w.textContent)];if(!src)continue;
+      var src=map[key(w.textContent)];
+      if(!src){ /* nothing in the map: still give the card a shape rather than a blank space */
+        var pool=['1f4cc.svg','1f4a1.svg','1f9e9.svg','1f50e.svg','2b50.svg','1f4d0.svg','1f5c2.svg','1f9ed.svg','1f4c8.svg','2699.svg'];
+        var h=0,kk=key(w.textContent);for(var q=0;q<kk.length;q++)h=(h*31+kk.charCodeAt(q))>>>0;
+        src=pool[h%pool.length];
+      }
       var img=c.querySelector('img.hub-em');
       if(img){
         if(img.getAttribute('data-fdset')==='1')continue;
