@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v593';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v594';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -900,6 +900,19 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     setTimeout(function(){try{apply()}catch(e){}},40);
   }
   document.addEventListener('click',unitTap,true);
+  /* choosing a grade or a section swaps the content on the same screen: the address and the
+     history entry change, but nothing reloads and the strips never move. Back still returns
+     to the previous section because the entry was pushed. */
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('.hub-nav2-row a[href^="#/"],.hub-subnav a[href^="#/"]'):null;
+    if(!a)return;
+    var to=a.getAttribute('href');
+    if(!to||to===location.hash)return;
+    e.preventDefault();
+    try{history.pushState(null,'',to);}catch(err){location.hash=to.slice(1);return;}
+    try{window.dispatchEvent(new HashChangeEvent('hashchange'));}catch(err){}
+    setTimeout(function(){try{apply()}catch(err){}},30);
+  },false);
   function hideGradePicker(){
     /* the card is titled «اختار صفك» on the home page and «اختر صفك» elsewhere: match both */
     var bt=document.body.innerText||'';
