@@ -297,3 +297,7 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-dark .hub-card .hub-def{color:var(--fd-ink-dim)!important}
 .fd-dark .hub-card .hub-listen{background:#2a1d52!important;color:#f7f3ff!important;border:1px solid var(--fd-line-soft)!important}
 .hub-subnav{top:var(--fd-stick,96px)!important}
+/* dark: the picture panel belongs to the dark design, and the word stays readable on it */
+.fd-dark .hub-card .hub-card-face{background:#241a4a!important;border:1px solid var(--fd-line-soft)!important}
+.fd-dark .hub-card .hub-card-face span,.fd-dark .hub-card .hub-card-face bdi,.fd-dark .hub-card .hub-word{color:#f4efff!important}
+.fd-dark .hub-card .hub-card-face .hub-em{filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
