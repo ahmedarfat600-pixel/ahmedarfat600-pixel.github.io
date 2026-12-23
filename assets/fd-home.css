@@ -174,3 +174,6 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-gradelist .hub-nav2 .hub-nav2-row + .hub-nav2-row{display:none!important}
 .fd-gradelist .fgroup > *:nth-child(n+3){display:none!important}
 .fd-gradelist .fgroup{display:none!important}
+/* the unit banner is decorative: it closes the unit screen instead of opening it */
+.fd-unitscreen .fgroup{display:flex;flex-direction:column}
+.fd-unitscreen .fgroup > .hub-banner{order:97;margin-top:18px!important}

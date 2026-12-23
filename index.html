@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v556';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v557';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -910,7 +910,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   }
   var _apply=apply;
   apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{fixEmptyBook()}catch(e){}};
-  function unitBase(){var a=segs();if(a.length===2)return '#/'+a[0]+'/'+a[1];if(a.length===1)return '#/'+a[0];return null;}
+  function unitBase(){var a=segs();if(a.length>=1)return '#/'+a[0];return null;}
   function unitTap(ev){
     if(!B.classList.contains('fd-unitlist'))return;
     var t=ev.target; if(!t)return;
