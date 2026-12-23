@@ -1258,6 +1258,24 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   function key(w){return String(w||'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').trim()}
   function shape(w){return (map&&map[key(w)])||'1f4d6.svg'}
   function speak(w){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(w));u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
+
+  function hideNote(){
+    /* the "being prepared" note and the term note sit above the real content. Hide only the block
+       that carries the text - never its section, which also holds the map. */
+    var pats=[/جاري التجهيز/,/مبنيتش منهج/,/الترم الأول متاح والمحتوى/];
+    var all=document.querySelectorAll('.fcard div,.fcard p,.fcard span');
+    for(var i=0;i<all.length;i++){
+      var n=all[i];
+      if(n.closest('#fd-map')||n.closest('#fd-book'))continue;
+      if(n.querySelector('#fd-map')||n.querySelector('#fd-book'))continue;
+      if(n.children.length>1)continue;
+      var t=(n.textContent||'').trim();
+      if(!t||t.length>400)continue;
+      for(var k=0;k<pats.length;k++){
+        if(pats[k].test(t)){n.style.setProperty('display','none','important');n.setAttribute('data-fdhid','1');break}
+      }
+    }
+  }
   function grade(){var m=location.hash.match(/^#\/(prim4|prim5|prim6|prep1|prep2|prep3)\/?$/);return m?m[1]:''}
   function draw(){
     var g=grade(); if(!g)return;
@@ -1294,6 +1312,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       box.appendChild(head);box.appendChild(chips);box.appendChild(body);
       host.appendChild(box);
       paint(order[0]);
+      hideNote();
     }).catch(function(){busy=''});
   }
   fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
