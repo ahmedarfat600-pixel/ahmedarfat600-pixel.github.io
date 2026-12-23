@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v633';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v634';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1220,6 +1220,25 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setInterval(build,1200);
   window.addEventListener('hashchange',function(){done='';setTimeout(build,600)});
   setTimeout(build,1800);
+})();
+</script>
+<script>
+/* the map screen shows المحتوى in both navigation rows; a pupil should not read the same word twice
+   on one line. Any section chip whose label already appears in the top row is dropped from the
+   second row, and the same check runs on every route that carries both rows. */
+(function(){
+  function dedupe(){
+    var top=document.querySelector('.hub-nav2');if(!top)return;
+    var labels={};
+    [].forEach.call(top.querySelectorAll('a,button'),function(a){var t=(a.textContent||'').trim();if(t)labels[t]=1});
+    [].forEach.call(document.querySelectorAll('.hub-subnav a,.hub-subnav button'),function(a){
+      var t=(a.textContent||'').trim();
+      if(t&&labels[t]&&!a.getAttribute('data-fddup')){a.setAttribute('data-fddup','1');a.style.setProperty('display','none','important')}
+    });
+  }
+  setInterval(function(){try{dedupe()}catch(e){}},900);
+  window.addEventListener('hashchange',function(){setTimeout(dedupe,600)});
+  setTimeout(dedupe,1500);
 })();
 </script>
 </body></html>

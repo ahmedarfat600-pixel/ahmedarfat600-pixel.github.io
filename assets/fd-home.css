@@ -330,3 +330,7 @@ body.fd-dark .hub-card .hub-card-face span,body.fd-dark .hub-card .hub-card-face
 body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 /* the search box must never overflow its own width */
 .fd-ws-input{box-sizing:border-box!important;max-width:100%!important}
+/* the navigation rows sit on the page, not on a pale panel, and their first chip stays inside the edge */
+.fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important}
+.fd-dark :has(> .hub-nav2){background:#150e2e!important}
+.hub-nav2-row,.hub-chips{padding-inline-start:14px!important;padding-inline-end:14px!important;scroll-padding-inline:14px!important}
