@@ -313,3 +313,5 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-allcards .hub-listen{width:100%!important;min-height:42px!important}
 /* the strips are opaque: content must not read through them when the page scrolls under */
 .fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important}
+/* anything scrolled to clears the two strips instead of landing under them */
+.fd-allcards,#ws-res{scroll-margin-top:150px}
