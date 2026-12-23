@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v580';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v581';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -393,8 +393,24 @@ function render(inp){
   var q=norm(inp.value);
   var panel=document.getElementById('ws-res');if(!panel)return;
   var cnt=document.getElementById('ws-count');
-  if(!q){panel.innerHTML="";panel.style.display="none";if(cnt)cnt.textContent="";return}
   var words=allWords();
+  /* a search box over an empty page reads as broken: show the grade's own words on arrival */
+  if(!q){
+    var seen0={},all0=[];
+    for(var z=0;z<words.length;z++){if(words[z].en&&!seen0[words[z].en]){seen0[words[z].en]=1;all0.push(words[z])}}
+    if(!all0.length){panel.innerHTML="";panel.style.display="none";if(cnt)cnt.textContent="";return}
+    if(cnt)cnt.textContent="كل كلمات المنهج ("+all0.length+"). اكتب حرفين عشان تضيّق البحث.";
+    panel.style.display="block";panel.innerHTML="";
+    all0.forEach(function(w){
+      var row=document.createElement('div');row.className='ws-row';
+      var en=document.createElement('bdi');en.setAttribute('dir','ltr');en.className='ws-en';en.textContent=w.en;
+      var ar=document.createElement('span');ar.className='ws-ar';ar.textContent=w.ar;
+      var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange';b.textContent='اسمع';
+      b.addEventListener('click',function(){say(w.en)});
+      row.appendChild(en);row.appendChild(ar);row.appendChild(b);panel.appendChild(row);
+    });
+    return;
+  }
   var SUF=["s","es","ies","'s","ed","d","ing","er","est","ly"];
   function isForm(en){
     if(en===q)return 1;
