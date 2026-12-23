@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v617';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v618';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1156,6 +1156,70 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setInterval(build,900);
   window.addEventListener('hashchange',function(){sig='';setTimeout(build,900)});
   setTimeout(build,1500);
+})();
+</script>
+<script>
+/* primary 6's words page ships without a search box and without a list, so a pupil gets nothing there.
+   This builds the same words view the other grades have, from that grade's own word file. It only
+   steps in when the app rendered no panel of its own. */
+(function(){
+  var map=null,done='';
+  var POOL=['1f4cc.svg','1f4a1.svg','1f9e9.svg','1f50e.svg','2b50.svg','1f4d0.svg','1f5c2.svg','1f9ed.svg','1f4c8.svg','2699.svg'];
+  function key(w){return String(w||'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').trim()}
+  function shape(w){var s=map&&map[key(w)];if(s)return s;var h=0,k=key(w);for(var q=0;q<k.length;q++)h=(h*31+k.charCodeAt(q))>>>0;return POOL[h%POOL.length]}
+  function speak(w){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(w));u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
+  function grade(){var m=location.hash.match(/#\/(prim4|prim5|prim6|prep1|prep2|prep3)/);return m?m[1]:''}
+  function card(w,i){
+    var d=document.createElement('div');d.className='hub-card hub-blue';
+    var f=document.createElement('button');f.type='button';f.className='hub-card-face';
+    var sp=document.createElement('span');
+    var im=document.createElement('img');im.className='hub-em';im.alt='';im.setAttribute('loading',i<14?'eager':'lazy');im.src='/emoji/'+shape(w.en);
+    var br=document.createElement('br');
+    var bd=document.createElement('bdi');bd.setAttribute('dir','ltr');bd.className='hub-word';bd.textContent=w.en;
+    sp.appendChild(im);sp.appendChild(br);sp.appendChild(bd);f.appendChild(sp);d.appendChild(f);
+    if(w.ar){var a=document.createElement('div');a.className='fd-ar';a.textContent=w.ar;d.appendChild(a)}
+    var b=document.createElement('button');b.type='button';b.className='hub-listen';b.textContent='اسمع';b.setAttribute('data-w',w.en);d.appendChild(b);
+    return d;
+  }
+  function render(host,rows){
+    host.innerHTML='';
+    var h=document.createElement('h2');h.className='fd-allcards-h';h.textContent='كروت كل الكلمات ('+rows.length+')';host.appendChild(h);
+    var box=document.createElement('input');box.type='search';box.id='fd-ws-input';box.className='fd-ws-input';box.placeholder='دوّر على كلمة بالعربي أو الإنجليزي';host.appendChild(box);
+    var grid=document.createElement('div');grid.className='hub-cards';host.appendChild(grid);
+    function draw(q){
+      grid.innerHTML='';
+      var n=0;
+      for(var i=0;i<rows.length;i++){
+        var w=rows[i];
+        if(q&&(w.en.toLowerCase().indexOf(q)<0&&String(w.ar||'').indexOf(q)<0))continue;
+        grid.appendChild(card(w,n++));
+      }
+      h.textContent='كروت كل الكلمات ('+n+')';
+    }
+    draw('');
+    box.addEventListener('input',function(){draw(this.value.trim().toLowerCase())});
+    host.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.hub-listen');if(t)speak(t.getAttribute('data-w'))});
+  }
+  function build(){
+    var g=grade();
+    if(!g||location.hash.indexOf('/words')<0)return;
+    if(document.getElementById('ws-res'))return;            /* the grade has its own words page */
+    if(done===g&&document.getElementById('fd-wordpage'))return;
+    var anchor=document.querySelector('.fcard .fgroup')||document.querySelector('.fcard');
+    if(!anchor||!anchor.parentNode)return;
+    var host=document.getElementById('fd-wordpage');
+    if(!host){host=document.createElement('div');host.id='fd-wordpage';host.className='fd-wordpage'}
+    if(host.parentNode!==anchor.parentNode||host.previousElementSibling!==anchor)anchor.parentNode.insertBefore(host,anchor.nextSibling);
+    fetch('/words-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(rows){
+      if(!rows||!rows.length)return;
+      if(grade()!==g)return;
+      render(host,rows);done=g;
+    }).catch(function(){});
+  }
+  fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
+  setInterval(build,1200);
+  window.addEventListener('hashchange',function(){done='';setTimeout(build,600)});
+  setTimeout(build,1800);
 })();
 </script>
 </body></html>

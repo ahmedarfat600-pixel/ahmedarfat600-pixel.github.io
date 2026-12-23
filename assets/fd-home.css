@@ -315,3 +315,7 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important}
 /* anything scrolled to clears the two strips instead of landing under them */
 .fd-allcards,#ws-res{scroll-margin-top:150px}
+/* the words view built for a grade whose page ships without one */
+.fd-wordpage{margin:14px 0 6px}
+.fd-ws-input{width:100%!important;min-height:46px;border-radius:14px;border:1.5px solid #d9d2ea;padding:0 14px;font-size:16px;margin:6px 0 12px;background:#fff;color:#251f21}
+.fd-dark .fd-ws-input{background:#1b1236;color:#f2ecff;border-color:#3a2b63}
