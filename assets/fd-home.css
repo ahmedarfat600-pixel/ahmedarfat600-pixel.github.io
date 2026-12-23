@@ -319,3 +319,7 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-wordpage{margin:14px 0 6px}
 .fd-ws-input{width:100%!important;min-height:46px;border-radius:14px;border:1.5px solid #d9d2ea;padding:0 14px;font-size:16px;margin:6px 0 12px;background:#fff;color:#251f21}
 .fd-dark .fd-ws-input{background:#1b1236;color:#f2ecff;border-color:#3a2b63}
+/* the strips must be opaque and above the page in both themes: a card must never read through them */
+.hub-nav2,.hub-subnav{background:#fdfbff!important;z-index:40!important}
+.fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important;z-index:40!important}
+.hub-nav2-row,.hub-chips{background:transparent!important}
