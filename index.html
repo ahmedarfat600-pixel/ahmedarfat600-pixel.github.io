@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v640';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v641';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1300,6 +1300,78 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setInterval(draw,1000);
   window.addEventListener('hashchange',function(){busy='';var h=document.getElementById('fd-map');if(h)h.remove();setTimeout(draw,500)});
   setTimeout(draw,1200);
+})();
+</script>
+<script>
+/* primary 4 and 5 have no book section at all: their المعاصر content sits in the exam bank and the
+   typed rows, with no page of its own. This draws it on the grade page - unit by unit, the unit's
+   words with pictures and meanings, its expressions, and its passages. */
+(function(){
+  var icons=null,busy='';
+  function key(w){return String(w||'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').trim()}
+  function shape(w){return (icons&&icons[key(w)])||'1f4d6.svg'}
+  function speak(w){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(w));u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
+  function grade(){var m=location.hash.match(/^#\/(prim4|prim5)\/?$/);return m?m[1]:''}
+  function build(){
+    var g=grade(); if(!g)return;
+    if(document.getElementById('fd-book'))return;
+    if(busy===g)return; busy=g;
+    fetch('/book-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      if(!d||!d.units||!d.units.length||grade()!==g)return;
+      var host=document.querySelector('.fcard')||document.body;
+      var box=document.createElement('div');box.id='fd-book';box.className='fd-map';
+      var head=document.createElement('h3');head.className='fd-allcards-h';head.textContent='كتاب المعاصر: '+d.units.length+' وحدات';
+      var chips=document.createElement('div');chips.className='hub-chips';
+      var body=document.createElement('div');body.className='fd-book-body';
+      function paint(un){
+        body.innerHTML='';
+        if(un.vocab&&un.vocab.length){
+          var t=document.createElement('h4');t.className='fd-sec-h';t.textContent='كلمات الوحدة ('+un.vocab.length+')';body.appendChild(t);
+          var grid=document.createElement('div');grid.className='fd-map-body';
+          un.vocab.forEach(function(w){
+            var c=document.createElement('button');c.type='button';c.className='fd-bubble';c.setAttribute('data-w',w.en||'');
+            var im=document.createElement('img');im.src='/emoji/'+shape(w.en);im.alt='';im.loading='lazy';
+            var en=document.createElement('bdi');en.dir='ltr';en.className='fd-b-en';en.textContent=w.en||'';
+            c.appendChild(im);c.appendChild(en);
+            if(w.ar){var ar=document.createElement('span');ar.className='fd-b-ar';ar.textContent=w.ar;c.appendChild(ar)}
+            grid.appendChild(c);
+          });
+          body.appendChild(grid);
+        }
+        if(un.expressions&&un.expressions.length){
+          var t2=document.createElement('h4');t2.className='fd-sec-h';t2.textContent='تعبيرات ('+un.expressions.length+')';body.appendChild(t2);
+          var ul=document.createElement('div');ul.className='fd-expr';
+          un.expressions.forEach(function(x){var r=document.createElement('div');r.className='fd-expr-row';r.innerHTML='';
+            var e1=document.createElement('bdi');e1.dir='ltr';e1.textContent=x.en||'';r.appendChild(e1);
+            if(x.ar){var a1=document.createElement('span');a1.textContent=' — '+x.ar;r.appendChild(a1)}ul.appendChild(r)});
+          body.appendChild(ul);
+        }
+        if(un.passages&&un.passages.length){
+          var t3=document.createElement('h4');t3.className='fd-sec-h';t3.textContent='قطع القراءة ('+un.passages.length+')';body.appendChild(t3);
+          un.passages.forEach(function(ps){
+            var d2=document.createElement('div');d2.className='fd-pass';
+            var h=document.createElement('strong');h.textContent=ps.title||'';d2.appendChild(h);
+            var p1=document.createElement('p');p1.dir='ltr';p1.textContent=ps.text||'';d2.appendChild(p1);
+            if(ps.ar){var p2=document.createElement('p');p2.className='fd-pass-ar';p2.textContent=ps.ar;d2.appendChild(p2)}
+            body.appendChild(d2);
+          });
+        }
+      }
+      d.units.forEach(function(un,i){
+        var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange'+(i===0?' is-on':'');
+        b.textContent='وحدة '+(un.u||i+1);
+        b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(un)});
+        chips.appendChild(b);
+      });
+      body.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.fd-bubble');if(t)speak(t.getAttribute('data-w'))});
+      box.appendChild(head);box.appendChild(chips);box.appendChild(body);
+      host.appendChild(box); paint(d.units[0]);
+    }).catch(function(){busy=''});
+  }
+  fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){icons=d}).catch(function(){});
+  setInterval(build,1100);
+  window.addEventListener('hashchange',function(){busy='';var h=document.getElementById('fd-book');if(h)h.remove();setTimeout(build,600)});
+  setTimeout(build,1500);
 })();
 </script>
 </body></html>

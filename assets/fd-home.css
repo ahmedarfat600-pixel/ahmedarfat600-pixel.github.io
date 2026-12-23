@@ -343,3 +343,13 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-b-ar{font-size:14px;color:#4b2e8f}
 .fd-dark .fd-bubble{background:#241a4a;border-color:#3a2b63;color:#f6f2ff}
 .fd-dark .fd-b-ar{color:#cfc4ea}
+.fd-book-body{margin-top:12px}
+.fd-sec-h{font-size:16px;margin:14px 2px 8px;color:#4b2e8f}
+.fd-dark .fd-sec-h{color:#efe8ff}
+.fd-expr-row{padding:8px 10px;border-radius:12px;background:#fff;border:1px solid #e6ddf6;margin-bottom:6px;font-size:15px}
+.fd-dark .fd-expr-row{background:#241a4a;border-color:#3a2b63;color:#f6f2ff}
+.fd-pass{background:#fff;border:1px solid #e6ddf6;border-radius:14px;padding:12px;margin-bottom:10px}
+.fd-dark .fd-pass{background:#241a4a;border-color:#3a2b63;color:#f6f2ff}
+.fd-pass p{margin:6px 0;font-size:15px;line-height:1.6}
+.fd-pass-ar{color:#4b2e8f}
+.fd-dark .fd-pass-ar{color:#cfc4ea}
