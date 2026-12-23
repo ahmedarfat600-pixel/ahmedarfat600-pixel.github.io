@@ -323,3 +323,10 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .hub-nav2,.hub-subnav{background:#fdfbff!important;z-index:40!important}
 .fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important;z-index:40!important}
 .hub-nav2-row,.hub-chips{background:transparent!important}
+/* the picture panel and the word on it must have contrast in both themes, on every grade */
+body.fd-dark .hub-card .hub-card-face,.fd-dark .hub-card .hub-card-face{background:#241a4a!important}
+body.fd-dark .hub-card .hub-card-face span,body.fd-dark .hub-card .hub-card-face bdi,body.fd-dark .hub-card .hub-word,
+.fd-dark .hub-card .hub-card-face span,.fd-dark .hub-card .hub-word{color:#f6f2ff!important}
+body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
+/* the search box must never overflow its own width */
+.fd-ws-input{box-sizing:border-box!important;max-width:100%!important}
