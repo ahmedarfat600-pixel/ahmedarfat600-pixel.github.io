@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v641';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v642';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1258,6 +1258,19 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   function key(w){return String(w||'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').trim()}
   function shape(w){return (map&&map[key(w)])||'1f4d6.svg'}
   function speak(w){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(w));u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
+
+  function dropPlaceholder(){
+    /* a screen that says "being prepared" above real content tells the pupil two different things */
+    var pats=[/جاري التجهيز/,/مبنيتش منهج/,/الترم الأول متاح والمحتوى/];
+    var nodes=document.querySelectorAll('.fcard *');
+    for(var i=nodes.length-1;i>=0;i--){
+      var n=nodes[i];
+      if(n.children.length>2)continue;
+      var t=(n.textContent||'').trim();
+      if(!t||t.length>400)continue;
+      for(var k=0;k<pats.length;k++){ if(pats[k].test(t)){ var box=n.closest('.fgroup')||n.parentElement; if(box&&!box.contains(document.getElementById('fd-map'))&&!box.contains(document.getElementById('fd-book'))) box.remove(); break; } }
+    }
+  }
   function grade(){var m=location.hash.match(/^#\/(prim4|prim5|prim6|prep1|prep2|prep3)\/?$/);return m?m[1]:''}
   function draw(){
     var g=grade(); if(!g)return;
@@ -1268,6 +1281,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       if(!rows||!rows.length||grade()!==g)return;
       var units={},order=[];
       rows.forEach(function(r){var u=(r.u==null?'—':r.u);if(!units[u]){units[u]=[];order.push(u)}units[u].push(r)});
+      dropPlaceholder();
       var host=document.querySelector('.fcard')||document.body;
       var box=document.createElement('div');box.id='fd-map';box.className='fd-map';
       var head=document.createElement('h3');head.className='fd-allcards-h';head.textContent='خريطة المنهج: '+rows.length+' كلمة في '+order.length+' وحدات';
@@ -1318,6 +1332,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     if(busy===g)return; busy=g;
     fetch('/book-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
       if(!d||!d.units||!d.units.length||grade()!==g)return;
+      dropPlaceholder();
       var host=document.querySelector('.fcard')||document.body;
       var box=document.createElement('div');box.id='fd-book';box.className='fd-map';
       var head=document.createElement('h3');head.className='fd-allcards-h';head.textContent='كتاب المعاصر: '+d.units.length+' وحدات';
