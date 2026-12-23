@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v645';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v646';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1304,7 +1304,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
       order.forEach(function(u,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-purple'+(i===0?' is-on':'');
-        b.textContent='وحدة '+u;
+        b.textContent='وحدة '+u+' · '+(units[u]||[]).length;
         b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(u)});
         chips.appendChild(b);
       });
@@ -1378,7 +1378,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
       d.units.forEach(function(un,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange'+(i===0?' is-on':'');
-        b.textContent='وحدة '+(un.u||i+1);
+        b.textContent='وحدة '+(un.u||i+1)+' · '+((un.vocab||[]).length);
         b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(un)});
         chips.appendChild(b);
       });

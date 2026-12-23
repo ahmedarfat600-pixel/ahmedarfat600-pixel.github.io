@@ -353,3 +353,17 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-pass p{margin:6px 0;font-size:15px;line-height:1.6}
 .fd-pass-ar{color:#4b2e8f}
 .fd-dark .fd-pass-ar{color:#cfc4ea}
+/* rows say that they scroll: padding at the start and a fade at the edge instead of a half-cut chip */
+.fd-map .hub-chips,.fd-book-body .hub-chips{padding-inline:14px!important;margin-inline:0!important;
+  -webkit-mask-image:linear-gradient(to left,rgba(0,0,0,1) 90%,rgba(0,0,0,.25) 100%);mask-image:linear-gradient(to left,rgba(0,0,0,1) 90%,rgba(0,0,0,.25) 100%)}
+.fd-map .hub-chips>*{scroll-snap-align:start}
+/* the map reads as a map: smaller word tokens, so units are the primary thing */
+.fd-map .fd-map-body{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}
+.fd-map .fd-bubble{padding:8px 4px;border-radius:14px}
+.fd-map .fd-bubble img{width:38px;height:38px}
+.fd-map .fd-b-en{font-size:13px}
+.fd-map .fd-b-ar{font-size:12px}
+/* the home page leads with its units: a bigger unit row, the words underneath */
+.fd-home .fd-map-body{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+/* the book section leads with its own sections */
+.fd-book-body .fd-sec-h{font-size:17px;border-inline-start:4px solid #7c5cd6;padding-inline-start:8px}
