@@ -1,0 +1,1159 @@
+{
+ "level": "C1",
+ "type": "clinic",
+ "schema": "same keys as the archive clinic: options, answer, explanation; plus wrong and ar",
+ "units": [
+  {
+   "unit": 1,
+   "title": "أكاديمي",
+   "items": [
+    {
+     "wrong": "Never I have read such a convincing argument.",
+     "options": [
+      "Never I have read such a convincing argument.",
+      "Never have I read such a convincing argument.",
+      "Never did I have read such a convincing argument."
+     ],
+     "answer": "Never have I read such a convincing argument.",
+     "explanation": "بعد الظرف المنفي يتقدم الفعل المساعد على الفاعل: Never have I.",
+     "ar": "لم أقرأ قط حجة بهذا الإقناع."
+    },
+    {
+     "wrong": "Rarely the committee reaches a decision so quickly.",
+     "options": [
+      "Rarely the committee reaches a decision so quickly.",
+      "Rarely does the committee reach a decision so quickly.",
+      "Rarely does the committee reaches a decision so quickly."
+     ],
+     "answer": "Rarely does the committee reach a decision so quickly.",
+     "explanation": "بعد Rarely نستخدم does والفعل مجردًا.",
+     "ar": "نادرًا ما تصل اللجنة إلى قرار بهذه السرعة."
+    },
+    {
+     "wrong": "Not only the study confirmed the theory, but it also opened a new field.",
+     "options": [
+      "Not only the study confirmed the theory, but it also opened a new field.",
+      "Not only did the study confirm the theory, but it also opened a new field.",
+      "Not only confirmed the study the theory, but it also opened a new field."
+     ],
+     "answer": "Not only did the study confirm the theory, but it also opened a new field.",
+     "explanation": "بعد Not only يتقدم did ويأتي الفعل مجردًا.",
+     "ar": "لم تؤكد الدراسة النظرية فحسب، بل فتحت مجالًا جديدًا أيضًا."
+    },
+    {
+     "wrong": "Under no circumstances the data should be shared.",
+     "options": [
+      "Under no circumstances the data should be shared.",
+      "Under no circumstances should the data be shared.",
+      "Under no circumstances should be the data shared."
+     ],
+     "answer": "Under no circumstances should the data be shared.",
+     "explanation": "التقديم: should قبل الفاعل، ثم be + التصريف الثالث.",
+     "ar": "لا ينبغي تحت أي ظرف مشاركة البيانات."
+    },
+    {
+     "wrong": "Little the researchers knew how important it would be.",
+     "options": [
+      "Little the researchers knew how important it would be.",
+      "Little did the researchers know how important it would be.",
+      "Little did the researchers knew how important it would be."
+     ],
+     "answer": "Little did the researchers know how important it would be.",
+     "explanation": "Little + did + الفاعل + الفعل المجرد.",
+     "ar": "لم يكن الباحثون يعلمون إلا قليلًا مدى أهميته."
+    },
+    {
+     "wrong": "Seldom she misses a deadline.",
+     "options": [
+      "Seldom she misses a deadline.",
+      "Seldom does she miss a deadline.",
+      "Seldom does she misses a deadline."
+     ],
+     "answer": "Seldom does she miss a deadline.",
+     "explanation": "بعد Seldom يتقدم does ويأتي الفعل مجردًا.",
+     "ar": "نادرًا ما تفوّت موعدًا."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "أعمال",
+   "items": [
+    {
+     "wrong": "If I had studied finance, I would have been a manager now.",
+     "options": [
+      "If I had studied finance, I would have been a manager now.",
+      "If I had studied finance, I would be a manager now.",
+      "If I studied finance, I would be a manager now."
+     ],
+     "answer": "If I had studied finance, I would be a manager now.",
+     "explanation": "شرط ماضٍ ونتيجة حاضرة (now): would + فعل مجرد.",
+     "ar": "لو درست المالية لكنت مديرًا الآن."
+    },
+    {
+     "wrong": "If she were more organised, she would finish the report yesterday.",
+     "options": [
+      "If she were more organised, she would finish the report yesterday.",
+      "If she were more organised, she would have finished the report yesterday.",
+      "If she had been more organised, she would finish the report yesterday."
+     ],
+     "answer": "If she were more organised, she would have finished the report yesterday.",
+     "explanation": "شرط حاضر ونتيجة ماضية: would have + التصريف الثالث.",
+     "ar": "لو كانت أكثر تنظيمًا لأنها التقرير أمس."
+    },
+    {
+     "wrong": "If we had invested earlier, we would have been leading the market today.",
+     "options": [
+      "If we had invested earlier, we would have been leading the market today.",
+      "If we had invested earlier, we would be leading the market today.",
+      "If we invested earlier, we would be leading the market today."
+     ],
+     "answer": "If we had invested earlier, we would be leading the market today.",
+     "explanation": "today نتيجة حاضرة، فالصيغة would be leading.",
+     "ar": "لو استثمرنا مبكرًا لكنا نتقدم السوق اليوم."
+    },
+    {
+     "wrong": "If he had spoken better English, he would have got the job.",
+     "options": [
+      "If he had spoken better English, he would have got the job.",
+      "If he spoke better English, he would have got the job.",
+      "If he speaks better English, he would have got the job."
+     ],
+     "answer": "If he spoke better English, he would have got the job.",
+     "explanation": "صفة ثابتة في الحاضر تعبَّر عنها بالماضي البسيط spoke، والنتيجة ماضية.",
+     "ar": "لو كان يتحدث الإنجليزية أفضل لحصل على الوظيفة."
+    },
+    {
+     "wrong": "If the company had kept its promise, its reputation would have been stronger now.",
+     "options": [
+      "If the company had kept its promise, its reputation would have been stronger now.",
+      "If the company had kept its promise, its reputation would be stronger now.",
+      "If the company kept its promise, its reputation would be stronger now."
+     ],
+     "answer": "If the company had kept its promise, its reputation would be stronger now.",
+     "explanation": "now تفرض نتيجة حاضرة: would be.",
+     "ar": "لو أوفت الشركة بوعدها لكانت سمعتها أقوى الآن."
+    },
+    {
+     "wrong": "If I would have known, I would have called.",
+     "options": [
+      "If I would have known, I would have called.",
+      "If I had known, I would have called.",
+      "If I knew, I would have called."
+     ],
+     "answer": "If I had known, I would have called.",
+     "explanation": "بعد if لا نستخدم would have، بل had + التصريف الثالث.",
+     "ar": "لو علمت لهاتفت."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "قانون",
+   "items": [
+    {
+     "wrong": "You didn't need to have brought the original; a copy was enough.",
+     "options": [
+      "You didn't need to have brought the original; a copy was enough.",
+      "You needn't have brought the original; a copy was enough.",
+      "You needn't bring the original; a copy was enough."
+     ],
+     "answer": "You needn't have brought the original; a copy was enough.",
+     "explanation": "الفعل وقع بلا داعٍ: needn't have + التصريف الثالث.",
+     "ar": "لم يكن عليك إحضار الأصل؛ كانت النسخة كافية."
+    },
+    {
+     "wrong": "I didn't need signing the form, so I left it blank.",
+     "options": [
+      "I didn't need signing the form, so I left it blank.",
+      "I didn't need to sign the form, so I left it blank.",
+      "I needn't have signed the form, so I left it blank."
+     ],
+     "answer": "I didn't need to sign the form, so I left it blank.",
+     "explanation": "لم يقع الفعل: didn't need to + مصدر.",
+     "ar": "لم يكن عليّ التوقيع، فتركته فارغًا."
+    },
+    {
+     "wrong": "She needn't have pay the fee twice.",
+     "options": [
+      "She needn't have pay the fee twice.",
+      "She needn't have paid the fee twice.",
+      "She didn't need pay the fee twice."
+     ],
+     "answer": "She needn't have paid the fee twice.",
+     "explanation": "بعد needn't have التصريف الثالث: paid.",
+     "ar": "لم يكن عليها دفع الرسم مرتين."
+    },
+    {
+     "wrong": "We didn't need to attending the hearing.",
+     "options": [
+      "We didn't need to attending the hearing.",
+      "We didn't need to attend the hearing.",
+      "We needn't have attended the hearing."
+     ],
+     "answer": "We didn't need to attend the hearing.",
+     "explanation": "didn't need to + مصدر مجرد.",
+     "ar": "لم يكن علينا حضور الجلسة."
+    },
+    {
+     "wrong": "He needn't have hire a lawyer; the case was closed.",
+     "options": [
+      "He needn't have hire a lawyer; the case was closed.",
+      "He needn't have hired a lawyer; the case was closed.",
+      "He didn't need hire a lawyer; the case was closed."
+     ],
+     "answer": "He needn't have hired a lawyer; the case was closed.",
+     "explanation": "الفعل وقع: needn't have + التصريف الثالث hired.",
+     "ar": "لم يكن عليه توظيف محامٍ؛ كانت القضية مغلقة."
+    },
+    {
+     "wrong": "You mustn't have waited for me.",
+     "options": [
+      "You mustn't have waited for me.",
+      "You needn't have waited for me.",
+      "You didn't need wait for me."
+     ],
+     "answer": "You needn't have waited for me.",
+     "explanation": "mustn't تعني المنع، والمقصود عدم اللزوم: needn't have.",
+     "ar": "لم يكن عليك انتظاري."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "طب مبسط",
+   "items": [
+    {
+     "wrong": "He got injure during the match.",
+     "options": [
+      "He got injure during the match.",
+      "He got injured during the match.",
+      "He got injuring during the match."
+     ],
+     "answer": "He got injured during the match.",
+     "explanation": "get + التصريف الثالث في المبني للمجهول: injured.",
+     "ar": "أُصيب أثناء المباراة."
+    },
+    {
+     "wrong": "She got examine by a specialist.",
+     "options": [
+      "She got examine by a specialist.",
+      "She got examined by a specialist.",
+      "She got examining by a specialist."
+     ],
+     "answer": "She got examined by a specialist.",
+     "explanation": "get + التصريف الثالث: examined.",
+     "ar": "فُحصت بواسطة طبيب متخصص."
+    },
+    {
+     "wrong": "I got my blood pressure check yesterday.",
+     "options": [
+      "I got my blood pressure check yesterday.",
+      "I got my blood pressure checked yesterday.",
+      "I got checked my blood pressure yesterday."
+     ],
+     "answer": "I got my blood pressure checked yesterday.",
+     "explanation": "get + المفعول + التصريف الثالث.",
+     "ar": "قِست ضغط دمي أمس."
+    },
+    {
+     "wrong": "The clinic got close for renovation.",
+     "options": [
+      "The clinic got close for renovation.",
+      "The clinic got closed for renovation.",
+      "The clinic got closing for renovation."
+     ],
+     "answer": "The clinic got closed for renovation.",
+     "explanation": "get + التصريف الثالث: closed.",
+     "ar": "أُغلقت العيادة للتجديد."
+    },
+    {
+     "wrong": "They got their results send online.",
+     "options": [
+      "They got their results send online.",
+      "They got their results sent online.",
+      "They got sent their results online."
+     ],
+     "answer": "They got their results sent online.",
+     "explanation": "التصريف الثالث من send هو sent، والترتيب: get + المفعول + التصريف الثالث.",
+     "ar": "استلموا نتائجهم عبر الإنترنت."
+    },
+    {
+     "wrong": "The patient got took to hospital.",
+     "options": [
+      "The patient got took to hospital.",
+      "The patient got taken to hospital.",
+      "The patient got take to hospital."
+     ],
+     "answer": "The patient got taken to hospital.",
+     "explanation": "التصريف الثالث من take هو taken.",
+     "ar": "نُقل المريض إلى المستشفى."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "علم وبحث",
+   "items": [
+    {
+     "wrong": "It may is argued that the sample was too small.",
+     "options": [
+      "It may is argued that the sample was too small.",
+      "It may be argued that the sample was too small.",
+      "It may argued that the sample was too small."
+     ],
+     "answer": "It may be argued that the sample was too small.",
+     "explanation": "بعد may في المبني للمجهول: be + التصريف الثالث.",
+     "ar": "يمكن القول إن العينة كانت صغيرة جدًا."
+    },
+    {
+     "wrong": "The data appear that suggest a link.",
+     "options": [
+      "The data appear that suggest a link.",
+      "The data appear to suggest a link.",
+      "The data appears to suggest a link."
+     ],
+     "answer": "The data appear to suggest a link.",
+     "explanation": "appear to + فعل مجرد.",
+     "ar": "يبدو أن البيانات تشير إلى صلة."
+    },
+    {
+     "wrong": "These findings are likely be relevant.",
+     "options": [
+      "These findings are likely be relevant.",
+      "These findings are likely to be relevant.",
+      "These findings are likely being relevant."
+     ],
+     "answer": "These findings are likely to be relevant.",
+     "explanation": "likely to be.",
+     "ar": "من المرجح أن تكون هذه النتائج ذات صلة."
+    },
+    {
+     "wrong": "The result could indicates a measurement error.",
+     "options": [
+      "The result could indicates a measurement error.",
+      "The result could indicate a measurement error.",
+      "The result could indicating a measurement error."
+     ],
+     "answer": "The result could indicate a measurement error.",
+     "explanation": "بعد could الفعل مجرد بلا s.",
+     "ar": "قد تدل النتيجة على خطأ في القياس."
+    },
+    {
+     "wrong": "It seems reasonable that conclude that the effect is small.",
+     "options": [
+      "It seems reasonable that conclude that the effect is small.",
+      "It seems reasonable to conclude that the effect is small.",
+      "It seems reasonable concluding that the effect is small."
+     ],
+     "answer": "It seems reasonable to conclude that the effect is small.",
+     "explanation": "reasonable to + فعل مجرد.",
+     "ar": "يبدو من المعقول الاستنتاج أن الأثر صغير."
+    },
+    {
+     "wrong": "The study it suggests that sleep affects memory.",
+     "options": [
+      "The study it suggests that sleep affects memory.",
+      "The study suggests that sleep affects memory.",
+      "The study suggest that sleep affect memory."
+     ],
+     "answer": "The study suggests that sleep affects memory.",
+     "explanation": "لا نكرر الفاعل بضمير، والفاعل المفرد يأخذ s.",
+     "ar": "تشير الدراسة إلى أن النوم يؤثر في الذاكرة."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "فلسفة",
+   "items": [
+    {
+     "wrong": "Although the difficulty, they finished the study.",
+     "options": [
+      "Although the difficulty, they finished the study.",
+      "Despite the difficulty, they finished the study.",
+      "Although of the difficulty, they finished the study."
+     ],
+     "answer": "Despite the difficulty, they finished the study.",
+     "explanation": "although تتبعها جملة كاملة، ومع الاسم نستخدم despite.",
+     "ar": "على الرغم من الصعوبة أنهوا الدراسة."
+    },
+    {
+     "wrong": "Despite the argument is old, it remains influential.",
+     "options": [
+      "Despite the argument is old, it remains influential.",
+      "Although the argument is old, it remains influential.",
+      "Despite of the argument is old, it remains influential."
+     ],
+     "answer": "Although the argument is old, it remains influential.",
+     "explanation": "مع الجملة الكاملة نستخدم although.",
+     "ar": "على الرغم من أن الحجة قديمة فإنها لا تزال مؤثرة."
+    },
+    {
+     "wrong": "In spite of be incomplete, the work changed the field.",
+     "options": [
+      "In spite of be incomplete, the work changed the field.",
+      "In spite of being incomplete, the work changed the field.",
+      "In spite of it was incomplete, the work changed the field."
+     ],
+     "answer": "In spite of being incomplete, the work changed the field.",
+     "explanation": "in spite of + فعل مع ing.",
+     "ar": "على الرغم من كونه غير مكتمل غيّر العمل المجال."
+    },
+    {
+     "wrong": "He accepted the conclusion, despite she rejected it.",
+     "options": [
+      "He accepted the conclusion, despite she rejected it.",
+      "He accepted the conclusion, whereas she rejected it.",
+      "He accepted the conclusion, although of she rejected it."
+     ],
+     "answer": "He accepted the conclusion, whereas she rejected it.",
+     "explanation": "المقابلة بين فكرتين تأخذ whereas.",
+     "ar": "قبل هو النتيجة، بينما رفضتها هي."
+    },
+    {
+     "wrong": "Even though the evidence being weak, the court proceeded.",
+     "options": [
+      "Even though the evidence being weak, the court proceeded.",
+      "Even though the evidence was weak, the court proceeded.",
+      "Even though of the weak evidence, the court proceeded."
+     ],
+     "answer": "Even though the evidence was weak, the court proceeded.",
+     "explanation": "even though تتبعها جملة كاملة بفعل مصرّف.",
+     "ar": "على الرغم من ضعف الأدلة مضت المحكمة."
+    },
+    {
+     "wrong": "She kept reading despite she felt tired.",
+     "options": [
+      "She kept reading despite she felt tired.",
+      "She kept reading despite feeling tired.",
+      "She kept reading despite of feeling tired."
+     ],
+     "answer": "She kept reading despite feeling tired.",
+     "explanation": "despite + فعل مع ing، بلا of.",
+     "ar": "واصلت القراءة على الرغم من شعورها بالتعب."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "سياسة واقتصاد",
+   "items": [
+    {
+     "wrong": "It was the board what approved the budget.",
+     "options": [
+      "It was the board what approved the budget.",
+      "It was the board that approved the budget.",
+      "It was the board which it approved the budget."
+     ],
+     "answer": "It was the board that approved the budget.",
+     "explanation": "الجملة المشقوقة: It was X that …",
+     "ar": "المجلس هو الذي أقر الميزانية."
+    },
+    {
+     "wrong": "What the country need is a clear plan.",
+     "options": [
+      "What the country need is a clear plan.",
+      "What the country needs is a clear plan.",
+      "What the country needs are a clear plan."
+     ],
+     "answer": "What the country needs is a clear plan.",
+     "explanation": "What + فاعل + فعل مفرد s، والفعل الناسخ is.",
+     "ar": "ما تحتاجه البلاد هو خطة واضحة."
+    },
+    {
+     "wrong": "It is inflation what worries families most.",
+     "options": [
+      "It is inflation what worries families most.",
+      "It is inflation that worries families most.",
+      "It is inflation who worries families most."
+     ],
+     "answer": "It is inflation that worries families most.",
+     "explanation": "الصيغة: It is X that …",
+     "ar": "التضخم هو ما يقلق الأسر أكثر."
+    },
+    {
+     "wrong": "What the report criticised were the lack of data.",
+     "options": [
+      "What the report criticised were the lack of data.",
+      "What the report criticised was the lack of data.",
+      "What the report criticised is being the lack of data."
+     ],
+     "answer": "What the report criticised was the lack of data.",
+     "explanation": "the lack مفرد، فالفعل was.",
+     "ar": "ما انتقده التقرير هو نقص البيانات."
+    },
+    {
+     "wrong": "It was in 2019 when the policy changed.",
+     "options": [
+      "It was in 2019 when the policy changed.",
+      "It was in 2019 that the policy changed.",
+      "It was in 2019 which the policy changed."
+     ],
+     "answer": "It was in 2019 that the policy changed.",
+     "explanation": "الصيغة الثابتة: It was … that، وليس when.",
+     "ar": "في 2019 تغيرت السياسة."
+    },
+    {
+     "wrong": "It is the minister who announce the change.",
+     "options": [
+      "It is the minister who announce the change.",
+      "It is the minister who announced the change.",
+      "It is the minister who announces the change yesterday."
+     ],
+     "answer": "It is the minister who announced the change.",
+     "explanation": "الفعل داخل الجملة المشقوقة يبقى في زمنه الصحيح: announced.",
+     "ar": "الوزير هو الذي أعلن التغيير."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "أدب ونقد",
+   "items": [
+    {
+     "wrong": "The critic admired the style, and neither did the readers.",
+     "options": [
+      "The critic admired the style, and neither did the readers.",
+      "The critic admired the style, and so did the readers.",
+      "The critic admired the style, and so the readers did."
+     ],
+     "answer": "The critic admired the style, and so did the readers.",
+     "explanation": "الجملة مثبتة، فالتعويض بـ so + did.",
+     "ar": "أعجب الناقد بالأسلوب، وكذلك القراء."
+    },
+    {
+     "wrong": "She did not accept the ending, and so did I.",
+     "options": [
+      "She did not accept the ending, and so did I.",
+      "She did not accept the ending, and neither did I.",
+      "She did not accept the ending, and neither I did."
+     ],
+     "answer": "She did not accept the ending, and neither did I.",
+     "explanation": "المنفي يُعوّض بـ neither + فعل مساعد قبل الفاعل.",
+     "ar": "لم تقبل النهاية، ولا أنا أيضًا."
+    },
+    {
+     "wrong": "The author revised the chapter, and the editor did it so as well.",
+     "options": [
+      "The author revised the chapter, and the editor did it so as well.",
+      "The author revised the chapter, and the editor did so as well.",
+      "The author revised the chapter, and the editor did as well so."
+     ],
+     "answer": "The author revised the chapter, and the editor did so as well.",
+     "explanation": "الصيغة: do so لتعويض الفعل.",
+     "ar": "راجع المؤلف الفصل، وفعل المحرر الشيء نفسه."
+    },
+    {
+     "wrong": "The novel may be autobiographical; so if, it explains the tone.",
+     "options": [
+      "The novel may be autobiographical; so if, it explains the tone.",
+      "The novel may be autobiographical; if so, it explains the tone.",
+      "The novel may be autobiographical; if that, it explains the tone."
+     ],
+     "answer": "The novel may be autobiographical; if so, it explains the tone.",
+     "explanation": "الصيغة: if so.",
+     "ar": "قد تكون سيرة ذاتية؛ وإن كان كذلك فهذا يفسر النبرة."
+    },
+    {
+     "wrong": "He asked for a second edition, and the publisher agreed to did so.",
+     "options": [
+      "He asked for a second edition, and the publisher agreed to did so.",
+      "He asked for a second edition, and the publisher agreed to do so.",
+      "He asked for a second edition, and the publisher agreed doing so."
+     ],
+     "answer": "He asked for a second edition, and the publisher agreed to do so.",
+     "explanation": "بعد to يأتي المصدر: to do so.",
+     "ar": "طلب طبعة ثانية، فوافق الناشر على ذلك."
+    },
+    {
+     "wrong": "They didn't like the ending, and neither they did.",
+     "options": [
+      "They didn't like the ending, and neither they did.",
+      "They didn't like the ending, and neither did they.",
+      "They didn't like the ending, and so did they."
+     ],
+     "answer": "They didn't like the ending, and neither did they.",
+     "explanation": "ترتيب neither: الفعل المساعد قبل الفاعل.",
+     "ar": "لم تعجبهم النهاية، ولا هم أيضًا."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "إعلام رقمي",
+   "items": [
+    {
+     "wrong": "The paper accused the company of hide the data.",
+     "options": [
+      "The paper accused the company of hide the data.",
+      "The paper accused the company of hiding the data.",
+      "The paper accused the company to hide the data."
+     ],
+     "answer": "The paper accused the company of hiding the data.",
+     "explanation": "accuse somebody of + فعل مع ing.",
+     "ar": "اتهمت الصحيفة الشركة بإخفاء البيانات."
+    },
+    {
+     "wrong": "The spokesperson denied to leak the message.",
+     "options": [
+      "The spokesperson denied to leak the message.",
+      "The spokesperson denied leaking the message.",
+      "The spokesperson denied leak the message."
+     ],
+     "answer": "The spokesperson denied leaking the message.",
+     "explanation": "deny + فعل مع ing.",
+     "ar": "نفى المتحدث تسريب الرسالة."
+    },
+    {
+     "wrong": "The editor insisted to check every source.",
+     "options": [
+      "The editor insisted to check every source.",
+      "The editor insisted on checking every source.",
+      "The editor insisted checking every source."
+     ],
+     "answer": "The editor insisted on checking every source.",
+     "explanation": "insist on + فعل مع ing.",
+     "ar": "أصر المحرر على التحقق من كل مصدر."
+    },
+    {
+     "wrong": "The platform urged users changing their passwords.",
+     "options": [
+      "The platform urged users changing their passwords.",
+      "The platform urged users to change their passwords.",
+      "The platform urged users change their passwords."
+     ],
+     "answer": "The platform urged users to change their passwords.",
+     "explanation": "urge somebody to do.",
+     "ar": "حثّت المنصة المستخدمين على تغيير كلمات المرور."
+    },
+    {
+     "wrong": "The regulator warned the site to collect data without consent.",
+     "options": [
+      "The regulator warned the site to collect data without consent.",
+      "The regulator warned the site against collecting data without consent.",
+      "The regulator warned the site for collecting data without consent."
+     ],
+     "answer": "The regulator warned the site against collecting data without consent.",
+     "explanation": "warn somebody against doing.",
+     "ar": "حذّر الموقع من جمع البيانات دون موافقة."
+    },
+    {
+     "wrong": "They admitted to share the file.",
+     "options": [
+      "They admitted to share the file.",
+      "They admitted sharing the file.",
+      "They admitted share the file."
+     ],
+     "answer": "They admitted sharing the file.",
+     "explanation": "admit + فعل مع ing.",
+     "ar": "أقروا بمشاركة الملف."
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "بيئة عالمية",
+   "items": [
+    {
+     "wrong": "The summit were going to discuss emissions.",
+     "options": [
+      "The summit were going to discuss emissions.",
+      "The summit was going to discuss emissions.",
+      "The summit was going discuss emissions."
+     ],
+     "answer": "The summit was going to discuss emissions.",
+     "explanation": "المفرد في الماضي: was going to.",
+     "ar": "كان من المقرر أن تناقش القمة الانبعاثات."
+    },
+    {
+     "wrong": "They said the report will be published in spring.",
+     "options": [
+      "They said the report will be published in spring.",
+      "They said the report would be published in spring.",
+      "They said the report would published in spring."
+     ],
+     "answer": "They said the report would be published in spring.",
+     "explanation": "المستقبل في الماضي: would be + التصريف الثالث.",
+     "ar": "قالوا إن التقرير سيُنشر في الربيع."
+    },
+    {
+     "wrong": "The treaty was to have sign in June.",
+     "options": [
+      "The treaty was to have sign in June.",
+      "The treaty was to have been signed in June.",
+      "The treaty was to been signed in June."
+     ],
+     "answer": "The treaty was to have been signed in June.",
+     "explanation": "الصيغة: was to have been + التصريف الثالث.",
+     "ar": "كان من المقرر أن تُوقّع المعاهدة في يونيو."
+    },
+    {
+     "wrong": "We were going to presenting the findings.",
+     "options": [
+      "We were going to presenting the findings.",
+      "We were going to present the findings.",
+      "We were going present the findings."
+     ],
+     "answer": "We were going to present the findings.",
+     "explanation": "بعد going to الفعل مجرد.",
+     "ar": "كنا سنعرض النتائج."
+    },
+    {
+     "wrong": "The fund was to supporting small farmers.",
+     "options": [
+      "The fund was to supporting small farmers.",
+      "The fund was to support small farmers.",
+      "The fund was support small farmers."
+     ],
+     "answer": "The fund was to support small farmers.",
+     "explanation": "was to + فعل مجرد.",
+     "ar": "كان من المقرر أن يدعم الصندوق صغار المزارعين."
+    },
+    {
+     "wrong": "The meeting was going to start at nine, but it cancelled.",
+     "options": [
+      "The meeting was going to start at nine, but it cancelled.",
+      "The meeting was going to start at nine, but it was cancelled.",
+      "The meeting was going to start at nine, but it was cancelling."
+     ],
+     "answer": "The meeting was going to start at nine, but it was cancelled.",
+     "explanation": "الاجتماع أُلغي، أي وقع عليه الفعل، فيلزم المبني للمجهول.",
+     "ar": "كان الاجتماع سيبدأ في التاسعة، لكنه أُلغي."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "تاريخ وحضارة",
+   "items": [
+    {
+     "wrong": "Every summer the family will travel north.",
+     "options": [
+      "Every summer the family will travel north.",
+      "Every summer the family would travel north.",
+      "Every summer the family would travelled north."
+     ],
+     "answer": "Every summer the family would travel north.",
+     "explanation": "العادة الماضية في السرد: would + فعل مجرد.",
+     "ar": "كانت الأسرة تسافر شمالًا كل صيف."
+    },
+    {
+     "wrong": "The city was for become a trading centre.",
+     "options": [
+      "The city was for become a trading centre.",
+      "The city was to become a trading centre.",
+      "The city was to became a trading centre."
+     ],
+     "answer": "The city was to become a trading centre.",
+     "explanation": "was to + فعل مجرد.",
+     "ar": "كانت المدينة ستصبح مركزًا تجاريًا."
+    },
+    {
+     "wrong": "As a child, he would spends hours in the library.",
+     "options": [
+      "As a child, he would spends hours in the library.",
+      "As a child, he would spend hours in the library.",
+      "As a child, he would spending hours in the library."
+     ],
+     "answer": "As a child, he would spend hours in the library.",
+     "explanation": "بعد would الفعل مجرد.",
+     "ar": "كان يقضي ساعات في المكتبة وهو طفل."
+    },
+    {
+     "wrong": "The dynasty was to ruling for three centuries.",
+     "options": [
+      "The dynasty was to ruling for three centuries.",
+      "The dynasty was to rule for three centuries.",
+      "The dynasty was rule for three centuries."
+     ],
+     "answer": "The dynasty was to rule for three centuries.",
+     "explanation": "was to + فعل مجرد.",
+     "ar": "كان من قدر السلالة أن تحكم ثلاثة قرون."
+    },
+    {
+     "wrong": "In those years, merchants will gather at the port.",
+     "options": [
+      "In those years, merchants will gather at the port.",
+      "In those years, merchants would gather at the port.",
+      "In those years, merchants would gathered at the port."
+     ],
+     "answer": "In those years, merchants would gather at the port.",
+     "explanation": "سياق الماضي يحتاج would للعادة.",
+     "ar": "في تلك السنوات كان التجار يتجمعون في الميناء."
+    },
+    {
+     "wrong": "She would know the answer, but she never said it.",
+     "options": [
+      "She would know the answer, but she never said it.",
+      "She knew the answer, but she never said it.",
+      "She would knew the answer, but she never said it."
+     ],
+     "answer": "She knew the answer, but she never said it.",
+     "explanation": "would للعادة لا للحالات الثابتة مثل know، فنستخدم الماضي البسيط.",
+     "ar": "كانت تعرف الجواب، لكنها لم تقله قط."
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "نفس واجتماع",
+   "items": [
+    {
+     "wrong": "It is essential that every participant is informed.",
+     "options": [
+      "It is essential that every participant is informed.",
+      "It is essential that every participant be informed.",
+      "It is essential that every participant will be informed."
+     ],
+     "answer": "It is essential that every participant be informed.",
+     "explanation": "بعد It is essential that يأتي المصدر المجرد: be.",
+     "ar": "من الضروري أن يُبلّغ كل مشارك."
+    },
+    {
+     "wrong": "The committee recommended that the rule applies to all staff.",
+     "options": [
+      "The committee recommended that the rule applies to all staff.",
+      "The committee recommended that the rule apply to all staff.",
+      "The committee recommended that the rule applied to all staff."
+     ],
+     "answer": "The committee recommended that the rule apply to all staff.",
+     "explanation": "صيغة الوجوب: الفعل مجرد بلا s.",
+     "ar": "أوصت اللجنة بأن تُطبق القاعدة على جميع العاملين."
+    },
+    {
+     "wrong": "It is important that she feels supported.",
+     "options": [
+      "It is important that she feels supported.",
+      "It is important that she feel supported.",
+      "It is important that she feeling supported."
+     ],
+     "answer": "It is important that she feel supported.",
+     "explanation": "بعد that في هذه الصيغة الفعل مجرد.",
+     "ar": "من المهم أن تشعر بالدعم."
+    },
+    {
+     "wrong": "The researchers insisted that the data remains confidential.",
+     "options": [
+      "The researchers insisted that the data remains confidential.",
+      "The researchers insisted that the data remain confidential.",
+      "The researchers insisted that the data remained confidential."
+     ],
+     "answer": "The researchers insisted that the data remain confidential.",
+     "explanation": "صيغة الوجوب بعد insisted that: الفعل مجرد.",
+     "ar": "أصر الباحثون على أن تبقى البيانات سرية."
+    },
+    {
+     "wrong": "It is vital that the session doesn't be interrupted.",
+     "options": [
+      "It is vital that the session doesn't be interrupted.",
+      "It is vital that the session not be interrupted.",
+      "It is vital that the session isn't interrupted."
+     ],
+     "answer": "It is vital that the session not be interrupted.",
+     "explanation": "النفي في هذه الصيغة: not + الفعل المجرد.",
+     "ar": "من الضروري ألا تُقاطع الجلسة."
+    },
+    {
+     "wrong": "It is important that he is present at the meeting.",
+     "options": [
+      "It is important that he is present at the meeting.",
+      "It is important that he be present at the meeting.",
+      "It is important that he being present at the meeting."
+     ],
+     "answer": "It is important that he be present at the meeting.",
+     "explanation": "الصيغة الرسمية بعد It is important that تأخذ be.",
+     "ar": "من المهم أن يكون حاضرًا في الاجتماع."
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "title": "فن وتصميم",
+   "items": [
+    {
+     "wrong": "The more light the room gets, more warmer it feels.",
+     "options": [
+      "The more light the room gets, more warmer it feels.",
+      "The more light the room gets, the warmer it feels.",
+      "The more light the room gets, the warm it feels."
+     ],
+     "answer": "The more light the room gets, the warmer it feels.",
+     "explanation": "الصيغة: the more… the + صفة مقارنة.",
+     "ar": "كلما زاد الضوء في الغرفة زاد دفؤها."
+    },
+    {
+     "wrong": "No sooner the exhibition opened than the first painting sold.",
+     "options": [
+      "No sooner the exhibition opened than the first painting sold.",
+      "No sooner had the exhibition opened than the first painting sold.",
+      "No sooner did the exhibition opened than the first painting sold."
+     ],
+     "answer": "No sooner had the exhibition opened than the first painting sold.",
+     "explanation": "No sooner + had + الفاعل + التصريف الثالث.",
+     "ar": "لم يكن المعرض قد افتُتح حتى بيعت اللوحة الأولى."
+    },
+    {
+     "wrong": "The simpler the design, the more effective it is usually being.",
+     "options": [
+      "The simpler the design, the more effective it is usually being.",
+      "The simpler the design, the more effective it usually is.",
+      "The simpler the design, the more effective usually it."
+     ],
+     "answer": "The simpler the design, the more effective it usually is.",
+     "explanation": "الجملة الثانية تحتاج فعلًا كاملًا بترتيب خبر بعد المبتدأ.",
+     "ar": "كلما كان التصميم أبسط كان أكثر تأثيرًا عادة."
+    },
+    {
+     "wrong": "No sooner had she finished the sketch when the client called.",
+     "options": [
+      "No sooner had she finished the sketch when the client called.",
+      "No sooner had she finished the sketch than the client called.",
+      "No sooner she had finished the sketch than the client called."
+     ],
+     "answer": "No sooner had she finished the sketch than the client called.",
+     "explanation": "الصيغة: no sooner… than، مع تقديم had.",
+     "ar": "لم تكن قد أنهت الرسم حتى هاتف العميل."
+    },
+    {
+     "wrong": "The less clutter there is, the clearer the message become.",
+     "options": [
+      "The less clutter there is, the clearer the message become.",
+      "The less clutter there is, the clearer the message becomes.",
+      "The less clutter there is, the clearer the message becoming."
+     ],
+     "answer": "The less clutter there is, the clearer the message becomes.",
+     "explanation": "الفاعل مفرد، فالفعل يأخذ s.",
+     "ar": "كلما قلّ التكدس صارت الرسالة أوضح."
+    },
+    {
+     "wrong": "The darker the colour, the more strong the contrast.",
+     "options": [
+      "The darker the colour, the more strong the contrast.",
+      "The darker the colour, the stronger the contrast.",
+      "The darker the colour, the strongest the contrast."
+     ],
+     "answer": "The darker the colour, the stronger the contrast.",
+     "explanation": "strong صفة قصيرة تأخذ er ولا تجمع مع more.",
+     "ar": "كلما كان اللون أغمق كان التباين أقوى."
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "title": "ريادة",
+   "items": [
+    {
+     "wrong": "Have I known about the delay, I would have acted differently.",
+     "options": [
+      "Have I known about the delay, I would have acted differently.",
+      "Had I known about the delay, I would have acted differently.",
+      "Had I knew about the delay, I would have acted differently."
+     ],
+     "answer": "Had I known about the delay, I would have acted differently.",
+     "explanation": "الشرط المقلوب: Had + الفاعل + التصريف الثالث.",
+     "ar": "لو علمت بالتأخير لتصرفت بشكل مختلف."
+    },
+    {
+     "wrong": "Should you needs more time, let us know.",
+     "options": [
+      "Should you needs more time, let us know.",
+      "Should you need more time, let us know.",
+      "Should you needed more time, let us know."
+     ],
+     "answer": "Should you need more time, let us know.",
+     "explanation": "بعد Should + الفاعل يأتي الفعل مجرد.",
+     "ar": "إذا احتجت وقتًا أكثر فأبلغنا."
+    },
+    {
+     "wrong": "Were I for launch again, I would start smaller.",
+     "options": [
+      "Were I for launch again, I would start smaller.",
+      "Were I to launch again, I would start smaller.",
+      "Were I launching to again, I would start smaller."
+     ],
+     "answer": "Were I to launch again, I would start smaller.",
+     "explanation": "الصيغة: Were I to + فعل مجرد.",
+     "ar": "لو أطلقت المشروع مرة أخرى لبدأت بفريق أصغر."
+    },
+    {
+     "wrong": "Had we tested the market, we will not have wasted the budget.",
+     "options": [
+      "Had we tested the market, we will not have wasted the budget.",
+      "Had we tested the market, we would not have wasted the budget.",
+      "Had we tested the market, we would not waste the budget yesterday."
+     ],
+     "answer": "Had we tested the market, we would not have wasted the budget.",
+     "explanation": "جواب الشرط المقلوب: would have + التصريف الثالث.",
+     "ar": "لو اختبرنا السوق لما أهدرنا الميزانية."
+    },
+    {
+     "wrong": "Should the funding fails, the plan will be postponed.",
+     "options": [
+      "Should the funding fails, the plan will be postponed.",
+      "Should the funding fail, the plan will be postponed.",
+      "Should the funding failed, the plan will be postponed."
+     ],
+     "answer": "Should the funding fail, the plan will be postponed.",
+     "explanation": "بعد Should + الفاعل الفعل مجرد بلا s.",
+     "ar": "إذا فشل التمويل سيُؤجل المشروع."
+    },
+    {
+     "wrong": "Had I knew the client's answer, I would have planned differently.",
+     "options": [
+      "Had I knew the client's answer, I would have planned differently.",
+      "Had I known the client's answer, I would have planned differently.",
+      "Had I know the client's answer, I would have planned differently."
+     ],
+     "answer": "Had I known the client's answer, I would have planned differently.",
+     "explanation": "بعد Had التصريف الثالث: known.",
+     "ar": "لو عرفت جواب العميل لخططت بشكل مختلف."
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "title": "خطابة",
+   "items": [
+    {
+     "wrong": "We does believe that change is possible.",
+     "options": [
+      "We does believe that change is possible.",
+      "We do believe that change is possible.",
+      "We do believing that change is possible."
+     ],
+     "answer": "We do believe that change is possible.",
+     "explanation": "التأكيد مع we: do + فعل مجرد.",
+     "ar": "نحن نؤمن فعلًا بأن التغيير ممكن."
+    },
+    {
+     "wrong": "She did warned us about the risk.",
+     "options": [
+      "She did warned us about the risk.",
+      "She did warn us about the risk.",
+      "She does warn us about the risk yesterday."
+     ],
+     "answer": "She did warn us about the risk.",
+     "explanation": "بعد did الفعل مجرد: warn.",
+     "ar": "لقد حذّرتنا فعلًا من الخطر."
+    },
+    {
+     "wrong": "This we cannot accepting.",
+     "options": [
+      "This we cannot accepting.",
+      "This we cannot accept.",
+      "This we cannot accepted."
+     ],
+     "answer": "This we cannot accept.",
+     "explanation": "بعد cannot الفعل مجرد.",
+     "ar": "هذا لا يمكننا قبوله."
+    },
+    {
+     "wrong": "It is not words and actions that matter.",
+     "options": [
+      "It is not words and actions that matter.",
+      "It is not words but actions that matter.",
+      "It is not words or actions that matter."
+     ],
+     "answer": "It is not words but actions that matter.",
+     "explanation": "التركيب: not X but Y that …",
+     "ar": "ليست الكلمات بل الأفعال هي ما يهم."
+    },
+    {
+     "wrong": "Now it is the time to act.",
+     "options": [
+      "Now it is the time to act.",
+      "Now is the time to act.",
+      "Now the time is to act."
+     ],
+     "answer": "Now is the time to act.",
+     "explanation": "تقديم الظرف Now مع الفعل is مباشرة أسلوب خطابي.",
+     "ar": "الآن هو وقت العمل."
+    },
+    {
+     "wrong": "I do agree with you, but I do haven't the details.",
+     "options": [
+      "I do agree with you, but I do haven't the details.",
+      "I do agree with you, but I don't have the details.",
+      "I do agree with you, but I haven't do the details."
+     ],
+     "answer": "I do agree with you, but I don't have the details.",
+     "explanation": "لا نجمع do مع haven't؛ النفي مرة واحدة فقط: don't have.",
+     "ar": "أنا أوافقك فعلًا، لكن ليست عندي التفاصيل."
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "title": "مشروع تخرج",
+   "items": [
+    {
+     "wrong": "The implement of the policy led to improved results.",
+     "options": [
+      "The implement of the policy led to improved results.",
+      "The implementation of the policy led to improved results.",
+      "The implemented of the policy led to improved results."
+     ],
+     "answer": "The implementation of the policy led to improved results.",
+     "explanation": "الاسمية: implementation بدل الفعل implement.",
+     "ar": "أدى تطبيق السياسة إلى تحسين النتائج."
+    },
+    {
+     "wrong": "The sample was limited; furthermore, the findings are provisional.",
+     "options": [
+      "The sample was limited; furthermore, the findings are provisional.",
+      "The sample was limited; consequently, the findings are provisional.",
+      "The sample was limited; notwithstanding, the findings are provisional."
+     ],
+     "answer": "The sample was limited; consequently, the findings are provisional.",
+     "explanation": "العلاقة سببية، فيلزم consequently.",
+     "ar": "كانت العينة محدودة؛ وبالتالي النتائج مبدئية."
+    },
+    {
+     "wrong": "Consequently, the study did not measure long-term effects.",
+     "options": [
+      "Consequently, the study did not measure long-term effects.",
+      "Furthermore, the study did not measure long-term effects.",
+      "Notwithstanding, the study did not measure long-term effects."
+     ],
+     "answer": "Furthermore, the study did not measure long-term effects.",
+     "explanation": "الإضافة تحتاج furthermore.",
+     "ar": "علاوة على ذلك لم تقس الدراسة الآثار بعيدة المدى."
+    },
+    {
+     "wrong": "On light of the new data, the conclusion must be revised.",
+     "options": [
+      "On light of the new data, the conclusion must be revised.",
+      "In light of the new data, the conclusion must be revised.",
+      "At light of the new data, the conclusion must be revised."
+     ],
+     "answer": "In light of the new data, the conclusion must be revised.",
+     "explanation": "الصيغة الثابتة: in light of.",
+     "ar": "بالنظر إلى البيانات الجديدة يجب مراجعة الاستنتاج."
+    },
+    {
+     "wrong": "Furthermore these limits, the method is useful.",
+     "options": [
+      "Furthermore these limits, the method is useful.",
+      "Notwithstanding these limits, the method is useful.",
+      "Consequently these limits, the method is useful."
+     ],
+     "answer": "Notwithstanding these limits, the method is useful.",
+     "explanation": "المعنى تنازلي، فيلزم notwithstanding.",
+     "ar": "على الرغم من هذه الحدود فالطريقة مفيدة."
+    },
+    {
+     "wrong": "With regard on the budget, no decision has been made.",
+     "options": [
+      "With regard on the budget, no decision has been made.",
+      "With regard to the budget, no decision has been made.",
+      "With regard for the budget, no decision has been made."
+     ],
+     "answer": "With regard to the budget, no decision has been made.",
+     "explanation": "الصيغة: with regard to.",
+     "ar": "بخصوص الميزانية لم يُتخذ قرار."
+    }
+   ]
+  }
+ ]
+}

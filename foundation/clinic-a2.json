@@ -1,0 +1,871 @@
+{
+ "level": "A2",
+ "type": "clinic",
+ "schema": "same keys as the archive clinic: options, answer, explanation; plus wrong and ar",
+ "units": [
+  {
+   "unit": 1,
+   "title": "ذكريات",
+   "items": [
+    {
+     "wrong": "I go to the market yesterday.",
+     "options": [
+      "I go to the market yesterday.",
+      "I went to the market yesterday.",
+      "I am go to the market yesterday."
+     ],
+     "answer": "I went to the market yesterday.",
+     "explanation": "yesterday تدل على الماضي، فنستخدم الماضي البسيط went لا go.",
+     "ar": "ذهبت إلى السوق أمس."
+    },
+    {
+     "wrong": "She didn't went to school last week.",
+     "options": [
+      "She didn't went to school last week.",
+      "She didn't go to school last week.",
+      "She not went to school last week."
+     ],
+     "answer": "She didn't go to school last week.",
+     "explanation": "بعد didn't يأتي الفعل مجردًا: didn't go.",
+     "ar": "لم تذهب إلى المدرسة الأسبوع الماضي."
+    },
+    {
+     "wrong": "Did you saw the film?",
+     "options": [
+      "Did you saw the film?",
+      "Did you see the film?",
+      "Did you seen the film?"
+     ],
+     "answer": "Did you see the film?",
+     "explanation": "بعد Did يأتي الفعل مجردًا: Did you see.",
+     "ar": "هل شاهدت الفيلم؟"
+    },
+    {
+     "wrong": "He buyed a new phone last month.",
+     "options": [
+      "He buyed a new phone last month.",
+      "He bought a new phone last month.",
+      "He buys a new phone last month."
+     ],
+     "answer": "He bought a new phone last month.",
+     "explanation": "الماضي البسيط من buy هو bought، لا buyed.",
+     "ar": "اشترى هاتفًا جديدًا الشهر الماضي."
+    },
+    {
+     "wrong": "We was at home last night.",
+     "options": [
+      "We was at home last night.",
+      "We were at home last night.",
+      "We been at home last night."
+     ],
+     "answer": "We were at home last night.",
+     "explanation": "مع we نستخدم were لا was.",
+     "ar": "كنا في البيت ليلة أمس."
+    },
+    {
+     "wrong": "I didn't had breakfast this morning.",
+     "options": [
+      "I didn't had breakfast this morning.",
+      "I didn't have breakfast this morning.",
+      "I don't had breakfast this morning."
+     ],
+     "answer": "I didn't have breakfast this morning.",
+     "explanation": "بعد didn't الفعل مجرد: didn't have.",
+     "ar": "لم أتناول الفطور هذا الصباح."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "سفر",
+   "items": [
+    {
+     "wrong": "I am going to travels to Alexandria.",
+     "options": [
+      "I am going to travels to Alexandria.",
+      "I am going to travel to Alexandria.",
+      "I am going travel to Alexandria."
+     ],
+     "answer": "I am going to travel to Alexandria.",
+     "explanation": "بعد going to يأتي الفعل مجردًا: going to travel.",
+     "ar": "سأسافر إلى الإسكندرية."
+    },
+    {
+     "wrong": "She going to visit her aunt.",
+     "options": [
+      "She going to visit her aunt.",
+      "She is going to visit her aunt.",
+      "She is go to visit her aunt."
+     ],
+     "answer": "She is going to visit her aunt.",
+     "explanation": "going to تحتاج فعل be: She is going to.",
+     "ar": "ستزور خالتها."
+    },
+    {
+     "wrong": "We are going to stayed in a hotel.",
+     "options": [
+      "We are going to stayed in a hotel.",
+      "We are going to stay in a hotel.",
+      "We going to stay in a hotel."
+     ],
+     "answer": "We are going to stay in a hotel.",
+     "explanation": "بعد going to الفعل مجرد: stay لا stayed.",
+     "ar": "سنقيم في فندق."
+    },
+    {
+     "wrong": "Are you going to bought the tickets?",
+     "options": [
+      "Are you going to bought the tickets?",
+      "Are you going to buy the tickets?",
+      "Do you going to buy the tickets?"
+     ],
+     "answer": "Are you going to buy the tickets?",
+     "explanation": "بعد going to الفعل مجرد: buy.",
+     "ar": "هل ستشتري التذاكر؟"
+    },
+    {
+     "wrong": "He not going to come with us.",
+     "options": [
+      "He not going to come with us.",
+      "He isn't going to come with us.",
+      "He doesn't going to come with us."
+     ],
+     "answer": "He isn't going to come with us.",
+     "explanation": "النفي يكون على فعل be: He isn't going to.",
+     "ar": "لن يأتي معنا."
+    },
+    {
+     "wrong": "They are going to travelling by train.",
+     "options": [
+      "They are going to travelling by train.",
+      "They are going to travel by train.",
+      "They going to travel by train."
+     ],
+     "answer": "They are going to travel by train.",
+     "explanation": "بعد going to الفعل مجرد، لا صيغة ing.",
+     "ar": "سيسافرون بالقطار."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "عمل ومهن",
+   "items": [
+    {
+     "wrong": "I have saw this film before.",
+     "options": [
+      "I have saw this film before.",
+      "I have seen this film before.",
+      "I have see this film before."
+     ],
+     "answer": "I have seen this film before.",
+     "explanation": "التصريف الثالث من see هو seen.",
+     "ar": "لقد شاهدت هذا الفيلم من قبل."
+    },
+    {
+     "wrong": "She has work here for five years.",
+     "options": [
+      "She has work here for five years.",
+      "She has worked here for five years.",
+      "She have worked here for five years."
+     ],
+     "answer": "She has worked here for five years.",
+     "explanation": "المضارع التام: has + التصريف الثالث worked.",
+     "ar": "تعمل هنا منذ خمس سنوات."
+    },
+    {
+     "wrong": "I have finish the report.",
+     "options": [
+      "I have finish the report.",
+      "I have finished the report.",
+      "I finished have the report."
+     ],
+     "answer": "I have finished the report.",
+     "explanation": "بعد have يأتي التصريف الثالث finished، لا الفعل المجرد finish.",
+     "ar": "لقد أنهيت التقرير."
+    },
+    {
+     "wrong": "He have lost his keys.",
+     "options": [
+      "He have lost his keys.",
+      "He has lost his keys.",
+      "He has lose his keys."
+     ],
+     "answer": "He has lost his keys.",
+     "explanation": "مع he نستخدم has لا have.",
+     "ar": "لقد أضاع مفاتيحه."
+    },
+    {
+     "wrong": "I haven't ate anything today.",
+     "options": [
+      "I haven't ate anything today.",
+      "I haven't eaten anything today.",
+      "I didn't eaten anything today."
+     ],
+     "answer": "I haven't eaten anything today.",
+     "explanation": "التصريف الثالث من eat هو eaten.",
+     "ar": "لم آكل شيئًا اليوم."
+    },
+    {
+     "wrong": "We have been work since morning.",
+     "options": [
+      "We have been work since morning.",
+      "We have been working since morning.",
+      "We have working since morning."
+     ],
+     "answer": "We have been working since morning.",
+     "explanation": "بعد have been يأتي الفعل + ing: working.",
+     "ar": "نعمل منذ الصباح."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "صحة وطبيب",
+   "items": [
+    {
+     "wrong": "You should to rest today.",
+     "options": [
+      "You should to rest today.",
+      "You should rest today.",
+      "You should resting today."
+     ],
+     "answer": "You should rest today.",
+     "explanation": "بعد should يأتي الفعل مجردًا بلا to.",
+     "ar": "يجب أن ترتاح اليوم."
+    },
+    {
+     "wrong": "He shoulds see a doctor.",
+     "options": [
+      "He shoulds see a doctor.",
+      "He should see a doctor.",
+      "He should to see a doctor."
+     ],
+     "answer": "He should see a doctor.",
+     "explanation": "should لا تأخذ s مع he.",
+     "ar": "يجب أن يرى طبيبًا."
+    },
+    {
+     "wrong": "You should not to eat too much sugar.",
+     "options": [
+      "You should not to eat too much sugar.",
+      "You should not eat too much sugar.",
+      "You don't should eat too much sugar."
+     ],
+     "answer": "You should not eat too much sugar.",
+     "explanation": "النفي should not + فعل مجرد بلا to.",
+     "ar": "لا ينبغي أن تأكل سكرًا كثيرًا."
+    },
+    {
+     "wrong": "Should I to take this medicine?",
+     "options": [
+      "Should I to take this medicine?",
+      "Should I take this medicine?",
+      "Do I should take this medicine?"
+     ],
+     "answer": "Should I take this medicine?",
+     "explanation": "السؤال بـ Should + فاعل + فعل مجرد.",
+     "ar": "هل ينبغي أن آخذ هذا الدواء؟"
+    },
+    {
+     "wrong": "She should drinks more water.",
+     "options": [
+      "She should drinks more water.",
+      "She should drink more water.",
+      "She should drinking more water."
+     ],
+     "answer": "She should drink more water.",
+     "explanation": "بعد should الفعل مجرد: drink.",
+     "ar": "يجب أن تشرب ماءً أكثر."
+    },
+    {
+     "wrong": "We should stayed at home when we are sick.",
+     "options": [
+      "We should stayed at home when we are sick.",
+      "We should stay at home when we are sick.",
+      "We should stays at home when we are sick."
+     ],
+     "answer": "We should stay at home when we are sick.",
+     "explanation": "بعد should الفعل مجرد: stay.",
+     "ar": "يجب أن نبقى في البيت عندما نمرض."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "تكنولوجيا",
+   "items": [
+    {
+     "wrong": "This phone is more cheaper than that one.",
+     "options": [
+      "This phone is more cheaper than that one.",
+      "This phone is cheaper than that one.",
+      "This phone is more cheap than that one."
+     ],
+     "answer": "This phone is cheaper than that one.",
+     "explanation": "cheap صفة قصيرة تأخذ er، ولا نجمعها مع more.",
+     "ar": "هذا الهاتف أرخص من ذاك."
+    },
+    {
+     "wrong": "My laptop is more fast than yours.",
+     "options": [
+      "My laptop is more fast than yours.",
+      "My laptop is faster than yours.",
+      "My laptop is fastest than yours."
+     ],
+     "answer": "My laptop is faster than yours.",
+     "explanation": "fast صفة قصيرة، فالمقارنة faster.",
+     "ar": "حاسوبي أسرع من حاسوبك."
+    },
+    {
+     "wrong": "This is the most good app on the phone.",
+     "options": [
+      "This is the most good app on the phone.",
+      "This is the best app on the phone.",
+      "This is the goodest app on the phone."
+     ],
+     "answer": "This is the best app on the phone.",
+     "explanation": "التفضيل من good هو best.",
+     "ar": "هذا أفضل تطبيق على الهاتف."
+    },
+    {
+     "wrong": "The new screen is as bigger as the old one.",
+     "options": [
+      "The new screen is as bigger as the old one.",
+      "The new screen is as big as the old one.",
+      "The new screen is bigger as the old one."
+     ],
+     "answer": "The new screen is as big as the old one.",
+     "explanation": "المساواة: as + صفة مجردة + as.",
+     "ar": "الشاشة الجديدة بنفس حجم القديمة."
+    },
+    {
+     "wrong": "This computer is more expensive that my old one.",
+     "options": [
+      "This computer is more expensive that my old one.",
+      "This computer is more expensive than my old one.",
+      "This computer is expensiver than my old one."
+     ],
+     "answer": "This computer is more expensive than my old one.",
+     "explanation": "المقارنة تأخذ than لا that، والصفة الطويلة تأخذ more.",
+     "ar": "هذا الحاسوب أغلى من حاسوبي القديم."
+    },
+    {
+     "wrong": "Batteries are badder than before.",
+     "options": [
+      "Batteries are badder than before.",
+      "Batteries are worse than before.",
+      "Batteries are more bad than before."
+     ],
+     "answer": "Batteries are worse than before.",
+     "explanation": "المقارنة الشاذة من bad هي worse.",
+     "ar": "البطاريات أسوأ من قبل."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "بيئة",
+   "items": [
+    {
+     "wrong": "You must to recycle plastic.",
+     "options": [
+      "You must to recycle plastic.",
+      "You must recycle plastic.",
+      "You must recycling plastic."
+     ],
+     "answer": "You must recycle plastic.",
+     "explanation": "بعد must الفعل مجرد بلا to.",
+     "ar": "يجب أن تعيد تدوير البلاستيك."
+    },
+    {
+     "wrong": "We must not to waste water.",
+     "options": [
+      "We must not to waste water.",
+      "We must not waste water.",
+      "We don't must waste water."
+     ],
+     "answer": "We must not waste water.",
+     "explanation": "النفي must not + فعل مجرد.",
+     "ar": "يجب ألا نهدر الماء."
+    },
+    {
+     "wrong": "He musts turn off the lights.",
+     "options": [
+      "He musts turn off the lights.",
+      "He must turn off the lights.",
+      "He must to turn off the lights."
+     ],
+     "answer": "He must turn off the lights.",
+     "explanation": "must لا تأخذ s مع he.",
+     "ar": "يجب أن يطفئ الأنوار."
+    },
+    {
+     "wrong": "People must to protect the forest.",
+     "options": [
+      "People must to protect the forest.",
+      "People must protect the forest.",
+      "People musts protect the forest."
+     ],
+     "answer": "People must protect the forest.",
+     "explanation": "بعد must الفعل مجرد: protect.",
+     "ar": "على الناس حماية الغابة."
+    },
+    {
+     "wrong": "You must not leaving rubbish here.",
+     "options": [
+      "You must not leaving rubbish here.",
+      "You must not leave rubbish here.",
+      "You must not to leave rubbish here."
+     ],
+     "answer": "You must not leave rubbish here.",
+     "explanation": "بعد must not الفعل مجرد: leave.",
+     "ar": "يجب ألا تترك القمامة هنا."
+    },
+    {
+     "wrong": "Must we to use paper bags?",
+     "options": [
+      "Must we to use paper bags?",
+      "Must we use paper bags?",
+      "Do we must use paper bags?"
+     ],
+     "answer": "Must we use paper bags?",
+     "explanation": "السؤال: Must + فاعل + فعل مجرد.",
+     "ar": "هل يجب أن نستخدم أكياس ورق؟"
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "رياضة",
+   "items": [
+    {
+     "wrong": "He runs very quick.",
+     "options": [
+      "He runs very quick.",
+      "He runs very quickly.",
+      "He runs very quickness."
+     ],
+     "answer": "He runs very quickly.",
+     "explanation": "الفعل runs يصفه ظرف: quickly لا الصفة quick.",
+     "ar": "يجري بسرعة كبيرة."
+    },
+    {
+     "wrong": "She plays tennis very good.",
+     "options": [
+      "She plays tennis very good.",
+      "She plays tennis very well.",
+      "She plays tennis very goodly."
+     ],
+     "answer": "She plays tennis very well.",
+     "explanation": "ظرف good هو well.",
+     "ar": "تلعب التنس جيدًا جدًا."
+    },
+    {
+     "wrong": "They won the match easy.",
+     "options": [
+      "They won the match easy.",
+      "They won the match easily.",
+      "They won the match easiness."
+     ],
+     "answer": "They won the match easily.",
+     "explanation": "الصفة easy تتحول إلى ظرف easily.",
+     "ar": "فازوا بالمباراة بسهولة."
+    },
+    {
+     "wrong": "The team trained careful before the final.",
+     "options": [
+      "The team trained careful before the final.",
+      "The team trained carefully before the final.",
+      "The team trained care before the final."
+     ],
+     "answer": "The team trained carefully before the final.",
+     "explanation": "الفعل trained يصفه ظرف: carefully.",
+     "ar": "تدرب الفريق بعناية قبل النهائي."
+    },
+    {
+     "wrong": "The goalkeeper moved fastly to the ball.",
+     "options": [
+      "The goalkeeper moved fastly to the ball.",
+      "The goalkeeper moved fast to the ball.",
+      "The goalkeeper moved fastest to the ball."
+     ],
+     "answer": "The goalkeeper moved fast to the ball.",
+     "explanation": "fast تبقى كما هي ظرفًا، وfastly غير صحيحة.",
+     "ar": "تحرك حارس المرمى بسرعة نحو الكرة."
+    },
+    {
+     "wrong": "He swims bad.",
+     "options": [
+      "He swims bad.",
+      "He swims badly.",
+      "He swims badness."
+     ],
+     "answer": "He swims badly.",
+     "explanation": "ظرف bad هو badly.",
+     "ar": "يسبح بشكل سيئ."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "أعياد ومناسبات",
+   "items": [
+    {
+     "wrong": "I will to visit my family on Eid.",
+     "options": [
+      "I will to visit my family on Eid.",
+      "I will visit my family on Eid.",
+      "I will visiting my family on Eid."
+     ],
+     "answer": "I will visit my family on Eid.",
+     "explanation": "بعد will الفعل مجرد بلا to.",
+     "ar": "سأزور عائلتي في العيد."
+    },
+    {
+     "wrong": "She will comes early tomorrow.",
+     "options": [
+      "She will comes early tomorrow.",
+      "She will come early tomorrow.",
+      "She will to come early tomorrow."
+     ],
+     "answer": "She will come early tomorrow.",
+     "explanation": "بعد will لا نضيف s للفعل.",
+     "ar": "ستأتي مبكرًا غدًا."
+    },
+    {
+     "wrong": "We will not to be late.",
+     "options": [
+      "We will not to be late.",
+      "We will not be late.",
+      "We don't will be late."
+     ],
+     "answer": "We will not be late.",
+     "explanation": "النفي will not + فعل مجرد.",
+     "ar": "لن نتأخر."
+    },
+    {
+     "wrong": "Will you to come to the party?",
+     "options": [
+      "Will you to come to the party?",
+      "Will you come to the party?",
+      "Do you will come to the party?"
+     ],
+     "answer": "Will you come to the party?",
+     "explanation": "السؤال: Will + فاعل + فعل مجرد بلا to.",
+     "ar": "هل ستأتي إلى الحفلة؟"
+    },
+    {
+     "wrong": "They will bought gifts tomorrow.",
+     "options": [
+      "They will bought gifts tomorrow.",
+      "They will buy gifts tomorrow.",
+      "They will buying gifts tomorrow."
+     ],
+     "answer": "They will buy gifts tomorrow.",
+     "explanation": "بعد will الفعل مجرد: buy لا bought.",
+     "ar": "سيشترون هدايا غدًا."
+    },
+    {
+     "wrong": "He will celebrates with his friends.",
+     "options": [
+      "He will celebrates with his friends.",
+      "He will celebrate with his friends.",
+      "He will to celebrate with his friends."
+     ],
+     "answer": "He will celebrate with his friends.",
+     "explanation": "بعد will الفعل مجرد: celebrate.",
+     "ar": "سيحتفل مع أصدقائه."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "مال وتسوق",
+   "items": [
+    {
+     "wrong": "I don't have some money.",
+     "options": [
+      "I don't have some money.",
+      "I don't have any money.",
+      "I don't have no money."
+     ],
+     "answer": "I don't have any money.",
+     "explanation": "في النفي نستخدم any لا some.",
+     "ar": "ليس عندي أي مال."
+    },
+    {
+     "wrong": "Do you have some change?",
+     "options": [
+      "Do you have some change?",
+      "Do you have any change?",
+      "Do you have a change?"
+     ],
+     "answer": "Do you have any change?",
+     "explanation": "في السؤال المعتاد نستخدم any.",
+     "ar": "هل عندك فكة؟"
+    },
+    {
+     "wrong": "I need any coins for the bus.",
+     "options": [
+      "I need any coins for the bus.",
+      "I need some coins for the bus.",
+      "I need some coin for the bus."
+     ],
+     "answer": "I need some coins for the bus.",
+     "explanation": "الجملة المثبتة تأخذ some، والجمع coins.",
+     "ar": "أحتاج بعض العملات المعدنية للأتوبيس."
+    },
+    {
+     "wrong": "There is some coins in my bag.",
+     "options": [
+      "There is some coins in my bag.",
+      "There are some coins in my bag.",
+      "There are any coins in my bag."
+     ],
+     "answer": "There are some coins in my bag.",
+     "explanation": "coins جمع، فنستخدم are، والمثبت يأخذ some.",
+     "ar": "يوجد بعض العملات في حقيبتي."
+    },
+    {
+     "wrong": "She doesn't have some notes.",
+     "options": [
+      "She doesn't have some notes.",
+      "She doesn't have any notes.",
+      "She don't have any notes."
+     ],
+     "answer": "She doesn't have any notes.",
+     "explanation": "النفي مع she: doesn't have any.",
+     "ar": "ليس عندها أي أوراق نقدية."
+    },
+    {
+     "wrong": "Is there some milk in the fridge?",
+     "options": [
+      "Is there some milk in the fridge?",
+      "Is there any milk in the fridge?",
+      "Are there any milk in the fridge?"
+     ],
+     "answer": "Is there any milk in the fridge?",
+     "explanation": "في السؤال نستخدم any، وmilk لا يُعد فيأخذ is.",
+     "ar": "هل يوجد أي لبن في الثلاجة؟"
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "تعليم",
+   "items": [
+    {
+     "wrong": "She have to wear a uniform.",
+     "options": [
+      "She have to wear a uniform.",
+      "She has to wear a uniform.",
+      "She has wear a uniform."
+     ],
+     "answer": "She has to wear a uniform.",
+     "explanation": "مع she نستخدم has to.",
+     "ar": "عليها أن ترتدي زيًا مدرسيًا."
+    },
+    {
+     "wrong": "I has to study tonight.",
+     "options": [
+      "I has to study tonight.",
+      "I have to study tonight.",
+      "I have study tonight."
+     ],
+     "answer": "I have to study tonight.",
+     "explanation": "مع I نستخدم have to.",
+     "ar": "عليّ أن أذاكر الليلة."
+    },
+    {
+     "wrong": "He doesn't has to come early.",
+     "options": [
+      "He doesn't has to come early.",
+      "He doesn't have to come early.",
+      "He don't have to come early."
+     ],
+     "answer": "He doesn't have to come early.",
+     "explanation": "بعد doesn't نستخدم have لا has.",
+     "ar": "ليس مضطرًا للحضور مبكرًا."
+    },
+    {
+     "wrong": "Students have to arrives before eight.",
+     "options": [
+      "Students have to arrives before eight.",
+      "Students have to arrive before eight.",
+      "Students has to arrive before eight."
+     ],
+     "answer": "Students have to arrive before eight.",
+     "explanation": "بعد have to الفعل مجرد: arrive.",
+     "ar": "على الطلاب الوصول قبل الثامنة."
+    },
+    {
+     "wrong": "Do you has to wear a tie?",
+     "options": [
+      "Do you has to wear a tie?",
+      "Do you have to wear a tie?",
+      "Are you have to wear a tie?"
+     ],
+     "answer": "Do you have to wear a tie?",
+     "explanation": "السؤال: Do + فاعل + have to.",
+     "ar": "هل عليك ارتداء ربطة عنق؟"
+    },
+    {
+     "wrong": "We has to hand in the project on Sunday.",
+     "options": [
+      "We has to hand in the project on Sunday.",
+      "We have to hand in the project on Sunday.",
+      "We have handing in the project on Sunday."
+     ],
+     "answer": "We have to hand in the project on Sunday.",
+     "explanation": "مع we نستخدم have to، وبعدها فعل مجرد.",
+     "ar": "علينا تسليم المشروع يوم الأحد."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "علاقات",
+   "items": [
+    {
+     "wrong": "The man which called you is my uncle.",
+     "options": [
+      "The man which called you is my uncle.",
+      "The man who called you is my uncle.",
+      "The man what called you is my uncle."
+     ],
+     "answer": "The man who called you is my uncle.",
+     "explanation": "للأشخاص نستخدم who لا which.",
+     "ar": "الرجل الذي هاتفك هو عمي."
+    },
+    {
+     "wrong": "The book who I bought is interesting.",
+     "options": [
+      "The book who I bought is interesting.",
+      "The book which I bought is interesting.",
+      "The book what I bought is interesting."
+     ],
+     "answer": "The book which I bought is interesting.",
+     "explanation": "للأشياء نستخدم which لا who.",
+     "ar": "الكتاب الذي اشتريته ممتع."
+    },
+    {
+     "wrong": "She has a neighbour which helps her.",
+     "options": [
+      "She has a neighbour which helps her.",
+      "She has a neighbour who helps her.",
+      "She has a neighbour what helps her."
+     ],
+     "answer": "She has a neighbour who helps her.",
+     "explanation": "الجار شخص، فنستخدم who.",
+     "ar": "عندها جار يساعدها."
+    },
+    {
+     "wrong": "This is the phone who I lost.",
+     "options": [
+      "This is the phone who I lost.",
+      "This is the phone which I lost.",
+      "This is the phone what I lost."
+     ],
+     "answer": "This is the phone which I lost.",
+     "explanation": "الهاتف شيء، فنستخدم which.",
+     "ar": "هذا هو الهاتف الذي أضعته."
+    },
+    {
+     "wrong": "The students which passed were happy.",
+     "options": [
+      "The students which passed were happy.",
+      "The students who passed were happy.",
+      "The students what passed were happy."
+     ],
+     "answer": "The students who passed were happy.",
+     "explanation": "الطلاب أشخاص، فنستخدم who.",
+     "ar": "الطلاب الذين نجحوا كانوا سعداء."
+    },
+    {
+     "wrong": "I have a friend which works in a hospital.",
+     "options": [
+      "I have a friend which works in a hospital.",
+      "I have a friend who works in a hospital.",
+      "I have a friend who work in a hospital."
+     ],
+     "answer": "I have a friend who works in a hospital.",
+     "explanation": "الصديق شخص فنستخدم who، والفعل يأخذ s مع المفرد: works.",
+     "ar": "عندي صديق يعمل في مستشفى."
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "قصص",
+   "items": [
+    {
+     "wrong": "I was read when he called.",
+     "options": [
+      "I was read when he called.",
+      "I was reading when he called.",
+      "I were reading when he called."
+     ],
+     "answer": "I was reading when he called.",
+     "explanation": "الماضي المستمر: was + الفعل + ing.",
+     "ar": "كنت أقرأ عندما هاتفني."
+    },
+    {
+     "wrong": "They was playing in the garden.",
+     "options": [
+      "They was playing in the garden.",
+      "They were playing in the garden.",
+      "They were play in the garden."
+     ],
+     "answer": "They were playing in the garden.",
+     "explanation": "مع they نستخدم were + ing.",
+     "ar": "كانوا يلعبون في الحديقة."
+    },
+    {
+     "wrong": "She were cooking when the phone rang.",
+     "options": [
+      "She were cooking when the phone rang.",
+      "She was cooking when the phone rang.",
+      "She was cook when the phone rang."
+     ],
+     "answer": "She was cooking when the phone rang.",
+     "explanation": "مع she نستخدم was + ing.",
+     "ar": "كانت تطبخ عندما رن الهاتف."
+    },
+    {
+     "wrong": "We were walk home at sunset.",
+     "options": [
+      "We were walk home at sunset.",
+      "We were walking home at sunset.",
+      "We was walking home at sunset."
+     ],
+     "answer": "We were walking home at sunset.",
+     "explanation": "بعد were يأتي الفعل + ing: walking.",
+     "ar": "كنا نمشي إلى البيت عند الغروب."
+    },
+    {
+     "wrong": "He was not listen to the teacher.",
+     "options": [
+      "He was not listen to the teacher.",
+      "He was not listening to the teacher.",
+      "He were not listening to the teacher."
+     ],
+     "answer": "He was not listening to the teacher.",
+     "explanation": "النفي: was not + الفعل + ing.",
+     "ar": "لم يكن يستمع إلى المدرس."
+    },
+    {
+     "wrong": "She was write a letter at eight.",
+     "options": [
+      "She was write a letter at eight.",
+      "She was writing a letter at eight.",
+      "She was writting a letter at eight."
+     ],
+     "answer": "She was writing a letter at eight.",
+     "explanation": "write تحذف e قبل ing فتصبح writing.",
+     "ar": "كانت تكتب خطابًا في الثامنة."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+  "level": "C1",
+  "note": "جرامر C1، درس واحد في كل وحدة، في الموضع الرابع.",
+  "units": [
+    {"unit": 1, "title": "أكاديمي", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "التقديم بعد الظروف المنفية", "blocks": [
+        {"k": "intro", "t": "عندما يبدأ الظرف المنفي الجملة يتقدم الفعل المساعد على الفاعل: Never have I seen such a result، Rarely does the committee meet، Not only did the study confirm the theory, but it also opened a new field. وتشمل هذه الظروف Never وRarely وSeldom وLittle وNot only وUnder no circumstances، وهي أسلوب أكاديمي أكثر منه محادثة."},
+        {"k": "sents", "items": [
+          {"en": "Never have I read such a convincing argument.", "ar": "لم أقرأ قط حجة بهذا الإقناع."},
+          {"en": "Rarely does the committee reach a decision so quickly.", "ar": "نادرًا ما تصل اللجنة إلى قرار بهذه السرعة."},
+          {"en": "Not only did the study confirm the theory, but it also opened a new field.", "ar": "لم تؤكد الدراسة النظرية فحسب، بل فتحت مجالًا جديدًا أيضًا."},
+          {"en": "Under no circumstances should the data be shared.", "ar": "لا ينبغي تحت أي ظرف مشاركة البيانات."},
+          {"en": "Little did the researchers know how important the finding would be.", "ar": "لم يكن الباحثون يعلمون إلا قليلًا مدى أهمية الاكتشاف."}]},
+        {"k": "mcq", "items": [
+          {"q": "Never ___ I read such a clear argument.", "ar": "لم أقرأ قط حجة بهذا الوضوح.", "o": ["have", "I have", "did have"], "a": 0, "why": "بعد الظرف المنفي يتقدم الفعل المساعد: Never have I."},
+          {"q": "Rarely ___ the committee reach a decision so quickly.", "ar": "نادرًا ما تصل اللجنة إلى قرار بهذه السرعة.", "o": ["does", "do", "is"], "a": 0, "why": "المضارع البسيط بعد الظرف المنفي: does + الفعل المجرد."},
+          {"q": "Not only ___ the study confirm the theory, but it also opened a field.", "ar": "لم تؤكد الدراسة النظرية فحسب، بل فتحت مجالًا أيضًا.", "o": ["did", "it did", "does"], "a": 0, "why": "الماضي بعد Not only: did + الفعل المجرد."},
+          {"q": "Under no circumstances ___ the data be shared.", "ar": "لا ينبغي تحت أي ظرف مشاركة البيانات.", "o": ["should", "the data should", "should be"], "a": 0, "why": "التقديم: should قبل الفاعل."},
+          {"q": "Little ___ the researchers know how important it was.", "ar": "لم يكن الباحثون يعلمون إلا قليلًا مدى أهميته.", "o": ["did", "they did", "do"], "a": 0, "why": "Little + did + الفاعل + الفعل المجرد."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: Seldom ___ (do) she miss a deadline.", "ar": "نادرًا ما تفوّت موعدًا.", "a": "does", "why": "بعد الظرف المنفي يتقدم does."},
+          {"q": "كمّل: Never have they ___ (see) such a result.", "ar": "لم يروا قط نتيجة كهذه.", "a": "seen", "why": "بعد have التصريف الثالث."},
+          {"q": "كمّل: Not only did he ___ (write) the paper, but he also reviewed it.", "ar": "لم يكتب البحث فحسب، بل راجعه أيضًا.", "a": "write", "why": "بعد did الفعل مجرد."}]}]}]},
+    {"unit": 2, "title": "أعمال", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "الشرط المختلط", "blocks": [
+        {"k": "intro", "t": "الشرط المختلط يمزج زمنين: شرط في الماضي ونتيجة في الحاضر، أو شرط في الحاضر ونتيجة في الماضي. الأول: If I had studied finance, I would be a manager now. والثاني: If she were more organised, she would have finished the report yesterday."},
+        {"k": "sents", "items": [
+          {"en": "If I had studied finance, I would be a manager now.", "ar": "لو درست المالية لكنت مديرًا الآن."},
+          {"en": "If she were more organised, she would have finished the report yesterday.", "ar": "لو كانت أكثر تنظيمًا لأنها التقرير أمس."},
+          {"en": "If we had invested earlier, we would be leading the market today.", "ar": "لو استثمرنا مبكرًا لكنا نتقدم السوق اليوم."},
+          {"en": "If he spoke better English, he would have got the job.", "ar": "لو كان يتحدث الإنجليزية أفضل لحصل على الوظيفة."},
+          {"en": "If the company had kept its promise, its reputation would be stronger now.", "ar": "لو أوفت الشركة بوعدها لكانت سمعتها أقوى الآن."}]},
+        {"k": "mcq", "items": [
+          {"q": "If I had studied finance, I ___ a manager now.", "ar": "لو درست المالية لكنت مديرًا الآن.", "o": ["would be", "would have been", "will be"], "a": 0, "why": "شرط ماضٍ ونتيجة حاضرة: would + فعل مجرد."},
+          {"q": "If she were more organised, she ___ the report yesterday.", "ar": "لو كانت أكثر تنظيمًا لأنها التقرير أمس.", "o": ["would finish", "would have finished", "finished"], "a": 1, "why": "شرط حاضر ونتيجة ماضية: would have + التصريف الثالث."},
+          {"q": "If we had invested earlier, we ___ the market today.", "ar": "لو استثمرنا مبكرًا لكنا نتقدم السوق اليوم.", "o": ["would be leading", "would have led", "led"], "a": 0, "why": "النتيجة في الحاضر: would be leading."},
+          {"q": "If he ___ better English, he would have got the job.", "ar": "لو كان يتحدث الإنجليزية أفضل لحصل على الوظيفة.", "o": ["spoke", "had spoken", "speaks"], "a": 0, "why": "شرط في الحاضر بصيغة الماضي: spoke."},
+          {"q": "If the company had kept its promise, its reputation ___ stronger now.", "ar": "لو أوفت الشركة بوعدها لكانت سمعتها أقوى الآن.", "o": ["would be", "would have been", "is"], "a": 0, "why": "now تدل على نتيجة حاضرة: would be."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: If I had taken the course, I ___ (be) more confident now.", "ar": "لو أخذت الدورة لكنت أكثر ثقة الآن.", "a": "would be", "why": "شرط ماضٍ ونتيجة حاضرة."},
+          {"q": "كمّل: If she ___ (have) more experience, she would have been promoted.", "ar": "لو كانت لديها خبرة أكثر لتمت ترقيتها.", "a": "had", "why": "شرط حاضر ونتيجة ماضية."},
+          {"q": "كمّل: If they had planned better, they would ___ finished on time.", "ar": "لو خططوا أفضل لأنها في الموعد.", "a": "have", "why": "would have + التصريف الثالث."}]}]}]},
+    {"unit": 3, "title": "قانون", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "needn't have و didn't need to", "blocks": [
+        {"k": "intro", "t": "needn't have + التصريف الثالث تعني أن الفعل وقع لكنه لم يكن لازمًا: You needn't have come early. أما didn't need to + المصدر فتعني أنه لم يكن لازمًا، وغالبًا لم يقع: I didn't need to sign. والفرق مهم في السياق القانوني حيث يُسأل عن الفعل نفسه لا عن وجوبه."},
+        {"k": "sents", "items": [
+          {"en": "You needn't have brought the original document.", "ar": "لم يكن عليك إحضار المستند الأصلي (وقد أحضرته)."},
+          {"en": "I didn't need to sign the form.", "ar": "لم يكن عليّ التوقيع على النموذج (ولم أوقّع)."},
+          {"en": "She needn't have paid the fee twice.", "ar": "لم يكن عليها دفع الرسم مرتين (وقد دفعته)."},
+          {"en": "We didn't need to attend the hearing.", "ar": "لم يكن علينا حضور الجلسة."},
+          {"en": "He needn't have hired a lawyer for that case.", "ar": "لم يكن عليه توظيف محامٍ لتلك القضية (وقد فعل)."}]},
+        {"k": "mcq", "items": [
+          {"q": "You ___ have brought the original; a copy was enough.", "ar": "لم يكن عليك إحضار الأصل؛ كانت النسخة كافية.", "o": ["needn't", "didn't need", "mustn't"], "a": 0, "why": "الفعل وقع بلا داعٍ: needn't have + التصريف الثالث."},
+          {"q": "I didn't need ___ the form, so I left it blank.", "ar": "لم يكن عليّ التوقيع، فتركته فارغًا.", "o": ["to sign", "signing", "have signed"], "a": 0, "why": "didn't need to + مصدر."},
+          {"q": "She needn't have ___ the fee twice.", "ar": "لم يكن عليها دفع الرسم مرتين.", "o": ["pay", "paid", "paying"], "a": 1, "why": "بعد needn't have التصريف الثالث."},
+          {"q": "We didn't need to ___ the hearing.", "ar": "لم يكن علينا حضور الجلسة.", "o": ["attend", "attending", "have attended"], "a": 0, "why": "didn't need to + مصدر."},
+          {"q": "He needn't have ___ a lawyer; the case was closed.", "ar": "لم يكن عليه توظيف محامٍ؛ كانت القضية مغلقة.", "o": ["hire", "hired", "hiring"], "a": 1, "why": "بعد needn't have التصريف الثالث."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: You needn't have ___ (wait) for me.", "ar": "لم يكن عليك انتظاري.", "a": "waited", "why": "needn't have + التصريف الثالث."},
+          {"q": "كمّل: We didn't need to ___ (pay) in advance.", "ar": "لم يكن علينا الدفع مقدمًا.", "a": "pay", "why": "didn't need to + مصدر."},
+          {"q": "كمّل: She needn't have ___ (come) so early.", "ar": "لم يكن عليها المجيء مبكرًا هكذا.", "a": "come", "why": "come تصريفها الثالث مطابق للأصل."}]}]}]},
+    {"unit": 4, "title": "طب مبسط", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "get في المبني للمجهول", "blocks": [
+        {"k": "intro", "t": "نستخدم get بدل be في المبني للمجهول في الأسلوب غير الرسمي أو للدلالة على تغيّر أو حدث غير متوقع: He got injured during the match، The patient got examined by a specialist. ونستخدم أيضًا get something done بمعنى الترتيب لخدمة: I got my blood pressure checked."},
+        {"k": "sents", "items": [
+          {"en": "He got injured during the match.", "ar": "أُصيب أثناء المباراة."},
+          {"en": "She got examined by a specialist.", "ar": "فُحصت بواسطة طبيب متخصص."},
+          {"en": "I got my blood pressure checked yesterday.", "ar": "قِست ضغط دمي أمس."},
+          {"en": "The clinic got closed for renovation.", "ar": "أُغلقت العيادة للتجديد."},
+          {"en": "They got their test results online.", "ar": "استلموا نتائج تحاليلهم عبر الإنترنت."}]},
+        {"k": "mcq", "items": [
+          {"q": "He ___ injured during the match.", "ar": "أُصيب أثناء المباراة.", "o": ["got", "get", "getting"], "a": 0, "why": "الماضي المبني للمجهول بـ get: got + التصريف الثالث."},
+          {"q": "She got ___ by a specialist.", "ar": "فُحصت بواسطة طبيب متخصص.", "o": ["examine", "examined", "examining"], "a": 1, "why": "get + التصريف الثالث."},
+          {"q": "I got my blood pressure ___ yesterday.", "ar": "قِست ضغط دمي أمس.", "o": ["check", "checked", "checking"], "a": 1, "why": "get + المفعول + التصريف الثالث."},
+          {"q": "The clinic got ___ for renovation.", "ar": "أُغلقت العيادة للتجديد.", "o": ["close", "closed", "closing"], "a": 1, "why": "get + التصريف الثالث: closed."},
+          {"q": "They got their results ___ online.", "ar": "استلموا نتائجهم عبر الإنترنت.", "o": ["send", "sent", "sending"], "a": 1, "why": "التصريف الثالث من send هو sent."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: The patient got ___ (take) to hospital.", "ar": "نُقل المريض إلى المستشفى.", "a": "taken", "why": "get + التصريف الثالث: taken."},
+          {"q": "كمّل: I got my eyes ___ (test) last week.", "ar": "فحصت عينيّ الأسبوع الماضي.", "a": "tested", "why": "get + المفعول + التصريف الثالث."},
+          {"q": "كمّل: He got ___ (bite) by an insect.", "ar": "عضّه حشرة.", "a": "bitten", "why": "التصريف الثالث من bite هو bitten."}]}]}]},
+    {"unit": 5, "title": "علم وبحث", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "التحوّط في الكتابة العلمية", "blocks": [
+        {"k": "intro", "t": "الكاتب العلمي لا يقدّم نتيجة كحقيقة مطلقة، بل يتحوّط: It may be argued that…، The data appear to suggest that…، These findings are likely to be…، This could indicate… وتُستخدم هذه الصيغ لنسبة الرأي إلى مجاله وتخفيف الجزم، وهي جزء من أسلوب البحث لا من ضعفه."},
+        {"k": "sents", "items": [
+          {"en": "It may be argued that the sample was too small.", "ar": "يمكن القول إن العينة كانت صغيرة جدًا."},
+          {"en": "The data appear to suggest a link between the two factors.", "ar": "يبدو أن البيانات تشير إلى صلة بين العاملين."},
+          {"en": "These findings are likely to be relevant to future studies.", "ar": "من المرجح أن تكون هذه النتائج ذات صلة بدراسات مقبلة."},
+          {"en": "The result could indicate a measurement error.", "ar": "قد تدل النتيجة على خطأ في القياس."},
+          {"en": "It seems reasonable to conclude that the effect is small.", "ar": "يبدو من المعقول الاستنتاج أن الأثر صغير."}]},
+        {"k": "mcq", "items": [
+          {"q": "It may ___ argued that the sample was too small.", "ar": "يمكن القول إن العينة كانت صغيرة جدًا.", "o": ["be", "is", "been"], "a": 0, "why": "بعد may في المبني للمجهول: be + التصريف الثالث."},
+          {"q": "The data appear ___ suggest a link.", "ar": "يبدو أن البيانات تشير إلى صلة.", "o": ["to", "that", "for"], "a": 0, "why": "appear to + فعل مجرد."},
+          {"q": "These findings are likely ___ relevant.", "ar": "من المرجح أن تكون هذه النتائج ذات صلة.", "o": ["to be", "be", "being"], "a": 0, "why": "likely to be."},
+          {"q": "The result could ___ a measurement error.", "ar": "قد تدل النتيجة على خطأ في القياس.", "o": ["indicate", "indicates", "indicating"], "a": 0, "why": "بعد could الفعل مجرد."},
+          {"q": "It seems reasonable ___ conclude that the effect is small.", "ar": "يبدو من المعقول الاستنتاج أن الأثر صغير.", "o": ["to", "for", "that"], "a": 0, "why": "reasonable to + فعل مجرد."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: It ___ (may) be argued that the method is limited.", "ar": "يمكن القول إن الطريقة محدودة.", "a": "may", "why": "التحوّط: may be argued."},
+          {"q": "كمّل: The results appear to ___ (support) the hypothesis.", "ar": "يبدو أن النتائج تدعم الفرضية.", "a": "support", "why": "بعد to الفعل مجرد."},
+          {"q": "كمّل: This finding is likely to ___ (be) significant.", "ar": "من المرجح أن تكون هذه النتيجة مهمة.", "a": "be", "why": "likely to be."}]}]}]},
+    {"unit": 6, "title": "فلسفة", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "جمل التنازل", "blocks": [
+        {"k": "intro", "t": "نعبّر عن التنازل بـ although أو even though + جملة كاملة، وبـ despite أو in spite of + اسم أو فعل مع ing، وبـ whereas للمقابلة بين فكرتين. ولا نستخدم although مع اسم مجرد، ولا despite مع جملة كاملة."},
+        {"k": "sents", "items": [
+          {"en": "Although the argument is old, it remains influential.", "ar": "على الرغم من أن الحجة قديمة فإنها لا تزال مؤثرة."},
+          {"en": "Despite the criticism, the theory survived.", "ar": "على الرغم من الانتقاد صمدت النظرية."},
+          {"en": "In spite of being incomplete, the work changed the field.", "ar": "على الرغم من كونه غير مكتمل غيّر العمل المجال."},
+          {"en": "He accepted the conclusion, whereas she rejected it.", "ar": "قبل هو النتيجة، بينما رفضتها هي."},
+          {"en": "Even though the evidence was weak, the court proceeded.", "ar": "على الرغم من ضعف الأدلة مضت المحكمة في الإجراءات."}]},
+        {"k": "mcq", "items": [
+          {"q": "___ the argument is old, it remains influential.", "ar": "على الرغم من أن الحجة قديمة فإنها لا تزال مؤثرة.", "o": ["Although", "Despite", "In spite of"], "a": 0, "why": "although تتبعها جملة كاملة."},
+          {"q": "___ the criticism, the theory survived.", "ar": "على الرغم من الانتقاد صمدت النظرية.", "o": ["Although", "Despite", "Whereas"], "a": 1, "why": "despite تتبعها اسم."},
+          {"q": "In spite of ___ incomplete, the work changed the field.", "ar": "على الرغم من كونه غير مكتمل غيّر العمل المجال.", "o": ["be", "being", "it was"], "a": 1, "why": "in spite of + فعل مع ing."},
+          {"q": "He accepted the conclusion, ___ she rejected it.", "ar": "قبل هو النتيجة، بينما رفضتها هي.", "o": ["whereas", "despite", "although"], "a": 0, "why": "whereas للمقابلة بين فكرتين."},
+          {"q": "Even though the evidence ___ weak, the court proceeded.", "ar": "على الرغم من ضعف الأدلة مضت المحكمة.", "o": ["was", "being", "despite"], "a": 0, "why": "even though تتبعها جملة كاملة بفعل."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: ___ the difficulty, they finished the study. (استخدم despite)", "ar": "على الرغم من الصعوبة أنهوا الدراسة.", "a": "Despite", "why": "despite + اسم."},
+          {"q": "كمّل: Although it ___ (be) difficult, they finished.", "ar": "على الرغم من صعوبته أنهوا.", "a": "was", "why": "although + جملة كاملة."},
+          {"q": "كمّل: She kept reading in spite of ___ (feel) tired.", "ar": "واصلت القراءة على الرغم من شعورها بالتعب.", "a": "feeling", "why": "in spite of + فعل مع ing."}]}]}]},
+    {"unit": 7, "title": "سياسة واقتصاد", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "الجمل المشقوقة", "blocks": [
+        {"k": "intro", "t": "الجملة المشقوقة تُبرز عنصرًا في الجملة: It was the board that approved the budget، أو What the country needs is a clear plan. والصيغة الأولى تبرز الاسم بعد It، والثانية تبرز المفعول بعد What، وكلتاهما أسلوب تأكيد في الخطاب السياسي والاقتصادي."},
+        {"k": "sents", "items": [
+          {"en": "It was the board that approved the budget.", "ar": "المجلس هو الذي أقر الميزانية."},
+          {"en": "What the country needs is a clear economic plan.", "ar": "ما تحتاجه البلاد هو خطة اقتصادية واضحة."},
+          {"en": "It is inflation that worries families most.", "ar": "التضخم هو ما يقلق الأسر أكثر."},
+          {"en": "What the report criticised was the lack of data.", "ar": "ما انتقده التقرير هو نقص البيانات."},
+          {"en": "It was in 2019 that the policy changed.", "ar": "في 2019 تغيرت السياسة."}]},
+        {"k": "mcq", "items": [
+          {"q": "It was the board ___ approved the budget.", "ar": "المجلس هو الذي أقر الميزانية.", "o": ["that", "what", "which it"], "a": 0, "why": "الصيغة: It was X that …"},
+          {"q": "What the country ___ is a clear plan.", "ar": "ما تحتاجه البلاد هو خطة واضحة.", "o": ["needs", "need", "needing"], "a": 0, "why": "What + فاعل + فعل، والجملة مشقوقة."},
+          {"q": "It is inflation ___ worries families most.", "ar": "التضخم هو ما يقلق الأسر أكثر.", "o": ["that", "what", "who"], "a": 0, "why": "الصيغة: It is X that …"},
+          {"q": "What the report criticised ___ the lack of data.", "ar": "ما انتقده التقرير هو نقص البيانات.", "o": ["was", "were", "is being"], "a": 0, "why": "الفعل يطابق المفعول المفرد: was."},
+          {"q": "It was in 2019 ___ the policy changed.", "ar": "في 2019 تغيرت السياسة.", "o": ["that", "when", "which"], "a": 0, "why": "الصيغة الثابتة: It was … that."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: It was the minister ___ announced the change.", "ar": "الوزير هو الذي أعلن التغيير.", "a": "who", "why": "لأسماء الأشخاص: who أو that."},
+          {"q": "كمّل: What we need ___ more time.", "ar": "ما نحتاجه هو وقت أكثر.", "a": "is", "why": "الجملة المشقوقة: What … is."},
+          {"q": "كمّل: It ___ the economy that suffered most.", "ar": "الاقتصاد هو ما عانى أكثر.", "a": "was", "why": "الصيغة: It was X that."}]}]}]},
+    {"unit": 8, "title": "أدب ونقد", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "الحذف والتعويض", "blocks": [
+        {"k": "intro", "t": "نتجنب التكرار بالحذف أو بالتعويض: so do I وneither did she وso is the author، ونستخدم do so بدل تكرار الفعل: The critic praised the novel, and the public did so too. ونستخدم if so وif not للاختصار في الشرط."},
+        {"k": "sents", "items": [
+          {"en": "The critic admired the style, and so did the readers.", "ar": "أعجب الناقد بالأسلوب، وكذلك القراء."},
+          {"en": "She did not accept the ending, and neither did I.", "ar": "لم تقبل النهاية، ولا أنا أيضًا."},
+          {"en": "The author revised the chapter, and the editor did so as well.", "ar": "راجع المؤلف الفصل، وفعل المحرر الشيء نفسه."},
+          {"en": "The novel may be autobiographical; if so, it explains the tone.", "ar": "قد تكون الرواية سيرة ذاتية؛ وإن كان الأمر كذلك فهذا يفسر النبرة."},
+          {"en": "He asked for a second edition, and the publisher agreed to do so.", "ar": "طلب طبعة ثانية، فوافق الناشر على ذلك."}]},
+        {"k": "mcq", "items": [
+          {"q": "The critic admired the style, and ___ did the readers.", "ar": "أعجب الناقد بالأسلوب، وكذلك القراء.", "o": ["so", "neither", "nor"], "a": 0, "why": "المثبت يُعوّض بـ so + فعل مساعد."},
+          {"q": "She did not accept the ending, and ___ did I.", "ar": "لم تقبل النهاية، ولا أنا أيضًا.", "o": ["so", "neither", "either"], "a": 1, "why": "المنفي يُعوّض بـ neither."},
+          {"q": "The author revised the chapter, and the editor did ___ as well.", "ar": "راجع المؤلف الفصل، وفعل المحرر الشيء نفسه.", "o": ["so", "it", "that so"], "a": 0, "why": "do so تعوّض عن الفعل كاملًا."},
+          {"q": "The novel may be autobiographical; ___ so, it explains the tone.", "ar": "قد تكون سيرة ذاتية؛ وإن كان كذلك فهذا يفسر النبرة.", "o": ["if", "as", "so"], "a": 0, "why": "الصيغة: if so."},
+          {"q": "He asked for a second edition, and the publisher agreed to ___ so.", "ar": "طلب طبعة ثانية، فوافق الناشر على ذلك.", "o": ["do", "did", "does"], "a": 0, "why": "بعد to يأتي المصدر: to do so."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: He enjoyed the play, and ___ did his sister.", "ar": "استمتع بالمسرحية، وكذلك أخته.", "a": "so", "why": "المثبت: so + did."},
+          {"q": "كمّل: They didn't like the ending, and neither ___ we.", "ar": "لم تعجبهم النهاية، ولا نحن أيضًا.", "a": "did", "why": "المنفي في الماضي: neither did."},
+          {"q": "كمّل: The editor asked for changes, and the author agreed to do ___ .", "ar": "طلب المحرر تغييرات، فوافق المؤلف على ذلك.", "a": "so", "why": "do so تعوّض عن الفعل."}]}]}]},
+    {"unit": 9, "title": "إعلام رقمي", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "أفعال النقل وأنماطها", "blocks": [
+        {"k": "intro", "t": "أفعال النقل تأخذ أنماطًا مختلفة: accuse somebody of doing، deny doing، insist on doing، urge somebody to do، warn somebody against doing، admit doing. ومع كل فعل يبقى النمط ثابتًا حتى لو تغيّر الزمن."},
+        {"k": "sents", "items": [
+          {"en": "The paper accused the company of hiding the data.", "ar": "اتهمت الصحيفة الشركة بإخفاء البيانات."},
+          {"en": "The spokesperson denied leaking the message.", "ar": "نفى المتحدث تسريب الرسالة."},
+          {"en": "The editor insisted on checking every source.", "ar": "أصر المحرر على التحقق من كل مصدر."},
+          {"en": "The platform urged users to change their passwords.", "ar": "حثّت المنصة المستخدمين على تغيير كلمات المرور."},
+          {"en": "The regulator warned the site against collecting data without consent.", "ar": "حذّر الجهاز التنظيمي الموقع من جمع البيانات دون موافقة."}]},
+        {"k": "mcq", "items": [
+          {"q": "The paper accused the company of ___ the data.", "ar": "اتهمت الصحيفة الشركة بإخفاء البيانات.", "o": ["hide", "hiding", "to hide"], "a": 1, "why": "accuse somebody of + فعل مع ing."},
+          {"q": "The spokesperson denied ___ the message.", "ar": "نفى المتحدث تسريب الرسالة.", "o": ["to leak", "leaking", "leak"], "a": 1, "why": "deny + فعل مع ing."},
+          {"q": "The editor insisted on ___ every source.", "ar": "أصر المحرر على التحقق من كل مصدر.", "o": ["check", "checking", "to check"], "a": 1, "why": "insist on + فعل مع ing."},
+          {"q": "The platform urged users ___ their passwords.", "ar": "حثّت المنصة المستخدمين على تغيير كلمات المرور.", "o": ["to change", "changing", "change"], "a": 0, "why": "urge somebody to do."},
+          {"q": "The regulator warned the site ___ collecting data without consent.", "ar": "حذّر الموقع من جمع البيانات دون موافقة.", "o": ["against", "of", "from"], "a": 0, "why": "warn somebody against doing."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: They admitted ___ (share) the file.", "ar": "أقروا بمشاركة الملف.", "a": "sharing", "why": "admit + فعل مع ing."},
+          {"q": "كمّل: The minister denied ___ (know) about it.", "ar": "نفى الوزير علمه بالأمر.", "a": "knowing", "why": "deny + فعل مع ing."},
+          {"q": "كمّل: The app urged users ___ (read) the policy.", "ar": "حثّ التطبيق المستخدمين على قراءة السياسة.", "a": "to read", "why": "urge somebody to do."}]}]}]},
+    {"unit": 10, "title": "بيئة عالمية", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "المستقبل في الماضي", "blocks": [
+        {"k": "intro", "t": "نتحدث عن مستقبل كان متوقعًا من نقطة في الماضي بـ was/were going to أو would أو was to: The summit was going to discuss emissions. وwas to have + التصريف الثالث يعني أن الأمر كان مقررًا ولم يحدث: The treaty was to have been signed in June."},
+        {"k": "sents", "items": [
+          {"en": "The summit was going to discuss emissions, but the agenda changed.", "ar": "كان من المقرر أن يناقش القمة الانبعاثات، لكن جدول الأعمال تغير."},
+          {"en": "They said the report would be published in spring.", "ar": "قالوا إن التقرير سيُنشر في الربيع."},
+          {"en": "The treaty was to have been signed in June.", "ar": "كان من المقرر أن تُوقّع المعاهدة في يونيو ولم يحدث."},
+          {"en": "We were going to present the findings, but the data were incomplete.", "ar": "كنا سنعرض النتائج، لكن البيانات كانت ناقصة."},
+          {"en": "The fund was to support small farmers.", "ar": "كان من المقرر أن يدعم الصندوق صغار المزارعين."}]},
+        {"k": "mcq", "items": [
+          {"q": "The summit ___ going to discuss emissions.", "ar": "كان من المقرر أن تناقش القمة الانبعاثات.", "o": ["was", "were", "is"], "a": 0, "why": "الماضي: was going to."},
+          {"q": "They said the report ___ be published in spring.", "ar": "قالوا إن التقرير سيُنشر في الربيع.", "o": ["will", "would", "is"], "a": 1, "why": "المستقبل في الماضي: would."},
+          {"q": "The treaty was ___ have been signed in June.", "ar": "كان من المقرر أن تُوقّع المعاهدة في يونيو.", "o": ["to", "for", "that"], "a": 0, "why": "الصيغة: was to have + التصريف الثالث."},
+          {"q": "We were going to ___ the findings.", "ar": "كنا سنعرض النتائج.", "o": ["present", "presenting", "presented"], "a": 0, "why": "بعد going to الفعل مجرد."},
+          {"q": "The fund was to ___ small farmers.", "ar": "كان من المقرر أن يدعم الصندوق صغار المزارعين.", "o": ["support", "supporting", "supported"], "a": 0, "why": "was to + فعل مجرد."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: The meeting was going to ___ (start) at nine.", "ar": "كان الاجتماع سيبدأ في التاسعة.", "a": "start", "why": "بعد going to الفعل مجرد."},
+          {"q": "كمّل: They promised they would ___ (send) the plan.", "ar": "وعدوا بأنهم سيرسلون الخطة.", "a": "send", "why": "بعد would الفعل مجرد."},
+          {"q": "كمّل: The project was to have ___ (finish) in 2020.", "ar": "كان من المقرر أن ينتهي المشروع في 2020.", "a": "finished", "why": "was to have + التصريف الثالث."}]}]}]},
+    {"unit": 11, "title": "تاريخ وحضارة", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "would للعادات الماضية و was to للقدر", "blocks": [
+        {"k": "intro", "t": "نستخدم would + الفعل المجرد للعادات المتكررة في الماضي في السرد: Every summer the family would travel north. ونستخدم was/were to + الفعل المجرد للحديث عن أمر كان مقدرًا أو مخططًا: The city was to become a trading centre. ولا نستخدم would مع الحالات الثابتة مثل know وown."},
+        {"k": "sents", "items": [
+          {"en": "Every summer the family would travel north.", "ar": "كانت الأسرة تسافر شمالًا كل صيف."},
+          {"en": "The city was to become a major trading centre.", "ar": "كانت المدينة ستصبح مركزًا تجاريًا كبيرًا."},
+          {"en": "As a child, he would spend hours in the library.", "ar": "كان يقضي ساعات في المكتبة وهو طفل."},
+          {"en": "The dynasty was to rule for three centuries.", "ar": "كان من قدر السلالة أن تحكم ثلاثة قرون."},
+          {"en": "In those years, merchants would gather at the port every spring.", "ar": "في تلك السنوات كان التجار يتجمعون في الميناء كل ربيع."}]},
+        {"k": "mcq", "items": [
+          {"q": "Every summer the family ___ travel north.", "ar": "كانت الأسرة تسافر شمالًا كل صيف.", "o": ["would", "will", "was"], "a": 0, "why": "العادة الماضية: would + فعل مجرد."},
+          {"q": "The city was ___ become a trading centre.", "ar": "كانت المدينة ستصبح مركزًا تجاريًا.", "o": ["to", "for", "that"], "a": 0, "why": "was to + فعل مجرد."},
+          {"q": "As a child, he ___ spend hours in the library.", "ar": "كان يقضي ساعات في المكتبة وهو طفل.", "o": ["would", "will", "is"], "a": 0, "why": "العادة الماضية: would."},
+          {"q": "The dynasty was to ___ for three centuries.", "ar": "كان من قدر السلالة أن تحكم ثلاثة قرون.", "o": ["rule", "ruling", "ruled"], "a": 0, "why": "was to + فعل مجرد."},
+          {"q": "In those years, merchants ___ gather at the port.", "ar": "في تلك السنوات كان التجار يتجمعون في الميناء.", "o": ["would", "will", "are"], "a": 0, "why": "عادة متكررة في الماضي: would."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: She would ___ (visit) the museum every Friday.", "ar": "كانت تزور المتحف كل جمعة.", "a": "visit", "why": "بعد would الفعل مجرد."},
+          {"q": "كمّل: The bridge was to ___ (open) in 1930.", "ar": "كان من المقرر أن يُفتح الجسر في 1930.", "a": "open", "why": "was to + فعل مجرد."},
+          {"q": "كمّل: They would ___ (meet) at the café each evening.", "ar": "كانوا يلتقون في المقهى كل مساء.", "a": "meet", "why": "بعد would الفعل مجرد."}]}]}]},
+    {"unit": 12, "title": "نفس واجتماع", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "صيغة الوجوب بعد أفعال الرأي", "blocks": [
+        {"k": "intro", "t": "بعد تعبيرات مثل It is essential that وIt is important that وأفعال suggest وinsist وrecommend يأتي الفعل في صيغة المصدر المجرد بلا to وبلا s: It is essential that he be informed، The committee recommended that the rule apply to all. وتُسمى هذه الصيغة subjunctive، وهي شائعة في اللغة الرسمية."},
+        {"k": "sents", "items": [
+          {"en": "It is essential that every participant be informed.", "ar": "من الضروري أن يُبلّغ كل مشارك."},
+          {"en": "The committee recommended that the rule apply to all staff.", "ar": "أوصت اللجنة بأن تُطبق القاعدة على جميع العاملين."},
+          {"en": "It is important that she feel supported.", "ar": "من المهم أن تشعر بالدعم."},
+          {"en": "The researchers insisted that the data remain confidential.", "ar": "أصر الباحثون على أن تبقى البيانات سرية."},
+          {"en": "It is vital that the session not be interrupted.", "ar": "من الضروري ألا تُقاطع الجلسة."}]},
+        {"k": "mcq", "items": [
+          {"q": "It is essential that every participant ___ informed.", "ar": "من الضروري أن يُبلّغ كل مشارك.", "o": ["be", "is", "will be"], "a": 0, "why": "بعد It is essential that يأتي المصدر المجرد: be."},
+          {"q": "The committee recommended that the rule ___ to all staff.", "ar": "أوصت اللجنة بأن تُطبق القاعدة على الجميع.", "o": ["apply", "applies", "applied"], "a": 0, "why": "صيغة الوجوب: الفعل مجرد بلا s."},
+          {"q": "It is important that she ___ supported.", "ar": "من المهم أن تشعر بالدعم.", "o": ["feel", "feels", "feeling"], "a": 0, "why": "بعد that في هذه الصيغة الفعل مجرد."},
+          {"q": "The researchers insisted that the data ___ confidential.", "ar": "أصر الباحثون على أن تبقى البيانات سرية.", "o": ["remain", "remains", "remained"], "a": 0, "why": "صيغة الوجوب بعد insisted that."},
+          {"q": "It is vital that the session ___ be interrupted.", "ar": "من الضروري ألا تُقاطع الجلسة.", "o": ["not", "doesn't", "isn't"], "a": 0, "why": "النفي في هذه الصيغة: not + الفعل المجرد."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: It is essential that he ___ (be) present.", "ar": "من الضروري أن يكون حاضرًا.", "a": "be", "why": "صيغة الوجوب: be."},
+          {"q": "كمّل: They recommended that she ___ (take) a break.", "ar": "أوصوا بأن تأخذ استراحة.", "a": "take", "why": "الفعل مجرد بلا s."},
+          {"q": "كمّل: It is important that the report ___ (be) accurate.", "ar": "من المهم أن يكون التقرير دقيقًا.", "a": "be", "why": "صيغة الوجوب: be."}]}]}]},
+    {"unit": 13, "title": "فن وتصميم", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "التراكيب المقارنة المتقدمة", "blocks": [
+        {"k": "intro", "t": "نستخدم the more… the more للترابط: The more light the room gets, the warmer it feels. ونستخدم no sooner… than للحدث المتتابع السريع: No sooner had the exhibition opened than the first painting sold. ونستخدم such… that وso… that كما تعلمت، والتركيب الأدق يبدأ بـ no sooner ويحتاج تقديم الفعل المساعد."},
+        {"k": "sents", "items": [
+          {"en": "The more light the room gets, the warmer it feels.", "ar": "كلما زاد الضوء في الغرفة زاد دفؤها."},
+          {"en": "No sooner had the exhibition opened than the first painting sold.", "ar": "لم يكن المعرض قد افتُتح حتى بيعت اللوحة الأولى."},
+          {"en": "The simpler the design, the more effective it usually is.", "ar": "كلما كان التصميم أبسط كان أكثر تأثيرًا عادة."},
+          {"en": "No sooner had she finished the sketch than the client called.", "ar": "لم تكن قد أنهت الرسم حتى هاتف العميل."},
+          {"en": "The less clutter there is, the clearer the message becomes.", "ar": "كلما قلّ التكدس صارت الرسالة أوضح."}]},
+        {"k": "mcq", "items": [
+          {"q": "The more light the room gets, ___ warmer it feels.", "ar": "كلما زاد الضوء زاد دفؤها.", "o": ["the", "a", "more"], "a": 0, "why": "الصيغة: the more… the more."},
+          {"q": "No sooner ___ the exhibition opened than the first painting sold.", "ar": "لم يكن المعرض قد افتُتح حتى بيعت اللوحة.", "o": ["had", "has", "did"], "a": 0, "why": "No sooner + had + الفاعل + التصريف الثالث."},
+          {"q": "The simpler the design, the more effective it ___ .", "ar": "كلما كان التصميم أبسط كان أكثر تأثيرًا.", "o": ["is", "does", "be"], "a": 0, "why": "الجملة الثانية تحتاج فعلًا كاملًا: is."},
+          {"q": "No sooner had she finished the sketch ___ the client called.", "ar": "لم تكن قد أنهت الرسم حتى هاتف العميل.", "o": ["than", "then", "when"], "a": 0, "why": "الصيغة: no sooner… than."},
+          {"q": "The less clutter there is, the clearer the message ___ .", "ar": "كلما قلّ التكدس صارت الرسالة أوضح.", "o": ["becomes", "become", "becoming"], "a": 0, "why": "الجملة الثانية تحتاج فعلًا مصرّفًا: becomes."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: The ___ we practise, the better we play.", "ar": "كلما تدربنا أكثر لعبنا أفضل.", "a": "more", "why": "الصيغة: the more… the better."},
+          {"q": "كمّل: No sooner had he arrived ___ it started to rain.", "ar": "لم يكن قد وصل حتى بدأ المطر.", "a": "than", "why": "no sooner… than."},
+          {"q": "كمّل: The darker the colour, the ___ contrast it gives.", "ar": "كلما كان اللون أغمق أعطى تباينًا أقوى.", "a": "stronger", "why": "الجملة الثانية تأخذ صفة المقارنة."}]}]}]},
+    {"unit": 14, "title": "ريادة", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "الشرط المقلوب", "blocks": [
+        {"k": "intro", "t": "يمكن حذف if وتقديم الفعل المساعد في الشرط الرسمي: Had I known about the delay, I would have acted differently، Should you need more time, let us know، Were I to launch again, I would start smaller. وهذا الأسلوب شائع في لغة الأعمال الرسمية."},
+        {"k": "sents", "items": [
+          {"en": "Had I known about the delay, I would have acted differently.", "ar": "لو علمت بالتأخير لتصرفت بشكل مختلف."},
+          {"en": "Should you need more time, please let us know.", "ar": "إذا احتجت وقتًا أكثر فأبلغنا."},
+          {"en": "Were I to launch again, I would start with a smaller team.", "ar": "لو أطلقت المشروع مرة أخرى لبدأت بفريق أصغر."},
+          {"en": "Had we tested the market, we would not have wasted the budget.", "ar": "لو اختبرنا السوق لما أهدرنا الميزانية."},
+          {"en": "Should the funding fail, the plan will be postponed.", "ar": "إذا فشل التمويل سيُؤجل المشروع."}]},
+        {"k": "mcq", "items": [
+          {"q": "___ I known about the delay, I would have acted differently.", "ar": "لو علمت بالتأخير لتصرفت بشكل مختلف.", "o": ["Had", "Have", "If"], "a": 0, "why": "الشرط المقلوب: Had + الفاعل + التصريف الثالث."},
+          {"q": "Should you ___ more time, let us know.", "ar": "إذا احتجت وقتًا أكثر فأبلغنا.", "o": ["need", "needs", "needed"], "a": 0, "why": "بعد Should الفاعل ثم الفعل مجرد."},
+          {"q": "Were I ___ launch again, I would start smaller.", "ar": "لو أطلقت مرة أخرى لبدأت أصغر.", "a": 0, "o": ["to", "for", "that"], "why": "Were I to + فعل مجرد."},
+          {"q": "Had we tested the market, we ___ not have wasted the budget.", "ar": "لو اختبرنا السوق لما أهدرنا الميزانية.", "o": ["would", "will", "should"], "a": 0, "why": "جواب الشرط: would not have + التصريف الثالث."},
+          {"q": "Should the funding ___, the plan will be postponed.", "ar": "إذا فشل التمويل سيُؤجل المشروع.", "o": ["fail", "fails", "failed"], "a": 0, "why": "بعد Should + الفاعل يأتي الفعل مجرد."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: ___ I known, I would have called. (ابدأ بالشرط المقلوب)", "ar": "لو علمت لهاتفت.", "a": "Had", "why": "الشرط المقلوب: Had I known."},
+          {"q": "كمّل: Should you ___ (have) questions, ask now.", "ar": "إذا كان لديك أسئلة فاسأل الآن.", "a": "have", "why": "بعد Should you الفعل مجرد."},
+          {"q": "كمّل: Were I to ___ (start) again, I would hire slowly.", "ar": "لو بدأت من جديد لتأنيت في التوظيف.", "a": "start", "why": "Were I to + فعل مجرد."}]}]}]},
+    {"unit": 15, "title": "خطابة", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "التأكيد في الخطاب", "blocks": [
+        {"k": "intro", "t": "في الخطاب نستخدم do أو does أو did للتأكيد: We do believe in this idea، She did warn us. ونستخدم تقديم المفعول أو الظرف للتشديد: This we cannot accept، Now is the time. ونستخدم also التركيب It is not X but Y that… لنقل التركيز من شيء إلى آخر."},
+        {"k": "sents", "items": [
+          {"en": "We do believe that change is possible.", "ar": "نحن نؤمن فعلًا بأن التغيير ممكن."},
+          {"en": "She did warn us about the risk.", "ar": "لقد حذّرتنا فعلًا من الخطر."},
+          {"en": "This we cannot accept.", "ar": "هذا لا يمكننا قبوله."},
+          {"en": "It is not words but actions that matter.", "ar": "ليست الكلمات بل الأفعال هي ما يهم."},
+          {"en": "Now is the time to act.", "ar": "الآن هو وقت العمل."}]},
+        {"k": "mcq", "items": [
+          {"q": "We ___ believe that change is possible.", "ar": "نحن نؤمن فعلًا بأن التغيير ممكن.", "o": ["do", "does", "are"], "a": 0, "why": "التأكيد في المضارع مع we: do + الفعل المجرد."},
+          {"q": "She ___ warn us about the risk.", "ar": "لقد حذّرتنا فعلًا من الخطر.", "o": ["did", "does", "do"], "a": 0, "why": "التأكيد في الماضي: did + الفعل المجرد."},
+          {"q": "This we cannot ___ .", "ar": "هذا لا يمكننا قبوله.", "o": ["accept", "accepting", "accepted"], "a": 0, "why": "بعد cannot الفعل مجرد."},
+          {"q": "It is not words ___ actions that matter.", "ar": "ليست الكلمات بل الأفعال هي ما يهم.", "o": ["but", "and", "or"], "a": 0, "why": "التركيب: not X but Y that…"},
+          {"q": "Now ___ the time to act.", "ar": "الآن هو وقت العمل.", "o": ["is", "it is", "was"], "a": 0, "why": "تقديم الظرف: Now is the time."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: I ___ (do) agree with you.", "ar": "أنا أوافقك فعلًا.", "a": "do", "why": "التأكيد: do + الفعل المجرد."},
+          {"q": "كمّل: They ___ (do) try their best last year.", "ar": "لقد بذلوا جهدهم فعلًا العام الماضي.", "a": "did", "why": "التأكيد في الماضي: did."},
+          {"q": "كمّل: It is not money ___ trust that holds a team together.", "ar": "ليست المال بل الثقة هي ما يجمع الفريق.", "a": "but", "why": "التركيب: not X but Y."}]}]}]},
+    {"unit": 16, "title": "مشروع تخرج", "lessons": [
+      {"n": 4, "type": "جرامر 1", "name": "الاسمية وأدوات الربط الأكاديمية", "blocks": [
+        {"k": "intro", "t": "الكتابة الأكاديمية تحوّل الأفعال إلى أسماء: بدل We implemented the policy and it improved results نكتب The implementation of the policy led to improved results. ومعها تُستخدم أدوات ربط دقيقة: furthermore للإضافة، consequently للنتيجة، in light of بالنظر إلى، notwithstanding على الرغم من، with regard to بخصوص."},
+        {"k": "sents", "items": [
+          {"en": "The implementation of the policy led to improved results.", "ar": "أدى تطبيق السياسة إلى تحسين النتائج."},
+          {"en": "The sample was limited; consequently, the findings are provisional.", "ar": "كانت العينة محدودة؛ وبالتالي النتائج مبدئية."},
+          {"en": "Furthermore, the study did not measure long-term effects.", "ar": "علاوة على ذلك لم تقس الدراسة الآثار بعيدة المدى."},
+          {"en": "In light of the new data, the conclusion must be revised.", "ar": "بالنظر إلى البيانات الجديدة يجب مراجعة الاستنتاج."},
+          {"en": "Notwithstanding these limits, the method is useful.", "ar": "على الرغم من هذه الحدود فالطريقة مفيدة."}]},
+        {"k": "mcq", "items": [
+          {"q": "The ___ of the policy led to improved results.", "ar": "أدى تطبيق السياسة إلى تحسين النتائج.", "o": ["implement", "implementation", "implemented"], "a": 1, "why": "الاسمية: implementation بدل الفعل."},
+          {"q": "The sample was limited; ___ , the findings are provisional.", "ar": "كانت العينة محدودة؛ وبالتالي النتائج مبدئية.", "o": ["consequently", "furthermore", "whereas"], "a": 0, "why": "consequently للنتيجة."},
+          {"q": "___ , the study did not measure long-term effects.", "ar": "علاوة على ذلك لم تقس الدراسة الآثار بعيدة المدى.", "o": ["Furthermore", "Consequently", "Notwithstanding"], "a": 0, "why": "Furthermore للإضافة."},
+          {"q": "___ light of the new data, the conclusion must be revised.", "ar": "بالنظر إلى البيانات الجديدة يجب مراجعة الاستنتاج.", "o": ["In", "On", "At"], "a": 0, "why": "الصيغة: in light of."},
+          {"q": "___ these limits, the method is useful.", "ar": "على الرغم من هذه الحدود فالطريقة مفيدة.", "o": ["Notwithstanding", "Furthermore", "Consequently"], "a": 0, "why": "Notwithstanding تعني «على الرغم من»."}]},
+        {"k": "type", "items": [
+          {"q": "كمّل: The ___ (analyse) of the data took two weeks.", "ar": "استغرق تحليل البيانات أسبوعين.", "a": "analysis", "why": "الاسم من analyse هو analysis."},
+          {"q": "كمّل: The results improved; ___ , we extended the study.", "ar": "تحسنت النتائج؛ لذلك مددنا الدراسة.", "a": "consequently", "why": "consequently للنتيجة."},
+          {"q": "كمّل: With regard ___ the budget, no decision has been made.", "ar": "بخصوص الميزانية لم يُتخذ قرار.", "a": "to", "why": "الصيغة: with regard to."}]}]}]}
+  ]
+}

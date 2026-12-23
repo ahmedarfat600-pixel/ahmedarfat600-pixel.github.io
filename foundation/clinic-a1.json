@@ -1,0 +1,871 @@
+{
+ "level": "A1",
+ "type": "clinic",
+ "schema": "same keys as the archive clinic: options, answer, explanation; plus wrong and ar",
+ "units": [
+  {
+   "unit": 1,
+   "title": "الحروف والأصوات",
+   "items": [
+    {
+     "wrong": "I from Egypt.",
+     "options": [
+      "I from Egypt.",
+      "I am from Egypt.",
+      "I is from Egypt."
+     ],
+     "answer": "I am from Egypt.",
+     "explanation": "لا تُحذف am: I am from Egypt.",
+     "ar": "أنا من مصر."
+    },
+    {
+     "wrong": "i am ali.",
+     "options": [
+      "i am ali.",
+      "I am Ali.",
+      "I Am ali."
+     ],
+     "answer": "I am Ali.",
+     "explanation": "أسماء الأشخاص تبدأ بحرف كبير، وكذلك أول كلمة في الجملة، والضمير I يُكتب كبيرًا دائمًا.",
+     "ar": "أنا علي."
+    },
+    {
+     "wrong": "This is a apple.",
+     "options": [
+      "This is a apple.",
+      "This is an apple.",
+      "This is apple."
+     ],
+     "answer": "This is an apple.",
+     "explanation": "apple تبدأ بصوت متحرك، فنستخدم an.",
+     "ar": "هذه تفاحة."
+    },
+    {
+     "wrong": "He is a engineer.",
+     "options": [
+      "He is a engineer.",
+      "He is an engineer.",
+      "He is engineer."
+     ],
+     "answer": "He is an engineer.",
+     "explanation": "engineer تبدأ بصوت متحرك، فنستخدم an.",
+     "ar": "هو مهندس."
+    },
+    {
+     "wrong": "I have a cat. Cat is small.",
+     "options": [
+      "I have a cat. Cat is small.",
+      "I have a cat. The cat is small.",
+      "I have cat. A cat is small."
+     ],
+     "answer": "I have a cat. The cat is small.",
+     "explanation": "عند الإشارة إلى شيء ذُكر من قبل نستخدم the.",
+     "ar": "عندي قطة. القطة صغيرة."
+    },
+    {
+     "wrong": "I am Egyptian. I speak arabic.",
+     "options": [
+      "I am Egyptian. I speak arabic.",
+      "I am Egyptian. I speak Arabic.",
+      "i am egyptian. i speak arabic."
+     ],
+     "answer": "I am Egyptian. I speak Arabic.",
+     "explanation": "أسماء اللغات والجنسيات تُكتب بحرف كبير في الإنجليزي.",
+     "ar": "أنا مصري. أتحدث العربية."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "التحيات والتعارف",
+   "items": [
+    {
+     "wrong": "My name Ali.",
+     "options": [
+      "My name Ali.",
+      "My name is Ali.",
+      "My name are Ali."
+     ],
+     "answer": "My name is Ali.",
+     "explanation": "الجملة الاسمية في الإنجليزي تحتاج فعل be: My name is Ali.",
+     "ar": "اسمي علي."
+    },
+    {
+     "wrong": "I have 12 years.",
+     "options": [
+      "I have 12 years.",
+      "I am 12 years old.",
+      "I have 12 years old."
+     ],
+     "answer": "I am 12 years old.",
+     "explanation": "العمر يُقال بـ am + years old، وليس بـ have.",
+     "ar": "عندي 12 سنة."
+    },
+    {
+     "wrong": "How are you? I am fine, thanks you.",
+     "options": [
+      "How are you? I am fine, thanks you.",
+      "How are you? I am fine, thank you.",
+      "How are you? I am fine, thanking you."
+     ],
+     "answer": "How are you? I am fine, thank you.",
+     "explanation": "التعبير الصحيح Thank you بدون s.",
+     "ar": "شكرًا لك."
+    },
+    {
+     "wrong": "Nice to meet you. Me too.",
+     "options": [
+      "Nice to meet you. Me too.",
+      "Nice to meet you. Nice to meet you too.",
+      "Nice to meet you. Too me."
+     ],
+     "answer": "Nice to meet you. Nice to meet you too.",
+     "explanation": "الرد المناسب على التحية هو Nice to meet you too، وMe too تأتي في مواضع أخرى.",
+     "ar": "وأنا أيضًا سعيد بلقائك."
+    },
+    {
+     "wrong": "Where you are from?",
+     "options": [
+      "Where you are from?",
+      "Where are you from?",
+      "Where from you are?"
+     ],
+     "answer": "Where are you from?",
+     "explanation": "في السؤال ينقلب ترتيب are والفاعل: Where are you from?",
+     "ar": "من أين أنت؟"
+    },
+    {
+     "wrong": "I fine, and you?",
+     "options": [
+      "I fine, and you?",
+      "I am fine, and you?",
+      "I am fine, and you are?"
+     ],
+     "answer": "I am fine, and you?",
+     "explanation": "لا نحذف am: I am fine, and you?",
+     "ar": "أنا بخير، وأنت؟"
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "الأسرة",
+   "items": [
+    {
+     "wrong": "My father have two brothers.",
+     "options": [
+      "My father have two brothers.",
+      "My father has two brothers.",
+      "My father having two brothers."
+     ],
+     "answer": "My father has two brothers.",
+     "explanation": "مع he/she/it نستخدم has وليس have.",
+     "ar": "أبي عنده أخوان."
+    },
+    {
+     "wrong": "She is my sister. His name is Mona.",
+     "options": [
+      "She is my sister. His name is Mona.",
+      "She is my sister. Her name is Mona.",
+      "She is my sister. Their name is Mona."
+     ],
+     "answer": "She is my sister. Her name is Mona.",
+     "explanation": "الأخت مؤنثة، فنستخدم Her.",
+     "ar": "هي أختي. اسمها منى."
+    },
+    {
+     "wrong": "This is my father's car. It is her.",
+     "options": [
+      "This is my father's car. It is her.",
+      "This is my father's car. It is his.",
+      "This is my father's car. It is theirs."
+     ],
+     "answer": "This is my father's car. It is his.",
+     "explanation": "الأب مذكر، فنستخدم his لا her.",
+     "ar": "هذه سيارة أبي. إنها له."
+    },
+    {
+     "wrong": "I have two brothers, and they is students.",
+     "options": [
+      "I have two brothers, and they is students.",
+      "I have two brothers, and they are students.",
+      "I have two brothers, and they was students."
+     ],
+     "answer": "I have two brothers, and they are students.",
+     "explanation": "مع الجمع they نستخدم are.",
+     "ar": "عندي أخوان، وهما طالبان."
+    },
+    {
+     "wrong": "My mother name is Huda.",
+     "options": [
+      "My mother name is Huda.",
+      "My mother's name is Huda.",
+      "My mothers name is Huda."
+     ],
+     "answer": "My mother's name is Huda.",
+     "explanation": "الملكية مع الأشخاص تأخذ 's: mother's name.",
+     "ar": "اسم أمي هدى."
+    },
+    {
+     "wrong": "We have got a small family. It name is Hassan.",
+     "options": [
+      "We have got a small family. It name is Hassan.",
+      "We have got a small family. Its name is Hassan.",
+      "We have got a small family. His name is Hassan."
+     ],
+     "answer": "We have got a small family. Its name is Hassan.",
+     "explanation": "الملكية لغير العاقل تأخذ its بدون فاصلة.",
+     "ar": "عندنا عائلة صغيرة. اسمها حسن."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "المدرسة",
+   "items": [
+    {
+     "wrong": "There is many students in the class.",
+     "options": [
+      "There is many students in the class.",
+      "There are many students in the class.",
+      "There are much students in the class."
+     ],
+     "answer": "There are many students in the class.",
+     "explanation": "students جمع، فنستخدم There are.",
+     "ar": "يوجد طلاب كثيرون في الفصل."
+    },
+    {
+     "wrong": "He don't like maths.",
+     "options": [
+      "He don't like maths.",
+      "He doesn't like maths.",
+      "He not like maths."
+     ],
+     "answer": "He doesn't like maths.",
+     "explanation": "مع he/she/it نستخدم doesn't.",
+     "ar": "هو لا يحب الرياضيات."
+    },
+    {
+     "wrong": "The childrens are in the playground.",
+     "options": [
+      "The childrens are in the playground.",
+      "The children are in the playground.",
+      "The childs are in the playground."
+     ],
+     "answer": "The children are in the playground.",
+     "explanation": "child جمعها children، ولا نضيف s مرة أخرى.",
+     "ar": "الأطفال في الملعب."
+    },
+    {
+     "wrong": "I am study English every day.",
+     "options": [
+      "I am study English every day.",
+      "I study English every day.",
+      "I am studying English every day."
+     ],
+     "answer": "I study English every day.",
+     "explanation": "مع العادة والروتين نستخدم المضارع البسيط: I study.",
+     "ar": "أدرس الإنجليزية كل يوم."
+    },
+    {
+     "wrong": "There have a library and two labs in my school.",
+     "options": [
+      "There have a library and two labs in my school.",
+      "There is a library and two labs in my school.",
+      "There are have a library and two labs in my school."
+     ],
+     "answer": "There is a library and two labs in my school.",
+     "explanation": "لا نستخدم have مع there: نقول There is أو There are.",
+     "ar": "توجد مكتبة ومعملان في مدرستي."
+    },
+    {
+     "wrong": "My teacher give us homework every day.",
+     "options": [
+      "My teacher give us homework every day.",
+      "My teacher gives us homework every day.",
+      "My teacher giving us homework every day."
+     ],
+     "answer": "My teacher gives us homework every day.",
+     "explanation": "مع he/she/it نضيف s للفعل: gives.",
+     "ar": "مدرسي يعطينا واجبًا كل يوم."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "البيت",
+   "items": [
+    {
+     "wrong": "The book is in the table.",
+     "options": [
+      "The book is in the table.",
+      "The book is on the table.",
+      "The book is at the table."
+     ],
+     "answer": "The book is on the table.",
+     "explanation": "على سطح شيء نستخدم on، وin تعني داخل.",
+     "ar": "الكتاب على الطاولة."
+    },
+    {
+     "wrong": "There is three chairs in the kitchen.",
+     "options": [
+      "There is three chairs in the kitchen.",
+      "There are three chairs in the kitchen.",
+      "There have three chairs in the kitchen."
+     ],
+     "answer": "There are three chairs in the kitchen.",
+     "explanation": "chairs جمع، فنستخدم There are.",
+     "ar": "توجد ثلاثة كراسٍ في المطبخ."
+    },
+    {
+     "wrong": "My house have two bedrooms.",
+     "options": [
+      "My house have two bedrooms.",
+      "My house has two bedrooms.",
+      "My house having two bedrooms."
+     ],
+     "answer": "My house has two bedrooms.",
+     "explanation": "house مفرد، فنستخدم has.",
+     "ar": "بيتي فيه غرفتا نوم."
+    },
+    {
+     "wrong": "The keys is next to the door.",
+     "options": [
+      "The keys is next to the door.",
+      "The keys are next to the door.",
+      "The keys are next the door."
+     ],
+     "answer": "The keys are next to the door.",
+     "explanation": "keys جمع، فنستخدم are، وnext to تحتاج to.",
+     "ar": "المفاتيح بجانب الباب."
+    },
+    {
+     "wrong": "I am living in a flat in Cairo.",
+     "options": [
+      "I am living in a flat in Cairo.",
+      "I live in a flat in Cairo.",
+      "I living in a flat in Cairo."
+     ],
+     "answer": "I live in a flat in Cairo.",
+     "explanation": "السكن الدائم حقيقة، فنستخدم المضارع البسيط: I live.",
+     "ar": "أعيش في شقة في القاهرة."
+    },
+    {
+     "wrong": "The cat is between the bed.",
+     "options": [
+      "The cat is between the bed.",
+      "The cat is under the bed.",
+      "The cat is between bed."
+     ],
+     "answer": "The cat is under the bed.",
+     "explanation": "between تحتاج شيئين، ومع شيء واحد نستخدم under أو next to.",
+     "ar": "القطة تحت السرير."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "الجسم والصحة",
+   "items": [
+    {
+     "wrong": "I am have a cold.",
+     "options": [
+      "I am have a cold.",
+      "I have a cold.",
+      "I has a cold."
+     ],
+     "answer": "I have a cold.",
+     "explanation": "have فعل، ولا يأتي بعده am: I have a cold.",
+     "ar": "عندي نزلة برد."
+    },
+    {
+     "wrong": "She have a fever.",
+     "options": [
+      "She have a fever.",
+      "She has a fever.",
+      "She is have a fever."
+     ],
+     "answer": "She has a fever.",
+     "explanation": "مع she نستخدم has.",
+     "ar": "عندها حرارة."
+    },
+    {
+     "wrong": "My tooths hurt.",
+     "options": [
+      "My tooths hurt.",
+      "My teeth hurt.",
+      "My teeths hurt."
+     ],
+     "answer": "My teeth hurt.",
+     "explanation": "جمع tooth هو teeth.",
+     "ar": "أسناني تؤلمني."
+    },
+    {
+     "wrong": "I go to doctor when I am ill.",
+     "options": [
+      "I go to doctor when I am ill.",
+      "I go to the doctor when I am ill.",
+      "I go to a doctor always when I am ill."
+     ],
+     "answer": "I go to the doctor when I am ill.",
+     "explanation": "نستخدم the مع الطبيب المعروف في هذا السياق: the doctor.",
+     "ar": "أذهب إلى الطبيب عندما أمرض."
+    },
+    {
+     "wrong": "He don't feel well today.",
+     "options": [
+      "He don't feel well today.",
+      "He doesn't feel well today.",
+      "He not feel well today."
+     ],
+     "answer": "He doesn't feel well today.",
+     "explanation": "مع he نستخدم doesn't.",
+     "ar": "هو لا يشعر بحال جيدة اليوم."
+    },
+    {
+     "wrong": "I wash my hands and I brush my tooth.",
+     "options": [
+      "I wash my hands and I brush my tooth.",
+      "I wash my hands and I brush my teeth.",
+      "I wash my hands and I brush my tooths."
+     ],
+     "answer": "I wash my hands and I brush my teeth.",
+     "explanation": "الأسنان كلها teeth، والجمع هو المقصود هنا.",
+     "ar": "أغسل يدي وأنظف أسناني."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "الأكل",
+   "items": [
+    {
+     "wrong": "How many water do you drink?",
+     "options": [
+      "How many water do you drink?",
+      "How much water do you drink?",
+      "How much waters do you drink?"
+     ],
+     "answer": "How much water do you drink?",
+     "explanation": "water غير معدود، ونسأل عنه بـ How much.",
+     "ar": "كم من الماء تشرب؟"
+    },
+    {
+     "wrong": "I have some breads.",
+     "options": [
+      "I have some breads.",
+      "I have some bread.",
+      "I have a breads."
+     ],
+     "answer": "I have some bread.",
+     "explanation": "bread غير معدود، ولا يأخذ s.",
+     "ar": "عندي بعض الخبز."
+    },
+    {
+     "wrong": "I eat much apples.",
+     "options": [
+      "I eat much apples.",
+      "I eat many apples.",
+      "I eat a many apples."
+     ],
+     "answer": "I eat many apples.",
+     "explanation": "apples جمع معدود، فنستخدم many.",
+     "ar": "آكل تفاحًا كثيرًا."
+    },
+    {
+     "wrong": "There is many sugar in the tea.",
+     "options": [
+      "There is many sugar in the tea.",
+      "There is much sugar in the tea.",
+      "There are much sugar in the tea."
+     ],
+     "answer": "There is much sugar in the tea.",
+     "explanation": "sugar غير معدود، فنستخدم much.",
+     "ar": "يوجد سكر كثير في الشاي."
+    },
+    {
+     "wrong": "I would like a water, please.",
+     "options": [
+      "I would like a water, please.",
+      "I would like some water, please.",
+      "I would like a waters, please."
+     ],
+     "answer": "I would like some water, please.",
+     "explanation": "مع غير المعدود نستخدم some وليس a.",
+     "ar": "أريد بعض الماء من فضلك."
+    },
+    {
+     "wrong": "We don't have some milk.",
+     "options": [
+      "We don't have some milk.",
+      "We don't have any milk.",
+      "We don't have any milks."
+     ],
+     "answer": "We don't have any milk.",
+     "explanation": "في النفي نستخدم any.",
+     "ar": "ليس عندنا أي لبن."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "الملابس والطقس",
+   "items": [
+    {
+     "wrong": "It is raining and I am wear a coat.",
+     "options": [
+      "It is raining and I am wear a coat.",
+      "It is raining and I am wearing a coat.",
+      "It is raining and I wear a coat now."
+     ],
+     "answer": "It is raining and I am wearing a coat.",
+     "explanation": "بعد am يأتي الفعل + ing: am wearing.",
+     "ar": "إنها تمطر وأنا أرتدي معطفًا."
+    },
+    {
+     "wrong": "I need a new trouser.",
+     "options": [
+      "I need a new trouser.",
+      "I need a new pair of trousers.",
+      "I need a new trousers."
+     ],
+     "answer": "I need a new pair of trousers.",
+     "explanation": "trousers جمع دائمًا، ونقول a pair of trousers.",
+     "ar": "أحتاج بنطالًا جديدًا."
+    },
+    {
+     "wrong": "She can swims very well.",
+     "options": [
+      "She can swims very well.",
+      "She can swim very well.",
+      "She cans swim very well."
+     ],
+     "answer": "She can swim very well.",
+     "explanation": "بعد can يأتي الفعل مجردًا بلا s: can swim.",
+     "ar": "تستطيع السباحة جيدًا جدًا."
+    },
+    {
+     "wrong": "Look! It rains now.",
+     "options": [
+      "Look! It rains now.",
+      "Look! It is raining now.",
+      "Look! It rain now."
+     ],
+     "answer": "Look! It is raining now.",
+     "explanation": "now تدل على المضارع المستمر: is raining.",
+     "ar": "انظر! إنها تمطر الآن."
+    },
+    {
+     "wrong": "I can't to go out in this weather.",
+     "options": [
+      "I can't to go out in this weather.",
+      "I can't go out in this weather.",
+      "I can't going out in this weather."
+     ],
+     "answer": "I can't go out in this weather.",
+     "explanation": "بعد can't يأتي الفعل مجردًا بدون to.",
+     "ar": "لا أستطيع الخروج في هذا الطقس."
+    },
+    {
+     "wrong": "It is very hot in summer and I am putting a hat.",
+     "options": [
+      "It is very hot in summer and I am putting a hat.",
+      "It is very hot in summer and I am wearing a hat.",
+      "It is very hot in summer and I wear a hat now."
+     ],
+     "answer": "It is very hot in summer and I am wearing a hat.",
+     "explanation": "put on تعني لحظة اللبس، وبعد أن يكون الشيء عليك نستخدم wear.",
+     "ar": "الجو حار جدًا في الصيف وأنا أرتدي قبعة."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "الوقت واليوم",
+   "items": [
+    {
+     "wrong": "I go to school in Monday.",
+     "options": [
+      "I go to school in Monday.",
+      "I go to school on Monday.",
+      "I go to school at Monday."
+     ],
+     "answer": "I go to school on Monday.",
+     "explanation": "مع الأيام نستخدم on.",
+     "ar": "أذهب إلى المدرسة يوم الاثنين."
+    },
+    {
+     "wrong": "The lesson starts in 8 o'clock.",
+     "options": [
+      "The lesson starts in 8 o'clock.",
+      "The lesson starts at 8 o'clock.",
+      "The lesson starts on 8 o'clock."
+     ],
+     "answer": "The lesson starts at 8 o'clock.",
+     "explanation": "مع الساعة نستخدم at.",
+     "ar": "يبدأ الدرس في الساعة الثامنة."
+    },
+    {
+     "wrong": "I always am late for school.",
+     "options": [
+      "I always am late for school.",
+      "I am always late for school.",
+      "I am late always for school."
+     ],
+     "answer": "I am always late for school.",
+     "explanation": "الظرف يأتي بعد فعل be: am always late.",
+     "ar": "أنا دائمًا متأخر عن المدرسة."
+    },
+    {
+     "wrong": "He go to bed at nine every night.",
+     "options": [
+      "He go to bed at nine every night.",
+      "He goes to bed at nine every night.",
+      "He going to bed at nine every night."
+     ],
+     "answer": "He goes to bed at nine every night.",
+     "explanation": "مع he نضيف s: goes.",
+     "ar": "هو ينام في التاسعة كل ليلة."
+    },
+    {
+     "wrong": "I sleep in the night.",
+     "options": [
+      "I sleep in the night.",
+      "I sleep at night.",
+      "I sleep on night."
+     ],
+     "answer": "I sleep at night.",
+     "explanation": "التعبير الصحيح at night.",
+     "ar": "أنام في الليل."
+    },
+    {
+     "wrong": "We have English in Sunday morning.",
+     "options": [
+      "We have English in Sunday morning.",
+      "We have English on Sunday morning.",
+      "We have English at Sunday morning."
+     ],
+     "answer": "We have English on Sunday morning.",
+     "explanation": "مع اليوم نستخدم on، حتى لو أضفنا part of day.",
+     "ar": "عندنا إنجليزي صباح الأحد."
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "المدينة والاتجاهات",
+   "items": [
+    {
+     "wrong": "Go to straight and turn left.",
+     "options": [
+      "Go to straight and turn left.",
+      "Go straight and turn left.",
+      "Go straightly and turn left."
+     ],
+     "answer": "Go straight and turn left.",
+     "explanation": "straight ظرف مكان ولا يأتي بعدها to.",
+     "ar": "امشِ مستقيمًا ثم انعطف يسارًا."
+    },
+    {
+     "wrong": "Turn on the left at the bank.",
+     "options": [
+      "Turn on the left at the bank.",
+      "Turn left at the bank.",
+      "Turn to left at the bank."
+     ],
+     "answer": "Turn left at the bank.",
+     "explanation": "التعبير الصحيح Turn left بدون حرف جر.",
+     "ar": "انعطف يسارًا عند البنك."
+    },
+    {
+     "wrong": "I am going to home now.",
+     "options": [
+      "I am going to home now.",
+      "I am going home now.",
+      "I am going to the home now."
+     ],
+     "answer": "I am going home now.",
+     "explanation": "home بعد go تأتي بلا to ولا the: go home.",
+     "ar": "أنا ذاهب إلى البيت الآن."
+    },
+    {
+     "wrong": "Don't crossing the street here.",
+     "options": [
+      "Don't crossing the street here.",
+      "Don't cross the street here.",
+      "Don't to cross the street here."
+     ],
+     "answer": "Don't cross the street here.",
+     "explanation": "بعد Don't يأتي الفعل مجرد: Don't cross.",
+     "ar": "لا تعبر الشارع من هنا."
+    },
+    {
+     "wrong": "The pharmacy is next the school.",
+     "options": [
+      "The pharmacy is next the school.",
+      "The pharmacy is next to the school.",
+      "The pharmacy is next of the school."
+     ],
+     "answer": "The pharmacy is next to the school.",
+     "explanation": "next تحتاج to: next to the school.",
+     "ar": "الصيدلية بجانب المدرسة."
+    },
+    {
+     "wrong": "How I can go to the station?",
+     "options": [
+      "How I can go to the station?",
+      "How can I go to the station?",
+      "How can go I to the station?"
+     ],
+     "answer": "How can I go to the station?",
+     "explanation": "في السؤال ينقلب ترتيب can والفاعل: How can I go?",
+     "ar": "كيف أستطيع الذهاب إلى المحطة؟"
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "التسوق والنقود",
+   "items": [
+    {
+     "wrong": "I want buy a new shirt.",
+     "options": [
+      "I want buy a new shirt.",
+      "I want to buy a new shirt.",
+      "I want buying a new shirt."
+     ],
+     "answer": "I want to buy a new shirt.",
+     "explanation": "بعد want يأتي to + الفعل.",
+     "ar": "أريد شراء قميص جديد."
+    },
+    {
+     "wrong": "How much is these shoes?",
+     "options": [
+      "How much is these shoes?",
+      "How much are these shoes?",
+      "How much these shoes are?"
+     ],
+     "answer": "How much are these shoes?",
+     "explanation": "shoes جمع، فنستخدم are.",
+     "ar": "كم سعر هذا الحذاء؟"
+    },
+    {
+     "wrong": "I would like to buying this bag.",
+     "options": [
+      "I would like to buying this bag.",
+      "I would like to buy this bag.",
+      "I would like buying this bag."
+     ],
+     "answer": "I would like to buy this bag.",
+     "explanation": "بعد would like to يأتي الفعل مجردًا: to buy.",
+     "ar": "أود شراء هذه الحقيبة."
+    },
+    {
+     "wrong": "It cost fifty pounds.",
+     "options": [
+      "It cost fifty pounds.",
+      "It costs fifty pounds.",
+      "It costing fifty pounds."
+     ],
+     "answer": "It costs fifty pounds.",
+     "explanation": "مع it نضيف s: costs.",
+     "ar": "سعره خمسون جنيهًا."
+    },
+    {
+     "wrong": "I have 20 years.",
+     "options": [
+      "I have 20 years.",
+      "I am 20 years old.",
+      "I have 20 years old."
+     ],
+     "answer": "I am 20 years old.",
+     "explanation": "العمر يُقال بـ am + years old.",
+     "ar": "عندي عشرون سنة."
+    },
+    {
+     "wrong": "Can I have a kilo of apple?",
+     "options": [
+      "Can I have a kilo of apple?",
+      "Can I have a kilo of apples?",
+      "Can I have a kilo of an apple?"
+     ],
+     "answer": "Can I have a kilo of apples?",
+     "explanation": "بعد الكمية نستخدم الجمع: a kilo of apples.",
+     "ar": "هل يمكنني الحصول على كيلو تفاح؟"
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "الهوايات",
+   "items": [
+    {
+     "wrong": "I like play football.",
+     "options": [
+      "I like play football.",
+      "I like playing football.",
+      "I like to playing football."
+     ],
+     "answer": "I like playing football.",
+     "explanation": "بعد like يأتي الفعل + ing: playing.",
+     "ar": "أحب لعب كرة القدم."
+    },
+    {
+     "wrong": "She enjoy reading stories.",
+     "options": [
+      "She enjoy reading stories.",
+      "She enjoys reading stories.",
+      "She enjoying reading stories."
+     ],
+     "answer": "She enjoys reading stories.",
+     "explanation": "مع she نضيف s: enjoys.",
+     "ar": "تستمتع بقراءة القصص."
+    },
+    {
+     "wrong": "I am like swimming.",
+     "options": [
+      "I am like swimming.",
+      "I like swimming.",
+      "I am liking swimming."
+     ],
+     "answer": "I like swimming.",
+     "explanation": "like فعل، ولا يأتي بعده am.",
+     "ar": "أحب السباحة."
+    },
+    {
+     "wrong": "He don't like fishing.",
+     "options": [
+      "He don't like fishing.",
+      "He doesn't like fishing.",
+      "He not like fishing."
+     ],
+     "answer": "He doesn't like fishing.",
+     "explanation": "مع he نستخدم doesn't.",
+     "ar": "هو لا يحب صيد السمك."
+    },
+    {
+     "wrong": "I am agree with you.",
+     "options": [
+      "I am agree with you.",
+      "I agree with you.",
+      "I am agreeing with you."
+     ],
+     "answer": "I agree with you.",
+     "explanation": "agree فعل كامل ولا يحتاج am.",
+     "ar": "أنا أتفق معك."
+    },
+    {
+     "wrong": "She is go to the club every Friday.",
+     "options": [
+      "She is go to the club every Friday.",
+      "She goes to the club every Friday.",
+      "She going to the club every Friday."
+     ],
+     "answer": "She goes to the club every Friday.",
+     "explanation": "مع العادة نستخدم المضارع البسيط، ومع she نضيف es: goes.",
+     "ar": "هي تذهب إلى النادي كل جمعة."
+    }
+   ]
+  }
+ ]
+}

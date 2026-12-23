@@ -1,0 +1,1505 @@
+{
+ "level": "A2",
+ "units": [
+  {
+   "unit": 1,
+   "title": "ذكريات",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "الماضي البسيط",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "الماضي البسيط يصف حدثًا انتهى في وقت محدد. نضيف ed إلى الفعل المنتظم: play تصبح played، وwatch تصبح watched. والأفعال الشاذة نحفظها: go تصبح went، وsee تصبح saw، وeat تصبح ate. ويأتي مع الماضي البسيط تعبيرات مثل yesterday وlast week وtwo years ago."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "We visited my grandmother last Friday.",
+         "ar": "زرنا جدتي الجمعة الماضية."
+        },
+        {
+         "en": "I went to Alexandria two years ago.",
+         "ar": "ذهبت إلى الإسكندرية منذ عامين."
+        },
+        {
+         "en": "She watched an old film yesterday.",
+         "ar": "شاهدت فيلمًا قديمًا أمس."
+        },
+        {
+         "en": "They ate lunch at my uncle's house.",
+         "ar": "تناولوا الغداء في بيت عمي."
+        },
+        {
+         "en": "He saw his first teacher at the market.",
+         "ar": "رأى أول مدرس له في السوق."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "We ___ my aunt last week.",
+         "ar": "زرنا خالتي الأسبوع الماضي.",
+         "o": [
+          "visit",
+          "visited",
+          "visiting"
+         ],
+         "a": 1,
+         "why": "last week تدل على الماضي، والفعل المنتظم يأخذ ed: visited."
+        },
+        {
+         "q": "She ___ to Cairo yesterday.",
+         "ar": "ذهبت إلى القاهرة أمس.",
+         "o": [
+          "go",
+          "goes",
+          "went"
+         ],
+         "a": 2,
+         "why": "go فعل شاذ، وماضيه went."
+        },
+        {
+         "q": "I ___ a good film two days ago.",
+         "ar": "شاهدت فيلمًا جيدًا منذ يومين.",
+         "o": [
+          "see",
+          "saw",
+          "seen"
+         ],
+         "a": 1,
+         "why": "ago تدل على الماضي، وماضي see هو saw."
+        },
+        {
+         "q": "They ___ football last Friday.",
+         "ar": "لعبوا الكرة الجمعة الماضية.",
+         "o": [
+          "play",
+          "played",
+          "playing"
+         ],
+         "a": 1,
+         "why": "الفعل المنتظم في الماضي: played."
+        },
+        {
+         "q": "He ___ his homework before dinner.",
+         "ar": "أنجز واجبه قبل العشاء.",
+         "o": [
+          "finish",
+          "finished",
+          "finishes"
+         ],
+         "a": 1,
+         "why": "حدث منتهٍ في الماضي: finished."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: I ___ (visit) my cousin last month.",
+         "ar": "زرت ابن عمي الشهر الماضي.",
+         "a": "visited",
+         "why": "الماضي المنتظم: visited."
+        },
+        {
+         "q": "كمّل: We ___ (eat) at a small restaurant yesterday.",
+         "ar": "أكلنا في مطعم صغير أمس.",
+         "a": "ate",
+         "why": "eat فعل شاذ، وماضيه ate."
+        },
+        {
+         "q": "كمّل: She ___ (start) school five years ago.",
+         "ar": "بدأت المدرسة منذ خمس سنوات.",
+         "a": "started",
+         "why": "الماضي المنتظم: started."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "سفر",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "going to للخطط",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نستخدم am/is/are going to للتعبير عن خطة أو نية مؤكدة في المستقبل: I am going to travel next summer، She is going to visit her aunt. والنفي نضع فيه not بعد am/is/are: We are not going to stay long. والسؤال يبدأ بـ Are أو Is: Are you going to come with us?"
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "I am going to travel to Turkey next summer.",
+         "ar": "سأسافر إلى تركيا الصيف القادم."
+        },
+        {
+         "en": "She is going to visit her aunt in Tanta.",
+         "ar": "ستزور خالتها في طنطا."
+        },
+        {
+         "en": "We are going to stay in a small hotel.",
+         "ar": "سنقيم في فندق صغير."
+        },
+        {
+         "en": "They are not going to take the early train.",
+         "ar": "لن يأخذوا القطار المبكر."
+        },
+        {
+         "en": "Are you going to come with us?",
+         "ar": "هل ستأتي معنا؟"
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "I ___ going to visit Aswan next month.",
+         "ar": "سأزور أسوان الشهر القادم.",
+         "o": [
+          "am",
+          "is",
+          "are"
+         ],
+         "a": 0,
+         "why": "مع I نستخدم am going to."
+        },
+        {
+         "q": "They ___ going to fly tomorrow.",
+         "ar": "سيسافرون بالطائرة غدًا.",
+         "o": [
+          "is",
+          "are",
+          "am"
+         ],
+         "a": 1,
+         "why": "مع they نستخدم are going to."
+        },
+        {
+         "q": "She is going ___ a new bag.",
+         "ar": "ستشتري حقيبة جديدة.",
+         "o": [
+          "buy",
+          "to buy",
+          "buying"
+         ],
+         "a": 1,
+         "why": "بعد going to يأتي الفعل مجردًا."
+        },
+        {
+         "q": "___ you going to come with us?",
+         "ar": "هل ستأتي معنا؟",
+         "o": [
+          "Is",
+          "Are",
+          "Do"
+         ],
+         "a": 1,
+         "why": "السؤال مع you يبدأ بـ Are."
+        },
+        {
+         "q": "We are not going to ___ long.",
+         "ar": "لن نبقى طويلًا.",
+         "o": [
+          "staying",
+          "stay",
+          "stayed"
+         ],
+         "a": 1,
+         "why": "بعد going to يأتي الفعل مجردًا: stay."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: He ___ going to study tonight.",
+         "ar": "سيذاكر الليلة.",
+         "a": "is",
+         "why": "مع he نستخدم is going to."
+        },
+        {
+         "q": "كمّل: We are going to ___ (leave) early.",
+         "ar": "سنرحل مبكرًا.",
+         "a": "leave",
+         "why": "بعد going to يأتي الفعل مجردًا."
+        },
+        {
+         "q": "كمّل: ___ she going to travel by plane?",
+         "ar": "هل ستسافر بالطائرة؟",
+         "a": "Is",
+         "why": "السؤال مع she يبدأ بـ Is."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "عمل ومهن",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "المضارع التام الأساسي",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "المضارع التام يربط الماضي بالحاضر: نكوّنه من have أو has ثم التصريف الثالث للفعل. نستخدمه مع تجربة حدثت ولا نذكر وقتها: I have visited Cairo، ومع for للمدة وsince لنقطة البداية: She has worked here for three years، He has lived here since 2020."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "I have visited Cairo many times.",
+         "ar": "زرت القاهرة مرات كثيرة."
+        },
+        {
+         "en": "She has worked at this school for three years.",
+         "ar": "عملت في هذه المدرسة ثلاث سنوات."
+        },
+        {
+         "en": "He has lived in Alexandria since 2020.",
+         "ar": "يعيش في الإسكندرية منذ 2020."
+        },
+        {
+         "en": "They have finished the report already.",
+         "ar": "أنهوا التقرير بالفعل."
+        },
+        {
+         "en": "We have never seen the sea in winter.",
+         "ar": "لم نرَ البحر في الشتاء أبدًا."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "I ___ worked here for five years.",
+         "ar": "أعمل هنا منذ خمس سنوات.",
+         "o": [
+          "have",
+          "has",
+          "am"
+         ],
+         "a": 0,
+         "why": "مع I نستخدم have مع التصريف الثالث."
+        },
+        {
+         "q": "She ___ finished her work.",
+         "ar": "أنهت عملها.",
+         "o": [
+          "have",
+          "has",
+          "is"
+         ],
+         "a": 1,
+         "why": "مع she نستخدم has."
+        },
+        {
+         "q": "They have ___ in this house since 2019.",
+         "ar": "يعيشون في هذا البيت منذ 2019.",
+         "o": [
+          "live",
+          "lived",
+          "living"
+         ],
+         "a": 1,
+         "why": "بعد have يأتي التصريف الثالث: lived."
+        },
+        {
+         "q": "He has ___ this book twice.",
+         "ar": "قرأ هذا الكتاب مرتين.",
+         "o": [
+          "read",
+          "reads",
+          "reading"
+         ],
+         "a": 0,
+         "why": "read تصريفها الثالث مثل الثاني: read."
+        },
+        {
+         "q": "We have not ___ yet.",
+         "ar": "لم نبدأ بعد.",
+         "o": [
+          "start",
+          "started",
+          "starting"
+         ],
+         "a": 1,
+         "why": "التصريف الثالث: started."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: He ___ (work) here since 2021.",
+         "ar": "يعمل هنا منذ 2021.",
+         "a": "has worked",
+         "why": "since مع المضارع التام: has worked."
+        },
+        {
+         "q": "كمّل: I have ___ (see) this film before.",
+         "ar": "رأيت هذا الفيلم من قبل.",
+         "a": "seen",
+         "why": "التصريف الثالث لـ see هو seen."
+        },
+        {
+         "q": "كمّل: They ___ (live) here for ten years.",
+         "ar": "يعيشون هنا منذ عشر سنوات.",
+         "a": "have lived",
+         "why": "for مع المضارع التام: have lived."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "صحة وطبيب",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "should للنصيحة",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نستخدم should لتقديم نصيحة، ويأتي بعدها الفعل في صورته الأصلية بدون to: You should drink water. والنفي should not أو shouldn't: You shouldn't eat too much sugar. والسؤال يبدأ بـ Should: Should I take this medicine? وهي أضعف من must، لأنها نصيحة لا إلزام."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "You should drink more water.",
+         "ar": "يجب أن تشرب مزيدًا من الماء."
+        },
+        {
+         "en": "He should see a doctor soon.",
+         "ar": "عليه أن يرى طبيبًا قريبًا."
+        },
+        {
+         "en": "You shouldn't eat so much sugar.",
+         "ar": "لا ينبغي أن تأكل كثيرًا من السكر."
+        },
+        {
+         "en": "Should I take this medicine after food?",
+         "ar": "هل ينبغي أن آخذ هذا الدواء بعد الطعام؟"
+        },
+        {
+         "en": "She should rest for two days.",
+         "ar": "عليها أن ترتاح يومين."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "You ___ see a doctor.",
+         "ar": "عليك أن ترى طبيبًا.",
+         "o": [
+          "should",
+          "should to",
+          "shoulds"
+         ],
+         "a": 0,
+         "why": "بعد should يأتي الفعل مجردًا بلا to."
+        },
+        {
+         "q": "He ___ eat so much salt.",
+         "ar": "لا ينبغي أن يأكل كثيرًا من الملح.",
+         "o": [
+          "should",
+          "shouldn't",
+          "doesn't should"
+         ],
+         "a": 1,
+         "why": "النصيحة المنفية: shouldn't."
+        },
+        {
+         "q": "You should ___ more vegetables.",
+         "ar": "ينبغي أن تأكل مزيدًا من الخضروات.",
+         "o": [
+          "eat",
+          "eats",
+          "eating"
+         ],
+         "a": 0,
+         "why": "بعد should الفعل مجردًا: eat."
+        },
+        {
+         "q": "___ I take this medicine now?",
+         "ar": "هل آخذ هذا الدواء الآن؟",
+         "o": [
+          "Should",
+          "Do",
+          "Am"
+         ],
+         "a": 0,
+         "why": "سؤال النصيحة يبدأ بـ Should."
+        },
+        {
+         "q": "She ___ stay in bed today.",
+         "ar": "عليها أن تبقى في السرير اليوم.",
+         "o": [
+          "should",
+          "should to",
+          "is should"
+         ],
+         "a": 0,
+         "why": "should + الفعل المجرد."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: You ___ (should) sleep early.",
+         "ar": "ينبغي أن تنام مبكرًا.",
+         "a": "should",
+         "why": "النصيحة: should + الفعل المجرد."
+        },
+        {
+         "q": "كمّل: He ___ not smoke.",
+         "ar": "لا ينبغي أن يدخن.",
+         "a": "should",
+         "why": "النفي: should not."
+        },
+        {
+         "q": "كمّل: We should ___ (drink) water often.",
+         "ar": "ينبغي أن نشرب الماء كثيرًا.",
+         "a": "drink",
+         "why": "بعد should الفعل مجردًا."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "تكنولوجيا",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "المقارنة",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نقارن بين شيئين باستخدام صفة + er + than مع الصفات القصيرة: faster than، وmore + صفة + than مع الصفات الطويلة: more expensive than. وبعض الصفات شاذة: good تصبح better، وbad تصبح worse، وfar تصبح farther. ونستخدم the + er أو the most للتفضيل بين أكثر من شيئين."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "This phone is faster than my old one.",
+         "ar": "هذا الهاتف أسرع من هاتفي القديم."
+        },
+        {
+         "en": "Laptops are more expensive than tablets.",
+         "ar": "الحواسيب المحمولة أغلى من الأجهزة اللوحية."
+        },
+        {
+         "en": "My new computer is better than the old one.",
+         "ar": "حاسوبي الجديد أفضل من القديم."
+        },
+        {
+         "en": "This app is the easiest to use.",
+         "ar": "هذا التطبيق هو الأسهل في الاستخدام."
+        },
+        {
+         "en": "The internet at school is slower than at home.",
+         "ar": "الإنترنت في المدرسة أبطأ من البيت."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "This tablet is ___ than that one.",
+         "ar": "هذا الجهاز اللوحي أرخص من ذاك.",
+         "o": [
+          "cheap",
+          "cheaper",
+          "cheapest"
+         ],
+         "a": 1,
+         "why": "صفة قصيرة + er مع than: cheaper."
+        },
+        {
+         "q": "A laptop is ___ expensive than a phone.",
+         "ar": "الحاسوب المحمول أغلى من الهاتف.",
+         "o": [
+          "more",
+          "most",
+          "much"
+         ],
+         "a": 0,
+         "why": "صفة طويلة تأخذ more: more expensive."
+        },
+        {
+         "q": "This is the ___ phone in the shop.",
+         "ar": "هذا أفضل هاتف في المتجر.",
+         "o": [
+          "good",
+          "better",
+          "best"
+         ],
+         "a": 2,
+         "why": "التفضيل بين أكثر من شيئين: the best."
+        },
+        {
+         "q": "My new laptop is ___ than the old one.",
+         "ar": "حاسوبي الجديد أفضل من القديم.",
+         "o": [
+          "gooder",
+          "better",
+          "more good"
+         ],
+         "a": 1,
+         "why": "good شاذة، والمقارنة منها better."
+        },
+        {
+         "q": "The internet here is ___ than at home.",
+         "ar": "الإنترنت هنا أبطأ من البيت.",
+         "o": [
+          "slower",
+          "slowest",
+          "more slow"
+         ],
+         "a": 0,
+         "why": "صفة قصيرة + er: slower."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: This app is ___ (easy) to use than that one.",
+         "ar": "هذا التطبيق أسهل في الاستخدام من ذاك.",
+         "a": "easier",
+         "why": "easy تنتهي بـ y فتصبح easier."
+        },
+        {
+         "q": "كمّل: Tablets are ___ (expensive) than phones.",
+         "ar": "الأجهزة اللوحية أغلى من الهواتف.",
+         "a": "more expensive",
+         "why": "صفة طويلة: more expensive."
+        },
+        {
+         "q": "كمّل: It is the ___ (bad) program on my computer.",
+         "ar": "إنه أسوأ برنامج على حاسوبي.",
+         "a": "worst",
+         "why": "bad شاذة، والتفضيل منها worst."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "بيئة",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "must و must not",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نستخدم must للإلزام القوي، وmust not للمنع. ويأتي بعدهما الفعل في صورته الأصلية بدون to: We must protect the environment، You must not throw rubbish in the street. والفرق بينهما مهم: must تعني «يجب»، وmust not تعني «ممنوع»، وليست نفيًا لـ must بمعنى «لا يجب»."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "We must protect the environment.",
+         "ar": "يجب أن نحافظ على البيئة."
+        },
+        {
+         "en": "You must not throw rubbish in the street.",
+         "ar": "ممنوع أن تلقي القمامة في الشارع."
+        },
+        {
+         "en": "Factories must reduce their smoke.",
+         "ar": "يجب أن تقلل المصانع من دخانها."
+        },
+        {
+         "en": "We must save water every day.",
+         "ar": "يجب أن نوفر الماء كل يوم."
+        },
+        {
+         "en": "People must not cut trees without permission.",
+         "ar": "ممنوع أن يقطع الناس الأشجار بلا تصريح."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "We ___ keep our streets clean.",
+         "ar": "يجب أن نحافظ على نظافة شوارعنا.",
+         "o": [
+          "must",
+          "must not",
+          "not must"
+         ],
+         "a": 0,
+         "why": "الإلزام: must."
+        },
+        {
+         "q": "You ___ throw plastic in the river.",
+         "ar": "ممنوع أن تلقي البلاستيك في النهر.",
+         "o": [
+          "must",
+          "must not",
+          "don't must"
+         ],
+         "a": 1,
+         "why": "المنع: must not."
+        },
+        {
+         "q": "We must ___ water.",
+         "ar": "يجب أن نوفر الماء.",
+         "o": [
+          "save",
+          "saves",
+          "saving"
+         ],
+         "a": 0,
+         "why": "بعد must يأتي الفعل مجردًا."
+        },
+        {
+         "q": "Farmers must not ___ fires near the fields.",
+         "ar": "ممنوع أن يشعل المزارعون نيرانًا قرب الحقول.",
+         "o": [
+          "light",
+          "lights",
+          "lighting"
+         ],
+         "a": 0,
+         "why": "بعد must not الفعل مجردًا."
+        },
+        {
+         "q": "Everyone ___ help to reduce waste.",
+         "ar": "يجب أن يساعد الجميع في تقليل النفايات.",
+         "o": [
+          "must",
+          "must to",
+          "musts"
+         ],
+         "a": 0,
+         "why": "must + الفعل المجرد."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: We ___ plant more trees.",
+         "ar": "يجب أن نزرع مزيدًا من الأشجار.",
+         "a": "must",
+         "why": "الإلزام: must."
+        },
+        {
+         "q": "كمّل: You must not ___ (waste) water.",
+         "ar": "ممنوع أن تهدر الماء.",
+         "a": "waste",
+         "why": "بعد must not الفعل مجردًا."
+        },
+        {
+         "q": "كمّل: Factories ___ not pollute the air.",
+         "ar": "ممنوع أن تلوث المصانع الهواء.",
+         "a": "must",
+         "why": "المنع: must not."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "رياضة",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "ظروف الحال",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "ظرف الحال يصف كيف يحدث الفعل، ونكوّنه عادةً بإضافة ly إلى الصفة: quick تصبح quickly، وcareful تصبح carefully، وslow تصبح slowly. وإذا انتهت الصفة بـ y نحوّلها إلى i: easy تصبح easily. وبعض الظروف شاذة: good تصبح well، وfast تبقى fast. وموضع الظرف عادةً بعد الفعل أو بعد المفعول."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "He runs quickly in every match.",
+         "ar": "يجري بسرعة في كل مباراة."
+        },
+        {
+         "en": "She plays tennis well.",
+         "ar": "تلعب التنس جيدًا."
+        },
+        {
+         "en": "The team trained carefully before the final.",
+         "ar": "تدرب الفريق بعناية قبل النهائي."
+        },
+        {
+         "en": "They won the match easily.",
+         "ar": "فازوا بالمباراة بسهولة."
+        },
+        {
+         "en": "The goalkeeper moved fast and saved the ball.",
+         "ar": "تحرك حارس المرمى بسرعة وأنقذ الكرة."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "She speaks English very ___ .",
+         "ar": "تتحدث الإنجليزية جيدًا جدًا.",
+         "o": [
+          "good",
+          "well",
+          "goodly"
+         ],
+         "a": 1,
+         "why": "ظرف good هو well."
+        },
+        {
+         "q": "He finished the race ___ .",
+         "ar": "أنهى السباق بسرعة.",
+         "o": [
+          "quick",
+          "quickly",
+          "quickness"
+         ],
+         "a": 1,
+         "why": "ظرف الصفة quick هو quickly."
+        },
+        {
+         "q": "The players trained ___ for the match.",
+         "ar": "تدرب اللاعبون بعناية للمباراة.",
+         "o": [
+          "careful",
+          "carefully",
+          "care"
+         ],
+         "a": 1,
+         "why": "ظرف الصفة careful هو carefully."
+        },
+        {
+         "q": "They won the game ___ .",
+         "ar": "فازوا باللعبة بسهولة.",
+         "o": [
+          "easy",
+          "easily",
+          "ease"
+         ],
+         "a": 1,
+         "why": "الصفة easy تتحول إلى easily."
+        },
+        {
+         "q": "The runner is very ___ .",
+         "ar": "العدّاء سريع جدًا.",
+         "o": [
+          "fast",
+          "fastly",
+          "fastness"
+         ],
+         "a": 0,
+         "why": "fast تبقى كما هي ظرفًا وصفة."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: She sings ___ (beautiful).",
+         "ar": "تغني بشكل جميل.",
+         "a": "beautifully",
+         "why": "ظرف الصفة beautiful هو beautifully."
+        },
+        {
+         "q": "كمّل: He works ___ (hard) every day.",
+         "ar": "يعمل بجد كل يوم.",
+         "a": "hard",
+         "why": "hard تبقى كما هي ظرفًا، وhardly تعني بالكاد."
+        },
+        {
+         "q": "كمّل: They answered ___ (correct).",
+         "ar": "أجابوا إجابة صحيحة.",
+         "a": "correctly",
+         "why": "ظرف الصفة correct هو correctly."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "أعياد ومناسبات",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "will للمستقبل",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نستخدم will للحديث عن المستقبل، وللقرار السريع في لحظة الكلام، وللعرض أو الوعد: I will help you، It will be hot tomorrow. والنفي will not أو won't، والسؤال يبدأ بـ Will: Will you come to the party? ويأتي بعد will الفعل مجردًا دائمًا."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "We will visit our relatives on the first day of Eid.",
+         "ar": "سنزور أقاربنا في أول يوم العيد."
+        },
+        {
+         "en": "I will bring some sweets to the party.",
+         "ar": "سأحضر بعض الحلوى إلى الحفلة."
+        },
+        {
+         "en": "It will be cold tonight.",
+         "ar": "سيكون الجو باردًا الليلة."
+        },
+        {
+         "en": "She won't come early tomorrow.",
+         "ar": "لن تأتي مبكرًا غدًا."
+        },
+        {
+         "en": "Will you help me with the decorations?",
+         "ar": "هل ستساعدني في الزينة؟"
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "I ___ bring the drinks to the party.",
+         "ar": "سأحضر المشروبات إلى الحفلة.",
+         "o": [
+          "will",
+          "am",
+          "do"
+         ],
+         "a": 0,
+         "why": "المستقبل: will + الفعل المجرد."
+        },
+        {
+         "q": "She ___ come tomorrow; she is busy.",
+         "ar": "لن تأتي غدًا؛ إنها مشغولة.",
+         "o": [
+          "will not",
+          "not will",
+          "does not will"
+         ],
+         "a": 0,
+         "why": "النفي: will not."
+        },
+        {
+         "q": "We will ___ our cousins next week.",
+         "ar": "سنزور أولاد عمنا الأسبوع القادم.",
+         "o": [
+          "visit",
+          "visits",
+          "visiting"
+         ],
+         "a": 0,
+         "why": "بعد will الفعل مجردًا: visit."
+        },
+        {
+         "q": "___ you come to the wedding?",
+         "ar": "هل ستأتي إلى الزفاف؟",
+         "o": [
+          "Will",
+          "Are",
+          "Do"
+         ],
+         "a": 0,
+         "why": "السؤال عن المستقبل يبدأ بـ Will."
+        },
+        {
+         "q": "They will ___ at the hotel.",
+         "ar": "سيقيمون في الفندق.",
+         "o": [
+          "staying",
+          "stay",
+          "stayed"
+         ],
+         "a": 1,
+         "why": "بعد will الفعل مجردًا: stay."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: We ___ (will) celebrate at home.",
+         "ar": "سنحتفل في البيت.",
+         "a": "will",
+         "why": "المستقبل: will + الفعل المجرد."
+        },
+        {
+         "q": "كمّل: He will ___ (buy) a gift for his mother.",
+         "ar": "سيشتري هدية لأمه.",
+         "a": "buy",
+         "why": "بعد will الفعل مجردًا."
+        },
+        {
+         "q": "كمّل: ___ they come to the party?",
+         "ar": "هل سيأتون إلى الحفلة؟",
+         "a": "Will",
+         "why": "السؤال يبدأ بـ Will."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "مال وتسوق",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "some و any",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نستخدم some في الجمل المثبتة مع الجمع وما لا يُعد: I bought some apples، There is some milk. ونستخدم any في النفي والسؤال: I don't have any money، Do you have any questions? وفي العرض المهذب نستخدم some: Would you like some tea?"
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "I need some coins for the bus.",
+         "ar": "أحتاج بعض العملات المعدنية للأتوبيس."
+        },
+        {
+         "en": "There is some money in my wallet.",
+         "ar": "يوجد بعض المال في محفظتي."
+        },
+        {
+         "en": "I don't have any change today.",
+         "ar": "ليس عندي أي فكة اليوم."
+        },
+        {
+         "en": "Do you have any smaller notes?",
+         "ar": "هل عندك أوراق نقدية أصغر؟"
+        },
+        {
+         "en": "Would you like some help with your bags?",
+         "ar": "هل تريد بعض المساعدة في حقائبك؟"
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "I bought ___ fruit from the market.",
+         "ar": "اشتريت بعض الفاكهة من السوق.",
+         "o": [
+          "some",
+          "any",
+          "a"
+         ],
+         "a": 0,
+         "why": "جملة مثبتة: some."
+        },
+        {
+         "q": "We don't have ___ money left.",
+         "ar": "ليس عندنا أي مال متبقٍ.",
+         "o": [
+          "some",
+          "any",
+          "much"
+         ],
+         "a": 1,
+         "why": "في النفي نستخدم any."
+        },
+        {
+         "q": "Do you have ___ questions?",
+         "ar": "هل عندك أي أسئلة؟",
+         "o": [
+          "some",
+          "any",
+          "a"
+         ],
+         "a": 1,
+         "why": "السؤال يأخذ any."
+        },
+        {
+         "q": "Would you like ___ tea?",
+         "ar": "هل تريد بعض الشاي؟",
+         "o": [
+          "any",
+          "some",
+          "many"
+         ],
+         "a": 1,
+         "why": "العرض المهذب يأخذ some."
+        },
+        {
+         "q": "She has ___ coins in her pocket.",
+         "ar": "عندها بعض العملات في جيبها.",
+         "o": [
+          "some",
+          "any",
+          "a"
+         ],
+         "a": 0,
+         "why": "جملة مثبتة مع الجمع: some."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: I need ___ change for the bus.",
+         "ar": "أحتاج بعض الفكة للأتوبيس.",
+         "a": "some",
+         "why": "مثبت: some."
+        },
+        {
+         "q": "كمّل: Is there ___ milk in the fridge?",
+         "ar": "هل يوجد أي لبن في الثلاجة؟",
+         "a": "any",
+         "why": "السؤال: any."
+        },
+        {
+         "q": "كمّل: We don't have ___ bread.",
+         "ar": "ليس عندنا أي خبز.",
+         "a": "any",
+         "why": "النفي: any."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "تعليم",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "have to للضرورة",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نستخدم have to للضرورة الخارجية التي تأتي من القواعد أو الظروف: I have to wear a uniform، She has to study for the exam. ومع he وshe وit نستخدم has to. والنفي don't have to يعني «ليس مضطرًا»، وهو مختلف عن must not التي تعني «ممنوع»."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "Students have to arrive before eight.",
+         "ar": "على الطلاب أن يصلوا قبل الثامنة."
+        },
+        {
+         "en": "She has to wear a uniform at school.",
+         "ar": "عليها أن ترتدي زيًّا مدرسيًا."
+        },
+        {
+         "en": "We have to hand in the project on Sunday.",
+         "ar": "علينا تسليم المشروع يوم الأحد."
+        },
+        {
+         "en": "He doesn't have to come early today.",
+         "ar": "ليس مضطرًا للحضور مبكرًا اليوم."
+        },
+        {
+         "en": "Do you have to take this exam?",
+         "ar": "هل عليك أداء هذا الامتحان؟"
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "I ___ to finish my homework tonight.",
+         "ar": "عليّ إنهاء واجبي الليلة.",
+         "o": [
+          "have",
+          "has",
+          "am"
+         ],
+         "a": 0,
+         "why": "مع I نستخدم have to."
+        },
+        {
+         "q": "She ___ to study for the test.",
+         "ar": "عليها أن تذاكر للاختبار.",
+         "o": [
+          "have",
+          "has",
+          "is"
+         ],
+         "a": 1,
+         "why": "مع she نستخدم has to."
+        },
+        {
+         "q": "We don't ___ to wear a tie.",
+         "ar": "لسنا مضطرين لارتداء ربطة عنق.",
+         "o": [
+          "have",
+          "has",
+          "having"
+         ],
+         "a": 0,
+         "why": "النفي مع we: don't have to."
+        },
+        {
+         "q": "He has to ___ early.",
+         "ar": "عليه أن يستيقظ مبكرًا.",
+         "o": [
+          "wakes",
+          "wake",
+          "waking"
+         ],
+         "a": 1,
+         "why": "بعد has to الفعل مجردًا: wake."
+        },
+        {
+         "q": "___ you have to wear a uniform?",
+         "ar": "هل عليك ارتداء زي مدرسي؟",
+         "o": [
+          "Do",
+          "Are",
+          "Have"
+         ],
+         "a": 0,
+         "why": "السؤال مع you يبدأ بـ Do."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: They ___ to arrive at nine.",
+         "ar": "عليهم الوصول في التاسعة.",
+         "a": "have",
+         "why": "مع they نستخدم have to."
+        },
+        {
+         "q": "كمّل: She ___ to bring her book.",
+         "ar": "عليها أن تحضر كتابها.",
+         "a": "has",
+         "why": "مع she نستخدم has to."
+        },
+        {
+         "q": "كمّل: I don't have to ___ (come) today.",
+         "ar": "لست مضطرًا للحضور اليوم.",
+         "a": "come",
+         "why": "بعد have to الفعل مجردًا."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "علاقات",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "who و which",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "نستخدم who للحديث عن الأشخاص، وwhich للأشياء والحيوانات، لربط جملة وصفية بالاسم الذي قبلها: The man who lives next door is a teacher، The book which I bought yesterday is interesting. والضمير يعود على الاسم الذي يسبقه مباشرة."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "The teacher who teaches us English is very kind.",
+         "ar": "المدرس الذي يعلّمنا الإنجليزية طيب جدًا."
+        },
+        {
+         "en": "I have a friend who works in a hospital.",
+         "ar": "عندي صديق يعمل في مستشفى."
+        },
+        {
+         "en": "This is the book which I told you about.",
+         "ar": "هذا هو الكتاب الذي حدثتك عنه."
+        },
+        {
+         "en": "The girl who sits next to me is my cousin.",
+         "ar": "الفتاة التي تجلس بجانبي هي ابنة عمي."
+        },
+        {
+         "en": "We visited the house which my grandfather built.",
+         "ar": "زرنا البيت الذي بناه جدي."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "The man ___ called you is my uncle.",
+         "ar": "الرجل الذي هاتفك هو عمي.",
+         "o": [
+          "who",
+          "which",
+          "what"
+         ],
+         "a": 0,
+         "why": "للأشخاص نستخدم who."
+        },
+        {
+         "q": "The film ___ we watched was boring.",
+         "ar": "الفيلم الذي شاهدناه كان مملًا.",
+         "o": [
+          "who",
+          "which",
+          "whose"
+         ],
+         "a": 1,
+         "why": "للأشياء نستخدم which."
+        },
+        {
+         "q": "She has a neighbour ___ helps her every day.",
+         "ar": "عندها جار يساعدها كل يوم.",
+         "o": [
+          "which",
+          "who",
+          "what"
+         ],
+         "a": 1,
+         "why": "الجار شخص، فنستخدم who."
+        },
+        {
+         "q": "This is the phone ___ I bought last week.",
+         "ar": "هذا هو الهاتف الذي اشتريته الأسبوع الماضي.",
+         "o": [
+          "who",
+          "which",
+          "whose"
+         ],
+         "a": 1,
+         "why": "الهاتف شيء، فنستخدم which."
+        },
+        {
+         "q": "The students ___ passed the exam were happy.",
+         "ar": "الطلاب الذين نجحوا كانوا سعداء.",
+         "o": [
+          "which",
+          "who",
+          "what"
+         ],
+         "a": 1,
+         "why": "الطلاب أشخاص، فنستخدم who."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: The woman ___ lives here is a doctor.",
+         "ar": "المرأة التي تعيش هنا طبيبة.",
+         "a": "who",
+         "why": "للأشخاص: who."
+        },
+        {
+         "q": "كمّل: The car ___ he drives is old.",
+         "ar": "السيارة التي يقودها قديمة.",
+         "a": "which",
+         "why": "للأشياء: which."
+        },
+        {
+         "q": "كمّل: I know a boy ___ speaks three languages.",
+         "ar": "أعرف ولدًا يتحدث ثلاث لغات.",
+         "a": "who",
+         "why": "للأشخاص: who."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "قصص",
+   "lessons": [
+    {
+     "n": 4,
+     "type": "جرامر 1",
+     "name": "الماضي المستمر",
+     "blocks": [
+      {
+       "k": "intro",
+       "t": "الماضي المستمر يصف حدثًا كان جاريًا في وقت معين في الماضي، ونكوّنه من was أو were ثم الفعل مع ing: I was reading at eight، They were playing outside. ونستخدمه غالبًا مع الماضي البسيط لحدث قطعه: I was walking home when it started to rain."
+      },
+      {
+       "k": "sents",
+       "items": [
+        {
+         "en": "I was reading a story at nine last night.",
+         "ar": "كنت أقرأ قصة في التاسعة ليلة أمس."
+        },
+        {
+         "en": "They were playing football when it started to rain.",
+         "ar": "كانوا يلعبون الكرة عندما بدأ المطر."
+        },
+        {
+         "en": "She was cooking when the phone rang.",
+         "ar": "كانت تطبخ عندما رن الهاتف."
+        },
+        {
+         "en": "We were walking home at sunset.",
+         "ar": "كنا نمشي إلى البيت عند الغروب."
+        },
+        {
+         "en": "He was not listening to the teacher.",
+         "ar": "لم يكن يستمع إلى المدرس."
+        }
+       ]
+      },
+      {
+       "k": "mcq",
+       "items": [
+        {
+         "q": "I ___ reading when he called.",
+         "ar": "كنت أقرأ عندما هاتفني.",
+         "o": [
+          "was",
+          "were",
+          "am"
+         ],
+         "a": 0,
+         "why": "مع I نستخدم was + ing."
+        },
+        {
+         "q": "They ___ playing in the garden.",
+         "ar": "كانوا يلعبون في الحديقة.",
+         "o": [
+          "was",
+          "were",
+          "are"
+         ],
+         "a": 1,
+         "why": "مع they نستخدم were + ing."
+        },
+        {
+         "q": "She was ___ dinner at seven.",
+         "ar": "كانت تطبخ العشاء في السابعة.",
+         "o": [
+          "cook",
+          "cooking",
+          "cooked"
+         ],
+         "a": 1,
+         "why": "بعد was يأتي الفعل + ing: cooking."
+        },
+        {
+         "q": "We were ___ home when we saw him.",
+         "ar": "كنا نمشي إلى البيت عندما رأيناه.",
+         "o": [
+          "walk",
+          "walking",
+          "walked"
+         ],
+         "a": 1,
+         "why": "بعد were الفعل + ing: walking."
+        },
+        {
+         "q": "He ___ not listening to the radio.",
+         "ar": "لم يكن يستمع إلى الراديو.",
+         "o": [
+          "was",
+          "were",
+          "is"
+         ],
+         "a": 0,
+         "why": "مع he نستخدم was not."
+        }
+       ]
+      },
+      {
+       "k": "type",
+       "items": [
+        {
+         "q": "كمّل: They ___ (play) when the bell rang.",
+         "ar": "كانوا يلعبون عندما رن الجرس.",
+         "a": "were playing",
+         "why": "مع they: were + ing."
+        },
+        {
+         "q": "كمّل: I ___ (read) at eight last night.",
+         "ar": "كنت أقرأ في الثامنة ليلة أمس.",
+         "a": "was reading",
+         "why": "مع I: was + ing."
+        },
+        {
+         "q": "كمّل: She was ___ (write) a letter.",
+         "ar": "كانت تكتب خطابًا.",
+         "a": "writing",
+         "why": "write تحذف e قبل ing: writing."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
