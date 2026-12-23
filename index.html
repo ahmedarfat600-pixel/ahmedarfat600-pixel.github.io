@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v599';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v600';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -397,8 +397,10 @@ function render(inp){
   var words=allWords();
   /* a search box over an empty page reads as broken: show the grade's own words on arrival */
   if(!q){
-    var seen0={},all0=[];
-    for(var z=0;z<words.length;z++){if(words[z].en&&!seen0[words[z].en]){seen0[words[z].en]=1;all0.push(words[z])}}
+    /* every row, in the order the book gives it: no de-duplication, so a word that the book
+       lists in two lessons appears in both and nothing disappears from the middle */
+    var all0=[];
+    for(var z=0;z<words.length;z++){if(words[z].en)all0.push(words[z])}
     if(!all0.length){panel.innerHTML="";panel.style.display="none";if(cnt)cnt.textContent="";return}
     if(cnt)cnt.textContent="كل كلمات المنهج ("+all0.length+"). اكتب حرفين عشان تضيّق البحث.";
     panel.style.display="block";panel.innerHTML="";
