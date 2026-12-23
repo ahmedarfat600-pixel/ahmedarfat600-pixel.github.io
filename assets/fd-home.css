@@ -252,3 +252,7 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fgroup > .hub-chips{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none;gap:6px!important}
 .fgroup > .hub-chips::-webkit-scrollbar{display:none;width:0;height:0}
 .fgroup > .hub-chips>*{flex:0 0 auto!important}
+/* the strips stay put at the top of the screen while the content below swaps and scrolls */
+.hub-nav2{position:sticky!important;top:0;z-index:30;background:#fff;padding-top:6px;box-shadow:0 6px 14px rgba(20,10,50,.06)}
+.hub-subnav{position:sticky!important;top:var(--fd-stick,44px);z-index:29;background:#fff;padding-bottom:6px;box-shadow:0 6px 14px rgba(20,10,50,.04)}
+.fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#0a0518}
