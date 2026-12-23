@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v587';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v588';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script>
 /* dragging a strip must never select anything: only a still, deliberate tap does.
    Tracks the finger from down to up on every scrolling row and swallows the click
@@ -896,7 +896,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     }
   }
   var _apply=apply;
-  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{applyLessonScreen()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
+  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{applyLessonScreen()}catch(e){}try{stripRows()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
   function unitBase(){var a=segs();if(a.length>=1)return '#/'+a[0];return null;}
   function unitTap(ev){
     if(window.__fdDragAt&&Date.now()-window.__fdDragAt<600)return;
@@ -928,6 +928,16 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
         e2.dataset.fdGone='1';
         if(e2.parentNode)e2.parentNode.removeChild(e2);
       }
+    }
+  }
+  /* every strip is one flex line that scrolls: set it on the element itself, so no
+     stylesheet order can leave a row wrapping */
+  function stripRows(){
+    var rows=document.querySelectorAll('.fgroup > .hub-chips, .hub-subnav, .hub-nav2-row');
+    for(var i=0;i<rows.length;i++){
+      var r=rows[i];
+      if(getComputedStyle(r).display==='none')continue;
+      if(r.style.display!=='flex'){r.style.display='flex';r.style.flexWrap='nowrap';r.style.overflowX='auto';}
     }
   }
   function unitNo(){var m=(location.hash||'').match(/[?&]u=(\d+)/);return m?parseInt(m[1],10):0;}
