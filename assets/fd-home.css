@@ -311,3 +311,5 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-allcards .fd-ar{font-size:14px;line-height:1.4;text-align:center;color:#3b3350;padding:0 4px}
 .fd-dark .fd-allcards .fd-ar{color:#d9d2ea}
 .fd-allcards .hub-listen{width:100%!important;min-height:42px!important}
+/* the strips are opaque: content must not read through them when the page scrolls under */
+.fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important}
