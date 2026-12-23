@@ -210,3 +210,10 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 /* the menu control must actually open navigation: the top row comes back with the grade row */
 .fd-navopen .hub-nav2 .hub-nav2-row:first-child{display:flex!important}
 .fd-navopen .hub-nav2{gap:4px}
+/* the unit chips are the same kind of strip as the grade row: one line, pulled sideways */
+.fd-unitlist .fgroup > .hub-chips,
+.fd-unitscreen .fgroup > .hub-chips{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none;gap:6px!important}
+.fd-unitlist .fgroup > .hub-chips::-webkit-scrollbar,
+.fd-unitscreen .fgroup > .hub-chips::-webkit-scrollbar{display:none;width:0;height:0}
+.fd-unitlist .fgroup > .hub-chips > *,
+.fd-unitscreen .fgroup > .hub-chips > *{flex:0 0 auto!important}
