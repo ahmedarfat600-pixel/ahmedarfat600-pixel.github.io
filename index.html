@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v567';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v568';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -908,7 +908,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       cl=document.createElement('div');cl.className='fd-counts';
       var parts=[];
       for(var k=0;k<typeRow.children.length;k++){parts.push((typeRow.children[k].innerText||'').replace(/\s+/g,' ').trim().replace(/\((\d+)\)/,' $1'));}
-      cl.textContent=parts.join(' \u00b7 ');
+      cl.textContent=parts.join(' \u00b7 ').replace(/\s+/g,' ');
       typeRow.parentNode.insertBefore(cl,typeRow);
     }
     if(!ll){
@@ -926,6 +926,13 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
         ll.appendChild(a);
       })(j,lessonRow.children[j]);}
       lessonRow.parentNode.insertBefore(ll,lessonRow.nextSibling);
+    }
+    /* labels can arrive a beat after the list is built: keep them in step with the chips */
+    var lrows=ll.children;
+    for(var q=0;q<lrows.length&&q<lessonRow.children.length;q++){
+      var want=(lessonRow.children[q].textContent||'').replace(/\s+/g,' ').trim();
+      var sp2=lrows[q].firstChild;
+      if(sp2&&want&&sp2.textContent!==want)sp2.textContent=want;
     }
     if(li>=0&&lessonRow.children[li]&&!lessonRow.children[li].classList.contains('is-on')){lessonRow.children[li].click();}
   }
