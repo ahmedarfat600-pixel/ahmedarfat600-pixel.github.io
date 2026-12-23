@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v557';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v558';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
 <script src="/passagemap.js" defer></script>
@@ -909,7 +909,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     }
   }
   var _apply=apply;
-  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{fixEmptyBook()}catch(e){}};
+  apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
   function unitBase(){var a=segs();if(a.length>=1)return '#/'+a[0];return null;}
   function unitTap(ev){
     if(!B.classList.contains('fd-unitlist'))return;
@@ -941,6 +941,17 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       if(txt.indexOf('اختر صفك')===0&&txt.length<120){
         if(on){e2.style.setProperty('display','none','important');e2.dataset.fdPicked='1';}
         else if(e2.dataset.fdPicked){e2.style.removeProperty('display');delete e2.dataset.fdPicked;}
+      }
+    }
+  }
+  function hideUnknownR(){
+    var on=B.classList.contains('fd-unitscreen')||B.classList.contains('fd-unitlist');
+    var els=document.querySelectorAll('button,a,div,span');
+    for(var i=0;i<els.length;i++){
+      var e=els[i]; var t=(e.innerText||'').trim();
+      if(t==='R'&&e.children.length===0){
+        if(on){e.style.setProperty('display','none','important');e.dataset.fdR='1';}
+        else if(e.dataset.fdR){e.style.removeProperty('display');delete e.dataset.fdR;}
       }
     }
   }
