@@ -202,7 +202,7 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 /* inside a lesson: the type chips are the one row of choices, the lesson row steps aside */
 .fd-unitscreen.fd-lesson .fgroup > .fd-lessonrow{display:none!important}
 .fd-unitscreen.fd-lesson .fd-counts,.fd-unitscreen.fd-lesson .fd-lessons{display:none!important}
-.fd-unitscreen.fd-lesson .fgroup > .hub-chips{display:flex!important}
+.fd-unitscreen.fd-lesson .fgroup > .fd-typerow{display:flex!important}
 /* the type chips inside a lesson are one row of choices, pulled sideways like the strip */
 .fd-unitscreen.fd-lesson .fgroup > .fd-typerow{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none;gap:6px!important}
 .fd-unitscreen.fd-lesson .fgroup > .fd-typerow::-webkit-scrollbar{display:none;width:0;height:0}
