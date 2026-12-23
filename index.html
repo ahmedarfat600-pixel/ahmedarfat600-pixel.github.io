@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v586';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v587';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 <script>
 /* dragging a strip must never select anything: only a still, deliberate tap does.
    Tracks the finger from down to up on every scrolling row and swallows the click
@@ -33,9 +33,10 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
 (function(){
   var x0=0,y0=0,moved=false,dragEnd=0;
   function pt(e){var t=(e.touches&&e.touches[0])||(e.changedTouches&&e.changedTouches[0]);return t||null}
-  document.addEventListener('touchstart',function(e){var t=pt(e);if(!t)return;x0=t.clientX;y0=t.clientY;moved=false;},true);
+  window.__fdDragAt=0;
+  document.addEventListener('touchstart',function(e){var t=pt(e);if(!t)return;x0=t.clientX;y0=t.clientY;moved=false;window.__fdDragAt=0;},true);
   document.addEventListener('touchmove',function(e){var t=pt(e);if(!t)return;if(Math.abs(t.clientX-x0)>10||Math.abs(t.clientY-y0)>10)moved=true;},true);
-  document.addEventListener('touchend',function(){if(moved){dragEnd=Date.now();moved=false;}},true);
+  document.addEventListener('touchend',function(){if(moved){dragEnd=Date.now();window.__fdDragAt=dragEnd;moved=false;}},true);
   document.addEventListener('click',function(e){
     if(dragEnd&&Date.now()-dragEnd<600){dragEnd=0;e.stopPropagation();e.preventDefault();}
   },true);
@@ -898,6 +899,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   apply=function(){_apply();try{buildCrumb()}catch(e){}try{applyUnit()}catch(e){}try{hideGradePicker()}catch(e){}try{applyLessonScreen()}catch(e){}try{hideUnknownR()}catch(e){}try{fixEmptyBook()}catch(e){}};
   function unitBase(){var a=segs();if(a.length>=1)return '#/'+a[0];return null;}
   function unitTap(ev){
+    if(window.__fdDragAt&&Date.now()-window.__fdDragAt<600)return;
     if(!B.classList.contains('fd-unitlist'))return;
     var t=ev.target; if(!t)return;
     var row=document.querySelector('.fgroup > .hub-chips'); if(!row)return;
