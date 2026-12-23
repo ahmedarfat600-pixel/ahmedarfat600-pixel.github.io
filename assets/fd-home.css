@@ -301,3 +301,13 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-dark .hub-card .hub-card-face{background:#241a4a!important;border:1px solid var(--fd-line-soft)!important}
 .fd-dark .hub-card .hub-card-face span,.fd-dark .hub-card .hub-card-face bdi,.fd-dark .hub-card .hub-word{color:#f4efff!important}
 .fd-dark .hub-card .hub-card-face .hub-em{filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+/* the card grid built from the whole list: same card, every word */
+.fd-allcards{margin:14px 0 6px}
+.fd-allcards-h{font-size:16px;margin:10px 2px 8px;color:#4b2e8f}
+.fd-dark .fd-allcards-h{color:#efe8ff}
+.fd-allcards .hub-cards{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.fd-allcards .hub-card{display:flex!important;flex-direction:column!important;gap:6px;padding:8px!important}
+.fd-allcards .hub-card-face{width:100%!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;padding:8px 6px!important}
+.fd-allcards .fd-ar{font-size:14px;line-height:1.4;text-align:center;color:#3b3350;padding:0 4px}
+.fd-dark .fd-allcards .fd-ar{color:#d9d2ea}
+.fd-allcards .hub-listen{width:100%!important;min-height:42px!important}

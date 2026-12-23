@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v610';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v611';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1097,6 +1097,50 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   window.addEventListener('hashchange',function(){setTimeout(tick,400)});
   try{new MutationObserver(soon).observe(document.body,{childList:true,subtree:true})}catch(e){}
   setTimeout(tick,1200);
+})();
+</script>
+<script>
+/* every word in the grade's list gets a card, in the same card shape as the lesson cards.
+   Built from the list the page already renders, so the cards can never cover less than the list. */
+(function(){
+  var map=null,sig='';
+  var POOL=['1f4cc.svg','1f4a1.svg','1f9e9.svg','1f50e.svg','2b50.svg','1f4d0.svg','1f5c2.svg','1f9ed.svg','1f4c8.svg','2699.svg'];
+  function key(w){return String(w||'').toLowerCase().replace(/\s*\([^)]*\)\s*$/,'').trim()}
+  function shape(w){var src=map&&map[key(w)];if(src)return src;var h=0,k=key(w);for(var q=0;q<k.length;q++)h=(h*31+k.charCodeAt(q))>>>0;return POOL[h%POOL.length]}
+  function speak(w){try{var s=window.speechSynthesis;if(!s)return;s.cancel();var u=new SpeechSynthesisUtterance(String(w));u.lang='en-US';u.rate=.85;s.speak(u)}catch(e){}}
+  function build(){
+    var panel=document.getElementById('ws-res');if(!panel)return;
+    var rows=panel.querySelectorAll('.ws-row');if(!rows.length)return;
+    var s=location.hash+'|'+rows.length;
+    if(s===sig&&document.getElementById('fd-allcards'))return;
+    var host=document.getElementById('fd-allcards');
+    if(!host){host=document.createElement('div');host.id='fd-allcards';host.className='fd-allcards'}
+    if(host.parentNode!==panel.parentNode||host.previousElementSibling!==panel)panel.parentNode.insertBefore(host,panel.nextSibling);
+    host.innerHTML='';
+    var h=document.createElement('h3');h.className='fd-allcards-h';h.textContent='كروت كل الكلمات ('+rows.length+')';host.appendChild(h);
+    var grid=document.createElement('div');grid.className='hub-cards';host.appendChild(grid);
+    for(var i=0;i<rows.length;i++){
+      var en=rows[i].querySelector('.ws-en'),ar=rows[i].querySelector('.ws-ar');
+      var word=en?en.textContent.trim():'';if(!word)continue;
+      var card=document.createElement('div');card.className='hub-card hub-blue';
+      var face=document.createElement('button');face.type='button';face.className='hub-card-face';
+      var span=document.createElement('span');
+      var img=document.createElement('img');img.className='hub-em';img.alt='';img.setAttribute('loading','lazy');img.src='/emoji/'+shape(word);
+      var br=document.createElement('br');
+      var bdi=document.createElement('bdi');bdi.setAttribute('dir','ltr');bdi.className='hub-word';bdi.textContent=word;
+      span.appendChild(img);span.appendChild(br);span.appendChild(bdi);face.appendChild(span);card.appendChild(face);
+      if(ar&&ar.textContent.trim()){var d=document.createElement('div');d.className='fd-ar';d.textContent=ar.textContent.trim();card.appendChild(d)}
+      var b=document.createElement('button');b.type='button';b.className='hub-listen';b.textContent='اسمع';
+      b.setAttribute('data-w',word);card.appendChild(b);
+      grid.appendChild(card);
+    }
+    host.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.hub-listen');if(t)speak(t.getAttribute('data-w'))});
+    sig=s;
+  }
+  fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d;build()}).catch(function(){});
+  setInterval(build,900);
+  window.addEventListener('hashchange',function(){sig='';setTimeout(build,900)});
+  setTimeout(build,1500);
 })();
 </script>
 </body></html>
