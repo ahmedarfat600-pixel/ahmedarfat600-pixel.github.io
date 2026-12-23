@@ -373,8 +373,12 @@ html.page-scrolled .dark-toggle,html.page-scrolled #fx-tg{opacity:0;pointer-even
    is clipped on a phone; the chips themselves are untouched */
 .hub-subnav{flex-wrap:wrap!important;overflow-x:visible!important;row-gap:6px}
 
-/* the grade pill row wraps too, so «خامسة ابتدائي» is not cut off at the left edge */
-.hub-nav2-row{flex-wrap:wrap!important;overflow-x:visible!important;row-gap:6px}
+/* he wants the grade strip in ONE row he pulls sideways, exactly like the home strip.
+   Same class, same recipe as the app's own row: flex, overflow-x:auto, flex:none chips,
+   hidden scrollbar, edge cut. No wrap, no shrink, no visible scrollbar. */
+.hub-nav2-row{flex-wrap:nowrap!important;overflow-x:auto!important;row-gap:0!important;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.hub-nav2-row::-webkit-scrollbar{display:none;width:0;height:0}
+.hub-nav2-row>*{flex:0 0 auto!important}
 
 /* tighten the two chip rows so a hub shows its first card without scrolling on a phone:
    the pills size to their own text, the rows lose their spare vertical space */
