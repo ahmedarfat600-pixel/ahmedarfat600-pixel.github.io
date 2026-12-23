@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v604';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v605';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -903,8 +903,6 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var idx=Array.prototype.indexOf.call(row.children,chip);
     if(idx<0)return;
     var base=unitBase(); if(!base)return;
-    if(ev.type==='touchend'){_tapped=true;setTimeout(function(){_tapped=false},600);}
-    if(ev.type==='click'&&_tapped)return;
     try{history.replaceState(null,'',base+'?u='+(idx+1));}catch(e){}
     setTimeout(function(){try{apply()}catch(e){}},40);
   }
