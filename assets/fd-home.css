@@ -411,3 +411,5 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 10px 0 0 #fff,0 16px 16px -14px rgba
 .fd-map,.fd-book-body{padding-top:12px}
 /* a pill at a row's edge keeps its colour and only its outer border softens */
 .hub-nav2-row,.hub-subnav{-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0,rgba(0,0,0,1) 8px,rgba(0,0,0,1) 100%)!important;mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0,rgba(0,0,0,1) 8px,rgba(0,0,0,1) 100%)!important}
+/* the bar's wrapper is the same surface as the bar itself, so the header has no inner panel edge */
+.fd-dark :has(> .hub-nav2){background:var(--fd-bg)!important}
