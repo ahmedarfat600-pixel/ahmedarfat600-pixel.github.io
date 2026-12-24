@@ -377,3 +377,7 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-map .hub-chips{gap:6px!important}
 /* seven short unit chips wrap to a second line rather than hiding a unit behind the edge */
 .fd-map .hub-chips{flex-wrap:wrap!important;overflow-x:visible!important;mask-image:none!important;-webkit-mask-image:none!important}
+
+/* the grade map's unit row wraps to a second line: no mask, no clipped number */
+.fd-map .hub-chips[data-fdwrapr="1"]{-webkit-mask-image:none!important;mask-image:none!important;flex-wrap:wrap!important;overflow-x:visible!important;justify-content:flex-start!important;row-gap:8px!important;padding-inline-start:14px!important;padding-inline-end:14px!important}
+.fd-map .hub-chips[data-fdwrapr="1"]>*{scroll-snap-align:none!important}

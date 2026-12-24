@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v653';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v654';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -957,6 +957,17 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     for(var i=0;i<rows.length;i++){
       var r=rows[i];
       if(getComputedStyle(r).display==='none')continue;
+      /* the grade map's unit row wraps instead of scrolling: a scrolling row hides a
+         whole unit number behind the edge, and the map must show every unit it has */
+      if(r.getAttribute('data-fdwrapr')==='1'){
+        r.style.setProperty('display','flex','important');
+        r.style.setProperty('flex-wrap','wrap','important');
+        r.style.setProperty('overflow-x','visible','important');
+        r.style.setProperty('justify-content','flex-start','important');
+        r.style.setProperty('row-gap','8px','important');
+        r.style.setProperty('white-space','normal','important');
+        continue;
+      }
       if(r.getAttribute('data-fdstrip')!=='1'){
         r.setAttribute('data-fdstrip','1');
         r.style.setProperty('display','flex','important');
