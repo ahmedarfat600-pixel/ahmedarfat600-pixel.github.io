@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v701';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=701"></script>
+<script>window.__V='fasluna-v702';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=702"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1666,7 +1666,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     });
   }
   function qBlock(box,item,key){
-    var wrap=h('div');wrap.style.margin='10px 0';
+    var wrap=h('div');wrap.style.margin='10px 0';wrap.setAttribute('data-q','1');
     var q=h('div');q.style.fontWeight='700';q.style.lineHeight='1.8';q.dir='ltr';q.style.textAlign='left';q.style.whiteSpace='normal';q.textContent=item.q||'';wrap.appendChild(q);
     var opts=h('div');opts.style.display='grid';opts.style.gap='8px';
     var shorts=(Array.isArray(item.o)?item.o:[item.o]).every(function(o){return String(o||'').length<=16});
@@ -1706,12 +1706,12 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
         var lh=h('h4','fd-sec-h');lh.textContent=lab;wrap.appendChild(lh);
         var ex=pick(D.e,u,l);
         if(ex.length){var t=h('div','fd-sec-h');t.style.fontSize='12.5px';t.textContent='تعبيرات';wrap.appendChild(t);
-          ex.forEach(function(x){var r=h('div');r.style.margin='2px 0 6px';var a=en(x.en||'');a.style.fontWeight='700';r.appendChild(a);if(x.ar){var ar=h('div');ar.textContent=x.ar;ar.style.color='var(--fd-ink-soft)';r.appendChild(ar)}wrap.appendChild(r)})}
+          ex.forEach(function(x){var r=h('div');r.setAttribute('data-e','1');r.style.margin='2px 0 6px';var a=en(x.en||'');a.style.fontWeight='700';r.appendChild(a);if(x.ar){var ar=h('div');ar.textContent=x.ar;ar.style.color='var(--fd-ink-soft)';r.appendChild(ar)}wrap.appendChild(r)})}
         var df=pick(D.d,u,l);
         if(df.length){var t2=h('div','fd-sec-h');t2.style.fontSize='12.5px';t2.textContent='تعريفات';wrap.appendChild(t2);
-          df.forEach(function(x){var r=h('div');r.style.margin='2px 0 6px';var b=h('b');b.dir='ltr';b.textContent=x.word||'';r.appendChild(b);r.appendChild(txt(' — '+(x.def_ar||'')));wrap.appendChild(r)})}
+          df.forEach(function(x){var r=h('div');r.setAttribute('data-d','1');r.style.margin='2px 0 6px';var b=h('b');b.dir='ltr';b.textContent=x.word||'';r.appendChild(b);r.appendChild(txt(' — '+(x.def_ar||'')));wrap.appendChild(r)})}
         var ps=pick(D.p,u,l);
-        ps.forEach(function(x){var d=h('div');d.style.margin='8px 0';
+        ps.forEach(function(x){var d=h('div');d.setAttribute('data-p','1');d.style.margin='8px 0';
           var t3=h('div');t3.style.fontWeight='700';t3.dir='ltr';t3.style.textAlign='left';t3.style.whiteSpace='normal';
           t3.textContent=(x.t||x.section||'قطعة');d.appendChild(t3);
           /* القطعة بتيجي سطر سطر في الملف، وكل سطر بيتطبع لوحده زي الكتاب */
