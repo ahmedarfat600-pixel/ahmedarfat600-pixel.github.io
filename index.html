@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v704';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=704"></script>
+<script>window.__V='fasluna-v705';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=705"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1707,7 +1707,12 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
       nums.forEach(function(l){
         var lab=(l==='0')?'تمارين عامة على الوحدة':(/^review$/i.test(l)?'مراجعة':(/\d+-\d+/.test(l)?('دروس '+l):('درس '+l)));
+        /* اسم الدرس من الكتاب نفسه: القسم اللي أسئلته ونصوصه مكتوبة تحته */
+        var secNames={};
+        ['q','p','l','e','d'].forEach(function(k){pick(D[k],u,l).forEach(function(x){var sn=String(x.section||'').trim();if(sn)secNames[sn]=(secNames[sn]||0)+1})});
+        var best=Object.keys(secNames).sort(function(a,b){return secNames[b]-secNames[a]})[0];
         var lh=h('h4','fd-sec-h');lh.textContent=lab;wrap.appendChild(lh);
+        if(best){var ln2=h('div');ln2.dir='ltr';ln2.style.textAlign='left';ln2.style.color='var(--fd-ink-soft)';ln2.style.fontSize='12.5px';ln2.style.margin='-2px 0 6px';ln2.textContent=best;wrap.appendChild(ln2)}
         var ex=pick(D.e,u,l);
         if(ex.length){var t=h('div','fd-sec-h');t.style.fontSize='12.5px';t.textContent='تعبيرات';wrap.appendChild(t);
           ex.forEach(function(x){var r=h('div');r.setAttribute('data-e','1');r.style.margin='2px 0 6px';var a=en(x.en||'');a.style.fontWeight='700';r.appendChild(a);if(x.ar){var ar=h('div');ar.textContent=x.ar;ar.style.color='var(--fd-ink-soft)';r.appendChild(ar)}wrap.appendChild(r)})}
@@ -1744,6 +1749,23 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       body.appendChild(wrap);
     });
   }
+  /* عدّاد القياس: بيفتح كل الدفعات مرة واحدة، وبعدين بيقارن اللي في الملف باللي في الصفحة */
+  window.__bookCounts=function(){
+    var guard=0;
+    while(guard++<500){
+      var m=[].slice.call(document.querySelectorAll('#fd-book [data-lessons] button')).filter(function(b){return b.textContent.trim()==='المزيد'});
+      if(!m.length)break;
+      m.forEach(function(b){b.click()});
+    }
+    var g=grade(),D=DATA[g];if(!D)return null;
+    var box=document.getElementById('fd-book');var on=box&&box.querySelector('.hub-chip.is-on');
+    var u=on?on.getAttribute('data-u'):null;
+    function n(list){return (list||[]).filter(function(x){return String(x.u)===String(u)}).length}
+    var L=document.querySelector('#fd-book [data-lessons]');
+    return {unit:u,data:{q:n(D.q),p:n(D.p),e:n(D.e),d:n(D.d)},
+            rendered:{q:L?L.querySelectorAll('[data-q]').length:0,p:L?L.querySelectorAll('[data-p]').length:0,
+                      e:L?L.querySelectorAll('[data-e]').length:0,d:L?L.querySelectorAll('[data-d]').length:0}};
+  };
   var t=setInterval(function(){try{paintLessons()}catch(e){}},1200);
   window.addEventListener('hashchange',function(){last='';setTimeout(paintLessons,900)});
 })();
