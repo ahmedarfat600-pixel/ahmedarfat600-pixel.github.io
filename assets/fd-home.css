@@ -386,3 +386,14 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-unitlist .fgroup > #fd-map-native,
 .fd-gradelist .fgroup > #fd-map-native,
 .fd-unitscreen .fgroup > #fd-map-native{display:block!important;visibility:visible!important}
+
+/* prep1's map: the sections are the page, not hidden rows behind a title */
+.fd-prep1map .fd-gradelist .fgroup > .fpara,
+.fd-prep1map .fd-gradelist .fgroup > .hub-lessons,
+.fd-prep1map .fd-gradelist .fgroup > .fcallout{display:block!important;height:auto!important;visibility:visible!important}
+/* and the lesson cards read in dark: dark surface, light ink, accent kept on the number */
+.fd-dark .hub-lesson{background:#1a1230!important;background-image:none!important;color:var(--fd-ink)!important;border:1px solid rgba(255,255,255,.16)!important;box-shadow:var(--fd-shadow)!important}
+.fd-dark .hub-lesson .hub-en{color:#ffffff!important}
+.fd-dark .hub-lesson span{color:var(--fd-ink-soft)!important}
+.fd-dark .hub-lesson .hub-badge{background:#2b1d55!important;color:#fff!important;border-color:rgba(255,255,255,.22)!important}
+.fd-dark .hub-lessons .hub-lesson strong{color:#fff!important}

@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v692';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=692"></script>
+<script>window.__V='fasluna-v693';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=693"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1613,6 +1613,19 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   setInterval(build,1100);
   window.addEventListener('hashchange',function(){busy='';var h=document.getElementById('fd-book');if(h)h.remove();setTimeout(build,600)});
   setTimeout(build,1500);
+})();
+</script>
+<script>
+/* prep1's curriculum map is the app's own content, and a rule of ours was hiding it:
+   on this screen the sections are the page, so they are let back in and marked. */
+(function(){
+  function mark(){
+    var h=(location.hash||'');
+    var on=/^#\/prep1\/?$/.test(h);
+    document.body.classList.toggle('fd-prep1map',on);
+  }
+  window.addEventListener('hashchange',mark);
+  setTimeout(mark,600);setInterval(mark,1500);
 })();
 </script>
 <script>
