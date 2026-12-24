@@ -2000,7 +2000,7 @@ function nv(p){
       G.map(function(x){return e.jsx("button",{type:"button",className:"hub-g"+(x.k===g?" is-on":""),"data-k":x.k,"aria-pressed":x.k===g,onClick:function(){setG(x.k)},children:x.label},x.k)})
     ]}),
     e.jsxs("div",{className:"hub-nav2-row hub-sub",children:[
-      sub.map(function(i){return e.jsx(L,{to:i.to,end:i.end,children:i.label},i.to)}),
+      sub.map(function(i){return e.jsx(L,{to:i.to,end:i.end,children:i.label===cur.label?"كل "+i.label:i.label},i.to)}),
       g==="m"?e.jsx("a",{href:"/students.html",children:"سجل الطلاب"}):null,
       e.jsx(ns,{})
     ]})
