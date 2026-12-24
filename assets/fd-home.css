@@ -404,9 +404,9 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 
 /* the header is one surface: the two sticky bars share the page colour, no per-row panels, and a single opaque band under the whole header so nothing shows as a hard slice behind it */
 .fd-dark .hub-nav2,.fd-dark .hub-subnav{background:var(--fd-bg)!important;box-shadow:none!important}
-.fd-dark .hub-subnav{box-shadow:0 10px 0 0 var(--fd-bg),0 16px 16px -14px rgba(0,0,0,.85)!important}
+.fd-dark .hub-subnav{box-shadow:0 16px 0 0 var(--fd-bg),0 20px 18px -14px rgba(0,0,0,.85)!important}
 body:not(.fd-dark) .hub-nav2,body:not(.fd-dark) .hub-subnav{background:#fff!important;box-shadow:none!important}
-body:not(.fd-dark) .hub-subnav{box-shadow:0 10px 0 0 #fff,0 16px 16px -14px rgba(20,10,50,.14)!important}
+body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba(20,10,50,.14)!important}
 /* the first thing under the header starts clear of its edge, so no chip looks tucked under the bar */
 .fd-map,.fd-book-body{padding-top:12px}
 /* a pill at a row's edge keeps its colour and only its outer border softens */
