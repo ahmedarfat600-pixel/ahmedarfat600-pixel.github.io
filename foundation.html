@@ -297,7 +297,7 @@ window.WB=WB; /* the sprite player reads the chosen level from here */
 var LEVELS=['A1','A2','B1','B2','C1','C2'];
 function xnav(active,lv){
   lv=lv||'A1';
-  var d=el('div','lvrow');d.style.margin='6px 0 10px';
+  var d=el('div','lvrow');d.style.margin='6px 0 10px';d.style.flexWrap='wrap';d.style.overflow='visible';
   [['الخريطة','','map'],['بنك الكلمات','#words/'+lv,'words'],['الجرامر','#grammar/'+lv,'grammar'],['العيادة','#clinic/'+lv,'clinic']].forEach(function(it){
     var b=txt('button','chip'+(it[2]===active?' on':''),it[0]);
     b.onclick=function(){location.hash=it[1]};
@@ -315,7 +315,7 @@ function iso(t){
   return s.replace(/\u0001/g,'&amp;').replace(/\u0002/g,'&lt;').replace(/\u0003/g,'&gt;');
 }
 function lvrow(lv,make){
-  var r=el('div','lvrow');
+  var r=el('div','lvrow');r.style.flexWrap='wrap';r.style.overflow='visible';
   LEVELS.forEach(function(x){var b=txt('button','chip'+(x===lv?' on':''),x);b.onclick=function(){make(x)};r.appendChild(b)});
   return r;
 }
@@ -328,7 +328,7 @@ function screenHead(app,title,active,lv,make){
   app.appendChild(back);app.appendChild(xnav(active,lv));app.appendChild(lvrow(lv,make));
 }
 function xnav2(active,lv){
-  var d=el('div','lvrow');d.style.margin='0 0 10px';
+  var d=el('div','lvrow');d.style.margin='0 0 10px';d.style.flexWrap='wrap';d.style.overflow='visible';
   [['القراءات','#readings/'+lv,'readings'],['الحوارات','#dialogues/'+lv,'dialogues'],['الألعاب','#games/'+lv,'games'],['بنك الأسئلة','#bank/'+lv,'bank']].forEach(function(it){
     var b=txt('button','chip'+(it[2]===active?' on':''),it[0]);
     b.onclick=function(){location.hash=it[1]};
