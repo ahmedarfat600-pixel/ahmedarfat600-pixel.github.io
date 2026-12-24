@@ -425,3 +425,5 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 #fd-units-native .hub-unit>div{text-align:right;width:100%;line-height:1.35}
 #fd-units-native .hub-unit .hub-en{font-size:15px!important}
 #fd-units-native .hub-unit span{font-size:12.5px!important}
+
+.fd-gradelist .fgroup > #fd-book-native,.fd-unitlist .fgroup > #fd-book-native,.fd-unitscreen .fgroup > #fd-book-native{display:block!important;visibility:visible!important}
