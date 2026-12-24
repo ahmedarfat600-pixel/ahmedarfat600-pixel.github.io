@@ -274,6 +274,10 @@ function route(){
     loadUnit(u).then(function(x){setUnit(u,x);renderLesson(ln)}).catch(unitErr);return}
   var mw=h.match(/^words(?:\/(A1|A2|B1|B2|C1|C2))?$/);
   if(mw){renderWords(mw[1]||'A1');return}
+  var mg=h.match(/^grammar(?:\/(A1|A2|B1|B2|C1|C2))?$/);
+  if(mg){renderGrammar(mg[1]||'A1');return}
+  var mc=h.match(/^clinic(?:\/(A1|A2|B1|B2|C1|C2))?$/);
+  if(mc){renderClinic(mc[1]||'A1');return}
   var m2=h.match(/^unit\/(\d+)$/);
   if(m2){var u2=+m2[1];
     loadUnit(u2).then(function(x){setUnit(u2,x);renderUnit()}).catch(unitErr);return}
@@ -283,6 +287,114 @@ function route(){
 /* ---------- word bank ---------- */
 var WB={level:'A1',rows:null,q:''};
 window.WB=WB; /* the sprite player reads the chosen level from here */
+/* ---------- grammar and clinic screens ---------- */
+var LEVELS=['A1','A2','B1','B2','C1','C2'];
+function xnav(active,lv){
+  lv=lv||'A1';
+  var d=el('div','lvrow');d.style.margin='6px 0 10px';
+  [['الخريطة','','map'],['بنك الكلمات','#words/'+lv,'words'],['الجرامر','#grammar/'+lv,'grammar'],['العيادة','#clinic/'+lv,'clinic']].forEach(function(it){
+    var b=txt('button','chip'+(it[2]===active?' on':''),it[0]);
+    b.onclick=function(){location.hash=it[1]};
+    d.appendChild(b);
+  });
+  return d;
+}
+function lvrow(lv,make){
+  var r=el('div','lvrow');
+  LEVELS.forEach(function(x){var b=txt('button','chip'+(x===lv?' on':''),x);b.onclick=function(){make(x)};r.appendChild(b)});
+  return r;
+}
+function screenHead(app,title,active,lv,make){
+  document.getElementById('scoreBar').classList.add('hide');
+  app.innerHTML='';
+  document.getElementById('hTitle').textContent=title;
+  var back=el('div','back');
+  var bb=txt('button','','→ الخريطة');bb.onclick=function(){location.hash=''};back.appendChild(bb);
+  app.appendChild(back);app.appendChild(xnav(active,lv));app.appendChild(lvrow(lv,make));
+}
+function renderGrammar(level){
+  var lv=level||'A1',app=document.getElementById('app');
+  screenHead(app,'الجرامر','grammar',lv,renderGrammar);
+  var lead=el('div','lead');
+  lead.appendChild(el('div','','<b>الجرامر — '+lv+'</b>'));
+  lead.appendChild(el('div','small','كل وحدة بشرح عربي وأمثلة وتمارين قصيرة، والإجابة بتيجي مع سببها بالعربي بعد ما تختار.'));
+  app.appendChild(lead);
+  var box=el('div','','بجيب الشرح…');app.appendChild(box);
+  fetch('/foundation/grammar-'+lv.toLowerCase()+'.json',{cache:'force-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+    box.innerHTML='';
+    (d.units||[]).forEach(function(u){
+      var h=el('div','lead');h.appendChild(el('div','','<b>وحدة '+(u.unit||'')+' — '+(u.title||'')+'</b>'));box.appendChild(h);
+      (u.lessons||[]).forEach(function(L){
+        var t=el('div','note');t.textContent=(L.type?L.type+' · ':'')+(L.name||'');box.appendChild(t);
+        (L.blocks||[]).forEach(function(b){
+          if(b.k==='intro'||b.k==='rule'||b.k==='note'){var p2=el('p','',b.t||'');box.appendChild(p2);return}
+          if(b.k==='sents'||b.k==='examples'){
+            var ul=el('div','');
+            (b.items||[]).forEach(function(x){
+              var r=el('div','');var en=txt('span','',' '+(x.en||''));en.setAttribute('dir','ltr');
+              var ar=txt('span','',' — '+(x.ar||''));
+              r.appendChild(txt('span','','•'));r.appendChild(en);r.appendChild(ar);ul.appendChild(r);
+            });
+            box.appendChild(ul);return;
+          }
+          if(b.k==='mcq'){
+            (b.items||[]).forEach(function(x){
+              var wrap=el('div','');wrap.style.margin='10px 0';
+              var q=txt('div','',x.q||'');q.style.fontWeight='700';wrap.appendChild(q);
+              if(x.ar){wrap.appendChild(el('div','small',x.ar))}
+              var opts=el('div','');var done=false;
+              (x.o||[]).forEach(function(o,i){
+                var b3=txt('button','opt',o);b3.onclick=function(){
+                  if(done)return;done=true;
+                  if(i===x.a){b3.classList.add('ok')}else{b3.classList.add('no');Array.prototype.forEach.call(opts.children,function(c,j){if(j===x.a)c.classList.add('ok')})}
+                  if(x.why){var w=el('div','note',x.why);wrap.appendChild(w)}
+                };
+                opts.appendChild(b3);
+              });
+              wrap.appendChild(opts);box.appendChild(wrap);
+            });
+            return;
+          }
+          if(b.t){box.appendChild(el('p','',b.t))}
+        });
+      });
+    });
+    if(!box.children.length)box.appendChild(el('p','note','الشرح لسه مش متاح للمستوى ده.'));
+  }).catch(function(){box.innerHTML='<p class="note">الشرح لسه مش متاح للمستوى ده.</p>'});
+}
+function renderClinic(level){
+  var lv=level||'A1',app=document.getElementById('app');
+  screenHead(app,'العيادة','clinic',lv,renderClinic);
+  var lead=el('div','lead');
+  lead.appendChild(el('div','','<b>عيادة الأخطاء — '+lv+'</b>'));
+  lead.appendChild(el('div','small','جملة غلط، واختار التصحيح. السبب بالعربي بيظهر بعد ما تجاوب.'));
+  app.appendChild(lead);
+  var box=el('div','','بجيب الأسئلة…');app.appendChild(box);
+  fetch('/foundation/clinic-'+lv.toLowerCase()+'.json',{cache:'force-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+    box.innerHTML='';
+    (d.units||[]).forEach(function(u){
+      var h=el('div','lead');h.appendChild(el('div','','<b>وحدة '+(u.unit||'')+' — '+(u.title||'')+'</b>'));box.appendChild(h);
+      (u.items||[]).forEach(function(it){
+        var wrap=el('div','');wrap.style.margin='12px 0';
+        var bad=txt('div','','✗ '+(it.wrong||''));bad.setAttribute('dir','ltr');bad.style.fontWeight='700';wrap.appendChild(bad);
+        if(it.ar){wrap.appendChild(el('div','small',it.ar))}
+        var opts=el('div','');var done=false;
+        (it.options||[]).forEach(function(o){
+          var b4=txt('button','opt',o);b4.setAttribute('dir','ltr');
+          b4.onclick=function(){
+            if(done)return;done=true;
+            if(o===it.answer){b4.classList.add('ok')}else{b4.classList.add('no');Array.prototype.forEach.call(opts.children,function(c){if(c.textContent===it.answer)c.classList.add('ok')})}
+            if(it.explanation){wrap.appendChild(el('div','note',it.explanation))}
+          };
+          opts.appendChild(b4);
+        });
+        wrap.appendChild(opts);box.appendChild(wrap);
+      });
+    });
+    if(!box.children.length)box.appendChild(el('p','note','الأسئلة لسه مش متاحة للمستوى ده.'));
+  }).catch(function(){box.innerHTML='<p class="note">الأسئلة لسه مش متاحة للمستوى ده.</p>'});
+}
+
 function renderWords(level){
   document.getElementById('scoreBar').classList.add('hide');
   WB.level=level||'A1';WB.q='';
@@ -294,6 +406,7 @@ function renderWords(level){
   var lead=el('div','lead');
   lead.appendChild(el('div','','<b>بنك الكلمات</b> — 9,346 كلمة من A1 لـ C2.'));
   lead.appendChild(el('div','small','اختار المستوى واكتب أي كلمة عربي أو إنجليزي. اللي جنبه 🔊 عنده تسجيل صوتي؛ الباقي بيتقرأ ويتكتب.'));
+  app.appendChild(xnav('words',WB.level));
   app.appendChild(lead);
   var row=el('div','lvrow');
   ['A1','A2','B1','B2','C1','C2'].forEach(function(lv){
