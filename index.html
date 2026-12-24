@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v651';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v652';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1509,6 +1509,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
           });
         }
       }
+      d.units.sort(function(a,b){var x=(a.u==null||a.u==='')?0:a.u,y=(b.u==null||b.u==='')?0:b.u;if(x===0)return 1;if(y===0)return -1;return x-y});
       d.units.forEach(function(un,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange'+(i===0?' is-on':'');
         b.textContent=(un.u||i+1)+' · '+((un.vocab||[]).length);
