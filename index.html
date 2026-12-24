@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v709';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=709"></script>
+<script>window.__V='fasluna-v710';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=710"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1783,27 +1783,27 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
 })();
 </script>
 <script>
-/* a row that scrolls shows its cut-off end as a whole pill or not at all: the row settles so a pill boundary sits on the edge */
+/* each row rests at its own start; only a row the reader has actually scrolled settles onto a pill boundary afterwards */
 (function(){
-  var last={};
-  function mark(e){try{last[e.currentTarget.__k]=Date.now()}catch(x){}}
-  function snapRow(row,i){
-    if(!row||row.scrollWidth<=row.clientWidth+2)return;
-    var k=i+':'+(row.className||'');
-    row.__k=k;if(!row.__sc){row.__sc=1;row.addEventListener('scroll',mark,{passive:true})}
-    if(last[k]&&Date.now()-last[k]<1500)return;
+  var now=function(){return Date.now()};
+  function wire(row){
+    if(row.__w)return;row.__w=1;
+    row.addEventListener('scroll',function(){row.__t=now();row.__u=1},{passive:true});
+    row.addEventListener('touchstart',function(){row.__u=1},{passive:true});
+    row.addEventListener('wheel',function(){row.__u=1},{passive:true});
+  }
+  function settle(row){
+    wire(row);
+    if(!row.__u){if(row.scrollLeft!==0)row.scrollLeft=0;return}
+    if(now()-(row.__t||0)<800)return;
+    if(row.scrollWidth<=row.clientWidth+2)return;
     var r=row.getBoundingClientRect();
     for(var j=0;j<row.children.length;j++){
       var b=row.children[j].getBoundingClientRect();
-      if(b.width&&b.left<r.left-1&&b.right>r.left+1){
-        row.scrollLeft-=(b.right-r.left);
-        last[k]=Date.now();
-        return;
-      }
+      if(b.width&&b.left<r.left-1&&b.right>r.left+1){row.scrollLeft-=(b.right-r.left);row.__t=now();return}
     }
   }
-  function all(){var rows=document.querySelectorAll('.hub-nav2-row,.hub-subnav');for(var i=0;i<rows.length;i++)snapRow(rows[i],i)}
-  setInterval(all,1200);
+  setInterval(function(){var rows=document.querySelectorAll('.hub-nav2-row,.hub-subnav');for(var i=0;i<rows.length;i++)settle(rows[i])},900);
 })();
 </script>
 </body></html>
