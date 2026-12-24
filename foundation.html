@@ -299,6 +299,13 @@ function xnav(active,lv){
   });
   return d;
 }
+/* أي كلمة إنجليزي جوه جملة عربي بتتحط في عنصر لوحدها اتجاهه ltr ومعزول،
+   عشان تتنطق وتتقري من الشمال لليمين وجملة العربي تفضل متماسكة حواليها. */
+function iso(t){
+  var s=String(t==null?'':t).replace(/&/g,'\u0001').replace(/</g,'\u0002').replace(/>/g,'\u0003');
+  s=s.replace(/([A-Za-z][A-Za-z0-9'\u2019\-\/\.\,\;\:!\?\(\)\s]*[A-Za-z0-9\.!\?\)]|[A-Za-z])/g,function(m){return '<bdi dir="ltr" style="unicode-bidi:isolate">'+m+'</bdi>'});
+  return s.replace(/\u0001/g,'&amp;').replace(/\u0002/g,'&lt;').replace(/\u0003/g,'&gt;');
+}
 function lvrow(lv,make){
   var r=el('div','lvrow');
   LEVELS.forEach(function(x){var b=txt('button','chip'+(x===lv?' on':''),x);b.onclick=function(){make(x)};r.appendChild(b)});
@@ -325,29 +332,34 @@ function renderGrammar(level){
     (d.units||[]).forEach(function(u){
       var h=el('div','lead');h.appendChild(el('div','','<b>وحدة '+(u.unit||'')+' — '+(u.title||'')+'</b>'));box.appendChild(h);
       (u.lessons||[]).forEach(function(L){
-        var t=el('div','note');t.textContent=(L.type?L.type+' · ':'')+(L.name||'');box.appendChild(t);
+        var t=el('div','note',iso((L.type?L.type+' · ':'')+(L.name||'')));
+        t.style.whiteSpace='normal';t.style.overflow='visible';t.style.textOverflow='clip';t.style.lineHeight='1.8';
+        box.appendChild(t);
         (L.blocks||[]).forEach(function(b){
-          if(b.k==='intro'||b.k==='rule'||b.k==='note'){var p2=el('p','',b.t||'');box.appendChild(p2);return}
+          if(b.k==='intro'||b.k==='rule'||b.k==='note'){var p2=el('p','',iso(b.t||''));p2.style.lineHeight='1.9';box.appendChild(p2);return}
           if(b.k==='sents'||b.k==='examples'){
             var ul=el('div','');
             (b.items||[]).forEach(function(x){
-              var r=el('div','');var en=txt('span','',' '+(x.en||''));en.setAttribute('dir','ltr');
-              var ar=txt('span','',' — '+(x.ar||''));
-              r.appendChild(txt('span','','•'));r.appendChild(en);r.appendChild(ar);ul.appendChild(r);
+              var r=el('div','');r.style.margin='4px 0 8px';
+              var en=el('div','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(x.en||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</bdi>');
+              en.setAttribute('dir','ltr');en.style.textAlign='left';
+              r.appendChild(en);
+              if(x.ar){var ar=txt('div','',x.ar);ar.style.color='var(--mut)';r.appendChild(ar)}
+              ul.appendChild(r);
             });
             box.appendChild(ul);return;
           }
           if(b.k==='mcq'){
             (b.items||[]).forEach(function(x){
               var wrap=el('div','');wrap.style.margin='10px 0';
-              var q=txt('div','',x.q||'');q.style.fontWeight='700';wrap.appendChild(q);
+              var q=el('div','',iso(x.q||''));q.style.fontWeight='700';q.style.lineHeight='1.8';wrap.appendChild(q);
               if(x.ar){wrap.appendChild(el('div','small',x.ar))}
               var opts=el('div','');var done=false;
               (x.o||[]).forEach(function(o,i){
                 var b3=txt('button','opt',o);b3.onclick=function(){
                   if(done)return;done=true;
                   if(i===x.a){b3.classList.add('ok')}else{b3.classList.add('no');Array.prototype.forEach.call(opts.children,function(c,j){if(j===x.a)c.classList.add('ok')})}
-                  if(x.why){var w=el('div','note',x.why);wrap.appendChild(w)}
+                  if(x.why){var w=el('div','note',iso(x.why));w.style.lineHeight='1.8';wrap.appendChild(w)}
                 };
                 opts.appendChild(b3);
               });
@@ -384,7 +396,7 @@ function renderClinic(level){
           b4.onclick=function(){
             if(done)return;done=true;
             if(o===it.answer){b4.classList.add('ok')}else{b4.classList.add('no');Array.prototype.forEach.call(opts.children,function(c){if(c.textContent===it.answer)c.classList.add('ok')})}
-            if(it.explanation){wrap.appendChild(el('div','note',it.explanation))}
+            if(it.explanation){var ex=el('div','note',iso(it.explanation));ex.style.lineHeight='1.8';wrap.appendChild(ex)}
           };
           opts.appendChild(b4);
         });
