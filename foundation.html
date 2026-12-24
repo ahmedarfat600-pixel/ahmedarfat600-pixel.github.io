@@ -284,6 +284,10 @@ function route(){
   if(mr){renderReadings(mr[1]||'A1');return}
   var md=h.match(/^dialogues(?:\/(A1|A2|B1|B2|C1|C2))?$/);
   if(md){renderDialogues(md[1]||'A1');return}
+  var mgm=h.match(/^games(?:\/(A1|A2|B1|B2|C1|C2))?$/);
+  if(mgm){renderGames(mgm[1]||'A1');return}
+  var mb=h.match(/^bank(?:\/(A1|A2|B1|B2|C1|C2))?$/);
+  if(mb){renderBank(mb[1]||'A1');return}
   var m2=h.match(/^unit\/(\d+)$/);
   if(m2){var u2=+m2[1];
     loadUnit(u2).then(function(x){setUnit(u2,x);renderUnit()}).catch(unitErr);return}
@@ -295,24 +299,17 @@ var WB={level:'A1',rows:null,q:''};
 window.WB=WB; /* the sprite player reads the chosen level from here */
 /* ---------- grammar and clinic screens ---------- */
 var LEVELS=['A1','A2','B1','B2','C1','C2'];
-function xnav(active,lv){
+/* شريط واحد لكل الأقسام بترتيب ثابت، وبيلف على سطرين بدل ما يتقطع */
+var SECTIONS=[['الخريطة','','map'],['بنك الكلمات','words','words'],['الجرامر','grammar','grammar'],['العيادة','clinic','clinic'],['القراءات','readings','readings'],['الحوارات','dialogues','dialogues'],['الألعاب','games','games'],['بنك الأسئلة','bank','bank']];
+function sections(active,lv){
   lv=lv||'A1';
-  var d=el('div','lvrow');d.style.margin='6px 0 10px';d.style.flexWrap='wrap';d.style.overflow='visible';
-  [['الخريطة','','map'],['بنك الكلمات','#words/'+lv,'words'],['الجرامر','#grammar/'+lv,'grammar'],['العيادة','#clinic/'+lv,'clinic']].forEach(function(it){
+  var d=el('div','lvrow');d.style.margin='6px 0 4px';d.style.flexWrap='wrap';d.style.overflow='visible';
+  SECTIONS.forEach(function(it){
     var b=txt('button','chip'+(it[2]===active?' on':''),it[0]);
-    b.onclick=function(){location.hash=it[1]};
+    b.onclick=function(){location.hash=it[1]?('#'+it[1]+'/'+lv):''};
     d.appendChild(b);
   });
   return d;
-}
-/* أي كلمة إنجليزي جوه جملة عربي بتتحط في عنصر لوحدها اتجاهه ltr ومعزول،
-   عشان تتنطق وتتقري من الشمال لليمين وجملة العربي تفضل متماسكة حواليها. */
-function iso(t){
-  var s=String(t==null?'':t).replace(/&/g,'\u0001').replace(/</g,'\u0002').replace(/>/g,'\u0003');
-  /* فاصلة عربي بين كلمتين إنجليزي بتبان كعلامة معلقة، فبتبقى فاصلة إنجليزي عادية */
-  s=s.replace(/([A-Za-z0-9])\s*\u060C\s*([A-Za-z])/g,'$1, $2');
-  s=s.replace(/([_A-Za-z][A-Za-z0-9'\u2019\-\/\.\,\;\:!\?\(\)\_\+\=\"\s]*[A-Za-z0-9\.!\?\)\_\"])/g,function(m){return '<bdi dir="ltr" style="unicode-bidi:isolate">'+m+'</bdi>'});
-  return s.replace(/\u0001/g,'&amp;').replace(/\u0002/g,'&lt;').replace(/\u0003/g,'&gt;');
 }
 function lvrow(lv,make){
   var r=el('div','lvrow');r.style.flexWrap='wrap';r.style.overflow='visible';
@@ -323,18 +320,7 @@ function screenHead(app,title,active,lv,make){
   document.getElementById('scoreBar').classList.add('hide');
   app.innerHTML='';
   document.getElementById('hTitle').textContent=title;
-  var back=el('div','back');
-  var bb=txt('button','','→ الخريطة');bb.onclick=function(){location.hash=''};back.appendChild(bb);
-  app.appendChild(back);app.appendChild(xnav(active,lv));app.appendChild(lvrow(lv,make));
-}
-function xnav2(active,lv){
-  var d=el('div','lvrow');d.style.margin='0 0 10px';d.style.flexWrap='wrap';d.style.overflow='visible';
-  [['القراءات','#readings/'+lv,'readings'],['الحوارات','#dialogues/'+lv,'dialogues'],['الألعاب','#games/'+lv,'games'],['بنك الأسئلة','#bank/'+lv,'bank']].forEach(function(it){
-    var b=txt('button','chip'+(it[2]===active?' on':''),it[0]);
-    b.onclick=function(){location.hash=it[1]};
-    d.appendChild(b);
-  });
-  return d;
+  app.appendChild(sections(active,lv));app.appendChild(lvrow(lv,make));
 }
 function qBlock(box,q){
   var wrap=el('div','');wrap.style.margin='10px 0';
@@ -356,10 +342,56 @@ function enBlock(t){
   d.setAttribute('dir','ltr');d.style.textAlign='left';d.style.lineHeight='1.9';d.style.whiteSpace='normal';
   return d;
 }
+function pager(box,rows,step){
+  var shown=0;
+  var more=txt('button','btn','المزيد');more.style.margin='10px 0';
+  function draw(){
+    var end=Math.min(shown+step,rows.length);
+    for(var i=shown;i<end;i++)qBlock(box,rows[i]);
+    shown=end;
+    if(shown>=rows.length){if(more.parentNode)more.parentNode.removeChild(more)}
+  }
+  more.onclick=draw;box.appendChild(more);draw();
+}
+function renderGames(level){
+  var lv=level||'A1',app=document.getElementById('app');
+  screenHead(app,'الألعاب','games',lv,renderGames);
+  var lead=el('div','lead');
+  lead.appendChild(el('div','','<b>أسئلة الألعاب — '+lv+'</b>'));
+  lead.appendChild(el('div','small','كل لعبة بأسئلتها، والسبب بالعربي بيظهر بعد ما تختار.'));
+  app.appendChild(lead);
+  var box=el('div','','بجيب الأسئلة…');app.appendChild(box);
+  fetch('/foundation/games-questions.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(all){
+    box.innerHTML='';var total=0;
+    Object.keys(all||{}).forEach(function(name){
+      var rows=(all[name]||[]).filter(function(x){return String(x.level||'').toUpperCase()===lv});
+      if(!rows.length)return;
+      total+=rows.length;
+      var h=el('div','lead');h.appendChild(el('div','','<b>'+iso(name)+' — '+rows.length+' سؤال</b>'));box.appendChild(h);
+      pager(box,rows,6);
+    });
+    if(!total)box.appendChild(el('p','note','مفيش أسئلة للمستوى ده.'));
+  }).catch(function(){box.innerHTML='<p class="note">مش قادر أجيب أسئلة الألعاب دلوقتي.</p>'});
+}
+function renderBank(level){
+  var lv=level||'A1',app=document.getElementById('app');
+  screenHead(app,'بنك الأسئلة','bank',lv,renderBank);
+  var lead=el('div','lead');
+  lead.appendChild(el('div','','<b>بنك الأسئلة — '+lv+'</b>'));
+  lead.appendChild(el('div','small','أسئلة متنوعة على المستوى، والإجابة الصح والسبب بالعربي بيظهروا بعد ما تجاوب.'));
+  app.appendChild(lead);
+  var box=el('div','','بجيب الأسئلة…');app.appendChild(box);
+  fetch('/foundation/question-bank.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(all){
+    var rows=(all||[]).filter(function(x){return String(x.level||'').toUpperCase()===lv});
+    box.innerHTML='';
+    if(!rows.length){box.appendChild(el('p','note','مفيش أسئلة للمستوى ده.'));return}
+    var cnt=el('div','wcount','المستوى '+lv+' · '+rows.length+' سؤال');box.appendChild(cnt);
+    pager(box,rows,20);
+  }).catch(function(){box.innerHTML='<p class="note">مش قادر أجيب بنك الأسئلة دلوقتي.</p>'});
+}
 function renderReadings(level){
   var lv=level||'A1',app=document.getElementById('app');
   screenHead(app,'القراءات','readings',lv,renderReadings);
-  app.appendChild(xnav2('readings',lv));
   var lead=el('div','lead');
   lead.appendChild(el('div','','<b>القراءات — '+lv+'</b>'));
   lead.appendChild(el('div','small','نص قصير، كلماته بمعناها العربي، وبعده ثلاثة أسئلة والسبب بالعربي بعد الإجابة.'));
@@ -384,7 +416,6 @@ function renderReadings(level){
 function renderDialogues(level){
   var lv=level||'A1',app=document.getElementById('app');
   screenHead(app,'الحوارات','dialogues',lv,renderDialogues);
-  app.appendChild(xnav2('dialogues',lv));
   var lead=el('div','lead');
   lead.appendChild(el('div','','<b>الحوارات — '+lv+'</b>'));
   lead.appendChild(el('div','small','موقف بالعربي، الحوار سطر سطر، عبارات بمعناها، وأسئلة على الحوار.'));
@@ -399,7 +430,7 @@ function renderDialogues(level){
       if(D.situation_ar){var si=el('div','small',D.situation_ar);si.style.margin='0 0 6px';box.appendChild(si)}
       (D.lines||[]).forEach(function(L){
         var r=el('div','');r.style.margin='2px 0 6px';
-        var sp=txt('span','',(L.speaker||'')+': ');sp.style.color='var(--mut)';sp.style.fontWeight='700';
+        var sp=el('span','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(L.speaker||'').replace(/</g,'&lt;')+':</bdi> ');sp.style.color='var(--mut)';sp.style.fontWeight='700';
         r.appendChild(sp);
         var en=el('span','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(L.text||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</bdi>');
         en.setAttribute('dir','ltr');en.style.textAlign='left';r.appendChild(en);
@@ -513,7 +544,7 @@ function renderWords(level){
   var lead=el('div','lead');
   lead.appendChild(el('div','','<b>بنك الكلمات</b> — 9,346 كلمة من A1 لـ C2.'));
   lead.appendChild(el('div','small','اختار المستوى واكتب أي كلمة عربي أو إنجليزي. اللي جنبه 🔊 عنده تسجيل صوتي؛ الباقي بيتقرأ ويتكتب.'));
-  app.appendChild(xnav('words',WB.level));
+  app.appendChild(sections('words',WB.level));
   app.appendChild(lead);
   var row=el('div','lvrow');
   ['A1','A2','B1','B2','C1','C2'].forEach(function(lv){
