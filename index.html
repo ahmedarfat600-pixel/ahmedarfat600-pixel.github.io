@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v702';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=702"></script>
+<script>window.__V='fasluna-v704';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=704"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1601,6 +1601,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       d.units.forEach(function(un,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange'+(i===0?' is-on':'');
         b.textContent=(un.u||i+1)+' · '+((un.vocab||[]).length);
+        b.setAttribute('data-u',String(un.u==null?0:un.u));
         b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(un)});
         chips.appendChild(b);
       });
@@ -1654,11 +1655,12 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   function h(t,c){var n=document.createElement(t);if(c)n.className=c;return n}
   function txt(t){return document.createTextNode(t)}
   function en(t){var d=h('div');d.dir='ltr';d.style.textAlign='left';d.style.lineHeight='1.9';d.style.whiteSpace='normal';d.textContent=t;return d}
-  function pick(list,u,l){return (list||[]).filter(function(x){return String(x.u)===String(u)&&String(x.l)===String(l)})}
+  function lkey(l){return /^review$/i.test(String(l))?'Review':String(l)}
+  function pick(list,u,l){return (list||[]).filter(function(x){return String(x.u)===String(u)&&lkey(x.l)===lkey(l)})}
   function lessonNums(D,u){
     var set={};
-    ['q','p','l','e','d'].forEach(function(k){(D[k]||[]).forEach(function(x){if(String(x.u)===String(u)&&x.l!=null&&x.l!=='')set[String(x.l)]=1})});
-    var ks=Object.keys(set).map(function(k){return /^review$/i.test(k)?'Review':k});
+    ['q','p','l','e','d'].forEach(function(k){(D[k]||[]).forEach(function(x){if(String(x.u)===String(u)&&x.l!=null&&x.l!=='')set[lkey(x.l)]=1})});
+    var ks=Object.keys(set);
     var uniq={};ks.forEach(function(k){uniq[k]=1});
     return Object.keys(uniq).sort(function(a,b){
       function rank(x){if(x==='0')return -1;if(/^review$/i.test(x))return 999;var m=x.match(/^(\d+)/);return m?+m[1]:500}
@@ -1689,7 +1691,9 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var box=document.getElementById('fd-book');if(!box)return;
     var body=box.querySelector('.fd-book-body');if(!body)return;
     var on=box.querySelector('.hub-chip.is-on');if(!on)return;
-    var u=(String(on.textContent||'').match(/^\s*(\d+)/)||[])[1];if(!u)return;
+    var u=on.getAttribute('data-u');
+    if(u==null||u===''){u=(String(on.textContent||'').match(/^\s*(\d+)/)||[])[1]}
+    if(u==null||u==='')return;
     var key=g+'|'+u;
     if(last===key&&body.querySelector('[data-lessons]'))return;
     load(g).then(function(D){
