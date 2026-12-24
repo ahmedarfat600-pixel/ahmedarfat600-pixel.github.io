@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v656';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v657';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1486,7 +1486,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       var host=document.querySelector('.fcard')||document.body;
       var box=document.createElement('div');box.id='fd-book';box.className='fd-map';
       var head=document.createElement('h3');head.className='fd-allcards-h';head.textContent='كتاب المعاصر: '+d.units.length+' وحدات';
-      var chips=document.createElement('div');chips.className='hub-chips';
+      var chips=document.createElement('div');chips.className='hub-chips';chips.setAttribute('data-fdwrapr','1');
       var body=document.createElement('div');body.className='fd-book-body';
       function paint(un){
         body.innerHTML='';
