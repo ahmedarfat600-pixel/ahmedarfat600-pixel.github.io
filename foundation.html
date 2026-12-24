@@ -280,6 +280,10 @@ function route(){
   if(mg){renderGrammar(mg[1]||'A1');return}
   var mc=h.match(/^clinic(?:\/(A1|A2|B1|B2|C1|C2))?$/);
   if(mc){renderClinic(mc[1]||'A1');return}
+  var mr=h.match(/^readings(?:\/(A1|A2|B1|B2|C1|C2))?$/);
+  if(mr){renderReadings(mr[1]||'A1');return}
+  var md=h.match(/^dialogues(?:\/(A1|A2|B1|B2|C1|C2))?$/);
+  if(md){renderDialogues(md[1]||'A1');return}
   var m2=h.match(/^unit\/(\d+)$/);
   if(m2){var u2=+m2[1];
     loadUnit(u2).then(function(x){setUnit(u2,x);renderUnit()}).catch(unitErr);return}
@@ -320,6 +324,93 @@ function screenHead(app,title,active,lv,make){
   var back=el('div','back');
   var bb=txt('button','','→ الخريطة');bb.onclick=function(){location.hash=''};back.appendChild(bb);
   app.appendChild(back);app.appendChild(xnav(active,lv));app.appendChild(lvrow(lv,make));
+}
+function xnav2(active,lv){
+  var d=el('div','lvrow');d.style.margin='0 0 10px';
+  [['القراءات','#readings/'+lv,'readings'],['الحوارات','#dialogues/'+lv,'dialogues'],['الألعاب','#games/'+lv,'games'],['بنك الأسئلة','#bank/'+lv,'bank']].forEach(function(it){
+    var b=txt('button','chip'+(it[2]===active?' on':''),it[0]);
+    b.onclick=function(){location.hash=it[1]};
+    d.appendChild(b);
+  });
+  return d;
+}
+function qBlock(box,q){
+  var wrap=el('div','');wrap.style.margin='10px 0';
+  var qq=el('div','',iso(q.q||''));qq.style.fontWeight='700';qq.style.lineHeight='1.8';wrap.appendChild(qq);
+  var opts=el('div','');var done=false;
+  (q.options||[]).forEach(function(o){
+    var b=txt('button','opt',o);b.setAttribute('dir','ltr');
+    b.onclick=function(){
+      if(done)return;done=true;
+      if(o===q.answer){b.classList.add('ok')}else{b.classList.add('no');Array.prototype.forEach.call(opts.children,function(c){if(c.textContent===q.answer)c.classList.add('ok')})}
+      if(q.why){var w=el('div','note',iso(q.why));w.style.lineHeight='1.8';wrap.appendChild(w)}
+    };
+    opts.appendChild(b);
+  });
+  wrap.appendChild(opts);box.appendChild(wrap);
+}
+function enBlock(t){
+  var d=el('div','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</bdi>');
+  d.setAttribute('dir','ltr');d.style.textAlign='left';d.style.lineHeight='1.9';d.style.whiteSpace='normal';
+  return d;
+}
+function renderReadings(level){
+  var lv=level||'A1',app=document.getElementById('app');
+  screenHead(app,'القراءات','readings',lv,renderReadings);
+  app.appendChild(xnav2('readings',lv));
+  var lead=el('div','lead');
+  lead.appendChild(el('div','','<b>القراءات — '+lv+'</b>'));
+  lead.appendChild(el('div','small','نص قصير، كلماته بمعناها العربي، وبعده ثلاثة أسئلة والسبب بالعربي بعد الإجابة.'));
+  app.appendChild(lead);
+  var box=el('div','','بجيب النصوص…');app.appendChild(box);
+  fetch('/foundation/readings.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(all){
+    var rows=(all||[]).filter(function(x){return String(x.level||'').toUpperCase()===lv});
+    box.innerHTML='';
+    if(!rows.length){box.appendChild(el('p','note','مفيش نصوص للمستوى ده.'));return}
+    rows.forEach(function(R,i){
+      var h=el('div','lead');h.appendChild(el('div','','<b>'+(i+1)+'. '+iso(R.title||'')+'</b>'));box.appendChild(h);
+      box.appendChild(enBlock(R.text));
+      if(R.vocab&&R.vocab.length){
+        var v=el('div','');v.style.margin='6px 0';
+        R.vocab.forEach(function(x){v.appendChild(el('div','small','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(x.en||'').replace(/</g,'&lt;')+'</bdi> — '+(x.ar||'')))});
+        box.appendChild(v);
+      }
+      (R.questions||[]).forEach(function(q){qBlock(box,q)});
+    });
+  }).catch(function(){box.innerHTML='<p class="note">مش قادر أجيب النصوص دلوقتي.</p>'});
+}
+function renderDialogues(level){
+  var lv=level||'A1',app=document.getElementById('app');
+  screenHead(app,'الحوارات','dialogues',lv,renderDialogues);
+  app.appendChild(xnav2('dialogues',lv));
+  var lead=el('div','lead');
+  lead.appendChild(el('div','','<b>الحوارات — '+lv+'</b>'));
+  lead.appendChild(el('div','small','موقف بالعربي، الحوار سطر سطر، عبارات بمعناها، وأسئلة على الحوار.'));
+  app.appendChild(lead);
+  var box=el('div','','بجيب الحوارات…');app.appendChild(box);
+  fetch('/foundation/dialogues.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(all){
+    var rows=(all||[]).filter(function(x){return String(x.level||'').toUpperCase()===lv});
+    box.innerHTML='';
+    if(!rows.length){box.appendChild(el('p','note','مفيش حوارات للمستوى ده.'));return}
+    rows.forEach(function(D,i){
+      var h=el('div','lead');h.appendChild(el('div','','<b>'+(i+1)+'. '+iso(D.title||'')+'</b>'));box.appendChild(h);
+      if(D.situation_ar){var si=el('div','small',D.situation_ar);si.style.margin='0 0 6px';box.appendChild(si)}
+      (D.lines||[]).forEach(function(L){
+        var r=el('div','');r.style.margin='2px 0 6px';
+        var sp=txt('span','',(L.speaker||'')+': ');sp.style.color='var(--mut)';sp.style.fontWeight='700';
+        r.appendChild(sp);
+        var en=el('span','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(L.text||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</bdi>');
+        en.setAttribute('dir','ltr');en.style.textAlign='left';r.appendChild(en);
+        box.appendChild(r);
+      });
+      if(D.phrases&&D.phrases.length){
+        var ph=el('div','');ph.style.margin='6px 0';
+        D.phrases.forEach(function(x){ph.appendChild(el('div','small','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(x.en||'').replace(/</g,'&lt;')+'</bdi> — '+(x.ar||'')))});
+        box.appendChild(ph);
+      }
+      (D.questions||[]).forEach(function(q){qBlock(box,q)});
+    });
+  }).catch(function(){box.innerHTML='<p class="note">مش قادر أجيب الحوارات دلوقتي.</p>'});
 }
 function renderGrammar(level){
   var lv=level||'A1',app=document.getElementById('app');
