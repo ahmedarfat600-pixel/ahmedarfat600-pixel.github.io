@@ -178,8 +178,32 @@ function noAudio(msg){
 }
 /* الصوت دايمًا ملف مسجّل من /words. مفيش أي رجوع لصوت الموبايل:
    لو الملف مش موجود، بنقول للطالب بصراحة بدل ما نشغّل صوت مش مسموع. */
-function play(text){
-  try{if(curAudio){curAudio.pause();curAudio=null}}catch(e){}
+/* الكلمة المسجّلة بتتقطع من سبرايت المستوى: المانيفست بيقول الملف والإزاحة والمدة،
+   وبنشغّل الجزء ده بالظبط. لو الكلمة مش في المانيفست، بنرجع لملف /words/<slug>.mp3
+   زي الأول، ولو الملف مش موجود بنقول للطالب بصراحة. */
+var SPK={man:{},load:{},cur:null};
+function spkKey(t){return String(t==null?'':t).toLowerCase().replace(/\s+/g,' ').trim()}
+function spkLevel(){var l=(window.WB&&WB.level)?String(WB.level).toLowerCase():'a1';return l}
+function spkMan(l){
+  if(SPK.man[l])return Promise.resolve(SPK.man[l]);
+  if(SPK.load[l])return SPK.load[l];
+  SPK.load[l]=fetch('/assets/audio-sprites/sprite-'+l+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){SPK.man[l]=d;return d}).catch(function(){return null});
+  return SPK.load[l];
+}
+function spkPick(d,w){
+  if(!d)return null;
+  var k=spkKey(w),sets=[['short_clips','short_sprite'],['clips','sprite']];
+  for(var i=0;i<sets.length;i++){
+    var arr=d[sets[i][0]]||[],file=d[sets[i][1]];
+    for(var j=0;j<arr.length;j++){
+      if(spkKey(arr[j].en)!==k)continue;
+      var f=arr[j].file||file;if(!f)continue;
+      return {file:f,start:+arr[j].start||0,dur:+arr[j].dur||0,level:d.level||''};
+    }
+  }
+  return null;
+}
+function playWords(text){
   var s=slug(text);
   if(!s){noAudio('مفيش نص يتنطق هنا.');return}
   try{
@@ -187,6 +211,26 @@ function play(text){
     a.onerror=function(){noAudio()};
     var p=a.play();if(p&&p.catch)p.catch(function(x){if(!x||x.name!=='AbortError')noAudio()});
   }catch(e){noAudio()}
+}
+function play(text){
+  var word=String(text==null?'':text).trim();
+  try{if(SPK.cur){SPK.cur.pause()}}catch(e){}
+  try{if(curAudio){curAudio.pause();curAudio=null}}catch(e){}
+  if(!word){noAudio('مفيش نص يتنطق هنا.');return}
+  spkMan(spkLevel()).then(function(d){
+    var c=spkPick(d,word);
+    if(!c){playWords(word);return}
+    try{
+      var a=new Audio('/assets/audio-sprites/'+c.file);SPK.cur=a;
+      var end=c.start+(c.dur||0);
+      a.addEventListener('loadedmetadata',function(){try{a.currentTime=c.start}catch(e){}},{once:true});
+      a.addEventListener('timeupdate',function(){if(c.dur&&a.currentTime>=end-0.02){try{a.pause()}catch(e){}}});
+      a.addEventListener('error',function(){playWords(word)});
+      try{var pr=a.play();if(pr&&pr.catch)pr.catch(function(){})}catch(e){}
+      try{a.currentTime=c.start}catch(e){}
+      window.__fspkInfo={word:word,file:c.file,start:c.start,dur:c.dur,level:c.level};
+    }catch(e){playWords(word)}
+  }).catch(function(){playWords(word)});
 }
 function playBtn(text){var b=txt('button','play','🔊');b.setAttribute('aria-label','اسمع '+text);b.onclick=function(ev){ev.stopPropagation();play(text)};return b}
 function emoji(code,fallbackLetter){
