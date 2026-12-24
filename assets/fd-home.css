@@ -381,3 +381,8 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 /* the grade map's unit row wraps to a second line: no mask, no clipped number */
 .fd-map .hub-chips[data-fdwrapr="1"]{-webkit-mask-image:none!important;mask-image:none!important;flex-wrap:wrap!important;overflow-x:visible!important;justify-content:flex-start!important;row-gap:8px!important;padding-inline-start:14px!important;padding-inline-end:14px!important}
 .fd-map .hub-chips[data-fdwrapr="1"]>*{scroll-snap-align:none!important}
+
+/* خريطة الصف اللي بقت من مكوّنات التطبيق نفسه: مش بتتخفي مع صفوف الوحدات */
+.fd-unitlist .fgroup > #fd-map-native,
+.fd-gradelist .fgroup > #fd-map-native,
+.fd-unitscreen .fgroup > #fd-map-native{display:block!important;visibility:visible!important}
