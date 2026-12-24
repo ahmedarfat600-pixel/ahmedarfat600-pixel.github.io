@@ -375,3 +375,5 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 /* five unit chips fit across a phone: shorter chips, no half chip with a missing count */
 .fd-map .hub-chips .hub-chip{font-size:13px!important;padding:0 9px!important;min-height:36px!important;line-height:36px!important}
 .fd-map .hub-chips{gap:6px!important}
+/* seven short unit chips wrap to a second line rather than hiding a unit behind the edge */
+.fd-map .hub-chips{flex-wrap:wrap!important;overflow-x:visible!important;mask-image:none!important;-webkit-mask-image:none!important}

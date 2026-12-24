@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v650';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v651';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1436,9 +1436,16 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       host.appendChild(box);
       paint(order[0]);
       hideNote();
-      (function(){var cr=document.querySelector('.fd-crumb');if(!cr)return;var t=(cr.textContent||'').trim();
-        var h2=document.querySelector('.fcard section h2');
-        if(h2&&(h2.textContent||'').trim()===t)cr.style.setProperty('display','none','important')})();
+      (function(){
+        /* the grade name is printed twice on prim4 and prim5: a small label above the page's own
+           heading. Hide the small label when the heading under it already says the same words. */
+        var h2=document.querySelector('.fcard section h2'); if(!h2)return;
+        var big=(h2.textContent||'').trim(); if(!big)return;
+        var labs=document.querySelectorAll('.fcard .fgroup-label');
+        for(var i=0;i<labs.length;i++){
+          if((labs[i].textContent||'').trim()===big)labs[i].style.setProperty('display','none','important');
+        }
+      })();
     }).catch(function(){busy=''});
   }
   fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
