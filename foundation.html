@@ -645,13 +645,13 @@ function renderUnitPage(lv,n){
         });
       }
       var gq=[];
-      Object.keys(GM).forEach(function(name){(GM[name]||[]).forEach(function(x){if(String(x.level||'').toUpperCase()!==lv)return;var sc=score(x.q);if(sc>1)gq.push({x:x,sc:sc})})});
+      Object.keys(GM).forEach(function(name){(GM[name]||[]).forEach(function(x){if(String(x.level||'').toUpperCase()!==lv)return;var sc=score(x.q);if(sc>0)gq.push({x:x,sc:sc})})});
       gq.sort(function(a,b){return b.sc-a.sc});
       if(gq.length){
         var h5=el('div','lead');h5.appendChild(el('div','','<b>أسئلة ألعاب على الوحدة دي</b>'));box.appendChild(h5);
         gq.slice(0,6).forEach(function(o){qBlock(box,o.x)});
       }
-      var bq=BK.map(function(x){return {x:x,sc:score(x.q)}}).filter(function(o){return o.sc>1}).sort(function(a,b){return b.sc-a.sc}).slice(0,6);
+      var bq=BK.map(function(x){return {x:x,sc:score(x.q)}}).filter(function(o){return o.sc>0}).sort(function(a,b){return b.sc-a.sc}).slice(0,6);
       if(bq.length){
         var h6=el('div','lead');h6.appendChild(el('div','','<b>من بنك الأسئلة على الوحدة دي</b>'));box.appendChild(h6);
         bq.forEach(function(o){qBlock(box,o.x)});
