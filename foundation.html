@@ -343,7 +343,8 @@ function qBlock(box,q){
   qq.style.display='-webkit-box';qq.style.webkitLineClamp='3';qq.style.webkitBoxOrient='vertical';qq.style.overflow='hidden';
   wrap.appendChild(qq);
   if(String(q.q||'').length>90){
-    var rd=txt('button','chip','اقرأ الباقي');
+    var rd=txt('button','readmore','اقرأ الباقي');
+    rd.style.cssText='background:none;border:0;padding:2px 0;margin:2px 0 6px;color:var(--acc);font:inherit;font-size:12.5px;font-weight:700;text-decoration:underline;cursor:pointer;display:block';
     rd.onclick=function(){qq.style.display='block';qq.style.webkitLineClamp='unset';qq.style.overflow='visible';rd.style.display='none'};
     wrap.appendChild(rd);
   }
@@ -357,6 +358,10 @@ function qBlock(box,q){
     };
     opts.appendChild(b);
   });
+  var shortOpts=[].every.call(opts.children,function(c){return (c.textContent||'').trim().length<=16});
+  opts.style.display='grid';
+  opts.style.gridTemplateColumns=shortOpts?'repeat(2,minmax(0,1fr))':'1fr';
+  opts.style.gap='8px';
   wrap.appendChild(opts);box.appendChild(wrap);
 }
 function enBlock(t){
