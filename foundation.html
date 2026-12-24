@@ -303,7 +303,7 @@ function xnav(active,lv){
    عشان تتنطق وتتقري من الشمال لليمين وجملة العربي تفضل متماسكة حواليها. */
 function iso(t){
   var s=String(t==null?'':t).replace(/&/g,'\u0001').replace(/</g,'\u0002').replace(/>/g,'\u0003');
-  s=s.replace(/([A-Za-z][A-Za-z0-9'\u2019\-\/\.\,\;\:!\?\(\)\s]*[A-Za-z0-9\.!\?\)]|[A-Za-z])/g,function(m){return '<bdi dir="ltr" style="unicode-bidi:isolate">'+m+'</bdi>'});
+  s=s.replace(/([A-Za-z][A-Za-z0-9'\u2019\-\/\.\,\;\:!\?\(\)\_\+\=\"\s]*[A-Za-z0-9\.!\?\)\_\"])/g,function(m){return '<bdi dir="ltr" style="unicode-bidi:isolate">'+m+'</bdi>'});
   return s.replace(/\u0001/g,'&amp;').replace(/\u0002/g,'&lt;').replace(/\u0003/g,'&gt;');
 }
 function lvrow(lv,make){
