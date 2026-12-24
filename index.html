@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v649';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v650';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1407,7 +1407,8 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     fetch('/words-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(rows){
       if(!rows||!rows.length||grade()!==g)return;
       var units={},order=[];
-      rows.forEach(function(r){var u=(r.u==null?'—':r.u);if(!units[u]){units[u]=[];order.push(u)}units[u].push(r)});
+      rows.forEach(function(r){var u=(r.u==null||r.u===''?0:r.u);if(!units[u]){units[u]=[];order.push(u)}units[u].push(r)});
+      order.sort(function(a,b){if(a===0)return 1;if(b===0)return -1;return a-b});
       var host=document.querySelector('.fcard')||document.body;
       var box=document.createElement('div');box.id='fd-map';box.className='fd-map';
       var head=document.createElement('h3');head.className='fd-allcards-h';head.textContent='خريطة المنهج: '+rows.length+' كلمة في '+order.length+' وحدات';
@@ -1426,7 +1427,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       }
       order.forEach(function(u,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-purple'+(i===0?' is-on':'');
-        b.textContent=u+' · '+(units[u]||[]).length;
+        b.textContent=(u===0?'بدون وحدة':u)+' · '+(units[u]||[]).length;
         b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(u)});
         chips.appendChild(b);
       });
@@ -1435,6 +1436,9 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       host.appendChild(box);
       paint(order[0]);
       hideNote();
+      (function(){var cr=document.querySelector('.fd-crumb');if(!cr)return;var t=(cr.textContent||'').trim();
+        var h2=document.querySelector('.fcard section h2');
+        if(h2&&(h2.textContent||'').trim()===t)cr.style.setProperty('display','none','important')})();
     }).catch(function(){busy=''});
   }
   fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
