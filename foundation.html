@@ -45,6 +45,9 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .note{font-size:12.5px;color:var(--mut);margin:8px 0 0}
 /* الإنجليزي المعزول بياخد مسافة صغيرة على الجانبين، عشان ما يلزقش في حرف عربي */
 bdi[dir="ltr"]{unicode-bidi:isolate;margin:0 6px;padding:0 1px;display:inline-block}
+/* شريط الأقسام: ثمانية أزرار في سطرين، من غير زر لوحده */
+.sectrow{gap:6px!important}
+.sectrow .chip{font-size:12.5px!important;padding:0 10px!important;min-height:32px!important}
 .prog{height:8px;border-radius:8px;background:#2a2540;overflow:hidden;margin:8px 0 4px;direction:rtl}
 .prog i{display:block;height:100%;background:var(--ok);width:0}
 .lrow{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:9px;font:inherit;color:inherit;cursor:pointer}
@@ -301,9 +304,18 @@ window.WB=WB; /* the sprite player reads the chosen level from here */
 var LEVELS=['A1','A2','B1','B2','C1','C2'];
 /* شريط واحد لكل الأقسام بترتيب ثابت، وبيلف على سطرين بدل ما يتقطع */
 var SECTIONS=[['الخريطة','','map'],['بنك الكلمات','words','words'],['الجرامر','grammar','grammar'],['العيادة','clinic','clinic'],['القراءات','readings','readings'],['الحوارات','dialogues','dialogues'],['الألعاب','games','games'],['بنك الأسئلة','bank','bank']];
+/* أي كلمة إنجليزي جوه جملة عربي بتتحط في عنصر لوحدها اتجاهه ltr ومعزول،
+   عشان تتنطق وتتقري من الشمال لليمين وجملة العربي تفضل متماسكة حواليها. */
+function iso(t){
+  var s=String(t==null?'':t).replace(/&/g,'\u0001').replace(/</g,'\u0002').replace(/>/g,'\u0003');
+  /* فاصلة عربي بين كلمتين إنجليزي بتبان كعلامة معلقة، فبتبقى فاصلة إنجليزي عادية */
+  s=s.replace(/([A-Za-z0-9])\s*\u060C\s*([A-Za-z])/g,'$1, $2');
+  s=s.replace(/([_A-Za-z][A-Za-z0-9'\u2019\-\/\.\,\;\:!\?\(\)\_\+\=\"\s]*[A-Za-z0-9\.!\?\)\_\"])/g,function(m){return '<bdi dir="ltr" style="unicode-bidi:isolate">'+m+'</bdi>'});
+  return s.replace(/\u0001/g,'&amp;').replace(/\u0002/g,'&lt;').replace(/\u0003/g,'&gt;');
+}
 function sections(active,lv){
   lv=lv||'A1';
-  var d=el('div','lvrow');d.style.margin='6px 0 4px';d.style.flexWrap='wrap';d.style.overflow='visible';
+  var d=el('div','lvrow sectrow');d.style.margin='6px 0 4px';d.style.flexWrap='wrap';d.style.overflow='visible';
   SECTIONS.forEach(function(it){
     var b=txt('button','chip'+(it[2]===active?' on':''),it[0]);
     b.onclick=function(){location.hash=it[1]?('#'+it[1]+'/'+lv):''};
