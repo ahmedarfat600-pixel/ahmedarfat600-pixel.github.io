@@ -1,0 +1,5259 @@
+{
+"unit": 1,
+"title": "Amazing places in Egypt",
+"items": [
+{
+"kind": "unitmeta",
+"u": 1,
+"sb": 24,
+"ln": 25,
+"title": "Amazing places in Egypt",
+"ar": "أماكن رائعة في مصر",
+"outcomes": {
+"listening": [
+"Describe traditions and the life in Egypt",
+"Identify activities in different parts in Egypt",
+"Describe school routines and favorite activities"
+],
+"reading": [
+"Find key information in cultural, personal, and factual texts",
+"Answer comprehension questions to show understanding of reading texts"
+],
+"speaking": [
+"Talk about visiting a traditional place in Egypt",
+"Talk about a day at school and your favorite activities",
+"Identify and accurately pronounce the phoneme /er/"
+],
+"writing": [
+"Write sentences using the present simple correctly",
+"Write an informal email describing a typical day at school",
+"Create a poster about your governorate"
+]
+},
+"pages": [
+24,
+66
+],
+"leaves": [
+25,
+67
+],
+"n_items": 329
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "buy souvenirs",
+"ar": "يشتري هدايا تذكارية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "make furniture",
+"ar": "يصنع الأثاث",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "play music",
+"ar": "يعزف موسيقى",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "walk to a small museum",
+"ar": "يمشي إلى متحف صغير",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "visit ancient sites",
+"ar": "يزور مواقع أثرية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "take photos",
+"ar": "يلتقط صور",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "furniture",
+"ar": "أثاث",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "carpenter",
+"ar": "نجار",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "necklace",
+"ar": "عقد / قلادة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "bracelet",
+"ar": "إسوارة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "design",
+"ar": "تصميم / يصمم",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "gate",
+"ar": "بوابة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "local",
+"ar": "محلي",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "culture",
+"ar": "ثقافة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Vocabulary",
+"sb": 25,
+"ln": 26,
+"en": "tool",
+"ar": "أداة - آلة",
+"extra": true
+},
+{
+"kind": "conj",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Conjugation of verbs",
+"sb": 25,
+"ln": 26,
+"regular": [
+[
+"laugh",
+"laughed",
+"يضحك"
+],
+[
+"join",
+"joined",
+"ينضم"
+]
+],
+"irregular": [
+[
+"buy",
+"bought",
+"يشتري"
+],
+[
+"stand",
+"stood",
+"يقف"
+]
+]
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Important expressions and prepositions",
+"sb": 26,
+"ln": 27,
+"en": "do activities",
+"ar": "يمارس أنشطة"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Important expressions and prepositions",
+"sb": 26,
+"ln": 27,
+"en": "smile for the camera",
+"ar": "يبتسم للكاميرا"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Important expressions and prepositions",
+"sb": 26,
+"ln": 27,
+"en": "play with drums",
+"ar": "يعزف على الطبول"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Important expressions and prepositions",
+"sb": 26,
+"ln": 27,
+"en": "with Arabic designs",
+"ar": "ذات تصميمات عربية"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Important expressions and prepositions",
+"sb": 26,
+"ln": 27,
+"en": "walk through",
+"ar": "يمشي عبر"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Important expressions and prepositions",
+"sb": 26,
+"ln": 27,
+"en": "for a few minutes",
+"ar": "لدقائق قليلة"
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "visit - family",
+"en": "Maged visits Khan El Khalili with his family.",
+"ar": "يزور ماجد خان الخليلي مع عائلته."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "activities - streets",
+"en": "They can do many activities in the old streets.",
+"ar": "يمكنهم القيام بالعديد من الأنشطة في الشوارع القديمة."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "souvenirs - market",
+"en": "They buy souvenirs from the market.",
+"ar": "يشترون هدايا تذكارية من السوق."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "people - baking",
+"en": "They watch people baking bread.",
+"ar": "يشاهدون الناس وهم يخبزون."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "workers - furniture",
+"en": "They see workers making furniture by hand.",
+"ar": "يرون العمال يصنعون الأثاث يدويًا."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "take - photos",
+"en": "They take many photos.",
+"ar": "يلتقطون العديد من الصور."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "walk - museum",
+"en": "They walk to a small museum.",
+"ar": "يمشون إلى متحف صغير."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "learn - history",
+"en": "They learn many things about Egyptian history.",
+"ar": "يتعلمون أشياء كثيرة عن التاريخ المصري."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "visit - sites",
+"en": "They visit ancient sites.",
+"ar": "يزورون المواقع الأثرية."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Main points on listening and reading texts",
+"sb": 26,
+"ln": 27,
+"topic": "A day in Egypt",
+"words": "spend - time",
+"en": "Maged loves spending time in Egypt.",
+"ar": "يحب ماجد قضاء الوقت في مصر."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Pop Quiz on Vocabulary",
+"sb": 26,
+"ln": 27,
+"q": "She is wearing a golden .................... around her neck.",
+"o": [
+"bracelet",
+"ring",
+"necklace",
+"earring"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Pop Quiz on Vocabulary",
+"sb": 26,
+"ln": 27,
+"q": "I like to .................... music in my free time.",
+"o": [
+"play",
+"visit",
+"bake",
+"walk"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Pop Quiz on Vocabulary",
+"sb": 26,
+"ln": 27,
+"q": "Tourists love to take .................... of famous places.",
+"o": [
+"music",
+"sites",
+"photos",
+"furniture"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Pop Quiz on Vocabulary",
+"sb": 26,
+"ln": 27,
+"q": "We .................... souvenirs from Khan El Khalili.",
+"o": [
+"do",
+"buy",
+"sell",
+"eat"
+],
+"a": 1,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Pop Quiz on Vocabulary",
+"sb": 26,
+"ln": 27,
+"q": "Carpenters .................... furniture in Damietta.",
+"o": [
+"run",
+"watch",
+"write",
+"make"
+],
+"a": 3,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Pop Quiz on Vocabulary",
+"sb": 26,
+"ln": 27,
+"q": "Tourists come to Egypt to .................... the ancient sites.",
+"o": [
+"visit",
+"walk",
+"play",
+"take"
+],
+"a": 0,
+"src": "SB"
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Listening and Reading",
+"sb": 27,
+"ln": 28,
+"title": "A Day in Egypt",
+"ar_title": "يوم في مصر",
+"en": "It is a great day in Cairo. Maged visits Khan El Khalili with his family. It is very exciting!\n\nIn the old streets, they can do many activities. First, they buy souvenirs from the market. There are many beautiful things like bags, lamps, and bracelets. His sister chooses a colorful necklace.\n\nThen, they walk through the old streets and watch people baking bread. The smell is amazing! They also see shops where workers make furniture by hand. It is interesting to watch them work.\n\nThey take more photos in the old streets. There are many beautiful doors and buildings with Arabic designs. Maged stands near a big wooden gate and smiles for the camera. Then, they walk to a small museum. It has old coins, clothes, and tools from the past. They learn many new things about Egyptian history.\n\nThey also see some children playing with small drums in the street. They laugh and enjoy the music. Maged's brother joins them for a few minutes. It is fun to play and enjoy the sounds of Old Cairo.\n\nIn the evening, they visit ancient sites near the area. They are big and beautiful! They take many photos of them. It is a fun day. He loves spending time in Egypt and learning about its culture."
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "1",
+"section": "Lesson 1 Listening and Reading - Practice",
+"sb": 27,
+"ln": 28,
+"items": [
+"What can they buy from the market? - They can buy souvenirs.",
+"What can they see in the museum?"
+]
+},
+{
+"kind": "tf",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"items": [
+[
+"Maged and his family had a wonderful day in Cairo.",
+true
+],
+[
+"Maged bought some beautiful souvenirs for his family.",
+true
+],
+[
+"Maged's mother enjoyed taking photos of everything.",
+false
+],
+[
+"In the evening, the family had dinner together.",
+false
+]
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"q": "People .................... photos in beautiful places.",
+"o": [
+"relax",
+"play",
+"listen",
+"take"
+],
+"a": 3,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"q": "Tourists often .................... souvenirs from local shops.",
+"o": [
+"buy",
+"play",
+"walk",
+"visit"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"q": "She likes to walk .................... the streets of the city.",
+"o": [
+"through",
+"with",
+"of",
+"for"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"q": "Children were playing .................... small drums.",
+"o": [
+"to",
+"through",
+"with",
+"for"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1 - Read the text and answer the questions",
+"sb": 28,
+"ln": 29,
+"title": "A day in Egypt (short text)",
+"en": "People can enjoy many activities in one day in Egypt. In the morning, tourists visit ancient sites like the pyramids. Then, they walk to a small museum to learn more about history. After that, they go to Khan El Khalili to buy souvenirs such as handmade gifts. Some people like to take photos in beautiful places. At night, people can relax and listen to music. Egypt is a great place to visit and have fun."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"q": "The underlined word \"small\" is the opposite of ....................",
+"o": [
+"old",
+"big",
+"excited",
+"noisy"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"q": "Tourists visit ancient sites in the ....................",
+"o": [
+"morning",
+"evening",
+"night",
+"afternoon"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1",
+"sb": 28,
+"ln": 29,
+"items": [
+"What can people do at night?",
+"Why do people go to Khan El Khalili?",
+"Summarize the text in one sentence."
+]
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1 - SB, AB & Previous Exams",
+"sb": 29,
+"ln": 30,
+"box": [
+"souvenirs",
+"sites",
+"juice",
+"designs",
+"old"
+],
+"text": "My name is Amir. I usually visit ancient [1] .................... with my friends. I sometimes go there with my family. My father likes to walk through the [2] .................... streets. There are many beautiful doors and buildings with Arabic [3] .................... . I sometimes buy some [4] .................... . I take photos of the places we visit.",
+"answers": [
+"sites",
+"old",
+"designs",
+"souvenirs"
+],
+"src": "AB"
+},
+{
+"kind": "order",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1 - SB, AB & Previous Exams",
+"sb": 29,
+"ln": 30,
+"items": [
+[
+"museum - The family - a small - visited - the evening - in.",
+"The family visited a small museum in the evening."
+],
+[
+"souvenirs - market - from - buy - They - the.",
+"They buy souvenirs from the market."
+]
+],
+"src": "SB"
+},
+{
+"kind": "punct",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1 - SB, AB & Previous Exams",
+"sb": 29,
+"ln": 30,
+"items": [
+[
+"what can people do in egypt ?",
+"What can people do in Egypt?"
+],
+[
+"we visit museums to learn about history",
+"We visit museums to learn about history."
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "1",
+"section": "General Exercises on Lesson 1 - SB, AB & Previous Exams",
+"sb": 29,
+"ln": 30,
+"title": "A day in Egypt",
+"words": 60,
+"elements": [
+"buy souvenirs",
+"visit ancient sites"
+],
+"src": "AB"
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "coral reefs",
+"ar": "شعاب مرجانية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "snorkel",
+"ar": "يغوص بأنبوب تنفس",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "landscape",
+"ar": "منظر طبيعي",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "protected area",
+"ar": "منطقة محمية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "mangrove trees",
+"ar": "أشجار المانجروف",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "national park",
+"ar": "محمية طبيعية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "marine life",
+"ar": "الحياة البحرية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "dive",
+"ar": "يغوص",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "nature",
+"ar": "طبيعة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "environment",
+"ar": "البيئة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "Bedouins",
+"ar": "البدو",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "sea turtles",
+"ar": "سلاحف البحر",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Vocabulary",
+"sb": 30,
+"ln": 31,
+"en": "peaceful",
+"ar": "مسالم / آمن",
+"extra": true
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Important expressions and prepositions",
+"sb": 30,
+"ln": 31,
+"en": "in the south of Sinai",
+"ar": "في جنوب سيناء"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Important expressions and prepositions",
+"sb": 30,
+"ln": 31,
+"en": "known for",
+"ar": "معروف بـ"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Important expressions and prepositions",
+"sb": 30,
+"ln": 31,
+"en": "home to",
+"ar": "موطن لـ"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Important expressions and prepositions",
+"sb": 30,
+"ln": 31,
+"en": "follow the rules",
+"ar": "يتبع القواعد"
+},
+{
+"kind": "point",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Main points on listening and reading texts",
+"sb": 30,
+"ln": 31,
+"topic": "The Beauty of Ras Mohamed National Park",
+"words": "famous - park",
+"en": "Ras Mohamed is a famous national park in the south of Sinai.",
+"ar": "رأس محمد حديقة وطنية مشهورة في جنوب سيناء."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Main points on listening and reading texts",
+"sb": 30,
+"ln": 31,
+"topic": "The Beauty of Ras Mohamed National Park",
+"words": "known - coral reefs",
+"en": "Ras Mohamed is known for its beautiful coral reefs, colorful fish, and clear blue sea.",
+"ar": "تشتهر رأس محمد بشعابها المرجانية الجميلة وأسماكها الملونة وبحرها الأزرق الصافي."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Main points on listening and reading texts",
+"sb": 30,
+"ln": 31,
+"topic": "The Beauty of Ras Mohamed National Park",
+"words": "snorkel - dive",
+"en": "People from all over the world visit Ras Mohamed to swim, snorkel, and dive.",
+"ar": "يزور الناس من جميع أنحاء العالم رأس محمد للسباحة والغطس والغوص."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Main points on listening and reading texts",
+"sb": 30,
+"ln": 31,
+"topic": "The Beauty of Ras Mohamed National Park",
+"words": "nature - amazing",
+"en": "The nature in Ras Mohamed National Park is amazing.",
+"ar": "الطبيعة في حديقة رأس محمد الوطنية مذهلة."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Main points on listening and reading texts",
+"sb": 30,
+"ln": 31,
+"topic": "The Beauty of Ras Mohamed National Park",
+"words": "rules - keep",
+"en": "It is important to follow the rules to keep the park clean and safe.",
+"ar": "من المهم اتباع القواعد للحفاظ على نظافة الحديقة وسلامتها."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Main points on listening and reading texts",
+"sb": 30,
+"ln": 31,
+"topic": "The Beauty of Ras Mohamed National Park",
+"words": "learn - marine",
+"en": "Visitors learn about marine life and the culture of the local Bedouins.",
+"ar": "يتعرف الزوار على الحياة البحرية وثقافة البدو المحليين."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Vocabulary",
+"sb": 31,
+"ln": 32,
+"q": "You can .................... or dive in the sea.",
+"o": [
+"fly",
+"park",
+"snorkel",
+"protect"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Vocabulary",
+"sb": 31,
+"ln": 32,
+"q": "Ras Mohamed is famous for its beautiful .................... reefs.",
+"o": [
+"marine",
+"local",
+"coral",
+"mangrove"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Vocabulary",
+"sb": 31,
+"ln": 32,
+"q": "Life in the countryside is .................... . It is not noisy.",
+"o": [
+"peaceful",
+"noisy",
+"busy",
+"polluted"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Vocabulary",
+"sb": 31,
+"ln": 32,
+"q": "Ras Mohamed is a .................... area, so people must care for it.",
+"o": [
+"polluted",
+"normal",
+"dangerous",
+"protected"
+],
+"a": 3,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Vocabulary",
+"sb": 31,
+"ln": 32,
+"q": "We will go to the sea. I want to .................... in the sea and see the fish.",
+"o": [
+"sleep",
+"dive",
+"follow",
+"buy"
+],
+"a": 1,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Vocabulary",
+"sb": 31,
+"ln": 32,
+"q": "People enjoy the quiet and beautiful .................... in Ras Mohamed National Park.",
+"o": [
+"landscape",
+"traffic",
+"computer",
+"buildings"
+],
+"a": 0,
+"src": "SB"
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Listening and Reading",
+"sb": 31,
+"ln": 32,
+"title": "What do you know about Ras Mohamed?",
+"en": "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People from all over the world visit Ras Mohamed to swim, snorkel, and dive.\n\nThe nature in Ras Mohamed National Park is amazing. The park is home to many kinds of animals and plants. You can see sea turtles, dolphins, and many types of birds. There are also mountains and mangrove trees near the beach.\n\nRas Mohamed is a protected area. This means that people must take care of the land, sea, and animals. It is important to follow the rules to keep the park clean and safe.\n\nIn the park, visitors learn about nature, marine life, and how to protect the environment. They also learn about the culture of the local Bedouins who live nearby.\n\nRas Mohamed is a great place for anyone who loves the sea, animals, and peaceful landscapes."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Listening and Reading - Learn and Practice",
+"sb": 32,
+"ln": 33,
+"q": "The underlined word \"amazing\" is the opposite of ....................",
+"o": [
+"ugly",
+"good",
+"helpful",
+"beautiful"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Listening and Reading - Learn and Practice",
+"sb": 32,
+"ln": 33,
+"q": "The meaning of the underlined word \"types\" is ....................",
+"o": [
+"rules",
+"colors",
+"tools",
+"kinds"
+],
+"a": 3,
+"src": "El-Moasser"
+},
+{
+"kind": "grammar",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Language in use - The Present Simple Tense",
+"sb": 32,
+"ln": 33,
+"topic": "Usage",
+"note": "We use the present simple to talk about: A Facts - Ras Mohamed is a protected area. B Habits and routines - He usually goes swimming on Fridays. I get up early."
+},
+{
+"kind": "grammar",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Language in use - The Present Simple Tense",
+"sb": 33,
+"ln": 34,
+"topic": "Formation",
+"note": "Affirmative: I/You/We/They + eat | He/She/It + eats lunch at home every day. With he, she and it we add -s/-es/-ies. verb to be: I am / He,She,It is / I,You,We,They are. verb to have: I/You/We/They have | He/She/It has. Negative: do not (don't) / does not (doesn't) + go. Yes/No question: Do/Does + subject + inf.? Wh- question: Wh-word + do/does + subject + inf.? ex: What do you do at night?"
+},
+{
+"kind": "grammar",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Language in use - Adverbs of Frequency",
+"sb": 34,
+"ln": 35,
+"topic": "Adverbs of frequency",
+"note": "Never (أبدًا) - Rarely (نادرًا) - Sometimes (أحيانًا) - Often (غالبًا) - Usually (عادةً) - Always (دائمًا). They come before the main verb or after verb to be. ex: We usually go out on Fridays. We are never late for school. With never the s is not dropped: He never forgets his school books."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 34,
+"ln": 35,
+"q": "My father usually .................... to work by car.",
+"o": [
+"goes",
+"going",
+"are going",
+"go"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 34,
+"ln": 35,
+"q": "Mrs Mervat never .................... late.",
+"o": [
+"come",
+"comes",
+"coming",
+"to come"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 34,
+"ln": 35,
+"q": "She .................... an art lesson twice a week.",
+"o": [
+"is",
+"can",
+"having",
+"has"
+],
+"a": 3,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 34,
+"ln": 35,
+"q": "How often .................... Noha and Mona visit their grandparents ?",
+"o": [
+"do",
+"does",
+"is",
+"has"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": "The park .................... many kinds of animals and plants.",
+"o": [
+"has",
+"have",
+"is",
+"am"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": "She always .................... photos of nature.",
+"o": [
+"takes",
+"taking",
+"take",
+"to take"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": "He never .................... tennis.",
+"o": [
+"play",
+"plays",
+"playing",
+"played"
+],
+"a": 1,
+"src": "SB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": "Ahmed .................... to school every day.",
+"o": [
+"walk",
+"walks",
+"walked",
+"walking"
+],
+"a": 1,
+"src": "SB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": "Tourists .................... diving and swimming in Ras Mohamed.",
+"o": [
+"to go",
+"going",
+"goes",
+"go"
+],
+"a": 3,
+"src": "SB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": "The Red Sea .................... many colorful fish.",
+"o": [
+"contain",
+"contains",
+"containing",
+"to contain"
+],
+"a": 1,
+"src": "SB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": "Every morning, Ahmed .................... a cup of tea.",
+"o": [
+"drink",
+"drank",
+"drinks",
+"drinking"
+],
+"a": 2,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"q": ".................... he visit you every day ?",
+"o": [
+"Do",
+"Does",
+"Doing",
+"Did"
+],
+"a": 1,
+"src": "AB"
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "2",
+"section": "Lesson 2 Pop Quiz on Language in use",
+"sb": 35,
+"ln": 36,
+"items": [
+[
+"Do your uncles .................... [works] in the USA ?",
+"work"
+],
+[
+"How often .................... [do] Ali do sports ?",
+"does"
+],
+[
+"My sister and I sometimes .................... [plays] in the garden after school.",
+"play"
+],
+[
+"Bedouins .................... [lives] near Ras Mohamed.",
+"live"
+],
+[
+"He .................... [always] eats fish. He doesn't like fish.",
+"always"
+],
+[
+"Aya gets full marks. She .................... [never] studies hard.",
+"never"
+],
+[
+"Ali .................... [play] football many times a week.",
+"plays"
+],
+[
+".................... [Does] Basil and Nader go to work by car every morning ?",
+"Do"
+],
+[
+"She .................... [don't] study in the afternoon.",
+"doesn't"
+],
+[
+"How .................... [do] Omar get ready for the exam ?",
+"does"
+],
+[
+"Ibrahim .................... [travel] to a different country every year.",
+"travels"
+],
+[
+"Lama .................... [don't] study in the afternoon.",
+"doesn't"
+],
+[
+"She .................... [play] basketball every day.",
+"plays"
+],
+[
+"When does the movie .................... [starting] ?",
+"start"
+]
+]
+},
+{
+"kind": "tf",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - EL-MOASSER Exercises",
+"sb": 36,
+"ln": 37,
+"items": [
+[
+"Ras Mohamed National Park is a beautiful place in Alexandria.",
+false
+],
+[
+"Ras Mohamed is famous for its amazing coral reefs.",
+true
+],
+[
+"Ras Mohamed National Park is a protected area.",
+true
+],
+[
+"You can see sea turtles and few kinds of birds in the park.",
+false
+]
+]
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - EL-MOASSER Exercises",
+"sb": 36,
+"ln": 37,
+"box": [
+"nature",
+"dive",
+"protect",
+"culture",
+"animals"
+],
+"text": "National parks are important places to protect plants and animals. Parks are home to many kinds of [1] .................... and plants. They offer beautiful [2] .................... for visitors to enjoy. People often go there to swim, snorkel or even [3] .................... in the clear water. In some parks, you can also learn about the local [4] .................... of the people who live nearby.",
+"answers": [
+"animals",
+"nature",
+"dive",
+"culture"
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - EL-MOASSER Exercises",
+"sb": 36,
+"ln": 37,
+"items": [
+[
+"is - a - Ras Mohamed - national - famous - park.",
+"Ras Mohamed is a famous national park."
+],
+[
+"can - You - sea turtles - sea - in - the - see.",
+"You can see sea turtles in the sea."
+]
+]
+},
+{
+"kind": "punct",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - EL-MOASSER Exercises",
+"sb": 36,
+"ln": 37,
+"items": [
+[
+"ras Mohamed has beautiful coral reefs",
+"Ras Mohamed has beautiful coral reefs."
+],
+[
+"is it a protected area",
+"Is it a protected area?"
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - EL-MOASSER Exercises",
+"sb": 36,
+"ln": 37,
+"title": "Ras Mohamed National Park",
+"words": 60,
+"elements": [
+"What makes its nature special ?",
+"Why is it important to protect it ?"
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
+"sb": 37,
+"ln": 38,
+"q": "Divers love to explore the beautiful .................... under the sea.",
+"o": [
+"trees",
+"coral reefs",
+"mountains",
+"deserts"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
+"sb": 37,
+"ln": 38,
+"q": "We visited a beautiful village. The .................... was full of green fields and mountains.",
+"o": [
+"landscape",
+"furniture",
+"souvenir",
+"flag"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
+"sb": 37,
+"ln": 38,
+"q": "He .................... late.",
+"o": [
+"never arrive",
+"arrive never",
+"arrives never",
+"never arrives"
+],
+"a": 3,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
+"sb": 37,
+"ln": 38,
+"q": "Sama often .................... her homework at six.",
+"o": [
+"do",
+"does",
+"done",
+"doing"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams - Read the text and answer the questions",
+"sb": 37,
+"ln": 38,
+"title": "Ras Mohamed (exam text)",
+"en": "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People from all over the world visit Ras Mohamed to swim, snorkel, and dive. The nature in Ras Mohamed National Park is amazing. The park is home to many kinds of animals and plants. You can see sea turtles, dolphins, and many types of birds. There are also mountains and mangrove trees near the beach."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams - A. Choose the correct answer",
+"sb": 37,
+"ln": 38,
+"q": "Ras Mohamed is a famous national park in the .................... of Sinai, Egypt.",
+"o": [
+"north",
+"south",
+"east",
+"west"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams - A. Choose the correct answer",
+"sb": 37,
+"ln": 38,
+"q": "The underlined word \"amazing\" can be replaced by ....................",
+"o": [
+"bad",
+"boring",
+"wonderful",
+"far"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams - B. Answer the following questions",
+"sb": 37,
+"ln": 38,
+"items": [
+"Where is Ras Mohamed National Park ?",
+"What can visitors do at Ras Mohamed ?",
+"Summarize the text in one sentence."
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "2",
+"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams - Read and write the correct form",
+"sb": 37,
+"ln": 38,
+"items": [
+[
+"How .................... [do] Youssif get ready for the exam ?",
+"does"
+],
+[
+"She .................... [usually] eats meat. She hates it very much.",
+"usually"
+]
+]
+},
+{
+"kind": "dictation",
+"u": 1,
+"l": "1&2",
+"section": "Accumulative Dictation",
+"sb": 38,
+"ln": 39,
+"lessons": [
+{
+"l": 1,
+"en": [
+"walk to a small museum",
+"bracelet",
+"design"
+],
+"ar": [
+"يشتري هدايا تذكارية",
+"يصنع الأثاث",
+"يلتقط صور"
+]
+},
+{
+"l": 2,
+"en": [
+"mangrove trees",
+"snorkel",
+"protected area"
+],
+"ar": [
+"محمية طبيعية",
+"منظر طبيعي",
+"الحياة البحرية"
+]
+}
+]
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "1&2",
+"section": "Accumulative Dictation - Lessons 1&2",
+"sb": 38,
+"ln": 39,
+"box": [
+"ancient",
+"coral reefs",
+"rules",
+"music"
+],
+"text": "1. We saw beautiful .................... while snorkeling.\n2. Students should follow the .................... at school.\n3. Tourists like visiting .................... sites in Egypt.\n4. My brother played .................... very well at his school concert.",
+"answers": [
+"coral reefs",
+"rules",
+"ancient",
+"music"
+]
+},
+{
+"kind": "conj",
+"u": 1,
+"l": "1&2",
+"section": "Accumulative Dictation - Read and write - Conjugation of verbs",
+"sb": 38,
+"ln": 39,
+"regular": [
+[
+"laugh",
+"laughed",
+"يضحك"
+],
+[
+"join",
+"joined",
+"ينضم"
+]
+],
+"irregular": [
+[
+"buy",
+"bought",
+"يشتري"
+],
+[
+"stand",
+"stood",
+"يقف"
+]
+],
+"note": "Book prints these with blanks: buy/bought, laugh/laughed, join/joined, stand/stood."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "responsibilities",
+"ar": "مسئوليات",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "dye",
+"ar": "يصبغ - صبغة",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "fishermen",
+"ar": "صيادين",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "fishing net",
+"ar": "شبكة صيد",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "spin",
+"ar": "يغزل [الصوف أو القطن]",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "repair",
+"ar": "يصلح",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "loom",
+"ar": "نول [نسج القماش أو السجاد]",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "accompany",
+"ar": "يصطحب - يرافق",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "harvest",
+"ar": "يحصد [المحاصيل]",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "village",
+"ar": "قرية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "villager",
+"ar": "قروي",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "wooden",
+"ar": "خشبي",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "factory",
+"ar": "مصنع",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "breeze",
+"ar": "نسيم [رياح خفيفة]",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "crafts",
+"ar": "أعمال يدوية",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "rug",
+"ar": "سجادة صغيرة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "voice recording",
+"ar": "تسجيل صوتي",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "natural",
+"ar": "طبيعي",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Vocabulary",
+"sb": 39,
+"ln": 40,
+"en": "carpet",
+"ar": "سجادة كبيرة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "Bashandi",
+"ar": "قرية باشندي [الوادي الجديد]",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "Shakhlouba",
+"ar": "قرية شخلوبة [محافظة كفر الشيخ]",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "the New Valley",
+"ar": "محافظة الوادي الجديد",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "Damietta",
+"ar": "محافظة دمياط",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "Qutur",
+"ar": "قرية قطور [محافظة الغربية]",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "Ezbet el Borg",
+"ar": "قرية عزبة البرج [محافظة دمياط]",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "Gharbia",
+"ar": "محافظة الغربية",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Places in Egypt",
+"sb": 39,
+"ln": 40,
+"en": "Kafr El Sheikh",
+"ar": "محافظة كفر الشيخ",
+"extra": true
+},
+{
+"kind": "conj",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Conjugation of verbs",
+"sb": 39,
+"ln": 40,
+"regular": [
+[
+"accompany",
+"accompanied",
+"يصطحب"
+],
+[
+"fish",
+"fished",
+"يصطاد"
+],
+[
+"support",
+"supported",
+"يدعم"
+]
+],
+"irregular": [
+[
+"catch",
+"caught",
+"يصطاد"
+],
+[
+"weave",
+"wove",
+"ينسج"
+],
+[
+"spin",
+"spun",
+"يغزل"
+]
+]
+},
+{
+"kind": "definition",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Study these definitions",
+"sb": 39,
+"ln": 40,
+"word": "dye",
+"en": "to color cloth or wool using a special liquid",
+"ar": "يصبغ القماش أو الصوف باستخدام سائل خاص"
+},
+{
+"kind": "definition",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Study these definitions",
+"sb": 39,
+"ln": 40,
+"word": "fishing net",
+"en": "a tool made of rope or string used to catch fish",
+"ar": "أداة مصنوعة من الحبال أو الخيوط تستخدم لصيد الأسماك"
+},
+{
+"kind": "definition",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Study these definitions",
+"sb": 40,
+"ln": 40,
+"word": "accompany",
+"en": "to go somewhere with another person",
+"ar": "يذهب إلى مكان ما مع شخص آخر"
+},
+{
+"kind": "definition",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Study these definitions",
+"sb": 40,
+"ln": 40,
+"word": "looms",
+"en": "machines for making cloth or carpets",
+"ar": "آلات تستخدم لصناعة الأقمشة أو السجاد"
+},
+{
+"kind": "point",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Main points on listening and reading texts",
+"sb": 40,
+"ln": 41,
+"topic": "Around Egypt",
+"words": "accompany - catch",
+"en": "Amina accompanies her father to catch fish early in the morning.",
+"ar": "ترافق أمينة والدها لصيد السمك في الصباح الباكر."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Main points on listening and reading texts",
+"sb": 40,
+"ln": 41,
+"topic": "Around Egypt",
+"words": "fish - village",
+"en": "In Omar's village, people fish using small wooden boats.",
+"ar": "في قرية عمر يصطاد الناس السمك باستخدام قوارب خشبية صغيرة."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Main points on listening and reading texts",
+"sb": 40,
+"ln": 41,
+"topic": "Around Egypt",
+"words": "family - harvest",
+"en": "Salma's family waters the plants and harvests the crops.",
+"ar": "عائلة سلمى تروي النباتات وتحصد المحاصيل."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Main points on listening and reading texts",
+"sb": 40,
+"ln": 41,
+"topic": "Around Egypt",
+"words": "spin - wool",
+"en": "Hassan's family spins wool and weaves it on looms.",
+"ar": "تغزل عائلة حسن الصوف وتنسجه على الأنوال."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Vocabulary",
+"sb": 40,
+"ln": 41,
+"q": ".................... are machines for making cloth or carpets.",
+"o": [
+"Hammers",
+"Looms",
+"Villagers",
+"Crops"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Vocabulary",
+"sb": 40,
+"ln": 41,
+"q": "Most .................... work in farming and keeping animals.",
+"o": [
+"sailors",
+"pilots",
+"doctors",
+"villagers"
+],
+"a": 3,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Vocabulary",
+"sb": 40,
+"ln": 41,
+"q": "We enjoy the fresh .................... on the beach.",
+"o": [
+"voice",
+"breeze",
+"wood",
+"dye"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Vocabulary",
+"sb": 40,
+"ln": 41,
+"q": "In the village, people fish using small .................... .",
+"o": [
+"fishing nets",
+"loom",
+"carpet",
+"factory"
+],
+"a": 0,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Vocabulary",
+"sb": 40,
+"ln": 41,
+"q": "Farmers in Salma's village .................... the crops.",
+"o": [
+"weave",
+"catch",
+"color",
+"harvest"
+],
+"a": 3,
+"src": "SB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Vocabulary",
+"sb": 40,
+"ln": 41,
+"q": "My family weaves wool on .................... .",
+"o": [
+"looms",
+"nets",
+"ships",
+"walls"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Vocabulary",
+"sb": 40,
+"ln": 41,
+"q": "To .................... means to color cloth using a special liquid.",
+"o": [
+"spin",
+"dye",
+"repair",
+"accompany"
+],
+"a": 1,
+"src": "SB"
+},
+{
+"kind": "listening",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Listening and Reading - Around Egypt",
+"sb": 41,
+"ln": 42,
+"title": "Around Egypt",
+"script": "Mr. Nader: As part of our \"Know Egypt\" project, we'll listen to four voice recordings from four students. They'll describe life, work, and daily responsibilities in their villages.\nAmina: Hello! I'm Amina from Ezbet El Borg in Damietta. People here are fishermen. I accompany my father to catch fish early in the morning. Some villagers work in fish factories or repair boats. We eat fish almost every day and enjoy the cool sea breeze.\nOmar: My name is Omar. I live in Shakhlouba in Kafr El Sheikh near Lake Manzala. People fish using small wooden boats. I help my uncle clean the fishing nets. Some women also help catch fish. In the evening, we sit together and drink hot tea outside.\nSalma: Hi! I'm Salma from Qutur in Gharbia. My family grows fruits and vegetables. We water the plants, harvest the crops, and feed our animals. On Fridays, we go to the market to sell food. Life is quiet, but we are always busy.\nHassan: Hi! I'm Hassan from Bashandy, a village in the Dakhla Oasis in the Western Desert. People in my village make carpets, rugs, and crafts. My family spins wool and weaves it on looms. I help my mother dye the wool with natural colors. Some visitors come to buy rugs from the village shops.\nMr. Nader: Thank you! These villages show how people in Egypt live, work, and support their families every day. Great job!"
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Listening and Reading - Learn and Practice",
+"sb": 42,
+"ln": 43,
+"items": [
+"What do Amina and her father do ? - They catch fish.",
+"Why does Salma's family go to the market on Friday ?"
+]
+},
+{
+"kind": "pron",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pronunciation - /er/ sound",
+"sb": 42,
+"ln": 43,
+"words": [
+[
+"bear",
+"دب"
+],
+[
+"stare",
+"يحدق"
+],
+[
+"square",
+"ميدان"
+],
+[
+"airport",
+"مطار"
+],
+[
+"scared",
+"خائف"
+],
+[
+"wear",
+"يرتدي"
+],
+[
+"pear",
+"كمثرى"
+],
+[
+"where",
+"أين"
+],
+[
+"nightmare",
+"كابوس [حلم سيئ]"
+],
+[
+"there",
+"هناك"
+],
+[
+"hare",
+"أرنب بري"
+]
+]
+},
+{
+"kind": "pronquiz",
+"u": 1,
+"l": "3",
+"section": "Lesson 3 Pop Quiz on Pronunciation",
+"sb": 42,
+"ln": 43,
+"note": "Read and underline the words that have the /er/ sound.",
+"items": [
+"Where did your aunt go last week ?",
+"I had a nightmare last night that scared me."
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises",
+"sb": 43,
+"ln": 44,
+"q": "The machines used for making cloth or carpets are called .................... .",
+"o": [
+"fishing nets",
+"boats",
+"looms",
+"rugs"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises",
+"sb": 43,
+"ln": 44,
+"q": "To .................... means to go somewhere with another person.",
+"o": [
+"spin",
+"dye",
+"repair",
+"accompany"
+],
+"a": 3,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises",
+"sb": 43,
+"ln": 44,
+"q": "She .................... the flowers in the morning.",
+"o": [
+"waters",
+"water",
+"watering",
+"to water"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises",
+"sb": 43,
+"ln": 44,
+"q": "I usually .................... water in the morning.",
+"o": [
+"drink",
+"drank",
+"drinks",
+"drinking"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises - Read the text and answer the questions",
+"sb": 43,
+"ln": 44,
+"title": "Life in Shakhlouba village",
+"en": "My name is Amina and I live in a beautiful village called Shakhlouba. It is near a large lake, so many people here work as fishermen. Every morning, the men go out on their small wooden boats. They use strong fishing nets, which they often repair themselves. The women in my village have a different job. They are very good at weaving. They use looms to make colorful carpets from wool. My mother says our community works together like a big family. The men bring fish, and the women create beautiful things. We are all proud of our village."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises - A. Choose the correct answer",
+"sb": 43,
+"ln": 44,
+"q": "What is the best title for this text ?",
+"o": [
+"A day in the city.",
+"How to weave a carpet.",
+"Life in Shakhlouba village.",
+"A wooden boat."
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises - A. Choose the correct answer",
+"sb": 43,
+"ln": 44,
+"q": "The women in Amina's village use .................... to make carpets.",
+"o": [
+"fishing nets",
+"small boats",
+"looms",
+"metal spoons"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises - B. Answer the following questions",
+"sb": 43,
+"ln": 44,
+"items": [
+"Summarize the text in one sentence.",
+"Why do you think the villagers are proud of their village ?",
+"Who are good at weaving in Shakhlouba ?"
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - EL-MOASSER Exercises - Read and write the correct form",
+"sb": 43,
+"ln": 44,
+"items": [
+[
+"It's very cheap; it .................... [don't] cost much.",
+"doesn't"
+],
+[
+"My father always .................... [accompany] my uncle to the market.",
+"accompanies"
+]
+]
+},
+{
+"kind": "tf",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - SB, AB & Previous Exams",
+"sb": 44,
+"ln": 45,
+"items": [
+[
+"People in Amina's village are fishermen.",
+true
+],
+[
+"Amina doesn't accompany her father to catch fish.",
+false
+],
+[
+"Some villagers work in fish factories or repair boats.",
+true
+],
+[
+"They eat corn almost every day.",
+false
+]
+]
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - SB, AB & Previous Exams",
+"sb": 44,
+"ln": 45,
+"box": [
+"nets",
+"fish",
+"together",
+"boats",
+"buy"
+],
+"text": "My name is Ali. I live in Shakhlouba in Kafr El-Sheikh near Lake Manzala. People fish using small wooden [1] .................... . I help my uncle clean the fishing [2] .................... . Some women also help catch [3] .................... . In the evening, we sit [4] .................... and drink hot tea outside.",
+"answers": [
+"boats",
+"nets",
+"fish",
+"together"
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - SB, AB & Previous Exams",
+"sb": 44,
+"ln": 45,
+"items": [
+[
+"from - They're - village - in - a famous - Gharbia.",
+"They're from a famous village in Gharbia."
+],
+[
+"wool - family - weaves - Hassan's - on - looms.",
+"Hassan's family weaves wool on looms."
+]
+]
+},
+{
+"kind": "punct",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - SB, AB & Previous Exams",
+"sb": 44,
+"ln": 45,
+"items": [
+[
+"where did your aunt go last week",
+"Where did your aunt go last week?"
+],
+[
+"amina lives in a village called bashandi.",
+"Amina lives in a village called Bashandi."
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "3",
+"section": "General Exercises on Lesson 3 - SB, AB & Previous Exams",
+"sb": 44,
+"ln": 45,
+"title": "Life in the village",
+"words": 60,
+"elements": [
+"What are the famous jobs in your village ?",
+"What makes your village special ?"
+]
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "take out books",
+"ar": "يخرج الكتب",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "pack schoolbag",
+"ar": "يحزم الحقيبة المدرسية",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "salute the flag",
+"ar": "يحيي العلم",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "play in the playground",
+"ar": "يلعب في فناء المدرسة",
+"extra": false
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "typical",
+"ar": "نموذجي - نمطي",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "normal",
+"ar": "طبيعي - عادي",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "national anthem",
+"ar": "النشيد الوطني",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "governorate",
+"ar": "محافظة",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "cement",
+"ar": "الأسمنت",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "social studies",
+"ar": "مادة الدراسات الاجتماعية",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "religion",
+"ar": "التربية الدينية",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "P.E = Physical Education",
+"ar": "التربية البدنية",
+"extra": true
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Vocabulary",
+"sb": 45,
+"ln": 46,
+"en": "tricky",
+"ar": "صعب / محيّر",
+"extra": true
+},
+{
+"kind": "conj",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Conjugation of verbs",
+"sb": 45,
+"ln": 46,
+"regular": [
+[
+"chat",
+"chatted",
+"يدردش"
+],
+[
+"end",
+"ended",
+"ينتهي"
+],
+[
+"rest",
+"rested",
+"يستريح"
+]
+],
+"irregular": [
+[
+"wake up",
+"woke up",
+"يستيقظ"
+],
+[
+"begin",
+"began",
+"يبدأ"
+]
+]
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Important expressions and prepositions",
+"sb": 45,
+"ln": 46,
+"en": "get dressed",
+"ar": "يرتدي الملابس"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Important expressions and prepositions",
+"sb": 45,
+"ln": 46,
+"en": "stand in line",
+"ar": "يقف في طابور"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Important expressions and prepositions",
+"sb": 45,
+"ln": 46,
+"en": "at noon",
+"ar": "في وقت الظهيرة"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Important expressions and prepositions",
+"sb": 45,
+"ln": 46,
+"en": "a bit tricky",
+"ar": "صعبة إلى حد ما"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Important expressions and prepositions",
+"sb": 45,
+"ln": 46,
+"en": "try my best",
+"ar": "ابذل ما بوسعي"
+},
+{
+"kind": "expr",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Important expressions and prepositions",
+"sb": 45,
+"ln": 46,
+"en": "Bye for now.",
+"ar": "إلى اللقاء الآن."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Main points on listening and reading texts",
+"sb": 46,
+"ln": 47,
+"topic": "A day in my school",
+"words": "school day",
+"en": "The school day begins at 7:30.",
+"ar": "يبدأ اليوم الدراسي في الساعة السابعة والنصف."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Main points on listening and reading texts",
+"sb": 46,
+"ln": 47,
+"topic": "A day in my school",
+"words": "salute - anthem",
+"en": "We start it by standing in line, saluting the flag and singing the national anthem.",
+"ar": "نبدأه بالوقوف في الصف وتحية العلم وغنناء النشيد الوطني."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Main points on listening and reading texts",
+"sb": 46,
+"ln": 47,
+"topic": "A day in my school",
+"words": "classrooms - lessons",
+"en": "We go to our classrooms and begin our lessons.",
+"ar": "نذهب إلى فصولنا الدراسية ونبدأ دروسنا."
+},
+{
+"kind": "point",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Main points on listening and reading texts",
+"sb": 46,
+"ln": 47,
+"topic": "A day in my school",
+"words": "end at",
+"en": "The school day ends at 1:30 p.m.",
+"ar": "ينتهي اليوم الدراسي الساعة الواحدة والنصف مساءً."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Pop Quiz on Vocabulary",
+"sb": 46,
+"ln": 47,
+"q": "Students take P.E classes at the school .................... .",
+"o": [
+"library",
+"classroom",
+"playground",
+"museum"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Pop Quiz on Vocabulary",
+"sb": 46,
+"ln": 47,
+"q": "She forgot to .................... her schoolbag before going to school.",
+"o": [
+"start",
+"pack",
+"cry",
+"rest"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Pop Quiz on Vocabulary",
+"sb": 46,
+"ln": 47,
+"q": "Some topics in math are a bit .................... , but I try my best.",
+"o": [
+"normal",
+"tricky",
+"easy",
+"simple"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Pop Quiz on Vocabulary",
+"sb": 46,
+"ln": 47,
+"q": "In the morning, students must sing the national .................... .",
+"o": [
+"anthem",
+"poem",
+"topic",
+"class"
+],
+"a": 0,
+"src": "SB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Pop Quiz on Vocabulary",
+"sb": 46,
+"ln": 47,
+"q": "Every morning, students stand in the school yard. They .................... the flag.",
+"o": [
+"wake",
+"salute",
+"laugh",
+"rest"
+],
+"a": 1,
+"src": "SB"
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Listening and Reading - Daily School Life in Egypt",
+"sb": 47,
+"ln": 48,
+"title": "Daily School Life in Egypt (informal email)",
+"meta": {
+"to": "mark@gmail.com",
+"from": "fady@gmail.com",
+"subject": "Daily School Life in Egypt"
+},
+"en": "Hi Mark,\nHow are you ? I hope you're doing well. I want to tell you about a typical day at my school here in Egypt.\nMy day starts early. I wake up around 6:30 a.m., get dressed, and have a quick breakfast-usually bread, cheese, and fruit.\nThe school day begins at 7:30. We start it by standing in line, saluting the flag, and singing the national anthem. Then we go to our classrooms and begin our lessons. Our first subject is usually Arabic.\nNext, we have subjects like math, English, and science. Some topics are a bit tricky, but I try my best. At around 10:15, we have a short break. I usually eat a sandwich, play with my friends, chat and laugh.\nLater, we have more lessons like social studies, religion, or computer. I enjoy learning how to use the computer in class. However, my favorite subject is P.E.\nThe school day ends at 1:30 p.m. I usually feel a bit tired, but I'm happy after a good day. I go home, eat lunch, rest a little, and then do my homework.\nThat's what a school day looks like for me. What about you?\nBye for now,\nFady"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Listening and Reading - Learn and Practice",
+"sb": 47,
+"ln": 48,
+"q": "Fady usually feels a bit .................... after school.",
+"o": [
+"relaxed",
+"tired",
+"quiet",
+"worried"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Listening and Reading - Learn and Practice",
+"sb": 47,
+"ln": 48,
+"q": "Fady's first subject is usually .................... .",
+"o": [
+"English",
+"Arabic",
+"math",
+"science"
+],
+"a": 1,
+"src": "El-Moasser"
+},
+{
+"kind": "grammar",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Writing Skill - How to write an informal email",
+"sb": 48,
+"ln": 49,
+"topic": "Informal email",
+"note": "An informal email is a message you write to a friend or someone you know very well. Parts: using contractions (That's, I'm); opening phrase (Hi Mark ! How are you ?); informal and friendly language (I hope you're doing well. What about you ?); friendly closing (Please, write back soon. Lots of love. Bye for now.). Layout: To / From / Subject, an informal greeting (Hi + name), Introduction + main body, closing in a friendly tone, sender's signature."
+},
+{
+"kind": "grammar",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Writing Skill - Formal and informal expressions in an email",
+"sb": 48,
+"ln": 49,
+"topic": "Formal vs informal",
+"note": "Informal -> Formal -> Meaning: Hi -> Hello (مرحبا - أهلاً); typical -> normal (بشكل طبيعي / نموذجي); chat -> talk (يتحدث); try my best -> work hard (يعمل بجد)."
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Pop Quiz on Writing Skill",
+"sb": 49,
+"ln": 50,
+"title": "An informal email to your friend Amr",
+"words": 60,
+"elements": [
+"national anthem",
+"playground"
+],
+"note": "Write an informal email of SIXTY (60) words to your friend Amr to tell him about your typical day at school. Your name is Ali and your email address is ali@gmail.com. Your friend's email address is amr@gmail.com."
+},
+{
+"kind": "thinkcreate",
+"u": 1,
+"l": "4&5",
+"section": "Lessons 4&5 Think and Create - Making a Poster About Daily Life in a Governorate",
+"sb": 50,
+"ln": 51,
+"parts": [
+"main header - It should have a clear and attractive title.",
+"pictures/drawings - Pictures and drawings should be expressive.",
+"detailed description - Provide your poster with detailed sentences."
+],
+"examples": [
+[
+"People wake up early, clean the house and prepare breakfast.",
+"يستيقظ الناس مبكرًا، ينظفون منازلهم ويجهزون وجبة الإفطار."
+],
+[
+"Many people work on farms. They grow cotton, beans, and vegetables.",
+"العديد من الناس يعملون في المزارع. يزرعون القطن والفول والخضروات."
+],
+[
+"Some people work in factories. They make cement and clothes.",
+"بعض الناس يعملون في المصانع. يقومون بصناعة الأسمنت والملابس."
+],
+[
+"At noon, families eat lunch together. They eat rice, bread, and vegetables.",
+"في الظهيرة، تتناول العائلات وجبة الغداء معًا. يتناولون الأرز والخبز والخضروات."
+]
+],
+"example_topic": "Explore the Daily Life in Beni Suef - استكشف الحياة اليومية في بني سويف"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - EL-MOASSER Exercises",
+"sb": 51,
+"ln": 52,
+"q": "At the start of the school day, students sing the national .................... .",
+"o": [
+"subject",
+"poem",
+"anthem",
+"line"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - EL-MOASSER Exercises",
+"sb": 51,
+"ln": 52,
+"q": "What .................... they do after school ?",
+"o": [
+"is",
+"are",
+"does",
+"do"
+],
+"a": 3,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - EL-MOASSER Exercises",
+"sb": 51,
+"ln": 52,
+"q": "He .................... spend much time studying science.",
+"o": [
+"doesn't",
+"isn't",
+"haven't",
+"don't"
+],
+"a": 0,
+"src": "El-Moasser"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - EL-MOASSER Exercises",
+"sb": 51,
+"ln": 52,
+"q": "Some school subjects can be a bit .................... . They aren't easy for them.",
+"o": [
+"relaxed",
+"favorite",
+"tricky",
+"normal"
+],
+"a": 2,
+"src": "El-Moasser"
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - EL-MOASSER Exercises",
+"sb": 51,
+"ln": 52,
+"box": [
+"tricky",
+"friends",
+"homework",
+"subjects",
+"laughs"
+],
+"text": "Fady has a typical day at his school. He studies many [1] .................... like math and science. Some topics are a bit [2] .................... , but he tries his best. He has a short break at school. He usually eats a sandwich, plays with his friends, chats and [3] .................... . After school, he goes home, eats lunch, and then does his [4] .................... .",
+"answers": [
+"subjects",
+"tricky",
+"laughs",
+"homework"
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - EL-MOASSER Exercises",
+"sb": 51,
+"ln": 52,
+"items": [
+[
+"his - Fady - with - plays - friends - the break - during.",
+"Fady plays with his friends during the break."
+],
+[
+"is - What - your - school - favorite - subject ?",
+"What is your favorite school subject ?"
+]
+]
+},
+{
+"kind": "punct",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - EL-MOASSER Exercises",
+"sb": 51,
+"ln": 52,
+"items": [
+[
+"do you have a typical school day",
+"Do you have a typical school day?"
+],
+[
+"i enjoy learning how to use the computer in my class",
+"I enjoy learning how to use the computer in my class."
+]
+]
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Read the text and answer the questions",
+"sb": 52,
+"ln": 53,
+"title": "A typical day at my school (exam text)",
+"en": "Hi Mark,\nI want to tell you about a typical day at my school here in Egypt. My day starts early. The school day begins at 7:30. Our first subject is usually Arabic. I really enjoy it because we learn, and sometimes work in groups. Next, we have subjects like math, English, and science. Some topics are a bit tricky, but I try my best. At around 10:15, we have a short break. I usually eat a snack and play with my friends. We chat and laugh. Later, we have more lessons like social studies and computer. I enjoy learning how to use the computer. My favorite subject is P.E.\nBye for now,\nFady"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - A. Choose the correct answer",
+"sb": 52,
+"ln": 53,
+"q": "Fady lives in .................... .",
+"o": [
+"America",
+"Canada",
+"France",
+"Egypt"
+],
+"a": 3,
+"src": "SB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - A. Choose the correct answer",
+"sb": 52,
+"ln": 53,
+"q": "The underlined word \"tricky\" means .................... .",
+"o": [
+"interesting",
+"hard",
+"simple",
+"expensive"
+],
+"a": 1,
+"src": "SB"
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - B. Answer the following questions",
+"sb": 52,
+"ln": 53,
+"items": [
+"Summarize the text in one sentence.",
+"What is Fady's favorite subject ?",
+"When does Fady's daily routine begin ?"
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Read and write the correct form",
+"sb": 52,
+"ln": 53,
+"items": [
+[
+"He never .................... [go] to school late.",
+"goes"
+],
+[
+"What time does your school .................... [started] in the morning?",
+"start"
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "4&5",
+"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams",
+"sb": 52,
+"ln": 53,
+"title": "Your school activities",
+"words": 60,
+"elements": [
+"salute the flag",
+"play in the playground"
+],
+"src": "AB"
+},
+{
+"kind": "dictation",
+"u": 1,
+"l": "3,4&5",
+"section": "Accumulative Dictation",
+"sb": 53,
+"ln": 54,
+"lessons": [
+{
+"l": 3,
+"en": [
+"fishing net",
+"breeze",
+"harvest"
+],
+"ar": [
+"مسئوليات",
+"صيادين",
+"قرية"
+]
+},
+{
+"l": "4&5",
+"en": [
+"take out books",
+"pack schoolbag",
+"social studies"
+],
+"ar": [
+"يحيي العلم",
+"النشيد الوطني",
+"نموذجي - نمطي"
+]
+}
+]
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "3,4&5",
+"section": "Accumulative Dictation - Lessons 3,4&5",
+"sb": 53,
+"ln": 54,
+"box": [
+"line",
+"looms",
+"playground",
+"dye"
+],
+"text": "1. The children are playing in the .................... .\n2. Machines for making cloth or carpets are .................... .\n3. To .................... is to color cloth or wool using a special liquid.\n4. We stand in .................... to buy tickets.",
+"answers": [
+"playground",
+"looms",
+"dye",
+"line"
+]
+},
+{
+"kind": "conj",
+"u": 1,
+"l": "3,4&5",
+"section": "Accumulative Dictation - Read and write - Conjugation of verbs",
+"sb": 53,
+"ln": 54,
+"regular": [
+[
+"accompany",
+"accompanied",
+"يصطحب"
+],
+[
+"support",
+"supported",
+"يدعم"
+],
+[
+"fish",
+"fished",
+"يصطاد"
+]
+],
+"irregular": [
+[
+"spin",
+"spun",
+"يغزل"
+],
+[
+"weave",
+"wove",
+"ينسج"
+],
+[
+"begin",
+"began",
+"يبدأ"
+],
+[
+"wake up",
+"woke up",
+"يستيقظ"
+],
+[
+"chat",
+"chatted",
+"يدردش"
+]
+]
+},
+{
+"kind": "point",
+"u": 1,
+"l": "Skills",
+"section": "Skills 1 Reading Comprehension - Identify the general idea of the text",
+"sb": 54,
+"ln": 55,
+"en": [
+"Read the passage and notice several ideas; the main idea is the one idea the whole text revolves around.",
+"Answer stems: The text is about ... / The main idea of the text is about ... / The text talks about ... / What's the main idea of the text ?"
+],
+"ar": "تختبر أسئلة قطعة الفهم مدى إتقانك لمهارة القراءة. التحدي: قد تجد صعوبة في تحديد الفكرة العامة بسبب وجود عدة أفكار. مفتاح الحل: عند قراءة النص تجد أن كل الأفكار تدور حول موضوع واحد محدد هو [الفكرة الرئيسية / العامة] للنص."
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Skills 1 Reading Comprehension - Learn",
+"sb": 54,
+"ln": 55,
+"title": "Ras Mohamed National Park",
+"en": "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People from all over the world visit Ras Mohamed to swim, snorkel, and dive.\nThe nature in Ras Mohamed National Park is amazing. The park is home to many kinds of animals and plants. You can see sea turtles, dolphins, and many types of birds. There are also mountains and mangrove trees near the beach."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Skills 1 Reading Comprehension - Learn",
+"sb": 54,
+"ln": 55,
+"q": "The text is about .................... .",
+"o": [
+"Aswan City",
+"Ras Mohamed National Park",
+"City Center",
+"Ancient Egyptians"
+],
+"a": 1,
+"src": "Skills"
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Skills 1 Reading Comprehension - Master",
+"sb": 54,
+"ln": 55,
+"title": "A great day in Cairo",
+"en": "It is a great day in Cairo. Maged visits Khan El Khalili with his family. It is very exciting! In the old streets, they can do many activities. First, they buy souvenirs from the market. There are many beautiful things like bags, lamps, and bracelets. His sister chooses a colorful necklace. Then, they walk through the old streets and watch people baking bread. The smell is amazing! They also see shops where workers make furniture by hand. It is interesting to watch them work."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Skills 1 Reading Comprehension - Master",
+"sb": 54,
+"ln": 55,
+"q": "The text is about .................... .",
+"o": [
+"A day in Egypt",
+"Egypt's markets",
+"School subjects",
+"Urban locations"
+],
+"a": 1,
+"src": "Skills"
+},
+{
+"kind": "grammar",
+"u": 1,
+"l": "Skills",
+"section": "Skills 2 Review, Practice & Master for Correction Notes - Review",
+"sb": 55,
+"ln": 56,
+"en": [
+"Present simple with I/you/we/they: inf. / don't + inf.",
+"Present simple with he/she/it: inf. + s/es/ies / doesn't + inf. (the s is dropped after doesn't)"
+],
+"ar": "في المضارع البسيط مع [I/you/we/they] الفعل بدون إضافات وتنفى بـ [don't]. مع [he/she/it] يضاف للفعل [s/es/ies] وينفى بـ [doesn't] وتحذف الـ [s]."
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "Skills",
+"section": "Skills 2 - Practice",
+"sb": 55,
+"ln": 56,
+"items": [
+[
+"He ...... [play] football in the morning.",
+"plays"
+],
+[
+"How often ...... [does] you go to school ?",
+"do"
+],
+[
+"I ...... [doesn't] eat dates as a snack.",
+"don't"
+],
+[
+"He usually ...... [go] to school by bus.",
+"goes"
+]
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "Skills",
+"section": "Skills 2 - Master: Write the reason",
+"sb": 55,
+"ln": 56,
+"items": [
+[
+"They ...... [doesn't] play sports on Sundays.",
+"don't"
+],
+[
+"She always ...... [visit] her grandma.",
+"visits"
+],
+[
+"We ...... [goes] to the park on holidays.",
+"go"
+],
+[
+"How often ...... [does] you swim? - I never swim.",
+"do"
+],
+[
+"They ...... [walks] to work.",
+"walk"
+],
+[
+"Salma ...... [be] always late for school.",
+"is"
+],
+[
+"How often ...... [do] Lara read a book ?",
+"does"
+]
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "Skills",
+"section": "Skills 2 - Master: Write the correction",
+"sb": 55,
+"ln": 56,
+"items": [
+[
+"I ...... [loves] apples.",
+"love"
+],
+[
+"My father ...... [drive] his car to work.",
+"drives"
+],
+[
+"He doesn't ...... [forgets] his school books.",
+"forget"
+]
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "Skills",
+"section": "Skills 3 Sentence Building - الجملة الخبرية",
+"sb": 56,
+"ln": 57,
+"items": [
+[
+"in - is - Ras Mohamed - the south - Sinai - of.",
+"Ras Mohamed is in the south of Sinai."
+],
+[
+"my aunt - I - help - Friday - on.",
+"I help my aunt on Friday."
+],
+[
+"like - doesn't - He - parks.",
+"He doesn't like parks."
+],
+[
+"typical - at - My - starts - day - seven.",
+"My typical day starts at seven."
+],
+[
+"I - photos - of - love - ancient - sites - taking.",
+"I love taking photos of ancient sites."
+]
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "Skills",
+"section": "Skills 3 Sentence Building - الجملة الاستفهامية",
+"sb": 56,
+"ln": 57,
+"items": [
+[
+"souvenirs - to - Do - want - you - buy ?",
+"Do you want to buy souvenirs?"
+],
+[
+"family - your - Does - have - a garden ?",
+"Does your family have a garden?"
+],
+[
+"are - Why - there - many - so - shopping bags ?",
+"Why are there so many shopping bags?"
+],
+[
+"daily - do - you - What - do - your - routine - in ?",
+"What do you do in your daily routine?"
+],
+[
+"mountains - also - there - Are ?",
+"Are there mountains also?"
+]
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "Skills",
+"section": "Skills 4 Build Your Topic - Word Bank / Sentence Machine",
+"sb": 57,
+"ln": 58,
+"items": [
+[
+"begins - The school day - at 7:30.",
+"The school day begins at 7:30."
+],
+[
+"the - We - salute - flag.",
+"We salute the flag."
+],
+[
+"subject - Our - Arabic - first - is.",
+"Our first subject is Arabic."
+],
+[
+"very - Khan El Khalili - exciting - is.",
+"Khan El Khalili is very exciting."
+],
+[
+"the market - We - souvenirs - from - buy.",
+"We buy souvenirs from the market."
+],
+[
+"the old streets - We - through - walk.",
+"We walk through the old streets."
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "Skills",
+"section": "Skills 4 Build Your Topic - Make your own paragraph",
+"sb": 57,
+"ln": 58,
+"title": "Write a paragraph",
+"words": 60,
+"prompts": [
+"Write a paragraph about a day in my school.",
+"Write a paragraph about Khan El Khalili."
+]
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Skills 5 Important Topics",
+"sb": 58,
+"ln": 59,
+"title": "Model paragraphs 1-4",
+"models": [
+{
+"n": "A day in Egypt",
+"en": "Tourists come to Egypt to visit the ancient sites. They buy souvenirs from Khan El Khalili. They enjoy exploring new places. They take photos of the ancient sites. They learn about history in the museum."
+},
+{
+"n": "Ras Mohamed National Park",
+"en": "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish and clear blue sea. People from all over the world visit Ras Mohamed to swim, snorkel, and dive. The nature in Ras Mohamed is amazing. The park is home to many kinds of animals and plants."
+},
+{
+"n": "School typical day (email)",
+"en": "From: fady@gmail.com To: mark@gmail.com Subject: A typical school day. How are you? I hope you're doing well. I wanted to tell you about a normal day at my school here in Egypt. My day starts early. I wake up around 5:30 a.m., get dressed, and have a quick breakfast. At 7:00, I leave the house. The school day begins at 7:30. We start the day outside by standing in line and singing the national anthem. Then we go to our classrooms and begin our lessons. Our first subject is usually English. I really enjoy it because we learn about different topics."
+},
+{
+"n": "Explore daily life in Beni Suef",
+"en": "In Beni Suef, people wake up early, clean the house and prepare breakfast. Many people work on farms. They grow cotton, beans, and vegetables. Some people work in factories. They make cement and clothes. At noon, families eat lunch together. They eat rice, bread, and vegetables."
+}
+],
+"tips": [
+"Start with a capital letter.",
+"Use the correct tense.",
+"Put the words in the correct order.",
+"End with a full stop."
+]
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 1,
+"en": "buy souvenirs",
+"ar": "يشتري هدايا تذكارية",
+"example": "We buy souvenirs from Khan El Khalili."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 2,
+"en": "visit the ancient sites",
+"ar": "يزور مواقع أثرية",
+"example": "Tourists come to Egypt to visit the ancient sites."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 3,
+"en": "make furniture",
+"ar": "يصنع الأثاث",
+"example": "Carpenters make furniture in Damietta."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 4,
+"en": "take photos",
+"ar": "يلتقط صور",
+"example": "They use their cameras to take photos near the Pyramids."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 5,
+"en": "coral reefs",
+"ar": "شعاب مرجانية",
+"example": "Many tourists dive to see the colorful coral reefs."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 6,
+"en": "snorkel",
+"ar": "يغوص بأنبوب تنفس",
+"example": "People visit Ras Mohamed to swim, snorkel, and dive."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 7,
+"en": "loom",
+"ar": "نول",
+"example": "Looms are machines for making cloth or carpets."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 8,
+"en": "protected area",
+"ar": "منطقة محمية",
+"example": "Ras Mohamed is a protected area."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 9,
+"en": "playground",
+"ar": "فناء",
+"example": "Students take P.E classes at the school playground."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 10,
+"en": "harvest",
+"ar": "يحصد [المحاصيل]",
+"example": "We water the plants and harvest the crops."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 11,
+"en": "accompany",
+"ar": "يصطحب / يرافق",
+"example": "Every morning, he accompanies his father to catch fish."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 12,
+"en": "fishing net",
+"ar": "شبكة صيد",
+"example": "In the village, people fish using small fishing nets."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 13,
+"en": "dye",
+"ar": "يصبغ",
+"example": "They use natural colors to dye the wool."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 14,
+"en": "salute the flag",
+"ar": "يحيي العلم",
+"example": "Students stand in line and salute the flag."
+},
+{
+"kind": "vocab",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - 15 Vocabulary",
+"sb": 59,
+"ln": 60,
+"n": 15,
+"en": "pack schoolbags",
+"ar": "يحزم الحقائب المدرسية",
+"example": "My mother helps me pack my schoolbag."
+},
+{
+"kind": "grammar",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam on Unit 1 - Language",
+"sb": 60,
+"ln": 61,
+"en": [
+"Affirmative: I / They / We / You + inf.",
+"Affirmative: He / She / It + inf. + s/es/ies",
+"Negative: Subject + don't / doesn't + inf."
+],
+"ar": "زمن المضارع البسيط: مع اسم جمع I/They/We/You يأتي مصدر الفعل. مع اسم مفرد He/She/It يضاف [s/es/ies] للفعل. النفي: فاعل + don't/doesn't + مصدر الفعل."
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam - Language through the Exam",
+"sb": 60,
+"ln": 61,
+"title": "Language through the Exam - 5 sentences",
+"en": "1. Every morning, Ahmed drinks a cup of tea.\n2. She never eats meat. She likes fish and chicken.\n3. They don't play football in the morning.\n4. Bedouins live near Ras Mohamed.\n5. Do you go to school by bus?"
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam - Reading & Writing through the Exam 1. Read and write",
+"sb": 60,
+"ln": 61,
+"text": "Ras Mohamed is a famous national park. It is known for its beautiful coral reefs and colorful fish. It's home to many kinds of animals and plants. Ras Mohamed is a protected area. It is important to follow the rules to keep the park clean and safe.",
+"box": [
+"rules",
+"protected area",
+"home to",
+"nature",
+"coral reefs"
+],
+"answers": [
+"rules",
+"protected area",
+"home to",
+"nature",
+"coral reefs"
+],
+"ar_box": [
+"قواعد",
+"منطقة محمية",
+"موطن لـ",
+"محمية طبيعية",
+"شعاب مرجانية"
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam - 2. Reorder and write",
+"sb": 60,
+"ln": 61,
+"items": [
+[
+"reefs - It's - for - known - coral - its.",
+"It's known for its coral reefs."
+],
+[
+"a protected - Ras Mohamed - is - area.",
+"Ras Mohamed is a protected area."
+],
+[
+"park - Ras Mohamed - national - is - a famous.",
+"Ras Mohamed is a famous national park."
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "Skills",
+"section": "Review through the Exam - 3. Write about",
+"sb": 60,
+"ln": 61,
+"title": "Write about Ras Mohamed",
+"words": 60
+},
+{
+"kind": "tf",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 1. Listen and write [T] True or [F] False",
+"sb": 61,
+"ln": 62,
+"items": [
+"Fady has a typical school day in Egypt.",
+"At school, Fady salutes the flag.",
+"In the morning, Fady often helps his friends.",
+"Sometimes, they visit a local market to buy chicken."
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 2. Choose the correct answer",
+"sb": 61,
+"ln": 62,
+"q": "I like to .................... photos with my phone.",
+"o": [
+"read",
+"take",
+"play",
+"buy"
+],
+"a": 1,
+"src": "Sample Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 2. Choose the correct answer",
+"sb": 61,
+"ln": 62,
+"q": "People like to .................... ancient sites to learn about history.",
+"o": [
+"buy",
+"make",
+"take",
+"visit"
+],
+"a": 3,
+"src": "Sample Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 2. Choose the correct answer",
+"sb": 61,
+"ln": 62,
+"q": "They .................... the rules to protect the environment.",
+"o": [
+"follows",
+"following",
+"to follow",
+"follow"
+],
+"a": 3,
+"src": "Sample Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 2. Choose the correct answer",
+"sb": 61,
+"ln": 62,
+"q": "Where .................... he work ? - He works in Aswan.",
+"o": [
+"did",
+"do",
+"does",
+"doing"
+],
+"a": 2,
+"src": "Sample Test 1"
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 3. Read and complete the text",
+"sb": 61,
+"ln": 62,
+"box": [
+"harvest",
+"spin",
+"looms",
+"carpets",
+"fishermen"
+],
+"text": "Life in our village is busy and interesting. Farmers work hard to [1] .................... the crops, especially during summer. Women often [2] .................... wool to make thread, which they use to weave beautiful [3] .................... . These carpets are made on looms. Near the river, you can see many [4] .................... catching fish every morning. Everyone helps each other in the village.",
+"answers": [
+"harvest",
+"spin",
+"carpets",
+"fishermen"
+]
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 4. Read the text and answer the questions",
+"sb": 61,
+"ln": 62,
+"title": "Alexandria",
+"en": "Alexandria is a beautiful city on the Mediterranean coast. It contains a mix of ancient history and modern life. People wake up early, and many go to work in offices or shops. In the morning, you can visit the Library of Alexandria or the Citadel of Qaitbay. Locals often enjoy walking along the Corniche, especially in the evening, watching the sunset over the sea. The city markets are full of people selling fresh seafood, spices, and interesting crafts. Families often eat lunch together. They enjoy traditional Egyptian meals. Children play in parks after school. Alexandria is an amazing place where you can see Egyptian culture and beautiful sea views."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - A. Choose the correct answer",
+"sb": 61,
+"ln": 62,
+"q": "The main idea of the text is about life in .................... .",
+"o": [
+"Aswan",
+"Alexandria",
+"Beni Suef",
+"Siwa"
+],
+"a": 1,
+"src": "Sample Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - A. Choose the correct answer",
+"sb": 62,
+"ln": 63,
+"q": "What do locals often do in the evening in Alexandria?",
+"o": [
+"They visit the Library of Alexandria.",
+"They play in parks.",
+"They walk along the Corniche.",
+"They go to work in offices."
+],
+"a": 2,
+"src": "Sample Test 1"
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - B. Answer the following questions",
+"sb": 62,
+"ln": 63,
+"items": [
+"Mention two places visitors can visit in Alexandria.",
+"What can you find in Alexandria's city markets ?",
+"Summarize the text in one sentence."
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 5. Read and write the correct form",
+"sb": 62,
+"ln": 63,
+"items": [
+[
+"She always .................... [take] photos of nature.",
+"takes"
+],
+[
+"We .................... [not go] to school on Fridays.",
+"don't go"
+]
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 6. Put the words in the correct order",
+"sb": 62,
+"ln": 63,
+"items": [
+[
+"museum - family - small - visited - a - My.",
+"My family visited a small museum."
+],
+[
+"schoolbag - my - I - morning - pack - every.",
+"I pack my schoolbag every morning."
+]
+]
+},
+{
+"kind": "punct",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 7. Punctuate the following",
+"sb": 62,
+"ln": 63,
+"items": [
+[
+"maged likes to play music",
+"Maged likes to play music."
+],
+[
+"what do you do in the morning",
+"What do you do in the morning?"
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 on Unit 1 - 8. Write an email",
+"sb": 62,
+"ln": 63,
+"title": "An email to your friend Amir about your school activities",
+"words": 60,
+"elements": [
+"salute the flag",
+"wake up"
+],
+"note": "Your name is Ahmed and your email address is ahmed@gmail.com. Your friend's email address is amir@gmail.com."
+},
+{
+"kind": "tf",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 1. Listen and write [T] True or [F] False",
+"sb": 63,
+"ln": 64,
+"items": [
+"I wake up around 6:30 a.m.",
+"My mom drives me to school.",
+"Our first subject is usually math.",
+"In our classroom, we sometimes work in pairs."
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 2. Choose the correct answer",
+"sb": 63,
+"ln": 64,
+"q": "I sometimes .................... the floor.",
+"o": [
+"sweeps",
+"sweep",
+"sweeping",
+"to sweep"
+],
+"a": 1,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 2. Choose the correct answer",
+"sb": 63,
+"ln": 64,
+"q": "Students take P.E classes at the school .................... .",
+"o": [
+"playground",
+"classroom",
+"library",
+"museum"
+],
+"a": 0,
+"src": "Sample Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 2. Choose the correct answer",
+"sb": 63,
+"ln": 64,
+"q": "It .................... snows in summer in Egypt.",
+"o": [
+"never",
+"sometimes",
+"often",
+"ever"
+],
+"a": 0,
+"src": "AB"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 2. Choose the correct answer",
+"sb": 63,
+"ln": 64,
+"q": "Ras Mohamed is a/an .................... area, so we must look after it.",
+"o": [
+"dangerous",
+"protected",
+"unknown",
+"far"
+],
+"a": 1,
+"src": "Sample Test 2"
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 3. Read and complete the text",
+"sb": 63,
+"ln": 64,
+"box": [
+"pack",
+"eat",
+"play",
+"flag",
+"drink"
+],
+"text": "My name is Eman. I am in primary six. I wake up at six. I get dressed. I [1] .................... breakfast. I [2] .................... my schoolbag. I go to school at seven. I salute the [3] .................... . I like English and Arabic. I like my teachers. I [4] .................... in the playground. I go home at one. I do homework. I sleep early.",
+"answers": [
+"eat",
+"pack",
+"flag",
+"play"
+]
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 4. Read the text and answer the questions",
+"sb": 63,
+"ln": 64,
+"title": "Healthy habits",
+"en": "It's very important to have healthy habits. It's a good way to enjoy your life. Try to find a healthy balance of play and exercise, healthy food, water, social time, and good sleep. When you put together all these things, you can do your best and achieve everything you want. Put your phone away when you enjoy the outside world with your family and friends. If you have healthy habits, you feel strong, happy and have good relationships. We should learn these things from the early beginning."
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - A. Choose the correct answer",
+"sb": 63,
+"ln": 64,
+"q": "\" .................... \" is the opposite of the underlined word \"outside\".",
+"o": [
+"Incorrect",
+"Inside",
+"Strong",
+"Helpful"
+],
+"a": 1,
+"src": "Sample Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - A. Choose the correct answer",
+"sb": 64,
+"ln": 65,
+"q": ".................... is important for a healthy life.",
+"o": [
+"Good sleep",
+"Video games",
+"Watching too much TV",
+"Eating too much"
+],
+"a": 0,
+"src": "Sample Test 2"
+},
+{
+"kind": "openq",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - B. Answer the following questions",
+"sb": 64,
+"ln": 65,
+"items": [
+"How can you enjoy your life?",
+"What happens if you have healthy habits ?",
+"What are some examples of healthy habits mentioned in the text ?"
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 5. Read and write the correct form",
+"sb": 64,
+"ln": 65,
+"items": [
+[
+"I .................... [doesn't] watch TV every day.",
+"don't"
+],
+[
+"Aisha never .................... [drink] tea at night.",
+"drinks"
+]
+]
+},
+{
+"kind": "order",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 6. Put the words in the correct order",
+"sb": 64,
+"ln": 65,
+"items": [
+[
+"is - a - Ras Mohamed - national - famous - park.",
+"Ras Mohamed is a famous national park."
+],
+[
+"take - the old - They - streets - in - photos.",
+"They take photos in the old streets."
+]
+]
+},
+{
+"kind": "punct",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 7. Punctuate the following",
+"sb": 64,
+"ln": 65,
+"items": [
+[
+"fady's favorite subject is P.E",
+"Fady's favorite subject is P.E."
+],
+[
+"what is your favorite school subject",
+"What is your favorite school subject?"
+]
+]
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 on Unit 1 - 8. Write a paragraph",
+"sb": 64,
+"ln": 65,
+"title": "A day at your school",
+"words": 60,
+"elements": [
+"start",
+"subject"
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - Choose",
+"sb": 65,
+"ln": 66,
+"q": "My father .................... to work by car.",
+"o": [
+"goes always",
+"always goes",
+"always go",
+"go always"
+],
+"a": 1,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - Choose",
+"sb": 65,
+"ln": 66,
+"q": "She always .................... her bed.",
+"o": [
+"make",
+"to make",
+"making",
+"makes"
+],
+"a": 3,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "oddone",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - Read and circle the odd one out and replace it with the correct one",
+"sb": 65,
+"ln": 66,
+"rows": [
+{
+"row": [
+"play",
+"walk",
+"souvenirs",
+"visit"
+],
+"odd": "souvenirs",
+"why": "الأخرى أفعال"
+},
+{
+"row": [
+"necklace",
+"bracelet",
+"have",
+"ring"
+],
+"odd": "have",
+"why": "الأخرى أسماء حلي"
+},
+{
+"row": [
+"dolphins",
+"whales",
+"protect",
+"sea turtles"
+],
+"odd": "protect",
+"why": "الأخرى أسماء كائنات بحرية"
+},
+{
+"row": [
+"flag",
+"playground",
+"schoolbags",
+"tricky"
+],
+"odd": "tricky",
+"why": "الأخرى أسماء"
+},
+{
+"row": [
+"social studies",
+"play",
+"P.E",
+"Arabic"
+],
+"odd": "play",
+"why": "الأخرى مواد دراسية"
+}
+]
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - Read the following passage, then answer the questions",
+"sb": 65,
+"ln": 66,
+"title": "Ras Mohamed National Park (Al-Azhar test)",
+"en": "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People visit Ras Mohamed to swim, snorkel, and dive. The nature in Ras Mohamed National Park is amazing. You can see sea turtles, dolphins, and many types of birds. Ras Mohamed is a protected area. We must take care of the land, sea, and animals. It is important to follow the rules to keep the park clean and safe."
+},
+{
+"kind": "tf",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - A. Write [T] True or [F] False",
+"sb": 65,
+"ln": 66,
+"items": [
+"Ras Mohamed is known for its beautiful coral reefs.",
+"Ras Mohamed is a protected area.",
+"We mustn't take care of the land, sea, and animals."
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - B. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "The underlined word \"known\" means \"....................\" .",
+"o": [
+"famous",
+"ugly",
+"safe",
+"hungry"
+],
+"a": 0,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - B. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "The nature in Ras Mohamed National Park is .................... .",
+"o": [
+"bad",
+"boring",
+"amazing",
+"far"
+],
+"a": 2,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 1. Read and complete the dialog",
+"sb": 65,
+"ln": 66,
+"box": [
+"souvenirs",
+"visited",
+"place",
+"What",
+"Did",
+"walk"
+],
+"lines": [
+"Nada : Hello, Nadine. What did you do last week ?",
+"Nadine : Hello, Nada. I [1] .................... Khan El Khalili with my family.",
+"Nada : Great. [2] .................... did you do there ?",
+"Nadine : I bought [3] .................... from the market.",
+"Nada : [4] .................... you enjoy your time there ?",
+"Nadine : Yes, Khan El Khalili is an amazing [5] .................... ."
+],
+"answers": [
+"visited",
+"What",
+"souvenirs",
+"Did",
+"place"
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 2. Read and write the correct form",
+"sb": 65,
+"ln": 66,
+"items": [
+[
+"She never .................... [go] to the club on Fridays.",
+"goes"
+],
+[
+"They always .................... [tidy] the kitchen for their mom.",
+"tidy"
+],
+[
+"Ibrahim .................... [travel] to a different country every year.",
+"travels"
+],
+[
+".................... [Does] Remas and Aseel go to work by bus?",
+"Do"
+],
+[
+"What time .................... [does] you leave for school every day?",
+"do"
+]
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "Ras Mohamed is known for its beautiful coral .................... .",
+"o": [
+"roofs",
+"reefs",
+"leaves",
+"walls"
+],
+"a": 1,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "Tourists come to Egypt to .................... ancient sites.",
+"o": [
+"play",
+"visit",
+"have",
+"read"
+],
+"a": 1,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "I bought a small pyramid as a .................... from a gift shop.",
+"o": [
+"painting",
+"color",
+"souvenir",
+"sport"
+],
+"a": 2,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": ".................... are machines for making cloth or carpets.",
+"o": [
+"Looms",
+"Fishing nets",
+"Malls",
+"Souvenirs"
+],
+"a": 0,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "Workers .................... cloth by using wool and a loom.",
+"o": [
+"paint",
+"weave",
+"wash",
+"build"
+],
+"a": 1,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "He .................... to school every day.",
+"o": [
+"walk",
+"walks",
+"walked",
+"walking"
+],
+"a": 1,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": ".................... you usually watch football matches ?",
+"o": [
+"Does",
+"Do",
+"Is",
+"Was"
+],
+"a": 1,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 65,
+"ln": 66,
+"q": "I usually .................... a healthy breakfast.",
+"o": [
+"eat",
+"eats",
+"eating",
+"ate"
+],
+"a": 0,
+"src": "Al-Azhar Test 1"
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 1 for Al-Azhar students on Unit 1 - Write a short paragraph of FIVE [5] sentences",
+"sb": 65,
+"ln": 66,
+"title": "Khan El Khalili",
+"elements": [
+"tourists",
+"buy",
+"photos",
+"souvenirs"
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Choose",
+"sb": 66,
+"ln": 67,
+"q": "The girl has an amazing .................... on her arm.",
+"o": [
+"lamp",
+"bracelet",
+"necklace",
+"ring"
+],
+"a": 1,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Choose",
+"sb": 66,
+"ln": 67,
+"q": "We can .................... in the Red Sea to watch coral reefs.",
+"o": [
+"snorkel",
+"read",
+"sleep",
+"write"
+],
+"a": 0,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Choose",
+"sb": 66,
+"ln": 67,
+"q": "He .................... out his books from his school bag.",
+"o": [
+"laughs",
+"rests",
+"takes",
+"chats"
+],
+"a": 2,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Choose",
+"sb": 66,
+"ln": 67,
+"q": "The factory has many looms for .................... carpets.",
+"o": [
+"fishing",
+"baking",
+"following",
+"weaving"
+],
+"a": 3,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "oddone",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Read and circle the odd one out and replace it with the correct one",
+"sb": 66,
+"ln": 67,
+"rows": [
+{
+"row": [
+"laugh",
+"join",
+"buy",
+"Where"
+],
+"odd": "Where",
+"why": "الأخرى أفعال"
+},
+{
+"row": [
+"necklace",
+"was",
+"bracelet",
+"ring"
+],
+"odd": "was",
+"why": "الأخرى أسماء حلي"
+},
+{
+"row": [
+"in",
+"to",
+"at",
+"dive"
+],
+"odd": "dive",
+"why": "الأخرى حروف جر"
+},
+{
+"row": [
+"When",
+"where",
+"rules",
+"who"
+],
+"odd": "rules",
+"why": "الأخرى أدوات استفهام"
+},
+{
+"row": [
+"ate",
+"never",
+"sometimes",
+"usually"
+],
+"odd": "ate",
+"why": "الأخرى ظروف تكرار"
+}
+]
+},
+{
+"kind": "passage",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Read the following passage, then answer the questions",
+"sb": 66,
+"ln": 67,
+"title": "Omar's museum visit",
+"en": "I'm Omar. Last week, I went to the museum with my family. There were lots of things to see at it. We visited a room with lots of jewelry. There were bracelets, necklaces and rings from Ancient Egypt. After the jewelry, we saw tools and artifacts. The museum was amazing. I like history. We went back home at twelve o'clock."
+},
+{
+"kind": "tf",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - A. Write [T] True or [F] False",
+"sb": 66,
+"ln": 67,
+"items": [
+"Last month, Omar went to the museum.",
+"There were lots of things to see at the museum.",
+"They visited a room with lots of jewelry."
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - B. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": "They saw tools and .................... after the jewelry.",
+"o": [
+"pictures",
+"furniture",
+"notebooks",
+"artifacts"
+],
+"a": 3,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - B. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": "They went back home at .................... o'clock.",
+"o": [
+"ten",
+"nine",
+"twelve",
+"eleven"
+],
+"a": 2,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "cloze",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 1. Read and complete the dialog",
+"sb": 66,
+"ln": 67,
+"box": [
+"streets",
+"family",
+"souvenirs",
+"photos",
+"visited",
+"spend"
+],
+"lines": [
+"Mazen : What did you do last Friday ?",
+"Ali : I [1] .................... Khan El Khalili.",
+"Mazen : Who did you go with ?",
+"Ali : I went there with my [2] .................... .",
+"Mazen : What did you do there ?",
+"Ali : I bought some [3] .................... from the market in the morning.",
+"Mazen : Did you take [4] .................... there ?",
+"Ali : Yes, we took many amazing photos in the old [5] .................... ."
+],
+"answers": [
+"visited",
+"family",
+"souvenirs",
+"photos",
+"streets"
+]
+},
+{
+"kind": "correctform",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 2. Read and write the correct form",
+"sb": 66,
+"ln": 67,
+"items": [
+[
+"Does he .................... [plays] football ?",
+"play"
+],
+[
+"We don't .................... [watched] TV in the evening.",
+"watch"
+],
+[
+"He .................... [read] newspapers every day.",
+"reads"
+],
+[
+"The boy .................... [drink] milk in the morning.",
+"drinks"
+],
+[
+"The teacher .................... [explain] the lesson every day.",
+"explains"
+]
+]
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": "Birds .................... in the sky in the morning.",
+"o": [
+"fly",
+"flies",
+"flying",
+"to fly"
+],
+"a": 0,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": "My mother .................... lunch every day.",
+"o": [
+"cook",
+"cooks",
+"cooking",
+"cooked"
+],
+"a": 1,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": "We don't .................... English at school every day.",
+"o": [
+"studying",
+"to study",
+"studies",
+"study"
+],
+"a": 3,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": ".................... the boy eat an apple every day?",
+"o": [
+"Doing",
+"Do",
+"Does",
+"Did"
+],
+"a": 2,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": "Does your father .................... in a bank?",
+"o": [
+"work",
+"works",
+"working",
+"worked"
+],
+"a": 0,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "q",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - 3. Choose the correct answer",
+"sb": 66,
+"ln": 67,
+"q": "The fishermen threw their .................... into the sea.",
+"o": [
+"fishing nets",
+"looms",
+"crafts",
+"rugs"
+],
+"a": 0,
+"src": "Al-Azhar Test 2"
+},
+{
+"kind": "writing",
+"u": 1,
+"l": "Skills",
+"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Write a short paragraph of FIVE [5] sentences",
+"sb": 66,
+"ln": 67,
+"title": "Daily life in Beni Suef",
+"elements": [
+"wake up",
+"clean",
+"farms",
+"cotton",
+"factories"
+]
+}
+]
+}
