@@ -363,7 +363,7 @@ function pager(box,rows,step){
     shown=end;
     if(shown>=rows.length){if(more.parentNode)more.parentNode.removeChild(more)}
   }
-  more.onclick=draw;box.appendChild(more);draw();
+  more.onclick=draw;draw();if(shown<rows.length)box.appendChild(more);
 }
 function renderGames(level){
   var lv=level||'A1',app=document.getElementById('app');
