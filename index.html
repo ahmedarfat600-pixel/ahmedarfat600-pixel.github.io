@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v693';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=693"></script>
+<script>window.__V='fasluna-v694';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js?v=694"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1623,6 +1623,17 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var h=(location.hash||'');
     var on=/^#\/prep1\/?$/.test(h);
     document.body.classList.toggle('fd-prep1map',on);
+    /* the map's own blocks are hidden on this screen by a rule of ours; show them on the element
+       itself, which no later rule can outrank, and take it back off when the route changes */
+    var fg=document.querySelector('#root .fgroup')||document.querySelector('.fgroup');
+    if(!fg)return;
+    var kids=fg.children;
+    for(var i=0;i<kids.length;i++){
+      var e=kids[i];
+      if(!e.className||!/\b(fpara|hub-lessons|fcallout)\b/.test(String(e.className)))continue;
+      if(on){e.style.setProperty('display','block','important');e.style.setProperty('height','auto','important')}
+      else{e.style.removeProperty('display');e.style.removeProperty('height')}
+    }
   }
   window.addEventListener('hashchange',mark);
   setTimeout(mark,600);setInterval(mark,1500);
