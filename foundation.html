@@ -338,11 +338,23 @@ function screenHead(app,title,active,lv,make){
 }
 function qBlock(box,q){
   var wrap=el('div','');wrap.style.margin='10px 0';
+  var qtext=String(q.q||'');
+  /* سؤال فيه تلميح عربي بين قوسين: الإنجليزي في سطره والتلميح تحته، عشان الحروف ما تتلخبطش */
+  var mm=qtext.match(/^(.*?)\s*\(([\u0600-\u06FF][^)]*)\)\s*$/);
+  if(mm&&/[A-Za-z]/.test(mm[1])){
+    var qwrap=el('div','');qwrap.style.margin='0 0 4px';
+    var l1=el('div','','<bdi dir="ltr" style="unicode-bidi:isolate">'+mm[1].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</bdi>');
+    l1.setAttribute('dir','ltr');l1.style.textAlign='left';l1.style.fontWeight='700';l1.style.lineHeight='1.8';
+    var l2=txt('div','',mm[2]);l2.style.color='var(--mut)';l2.style.fontSize='12.5px';
+    qwrap.appendChild(l1);qwrap.appendChild(l2);wrap.appendChild(qwrap);
+    var qq=qwrap;
+  } else {
   var qq=el('div','',iso(q.q||''));qq.style.fontWeight='700';qq.style.lineHeight='1.8';
   /* السؤال الطويل بيتقص عند ثلاث سطور، وتحته زر يفتح باقيه، عشان الطالب يوصل للاختيارات */
   qq.style.display='-webkit-box';qq.style.webkitLineClamp='3';qq.style.webkitBoxOrient='vertical';qq.style.overflow='hidden';
   wrap.appendChild(qq);
-  if(String(q.q||'').length>90){
+  }
+  if(String(q.q||'').length>90&&qq){
     var rd=txt('button','readmore','اقرأ الباقي');
     rd.style.cssText='background:none;border:0;padding:2px 0;margin:2px 0 6px;color:var(--acc);font:inherit;font-size:12.5px;font-weight:700;text-decoration:underline;cursor:pointer;display:block';
     rd.onclick=function(){qq.style.display='block';qq.style.webkitLineClamp='unset';qq.style.overflow='visible';rd.style.display='none'};
@@ -586,6 +598,65 @@ function renderUnitPage(lv,n){
       });
     }
     if(!gu&&!cu)box.appendChild(el('p','note','الوحدة دي لسه مش متاحة.'));
+    /* باقي محتوى الوحدة: قراءات وحوارات وأسئلة ألعاب وبنك، بيتلمّوا بالكلمات المشتركة */
+    var kw={};
+    function addKw(t){
+      String(t||'').toLowerCase().replace(/[^a-z\s]/g,' ').split(/\s+/).forEach(function(w){
+        if(w.length>3&&['this','that','with','have','from','they','what','your','their','there','which','would','could','should','about','these','those','when','then','than','them','been','were','will','shall','very','much','many','some','such','into','more','most','also','because','after','before','where','while'].indexOf(w)<0)kw[w]=1;
+      });
+    }
+    if(gu){(gu.lessons||[]).forEach(function(L){addKw(L.name);(L.blocks||[]).forEach(function(b){if(b.t)addKw(b.t);(b.items||[]).forEach(function(x){addKw(x.en);addKw(x.q)})})})}
+    if(cu){(cu.items||[]).forEach(function(it){addKw(it.wrong);addKw(it.answer);addKw(it.explanation)})}
+    var keys=Object.keys(kw);
+    function score(t){var n=0;String(t||'').toLowerCase().replace(/[^a-z\s]/g,' ').split(/\s+/).forEach(function(w){if(kw[w])n++});return n}
+    Promise.all([
+      fetch('/foundation/readings.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('/foundation/dialogues.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('/foundation/games-questions.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('/foundation/question-bank.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []})
+    ]).then(function(res){
+      var RD=(res[0]||[]).filter(function(x){return String(x.level||'').toUpperCase()===lv}),
+          DL=(res[1]||[]).filter(function(x){return String(x.level||'').toUpperCase()===lv}),
+          GM=res[2]||{}, BK=(res[3]||[]).filter(function(x){return String(x.level||'').toUpperCase()===lv});
+      if(!keys.length)return;
+      var rd=RD.map(function(x){return {x:x,s:score(x.text)+2*score((x.vocab||[]).map(function(v){return v.en}).join(' '))}}).filter(function(o){return o.s>1}).sort(function(a,b){return b.s-a.s}).slice(0,2);
+      if(rd.length){
+        var h3=el('div','lead');h3.appendChild(el('div','','<b>قراءات على الوحدة دي</b>'));box.appendChild(h3);
+        rd.forEach(function(o){
+          var R=o.x;var t=el('div','note','<b>'+iso(R.title||'')+'</b>');t.style.whiteSpace='normal';t.style.lineHeight='1.8';box.appendChild(t);
+          box.appendChild(enBlock(R.text));
+          (R.questions||[]).forEach(function(qq2){qBlock(box,qq2)});
+        });
+      }
+      var dl=DL.map(function(x){return {x:x,s:score((x.lines||[]).map(function(l){return l.text}).join(' '))}}).filter(function(o){return o.s>1}).sort(function(a,b){return b.s-a.s}).slice(0,2);
+      if(dl.length){
+        var h4=el('div','lead');h4.appendChild(el('div','','<b>حوارات على الوحدة دي</b>'));box.appendChild(h4);
+        dl.forEach(function(o){
+          var D=o.x;var t=el('div','note','<b>'+iso(D.title||'')+'</b>');t.style.whiteSpace='normal';t.style.lineHeight='1.8';box.appendChild(t);
+          if(D.situation_ar)box.appendChild(el('div','small',D.situation_ar));
+          (D.lines||[]).forEach(function(L){
+            var r=el('div','');r.style.margin='2px 0 6px';
+            var sp=el('span','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(L.speaker||'').replace(/</g,'&lt;')+':</bdi> ');
+            sp.style.color='var(--mut)';sp.style.fontWeight='700';r.appendChild(sp);
+            var en=el('span','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(L.text||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</bdi>');
+            en.setAttribute('dir','ltr');r.appendChild(en);box.appendChild(r);
+          });
+          (D.questions||[]).forEach(function(qq3){qBlock(box,qq3)});
+        });
+      }
+      var gq=[];
+      Object.keys(GM).forEach(function(name){(GM[name]||[]).forEach(function(x){if(String(x.level||'').toUpperCase()!==lv)return;var sc=score(x.q);if(sc>1)gq.push({x:x,sc:sc})})});
+      gq.sort(function(a,b){return b.sc-a.sc});
+      if(gq.length){
+        var h5=el('div','lead');h5.appendChild(el('div','','<b>أسئلة ألعاب على الوحدة دي</b>'));box.appendChild(h5);
+        gq.slice(0,6).forEach(function(o){qBlock(box,o.x)});
+      }
+      var bq=BK.map(function(x){return {x:x,sc:score(x.q)}}).filter(function(o){return o.sc>1}).sort(function(a,b){return b.sc-a.sc}).slice(0,6);
+      if(bq.length){
+        var h6=el('div','lead');h6.appendChild(el('div','','<b>من بنك الأسئلة على الوحدة دي</b>'));box.appendChild(h6);
+        bq.forEach(function(o){qBlock(box,o.x)});
+      }
+    }).catch(function(){});
   }).catch(function(){box.innerHTML='<p class="note">مش قادر أجيب الوحدة دلوقتي.</p>'});
 }
 function renderClinic(level){
