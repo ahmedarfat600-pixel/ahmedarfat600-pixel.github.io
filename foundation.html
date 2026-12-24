@@ -338,7 +338,15 @@ function screenHead(app,title,active,lv,make){
 }
 function qBlock(box,q){
   var wrap=el('div','');wrap.style.margin='10px 0';
-  var qq=el('div','',iso(q.q||''));qq.style.fontWeight='700';qq.style.lineHeight='1.8';wrap.appendChild(qq);
+  var qq=el('div','',iso(q.q||''));qq.style.fontWeight='700';qq.style.lineHeight='1.8';
+  /* السؤال الطويل بيتقص عند ثلاث سطور، وتحته زر يفتح باقيه، عشان الطالب يوصل للاختيارات */
+  qq.style.display='-webkit-box';qq.style.webkitLineClamp='3';qq.style.webkitBoxOrient='vertical';qq.style.overflow='hidden';
+  wrap.appendChild(qq);
+  if(String(q.q||'').length>90){
+    var rd=txt('button','chip','اقرأ الباقي');
+    rd.onclick=function(){qq.style.display='block';qq.style.webkitLineClamp='unset';qq.style.overflow='visible';rd.style.display='none'};
+    wrap.appendChild(rd);
+  }
   var opts=el('div','');var done=false;
   (q.options||[]).forEach(function(o){
     var b=txt('button','opt',o);b.setAttribute('dir','ltr');
