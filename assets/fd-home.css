@@ -415,3 +415,6 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 .fd-dark :has(> .hub-nav2){background:var(--fd-bg)!important}
 /* the load-more chip keeps a little room above it, so it does not sit flush under the header's edge */
 #fd-book [data-lessons] .hub-chip.hub-purple{margin:12px 0 6px}
+/* prim6 carries its units as cards under the map: the hiding rule that clears grade-page noise does not touch them */
+.fd-gradelist .fgroup > #fd-units-native,.fd-unitlist .fgroup > #fd-units-native,.fd-unitscreen .fgroup > #fd-units-native{display:block!important;visibility:visible!important}
+#fd-units-native .hub-unit{display:flex!important}
