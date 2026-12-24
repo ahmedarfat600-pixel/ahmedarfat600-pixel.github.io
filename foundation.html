@@ -291,6 +291,8 @@ function route(){
   if(mgm){renderGames(mgm[1]||'A1');return}
   var mb=h.match(/^bank(?:\/(A1|A2|B1|B2|C1|C2))?$/);
   if(mb){renderBank(mb[1]||'A1');return}
+  var mu=h.match(/^unit\/(A1|A2|B1|B2|C1|C2)\/(\d+)$/);
+  if(mu){renderUnitPage(mu[1],+mu[2]);return}
   var m2=h.match(/^unit\/(\d+)$/);
   if(m2){var u2=+m2[1];
     loadUnit(u2).then(function(x){setUnit(u2,x);renderUnit()}).catch(unitErr);return}
@@ -468,7 +470,10 @@ function renderGrammar(level){
   fetch('/foundation/grammar-'+lv.toLowerCase()+'.json',{cache:'force-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
     box.innerHTML='';
     (d.units||[]).forEach(function(u){
-      var h=el('div','lead');h.appendChild(el('div','','<b>وحدة '+(u.unit||'')+' — '+(u.title||'')+'</b>'));box.appendChild(h);
+      var h=el('div','lead');var hb=el('div','','<b>وحدة '+(u.unit||'')+' — '+(u.title||'')+'</b>');
+      h.appendChild(hb);
+      var go=txt('button','chip','افتح الوحدة');go.onclick=function(){location.hash='#unit/'+lv+'/'+(u.unit||1)};
+      h.appendChild(go);box.appendChild(h);
       (u.lessons||[]).forEach(function(L){
         var t=el('div','note',iso((L.type?L.type+' · ':'')+(L.name||'')));
         t.style.whiteSpace='normal';t.style.overflow='visible';t.style.textOverflow='clip';t.style.lineHeight='1.8';
@@ -511,6 +516,64 @@ function renderGrammar(level){
     });
     if(!box.children.length)box.appendChild(el('p','note','الشرح لسه مش متاح للمستوى ده.'));
   }).catch(function(){box.innerHTML='<p class="note">الشرح لسه مش متاح للمستوى ده.</p>'});
+}
+function renderUnitPage(lv,n){
+  var app=document.getElementById('app');
+  screenHead(app,'وحدة '+n,'unit',lv,function(x){location.hash='#unit/'+x+'/'+n});
+  var lead=el('div','lead');
+  lead.appendChild(el('div','','<b>وحدة '+n+' — '+lv+'</b>'));
+  lead.appendChild(el('div','small','شرح الجرامر وتمارينه، وبعده عيادة الأخطاء لنفس الوحدة.'));
+  app.appendChild(lead);
+  var box=el('div','','بجيب الوحدة…');app.appendChild(box);
+  Promise.all([
+    fetch('/foundation/grammar-'+lv.toLowerCase()+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+    fetch('/foundation/clinic-'+lv.toLowerCase()+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})
+  ]).then(function(res){
+    var g=res[0],c=res[1];box.innerHTML='';
+    var gu=((g&&g.units)||[]).filter(function(u){return String(u.unit)===String(n)})[0];
+    var cu=((c&&c.units)||[]).filter(function(u){return String(u.unit)===String(n)})[0];
+    if(gu){
+      var h=el('div','lead');h.appendChild(el('div','','<b>جرامر: '+(gu.title||'')+'</b>'));box.appendChild(h);
+      (gu.lessons||[]).forEach(function(L){
+        var t=el('div','note',iso((L.type?L.type+' · ':'')+(L.name||'')));
+        t.style.whiteSpace='normal';t.style.overflow='visible';t.style.lineHeight='1.8';box.appendChild(t);
+        (L.blocks||[]).forEach(function(b){
+          if(b.k==='intro'||b.k==='rule'||b.k==='note'){var p2=el('p','',iso(b.t||''));p2.style.lineHeight='1.9';box.appendChild(p2);return}
+          if(b.k==='sents'||b.k==='examples'){
+            (b.items||[]).forEach(function(x){
+              var r=el('div','');r.style.margin='4px 0 8px';
+              var en=el('div','','<bdi dir="ltr" style="unicode-bidi:isolate">'+String(x.en||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</bdi>');
+              en.setAttribute('dir','ltr');en.style.textAlign='left';r.appendChild(en);
+              if(x.ar){var ar=txt('div','',x.ar);ar.style.color='var(--mut)';r.appendChild(ar)}
+              box.appendChild(r);
+            });return;
+          }
+          if(b.k==='mcq'){(b.items||[]).forEach(function(x){qBlock(box,{q:x.q,options:x.o,answer:x.o?x.o[x.a]:'',why:x.why})});return}
+          if(b.t){box.appendChild(el('p','',iso(b.t)))}
+        });
+      });
+    }
+    if(cu){
+      var h2=el('div','lead');h2.appendChild(el('div','','<b>عيادة الأخطاء: '+(cu.title||'')+'</b>'));box.appendChild(h2);
+      (cu.items||[]).forEach(function(it){
+        var wrap=el('div','');wrap.style.margin='12px 0';
+        var bad=txt('div','','✗ '+(it.wrong||''));bad.setAttribute('dir','ltr');bad.style.fontWeight='700';wrap.appendChild(bad);
+        if(it.ar){wrap.appendChild(el('div','small',it.ar))}
+        var opts=el('div','');var done=false;
+        (it.options||[]).forEach(function(o){
+          var b4=txt('button','opt',o);b4.setAttribute('dir','ltr');
+          b4.onclick=function(){
+            if(done)return;done=true;
+            if(o===it.answer){b4.classList.add('ok')}else{b4.classList.add('no');Array.prototype.forEach.call(opts.children,function(cc){if(cc.textContent===it.answer)cc.classList.add('ok')})}
+            if(it.explanation){var ex=el('div','note',iso(it.explanation));ex.style.lineHeight='1.8';wrap.appendChild(ex)}
+          };
+          opts.appendChild(b4);
+        });
+        wrap.appendChild(opts);box.appendChild(wrap);
+      });
+    }
+    if(!gu&&!cu)box.appendChild(el('p','note','الوحدة دي لسه مش متاحة.'));
+  }).catch(function(){box.innerHTML='<p class="note">مش قادر أجيب الوحدة دلوقتي.</p>'});
 }
 function renderClinic(level){
   var lv=level||'A1',app=document.getElementById('app');
