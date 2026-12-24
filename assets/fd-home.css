@@ -399,4 +399,5 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-dark .hub-lessons .hub-lesson strong{color:#fff!important}
 
 /* a row that scrolls shows it: the edge with more content fades instead of cutting a pill in half */
-.hub-nav2-row,.hub-subnav{-webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 26px,rgba(0,0,0,1) 100%)!important;mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 26px,rgba(0,0,0,1) 100%)!important}
+/* a scrolling row shows it by clipping the pill at the edge, not by greying the word inside it */
+.hub-nav2-row,.hub-subnav{-webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 9px,rgba(0,0,0,1) 100%)!important;mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 9px,rgba(0,0,0,1) 100%)!important}
