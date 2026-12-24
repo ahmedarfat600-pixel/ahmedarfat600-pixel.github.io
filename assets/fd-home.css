@@ -402,12 +402,12 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 /* a scrolling row shows it by clipping the pill at the edge, not by greying the word inside it */
 .hub-nav2-row,.hub-subnav{-webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 9px,rgba(0,0,0,1) 100%)!important;mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 9px,rgba(0,0,0,1) 100%)!important}
 
-/* the sticky header stands on the page's own surface, and its edge covers the sliver of a line scrolled under it, so nothing shows as a hard slice behind the buttons */
+/* the header is one surface: the two sticky bars share the page colour, no per-row panels, and a single opaque band under the whole header so nothing shows as a hard slice behind it */
 .fd-dark .hub-nav2,.fd-dark .hub-subnav{background:var(--fd-bg)!important;box-shadow:none!important}
-.fd-dark .hub-nav2{box-shadow:0 14px 0 0 var(--fd-bg),0 18px 18px -14px rgba(0,0,0,.85)!important}
-.fd-dark .hub-subnav{box-shadow:0 14px 0 0 var(--fd-bg),0 18px 18px -14px rgba(0,0,0,.85)!important}
-body:not(.fd-dark) .hub-nav2,body:not(.fd-dark) .hub-subnav{background:#fff!important}
-body:not(.fd-dark) .hub-nav2{box-shadow:0 14px 0 0 #fff,0 16px 16px -12px rgba(20,10,50,.12)!important}
-body:not(.fd-dark) .hub-subnav{box-shadow:0 14px 0 0 #fff,0 16px 16px -12px rgba(20,10,50,.10)!important}
-/* a pill cut at the row's edge fades out well before the boundary, so no half-word is left showing */
-.hub-nav2-row,.hub-subnav{-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,0) 0,rgba(0,0,0,0) 14px,rgba(0,0,0,.22) 30px,rgba(0,0,0,.72) 46px,rgba(0,0,0,1) 64px)!important;mask-image:linear-gradient(to right,rgba(0,0,0,0) 0,rgba(0,0,0,0) 14px,rgba(0,0,0,.22) 30px,rgba(0,0,0,.72) 46px,rgba(0,0,0,1) 64px)!important}
+.fd-dark .hub-subnav{box-shadow:0 10px 0 0 var(--fd-bg),0 16px 16px -14px rgba(0,0,0,.85)!important}
+body:not(.fd-dark) .hub-nav2,body:not(.fd-dark) .hub-subnav{background:#fff!important;box-shadow:none!important}
+body:not(.fd-dark) .hub-subnav{box-shadow:0 10px 0 0 #fff,0 16px 16px -14px rgba(20,10,50,.14)!important}
+/* the first thing under the header starts clear of its edge, so no chip looks tucked under the bar */
+.fd-map,.fd-book-body{padding-top:12px}
+/* a pill at a row's edge keeps its colour and only its outer border softens */
+.hub-nav2-row,.hub-subnav{-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0,rgba(0,0,0,1) 8px,rgba(0,0,0,1) 100%)!important;mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0,rgba(0,0,0,1) 8px,rgba(0,0,0,1) 100%)!important}
