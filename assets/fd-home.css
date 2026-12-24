@@ -426,4 +426,12 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 #fd-units-native .hub-unit .hub-en{font-size:15px!important}
 #fd-units-native .hub-unit span{font-size:12.5px!important}
 
+/* Grade 6 El-Moasser block (id fd-book-native). The fd sheet hides .fgroup children by position
+   with !important (see the nth-child rules above), so without this id-scoped rule the whole
+   block renders at zero height and the section looks blank. Keep it. */
 .fd-gradelist .fgroup > #fd-book-native,.fd-unitlist .fgroup > #fd-book-native,.fd-unitscreen .fgroup > #fd-book-native{display:block!important;visibility:visible!important}
+#fd-book-native{scroll-margin-top:84px}
+#fd-book-native .bk-unit{display:block!important;text-align:right;padding:10px 12px;border-radius:16px;background:rgba(124,92,214,.12);border:1px solid rgba(124,92,214,.28);margin:10px 0}
+#fd-book-native .bk-t{font-size:16px;font-weight:700;direction:ltr;text-align:right;line-height:1.3}
+#fd-book-native .bk-a{font-size:13px;opacity:.85;margin-top:3px;line-height:1.45}
+#fd-book-native .bk-l{direction:ltr;text-align:left;font-size:12.5px;line-height:1.55;margin-top:6px;opacity:.92}
