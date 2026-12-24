@@ -172,7 +172,7 @@ body:not(.fd-dark) .fd-crumb button.fd-navbtn{background:#f3effb;border-color:#e
 .fd-unitscreen .fgroup > *:nth-child(3){display:none!important}
 /* grade pages: the sections are the content; the unit row and the material wait until a section is opened */
 .fd-gradelist .hub-nav2 .hub-nav2-row + .hub-nav2-row{display:none!important}
-.fd-gradelist .fgroup > *:nth-child(n+3){display:none!important}
+.fd-gradelist:not(.fd-prep1map) .fgroup > *:nth-child(n+3){display:none!important}
 .fd-gradelist .fgroup{display:none!important}
 /* the unit banner is decorative: it closes the unit screen instead of opening it */
 .fd-unitscreen .fgroup{display:flex;flex-direction:column}
@@ -397,3 +397,6 @@ body.fd-dark .hub-card .fd-ar,.fd-dark .hub-card .fd-ar{color:#dcd5ee!important}
 .fd-dark .hub-lesson span{color:var(--fd-ink-soft)!important}
 .fd-dark .hub-lesson .hub-badge{background:#2b1d55!important;color:#fff!important;border-color:rgba(255,255,255,.22)!important}
 .fd-dark .hub-lessons .hub-lesson strong{color:#fff!important}
+
+/* a row that scrolls shows it: the edge with more content fades instead of cutting a pill in half */
+.hub-nav2-row,.hub-subnav{-webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 26px,rgba(0,0,0,1) 100%)!important;mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,1) 26px,rgba(0,0,0,1) 100%)!important}
