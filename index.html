@@ -25,7 +25,7 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v680';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
+<script>window.__V='fasluna-v682';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script type="module" crossorigin src="/assets/main-b63737c1.js"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1486,6 +1486,8 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
   function draw(){
     var g=grade(); if(!g)return;
     if(document.getElementById('fd-map'))return;
+    /* prim4 draws its own map inside the app's component now, so this layer stays out of that screen */
+    if(document.getElementById('fd-map-native'))return;
     if(document.querySelectorAll('.hub-card').length>0)return;   /* the grade already draws its content */
     if(busy===g)return; busy=g;
     fetch('/words-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(rows){
