@@ -418,3 +418,10 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 /* prim6 carries its units as cards under the map: the hiding rule that clears grade-page noise does not touch them */
 .fd-gradelist .fgroup > #fd-units-native,.fd-unitlist .fgroup > #fd-units-native,.fd-unitscreen .fgroup > #fd-units-native{display:block!important;visibility:visible!important}
 #fd-units-native .hub-unit{display:flex!important}
+/* prim6's unit cards: four to a phone screen, badge inside the card */
+#fd-units-native{display:grid!important;grid-template-columns:1fr;gap:8px;margin:10px 0 4px}
+#fd-units-native .hub-unit{padding:8px 10px!important;min-height:0!important;height:auto!important;border-radius:16px!important;align-items:center!important;gap:10px!important;overflow:hidden}
+#fd-units-native .hub-unit .hub-badge{position:static!important;inset:auto!important;transform:none!important;width:30px!important;height:30px!important;min-width:30px;flex:0 0 30px;font-size:14px!important;line-height:30px!important;margin:0!important;border-radius:50%}
+#fd-units-native .hub-unit>div{text-align:right;width:100%;line-height:1.35}
+#fd-units-native .hub-unit .hub-en{font-size:15px!important}
+#fd-units-native .hub-unit span{font-size:12.5px!important}
