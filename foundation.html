@@ -282,6 +282,7 @@ function route(){
 
 /* ---------- word bank ---------- */
 var WB={level:'A1',rows:null,q:''};
+window.WB=WB; /* the sprite player reads the chosen level from here */
 function renderWords(level){
   document.getElementById('scoreBar').classList.add('hide');
   WB.level=level||'A1';WB.q='';
