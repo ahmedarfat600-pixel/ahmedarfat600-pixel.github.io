@@ -438,3 +438,6 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 /* Unit-2+ heading inside the book block: the sticky nav would cover it when the
    page jumps to the heading, so give it the same clearance as the container. */
 #fd-book-native .hub-h{scroll-margin-top:300px}
+/* Book-block vocabulary cards: 18px with overflow-wrap:anywhere split long words
+   mid-word (lavende/r, decora/tion). Smaller type and normal word wrapping. */
+#fd-book-native .hub-cards .hub-word{font-size:14px!important;line-height:1.3!important;overflow-wrap:break-word!important;word-break:normal!important}
