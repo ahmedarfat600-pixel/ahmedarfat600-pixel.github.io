@@ -441,3 +441,9 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 /* Book-block vocabulary cards: 18px with overflow-wrap:anywhere split long words
    mid-word (lavende/r, decora/tion). Smaller type and normal word wrapping. */
 #fd-book-native .hub-cards .hub-word{font-size:14px!important;line-height:1.3!important;overflow-wrap:break-word!important;word-break:normal!important}
+/* Progress strip inside the grade-6 book block: it was a white bar with pale text
+   in dark mode (empty state showed "0 من 0"). Dark styling here; the empty state
+   is no longer rendered at all. */
+#fd-book-native .hub-progress{background:#241a4a!important;color:#f4efff!important;border:1px solid rgba(124,92,214,.28)!important}
+/* The orange source badge is a 36px circle with 12px text, so «المعاصر» crowds its edge. */
+#fd-book-native .hub-badge{width:auto!important;min-width:36px;height:auto!important;min-height:24px;padding:3px 9px!important;border-radius:999px!important;font-size:10.5px!important;line-height:1.1!important;display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box}
