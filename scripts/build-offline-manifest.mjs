@@ -5,7 +5,7 @@ import path from 'path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SKIP_PAGES = new Set(['appauth.html', 'iphone.html']); // admin / device pages, not for pupils
-const DIRS = ['assets', 'audio', 'words', 'peer-audio', 'videos', 'emoji', 'fonts', 'media', 'games'];
+const DIRS = ['assets', 'audio', 'words', 'peer-audio', 'videos', 'emoji', 'fonts', 'media', 'games', 'img'];
 
 const urls = [];
 function addFile(rel) {

@@ -62,7 +62,7 @@ var hs=document.querySelectorAll("h3.hub-h"),anchor=null;for(var i=0;i<hs.length
 if(!anchor)return;var n=anchor.nextElementSibling,last=null;while(n&&!(n.tagName==="H3")){if(n.classList&&n.classList.contains("hub-sheet"))last=n;n=n.nextElementSibling}
 if(!last)return;last.parentNode.insertBefore(mk(),last.nextSibling)}catch(e){}}
 setInterval(go,1500);go();})();
-(function(){var T="\u0627\u0644\u0648\u062d\u062f\u0629 \u0664 \u0645\u0646 \u0643\u062a\u0627\u0628 \u0627\u0644\u0645\u0639\u0627\u0635\u0631: \u0635\u0641\u062d\u0629 \u0628\u0635\u0641\u062d\u0629";function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;var hs=document.querySelectorAll(".hub-sheet");if(!hs.length)return;var all=document.querySelectorAll("h3.hub-h");for(var i=0;i<all.length;i++){if((all[i].textContent||"").indexOf("\u0627\u0644\u0648\u062d\u062f\u0629 \u0664")>=0)return}var last=hs[hs.length-1];if(!last)return;var t=last.textContent||"";if(t.indexOf("papyrus")<0)return;var h=document.createElement("h3");h.className="hub-h";h.textContent=T;last.parentNode.insertBefore(h,last)}catch(e){}}setInterval(go,1500);go();})();</script><style>[data-bpk="compact"] img{display:none!important;width:0!important;height:0!important;margin:0!important}[data-bpk="pic"] img:not(.bpk-pic){display:none!important}[data-bpk="pic"] img.bpk-pic{display:block!important;width:100%!important;height:auto!important;aspect-ratio:1.52!important;object-fit:contain!important;margin:0 auto 6px!important;border-radius:10px!important;order:1!important}</style><script>/* Two card styles, the way the book splits a lesson:
+(function(){var T="\u0627\u0644\u0648\u062d\u062f\u0629 \u0664 \u0645\u0646 \u0643\u062a\u0627\u0628 \u0627\u0644\u0645\u0639\u0627\u0635\u0631: \u0635\u0641\u062d\u0629 \u0628\u0635\u0641\u062d\u0629";function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;var hs=document.querySelectorAll(".hub-sheet");if(!hs.length)return;var all=document.querySelectorAll("h3.hub-h");for(var i=0;i<all.length;i++){if((all[i].textContent||"").indexOf("\u0627\u0644\u0648\u062d\u062f\u0629 \u0664")>=0)return}var last=hs[hs.length-1];if(!last)return;var t=last.textContent||"";if(t.indexOf("papyrus")<0)return;var h=document.createElement("h3");h.className="hub-h";h.textContent=T;last.parentNode.insertBefore(h,last)}catch(e){}}setInterval(go,1500);go();})();</script><style>[data-bpk="compact"] img{display:none!important;width:0!important;height:0!important;margin:0!important}[data-bpk="pic"] img:not(.bpk-pic){display:none!important}[data-bpk="pic"] img.bpk-pic{display:block!important;width:100%!important;height:auto!important;aspect-ratio:1.52!important;object-fit:contain!important;margin:0 auto 6px!important;border-radius:10px!important;order:1!important}html.dark [data-bpk] .bpk-ar{color:#cfc7e8!important}html:not(.dark) [data-bpk] .bpk-ar{color:#3f3949!important}html:not(.dark) [data-bpk] .hub-listen{background:#251f21!important;color:#fff!important;align-self:stretch!important;width:100%!important}html:not(.dark) [data-bpk="pic"] .hub-card-face:has(img.bpk-pic){background:rgba(255,255,255,.72)!important;border:1px solid rgba(37,31,33,.10)!important}html:not(.dark) [data-bpk="compact"] .hub-card-face{background:transparent!important}</style><script>/* Two card styles, the way the book splits a lesson:
    a word the book prints a picture for gets the picture card (drawing on top, word under it, listen button);
    every other word gets the compact card (word, the book's Arabic, listen button, no picture slot and no empty space). */
 window.__BOOKFIX=function(){try{
@@ -99,7 +99,7 @@ window.__BOOKFIX=function(){try{
    arEl.style.setProperty("font-size","14px","important");
    arEl.style.setProperty("line-height","1.6","important");
    arEl.style.setProperty("opacity","1","important");
-   arEl.style.setProperty("color","#cfc7e8","important");
+   arEl.style.setProperty("color",(document.documentElement.classList.contains("dark")?"#cfc7e8":"#3f3949"),"important");
    arEl.style.setProperty("direction","rtl","important");
    arEl.style.setProperty("text-align","center","important");
    arEl.style.setProperty("margin","2px 0 8px","important");
@@ -139,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v895';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v897';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=895"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=897"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -2566,6 +2566,86 @@ function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
  var e=document.getElementById("u4ex161");if(!e){e=mk()}
  if(cont.lastElementChild!==e||e.parentElement!==cont)cont.appendChild(e);
 }catch(err){window.__U4EX2ERR=String(err&&err.stack||err)}}
+setInterval(go,1500);go();
+})();
+</script>
+
+<script>
+/* Unit 4 Lesson 2 vocabulary page, printed 162: key and extra vocabulary, verb
+   conjugation, expressions and prepositions, definitions. The book's own tables. */
+(function(){
+window.__U4L2V=1;
+var KEY=[["solar power","طاقة شمسية"],["pollute","يلوث"],["solar panels","ألواح شمسية"],["harm","يضر / يؤذي"],["climate change","تغير مناخ"],["protect","يحمي"]];
+var EXTRA=[["energy","طاقة"],["electricity","كهرباء"],["light","يضئ / ضوء"],["gas","غاز"],["oil","بترول"],["device","جهاز"],["pollution","تلوث"],["fuel","وقود"],["hero","بطل"],["biking","ركوب الدراجة"],["wisely","بحكمة"],["endless","لا ينتهي / دائم"]];
+var CONJ=[["charge","يشحن","charged"],["cause","يسبب","caused"],["affect","يؤثر على","affected"],["waste","يهدر","wasted"]];
+var EXPR=[["turn off the lights","يطفئ الأضواء"],["make a difference","يحدث تغيير"],["short distance","مسافة قصيرة"],["in use","قيد الاستخدام"]];
+var DEFS=[["climate","the usual weather in a place over a long time","حالة الطقس المعتادة في مكان على مدى فترة زمنية طويلة"],
+["protect","caring for something so you don't make mistakes or cause harm","الاعتناء بشيء حتى لا ترتكب أخطاء أو تسبب أذى"],
+["pollute","to make something dirty or unsafe, especially the air, water, or land","تجعل شيئًا ما متسخًا أو غير آمن، خاصة الهواء والماء أو الأرض"]];
+function el(t,css,txt){var e=document.createElement(t);if(css)e.style.cssText=css;if(txt!=null)e.textContent=txt;return e}
+function ltr(t,css){var e=el("div",css||"",t);e.dir="ltr";e.style.textAlign="left";return e}
+function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
+function blockHead(en,ar){var w=el("div");
+ w.appendChild(el("div","margin:0 0 2px;font-weight:800;font-size:15px;color:#e8f7ff;line-height:1.6",ar));
+ w.appendChild(el("div","font-size:12.5px;color:#9adbe4;margin:0 0 8px;line-height:1.6",en));return w}
+function row2(a,b){var r=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.7");r.appendChild(a);r.appendChild(b);return r}
+function say(w){var l=el("button","order:4;margin-top:6px","اسمع");l.type="button";l.className="hub-listen";
+ l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(w)}catch(e){}});return l}
+function mk(){
+ var s=el("div");s.className="hub-sheet hub-teal";s.id="u4l2vocab162";s.style.marginTop="16px";
+ var h=el("h3","","كلمات درس ٢ · ص 162");h.className="hub-h";
+ var p=el("p","","صفحة الدرس زي ما هي مطبوعة: المفردات، وتصريف الأفعال، والتعبيرات وحروف الجر، والتعريفات.");p.className="fpara";
+ s.appendChild(h);s.appendChild(p);
+ var b1=box();b1.appendChild(blockHead("Key vocabulary","المفردات الأساسية"));
+ var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch");
+ KEY.forEach(function(r){
+  var c=el("div","display:flex;flex-direction:column;align-items:stretch;align-self:stretch;height:auto;justify-content:center");c.className="hub-card hub-teal";
+  var f=el("button","display:flex;flex-direction:column;align-items:stretch;width:100%;border:0;background:transparent");f.type="button";f.className="hub-card-face";
+  var en=el("bdi","min-height:0;order:1;text-align:center;font-weight:700");en.dir="ltr";en.className="hub-word";en.textContent=r[0];f.appendChild(en);
+  f.appendChild(el("div","order:2;text-align:center;font-size:12.5px;color:#cfe9f2",r[1]));
+  f.appendChild(say(r[0]));c.appendChild(f);g.appendChild(c)});
+ b1.appendChild(g);s.appendChild(b1);
+ var b2=box();b2.appendChild(blockHead("Extra vocabulary","المفردات المساعدة"));
+ EXTRA.forEach(function(r){
+  var a=ltr(r[0],"font-weight:700;color:#e8f7ff;font-size:13.5px");
+  var g2=el("div","text-align:right;color:#cfe9f2;font-size:13px",r[1]);
+  var l=el("button","padding:4px 10px;font-size:12px;border-radius:10px;white-space:nowrap","اسمع");l.type="button";l.className="hub-listen";
+  l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(r[0])}catch(e){}});
+  var row=el("div","display:grid;grid-template-columns:1.15fr 1fr auto;gap:6px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.12)");
+  row.appendChild(a);row.appendChild(g2);row.appendChild(l);b2.appendChild(row)});
+ s.appendChild(b2);
+ var b3=box();b3.appendChild(blockHead("Conjugation of verbs · Regular","تصريف الأفعال"));
+ var hr=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 0 4px;font-size:12px;color:#9adbe4;font-weight:700;direction:ltr");
+ hr.appendChild(ltr("Present"));hr.appendChild(ltr("Past"));b3.appendChild(hr);
+ CONJ.forEach(function(r){
+  var a=el("div","display:flex;flex-direction:column;gap:1px");
+  a.appendChild(ltr(r[0],"font-weight:700;color:#e8f7ff"));
+  a.appendChild(el("span","font-size:12px;color:#cfe9f2",r[1]));
+  var rw=row2(a,ltr(r[2],"color:#ffd166;font-weight:700"));rw.dir="ltr";b3.appendChild(rw)});
+ s.appendChild(b3);
+ var b4=box();b4.appendChild(blockHead("Important expressions and prepositions","تعبيرات وحروف جر هامة"));
+ EXPR.forEach(function(r){
+  var a=ltr(r[0],"font-weight:700;color:#e8f7ff");
+  var g3=el("div","text-align:right;opacity:.85",r[1]);
+  b4.appendChild(row2(a,g3))});
+ s.appendChild(b4);
+ var b5=box();b5.appendChild(blockHead("Study these definitions","ادرس تلك التعريفات"));
+ DEFS.forEach(function(r){
+  var r2=el("div","padding:8px 0;border-top:1px solid rgba(255,255,255,.12);line-height:1.7");
+  r2.appendChild(ltr(r[0],"font-weight:800;color:#ffd166;font-size:14.5px"));
+  r2.appendChild(ltr(r[1],"font-size:13.5px;color:#e8f7ff"));
+  r2.appendChild(el("div","font-size:13px;color:#cfe9f2;margin-top:2px",r[2]));
+  b5.appendChild(r2)});
+ s.appendChild(b5);
+ return s}
+function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
+ var hs=document.querySelectorAll("h3.hub-h"),u4=null;
+ for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("الوحدة ٤")>=0){u4=hs[i];break}}
+ if(!u4)return;
+ var cont=u4.parentElement;if(!cont)return;
+ var e=document.getElementById("u4l2vocab162");if(!e){e=mk()}
+ if(cont.lastElementChild!==e||e.parentElement!==cont)cont.appendChild(e);
+}catch(err){window.__U4L2VERR=String(err&&err.stack||err)}}
 setInterval(go,1500);go();
 })();
 </script>
