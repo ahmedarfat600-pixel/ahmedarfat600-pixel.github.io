@@ -139,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v887';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v888';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=887"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=888"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -2188,14 +2188,14 @@ function mk(){
  s.appendChild(b4);
  return s}
 var KEY=[["papyrus","ورق البردي"],["bricks","طوب"],["gold","ذهب"],["granite","الجرانيت"],["temple","معبد"],["clay","صلصال"],["colored stones","أحجار ملونة"],["amulet","تميمة [الحظ]"]];
-var EXTRA=[["survive","يعيش/ينجو"],["ancient","قديم"],["modern = recent","حديث"],["papyrus scroll","لفافة من البردي"],["jewelry","مجوهرات"],["statue","تمثال"],["sculptures","تماثيل منحوتة"],["flax","نبات الكتان"],["mummy","مومياء"],["unbelievable","مذهل / لا يصدق"],["pots","أواني [فخارية]"],["jars","برطمانات"],["fascinating","شيق / مذهل"],["culture","ثقافة"],["linen","قماش كتان"]];
+var EXTRA=[["survive","يعيش/ينجو"],["ancient","قديم"],["modern = recent","حديث","modern"],["papyrus scroll","لفافة من البردي"],["jewelry","مجوهرات"],["statue","تمثال"],["sculptures","تماثيل منحوتة"],["flax","نبات الكتان"],["mummy","مومياء"],["unbelievable","مذهل / لا يصدق"],["pots","أواني [فخارية]"],["jars","برطمانات"],["fascinating","شيق / مذهل"],["culture","ثقافة"],["linen","قماش كتان"]];
 function picw(w){var m=window.__BOOKPIC||{};return m[String(w).toLowerCase()]||""}
 function mk156(){
  var s=el("div");s.className="hub-sheet hub-teal";s.id="u4l1vocab";s.style.marginTop="16px";
  var h=el("h3","","كلمات درس ١ · ص 156");h.className="hub-h";
  var p=el("p","","المفردات الأساسية اللي الكتاب بيحط لها صور، وتحتها المفردات المساعدة بجدولها زي ما هو مطبوع.");p.className="fpara";
  s.appendChild(h);s.appendChild(p);
- var b1=box();b1.appendChild(blockHead("Key vocabulary · Materials","مواد خام"));
+ var b1=box();b1.id="u4key156";b1.appendChild(blockHead("Key vocabulary · Materials","مواد خام"));
  var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch");
  KEY.forEach(function(r){
   var c=el("div","display:flex;flex-direction:column;align-items:stretch;align-self:stretch;height:auto;justify-content:center");c.className="hub-card hub-teal";
@@ -2208,11 +2208,14 @@ function mk156(){
   l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(r[0])}catch(e){}});
   f.appendChild(l);c.appendChild(f);g.appendChild(c)});
  b1.appendChild(g);s.appendChild(b1);
- var b2=box();b2.appendChild(blockHead("Extra vocabulary","المفردات المساعدة"));
+ var b2=box();b2.id="u4extra156";b2.appendChild(blockHead("Extra vocabulary","المفردات المساعدة"));
  EXTRA.forEach(function(r){
-  var a=ltr(r[0],"font-weight:700;color:#e8f7ff");
-  var g2=el("div","text-align:right;opacity:.85",r[1]);
-  b2.appendChild(row2(a,g2))});
+  var a=ltr(r[0],"font-weight:700;color:#e8f7ff;font-size:13.5px");
+  var g2=el("div","text-align:right;color:#cfe9f2;font-size:13px",r[1]);
+  var l=el("button","padding:4px 10px;font-size:12px;border-radius:10px;white-space:nowrap","اسمع");l.type="button";l.className="hub-listen";
+  l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(r[2]||r[0])}catch(e){}});
+  var row=el("div","display:grid;grid-template-columns:1.15fr 1fr auto;gap:6px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.12)");
+  row.appendChild(a);row.appendChild(g2);row.appendChild(l);b2.appendChild(row)});
  s.appendChild(b2);return s}
 function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
  var hs=document.querySelectorAll("h3.hub-h"),u4=null;
