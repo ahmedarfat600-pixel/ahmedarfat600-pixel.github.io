@@ -139,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v892';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v894';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=892"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=894"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -2271,8 +2271,43 @@ function head(title,sub){
  var p=el("p","",sub);p.className="fpara";
  s.appendChild(h);s.appendChild(p);return s}
 function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
+
+function optButtons(choices,correct){
+ var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
+ var btns=[];
+ choices.forEach(function(c,j){
+  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;text-align:left;width:100%");
+  b.type="button";b.dir="ltr";
+  b.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
+  var t=el("span","",c);b.appendChild(t);
+  var mk=el("span","margin-inline-start:auto","");b.appendChild(mk);
+  b.addEventListener("click",function(){
+   if(g.__done)return;g.__done=1;
+   btns.forEach(function(x,i){
+    if(i===correct){x.style.background="rgba(126,224,232,.18)";x.style.borderColor="rgba(126,224,232,.55)";x.style.color="#7ee0e8";x.style.fontWeight="700";x.lastChild.textContent="\u2713";x.lastChild.style.color="#7ee0e8"}});
+   if(j!==correct){b.style.background="rgba(255,107,107,.16)";b.style.borderColor="rgba(255,107,107,.5)";b.style.color="#ff8787";b.lastChild.textContent="\u2717";b.lastChild.style.color="#ff8787"}});
+  btns.push(b);g.appendChild(b)});
+ return g}
+function tfRow(text,correct){
+ var w=el("div","margin:6px 0");
+ var line=el("div","font-size:13.5px;line-height:1.9;color:#e8f7ff");line.dir="ltr";line.style.textAlign="left";line.textContent=text;
+ w.appendChild(line);
+ var row=el("div","display:flex;gap:8px;margin-top:4px;direction:ltr");
+ var btns=[];
+ ["T","F"].forEach(function(lab,j){
+  var b=el("button","min-width:64px;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;font-weight:700;font-size:13px",lab);
+  b.type="button";
+  b.addEventListener("click",function(){
+   if(row.__done)return;row.__done=1;
+   var right=(j===correct);
+   b.style.background=right?"rgba(126,224,232,.18)":"rgba(255,107,107,.16)";
+   b.style.borderColor=right?"rgba(126,224,232,.55)":"rgba(255,107,107,.5)";
+   b.style.color=right?"#7ee0e8":"#ff8787";
+   var mk=el("span","margin-inline-start:6px",right?"\u2713":"\u2717");b.appendChild(mk)});
+  btns.push(b);row.appendChild(b)});
+ w.appendChild(row);return w}
 function mk158(){
- var s=head("كويز كلمات درس ١ · ص 158","الأحد عشر سؤالًا زي ما هي مطبوعة، والاختيار الصحيح معلَّم بعلامة.");s.id="u4quiz158";
+ var s=head("كويز كلمات درس ١ · ص 158","الأحد عشر سؤالًا زي ما هي مطبوعة، والتصحيح بعد ما تختار.");s.id="u4quiz158";
  QZ.forEach(function(q,i){
   var b=box();
   var tag=el("div","display:flex;gap:6px;align-items:center;margin-bottom:6px");
@@ -2283,16 +2318,7 @@ function mk158(){
   stem.dir="ltr";stem.style.textAlign="left";
   stem.textContent=q[0]+" ............ "+(q[1]||"");
   b.appendChild(stem);
-  var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
-  q[2].forEach(function(c,j){
-   var ok=(j===q[3]);
-   var cell=el("div","display:flex;gap:6px;align-items:center;font-size:13.5px;line-height:1.6;padding:4px 6px;border-radius:8px;"+(ok?"background:rgba(255,209,102,.16);color:#ffd166;font-weight:700":"color:#cfe9f2"));
-   cell.dir="ltr";cell.style.textAlign="left";
-   cell.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
-   cell.appendChild(el("span","",c));
-   if(ok)cell.appendChild(el("span","margin-inline-start:auto","✓"));
-   g.appendChild(cell)});
-  b.appendChild(g);s.appendChild(b)});
+  b.appendChild(optButtons(q[2],q[3]));s.appendChild(b)});
  return s}
 function mk159(){
  var s=head("استماع وقراءة · درس ١ · ص 158-159","حوار نور وعمر زي ما هو مطبوع، بترجمته تحت كل سطر.");s.id="u4dlg159";
@@ -2332,6 +2358,41 @@ setInterval(go,1500);go();
 /* Unit 4 Lesson 1 general exercises, printed 160: the El-Moasser exercises for the lesson. */
 (function(){
 window.__U4EX=1;
+function optButtons(choices,correct){
+ var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
+ var btns=[];
+ choices.forEach(function(c,j){
+  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;text-align:left;width:100%");
+  b.type="button";b.dir="ltr";
+  b.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
+  b.appendChild(el("span","",c));
+  b.appendChild(el("span","margin-inline-start:auto",""));
+  b.addEventListener("click",function(){
+   if(g.__done)return;g.__done=1;
+   btns.forEach(function(x,i){
+    if(i===correct){x.style.background="rgba(126,224,232,.18)";x.style.borderColor="rgba(126,224,232,.55)";x.style.color="#7ee0e8";x.style.fontWeight="700";x.lastChild.textContent="\u2713";x.lastChild.style.color="#7ee0e8"}});
+   if(j!==correct){b.style.background="rgba(255,107,107,.16)";b.style.borderColor="rgba(255,107,107,.5)";b.style.color="#ff8787";b.lastChild.textContent="\u2717";b.lastChild.style.color="#ff8787"}});
+  btns.push(b);g.appendChild(b)});
+ return g}
+function tfRow(text,correct){
+ var w=el("div","margin:6px 0");
+ var line=el("div","font-size:13.5px;line-height:1.9;color:#e8f7ff");line.dir="ltr";line.style.textAlign="left";line.textContent=text;
+ w.appendChild(line);
+ var row=el("div","display:flex;gap:8px;margin-top:4px;direction:ltr");
+ ["T","F"].forEach(function(lab,j){
+  var b=el("button","min-width:64px;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;font-weight:700;font-size:13px",lab);
+  b.type="button";
+  b.addEventListener("click",function(){
+   if(row.__done)return;row.__done=1;
+   var right=(j===correct);
+   b.style.background=right?"rgba(126,224,232,.18)":"rgba(255,107,107,.16)";
+   b.style.borderColor=right?"rgba(126,224,232,.55)":"rgba(255,107,107,.5)";
+   b.style.color=right?"#7ee0e8":"#ff8787";
+   b.appendChild(el("span","margin-inline-start:6px",right?"\u2713":"\u2717"));
+   if(!right){var cb=row.children[correct];cb.style.background="rgba(126,224,232,.18)";cb.style.borderColor="rgba(126,224,232,.55)";cb.style.color="#7ee0e8";cb.appendChild(el("span","margin-inline-start:6px","\u2713"))}});
+  row.appendChild(b)});
+ w.appendChild(row);return w}
+
 var T1=[["Nour is working with her sister on a project.",null],
         ["Ancient Egyptians used stone to build the pyramids.",null],
         ["They used clay to make pots and jars.",null],
@@ -2359,24 +2420,15 @@ function exhead(n,txt){var h=el("div","display:flex;gap:8px;align-items:baseline
 function mk(){
  var s=el("div");s.className="hub-sheet hub-teal";s.id="u4ex160";s.style.marginTop="16px";
  var h=el("h3","","تدريبات درس ١ · ص 160");h.className="hub-h";
- var p=el("p","","تمارين درس ١ الخمسة زي ما هي مطبوعة، والاختيار الصحيح معلَّم بعلامة.");p.className="fpara";
+ var p=el("p","","تمارين درس ١ الخمسة زي ما هي مطبوعة، والتصحيح بعد ما تختار.");p.className="fpara";
  s.appendChild(h);s.appendChild(p);
  var b1=box();b1.appendChild(exhead(1,"Listen and write [T] True or [F] False."));
- T1.forEach(function(r,i){b1.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:4px 0"))});
+ T1.forEach(function(r,i){b1.appendChild(tfRow((i+1)+". "+r[0],(i===1||i===2)?0:1))});
  s.appendChild(b1);
  var b2=box();b2.appendChild(exhead(2,"Choose the correct answer from a, b, c or d."));
  MC.forEach(function(q,i){
   b2.appendChild(ltr((i+1)+". "+q[0]+" ............ "+(q[1]||""),"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
-  var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;direction:ltr");
-  q[2].forEach(function(c,j){
-   var ok=(j===q[3]);
-   var cell=el("div","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:4px 6px;border-radius:8px;"+(ok?"background:rgba(255,209,102,.16);color:#ffd166;font-weight:700":"color:#cfe9f2"));
-   cell.dir="ltr";cell.style.textAlign="left";
-   cell.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
-   cell.appendChild(el("span","",c));
-   if(ok)cell.appendChild(el("span","margin-inline-start:auto","✓"));
-   g.appendChild(cell)});
-  b2.appendChild(g)});
+  b2.appendChild(optButtons(q[2],q[3]))});
  s.appendChild(b2);
  var b3=box();b3.appendChild(exhead(3,"Read and complete the text with the words in the box."));
  var bx=el("div","display:flex;flex-wrap:wrap;gap:6px;direction:ltr;margin:2px 0 8px");
