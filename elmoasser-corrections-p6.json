@@ -607,9 +607,9 @@
   "reason": "",
   "printed": true,
   "sb": "95",
-  "tag": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Read and write the correct form",
+  "tag": "General Exercises on Lessons 4-5 - SB, AB & Previous Exams - Read and write the correct form",
   "ln": 96,
-  "section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Read and write the correct form"
+  "section": "General Exercises on Lessons 4-5 - SB, AB & Previous Exams - Read and write the correct form"
  },
  {
   "u": 2,
@@ -619,8 +619,68 @@
   "reason": "",
   "printed": true,
   "sb": "95",
-  "tag": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Read and write the correct form",
+  "tag": "General Exercises on Lessons 4-5 - SB, AB & Previous Exams - Read and write the correct form",
   "ln": 96,
-  "section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Read and write the correct form"
+  "section": "General Exercises on Lessons 4-5 - SB, AB & Previous Exams - Read and write the correct form"
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "q": "I am .................... [listen] to music.",
+  "answer": "listening",
+  "reason": "مضارع مستمر لوجود [am]",
+  "printed": true,
+  "sb": "98",
+  "tag": "Review, Practice & Master for Correction Notes - Write the correction",
+  "ln": 99,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "q": "We .................... [was] playing at the moment.",
+  "answer": "are",
+  "reason": "نستخدم زمن المضارع المستمر لوجود [at the moment]",
+  "printed": true,
+  "sb": "98",
+  "tag": "Review, Practice & Master for Correction Notes - Write the correction",
+  "ln": 99,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "q": ".................... [Are] he making lunch now ?",
+  "answer": "Is",
+  "reason": "فاعل الجملة مفرد في زمن المضارع المستمر",
+  "printed": true,
+  "sb": "98",
+  "tag": "Review, Practice & Master for Correction Notes - Write the correction",
+  "ln": 99,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "q": "What is Lara .................... [do] now ?",
+  "answer": "doing",
+  "reason": "الجملة مضارع مستمر لوجود [now]",
+  "printed": true,
+  "sb": "98",
+  "tag": "Review, Practice & Master for Correction Notes - Write the correction",
+  "ln": 99,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "q": "I .................... [study] at the moment.",
+  "answer": "studying",
+  "reason": "نستخدم زمن المضارع المستمر لوجود [at the moment]",
+  "printed": true,
+  "sb": "98",
+  "tag": "Review, Practice & Master for Correction Notes - Write the correction",
+  "ln": 99,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
  }
 ]

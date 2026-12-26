@@ -3077,5 +3077,35 @@
   "alt": [
    "skeleton"
   ]
+ },
+ {
+  "u": 2,
+  "l": "Skills",
+  "q": "The text is about \"The ................ in Egypt\".",
+  "o": [
+   "pollution",
+   "birthday",
+   "weather",
+   "population"
+  ],
+  "a": 2,
+  "sb": 97,
+  "ln": 98,
+  "section": "Skills 1 Reading Comprehension - Learn"
+ },
+ {
+  "u": 2,
+  "l": "Skills",
+  "q": "The text is about ................ .",
+  "o": [
+   "A wedding",
+   "A school trip",
+   "An exam",
+   "An invitation"
+  ],
+  "a": 1,
+  "sb": 97,
+  "ln": 98,
+  "section": "Skills 1 Reading Comprehension - Master"
  }
 ]
