@@ -139,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v886';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v887';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=886"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=887"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -2147,9 +2147,9 @@ function row2(a,b){var r=el("div","display:grid;grid-template-columns:1fr 1fr;ga
 function ltr(t,css){var e=el("div",css||"",t);e.dir="ltr";e.style.textAlign="left";return e}
 function mk(){
  var s=el("div");s.className="hub-sheet hub-teal";s.id="u4sum157";s.style.marginTop="16px";
- var h=el("h3","","ملخص الوحدة ٤");h.className="hub-h";
- var b=el("span","background:#0b7285;color:#fff;font-size:12px;margin-inline-start:6px","ص 157");b.className="hub-badge";h.appendChild(b);
- var p=el("p","","الصفحة اللي بيجمع فيها الكتاب تصريف الأفعال والتعبيرات والتعريفات وأهم نقاط نص الاستماع والقراءة، زي ما هي مطبوعة.");
+ var h=el("h3","","درس ١ · ص 157");h.className="hub-h";
+ var b=null;
+ var p=el("p","","أربع كتل من صفحة الدرس زي ما هي مطبوعة: تصريف الأفعال، والتعبيرات وحروف الجر، والتعريفات، وأهم نقاط نص الاستماع والقراءة.");
  p.className="fpara";s.appendChild(h);s.appendChild(p);
  /* 1 conjugation */
  var b1=box();b1.appendChild(blockHead("Conjugation of verbs · Regular","تصريف الأفعال"));
@@ -2187,14 +2187,42 @@ function mk(){
   b4.appendChild(r2)});
  s.appendChild(b4);
  return s}
+var KEY=[["papyrus","ورق البردي"],["bricks","طوب"],["gold","ذهب"],["granite","الجرانيت"],["temple","معبد"],["clay","صلصال"],["colored stones","أحجار ملونة"],["amulet","تميمة [الحظ]"]];
+var EXTRA=[["survive","يعيش/ينجو"],["ancient","قديم"],["modern = recent","حديث"],["papyrus scroll","لفافة من البردي"],["jewelry","مجوهرات"],["statue","تمثال"],["sculptures","تماثيل منحوتة"],["flax","نبات الكتان"],["mummy","مومياء"],["unbelievable","مذهل / لا يصدق"],["pots","أواني [فخارية]"],["jars","برطمانات"],["fascinating","شيق / مذهل"],["culture","ثقافة"],["linen","قماش كتان"]];
+function picw(w){var m=window.__BOOKPIC||{};return m[String(w).toLowerCase()]||""}
+function mk156(){
+ var s=el("div");s.className="hub-sheet hub-teal";s.id="u4l1vocab";s.style.marginTop="16px";
+ var h=el("h3","","كلمات درس ١ · ص 156");h.className="hub-h";
+ var p=el("p","","المفردات الأساسية اللي الكتاب بيحط لها صور، وتحتها المفردات المساعدة بجدولها زي ما هو مطبوع.");p.className="fpara";
+ s.appendChild(h);s.appendChild(p);
+ var b1=box();b1.appendChild(blockHead("Key vocabulary · Materials","مواد خام"));
+ var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch");
+ KEY.forEach(function(r){
+  var c=el("div","display:flex;flex-direction:column;align-items:stretch;align-self:stretch;height:auto;justify-content:center");c.className="hub-card hub-teal";
+  var f=el("button","display:flex;flex-direction:column;align-items:stretch;width:100%;border:0;background:transparent");f.type="button";f.className="hub-card-face";
+  var src=picw(r[0]);
+  if(src){var im=el("img","display:block;width:100%;height:auto;max-height:none;aspect-ratio:1.52;margin:0 0 6px;object-fit:contain;background:transparent;border-radius:10px;order:1");im.src=src;im.alt="";im.className="ev-pic";f.appendChild(im)}
+  var en=el("bdi","min-height:0;order:2;text-align:center;font-weight:700");en.dir="ltr";en.className="hub-word";en.textContent=r[0];f.appendChild(en);
+  var ar=el("div","order:3;text-align:center;font-size:12.5px;color:#cfe9f2",r[1]);f.appendChild(ar);
+  var l=el("button","order:4;margin-top:6px","اسمع");l.type="button";l.className="hub-listen";
+  l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(r[0])}catch(e){}});
+  f.appendChild(l);c.appendChild(f);g.appendChild(c)});
+ b1.appendChild(g);s.appendChild(b1);
+ var b2=box();b2.appendChild(blockHead("Extra vocabulary","المفردات المساعدة"));
+ EXTRA.forEach(function(r){
+  var a=ltr(r[0],"font-weight:700;color:#e8f7ff");
+  var g2=el("div","text-align:right;opacity:.85",r[1]);
+  b2.appendChild(row2(a,g2))});
+ s.appendChild(b2);return s}
 function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
  var hs=document.querySelectorAll("h3.hub-h"),u4=null;
  for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("الوحدة ٤")>=0){u4=hs[i];break}}
  if(!u4)return;
  var cont=u4.parentElement;if(!cont)return;
- var s=document.getElementById("u4sum157");
- if(!s){s=mk()}
- if(cont.lastElementChild!==s)cont.appendChild(s);
+ var v=document.getElementById("u4l1vocab");if(!v){v=mk156()}
+ var s2=document.getElementById("u4sum157");if(!s2){s2=mk()}
+ if(v.nextElementSibling!==s2)cont.appendChild(v),cont.appendChild(s2);
+ else if(s2.parentElement!==cont||cont.lastElementChild!==s2)cont.appendChild(v),cont.appendChild(s2);
 }catch(e){window.__U4SUMERR=String(e&&e.stack||e)}}
 setInterval(go,1500);go();
 })();
