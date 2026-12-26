@@ -1,5 +1,45 @@
 [
  {
+  "u": 1,
+  "l": "1",
+  "head": "Regular",
+  "head_ar": null,
+  "sb": "25",
+  "section": "Lesson 1 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "laugh",
+    "past": "laughed",
+    "blank": null
+   },
+   {
+    "present": "join",
+    "past": "joined",
+    "blank": null
+   }
+  ]
+ },
+ {
+  "u": 1,
+  "l": "1",
+  "head": "Irregular",
+  "head_ar": null,
+  "sb": "25",
+  "section": "Lesson 1 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "buy",
+    "past": "bought",
+    "blank": null
+   },
+   {
+    "present": "stand",
+    "past": "stood",
+    "blank": null
+   }
+  ]
+ },
+ {
   "u": 2,
   "l": "4&5",
   "head": "Conjugation of verbs",
