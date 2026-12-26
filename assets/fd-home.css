@@ -451,3 +451,8 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
    a pale panel (prep1's «مصادر المنهج» note). Dark them on screen only; print stays white. */
 .fd-dark .fcallout,.fd-dark .fcallout-note{background:#241a4a!important;border:1px solid rgba(124,92,214,.28)!important}
 .fd-dark .fcallout,.fd-dark .fcallout *,.fd-dark .fcallout-note,.fd-dark .fcallout-note *{color:#f4efff!important}
+/* Question cards and the strip above them in the book block: the app's own question
+   cards are white with dark text, which breaks dark mode. Screen only; print stays white. */
+.fd-dark .hub-q{background:#241a4a!important;border:1px solid rgba(124,92,214,.28)!important;color:#f4efff!important}
+.fd-dark .hub-q *{color:#f4efff!important}
+.fd-dark .hub-q .hub-opt,.fd-dark .hub-q button{background:#2a1d52!important;border:1px solid rgba(124,92,214,.35)!important;color:#f7f3ff!important}
