@@ -2108,7 +2108,7 @@
  },
  {
   "t": "short",
-  "q": "It's very important for us to check the weather daily. The [1] .................... is different from one place to another. (the words in the box: grow - weather - warm - outdoors - protect)",
+  "q": "It's very important for us to check the weather daily. The [1] .................... is different from one place to another.",
   "a": "weather",
   "alt": [
    "weather"
@@ -2117,27 +2117,30 @@
   "ln": 82,
   "section": "Lesson 2 SB, AB & Previous Exams - Complete the text",
   "u": 2,
-  "l": "2"
+  "l": "2",
+  "box": "grow - weather - warm - outdoors - protect"
  },
  {
   "t": "short",
   "u": 2,
   "l": "2",
-  "q": "When the weather is [2] .................... and sunny, many people enjoy spending time outdoors. (the words in the box: grow - weather - warm - outdoors - protect)",
+  "q": "When the weather is [2] .................... and sunny, many people enjoy spending time outdoors.",
   "a": "warm",
   "sb": "81",
   "ln": 82,
-  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text"
+  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text",
+  "box": "grow - weather - warm - outdoors - protect"
  },
  {
   "t": "short",
   "u": 2,
   "l": "2",
-  "q": "When the weather is warm and sunny, many people enjoy spending time [3] .................... . (the words in the box: grow - weather - warm - outdoors - protect)",
+  "q": "When the weather is warm and sunny, many people enjoy spending time [3] .................... .",
   "a": "outdoors",
   "sb": "81",
   "ln": 82,
-  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text"
+  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text",
+  "box": "grow - weather - warm - outdoors - protect"
  },
  {
   "t": "short",
@@ -2561,7 +2564,7 @@
  },
  {
   "t": "short",
-  "q": "A river is a source of life. It [1] .................... fresh water to people and [2] .................... through the land, bringing life to the country. (the words in the box: animals - carries - birds - desert - flows)",
+  "q": "A river is a source of life. It [1] .................... fresh water to people and [2] .................... through the land, bringing life to the country.",
   "a": "carries",
   "sb": 88,
   "ln": 89,
@@ -2570,11 +2573,12 @@
   "l": "3",
   "alt": [
    "carries"
-  ]
+  ],
+  "box": "animals - carries - birds - desert - flows"
  },
  {
   "t": "short",
-  "q": "A river is a source of life. It [1] .................... fresh water to people and [2] .................... through the land, bringing life to the country. (the words in the box: animals - carries - birds - desert - flows)",
+  "q": "A river is a source of life. It [1] .................... fresh water to people and [2] .................... through the land, bringing life to the country.",
   "a": "flows",
   "sb": 88,
   "ln": 89,
@@ -2583,11 +2587,12 @@
   "l": "3",
   "alt": [
    "flows"
-  ]
+  ],
+  "box": "animals - carries - birds - desert - flows"
  },
  {
   "t": "short",
-  "q": "Many different kinds of [3] .................... live in its water, and beautiful [4] .................... live near it. (the words in the box: animals - carries - birds - desert - flows)",
+  "q": "Many different kinds of [3] .................... live in its water, and beautiful [4] .................... live near it.",
   "a": "animals",
   "sb": 88,
   "ln": 89,
@@ -2596,11 +2601,12 @@
   "l": "3",
   "alt": [
    "animals"
-  ]
+  ],
+  "box": "animals - carries - birds - desert - flows"
  },
  {
   "t": "short",
-  "q": "Many different kinds of [3] .................... live in its water, and beautiful [4] .................... live near it. (the words in the box: animals - carries - birds - desert - flows)",
+  "q": "Many different kinds of [3] .................... live in its water, and beautiful [4] .................... live near it.",
   "a": "birds",
   "sb": 88,
   "ln": 89,
@@ -2609,7 +2615,8 @@
   "l": "3",
   "alt": [
    "birds"
-  ]
+  ],
+  "box": "animals - carries - birds - desert - flows"
  },
  {
   "u": 2,
@@ -2915,7 +2922,7 @@
  },
  {
   "t": "short",
-  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... . (the words in the box: waterfalls - ancient - celebrate - trip - history)",
+  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... .",
   "a": "trip",
   "sb": 94,
   "ln": 95,
@@ -2924,11 +2931,12 @@
   "l": "4&5",
   "alt": [
    "trip"
-  ]
+  ],
+  "box": "waterfalls - ancient - celebrate - trip - history"
  },
  {
   "t": "short",
-  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... . (the words in the box: waterfalls - ancient - celebrate - trip - history)",
+  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... .",
   "a": "waterfalls",
   "sb": 94,
   "ln": 95,
@@ -2937,11 +2945,12 @@
   "l": "4&5",
   "alt": [
    "waterfalls"
-  ]
+  ],
+  "box": "waterfalls - ancient - celebrate - trip - history"
  },
  {
   "t": "short",
-  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... . (the words in the box: waterfalls - ancient - celebrate - trip - history)",
+  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... .",
   "a": "ancient",
   "sb": 94,
   "ln": 95,
@@ -2950,11 +2959,12 @@
   "l": "4&5",
   "alt": [
    "ancient"
-  ]
+  ],
+  "box": "waterfalls - ancient - celebrate - trip - history"
  },
  {
   "t": "short",
-  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... . (the words in the box: waterfalls - ancient - celebrate - trip - history)",
+  "q": "Last Thursday, our class went on a school [1] .................... to Wadi El Rayan in Fayoum. We saw lakes, [2] .................... , and desert animals. Later, we visited Wadi El-Hitan, the Valley of the Whales, and saw [3] .................... whale skeletons in the sand. I was surprised to know that whales once lived there! The trip was full of nature, fun, and [4] .................... .",
   "a": "history",
   "sb": 94,
   "ln": 95,
@@ -2963,7 +2973,8 @@
   "l": "4&5",
   "alt": [
    "history"
-  ]
+  ],
+  "box": "waterfalls - ancient - celebrate - trip - history"
  },
  {
   "u": 2,
@@ -3027,7 +3038,7 @@
  },
  {
   "t": "short",
-  "q": "................ live in the Nile and they are dangerous. (the words in the box: rare - Crocodiles - skeleton - Nile River)",
+  "q": "................ live in the Nile and they are dangerous.",
   "a": "Crocodiles",
   "sb": 96,
   "ln": 97,
@@ -3036,11 +3047,12 @@
   "l": "4&5",
   "alt": [
    "crocodiles"
-  ]
+  ],
+  "box": "rare - Crocodiles - skeleton - Nile River"
  },
  {
   "t": "short",
-  "q": "The ................ is very important for our lives. (the words in the box: rare - Crocodiles - skeleton - Nile River)",
+  "q": "The ................ is very important for our lives.",
   "a": "Nile River",
   "sb": 96,
   "ln": 97,
@@ -3050,11 +3062,12 @@
   "alt": [
    "Nile River",
    "the Nile River"
-  ]
+  ],
+  "box": "rare - Crocodiles - skeleton - Nile River"
  },
  {
   "t": "short",
-  "q": "It is ................ to see snow in Egypt during winter. (the words in the box: rare - Crocodiles - skeleton - Nile River)",
+  "q": "It is ................ to see snow in Egypt during winter.",
   "a": "rare",
   "sb": 96,
   "ln": 97,
@@ -3063,11 +3076,12 @@
   "l": "4&5",
   "alt": [
    "rare"
-  ]
+  ],
+  "box": "rare - Crocodiles - skeleton - Nile River"
  },
  {
   "t": "short",
-  "q": "The human ................ is made of many bones. (the words in the box: rare - Crocodiles - skeleton - Nile River)",
+  "q": "The human ................ is made of many bones.",
   "a": "skeleton",
   "sb": 96,
   "ln": 97,
@@ -3076,7 +3090,8 @@
   "l": "4&5",
   "alt": [
    "skeleton"
-  ]
+  ],
+  "box": "rare - Crocodiles - skeleton - Nile River"
  },
  {
   "u": 2,
@@ -3748,7 +3763,7 @@
  },
  {
   "t": "short",
-  "q": "Farmers grow many herbs. Herbs are like basil, mint, and [1] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "q": "Farmers grow many herbs. Herbs are like basil, mint, and [1] ................ .",
   "a": "parsley",
   "alt": [
    "parsley"
@@ -3757,11 +3772,12 @@
   "ln": 105,
   "section": "Sample Test 3 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "health - dishes - cool - parsley - flavor"
  },
  {
   "t": "short",
-  "q": "We can use them in many Egyptian [2] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "q": "We can use them in many Egyptian [2] ................ .",
   "a": "dishes",
   "alt": [
    "dishes"
@@ -3770,11 +3786,12 @@
   "ln": 105,
   "section": "Sample Test 3 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "health - dishes - cool - parsley - flavor"
  },
  {
   "t": "short",
-  "q": "Some herbs add [3] ................ to food, and others are good for [4] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "q": "Some herbs add [3] ................ to food, and others are good for [4] ................ .",
   "a": "flavor",
   "alt": [
    "flavor"
@@ -3783,11 +3800,12 @@
   "ln": 105,
   "section": "Sample Test 3 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "health - dishes - cool - parsley - flavor"
  },
  {
   "t": "short",
-  "q": "Some herbs add [3] ................ to food, and others are good for [4] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "q": "Some herbs add [3] ................ to food, and others are good for [4] ................ .",
   "a": "health",
   "alt": [
    "health"
@@ -3796,7 +3814,8 @@
   "ln": 105,
   "section": "Sample Test 3 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "health - dishes - cool - parsley - flavor"
  },
  {
   "t": "mcq",
@@ -4066,7 +4085,7 @@
  },
  {
   "t": "short",
-  "q": "The Nile is the longest river in the world. It [1] ................ through Egypt from south to north. (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "q": "The Nile is the longest river in the world. It [1] ................ through Egypt from south to north.",
   "a": "flows",
   "alt": [
    "flows"
@@ -4075,11 +4094,12 @@
   "ln": 107,
   "section": "Sample Test 4 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "plants - kingfishers - desert - tilapia - flows"
  },
  {
   "t": "short",
-  "q": "Many animals live in and near the Nile. In the water, people can find fish like [2] ................ . (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "q": "Many animals live in and near the Nile. In the water, people can find fish like [2] ................ .",
   "a": "tilapia",
   "alt": [
    "tilapia"
@@ -4088,11 +4108,12 @@
   "ln": 107,
   "section": "Sample Test 4 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "plants - kingfishers - desert - tilapia - flows"
  },
  {
   "t": "short",
-  "q": "Some birds, like [3] ................ catch fish to eat. (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "q": "Some birds, like [3] ................ catch fish to eat.",
   "a": "kingfishers",
   "alt": [
    "kingfishers"
@@ -4101,11 +4122,12 @@
   "ln": 107,
   "section": "Sample Test 4 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "plants - kingfishers - desert - tilapia - flows"
  },
  {
   "t": "short",
-  "q": "The Nile is very important for people, animals, and [4] ................ in Egypt. (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "q": "The Nile is very important for people, animals, and [4] ................ in Egypt.",
   "a": "plants",
   "alt": [
    "plants"
@@ -4114,7 +4136,8 @@
   "ln": 107,
   "section": "Sample Test 4 on Unit 2 - Read and complete the text",
   "u": 2,
-  "l": "Review through the Exam on Unit 2"
+  "l": "Review through the Exam on Unit 2",
+  "box": "plants - kingfishers - desert - tilapia - flows"
  },
  {
   "t": "mcq",
@@ -7228,11 +7251,12 @@
   "ln": 148,
   "no": 1,
   "section": "Sample Test 5 on Unit 3 - Read and complete the text",
-  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong.",
   "a": "cleaner",
   "alt": [
    "cleaner"
-  ]
+  ],
+  "box": "clean - fix - vehicles - brave - cleaner"
  },
  {
   "t": "short",
@@ -7242,11 +7266,12 @@
   "ln": 148,
   "no": 2,
   "section": "Sample Test 5 on Unit 3 - Read and complete the text",
-  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong.",
   "a": "clean",
   "alt": [
    "clean"
-  ]
+  ],
+  "box": "clean - fix - vehicles - brave - cleaner"
  },
  {
   "t": "short",
@@ -7256,11 +7281,12 @@
   "ln": 148,
   "no": 3,
   "section": "Sample Test 5 on Unit 3 - Read and complete the text",
-  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong.",
   "a": "vehicles",
   "alt": [
    "vehicles"
-  ]
+  ],
+  "box": "clean - fix - vehicles - brave - cleaner"
  },
  {
   "t": "short",
@@ -7270,11 +7296,12 @@
   "ln": 148,
   "no": 4,
   "section": "Sample Test 5 on Unit 3 - Read and complete the text",
-  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong.",
   "a": "brave",
   "alt": [
    "brave"
-  ]
+  ],
+  "box": "clean - fix - vehicles - brave - cleaner"
  },
  {
   "t": "mcq",
@@ -7570,11 +7597,12 @@
   "ln": 150,
   "no": 1,
   "section": "Sample Test 6 on Unit 3 - Read and complete the text",
-  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him.",
   "a": "cancer",
   "alt": [
    "cancer"
-  ]
+  ],
+  "box": "proud - awards - cancer - nanoparticles - Science"
  },
  {
   "t": "short",
@@ -7584,11 +7612,12 @@
   "ln": 150,
   "no": 2,
   "section": "Sample Test 6 on Unit 3 - Read and complete the text",
-  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him.",
   "a": "awards",
   "alt": [
    "awards"
-  ]
+  ],
+  "box": "proud - awards - cancer - nanoparticles - Science"
  },
  {
   "t": "short",
@@ -7598,11 +7627,12 @@
   "ln": 150,
   "no": 3,
   "section": "Sample Test 6 on Unit 3 - Read and complete the text",
-  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him.",
   "a": "Science",
   "alt": [
    "Science"
-  ]
+  ],
+  "box": "proud - awards - cancer - nanoparticles - Science"
  },
  {
   "t": "short",
@@ -7612,11 +7642,12 @@
   "ln": 150,
   "no": 4,
   "section": "Sample Test 6 on Unit 3 - Read and complete the text",
-  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him.",
   "a": "proud",
   "alt": [
    "proud"
-  ]
+  ],
+  "box": "proud - awards - cancer - nanoparticles - Science"
  },
  {
   "t": "mcq",
@@ -7784,11 +7815,12 @@
   "ln": 152,
   "no": 1,
   "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "I'm doing [1] ................ about jobs. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "q": "I'm doing [1] ................ about jobs.",
   "a": "research",
   "alt": [
    "research"
-  ]
+  ],
+  "box": "job - community - traffic officer - research - fix - help"
  },
  {
   "t": "short",
@@ -7798,11 +7830,12 @@
   "ln": 152,
   "no": 2,
   "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "I want to be a mechanic to [2] ................ vehicles. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "q": "I want to be a mechanic to [2] ................ vehicles.",
   "a": "fix",
   "alt": [
    "fix"
-  ]
+  ],
+  "box": "job - community - traffic officer - research - fix - help"
  },
  {
   "t": "short",
@@ -7812,11 +7845,12 @@
   "ln": 152,
   "no": 3,
   "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "I want to be a paramedic to [3] ................ people. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "q": "I want to be a paramedic to [3] ................ people.",
   "a": "help",
   "alt": [
    "help"
-  ]
+  ],
+  "box": "job - community - traffic officer - research - fix - help"
  },
  {
   "t": "short",
@@ -7826,11 +7860,12 @@
   "ln": 152,
   "no": 4,
   "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "I want to be a [4] ................ to help people cross the roads and control cars. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "q": "I want to be a [4] ................ to help people cross the roads and control cars.",
   "a": "traffic officer",
   "alt": [
    "traffic officer"
-  ]
+  ],
+  "box": "job - community - traffic officer - research - fix - help"
  },
  {
   "t": "short",
@@ -7840,11 +7875,12 @@
   "ln": 152,
   "no": 5,
   "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "Really, all these jobs are very important in our [5] ................ . (the words in the box: job - community - traffic officer - research - fix - help)",
+  "q": "Really, all these jobs are very important in our [5] ................ .",
   "a": "community",
   "alt": [
    "community"
-  ]
+  ],
+  "box": "job - community - traffic officer - research - fix - help"
  },
  {
   "t": "short",
@@ -8253,11 +8289,12 @@
   "ln": 153,
   "no": 1,
   "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "He is a [1] ................ Egyptian scientist. (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "q": "He is a [1] ................ Egyptian scientist.",
   "a": "brilliant",
   "alt": [
    "brilliant"
-  ]
+  ],
+  "box": "tiny - chemistry - expert - born - brilliant - pride"
  },
  {
   "t": "short",
@@ -8267,11 +8304,12 @@
   "ln": 153,
   "no": 2,
   "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "When was he [2] ................ ? (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "q": "When was he [2] ................ ?",
   "a": "born",
   "alt": [
    "born"
-  ]
+  ],
+  "box": "tiny - chemistry - expert - born - brilliant - pride"
  },
  {
   "t": "short",
@@ -8281,11 +8319,12 @@
   "ln": 153,
   "no": 3,
   "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "What did he become an [3] ................ in ? (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "q": "What did he become an [3] ................ in ?",
   "a": "expert",
   "alt": [
    "expert"
-  ]
+  ],
+  "box": "tiny - chemistry - expert - born - brilliant - pride"
  },
  {
   "t": "short",
@@ -8295,11 +8334,12 @@
   "ln": 153,
   "no": 4,
   "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "He became an expert in [4] ................ and nanoscience. (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "q": "He became an expert in [4] ................ and nanoscience.",
   "a": "chemistry",
   "alt": [
    "chemistry"
-  ]
+  ],
+  "box": "tiny - chemistry - expert - born - brilliant - pride"
  },
  {
   "t": "short",
@@ -8309,11 +8349,12 @@
   "ln": 153,
   "no": 5,
   "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
-  "q": "It is the study of very [5] ................ things. (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "q": "It is the study of very [5] ................ things.",
   "a": "tiny",
   "alt": [
    "tiny"
-  ]
+  ],
+  "box": "tiny - chemistry - expert - born - brilliant - pride"
  },
  {
   "t": "short",
