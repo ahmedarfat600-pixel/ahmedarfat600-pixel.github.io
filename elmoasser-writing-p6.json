@@ -321,5 +321,35 @@
   "words": 60,
   "model": "",
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "ln": 149,
+  "sb": "148",
+  "section": "Sample Test 5 on Unit 3 - Write a paragraph",
+  "prompt": "Your future job",
+  "elements": [
+   "What job do you want to do ?",
+   "Why do you prefer this job ?"
+  ],
+  "words": 60,
+  "model": "",
+  "source": "Sample Test 5 on Unit 3 - Write a paragraph of SIXTY words, printed 148"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "ln": 151,
+  "sb": "150",
+  "section": "Sample Test 6 on Unit 3 - Write a paragraph",
+  "prompt": "Food waste",
+  "elements": [
+   "meals",
+   "leftover"
+  ],
+  "words": 60,
+  "model": "",
+  "source": "Sample Test 6 on Unit 3 - Write a paragraph of SIXTY words, printed 150"
  }
 ]

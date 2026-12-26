@@ -7091,5 +7091,689 @@
   "no": 3,
   "section": "Review through the Exam on Unit 3 - Reorder and write",
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 1,
+  "section": "Sample Test 5 on Unit 3 - Listen and write T or F",
+  "q": "True or False: Food waste is a big problem in Egypt.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 2,
+  "section": "Sample Test 5 on Unit 3 - Listen and write T or F",
+  "q": "True or False: People make more food than they eat.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 3,
+  "section": "Sample Test 5 on Unit 3 - Listen and write T or F",
+  "q": "True or False: Offices throw away leftover food.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 4,
+  "section": "Sample Test 5 on Unit 3 - Listen and write T or F",
+  "q": "True or False: To solve this problem, we shouldn't plan meals.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 1,
+  "section": "Sample Test 5 on Unit 3 - Choose the correct answer",
+  "q": "A ................ is a group of people who live together.",
+  "o": [
+   "device",
+   "community",
+   "package",
+   "traffic"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 2,
+  "section": "Sample Test 5 on Unit 3 - Choose the correct answer",
+  "q": "A/An ................ is a sudden situation that needs help.",
+  "o": [
+   "emergency",
+   "solution",
+   "resource",
+   "moral"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 3,
+  "section": "Sample Test 5 on Unit 3 - Choose the correct answer",
+  "q": "We can ................ animals with leftover food.",
+  "o": [
+   "feeds",
+   "feeding",
+   "to feed",
+   "feed"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 4,
+  "section": "Sample Test 5 on Unit 3 - Choose the correct answer",
+  "q": "................ he able to look for information online ?",
+  "o": [
+   "Does",
+   "Can",
+   "Is",
+   "Have"
+  ],
+  "a": 2
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 1,
+  "section": "Sample Test 5 on Unit 3 - Read and complete the text",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "a": "cleaner",
+  "alt": [
+   "cleaner"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 2,
+  "section": "Sample Test 5 on Unit 3 - Read and complete the text",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "a": "clean",
+  "alt": [
+   "clean"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 3,
+  "section": "Sample Test 5 on Unit 3 - Read and complete the text",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "a": "vehicles",
+  "alt": [
+   "vehicles"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 4,
+  "section": "Sample Test 5 on Unit 3 - Read and complete the text",
+  "q": "In our town, we see many different jobs. For example, a street [1] ................ works hard to keep the city [2] ................ . A mechanic fixes cars and other [3] ................ . Paramedics are very [4] ................ people who help in emergencies. They work hard to make our community strong. (the words in the box: clean - fix - vehicles - brave - cleaner)",
+  "a": "brave",
+  "alt": [
+   "brave"
+  ]
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "147",
+  "ln": 148,
+  "no": 1,
+  "section": "Sample Test 5 on Unit 3 - Read the text and answer the questions",
+  "q": "The main idea of the text is \"................ .\"",
+  "o": [
+   "Egyptian universities",
+   "A history of science",
+   "An Egyptian scientist",
+   "How to treat cancer"
+  ],
+  "a": 2
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 2,
+  "section": "Sample Test 5 on Unit 3 - Read the text and answer the questions",
+  "q": "The underlined word \"incredible\" means \"................ .\"",
+  "o": [
+   "unpleasant",
+   "sharp",
+   "amazing",
+   "brave"
+  ],
+  "a": 2
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 3,
+  "section": "Sample Test 5 on Unit 3 - Read the text and answer the questions",
+  "q": "Where did Dr. Mostafa El-Sayed study before going to the United States ?",
+  "a": "At Ain Shams University in Cairo.",
+  "alt": [
+   "Ain Shams University",
+   "Ain Shams University in Cairo",
+   "at Ain Shams University"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 4,
+  "section": "Sample Test 5 on Unit 3 - Read the text and answer the questions",
+  "q": "How can the tiny gold particles help doctors ?",
+  "a": "They help doctors detect and treat some types of cancer.",
+  "alt": [
+   "detect and treat some types of cancer",
+   "They help doctors detect and treat cancer"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 5,
+  "section": "Sample Test 5 on Unit 3 - Read the text and answer the questions",
+  "q": "Why do you think Egypt is proud of Dr. El-Sayed ?",
+  "a": "Because he is a true hero of science and his work has a big impact on the world.",
+  "alt": [
+   "because he is a true hero of science",
+   "because he is a hero of science and his work helps the world"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 1,
+  "section": "Sample Test 5 on Unit 3 - Read and write the correct form",
+  "q": "He can ................ [fixed] cars very well.",
+  "a": "fix",
+  "alt": [
+   "fix"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 2,
+  "section": "Sample Test 5 on Unit 3 - Read and write the correct form",
+  "q": "She ................ [can] walk to school because she is sick.",
+  "a": "can't",
+  "alt": [
+   "can't"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 1,
+  "section": "Sample Test 5 on Unit 3 - Put the words in the correct order",
+  "q": "Put in order: do - How - help - paramedics - people ?",
+  "a": "How do paramedics help people ?",
+  "alt": [
+   "How do paramedics help people ?"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 2,
+  "section": "Sample Test 5 on Unit 3 - Put the words in the correct order",
+  "q": "Put in order: was - rose - beautiful - The - very - proud .",
+  "a": "The rose was very beautiful and proud.",
+  "alt": [
+   "The rose was very beautiful and proud."
+  ]
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 1,
+  "section": "Sample Test 5 on Unit 3 - Punctuate the following",
+  "q": "Punctuate: dr. mostafa El-Sayed is a true hero of science",
+  "a": "Dr. Mostafa El-Sayed is a true hero of science."
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "148",
+  "ln": 149,
+  "no": 2,
+  "section": "Sample Test 5 on Unit 3 - Punctuate the following",
+  "q": "Punctuate: what does a street cleaner do",
+  "a": "What does a street cleaner do?"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 1,
+  "section": "Sample Test 6 on Unit 3 - Listen and write T or F",
+  "q": "True or False: Dr. Mostafa El-Sayed is a brilliant paramedic.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 2,
+  "section": "Sample Test 6 on Unit 3 - Listen and write T or F",
+  "q": "True or False: Dr. Mostafa has received many major awards.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 3,
+  "section": "Sample Test 6 on Unit 3 - Listen and write T or F",
+  "q": "True or False: He is a hero of science.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 4,
+  "section": "Sample Test 6 on Unit 3 - Listen and write T or F",
+  "q": "True or False: He studied in Cairo before going to England.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 1,
+  "section": "Sample Test 6 on Unit 3 - Choose the correct answer",
+  "q": "The boys are able to ................ very fast.",
+  "o": [
+   "run",
+   "runs",
+   "running",
+   "ran"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 2,
+  "section": "Sample Test 6 on Unit 3 - Choose the correct answer",
+  "q": "They are able ................ finish the project today.",
+  "o": [
+   "in",
+   "of",
+   "from",
+   "to"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 3,
+  "section": "Sample Test 6 on Unit 3 - Choose the correct answer",
+  "q": "He is a ................ student. He can answer any math problem.",
+  "o": [
+   "lazy",
+   "brilliant",
+   "tiny",
+   "kind"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 4,
+  "section": "Sample Test 6 on Unit 3 - Choose the correct answer",
+  "q": "A bus is a kind of ................ .",
+  "o": [
+   "bin",
+   "vehicle",
+   "community",
+   "uniform"
+  ],
+  "a": 1
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 1,
+  "section": "Sample Test 6 on Unit 3 - Read and complete the text",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "a": "cancer",
+  "alt": [
+   "cancer"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 2,
+  "section": "Sample Test 6 on Unit 3 - Read and complete the text",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "a": "awards",
+  "alt": [
+   "awards"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 3,
+  "section": "Sample Test 6 on Unit 3 - Read and complete the text",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "a": "Science",
+  "alt": [
+   "Science"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 4,
+  "section": "Sample Test 6 on Unit 3 - Read and complete the text",
+  "q": "Dr. El-Sayed used gold nanoparticles to help doctors detect and treat some types of [1] ................ . He received many important [2] ................, including the U.S. National Medal of [3] ................ . Egypt is very [4] ................ of him. (the words in the box: proud - awards - cancer - nanoparticles - Science)",
+  "a": "proud",
+  "alt": [
+   "proud"
+  ]
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 1,
+  "section": "Sample Test 6 on Unit 3 - Read the text and answer the questions",
+  "q": "The main idea of the text is \"A day in a ................ life\".",
+  "o": [
+   "woman's",
+   "traffic officer's",
+   "student's",
+   "delivery worker's"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "149",
+  "ln": 150,
+  "no": 2,
+  "section": "Sample Test 6 on Unit 3 - Read the text and answer the questions",
+  "q": "The underlined word \"crowded\" means \"................ .\"",
+  "o": [
+   "empty",
+   "open",
+   "busy",
+   "free"
+  ],
+  "a": 2
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 3,
+  "section": "Sample Test 6 on Unit 3 - Read the text and answer the questions",
+  "q": "What does the text show about community workers ?",
+  "a": "They must be able to help others and should work together.",
+  "alt": [
+   "They must be able to help others",
+   "they should work together",
+   "They help others and work together"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 4,
+  "section": "Sample Test 6 on Unit 3 - Read the text and answer the questions",
+  "q": "How did the traffic officer help Adel ?",
+  "a": "He helped him cross the road safely.",
+  "alt": [
+   "He helped him cross safely",
+   "he helped him cross the road"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 5,
+  "section": "Sample Test 6 on Unit 3 - Read the text and answer the questions",
+  "q": "Why do you think the woman thanked Adel ?",
+  "a": "Because he was brave and responsible and brought her medicine.",
+  "alt": [
+   "because he brought her medicine",
+   "because he was brave and responsible"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 1,
+  "section": "Sample Test 6 on Unit 3 - Read and write the correct form",
+  "q": "Are you ................ [can] lift this box ? It's very heavy !",
+  "a": "able to",
+  "alt": [
+   "able to"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 2,
+  "section": "Sample Test 6 on Unit 3 - Read and write the correct form",
+  "q": "She ................ [can] swim, so she wears a life jacket in the pool.",
+  "a": "can't",
+  "alt": [
+   "can't"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 1,
+  "section": "Sample Test 6 on Unit 3 - Put the words in the correct order",
+  "q": "Put in order: speak - well - Hassan's - English - able to - very .",
+  "a": "Hassan's able to speak English very well.",
+  "alt": [
+   "Hassan's able to speak English very well."
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 2,
+  "section": "Sample Test 6 on Unit 3 - Put the words in the correct order",
+  "q": "Put in order: help - in - emergencies - people - Paramedics.",
+  "a": "Paramedics help people in emergencies.",
+  "alt": [
+   "Paramedics help people in emergencies."
+  ]
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 1,
+  "section": "Sample Test 6 on Unit 3 - Punctuate the following",
+  "q": "Punctuate: is he a true hero of science",
+  "a": "Is he a true hero of science?"
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "150",
+  "ln": 151,
+  "no": 2,
+  "section": "Sample Test 6 on Unit 3 - Punctuate the following",
+  "q": "Punctuate: omar wants to be a traffic officer",
+  "a": "Omar wants to be a traffic officer."
  }
 ]
