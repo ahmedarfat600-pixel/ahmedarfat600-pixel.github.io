@@ -98,5 +98,50 @@
     "blank": "present"
    }
   ]
+ },
+ {
+  "u": 3,
+  "l": "1",
+  "head": "Conjugation of verbs",
+  "head_ar": "تصريف الأفعال",
+  "sb": "112",
+  "section": "Lesson 1 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "stop",
+    "past": "stopped",
+    "blank": null
+   },
+   {
+    "present": "fix",
+    "past": "fixed",
+    "blank": null
+   },
+   {
+    "present": "cross",
+    "past": "crossed",
+    "blank": null
+   },
+   {
+    "present": "make",
+    "past": "made",
+    "blank": null
+   },
+   {
+    "present": "get",
+    "past": "got",
+    "blank": null
+   },
+   {
+    "present": "bring",
+    "past": "brought",
+    "blank": null
+   },
+   {
+    "present": "drive",
+    "past": "drove",
+    "blank": null
+   }
+  ]
  }
 ]

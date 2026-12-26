@@ -1,38 +1,92 @@
 [
-{
-"word": "dye",
-"def_en": "to color cloth or wool using a special liquid",
-"def_ar": "يصبغ القماش أو الصوف باستخدام سائل خاص",
-"u": 1,
-"l": "3",
-"sb": "39",
-"source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
-},
-{
-"word": "fishing net",
-"def_en": "a tool made of rope or string used to catch fish",
-"def_ar": "أداة مصنوعة من الحبال أو الخيوط تستخدم لصيد الأسماك",
-"u": 1,
-"l": "3",
-"sb": "39",
-"source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
-},
-{
-"word": "accompany",
-"def_en": "to go somewhere with another person",
-"def_ar": "يذهب إلى مكان ما مع شخص آخر",
-"u": 1,
-"l": "3",
-"sb": "40",
-"source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
-},
-{
-"word": "looms",
-"def_en": "machines for making cloth or carpets",
-"def_ar": "آلات تستخدم لصناعة الأقمشة أو السجاد",
-"u": 1,
-"l": "3",
-"sb": "40",
-"source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
-}
+ {
+  "word": "dye",
+  "def_en": "to color cloth or wool using a special liquid",
+  "def_ar": "يصبغ القماش أو الصوف باستخدام سائل خاص",
+  "u": 1,
+  "l": "3",
+  "sb": "39",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "fishing net",
+  "def_en": "a tool made of rope or string used to catch fish",
+  "def_ar": "أداة مصنوعة من الحبال أو الخيوط تستخدم لصيد الأسماك",
+  "u": 1,
+  "l": "3",
+  "sb": "39",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "accompany",
+  "def_en": "to go somewhere with another person",
+  "def_ar": "يذهب إلى مكان ما مع شخص آخر",
+  "u": 1,
+  "l": "3",
+  "sb": "40",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "looms",
+  "def_en": "machines for making cloth or carpets",
+  "def_ar": "آلات تستخدم لصناعة الأقمشة أو السجاد",
+  "u": 1,
+  "l": "3",
+  "sb": "40",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "research",
+  "def_en": "to look for information to learn more about something",
+  "def_ar": "ان تبحث عن معلومات لنتعلم المزيد عن شيء ما",
+  "u": 3,
+  "l": "1",
+  "sb": "112",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "brave",
+  "def_en": "not afraid to do difficult or scary things",
+  "def_ar": "عدم الخوف من القيام بشيء صعب او مخيف",
+  "u": 3,
+  "l": "1",
+  "sb": "112",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "vehicles",
+  "def_en": "things that people use to travel, like cars, buses, and bikes",
+  "def_ar": "اشياء يستخدمها الناس للتنقل مثل السيارات والحافلات والدراجات",
+  "u": 3,
+  "l": "1",
+  "sb": "112",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "community",
+  "def_en": "a group of people who live or work together in the same place",
+  "def_ar": "مجموعة من الأشخاص يعيشون ويعملون معًا في نفس المكان",
+  "u": 3,
+  "l": "1",
+  "sb": "112",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "control",
+  "def_en": "make something happen or stop",
+  "def_ar": "ان تجعل شيئا يحدث او يتوقف",
+  "u": 3,
+  "l": "1",
+  "sb": "112",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ },
+ {
+  "word": "emergency",
+  "def_en": "a sudden situation that needs quick help",
+  "def_ar": "موقف مفاجئ وخطير يحتاج إلى مساعدة سريعة",
+  "u": 3,
+  "l": "1",
+  "sb": "112",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide"
+ }
 ]
