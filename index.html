@@ -139,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v885';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v886';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=885"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=886"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -2115,6 +2115,87 @@ function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
  if(!l){l=langSheet();l.id="rv1lang";v.parentNode.insertBefore(l,v.nextSibling)}
  if(a3.nextElementSibling!==v){a3.parentNode.insertBefore(v,a3.nextSibling);a3.parentNode.insertBefore(l,v.nextSibling)}
 }catch(e){window.__RV1ERR=String(e&&e.stack||e)}}
+setInterval(go,1500);go();
+})();
+</script>
+<script>
+/* Unit 4 summary sheet, printed 157: verb conjugation, expressions and prepositions,
+   definitions, and the main points on listening and reading texts. Book's own tables. */
+(function(){
+window.__U4SUM=1;
+var CONJ=[["decorate","يزين","decorated"],["wrap","يلف - يغلف","wrapped"],["exist","يوجد","existed"],["last","يدوم / يستمر","lasted"],["shape","يشكل","shaped"],["carve","ينقش / يحفر","carved"]];
+var EXPR=[["work on a project","يعمل على مشروع"],["that's why","لهذا السبب"],["just like","تمامًا مثل"]];
+var DEFS=[["ancient","very old; from a long time ago","قديم جدًا / منذ وقت طويل مضى"],
+["modern","from recent times; not old","من فترة قريبة / ليس قديم"],
+["material","something used to make things","شيء يستخدم لصنع أشياء"],
+["wrapped","covered something by putting material or cloth around it","تغطية شيء ما بوضع مادة أو قماش حوله"],
+["decorate","to make something look nice or beautiful","أن تجعل شيئًا ما يبدو جميلًا أو لطيفًا"],
+["survive","to continue to exist for a long time","أن يستمر في الوجود لفترة طويلة"]];
+var PTS=[["carve – statues","Ancient Egyptians carved statues from granite.","نحت المصريون القدماء تماثيل من الجرانيت."],
+["made – linen","Linen is made from flax.","قماش الكتان مصنوع من نبات الكتان."],
+["wore – linen","Ancient Egyptians wore linen every day.","كان المصريون القدماء يرتدون قماش الكتان كل يوم."],
+["wrapped – mummies","They wrapped mummies in linen.","كانوا يلفون المومياوات بقماش الكتان."],
+["clay – pots","They used clay to make pots, jars, bricks and small statues and amulets.","استخدموا الطين لصنع الأواني والبرطمانات والطوب والتماثيل الصغيرة والتمائم."],
+["gold – jewelry","They used gold and small colorful stones to make jewelry.","استخدموا الذهب والأحجار الصغيرة الملونة لصنع المجوهرات."]];
+function el(t,css,txt){var e=document.createElement(t);if(css)e.style.cssText=css;if(txt!=null)e.textContent=txt;return e}
+function blockHead(en,ar){
+ var h=el("div","margin:0 0 2px;font-weight:800;font-size:15px;color:#e8f7ff;line-height:1.6",ar);
+ var e2=el("div","font-size:12.5px;color:#9adbe4;margin:0 0 8px;line-height:1.6",en);
+ var w=el("div");w.appendChild(h);w.appendChild(e2);return w}
+function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
+function row2(a,b){var r=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.7");r.appendChild(a);r.appendChild(b);return r}
+function ltr(t,css){var e=el("div",css||"",t);e.dir="ltr";e.style.textAlign="left";return e}
+function mk(){
+ var s=el("div");s.className="hub-sheet hub-teal";s.id="u4sum157";s.style.marginTop="16px";
+ var h=el("h3","","ملخص الوحدة ٤");h.className="hub-h";
+ var b=el("span","background:#0b7285;color:#fff;font-size:12px;margin-inline-start:6px","ص 157");b.className="hub-badge";h.appendChild(b);
+ var p=el("p","","الصفحة اللي بيجمع فيها الكتاب تصريف الأفعال والتعبيرات والتعريفات وأهم نقاط نص الاستماع والقراءة، زي ما هي مطبوعة.");
+ p.className="fpara";s.appendChild(h);s.appendChild(p);
+ /* 1 conjugation */
+ var b1=box();b1.appendChild(blockHead("Conjugation of verbs · Regular","تصريف الأفعال"));
+ var hr=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 0 4px;font-size:12px;color:#9adbe4;font-weight:700;direction:ltr");
+ hr.appendChild(ltr("Present"));hr.appendChild(ltr("Past"));b1.appendChild(hr);
+ CONJ.forEach(function(r){
+  var a=el("div","display:flex;flex-direction:column;gap:1px");
+  var w=ltr(r[0],"font-weight:700;color:#e8f7ff");var g=el("span","font-size:12px;opacity:.8",r[1]);
+  a.appendChild(w);a.appendChild(g);
+  var rw=row2(a,ltr(r[2],"color:#ffd166;font-weight:700"));rw.dir="ltr";b1.appendChild(rw)});
+ s.appendChild(b1);
+ /* 2 expressions */
+ var b2=box();b2.appendChild(blockHead("Important expressions and prepositions","تعبيرات وحروف جر هامة"));
+ EXPR.forEach(function(r){
+  var a=ltr(r[0],"font-weight:700;color:#e8f7ff");
+  var g=el("div","text-align:right;opacity:.85",r[1]);
+  b2.appendChild(row2(a,g))});
+ s.appendChild(b2);
+ /* 3 definitions */
+ var b3=box();b3.appendChild(blockHead("Study these definitions","ادرس تلك التعريفات"));
+ DEFS.forEach(function(r){
+  var r2=el("div","padding:8px 0;border-top:1px solid rgba(255,255,255,.12);line-height:1.7");
+  r2.appendChild(ltr(r[0],"font-weight:800;color:#ffd166;font-size:14.5px"));
+  r2.appendChild(ltr(r[1],"font-size:13.5px;color:#e8f7ff"));
+  r2.appendChild(el("div","font-size:13px;opacity:.8;margin-top:2px",r[2]));
+  b3.appendChild(r2)});
+ s.appendChild(b3);
+ /* 4 main points */
+ var b4=box();b4.appendChild(blockHead("Main points on listening and reading texts · Materials in Ancient Egypt","نقاط هامة على نصوص الاستماع والقراءة"));
+ PTS.forEach(function(r){
+  var r2=el("div","padding:8px 0;border-top:1px solid rgba(255,255,255,.12);line-height:1.75");
+  r2.appendChild(ltr(r[0],"font-weight:800;color:#ffd166;font-size:14px"));
+  r2.appendChild(ltr(r[1],"font-size:13.5px;color:#e8f7ff"));
+  r2.appendChild(el("div","font-size:13px;opacity:.8;margin-top:2px",r[2]));
+  b4.appendChild(r2)});
+ s.appendChild(b4);
+ return s}
+function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
+ var hs=document.querySelectorAll("h3.hub-h"),u4=null;
+ for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("الوحدة ٤")>=0){u4=hs[i];break}}
+ if(!u4)return;
+ var cont=u4.parentElement;if(!cont)return;
+ var s=document.getElementById("u4sum157");
+ if(!s){s=mk()}
+ if(cont.lastElementChild!==s)cont.appendChild(s);
+}catch(e){window.__U4SUMERR=String(e&&e.stack||e)}}
 setInterval(go,1500);go();
 })();
 </script>
