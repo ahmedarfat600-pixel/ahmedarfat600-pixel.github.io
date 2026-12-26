@@ -183,5 +183,31 @@
    "A problem and a solution"
   ],
   "words": 60
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "ln": 101,
+  "sb": "100",
+  "section": "Build Your Topic - Make your own paragraph",
+  "prompt": "Write a paragraph about the Nile River.",
+  "elements": [
+   "Use the sentences from the Word Bank",
+   "Start with a capital letter and end with a full stop"
+  ],
+  "words": 60
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "ln": 101,
+  "sb": "100",
+  "section": "Build Your Topic - Make your own paragraph",
+  "prompt": "Write a paragraph about the weather in your city.",
+  "elements": [
+   "Use the sentences from the Word Bank",
+   "Start with a capital letter and end with a full stop"
+  ],
+  "words": 60
  }
 ]

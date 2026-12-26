@@ -1,0 +1,57 @@
+[
+ {
+  "u": 2,
+  "l": "4&5",
+  "topic": "Caring for plants",
+  "sb": "101",
+  "source": "Important Topics",
+  "x": [
+   "It is important to care for plants.",
+   "Plants need water and sunlight to grow well.",
+   "Pulling out weeds is important.",
+   "Weeds can be harmful to the plants.",
+   "We should check plants for insects."
+  ]
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "topic": "Unforgettable trip to Wadi El-Rayyan",
+  "sb": "101",
+  "source": "Important Topics",
+  "x": [
+   "Our school organized a trip to Wadi El-Rayyan National Park.",
+   "We left school early and rode the bus for two hours.",
+   "We saw green farms and sand dunes on the way.",
+   "Our guide showed us the lakes, the waterfalls, and the palm trees.",
+   "We visited Wadi El-Hitan. Scientists found the skeletons of ancient whales there."
+  ]
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "topic": "The wonderful Nile River",
+  "sb": "101",
+  "source": "Important Topics",
+  "x": [
+   "The Nile is the longest river in the world.",
+   "It is about 6,650 kilometers long.",
+   "The Nile flows through Egypt from south to north.",
+   "It goes through the desert and brings life to the country."
+  ]
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "topic": "Animals in the Nile River",
+  "sb": "101",
+  "source": "Important Topics",
+  "x": [
+   "Many animals live in and near the Nile.",
+   "Big fish like Nile perch and tilapia swim in the water.",
+   "Crocodiles live in the river too. They are dangerous animals.",
+   "Many birds come to the river to drink and find food.",
+   "You can see kingfishers, herons, and ducks near the Nile."
+  ]
+ }
+]
