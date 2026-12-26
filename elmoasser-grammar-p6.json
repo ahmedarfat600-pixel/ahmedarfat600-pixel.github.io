@@ -1,0 +1,167 @@
+[
+ {
+  "u": 2,
+  "l": "2",
+  "sb": "76",
+  "ln": 77,
+  "section": "Lesson 2 Language in use - The Present Continuous Tense",
+  "head": "The Present Continuous Tense",
+  "head_ar": "زمن المضارع المستمر",
+  "usage": {
+   "en": "We use the present continuous to talk about actions that are happening now.",
+   "ar": "نستخدم زمن المضارع المستمر للتحدث عن الأحداث التي تقع الآن."
+  },
+  "tables": [
+   {
+    "title": "1. Affirmative Statements",
+    "title_ar": "الجمل الخبرية المثبتة",
+    "rows": [
+     [
+      "I",
+      "am + [inf.] + ing",
+      "I am playing football now."
+     ],
+     [
+      "He / She / It · singular noun",
+      "is + [inf.] + ing",
+      "He is playing football now."
+     ],
+     [
+      "You / We / They · plural noun",
+      "are + [inf.] + ing",
+      "They are playing in the garden."
+     ]
+    ]
+   },
+   {
+    "title": "2. Negative Statements",
+    "title_ar": "الجمل الخبرية المنفية",
+    "rows": [
+     [
+      "I",
+      "am not + [inf.] + ing",
+      "I am not playing now."
+     ],
+     [
+      "He / She / It · singular noun",
+      "is not + [inf.] + ing",
+      "He isn't playing now."
+     ],
+     [
+      "You / We / They · plural noun",
+      "are not + [inf.] + ing",
+      "They are not studying. They are playing in the garden."
+     ]
+    ]
+   },
+   {
+    "title": "3. Interrogative - A. Yes/No Question",
+    "title_ar": "صيغة الاستفهام - السؤال بـ \"هل\"",
+    "rows": [
+     [
+      "Am / Is / Are + subject + [inf.] + ing ... ?",
+      "Are you watching TV now ?",
+      "Yes, I am."
+     ],
+     [
+      "Am / Is / Are + subject + [inf.] + ing ... ?",
+      "Is he doing his homework ?",
+      "No, he isn't."
+     ]
+    ]
+   },
+   {
+    "title": "3. Interrogative - B. Wh- question",
+    "title_ar": "صيغة الاستفهام - السؤال بأداة استفهام",
+    "rows": [
+     [
+      "Question word + am / is / are + subject + [inf.] + ing ... ?",
+      "What is he doing now ?",
+      "He is eating lunch."
+     ]
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "en": "cycle -> cycling",
+    "ar": "لو الفعل آخره حرف ساكن قبله حرف متحرك، بنحذف الـ [e] ونضيف [ing]."
+   },
+   {
+    "en": "sit -> sitting",
+    "ar": "لو الفعل ساكن ومسبوق بحرف متحرك وساكن، بنضاعف الحرف الساكن الأخير ونضيف [ing]."
+   },
+   {
+    "en": "feed -> feeding",
+    "ar": "لو الفعل آخره حرف ساكن مسبوق بحرفين متحركين، مش بنضاعف الحرف الأخير."
+   },
+   {
+    "en": "lie -> lying",
+    "ar": "لو الفعل آخره [ie]، بنحولها [y] ونضيف [ing]."
+   }
+  ],
+  "phrases": [
+   "now",
+   "at the moment",
+   "Look!",
+   "tonight",
+   "Listen!",
+   "right now",
+   "today"
+  ],
+  "ex": [
+   {
+    "q": "The students .................... [be] training hard for a music concert.",
+    "a": "are"
+   },
+   {
+    "q": "Where .................... [is] you going now ?",
+    "a": "are"
+   },
+   {
+    "q": "We are .................... [help] our mom in the kitchen.",
+    "a": "helping"
+   },
+   {
+    "q": ".................... [Do] you playing tennis today ? - Yes, I am.",
+    "a": "Are"
+   },
+   {
+    "q": "She .................... [studies] for her exams at the moment.",
+    "a": "is studying"
+   },
+   {
+    "q": "Look! They are .................... [cycle] very well.",
+    "a": "cycling"
+   },
+   {
+    "q": "Where .................... [is] they spending their vacation ?",
+    "a": "are"
+   },
+   {
+    "q": "Mohamed .................... [play] tennis in the club now.",
+    "a": "is playing"
+   },
+   {
+    "q": "I .................... [not wear] my jacket now. It's hot.",
+    "a": "am not wearing",
+    "alt": [
+     "i'm not wearing",
+     "i am not wearing"
+    ]
+   },
+   {
+    "q": "He .................... [water] the flowers in the garden at the moment.",
+    "a": "is watering"
+   },
+   {
+    "q": "Are you .................... [sit] in the shade now ?",
+    "a": "sitting"
+   },
+   {
+    "q": "Look! The sun .................... [shine] brightly today.",
+    "a": "is shining"
+   }
+  ]
+ }
+]
