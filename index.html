@@ -140,7 +140,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v903';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v904';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script type="module" crossorigin src="/assets/main-b63737c1.js?v=897"></script>
@@ -2741,4 +2741,9 @@ function paint(){
 function bindUnits(){try{var us=document.querySelectorAll('.hub-unit');for(var i=0;i<us.length;i++){var el=us[i];if(el.getAttribute('data-fdu'))continue;el.setAttribute('data-fdu',String(i+1));
  el.addEventListener('click',function(ev){try{var n=parseInt(this.getAttribute('data-fdu'),10);if(!n)return;window.__FDUSEL=n;paint();var bk=document.getElementById('fd-book-native');if(bk)setTimeout(function(){bk.scrollIntoView({block:'start'})},120)}catch(e){}},true)}}catch(e){}}
 setInterval(function(){bindUnits();paint()},900);window.addEventListener('hashchange',function(){setTimeout(function(){bindUnits();paint()},120)});setTimeout(function(){bindUnits();paint()},700);
+}catch(e){}})();</script><script id="fd-wstitle">(function(){try{if(window.__FDWS)return;window.__FDWS=1;
+var N={p2:'Prep 2',p3:'Prep 3',p4:'Grade 4',p5:'Grade 5',p6:'Grade 6'};
+function g(){var m=(location.hash||'').match(/#\/(prim4|prim5|prim6|prep1|prep2|prep3)\//);if(!m)return '';return {prim4:'p4',prim5:'p5',prim6:'p6',prep1:'p1',prep2:'p2',prep3:'p3'}[m[1]]||''}
+function fix(){try{var k=g();if(!k||!N[k])return;var ts=document.querySelectorAll('.ws-title');for(var i=0;i<ts.length;i++){var t='English Worksheet - '+N[k];if(ts[i].textContent!==t)ts[i].textContent=t}}catch(e){}}
+setInterval(fix,800);window.addEventListener('hashchange',function(){setTimeout(fix,150)});setTimeout(fix,600);
 }catch(e){}})();</script></body></html>
