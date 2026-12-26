@@ -301,5 +301,48 @@
    }
   ],
   "source": "El-Moasser Grade 6 Term 1 - Unit 3 Lesson 2, printed 120-121"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "sb": "132",
+  "ln": 133,
+  "section": "Rewind Language - مراجعة القواعد",
+  "head": "Rewind: The Present Simple and the Present Continuous",
+  "head_ar": "مراجعة: المضارع البسيط والمضارع المستمر",
+  "usage": {
+   "en": "A quick reminder of the two tenses from the previous units.",
+   "ar": "نشاط تذاكر واكمل الرحلة: نرجع بسرعة للقواعد اللغوية في الوحدات السابقة."
+  },
+  "tables": [
+   {
+    "title": "1. The Present Simple Tense",
+    "title_ar": "زمن المضارع البسيط",
+    "rows": [
+     [
+      "I / They / We / You / اسم جمع",
+      "+ inf. (مصدر الفعل)",
+      "He usually goes swimming on Fridays."
+     ],
+     [
+      "He / She / It / اسم مفرد",
+      "+ inf. + [s/es/ies]",
+      ""
+     ]
+    ]
+   },
+   {
+    "title": "2. The Present Continuous Tense",
+    "title_ar": "زمن المضارع المستمر",
+    "rows": [
+     [
+      "Subject + am / am not, is / isn't, are / aren't",
+      "+ [inf.] + ing ...",
+      "I am not going home now."
+     ]
+    ]
+   }
+  ],
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Rewind Language, printed 132"
  }
 ]
