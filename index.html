@@ -140,7 +140,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v904';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v905';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script type="module" crossorigin src="/assets/main-b63737c1.js?v=897"></script>
@@ -2746,4 +2746,18 @@ var N={p2:'Prep 2',p3:'Prep 3',p4:'Grade 4',p5:'Grade 5',p6:'Grade 6'};
 function g(){var m=(location.hash||'').match(/#\/(prim4|prim5|prim6|prep1|prep2|prep3)\//);if(!m)return '';return {prim4:'p4',prim5:'p5',prim6:'p6',prep1:'p1',prep2:'p2',prep3:'p3'}[m[1]]||''}
 function fix(){try{var k=g();if(!k||!N[k])return;var ts=document.querySelectorAll('.ws-title');for(var i=0;i<ts.length;i++){var t='English Worksheet - '+N[k];if(ts[i].textContent!==t)ts[i].textContent=t}}catch(e){}}
 setInterval(fix,800);window.addEventListener('hashchange',function(){setTimeout(fix,150)});setTimeout(fix,600);
+}catch(e){}})();</script><script id="fd-wsprint">(function(){try{if(window.__FDWSP)return;window.__FDWSP=1;
+function fix(){
+ var el=document.getElementById('ws-print'); if(!el)return;
+ var ns=el.querySelectorAll('.ws-num');
+ for(var i=0;i<ns.length;i++){var t=(ns[i].textContent||'').trim();if(t&&!/[.)]$/.test(t))ns[i].textContent=t+'.';ns[i].style.setProperty('margin-inline-end','6px','important')}
+ var sp=el.querySelectorAll('span,div');
+ for(var j=0;j<sp.length;j++){var e=sp[j];if(e.childElementCount)continue;var x=e.textContent||'';if(!/\(\s*[A-E]\s*\)/.test(x))continue;e.textContent=x.replace(/\(\s*([A-E])\s*\)/g,'($1)')}
+ var bx=el.querySelectorAll('.ws-box span');
+ for(var k=0;k<bx.length;k++){var b=bx[k];var y=b.textContent||'';if(y.indexOf('_')<0||b.getAttribute('data-fdline'))continue;
+  var lab=(y.split(':')[0]||'').trim();b.textContent='';b.appendChild(document.createTextNode(lab+': '));
+  var u=document.createElement('span');u.style.cssText='display:inline-block;min-width:118px;border-bottom:1px solid #2b2540;height:1em;vertical-align:baseline';
+  b.appendChild(u);b.setAttribute('data-fdline','1');b.style.setProperty('white-space','nowrap','important')}
+}
+setInterval(fix,700);window.addEventListener('hashchange',function(){setTimeout(fix,200)});setTimeout(fix,800);
 }catch(e){}})();</script></body></html>
