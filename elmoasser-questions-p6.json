@@ -2121,20 +2121,6 @@
  },
  {
   "t": "short",
-  "q": "When the weather is [2] .................... and sunny, many people enjoy spending time [3] .................... .",
-  "a": "warm, outdoors",
-  "alt": [
-   "warm outdoors",
-   "warm,outdoors"
-  ],
-  "sb": "81",
-  "ln": 82,
-  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text",
-  "u": 2,
-  "l": "2"
- },
- {
-  "t": "short",
   "q": "They wear hats and sunglasses to [4] .................... themselves from the strong sun.",
   "a": "protect",
   "sb": "81",
@@ -2266,5 +2252,25 @@
   "sb": "81",
   "ln": 82,
   "section": "Lesson 2 SB, AB & Previous Exams - Punctuate"
+ },
+ {
+  "t": "short",
+  "u": 2,
+  "l": "2",
+  "q": "When the weather is [2] .................... and sunny, many people enjoy spending time outdoors. (the words in the box: grow - weather - warm - outdoors - protect)",
+  "a": "warm",
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text"
+ },
+ {
+  "t": "short",
+  "u": 2,
+  "l": "2",
+  "q": "When the weather is warm and sunny, many people enjoy spending time [3] .................... . (the words in the box: grow - weather - warm - outdoors - protect)",
+  "a": "outdoors",
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text"
  }
 ]
