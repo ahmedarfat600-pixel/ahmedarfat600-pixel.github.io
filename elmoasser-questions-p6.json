@@ -4561,16 +4561,11 @@
   "u": 3,
   "l": "1",
   "q": "The underlined word \"beautiful\" is the opposite of ................ .",
-  "o": [
-   "sad",
-   "happy",
-   "ugly",
-   "giant"
-  ],
-  "a": 2,
+  "a": "",
   "sb": "114",
   "ln": 115,
-  "section": "Lesson 1 Determine the meaning of words"
+  "section": "Lesson 1 Determine the meaning of words",
+  "t": "write"
  },
  {
   "t": "mcq",
@@ -4950,16 +4945,11 @@
   "u": 3,
   "l": "2",
   "q": "The underlined word \"dangerous\" is the opposite of ................ .",
-  "o": [
-   "safe",
-   "noisy",
-   "bad",
-   "terrible"
-  ],
-  "a": 0,
+  "a": "",
   "sb": "119",
   "ln": 120,
-  "section": "Lesson 2 Determine the meaning of words"
+  "section": "Lesson 2 Determine the meaning of words",
+  "t": "write"
  },
  {
   "u": 3,
