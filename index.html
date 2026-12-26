@@ -2693,4 +2693,41 @@ function sweep(){try{
 setInterval(sweep,900);
 window.addEventListener('hashchange',function(){setTimeout(sweep,150)});
 setTimeout(sweep,500);
+}catch(e){}})();</script><script id="fd-unitpick">(function(){try{if(window.__FDU)return;window.__FDU=1;
+function curUnit(){var m=(location.hash||'').match(/[?&]u=(\d)/);return m?parseInt(m[1],10):1}
+function classify(){
+ var box=document.getElementById('fd-book-native'); if(!box)return null;
+ var kids=[...box.children]; var cur=1; var lastExam=0; var map={};
+ kids.forEach(function(c){
+  var id=(c.id||''); var tag=c.tagName;
+  if(tag==='H3'||id==='fd-book-inner'){map[1]=map[1]||[];map[1].push(c);return}
+  var m2=id.match(/^(?:ex|ev|rw)(\d)/);
+  if(/^u4/.test(id)){cur=4}
+  else if(/^rv1/.test(id)){cur=0}
+  else if(m2){cur=parseInt(m2[1],10); lastExam=cur}
+  else {cur=Math.min(6,(lastExam||0)+1)}
+  map[cur]=map[cur]||[]; map[cur].push(c);
+ });
+ return {box:box,map:map};
+}
+function paint(){
+ var c=classify(); if(!c)return;
+ var sel=curUnit(); if(!c.map[sel]&&!c.map[1])return;
+ // chips
+ var bar=document.getElementById('fd-unitbar');
+ if(!bar){bar=document.createElement('div');bar.id='fd-unitbar';bar.className='hub-chips';bar.style.cssText='display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px';
+  var names={1:'الوحدة ١',2:'الوحدة ٢',3:'الوحدة ٣',4:'الوحدة ٤',5:'الوحدة ٥',6:'الوحدة ٦',0:'مراجعة ١'};
+  [1,2,3,4,5,6,0].forEach(function(n){var b=document.createElement('button');b.type='button';b.className='hub-chip';b.textContent=names[n];b.setAttribute('data-u',String(n));
+   b.addEventListener('click',function(){try{location.hash='#/prim6?u='+n}catch(e){}});bar.appendChild(b)});
+  c.box.insertBefore(bar,c.box.firstChild)}
+ [].forEach.call(bar.children,function(b){var on=b.getAttribute('data-u')===String(sel);b.style.fontWeight=on?'800':'400';b.style.outline=on?'2px solid rgba(124,92,214,.55)':'none'});
+ // show / hide
+ var shown=0;
+ Object.keys(c.map).forEach(function(k){var on=(parseInt(k,10)===sel);c.map[k].forEach(function(e){e.style.display=on?'':'none'});if(on)shown+=c.map[k].length});
+ var note=document.getElementById('fd-unitnote');
+ if(!shown){ if(!note){note=document.createElement('p');note.id='fd-unitnote';note.className='fpara';c.box.insertBefore(note,bar.nextSibling)}
+  note.style.display='';note.textContent='الوحدة دي من كتاب المعاصر لسه بتتبني، وهتلاقي محتواها هنا أول ما تخلص.'}
+ else if(note){note.style.display='none'}
+}
+setInterval(paint,900);window.addEventListener('hashchange',function(){setTimeout(paint,120)});setTimeout(paint,700);
 }catch(e){}})();</script></body></html>
