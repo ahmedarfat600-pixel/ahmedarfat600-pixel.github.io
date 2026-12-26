@@ -7775,5 +7775,943 @@
   "section": "Sample Test 6 on Unit 3 - Punctuate the following",
   "q": "Punctuate: omar wants to be a traffic officer",
   "a": "Omar wants to be a traffic officer."
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 1,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "I'm doing [1] ................ about jobs. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "a": "research",
+  "alt": [
+   "research"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 2,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "I want to be a mechanic to [2] ................ vehicles. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "a": "fix",
+  "alt": [
+   "fix"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 3,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "I want to be a paramedic to [3] ................ people. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "a": "help",
+  "alt": [
+   "help"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 4,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "I want to be a [4] ................ to help people cross the roads and control cars. (the words in the box: job - community - traffic officer - research - fix - help)",
+  "a": "traffic officer",
+  "alt": [
+   "traffic officer"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 5,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "Really, all these jobs are very important in our [5] ................ . (the words in the box: job - community - traffic officer - research - fix - help)",
+  "a": "community",
+  "alt": [
+   "community"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 1,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "Ali can ................ [swimming] in the sea.",
+  "a": "swim",
+  "alt": [
+   "swim"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 2,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "A fish ................ [can't] swim.",
+  "a": "can",
+  "alt": [
+   "can"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 3,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "He is able ................ [drives] a car.",
+  "a": "to drive",
+  "alt": [
+   "to drive"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 4,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "My sister can ................ [played] the piano beautifully.",
+  "a": "play",
+  "alt": [
+   "play"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 5,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "I ................ [be] able to ride a bike.",
+  "a": "am",
+  "alt": [
+   "am"
+  ]
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 1,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "My sister is young, but she is ................ ride a bike.",
+  "o": [
+   "can",
+   "able",
+   "can't",
+   "able to"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 2,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "We call 123 in case of ................ .",
+  "o": [
+   "emergency",
+   "trip",
+   "recycling",
+   "sleeping"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 3,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "She is doing ................ about jobs to learn more.",
+  "o": [
+   "sports",
+   "emergency",
+   "community",
+   "research"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 4,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "We are able ................ solve the problem of traffic.",
+  "o": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 5,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "The children can't ................ the heavy bag.",
+  "o": [
+   "carry",
+   "to carry",
+   "carrying",
+   "carries"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 6,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "The ................ fixed my old dress.",
+  "o": [
+   "cleaner",
+   "tailor",
+   "doctor",
+   "paramedic"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 7,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "We ................ use computers in class.",
+  "o": [
+   "able to",
+   "are able",
+   "is able to",
+   "are able to"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 8,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "They can ................ beautifully.",
+  "o": [
+   "sings",
+   "sing",
+   "sang",
+   "to sing"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 9,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "A/An ................ brings food or packages to your home.",
+  "o": [
+   "tailor",
+   "delivery person",
+   "doctor",
+   "architect"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 10,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "Mechanics fix ................ .",
+  "o": [
+   "vehicles",
+   "computers",
+   "bags",
+   "televisions"
+  ],
+  "a": 0
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 1,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: paramedic - architect - father - mechanic (write the odd word, then replace it with a correct one)",
+  "a": "father",
+  "alt": [
+   "father",
+   "tailor",
+   "engineer"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 2,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: afraid - bring - scary - brave (write the odd word, then replace it with a correct one)",
+  "a": "bring",
+  "alt": [
+   "bring",
+   "happy",
+   "proud"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 3,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: cross - treat - petals - lose (write the odd word, then replace it with a correct one)",
+  "a": "petals",
+  "alt": [
+   "petals",
+   "help",
+   "carry"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 4,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: rose - thorns - run - flower (write the odd word, then replace it with a correct one)",
+  "a": "run",
+  "alt": [
+   "run",
+   "petal",
+   "cactus"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 5,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: fight - cleaner - doctor - scientist (write the odd word, then replace it with a correct one)",
+  "a": "fight",
+  "alt": [
+   "fight",
+   "teacher",
+   "engineer"
+  ]
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 1,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "True or False: Dr. Mostafa El-Sayed had a great love for learning.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 2,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "True or False: Nanoscience is the study of very tiny things.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 3,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "True or False: Dr. El-Sayed hasn't received any awards.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 4,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "The text is mainly about \"................ .\"",
+  "o": [
+   "The history of gold",
+   "A famous Egyptian scientist",
+   "How to become a doctor",
+   "Studying in the United States"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "151",
+  "ln": 152,
+  "no": 5,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "The underlined word \"brilliant\" means very ................ .",
+  "o": [
+   "old",
+   "rich",
+   "smart",
+   "tall"
+  ],
+  "a": 2
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 1,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "He is a [1] ................ Egyptian scientist. (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "a": "brilliant",
+  "alt": [
+   "brilliant"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 2,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "When was he [2] ................ ? (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "a": "born",
+  "alt": [
+   "born"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 3,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "What did he become an [3] ................ in ? (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "a": "expert",
+  "alt": [
+   "expert"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 4,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "He became an expert in [4] ................ and nanoscience. (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "a": "chemistry",
+  "alt": [
+   "chemistry"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 5,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and complete the dialog",
+  "q": "It is the study of very [5] ................ things. (the words in the box: tiny - chemistry - expert - born - brilliant - pride)",
+  "a": "tiny",
+  "alt": [
+   "tiny"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 1,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "Birds ................ [can't] fly.",
+  "a": "can",
+  "alt": [
+   "can"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 2,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "She is ................ [can] to answer all the questions.",
+  "a": "able",
+  "alt": [
+   "able"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 3,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "Camels can ................ [living] in the desert.",
+  "a": "live",
+  "alt": [
+   "live"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 4,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "Can she ................ [sang] well ?",
+  "a": "sing",
+  "alt": [
+   "sing"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 5,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and write the correct form",
+  "q": "My grandfather can't ................ [reads] without his glasses.",
+  "a": "read",
+  "alt": [
+   "read"
+  ]
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 1,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "Street ................ help make our city look beautiful.",
+  "o": [
+   "cleaners",
+   "mechanics",
+   "tailors",
+   "teachers"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 2,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "The cactus is beautiful, but its ................ can hurt you.",
+  "o": [
+   "wings",
+   "feather",
+   "leaves",
+   "thorns"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 3,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "Omar is ................ . He isn't afraid to do difficult things.",
+  "o": [
+   "worried",
+   "scared",
+   "brave",
+   "nervous"
+  ],
+  "a": 2
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 4,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "We hang ................ around the park to solve the traffic problem.",
+  "o": [
+   "birds",
+   "songs",
+   "movies",
+   "posters"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 5,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "Water resources ................ make sure people get clean water in homes and schools.",
+  "o": [
+   "doctors",
+   "engineers",
+   "cleaners",
+   "officers"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 6,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "Omar can't ................ to my birthday party.",
+  "o": [
+   "come",
+   "coming",
+   "comes",
+   "came"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 7,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "He is short. He ................ reach the top shelf.",
+  "o": [
+   "is",
+   "able to",
+   "can't",
+   "can"
+  ],
+  "a": 2
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 8,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "They are ................ run fast in the race.",
+  "o": [
+   "able",
+   "can't",
+   "can",
+   "able to"
+  ],
+  "a": 3
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 9,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "Can you ................ a bike ?",
+  "o": [
+   "riding",
+   "rode",
+   "ride",
+   "rides"
+  ],
+  "a": 2
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 10,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Choose the correct answer",
+  "q": "I can't ................ French well.",
+  "o": [
+   "speaks",
+   "speak",
+   "speaking",
+   "spoke"
+  ],
+  "a": 1
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 1,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: tailor - proud - soft - bright (write the odd word, then replace it with a correct one)",
+  "a": "tailor",
+  "alt": [
+   "tailor",
+   "happy",
+   "kind"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 2,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: sparkle - cover - beauty - judge (write the odd word, then replace it with a correct one)",
+  "a": "beauty",
+  "alt": [
+   "beauty",
+   "shine",
+   "sparkle"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 3,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: kept - bring - spoke - rode (write the odd word, then replace it with a correct one)",
+  "a": "bring",
+  "alt": [
+   "bring",
+   "said",
+   "take"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 4,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: bus - noisy - train - car (write the odd word, then replace it with a correct one)",
+  "a": "noisy",
+  "alt": [
+   "noisy",
+   "plane",
+   "ship"
+  ]
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 5,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read and circle the odd one out",
+  "q": "Odd one out: brilliant - find - tiny - global (write the odd word, then replace it with a correct one)",
+  "a": "find",
+  "alt": [
+   "find",
+   "small",
+   "huge"
+  ]
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 1,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "True or False: Mechanics help people in emergencies.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 2,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "True or False: Traffic officers help people cross the road.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 3,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "True or False: Every job is important and matters.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 4,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "Mechanics fix ................ .",
+  "o": [
+   "clothes",
+   "vehicles",
+   "pipes",
+   "computers"
+  ],
+  "a": 1
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "Review through the Exam on Unit 3",
+  "sb": "152",
+  "ln": 153,
+  "no": 5,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Read the passage and answer",
+  "q": "The underlined word \"clean\" is the opposite of ................ .",
+  "o": [
+   "clear",
+   "fresh",
+   "dirty",
+   "healthy"
+  ],
+  "a": 2
  }
 ]

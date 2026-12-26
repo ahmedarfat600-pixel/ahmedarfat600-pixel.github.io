@@ -351,5 +351,41 @@
   "words": 60,
   "model": "",
   "source": "Sample Test 6 on Unit 3 - Write a paragraph of SIXTY words, printed 150"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "ln": 152,
+  "sb": "151",
+  "section": "Sample Test 1 for Al-Azhar students on Unit 3 - Write an email",
+  "prompt": "An email of FIVE sentences about the problem of traffic to your friend Mazen. Your name is Younis and your email address is younis@yahoo.com. Your friend's email address is mazen@yahoo.com.",
+  "elements": [
+   "dangerous",
+   "noisy",
+   "road",
+   "safely",
+   "cross"
+  ],
+  "words": 0,
+  "model": "",
+  "source": "Sample Test 1 for Al-Azhar students on Unit 3 - Write an email of FIVE sentences, printed 151"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "ln": 153,
+  "sb": "152",
+  "section": "Sample Test 2 for Al-Azhar students on Unit 3 - Write a short paragraph",
+  "prompt": "An Egyptian hero",
+  "elements": [
+   "brilliant",
+   "discoveries",
+   "awards",
+   "receive",
+   "science"
+  ],
+  "words": 0,
+  "model": "",
+  "source": "Sample Test 2 for Al-Azhar students on Unit 3 - Write a short paragraph of FIVE sentences, printed 152"
  }
 ]
