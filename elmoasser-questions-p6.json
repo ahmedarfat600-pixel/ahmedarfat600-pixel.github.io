@@ -3625,5 +3625,323 @@
   "sb": "95",
   "ln": 96,
   "section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Correct form"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: Our class went on an amazing trip last month.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: The weather was perfect for being outdoors.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: We saw many different fossils.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: There were many kinds of birds near a small cave.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "Today, we ................ visiting our grandparents.",
+  "o": [
+   "is",
+   "am",
+   "are",
+   "was"
+  ],
+  "a": 2,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "................ the cat sleeping on the couch ?",
+  "o": [
+   "Am",
+   "Is",
+   "Are",
+   "Were"
+  ],
+  "a": 1,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "We wear sunglasses to ................ ourselves from the sun.",
+  "o": [
+   "drink",
+   "walk",
+   "write",
+   "protect"
+  ],
+  "a": 3,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "Plants grow well and strong in good ................ .",
+  "o": [
+   "soil",
+   "rocks",
+   "drinks",
+   "oil"
+  ],
+  "a": 0,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Farmers grow many herbs. Herbs are like basil, mint, and [1] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "a": "parsley",
+  "alt": [
+   "parsley"
+  ],
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "We can use them in many Egyptian [2] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "a": "dishes",
+  "alt": [
+   "dishes"
+  ],
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Some herbs add [3] ................ to food, and others are good for [4] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "a": "flavor",
+  "alt": [
+   "flavor"
+  ],
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Some herbs add [3] ................ to food, and others are good for [4] ................ . (the words in the box: health - dishes - cool - parsley - flavor)",
+  "a": "health",
+  "alt": [
+   "health"
+  ],
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "The opposite of the underlined word \"dangerous\" is ................ .",
+  "o": [
+   "simple",
+   "safe",
+   "wild",
+   "harmful"
+  ],
+  "a": 1,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "The Nile goes through the ................ and brings life to Egypt.",
+  "o": [
+   "tree",
+   "park",
+   "forest",
+   "desert"
+  ],
+  "a": 3,
+  "sb": "104",
+  "ln": 105,
+  "section": "Sample Test 3 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "How long is the Nile River ?",
+  "a": "It is about 6,650 kilometres long.",
+  "alt": [
+   "about 6,650 kilometres",
+   "6,650 kilometres",
+   "6650 km",
+   "about 6650 kilometres"
+  ],
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Why do birds come to the river ?",
+  "a": "To drink and find food.",
+  "alt": [
+   "to drink and find food",
+   "They come to drink and find food",
+   "to drink",
+   "to find food"
+  ],
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "write",
+  "q": "Summarize the second paragraph in one sentence.",
+  "a": "Many animals live in and near the Nile, and many birds come to the river to drink and find food.",
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Read and write the correct form of the word between brackets: Malik .................... [watch] a football match now.",
+  "a": "is watching",
+  "alt": [
+   "is watching"
+  ],
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Read and write the correct form",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Read and write the correct form of the word between brackets: My dad is .................... [listen] to the radio at the moment.",
+  "a": "listening",
+  "alt": [
+   "listening"
+  ],
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Read and write the correct form",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Put in order: tea - drinks - the balcony - He - on - mint.",
+  "a": "He drinks mint tea on the balcony.",
+  "alt": [
+   "He drinks mint tea on the balcony"
+  ],
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Put the words in the correct order",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Put in order: now - is - playing - My brother - football.",
+  "a": "My brother is playing football now.",
+  "alt": [
+   "My brother is playing football now"
+  ],
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Put the words in the correct order",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "punct",
+  "q": "Punctuate: olives are full of oil",
+  "a": "Olives are full of oil.",
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Punctuate the following",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "punct",
+  "q": "Punctuate: are they planting new trees",
+  "a": "Are they planting new trees?",
+  "sb": "105",
+  "ln": 106,
+  "section": "Sample Test 3 on Unit 2 - Punctuate the following",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
  }
 ]
