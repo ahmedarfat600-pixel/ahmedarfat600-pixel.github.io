@@ -39,6 +39,7 @@ window.__BOOKFIX=function(){try{
   var w=ws[i],face=w.parentElement;if(!face||!face.style)continue;
   var card=face.parentElement;if(!card||!card.style||card===document.body)continue;
   var k=String(w.textContent||"").trim().toLowerCase();
+  if(!k)continue;
   var bp=window.__BOOKPIC&&window.__BOOKPIC[k];
   var imgs=card.querySelectorAll("img.hub-em");
   var found="";
@@ -79,14 +80,18 @@ window.__BOOKFIX=function(){try{
   im.style.setProperty("border-radius","10px","important");
   im.style.setProperty("background","transparent","important");
   var want=window.__NOICON[k]?"":(bp||found);
-  if(want){if(im.getAttribute("src")!==want)im.src=want;im.style.setProperty("visibility","visible","important")}
-  else{if(im.getAttribute("src"))im.removeAttribute("src");im.style.setProperty("visibility","hidden","important")}
+  var gap=card.__gap;
+  if(!gap){gap=document.createElement("div");gap.setAttribute("aria-hidden","true");face.insertBefore(gap,face.firstChild);card.__gap=gap;
+   gap.style.setProperty("order","1","important");gap.style.setProperty("width","100%","important");gap.style.setProperty("aspect-ratio","1.52","important");gap.style.setProperty("margin","0 auto 6px","important");gap.style.setProperty("background","transparent","important");gap.style.setProperty("border","0","important");gap.style.setProperty("box-shadow","none","important")}
+  if(want){if(im.getAttribute("src")!==want)im.src=want;im.style.setProperty("display","block","important");gap.style.setProperty("display","none","important");face.style.removeProperty("border");face.style.removeProperty("background");face.style.removeProperty("box-shadow");face.style.removeProperty("justify-content")}
+  else{if(im.getAttribute("src"))im.removeAttribute("src");im.style.setProperty("display","none","important");gap.style.setProperty("display","block","important");
+   face.style.setProperty("border","0","important");face.style.setProperty("background","transparent","important");face.style.setProperty("box-shadow","none","important");face.style.setProperty("justify-content","center","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v839';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v842';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=839"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=842"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
