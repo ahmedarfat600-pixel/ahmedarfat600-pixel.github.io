@@ -40,6 +40,56 @@
   ]
  },
  {
+  "u": 1,
+  "l": "3",
+  "head": "Regular",
+  "head_ar": null,
+  "sb": "39",
+  "section": "Lesson 3 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "accompany",
+    "past": "accompanied",
+    "blank": null
+   },
+   {
+    "present": "fish",
+    "past": "fished",
+    "blank": null
+   },
+   {
+    "present": "support",
+    "past": "supported",
+    "blank": null
+   }
+  ]
+ },
+ {
+  "u": 1,
+  "l": "3",
+  "head": "Irregular",
+  "head_ar": null,
+  "sb": "39",
+  "section": "Lesson 3 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "catch",
+    "past": "caught",
+    "blank": null
+   },
+   {
+    "present": "weave",
+    "past": "wove",
+    "blank": null
+   },
+   {
+    "present": "spin",
+    "past": "spun",
+    "blank": null
+   }
+  ]
+ },
+ {
   "u": 2,
   "l": "4&5",
   "head": "Conjugation of verbs",
@@ -299,5 +349,50 @@
    }
   ],
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 133"
+ },
+ {
+  "u": 1,
+  "l": "4&5",
+  "head": "Regular",
+  "head_ar": null,
+  "sb": "45",
+  "section": "Lessons 4&5 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "chat",
+    "past": "chatted",
+    "blank": null
+   },
+   {
+    "present": "end",
+    "past": "ended",
+    "blank": null
+   },
+   {
+    "present": "rest",
+    "past": "rested",
+    "blank": null
+   }
+  ]
+ },
+ {
+  "u": 1,
+  "l": "4&5",
+  "head": "Irregular",
+  "head_ar": null,
+  "sb": "45",
+  "section": "Lessons 4&5 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "wake up",
+    "past": "woke up",
+    "blank": null
+   },
+   {
+    "present": "begin",
+    "past": "began",
+    "blank": null
+   }
+  ]
  }
 ]
