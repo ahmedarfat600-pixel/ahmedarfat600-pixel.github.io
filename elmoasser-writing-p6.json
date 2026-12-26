@@ -1,122 +1,135 @@
 [
-{
-"u": 1,
-"l": "1",
-"ln": 30,
-"section": "General Exercises on Lesson 1 - SB, AB & Previous Exams",
-"prompt": "A day in Egypt",
-"elements": [
-"buy souvenirs",
-"visit ancient sites"
-]
-},
-{
-"u": 1,
-"l": "2",
-"ln": 37,
-"section": "General Exercises on Lesson 2 - EL-MOASSER Exercises",
-"prompt": "Ras Mohamed National Park",
-"elements": [
-"What makes its nature special ?",
-"Why is it important to protect it ?"
-]
-},
-{
-"u": 1,
-"l": "3",
-"ln": 45,
-"section": "General Exercises on Lesson 3 - SB, AB & Previous Exams",
-"prompt": "Life in the village",
-"elements": [
-"What are the famous jobs in your village ?",
-"What makes your village special ?"
-]
-},
-{
-"u": 1,
-"l": "4&5",
-"ln": 50,
-"section": "Lessons 4&5 Pop Quiz on Writing Skill",
-"prompt": "An informal email to your friend Amr",
-"elements": [
-"national anthem",
-"playground"
-]
-},
-{
-"u": 1,
-"l": "4&5",
-"ln": 53,
-"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams",
-"prompt": "Your school activities",
-"elements": [
-"salute the flag",
-"play in the playground"
-]
-},
-{
-"u": 1,
-"l": "Skills",
-"ln": 58,
-"section": "Skills 4 Build Your Topic - Make your own paragraph",
-"prompt": "Write a paragraph",
-"elements": []
-},
-{
-"u": 1,
-"l": "Skills",
-"ln": 61,
-"section": "Review through the Exam - 3. Write about",
-"prompt": "Write about Ras Mohamed",
-"elements": []
-},
-{
-"u": 1,
-"l": "Skills",
-"ln": 63,
-"section": "Sample Test 1 on Unit 1 - 8. Write an email",
-"prompt": "An email to your friend Amir about your school activities",
-"elements": [
-"salute the flag",
-"wake up"
-]
-},
-{
-"u": 1,
-"l": "Skills",
-"ln": 65,
-"section": "Sample Test 2 on Unit 1 - 8. Write a paragraph",
-"prompt": "A day at your school",
-"elements": [
-"start",
-"subject"
-]
-},
-{
-"u": 1,
-"l": "Skills",
-"ln": 66,
-"section": "Sample Test 1 for Al-Azhar students on Unit 1 - Write a short paragraph of FIVE [5] sentences",
-"prompt": "Khan El Khalili",
-"elements": [
-"tourists",
-"buy",
-"photos",
-"souvenirs"
-]
-},
-{
-"u": 1,
-"l": "Skills",
-"ln": 67,
-"section": "Sample Test 2 for Al-Azhar students on Unit 1 - Write a short paragraph of FIVE [5] sentences",
-"prompt": "Daily life in Beni Suef",
-"elements": [
-"wake up",
-"clean",
-"farms",
-"cotton",
-"factories"
-]
-}
+ {
+  "u": 1,
+  "l": "1",
+  "ln": 30,
+  "section": "General Exercises on Lesson 1 - SB, AB & Previous Exams",
+  "prompt": "A day in Egypt",
+  "elements": [
+   "buy souvenirs",
+   "visit ancient sites"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "2",
+  "ln": 37,
+  "section": "General Exercises on Lesson 2 - EL-MOASSER Exercises",
+  "prompt": "Ras Mohamed National Park",
+  "elements": [
+   "What makes its nature special ?",
+   "Why is it important to protect it ?"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "3",
+  "ln": 45,
+  "section": "General Exercises on Lesson 3 - SB, AB & Previous Exams",
+  "prompt": "Life in the village",
+  "elements": [
+   "What are the famous jobs in your village ?",
+   "What makes your village special ?"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "4&5",
+  "ln": 50,
+  "section": "Lessons 4&5 Pop Quiz on Writing Skill",
+  "prompt": "An informal email to your friend Amr",
+  "elements": [
+   "national anthem",
+   "playground"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "4&5",
+  "ln": 53,
+  "section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams",
+  "prompt": "Your school activities",
+  "elements": [
+   "salute the flag",
+   "play in the playground"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "Skills",
+  "ln": 58,
+  "section": "Skills 4 Build Your Topic - Make your own paragraph",
+  "prompt": "Write a paragraph",
+  "elements": []
+ },
+ {
+  "u": 1,
+  "l": "Skills",
+  "ln": 61,
+  "section": "Review through the Exam - 3. Write about",
+  "prompt": "Write about Ras Mohamed",
+  "elements": []
+ },
+ {
+  "u": 1,
+  "l": "Skills",
+  "ln": 63,
+  "section": "Sample Test 1 on Unit 1 - 8. Write an email",
+  "prompt": "An email to your friend Amir about your school activities",
+  "elements": [
+   "salute the flag",
+   "wake up"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "Skills",
+  "ln": 65,
+  "section": "Sample Test 2 on Unit 1 - 8. Write a paragraph",
+  "prompt": "A day at your school",
+  "elements": [
+   "start",
+   "subject"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "Skills",
+  "ln": 66,
+  "section": "Sample Test 1 for Al-Azhar students on Unit 1 - Write a short paragraph of FIVE [5] sentences",
+  "prompt": "Khan El Khalili",
+  "elements": [
+   "tourists",
+   "buy",
+   "photos",
+   "souvenirs"
+  ]
+ },
+ {
+  "u": 1,
+  "l": "Skills",
+  "ln": 67,
+  "section": "Sample Test 2 for Al-Azhar students on Unit 1 - Write a short paragraph of FIVE [5] sentences",
+  "prompt": "Daily life in Beni Suef",
+  "elements": [
+   "wake up",
+   "clean",
+   "farms",
+   "cotton",
+   "factories"
+  ]
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "ln": 81,
+  "sb": "80",
+  "section": "Lesson 2 General Exercises - Write a paragraph",
+  "prompt": "Your favorite weather",
+  "elements": [
+   "What is your favorite weather ?",
+   "What do you like to do in this weather ?"
+  ],
+  "words": 60
+ }
 ]

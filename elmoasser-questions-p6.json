@@ -1918,5 +1918,333 @@
   "sb": "77",
   "ln": 78,
   "section": "Lesson 2 Pop Quiz on Language in use"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "He .................... a book now.",
+  "o": [
+   "reads",
+   "is reading",
+   "read",
+   "reading"
+  ],
+  "a": 1,
+  "sb": "79",
+  "ln": 80,
+  "section": "Lesson 2 Pop Quiz on Language in use"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "Where are they going .................... ?",
+  "o": [
+   "yesterday",
+   "last week",
+   "now",
+   "last year"
+  ],
+  "a": 2,
+  "sb": "79",
+  "ln": 80,
+  "section": "Lesson 2 Pop Quiz on Language in use"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "Are you .................... the dishes ?",
+  "o": [
+   "wash",
+   "washed",
+   "washes",
+   "washing"
+  ],
+  "a": 3,
+  "sb": "79",
+  "ln": 80,
+  "section": "Lesson 2 Pop Quiz on Language in use"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "I wear a jacket on .................... days to stay warm.",
+  "o": [
+   "sunny",
+   "rainy",
+   "dry",
+   "warm"
+  ],
+  "a": 1,
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "We wear hats to .................... ourselves from the strong sun.",
+  "o": [
+   "heat",
+   "clean",
+   "grow",
+   "protect"
+  ],
+  "a": 3,
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "My mom .................... the room right now.",
+  "o": [
+   "is cleaning",
+   "cleaned",
+   "clean",
+   "cleans"
+  ],
+  "a": 0,
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "My sister .................... drawing a picture at the moment.",
+  "o": [
+   "am",
+   "is",
+   "are",
+   "have"
+  ],
+  "a": 1,
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "The opposite of the underlined word \"high\" is .................... .",
+  "o": [
+   "low",
+   "big",
+   "tall",
+   "long"
+  ],
+  "a": 0,
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "There are many .................... in Alexandria.",
+  "o": [
+   "sunglasses",
+   "buildings",
+   "beaches",
+   "cars"
+  ],
+  "a": 2,
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "The weather in Egypt is different from one place to another.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "It's hot and cloudy in Luxor.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "In Alexandria, people are staying indoors because it's cold.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams"
+ },
+ {
+  "u": 2,
+  "l": "2",
+  "q": "In Cairo, children are playing in the parks.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams"
+ },
+ {
+  "t": "short",
+  "q": "It's very important for us to check the weather daily. The [1] .................... is different from one place to another. (the words in the box: grow - weather - warm - outdoors - protect)",
+  "a": "weather",
+  "alt": [
+   "weather"
+  ],
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "When the weather is [2] .................... and sunny, many people enjoy spending time [3] .................... .",
+  "a": "warm, outdoors",
+  "alt": [
+   "warm outdoors",
+   "warm,outdoors"
+  ],
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "They wear hats and sunglasses to [4] .................... themselves from the strong sun.",
+  "a": "protect",
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Complete the text",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "Why .................... [don't] they revising hard ?",
+  "a": "aren't",
+  "alt": [
+   "are not"
+  ],
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Correct form",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "My friend and I .................... [visit] London now.",
+  "a": "are visiting",
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Correct form",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "We .................... [celebrate] my sister's birthday tonight.",
+  "a": "are celebrating",
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Correct form",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": ".................... [Do] your aunts visiting you tonight ?",
+  "a": "Are",
+  "alt": [
+   "are"
+  ],
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Correct form",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "Put in order: the weather - is - What - like - Egypt - in ?",
+  "a": "What is the weather like in Egypt?",
+  "alt": [
+   "what is the weather like in egypt",
+   "what is the weather like in egypt?"
+  ],
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Word order",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "Put in order: playing - her - She - with - is - dog - now.",
+  "a": "She is playing with her dog now.",
+  "alt": [
+   "she is playing with her dog now"
+  ],
+  "sb": "81",
+  "ln": 82,
+  "section": "Lesson 2 SB, AB & Previous Exams - Word order",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "Answer: What is the weather like in Alexandria ?",
+  "a": "It is windy and rainy.",
+  "alt": [
+   "it is windy and rainy",
+   "it's windy and rainy",
+   "it's windy and rainy.",
+   "windy and rainy"
+  ],
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2",
+  "u": 2,
+  "l": "2"
+ },
+ {
+  "t": "short",
+  "q": "Answer: What did Youssef and Ali talk about ?",
+  "a": "They talked about the weather in Alexandria.",
+  "alt": [
+   "they talked about the weather in alexandria",
+   "they talked about the weather in alexandria.",
+   "the weather in alexandria"
+  ],
+  "sb": "80",
+  "ln": 81,
+  "section": "General Exercises on Lesson 2",
+  "u": 2,
+  "l": "2"
  }
 ]
