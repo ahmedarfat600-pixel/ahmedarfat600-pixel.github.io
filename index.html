@@ -25,10 +25,10 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v803';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+<script>window.__V='fasluna-v804';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=803"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=804"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -826,6 +826,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     rowMap(g).then(function(map){
       var seen={};
       items.forEach(function(it){
+        if(it.querySelector('textarea'))return;            /* open questions: the app draws the box and the teacher line */
         var opts=it.querySelector('.hub-opts');
         if(opts&&opts.querySelector('button'))return;      /* multiple choice, leave alone */
         if(it.getAttribute('data-sa'))return;              /* already built */
