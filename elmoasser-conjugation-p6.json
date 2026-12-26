@@ -1,0 +1,86 @@
+[
+ {
+  "u": 2,
+  "l": "4&5",
+  "head": "Conjugation of verbs",
+  "head_ar": "تصريف الأفعال",
+  "sb": "89",
+  "section": "Lessons 4&5 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "organize",
+    "past": "organized"
+   },
+   {
+    "present": "name",
+    "past": "named"
+   },
+   {
+    "present": "explain",
+    "past": "explained"
+   },
+   {
+    "present": "cover",
+    "past": "covered"
+   },
+   {
+    "present": "realize",
+    "past": "realized"
+   },
+   {
+    "present": "leave",
+    "past": "left"
+   },
+   {
+    "present": "ride",
+    "past": "rode"
+   },
+   {
+    "present": "come",
+    "past": "came"
+   }
+  ]
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "head": "Conjugation of verbs",
+  "head_ar": "تصريف الأفعال",
+  "sb": "96",
+  "section": "Accumulative Exercises on Lessons 3, 4&5 - Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "flow",
+    "past": null
+   },
+   {
+    "present": "flood",
+    "past": null
+   },
+   {
+    "present": null,
+    "past": "brought"
+   },
+   {
+    "present": "provide",
+    "past": null
+   },
+   {
+    "present": "organize",
+    "past": null
+   },
+   {
+    "present": null,
+    "past": "explained"
+   },
+   {
+    "present": "cover",
+    "past": null
+   },
+   {
+    "present": null,
+    "past": "realized"
+   }
+  ]
+ }
+]
