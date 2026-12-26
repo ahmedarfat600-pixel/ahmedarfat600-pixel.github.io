@@ -3943,5 +3943,326 @@
   "section": "Sample Test 3 on Unit 2 - Punctuate the following",
   "u": 2,
   "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: In Aswan, the sun is very strong and the sky is clear.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: Farmers water their plants in the afternoon.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: People drink lots of water and wear jackets.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "True or False: People sit in the shade to protect themselves from the sun.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Listen and write T or F",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "My parents are ................ in the garden at the moment.",
+  "o": [
+   "sit",
+   "sat",
+   "sits",
+   "sitting"
+  ],
+  "a": 3,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "Some people like to check the ................ before they go outdoors to know if it's hot or cold.",
+  "o": [
+   "shops",
+   "beach",
+   "plants",
+   "weather"
+  ],
+  "a": 3,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "Ahmed ................ tennis in the club now.",
+  "o": [
+   "is playing",
+   "play",
+   "playing",
+   "played"
+  ],
+  "a": 0,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "................ smells really nice when it's fresh.",
+  "o": [
+   "Basil",
+   "Root",
+   "Sun",
+   "Granite"
+  ],
+  "a": 0,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Choose the correct answer",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "The Nile is the longest river in the world. It [1] ................ through Egypt from south to north. (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "a": "flows",
+  "alt": [
+   "flows"
+  ],
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Many animals live in and near the Nile. In the water, people can find fish like [2] ................ . (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "a": "tilapia",
+  "alt": [
+   "tilapia"
+  ],
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Some birds, like [3] ................ catch fish to eat. (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "a": "kingfishers",
+  "alt": [
+   "kingfishers"
+  ],
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "The Nile is very important for people, animals, and [4] ................ in Egypt. (the words in the box: plants - kingfishers - desert - tilapia - flows)",
+  "a": "plants",
+  "alt": [
+   "plants"
+  ],
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Read and complete the text",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "The underlined word \"pick up\" means ................ .",
+  "o": [
+   "boil",
+   "give",
+   "lose",
+   "collect"
+  ],
+  "a": 3,
+  "sb": "106",
+  "ln": 107,
+  "section": "Sample Test 4 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "mcq",
+  "q": "We should keep the park ................ .",
+  "o": [
+   "untidy",
+   "clean",
+   "dirty",
+   "polluted"
+  ],
+  "a": 1,
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "How is helping your community very useful for you ?",
+  "a": "You can learn new skills, make new friends, and make your neighbourhood a better place.",
+  "alt": [
+   "You can learn new skills and make new friends",
+   "learn new skills make new friends and make your neighborhood a better place"
+  ],
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Give a suitable title for this text.",
+  "a": "Helping the community",
+  "alt": [
+   "Helping our community",
+   "Volunteering in the community",
+   "Helping your community",
+   "Community help"
+  ],
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "What can people do to keep the park clean ?",
+  "a": "They can pick up garbage with gloves, bags and special sticks.",
+  "alt": [
+   "pick up garbage with gloves bags and special sticks",
+   "They can pick up the garbage",
+   "collect the garbage"
+  ],
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Read the text and answer the questions",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Read and write the correct form of the word between brackets: Look! They .................... [drive] their car very fast.",
+  "a": "are driving",
+  "alt": [
+   "are driving"
+  ],
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Read and write the correct form",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Read and write the correct form of the word between brackets: I .................... [have] breakfast at the moment.",
+  "a": "am having",
+  "alt": [
+   "am having"
+  ],
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Read and write the correct form",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Put in order: the weather - is - What - like - Cairo - in ?",
+  "a": "What is the weather like in Cairo?",
+  "alt": [
+   "What is the weather like in Cairo"
+  ],
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Put the words in the correct order",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "short",
+  "q": "Put in order: Scientists - ancient - found - of - the skeletons - whales.",
+  "a": "Scientists found the skeletons of ancient whales.",
+  "alt": [
+   "Scientists found the skeletons of ancient whales"
+  ],
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Put the words in the correct order",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "punct",
+  "q": "Punctuate: Is the nile the longest river in the world",
+  "a": "Is the Nile the longest river in the world?",
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Punctuate the following",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
+ },
+ {
+  "t": "punct",
+  "q": "Punctuate: people grew olive trees in Egypt many years ago",
+  "a": "People grew olive trees in Egypt many years ago.",
+  "sb": "107",
+  "ln": 108,
+  "section": "Sample Test 4 on Unit 2 - Punctuate the following",
+  "u": 2,
+  "l": "Review through the Exam on Unit 2"
  }
 ]
