@@ -25,10 +25,10 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v791';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+<script>window.__V='fasluna-v792';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=791"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=792"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -105,7 +105,13 @@ window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(functio
 </script>
 <script>(function(){var K='fd-remind';var MS=['يلا يا بطل، ١٠ دقايق إنجليزي النهارده بيفرقوا! 💪','ورقة صغيرة وكام كلمة وتخلص. فصلنا مستنيك 📚','حافظ على سلسلتك! تعالى خلّص تحدي النهارده 🔥','الإنجليزي بالتكرار بيثبت. راجع كام كارت دلوقتي 🧠','كل يوم خطوة صغيرة بتعمل فرق كبير. افتح فصلنا ✨','عندك تحدي النهارده: ٥ أسئلة بس! تقدر عليها 😎','مذاكرة ربع ساعة النهارده تريّحك قبل الامتحان 🌟','لو مذاكرتش النهارده، ابدأ بكلمة واحدة بس. هتكمّل لوحدك 🚀','فكّر في هدفك: كل كلمة جديدة بتقرّبك منه 🎯','افتح خطة اليوم وخلّص خطوة واحدة على الأقل ✅','أنت أقدر مما تتخيل. ٥ دقايق إنجليزي دلوقتي؟ 💜','المراجعة الذكية جاهزة، الكلمات القديمة محتاجة تثبيت 🔁'];window.__remindMsgs=MS;function rd(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}}function td(){return new Date().toLocaleDateString('en-CA')}function pick(c){var st=0,last='';try{var d=JSON.parse(localStorage.getItem('fd-daily')||'{}');st=d.streak||0;last=d.last||''}catch(e){}var i=(c.i||0)%MS.length;if(last!==td()&&st>0&&i%3===0)return 'سلسلتك '+st+' يوم. متكسرهاش، افتح تحدي النهارده 🔥';return MS[i]}function show(b){var o={body:b,icon:'/icon-192.png',badge:'/icon-192.png',tag:'faslna-remind',lang:'ar',dir:'rtl'};try{navigator.serviceWorker.getRegistration().then(function(r){if(r&&r.showNotification)r.showNotification('فصلنا',o);else new Notification('فصلنا',o)}).catch(function(){try{new Notification('فصلنا',o)}catch(e){}})}catch(e){try{new Notification('فصلنا',o)}catch(e2){}}}window.__remindTest=function(){var c=rd();show(pick(c))};function tick(){var c=rd();if(!c.on||!('Notification' in window)||Notification.permission!=='granted')return;var d=new Date(),m=d.getHours()*60+d.getMinutes(),p=(c.time||'18:00').split(':'),t=(+p[0])*60+(+p[1]);if(c.last===td()||m<t||m>t+360)return;c.last=td();var b=pick(c);c.i=(c.i||0)+1;try{localStorage.setItem(K,JSON.stringify(c))}catch(e){}show(b)}setInterval(tick,30000);setTimeout(tick,4000)})();</script>
 <style id="fdpad">body{padding-bottom:96px}</style><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="فصلنا"><meta name="format-detection" content="telephone=no"><link rel="stylesheet" href="/assets/fd-home.css">
-<style id="fx3-css">html.dark .hub-sheet textarea{background:#1b1430!important;color:#f3eeff!important;border-color:#4b3a72!important}html.dark .hub-sheet textarea::placeholder{color:#a99fc7!important}</style>
+<style id="fx3-css">
+/* sticky page bars: section headings park below them instead of sliding under, and
+   any programmatic scroll leaves a gap so the heading is never half covered. */
+html{scroll-padding-top:180px}
+.sec-book-head{position:sticky!important;top:var(--fd-top,150px)!important;z-index:14!important;padding:5px 2px!important;margin:6px 2px!important}
+.sec-book-head[data-fdbg]{background:var(--fd-page,#fff)!important}
+html.dark .hub-sheet textarea{background:#1b1430!important;color:#f3eeff!important;border-color:#4b3a72!important}html.dark .hub-sheet textarea::placeholder{color:#a99fc7!important}</style>
 </head><body><div id="root"></div><style id="fx-css">@keyframes fxpop{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes fxshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}@keyframes fxin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.fx-ok{animation:fxpop .45s ease}.fx-bad{animation:fxshake .4s ease}#root.fx-in{animation:fxin .28s ease-out}button:active,a:active{transform:scale(.97);transition:transform .08s}#fx-tg{position:fixed;right:10px;left:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:22px;border:2px solid #d9d2f3;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}#fx-tg svg{width:22px;height:22px}@media (prefers-reduced-motion:reduce){.fx-ok,.fx-bad,#root.fx-in{animation:none}}</style>
 <script id="fx-js">(function(){var K='fd-fx',ac=null,on=localStorage.getItem(K)!=='0',lastTap=0,tapT=0;window.__fx={log:[],get on(){return on}};
 function ctx(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ac&&ac.state==='suspended'){try{ac.resume()}catch(e){}}return ac}
@@ -1824,6 +1830,36 @@ body.fd-prep1map .fd-gradelist .fgroup > *{display:block!important;height:auto!i
     }
   }
   setInterval(function(){var rows=document.querySelectorAll('.hub-nav2-row,.hub-subnav');for(var i=0;i<rows.length;i++)settle(rows[i])},900);
+})();
+</script>
+
+<script id="fx7-top">
+(function(){
+  function pageBg(){
+    var dark=document.documentElement.classList.contains('dark')||document.documentElement.classList.contains('fd-on')||document.body.classList.contains('fd-dark');
+    var b=getComputedStyle(document.body).backgroundColor;
+    var m=/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)/.exec(b||'');
+    if(m&&(m[4]===undefined||parseFloat(m[4])>0.5))return b;
+    return dark?'#07030f':'#ffffff';
+  }
+  function setTop(){
+    var b=0;
+    ['.hub-nav2','.hub-subnav'].forEach(function(sel){
+      var e=document.querySelector(sel); if(!e)return;
+      var cs=getComputedStyle(e); if(cs.display==='none')return;
+      if(cs.position!=='sticky'&&cs.position!=='fixed')return;
+      var r=e.getBoundingClientRect(); if(r.height<=0)return;
+      var t=parseFloat(cs.top)||0; var bottom=t+r.height;
+      if(bottom>b)b=bottom;
+    });
+    if(b>0)document.documentElement.style.setProperty('--fd-top',Math.round(b+8)+'px');
+    var bg=pageBg();
+    document.documentElement.style.setProperty('--fd-page',bg);
+    var hs=document.querySelectorAll('.sec-book-head');
+    for(var i=0;i<hs.length;i++){hs[i].setAttribute('data-fdbg','1')}
+  }
+  setInterval(setTop,1200); setTop();
+  window.addEventListener('hashchange',function(){setTimeout(setTop,700)});
 })();
 </script>
 </body></html>
