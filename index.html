@@ -104,10 +104,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v857';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v858';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=857"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=858"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -197,7 +197,7 @@ html{scroll-padding-top:180px}
 .fd-dark .sec-book-head[data-fdbg]::after{background:linear-gradient(to bottom,#150e2e 0%,#150e2e 34%,rgba(21,14,46,0) 100%)}
 
 html.dark .hub-sheet textarea{background:#1b1430!important;color:#f3eeff!important;border-color:#4b3a72!important}html.dark .hub-sheet textarea::placeholder{color:#a99fc7!important}</style>
-</head><body><div id="root"></div><style id="fx-css">@keyframes fxpop{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes fxshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}@keyframes fxin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.fx-ok{animation:fxpop .45s ease}.fx-bad{animation:fxshake .4s ease}#root.fx-in{animation:fxin .28s ease-out}button:active,a:active{transform:scale(.97);transition:transform .08s}#fx-tg{position:fixed;right:10px;left:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:22px;border:2px solid #d9d2f3;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}#fx-tg svg{width:22px;height:22px}@media (prefers-reduced-motion:reduce){.fx-ok,.fx-bad,#root.fx-in{animation:none}}</style>
+<style id="fd-tabs-css">.hub-chips,.hub-sheet .hub-chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important;overflow:visible!important;max-width:100%!important}.hub-chip,.hub-sheet .hub-chip{white-space:pre-line!important;flex:0 1 auto!important;max-width:100%!important;text-align:center!important;line-height:1.3!important;height:auto!important;min-height:44px!important;padding:8px 12px!important}.hub-sheet .hub-chip.is-on,.hub-sheet .hub-chip[aria-pressed="true"]{box-shadow:0 0 0 2px #fff,0 0 0 4px rgba(255,255,255,.4)!important;font-weight:800!important}</style></head><body><div id="root"></div><style id="fx-css">@keyframes fxpop{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes fxshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}@keyframes fxin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.fx-ok{animation:fxpop .45s ease}.fx-bad{animation:fxshake .4s ease}#root.fx-in{animation:fxin .28s ease-out}button:active,a:active{transform:scale(.97);transition:transform .08s}#fx-tg{position:fixed;right:10px;left:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:22px;border:2px solid #d9d2f3;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}#fx-tg svg{width:22px;height:22px}@media (prefers-reduced-motion:reduce){.fx-ok,.fx-bad,#root.fx-in{animation:none}}</style>
 <script id="fx-js">(function(){var K='fd-fx',ac=null,on=localStorage.getItem(K)!=='0',lastTap=0,tapT=0;window.__fx={log:[],get on(){return on}};
 function ctx(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ac&&ac.state==='suspended'){try{ac.resume()}catch(e){}}return ac}
 function tone(f,t0,d,type,g,f2){var c=ctx();if(!c)return;var o=c.createOscillator(),v=c.createGain();o.type=type;o.frequency.setValueAtTime(f,c.currentTime+t0);if(f2)o.frequency.exponentialRampToValueAtTime(f2,c.currentTime+t0+d);v.gain.setValueAtTime(0.0001,c.currentTime+t0);v.gain.exponentialRampToValueAtTime(g,c.currentTime+t0+0.015);v.gain.exponentialRampToValueAtTime(0.0001,c.currentTime+t0+d);o.connect(v);v.connect(c.destination);o.start(c.currentTime+t0);o.stop(c.currentTime+t0+d+0.02)}
@@ -1136,13 +1136,25 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       if(getComputedStyle(r).display==='none')continue;
       /* the grade map's unit row wraps instead of scrolling: a scrolling row hides a
          whole unit number behind the edge, and the map must show every unit it has */
-      if(r.getAttribute('data-fdwrapr')==='1'){
+      if(r.getAttribute('data-fdwrapr')==='1'||(r.closest&&r.closest('.hub-sheet'))){
         r.style.setProperty('display','flex','important');
         r.style.setProperty('flex-wrap','wrap','important');
         r.style.setProperty('overflow-x','visible','important');
         r.style.setProperty('justify-content','flex-start','important');
         r.style.setProperty('row-gap','8px','important');
         r.style.setProperty('white-space','normal','important');
+        /* sheet tabs carry two lines: the kind and lesson on top, the printed page under it */
+        if(r.closest&&r.closest('.hub-sheet')){
+          var bs=r.querySelectorAll('button');
+          for(var bi=0;bi<bs.length;bi++){
+            bs[bi].style.setProperty('white-space','pre-line','important');
+            bs[bi].style.setProperty('flex','0 1 auto','important');
+            bs[bi].style.setProperty('max-width','100%','important');
+            bs[bi].style.setProperty('text-align','center','important');
+            bs[bi].style.setProperty('line-height','1.3','important');
+            bs[bi].style.setProperty('height','auto','important');
+          }
+        }
         continue;
       }
       if(r.getAttribute('data-fdstrip')!=='1'){
