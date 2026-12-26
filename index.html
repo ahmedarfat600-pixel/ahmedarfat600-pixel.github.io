@@ -2659,4 +2659,38 @@ function fix(){try{
     e.style.setProperty('overflow-x','auto','important');
     e.style.setProperty('-webkit-overflow-scrolling','touch','important');}}}
 }catch(e){}}
-setInterval(fix,1500);fix();}catch(e){}})();</script></body></html>
+setInterval(fix,1500);fix();}catch(e){}})();</script><script id="fd-wallroute">(function(){try{if(window.__FDWALL)return;window.__FDWALL=1;
+function g(){var m=(location.hash||'').match(/#\/(prep1|prep2|prep3|prim4|prim5|prim6)/);return m?m[1]:''}
+function onWords(){return /\/(words|oldwords)(\?|$)/.test(location.hash||'')}
+function sweep(){try{var e=document.getElementById('fd-wordpage');if(!e)return;
+ if(!onWords()){e.parentNode&&e.parentNode.removeChild(e);window.__FDWALLG='';return}
+ var cur=g();
+ if(window.__FDWALLG&&cur&&window.__FDWALLG!==cur){e.parentNode&&e.parentNode.removeChild(e);window.__FDWALLG='';return}
+ if(!window.__FDWALLG)window.__FDWALLG=cur;
+}catch(err){}}
+window.addEventListener('hashchange',function(){setTimeout(sweep,60)});
+setInterval(sweep,700);sweep();
+}catch(e){}})();</script><script id="fd-inkfix">(function(){try{if(window.__FDINK)return;window.__FDINK=1;
+function lum(c){var m=/rgba?\(([^)]+)\)/.exec(c||'');if(!m)return null;var p=m[1].split(',').map(parseFloat);if(p.length>3&&p[3]===0)return null;return (0.2126*p[0]+0.7152*p[1]+0.0722*p[2])/255}
+function fix(e,dark){
+ if(!e||e.getAttribute('data-fdink-scan')===(dark?'d':'l'))return;
+ var bl=lum(getComputedStyle(e).backgroundColor); if(bl===null)return;
+ if(dark&&bl<=0.55)return; if(!dark&&bl>=0.3)return;
+ var tgt=dark?'#241c2e':'#f4efff';
+ function put(n){var s=getComputedStyle(n);var tl=lum(s.color),nb=lum(s.backgroundColor);
+   if(tl===null)return;
+   if(dark&&tl>0.55&&(nb===null||nb>0.55))n.style.setProperty('color',tgt,'important');
+   if(!dark&&tl<0.35&&(nb===null||nb<0.35))n.style.setProperty('color',tgt,'important');
+ }
+ put(e);var all=e.querySelectorAll('*');for(var j=0;j<all.length;j++)put(all[j]);
+ e.setAttribute('data-fdink-scan',dark?'d':'l');
+}
+function sweep(){try{
+ var dark=document.documentElement.classList.contains('dark');
+ var els=document.querySelectorAll('.hub-card,.hub-passage,.hub-sheet,.hub-built,.hub-note,.hub-q,.hub-story,.fd-passage,.hub-table,table');
+ for(var i=0;i<els.length;i++)fix(els[i],dark);
+}catch(e){}}
+setInterval(sweep,900);
+window.addEventListener('hashchange',function(){setTimeout(sweep,150)});
+setTimeout(sweep,500);
+}catch(e){}})();</script></body></html>
