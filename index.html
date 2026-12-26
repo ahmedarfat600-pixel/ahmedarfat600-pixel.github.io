@@ -25,10 +25,10 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v792';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+<script>window.__V='fasluna-v793';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=792"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=793"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -108,6 +108,7 @@ window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(functio
 <style id="fx3-css">
 /* sticky page bars: section headings park below them instead of sliding under, and
    any programmatic scroll leaves a gap so the heading is never half covered. */
+#fd-book-native .hub-sheet{overflow:visible!important}
 html{scroll-padding-top:180px}
 .sec-book-head{position:sticky!important;top:var(--fd-top,150px)!important;z-index:14!important;padding:5px 2px!important;margin:6px 2px!important}
 .sec-book-head[data-fdbg]{background:var(--fd-page,#fff)!important}
