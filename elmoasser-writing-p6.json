@@ -141,7 +141,8 @@
    "What is your favorite weather ?",
    "What do you like to do in this weather ?"
   ],
-  "words": 60
+  "words": 60,
+  "model": "My favorite weather is warm and sunny. I like it when the sky is clear. I enjoy walking outside. On sunny days, I can go to the park. I also like wearing sunglasses and sitting in the shade. Warm weather makes me feel happy. I think sunny days are the best!"
  },
  {
   "u": 2,
@@ -154,7 +155,8 @@
    "How does it help people ?",
    "What animals live in it ?"
   ],
-  "words": 60
+  "words": 60,
+  "model": "The Nile River is very important to Egypt. It is the longest river in the world. It brings life to the land. Many animals and birds live near the Nile. People use the water for drinking and farming. In the past, the river flooded and gave farmers good soil to grow food. People also travel by boats on the Nile."
  },
  {
   "u": 2,
@@ -167,7 +169,8 @@
    "What did you see there ?",
    "What did you do there ?"
   ],
-  "words": 60
+  "words": 60,
+  "model": "We went on a school trip to Wadi El Rayan. We rode the bus for two hours. On the way, we saw green farms and camels. The tour guide showed us lakes, waterfalls, and palm trees. After lunch, we visited Wadi El-Hitan. We saw whale skeletons. It was a great trip full of nature."
  },
  {
   "u": 2,
@@ -212,7 +215,7 @@
  },
  {
   "u": 2,
-  "l": "4&5",
+  "l": "Review through the Exam on Unit 2",
   "ln": 104,
   "sb": "103",
   "section": "Review through the Exam on Unit 2 - Write about",
@@ -222,6 +225,7 @@
    "How do people use them ?",
    "Why are they good for us ?"
   ],
-  "words": 40
+  "words": 40,
+  "model": "There are many herbs in our garden. Herbs like basil, mint, and parsley grow well with care. These herbs are used in many Egyptian dishes. Some add flavor, and others are good for health. Grandpa grows hibiscus and jasmine. Hibiscus is used to make a tasty drink, and jasmine smells nice at night. Growing herbs takes time and hard work. Plants need water, sunlight, and care every day to grow well."
  }
 ]
