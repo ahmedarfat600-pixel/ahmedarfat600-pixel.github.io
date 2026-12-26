@@ -447,3 +447,7 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 #fd-book-native .hub-progress{background:#241a4a!important;color:#f4efff!important;border:1px solid rgba(124,92,214,.28)!important}
 /* The orange source badge is a 36px circle with 12px text, so «المعاصر» crowds its edge. */
 #fd-book-native .hub-badge{width:auto!important;min-width:36px;height:auto!important;min-height:24px;padding:3px 9px!important;border-radius:999px!important;font-size:10.5px!important;line-height:1.1!important;display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box}
+/* The app's note callouts keep a light background in dark mode, leaving pale text on
+   a pale panel (prep1's «مصادر المنهج» note). Dark them on screen only; print stays white. */
+.fd-dark .fcallout,.fd-dark .fcallout-note{background:#241a4a!important;border:1px solid rgba(124,92,214,.28)!important}
+.fd-dark .fcallout,.fd-dark .fcallout *,.fd-dark .fcallout-note,.fd-dark .fcallout-note *{color:#f4efff!important}
