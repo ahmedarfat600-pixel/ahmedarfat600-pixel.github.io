@@ -285,5 +285,41 @@
   "words": 60,
   "model": "",
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "ln": 144,
+  "sb": "143",
+  "section": "Build Your Topic - Make your own paragraph",
+  "prompt": "Jobs that help our community",
+  "elements": [],
+  "words": 60,
+  "model": "",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "ln": 144,
+  "sb": "143",
+  "section": "Build Your Topic - Make your own paragraph",
+  "prompt": "The garbage problem",
+  "elements": [],
+  "words": 60,
+  "model": "",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "ln": 147,
+  "sb": "146",
+  "section": "Review through the Exam on Unit 3 - Write about",
+  "prompt": "An Egyptian hero",
+  "elements": [],
+  "words": 60,
+  "model": "",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
  }
 ]

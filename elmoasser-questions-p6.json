@@ -4561,11 +4561,17 @@
   "u": 3,
   "l": "1",
   "q": "The underlined word \"beautiful\" is the opposite of ................ .",
-  "a": "",
+  "a": 2,
   "sb": "114",
   "ln": 115,
   "section": "Lesson 1 Determine the meaning of words",
-  "t": "write"
+  "t": "mcq",
+  "o": [
+   "sad",
+   "happy",
+   "ugly",
+   "giant"
+  ]
  },
  {
   "t": "mcq",
@@ -4945,11 +4951,17 @@
   "u": 3,
   "l": "2",
   "q": "The underlined word \"dangerous\" is the opposite of ................ .",
-  "a": "",
+  "a": 0,
   "sb": "119",
   "ln": 120,
   "section": "Lesson 2 Determine the meaning of words",
-  "t": "write"
+  "t": "mcq",
+  "o": [
+   "safe",
+   "noisy",
+   "bad",
+   "terrible"
+  ]
  },
  {
   "u": 3,
@@ -6587,5 +6599,497 @@
   "no": 7,
   "section": "Lessons 3, 4&5 Conjugation of verbs",
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "The underlined word \"great\" in the text is the opposite of ................ .",
+  "o": [
+   "terrible",
+   "irregular",
+   "unhappy",
+   "unusual"
+  ],
+  "a": 0,
+  "sb": "140",
+  "ln": 141,
+  "no": 1,
+  "section": "Skills 1 Reading Comprehension - Learn",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Skills 1 Reading Comprehension, printed 140"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "The underlined word \"tiny\" in the text means very ................ .",
+  "o": [
+   "ugly",
+   "boring",
+   "small",
+   "regular"
+  ],
+  "a": 2,
+  "sb": "140",
+  "ln": 141,
+  "no": 2,
+  "section": "Skills 1 Reading Comprehension - Learn",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Skills 1 Reading Comprehension, printed 140"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "The underlined word \"unpleasant\" is the opposite of ................ .",
+  "o": [
+   "boring",
+   "bad",
+   "free",
+   "nice"
+  ],
+  "a": 3,
+  "sb": "140",
+  "ln": 141,
+  "no": 1,
+  "section": "Skills 1 Reading Comprehension - Master",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Skills 1 Reading Comprehension, printed 140"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "The underlined word \"rough\" means \"................\".",
+  "o": [
+   "good",
+   "black",
+   "hard",
+   "soft"
+  ],
+  "a": 2,
+  "sb": "140",
+  "ln": 141,
+  "no": 2,
+  "section": "Skills 1 Reading Comprehension - Master",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Skills 1 Reading Comprehension, printed 140"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Can you ................ [driving] a car ?",
+  "a": "drive",
+  "alt": [
+   "drive"
+  ],
+  "sb": "141",
+  "ln": 142,
+  "no": 1,
+  "section": "Review, Practice & Master for Correction Notes - Write the reason",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review, Practice & Master for Correction Notes, printed 141"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "She can't ................ [helped] me with the housework.",
+  "a": "help",
+  "alt": [
+   "help"
+  ],
+  "sb": "141",
+  "ln": 142,
+  "no": 2,
+  "section": "Review, Practice & Master for Correction Notes - Write the reason",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review, Practice & Master for Correction Notes, printed 141"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "They are ................ [able] read very fast.",
+  "a": "able to",
+  "alt": [
+   "able to"
+  ],
+  "sb": "141",
+  "ln": 142,
+  "no": 3,
+  "section": "Review, Practice & Master for Correction Notes - Write the reason",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review, Practice & Master for Correction Notes, printed 141"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Mona is able to ................ [solves] the math problem.",
+  "a": "solve",
+  "alt": [
+   "solve"
+  ],
+  "sb": "141",
+  "ln": 142,
+  "no": 4,
+  "section": "Review, Practice & Master for Correction Notes - Write the reason",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review, Practice & Master for Correction Notes, printed 141"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "An Egyptian hero - extract from the text: جوائز",
+  "a": "awards",
+  "alt": [
+   "awards"
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 1,
+  "section": "Review through the Exam on Unit 3 - Read and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "An Egyptian hero - extract from the text: اكتشافات",
+  "a": "discoveries",
+  "alt": [
+   "discoveries"
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 2,
+  "section": "Review through the Exam on Unit 3 - Read and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "An Egyptian hero - extract from the text: الكيمياء",
+  "a": "chemistry",
+  "alt": [
+   "chemistry"
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 3,
+  "section": "Review through the Exam on Unit 3 - Read and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "An Egyptian hero - extract from the text: لامع / عبقري",
+  "a": "brilliant",
+  "alt": [
+   "brilliant"
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 4,
+  "section": "Review through the Exam on Unit 3 - Read and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "An Egyptian hero - extract from the text: خبير",
+  "a": "expert",
+  "alt": [
+   "expert"
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 5,
+  "section": "Review through the Exam on Unit 3 - Read and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: photos - We - take - can - the zoo - in",
+  "a": "We can take photos in the zoo.",
+  "alt": [
+   "We can take photos in the zoo."
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 1,
+  "section": "Sentence Building - Declarative sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: cars - fix - Mechanics - can",
+  "a": "Mechanics can fix cars.",
+  "alt": [
+   "Mechanics can fix cars."
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 2,
+  "section": "Sentence Building - Declarative sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: cousin - My - is - a - person - delivery",
+  "a": "My cousin is a delivery person.",
+  "alt": [
+   "My cousin is a delivery person."
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 3,
+  "section": "Sentence Building - Declarative sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: brilliant - is - Dr. Mostafa - a - Egyptian - scientist",
+  "a": "Dr. Mostafa is a brilliant Egyptian scientist.",
+  "alt": [
+   "Dr. Mostafa is a brilliant Egyptian scientist."
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 4,
+  "section": "Sentence Building - Declarative sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: ride - or - walk - We - should - bikes",
+  "a": "We should ride bikes or walk.",
+  "alt": [
+   "We should ride bikes or walk."
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 5,
+  "section": "Sentence Building - Declarative sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: has - thorns - The - very - sharp - cactus",
+  "a": "The cactus has very sharp thorns.",
+  "alt": [
+   "The cactus has very sharp thorns."
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 6,
+  "section": "Sentence Building - Declarative sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: wasting - What - do - can - stop - to - we - water ?",
+  "a": "What can we do to stop wasting water?",
+  "alt": [
+   "What can we do to stop wasting water?"
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 1,
+  "section": "Sentence Building - Question sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: you - see - can - What - in - picture - the ?",
+  "a": "What can you see in the picture?",
+  "alt": [
+   "What can you see in the picture?"
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 2,
+  "section": "Sentence Building - Question sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: Where - does - grow - a - cactus ?",
+  "a": "Where does a cactus grow?",
+  "alt": [
+   "Where does a cactus grow?"
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 3,
+  "section": "Sentence Building - Question sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: clean - they - Can - the - room - today ?",
+  "a": "Can they clean the room today?",
+  "alt": [
+   "Can they clean the room today?"
+  ],
+  "sb": "142",
+  "ln": 143,
+  "no": 4,
+  "section": "Sentence Building - Question sentences",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Sentence Building, printed 142"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: vehicles - fix - Mechanics.",
+  "a": "Mechanics fix vehicles.",
+  "alt": [
+   "Mechanics fix vehicles."
+  ],
+  "sb": "143",
+  "ln": 144,
+  "no": 1,
+  "section": "Build Your Topic - Sentence Machine",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: emergencies - Paramedics - people - help - in",
+  "a": "Paramedics help people in emergencies.",
+  "alt": [
+   "Paramedics help people in emergencies."
+  ],
+  "sb": "143",
+  "ln": 144,
+  "no": 2,
+  "section": "Build Your Topic - Sentence Machine",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: the - clean - Street cleaners - streets.",
+  "a": "Street cleaners clean the streets.",
+  "alt": [
+   "Street cleaners clean the streets."
+  ],
+  "sb": "143",
+  "ln": 144,
+  "no": 3,
+  "section": "Build Your Topic - Sentence Machine",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: terrible - Garbage - looks.",
+  "a": "Garbage looks terrible.",
+  "alt": [
+   "Garbage looks terrible."
+  ],
+  "sb": "143",
+  "ln": 144,
+  "no": 4,
+  "section": "Build Your Topic - Sentence Machine",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: everywhere - throw - People - garbage.",
+  "a": "People throw garbage everywhere.",
+  "alt": [
+   "People throw garbage everywhere."
+  ],
+  "sb": "143",
+  "ln": 144,
+  "no": 5,
+  "section": "Build Your Topic - Sentence Machine",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: the environment - Garbage - for - bad - is.",
+  "a": "Garbage is bad for the environment.",
+  "alt": [
+   "Garbage is bad for the environment."
+  ],
+  "sb": "143",
+  "ln": 144,
+  "no": 6,
+  "section": "Build Your Topic - Sentence Machine",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Build Your Topic, printed 143"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: is - scientist - a - brilliant - Dr. Mostafa.",
+  "a": "Dr. Mostafa is a brilliant scientist.",
+  "alt": [
+   "Dr. Mostafa is a brilliant scientist."
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 1,
+  "section": "Review through the Exam on Unit 3 - Reorder and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: born - was - He - Egypt - in.",
+  "a": "He was born in Egypt.",
+  "alt": [
+   "He was born in Egypt."
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 2,
+  "section": "Review through the Exam on Unit 3 - Reorder and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Put in order: received - He - awards - major.",
+  "a": "He received major awards.",
+  "alt": [
+   "He received major awards."
+  ],
+  "sb": "146",
+  "ln": 147,
+  "no": 3,
+  "section": "Review through the Exam on Unit 3 - Reorder and write",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
  }
 ]

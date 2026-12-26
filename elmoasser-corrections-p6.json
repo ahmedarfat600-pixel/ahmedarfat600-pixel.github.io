@@ -682,5 +682,101 @@
   "tag": "Review, Practice & Master for Correction Notes - Write the correction",
   "ln": 99,
   "section": "Review, Practice & Master for Correction Notes - Write the correction"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "The baby can't ....... [walking] yet.",
+  "answer": "walk",
+  "reason": "[can't] يتبعها مصدر الفعل [inf.]",
+  "printed": true,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Practice",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Practice"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "Are you able ....... [of] open the doors ?",
+  "answer": "to",
+  "reason": "نستخدم [to] لوجود [able]",
+  "printed": true,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Practice",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Practice"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "I can ....... [bringing] you some fruit.",
+  "answer": "bring",
+  "reason": "[can] يتبعها المصدر [inf.]",
+  "printed": true,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Practice",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Practice"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "Karim ....... [can] speak French, so he needs help.",
+  "answer": "can't",
+  "reason": "نستخدم [can't] لأنه يحتاج للمساعدة ولا يستطيع التحدث",
+  "printed": true,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Practice",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Practice"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "Can you ....... [rides] a horse ?",
+  "answer": "ride",
+  "reason": "نستخدم الفعل في المصدر لوجود [can]",
+  "printed": true,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Practice",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Practice"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "My mom is ....... [can] to make delicious cake.",
+  "answer": "able to",
+  "reason": "",
+  "printed": false,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Write the correction",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "He can ....... [climbs] the mountain.",
+  "answer": "climb",
+  "reason": "",
+  "printed": false,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Write the correction",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "q": "....... [Do] you able to plant flowers ?",
+  "answer": "Are",
+  "reason": "",
+  "printed": false,
+  "sb": "141",
+  "tag": "Review, Practice & Master - Write the correction",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Write the correction"
  }
 ]

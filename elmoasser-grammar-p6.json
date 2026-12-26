@@ -344,5 +344,81 @@
    }
   ],
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Rewind Language, printed 132"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "sb": "141",
+  "ln": 142,
+  "section": "Review, Practice & Master for Correction Notes - Review",
+  "head": "Review: can / can't and (be) able to",
+  "head_ar": "مراجعة: can / can't و (be) able to",
+  "usage": {
+   "en": "Subject + can / can't + inf. and Subject + am / is / are (not) + able to + inf.",
+   "ar": "نستخدم can / can't مع مصدر الفعل، و (be) able to مع مصدر الفعل للتعبير عن القدرة وعدم القدرة."
+  },
+  "tables": [
+   {
+    "title": "A. can / can't",
+    "title_ar": "",
+    "rows": [
+     [
+      "Subject",
+      "+ can / can't +",
+      "inf. المصدر في الفعل ..."
+     ]
+    ]
+   },
+   {
+    "title": "B. (be) able to",
+    "title_ar": "",
+    "rows": [
+     [
+      "Subject",
+      "+ am / is / are",
+      "+ able to + inf. ..."
+     ]
+    ]
+   }
+  ],
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review, Practice & Master for Correction Notes, printed 141"
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "sb": "146",
+  "ln": 147,
+  "section": "Review through the Exam on Unit 3 - Language",
+  "head": "Language: can / can't and (be) able to",
+  "head_ar": "اللغة: can / can't و (be) able to",
+  "usage": {
+   "en": "The same two rules, as the book prints them in Review through the Exam.",
+   "ar": "نفس القاعدتين كما يطبعهما الكتاب في مراجعة الامتحان."
+  },
+  "tables": [
+   {
+    "title": "A. can / can't",
+    "title_ar": "",
+    "rows": [
+     [
+      "Subject",
+      "+ can / can't",
+      "+ inf. ..."
+     ]
+    ]
+   },
+   {
+    "title": "B. (be) able to",
+    "title_ar": "",
+    "rows": [
+     [
+      "Subject",
+      "+ am / is / are",
+      "+ able to + inf. ..."
+     ]
+    ]
+   }
+  ],
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
  }
 ]
