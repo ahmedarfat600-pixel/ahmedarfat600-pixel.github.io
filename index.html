@@ -139,7 +139,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v901';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v902';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script type="module" crossorigin src="/assets/main-b63737c1.js?v=897"></script>
@@ -2694,7 +2694,7 @@ setInterval(sweep,900);
 window.addEventListener('hashchange',function(){setTimeout(sweep,150)});
 setTimeout(sweep,500);
 }catch(e){}})();</script><script id="fd-unitpick">(function(){try{if(window.__FDU)return;window.__FDU=1;
-function curUnit(){var m=(location.hash||'').match(/[?&]u=(\d)/);return m?parseInt(m[1],10):1}
+function curUnit(){if(window.__FDUSEL)return window.__FDUSEL;var m=(location.hash||'').match(/[?&]u=(\d)/);return m?parseInt(m[1],10):1}
 function classify(){
  var box=document.getElementById('fd-book-native'); if(!box)return null;
  var kids=[...box.children]; var cur=1; var lastExam=0; var map={};
@@ -2702,8 +2702,14 @@ function classify(){
   var id=(c.id||''); var tag=c.tagName;
   if(tag==='H3'||id==='fd-book-inner'){map[1]=map[1]||[];map[1].push(c);return}
   var m2=id.match(/^(?:ex|ev|rw)(\d)/);
+  var pgs=((c.textContent||'').match(/ص\s*(\d{2,3})/g)||[]).map(function(x){return parseInt(x.replace(/[^0-9]/g,''),10)}).filter(function(n){return n>0});
+  var pg=pgs.length?Math.min.apply(null,pgs):0;
   if(/^u4/.test(id)){cur=4}
   else if(/^rv1/.test(id)){cur=0}
+  else if(pg>=155&&pg<=169){cur=4}
+  else if(pg>=1&&pg<=68){cur=1}
+  else if(pg>=69&&pg<=112){cur=2}
+  else if(pg>=113&&pg<=154){cur=3}
   else if(m2){cur=parseInt(m2[1],10); lastExam=cur}
   else {cur=Math.min(6,(lastExam||0)+1)}
   map[cur]=map[cur]||[]; map[cur].push(c);
@@ -2715,12 +2721,14 @@ function paint(){
  var sel=curUnit(); if(!c.map[sel]&&!c.map[1])return;
  // chips
  var bar=document.getElementById('fd-unitbar');
- if(!bar){bar=document.createElement('div');bar.id='fd-unitbar';bar.className='hub-chips';bar.style.cssText='display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px';
-  var names={1:'الوحدة ١',2:'الوحدة ٢',3:'الوحدة ٣',4:'الوحدة ٤',5:'الوحدة ٥',6:'الوحدة ٦',0:'مراجعة ١'};
-  [1,2,3,4,5,6,0].forEach(function(n){var b=document.createElement('button');b.type='button';b.className='hub-chip';b.textContent=names[n];b.setAttribute('data-u',String(n));
-   b.addEventListener('click',function(){try{location.hash='#/prim6?u='+n}catch(e){}});bar.appendChild(b)});
+ if(!bar){bar=document.createElement('div');bar.id='fd-unitbar';bar.style.cssText='margin:10px 0 6px;max-width:100%';
+  var lab=document.createElement('label');lab.textContent='اختار الوحدة: ';lab.style.cssText='font-weight:700;font-size:13px;margin-inline-end:6px';
+  var sel2=document.createElement('select');sel2.id='fd-unitsel';sel2.style.cssText='font:inherit;font-size:14px;padding:6px 8px;border-radius:10px;border:1px solid rgba(124,92,214,.45);background:transparent;color:inherit;max-width:100%';
+  [['1','الوحدة ١'],['2','الوحدة ٢'],['3','الوحدة ٣'],['4','الوحدة ٤'],['5','الوحدة ٥'],['6','الوحدة ٦'],['0','مراجعة ١']].forEach(function(p){var o=document.createElement('option');o.value=p[0];o.textContent=p[1];sel2.appendChild(o)});
+  sel2.addEventListener('change',function(){window.__FDUSEL=parseInt(this.value,10)||0;paint()});
+  bar.appendChild(lab);bar.appendChild(sel2);
   c.box.insertBefore(bar,c.box.firstChild)}
- [].forEach.call(bar.children,function(b){var on=b.getAttribute('data-u')===String(sel);b.style.fontWeight=on?'800':'400';b.style.outline=on?'2px solid rgba(124,92,214,.55)':'none'});
+ var selEl=document.getElementById('fd-unitsel'); if(selEl&&selEl.value!==String(sel))selEl.value=String(sel);
  // show / hide
  var shown=0;
  Object.keys(c.map).forEach(function(k){var on=(parseInt(k,10)===sel);c.map[k].forEach(function(e){e.style.display=on?'':'none'});if(on)shown+=c.map[k].length});
@@ -2729,5 +2737,7 @@ function paint(){
   note.style.display='';note.textContent='الوحدة دي من كتاب المعاصر لسه بتتبني، وهتلاقي محتواها هنا أول ما تخلص.'}
  else if(note){note.style.display='none'}
 }
-setInterval(paint,900);window.addEventListener('hashchange',function(){setTimeout(paint,120)});setTimeout(paint,700);
+function bindUnits(){try{var us=document.querySelectorAll('.hub-unit');for(var i=0;i<us.length;i++){var el=us[i];if(el.getAttribute('data-fdu'))continue;el.setAttribute('data-fdu',String(i+1));
+ el.addEventListener('click',function(ev){try{var n=parseInt(this.getAttribute('data-fdu'),10);if(!n)return;window.__FDUSEL=n;paint();var bk=document.getElementById('fd-book-native');if(bk)setTimeout(function(){bk.scrollIntoView({block:'start'})},120)}catch(e){}},true)}}catch(e){}}
+setInterval(function(){bindUnits();paint()},900);window.addEventListener('hashchange',function(){setTimeout(function(){bindUnits();paint()},120)});setTimeout(function(){bindUnits();paint()},700);
 }catch(e){}})();</script></body></html>
