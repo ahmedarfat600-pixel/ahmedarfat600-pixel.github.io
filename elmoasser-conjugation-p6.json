@@ -143,5 +143,45 @@
     "blank": null
    }
   ]
+ },
+ {
+  "u": 3,
+  "l": "2",
+  "head": "Conjugation of verbs",
+  "head_ar": "تصريف الأفعال",
+  "sb": "117",
+  "section": "Lesson 2 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "ask",
+    "past": "asked",
+    "blank": null
+   },
+   {
+    "present": "join",
+    "past": "joined",
+    "blank": null
+   },
+   {
+    "present": "suggest",
+    "past": "suggested",
+    "blank": null
+   },
+   {
+    "present": "let",
+    "past": "let",
+    "blank": null
+   },
+   {
+    "present": "throw",
+    "past": "threw",
+    "blank": null
+   },
+   {
+    "present": "speak",
+    "past": "spoke",
+    "blank": null
+   }
+  ]
  }
 ]
