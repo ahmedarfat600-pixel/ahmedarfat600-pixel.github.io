@@ -29,7 +29,7 @@ document.addEventListener('visibilitychange',function(){if(document.visibilitySt
 window.__BOOKFIX=function(){try{var ims=document.querySelectorAll("img.hub-em");for(var i=0;i<ims.length;i++){var im=ims[i],p=im.parentElement;if(!p)continue;var w=p.querySelector(".hub-word");if(!w)continue;var k=String(w.textContent||"").trim().toLowerCase();var s=window.__BOOKPIC[k];if(!s)continue;if(!p.__bpk){p.__bpk=1;p.style.setProperty("display","flex","important");p.style.setProperty("flex-direction","column","important");p.style.setProperty("align-items","stretch","important");p.style.setProperty("width","100%","important");w.style.setProperty("min-height","2.8em","important");w.style.setProperty("display","block","important");w.style.setProperty("text-align","center","important");var cd=p.parentElement;if(cd){cd.style.setProperty("display","flex","important");cd.style.setProperty("flex-direction","column","important");cd.style.setProperty("align-items","stretch","important");var gr=cd.parentElement;if(gr){gr.style.setProperty("align-items","stretch","important");}}}if(im.getAttribute("src")!==s){im.src=s;im.style.setProperty("display","block","important");im.style.setProperty("width","100%","important");im.style.setProperty("height","auto","important");im.style.setProperty("max-height","none","important");im.style.setProperty("aspect-ratio","1.52","important");im.style.setProperty("margin","0 0 6px","important");im.style.setProperty("object-fit","contain","important");im.style.setProperty("background","transparent","important");im.style.setProperty("border-radius","10px","important");}}}catch(e){}};
 setInterval(function(){window.__BOOKFIX()},400);</script><script>/* every prim6 vocabulary card keeps one shape: one picture area on top, the word under it,
    the listen button at the bottom, all cards in a row the same height. A word whose icon would be
-   wrong gets an empty picture area, never a wrong picture. */
+   wrong keeps its card shape but shows no picture. */
 window.__NOICON={"carpenter":1,"typical":1,"bracelet":1,"necklace":1};
 window.__BOOKFIX=function(){try{
  if((location.hash||'').indexOf('/prim6')<0)return;
@@ -38,18 +38,14 @@ window.__BOOKFIX=function(){try{
   try{
   var w=ws[i],face=w.parentElement;if(!face||!face.style)continue;
   var card=face.parentElement;if(!card||!card.style||card===document.body)continue;
-  var k=String(w.textContent||"").trim().toLowerCase();
-  if(!k)continue;
+  var k=String(w.textContent||"").trim().toLowerCase();if(!k)continue;
   var bp=window.__BOOKPIC&&window.__BOOKPIC[k];
-  var imgs=card.querySelectorAll("img.hub-em");
-  var found="";
-  for(var j=0;j<imgs.length;j++){var a=imgs[j].getAttribute("src");if(a&&!found)found=a}
-  if(!card.__slot){
-   var sl=document.createElement("img");sl.className="hub-em";sl.setAttribute("alt","");
-   face.insertBefore(sl,face.firstChild);card.__slot=sl;
-  }
-  var im=card.__slot;
-  for(var j2=0;j2<imgs.length;j2++){if(imgs[j2]!==im)imgs[j2].style.setProperty("display","none","important")}
+  var all=[];
+  for(var a=0;a<card.querySelectorAll("img").length;a++)all.push(card.querySelectorAll("img")[a]);
+  var im=card.__img;
+  if(!im||!card.contains(im)){im=all[0];if(!im){im=document.createElement("img");face.insertBefore(im,face.firstChild)}card.__img=im}
+  try{im.classList.remove("hub-em");im.classList.add("bpk-img")}catch(e){}
+  for(var b=0;b<all.length;b++){if(all[b]!==im){try{all[b].classList.remove("hub-em")}catch(e){};all[b].style.setProperty("display","none","important")}}
   if(!card.__bpk){card.__bpk=1;
    card.style.setProperty("display","flex","important");
    card.style.setProperty("flex-direction","column","important");
@@ -70,7 +66,6 @@ window.__BOOKFIX=function(){try{
    var gr=card.parentElement;if(gr&&gr.style){gr.style.setProperty("align-items","stretch","important")}
   }
   im.style.setProperty("order","1","important");
-  im.style.setProperty("display","block","important");
   im.style.setProperty("width","100%","important");
   im.style.setProperty("height","auto","important");
   im.style.setProperty("max-height","none","important");
@@ -79,19 +74,26 @@ window.__BOOKFIX=function(){try{
   im.style.setProperty("margin","0 auto 6px","important");
   im.style.setProperty("border-radius","10px","important");
   im.style.setProperty("background","transparent","important");
-  var want=window.__NOICON[k]?"":(bp||found);
-  var gap=card.__gap;
-  if(!gap){gap=document.createElement("div");gap.setAttribute("aria-hidden","true");face.insertBefore(gap,face.firstChild);card.__gap=gap;
-   gap.style.setProperty("order","1","important");gap.style.setProperty("width","100%","important");gap.style.setProperty("aspect-ratio","1.52","important");gap.style.setProperty("margin","0 auto 6px","important");gap.style.setProperty("background","transparent","important");gap.style.setProperty("border","0","important");gap.style.setProperty("box-shadow","none","important")}
-  if(want){if(im.getAttribute("src")!==want)im.src=want;im.style.setProperty("display","block","important");gap.style.setProperty("display","none","important");face.style.removeProperty("border");face.style.removeProperty("background");face.style.removeProperty("box-shadow");face.style.removeProperty("justify-content")}
-  else{if(im.getAttribute("src"))im.removeAttribute("src");im.style.setProperty("display","none","important");gap.style.setProperty("display","block","important");
-   face.style.setProperty("border","0","important");face.style.setProperty("background","transparent","important");face.style.setProperty("box-shadow","none","important");face.style.setProperty("justify-content","center","important")}
+  var want=window.__NOICON[k]?"":(bp||im.getAttribute("src")||"");
+  if(want){
+   if(im.getAttribute("src")!==want)im.src=want;
+   im.style.setProperty("display","block","important");
+   if(card.__gap)card.__gap.style.setProperty("display","none","important");
+   face.style.removeProperty("border");face.style.removeProperty("background");face.style.removeProperty("box-shadow");face.style.removeProperty("justify-content");
+  }else{
+   if(im.getAttribute("src"))im.removeAttribute("src");
+   im.style.setProperty("display","none","important");
+   if(!card.__gap){var gp=document.createElement("div");gp.setAttribute("aria-hidden","true");face.insertBefore(gp,face.firstChild);card.__gap=gp;
+    gp.style.setProperty("order","1","important");gp.style.setProperty("width","100%","important");gp.style.setProperty("aspect-ratio","1.52","important");gp.style.setProperty("margin","0 auto 6px","important");gp.style.setProperty("background","transparent","important");gp.style.setProperty("border","0","important");gp.style.setProperty("box-shadow","none","important")}
+   card.__gap.style.setProperty("display","block","important");
+   face.style.setProperty("border","0","important");face.style.setProperty("background","transparent","important");face.style.setProperty("box-shadow","none","important");face.style.setProperty("justify-content","center","important");
+  }
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v842';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v845';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=842"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=845"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
