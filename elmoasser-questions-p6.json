@@ -4434,7 +4434,7 @@
   ],
   "a": 1,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary"
  },
  {
@@ -4449,7 +4449,7 @@
   ],
   "a": 1,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary"
  },
  {
@@ -4464,7 +4464,7 @@
   ],
   "a": 2,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary"
  },
  {
@@ -4479,7 +4479,7 @@
   ],
   "a": 0,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary"
  },
  {
@@ -4494,7 +4494,7 @@
   ],
   "a": 2,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary - SB, AB & Previous Exams"
  },
  {
@@ -4509,7 +4509,7 @@
   ],
   "a": 1,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary - SB, AB & Previous Exams"
  },
  {
@@ -4524,7 +4524,7 @@
   ],
   "a": 3,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary - SB, AB & Previous Exams"
  },
  {
@@ -4539,7 +4539,7 @@
   ],
   "a": 0,
   "sb": "113",
-  "ln": 113,
+  "ln": 114,
   "section": "Lesson 1 Pop Quiz on Vocabulary - SB, AB & Previous Exams"
  },
  {
@@ -4554,7 +4554,7 @@
   ],
   "a": 1,
   "sb": "114",
-  "ln": 114,
+  "ln": 115,
   "section": "Lesson 1 Determine the meaning of words"
  },
  {
@@ -4569,7 +4569,231 @@
   ],
   "a": 2,
   "sb": "114",
-  "ln": 114,
+  "ln": 115,
   "section": "Lesson 1 Determine the meaning of words"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "True or False: Youssef wants to be a tailor.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "sb": "115",
+  "ln": 116,
+  "section": "Lesson 1 General Exercises - True or False"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "True or False: Omar wants to be a water resources engineer.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "115",
+  "ln": 116,
+  "section": "Lesson 1 General Exercises - True or False"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "True or False: Salma wants to be a paramedic.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "115",
+  "ln": 116,
+  "section": "Lesson 1 General Exercises - True or False"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "True or False: Paramedics help people in emergencies.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 0,
+  "sb": "115",
+  "ln": 116,
+  "section": "Lesson 1 General Exercises - True or False"
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "1",
+  "q": "Punctuate: omar wants to be a water resources engineer",
+  "a": "Omar wants to be a water resources engineer.",
+  "sb": "115",
+  "ln": 116,
+  "section": "Lesson 1 General Exercises - Punctuate"
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "1",
+  "q": "Punctuate: what does a tailor do",
+  "a": "What does a tailor do?",
+  "sb": "115",
+  "ln": 116,
+  "section": "Lesson 1 General Exercises - Punctuate"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "Water resources ................ make sure people get clean water.",
+  "o": [
+   "teachers",
+   "doctors",
+   "engineers",
+   "farmers"
+  ],
+  "a": 2,
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Choose"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "A ................ helps patients in emergencies.",
+  "o": [
+   "paramedic",
+   "cleaner",
+   "policeman",
+   "student"
+  ],
+  "a": 0,
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Choose"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "A street cleaner ................ to keep the city beautiful.",
+  "o": [
+   "helps",
+   "help",
+   "helping",
+   "to help"
+  ],
+  "a": 0,
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Choose"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "He is ................ his car now.",
+  "o": [
+   "to drive",
+   "drives",
+   "drive",
+   "driving"
+  ],
+  "a": 3,
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Choose"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "1",
+  "q": "Complete with a word from the box (future - vehicles - emergencies - community - cross): All jobs are very important because they help our community. Mechanics, water resources engineers, paramedics and traffic officers are different jobs in our [1] ................ .",
+  "a": "community",
+  "alt": [
+   "community"
+  ],
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Complete the text"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "1",
+  "q": "Complete with a word from the box (future - vehicles - emergencies - community - cross): Mechanics fix [2] ................ that people use to travel.",
+  "a": "vehicles",
+  "alt": [
+   "vehicles"
+  ],
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Complete the text"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "1",
+  "q": "Complete with a word from the box (future - vehicles - emergencies - community - cross): Paramedics help people in [3] ................ .",
+  "a": "emergencies",
+  "alt": [
+   "emergencies"
+  ],
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Complete the text"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "1",
+  "q": "Complete with a word from the box (future - vehicles - emergencies - community - cross): Traffic officers help people [4] ................ the road and control cars.",
+  "a": "cross",
+  "alt": [
+   "cross"
+  ],
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Complete the text"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "Children need good ................ .",
+  "o": [
+   "food",
+   "education",
+   "health",
+   "all of these"
+  ],
+  "a": 3,
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Reading text"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "1",
+  "q": "The underlined word \"them\" refers to ................ .",
+  "o": [
+   "men",
+   "children",
+   "sports",
+   "women"
+  ],
+  "a": 1,
+  "sb": "116",
+  "ln": 117,
+  "section": "Lesson 1 General Exercises - SB, AB & Previous Exams - Reading text"
  }
 ]
