@@ -42,10 +42,7 @@ if(idx>=0){row.appendChild(document.createTextNode(sent.slice(0,idx)));var b=doc
 else row.appendChild(document.createTextNode(sent));
 c.appendChild(row);g.appendChild(c)});
 s.appendChild(h);s.appendChild(pn);s.appendChild(g);return s}
-function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;if(document.getElementById("ex1sheet"))return;
-var hs=document.querySelectorAll("h3.hub-h"),anchor=null;for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("\u0627\u0644\u0648\u062d\u062f\u0629 \u0661 ")>-1){anchor=hs[i];break}}
-if(!anchor)return;var n=anchor.nextElementSibling,last=null;while(n&&!(n.tagName==="H3")){if(n.classList&&n.classList.contains("hub-sheet"))last=n;n=n.nextElementSibling}
-if(!last)return;last.parentNode.insertBefore(mk(),last.nextSibling)}catch(e){}}
+function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;var hs=document.querySelectorAll("h3.hub-h"),u2=null;for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("\u0627\u0644\u0648\u062d\u062f\u0629 \u0662")>-1){u2=hs[i];break}}if(!u2)return;var ex=document.getElementById("ex1sheet");if(ex){if(ex.nextElementSibling===u2)return;u2.parentNode.insertBefore(ex,u2);return}u2.parentNode.insertBefore(mk(),u2)}catch(e){}}
 setInterval(go,1500);go();})();
 (function(){var D=["buy souvenirs", "visit ancient sites", "protected area", "national park", "dive", "coral reefs", "village", "accompany", "repair", "salute the flag", "typical", "national anthem"];var T="\u0643\u0644\u0645\u0627\u062a \u0635\u0641\u062d\u0629 Rewind ",B="\u0635 95",N="يلا نرجع بسرعة نفتكر المفردات اللغوية في الوحدات السابقة.";
 function mk(){var s=document.createElement("div");s.className="hub-sheet hub-orange";s.id="rw2sheet";s.style.marginTop="16px";
@@ -142,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v868';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v869';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=868"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=869"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
