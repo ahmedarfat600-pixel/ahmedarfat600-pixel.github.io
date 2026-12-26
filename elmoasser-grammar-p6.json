@@ -420,5 +420,151 @@
    }
   ],
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Review through the Exam on Unit 3, printed 146"
+ },
+ {
+  "u": 1,
+  "l": "Review 1",
+  "sb": "154",
+  "ln": 155,
+  "section": "Review 1 - Language in use",
+  "head": "The Present Simple Tense",
+  "head_ar": "المضارع البسيط",
+  "usage": {
+   "en": "Affirmative: I / They / We / You + inf. , He / She / It + inf. + [s/es/ies]. Negative: Subject + don't / doesn't + inf. Interrogative: Do / Does + subject + inf. ?",
+   "ar": "الخبر: اسم جمع + مصدر الفعل، واسم مفرد + مصدر + [s/es/ies]. النفي: don't / doesn't + مصدر. السؤال: Do / Does + فاعل + مصدر."
+  },
+  "tables": [
+   {
+    "title": "Affirmative statement",
+    "title_ar": "",
+    "rows": [
+     [
+      "I / They / We / You",
+      "+ inf. مصدر الفعل"
+     ],
+     [
+      "He / She / It",
+      "+ inf. + [s/es/ies]"
+     ]
+    ]
+   },
+   {
+    "title": "Negative statement",
+    "title_ar": "",
+    "rows": [
+     [
+      "Subject فاعل",
+      "+ don't / doesn't",
+      "+ inf. ...."
+     ]
+    ]
+   },
+   {
+    "title": "Interrogative",
+    "title_ar": "",
+    "rows": [
+     [
+      "Do / Does",
+      "+ subject فاعل",
+      "+ inf. ?"
+     ]
+    ]
+   }
+  ],
+  "example": "Does Mariam listen to music on the bus ? - No, she doesn't.",
+  "source": "El-Moasser Grade 6, Term 1 - Review on Units 1,2,3 - II. Language in use, printed 154"
+ },
+ {
+  "u": 2,
+  "l": "Review 1",
+  "sb": "154",
+  "ln": 155,
+  "section": "Review 1 - Language in use",
+  "head": "The Present Continuous Tense",
+  "head_ar": "المضارع المستمر",
+  "usage": {
+   "en": "Statements: Subject + am / is / are + [inf.] + ing. Interrogative: Am / Is / Are + subject + [inf.] + ing ? and Wh-word + am / is / are + subject + [inf.] + ing ?",
+   "ar": "الخبر: فاعل + am / is / are + مصدر الفعل + ing. السؤال: Am / Is / Are + فاعل + مصدر + ing ؟، وWh-word + am / is / are + فاعل + مصدر + ing ؟"
+  },
+  "tables": [
+   {
+    "title": "Statements",
+    "title_ar": "الجمل الخبرية",
+    "rows": [
+     [
+      "Subject فاعل",
+      "+ am / am not , is / isn't , are / aren't",
+      "+ [inf.] مصدر الفعل",
+      "+ ing ...."
+     ]
+    ]
+   },
+   {
+    "title": "Yes / No Question",
+    "title_ar": "",
+    "rows": [
+     [
+      "Am / Is / Are",
+      "+ subject فاعل",
+      "+ [inf.] مصدر الفعل",
+      "+ ing .... ?"
+     ]
+    ]
+   },
+   {
+    "title": "Wh- Question",
+    "title_ar": "",
+    "rows": [
+     [
+      "Wh-word",
+      "+ am / is / are",
+      "+ subject فاعل",
+      "+ [inf.] + ing .... ?"
+     ]
+    ]
+   }
+  ],
+  "example": "I am not going home at the moment. Is he reading now ? - Yes, he is. / No, he isn't. What are you doing ? - I am playing football.",
+  "source": "El-Moasser Grade 6, Term 1 - Review on Units 1,2,3 - II. Language in use, printed 154"
+ },
+ {
+  "u": 3,
+  "l": "Review 1",
+  "sb": "154",
+  "ln": 155,
+  "section": "Review 1 - Language in use",
+  "head": "can / can't / (be) able to",
+  "head_ar": "can / can't / (be) able to",
+  "usage": {
+   "en": "A. Subject + can / can't + inf.  B. Subject + am / is / are + able to + inf.",
+   "ar": "أ. فاعل + can / can't + مصدر الفعل. ب. فاعل + am / is / are + able to + مصدر الفعل."
+  },
+  "tables": [
+   {
+    "title": "A.",
+    "title_ar": "",
+    "rows": [
+     [
+      "Subject فاعل",
+      "+ can / can't",
+      "+ inf. مصدر الفعل ...."
+     ]
+    ]
+   },
+   {
+    "title": "B.",
+    "title_ar": "",
+    "rows": [
+     [
+      "Subject فاعل",
+      "+ am / is / are",
+      "+ able to",
+      "+ inf. مصدر الفعل ...."
+     ]
+    ]
+   }
+  ],
+  "example": "Huda and Leen can climb the tree. - Rokaya can't travel alone. Mom is able to wash all the clothes.",
+  "source": "El-Moasser Grade 6, Term 1 - Review on Units 1,2,3 - II. Language in use, printed 154"
  }
 ]
