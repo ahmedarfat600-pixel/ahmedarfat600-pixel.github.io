@@ -4960,5 +4960,214 @@
   "sb": "119",
   "ln": 120,
   "section": "Lesson 2 Determine the meaning of words"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "q": "She ................ run fast in these high shoes. It's difficult.",
+  "o": [
+   "can",
+   "is",
+   "don't",
+   "can't"
+  ],
+  "a": 3,
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - El-Moasser Exercises"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "q": "I am ................ make this decision myself.",
+  "o": [
+   "can",
+   "able to",
+   "can't",
+   "able"
+  ],
+  "a": 1,
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - El-Moasser Exercises"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "q": "................ you able to speak French, Ali? - Yes, I am.",
+  "o": [
+   "Were",
+   "Are",
+   "Am",
+   "Do"
+  ],
+  "a": 1,
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - El-Moasser Exercises"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "q": "................ Mona clean her room every day?",
+  "o": [
+   "Is",
+   "Able to",
+   "Can",
+   "Am"
+  ],
+  "a": 2,
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - El-Moasser Exercises"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "q": "She is able ................ speak with the traffic officer.",
+  "o": [
+   "of",
+   "too",
+   "to",
+   "off"
+  ],
+  "a": 2,
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - SB, AB & Previous Exams"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "q": "I can ................ some garbage bags.",
+  "o": [
+   "bring",
+   "brought",
+   "bringing",
+   "to bring"
+  ],
+  "a": 0,
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - SB, AB & Previous Exams"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "q": "I am ................ run fast.",
+  "o": [
+   "can",
+   "able to",
+   "can't",
+   "able"
+  ],
+  "a": 1,
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - SB, AB & Previous Exams"
+ },
+ {
+  "t": "short",
+  "q": "I can ................ [playing] the guitar.",
+  "a": "play",
+  "alt": [
+   "play"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
+ },
+ {
+  "t": "short",
+  "q": "................ [Do] you able to swim?",
+  "a": "Are",
+  "alt": [
+   "Are"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
+ },
+ {
+  "t": "short",
+  "q": "Reem and Nada ................ [is] able to sing beautifully.",
+  "a": "are",
+  "alt": [
+   "are"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
+ },
+ {
+  "t": "short",
+  "q": "My parents ................ [can't] help the environment. They are very helpful.",
+  "a": "can",
+  "alt": [
+   "can"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
+ },
+ {
+  "t": "short",
+  "q": "She ................ [not can] walk to school.",
+  "a": "can't",
+  "alt": [
+   "can't"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
+ },
+ {
+  "t": "short",
+  "q": "................ [Can't] they do the research? - Yes, they can.",
+  "a": "Can",
+  "alt": [
+   "Can"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
+ },
+ {
+  "t": "short",
+  "q": "Is he able to ................ [fixed] cars very well?",
+  "a": "fix",
+  "alt": [
+   "fix"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
+ },
+ {
+  "t": "short",
+  "q": "Can a delivery person ................ [rode] motorcycles?",
+  "a": "ride",
+  "alt": [
+   "ride"
+  ],
+  "sb": "122",
+  "ln": 123,
+  "section": "Lesson 3 Pop Quiz on Language in use - Read and write the correct form of the word[s] between brackets",
+  "u": 3,
+  "l": "3"
  }
 ]
