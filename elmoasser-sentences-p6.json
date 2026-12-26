@@ -253,5 +253,77 @@
   "section": "Lesson 2 General Exercises - Correct order",
   "ln": 125,
   "no": 2
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "s": "The rose has red petals.",
+  "words": [
+   "has",
+   "rose",
+   "The",
+   "petals",
+   "red"
+  ],
+  "sb": "131",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131",
+  "section": "Lesson 3 General Exercises - Correct order",
+  "ln": 132,
+  "no": 1
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "s": "The cactus shared its water with the rose.",
+  "words": [
+   "water",
+   "The cactus",
+   "shared",
+   "its",
+   "the rose",
+   "with"
+  ],
+  "sb": "131",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131",
+  "section": "Lesson 3 General Exercises - Correct order",
+  "ln": 132,
+  "no": 2
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "s": "The cactus and the rose became friends.",
+  "words": [
+   "became",
+   "The cactus",
+   "friends",
+   "and",
+   "rose",
+   "the"
+  ],
+  "sb": "131",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131",
+  "section": "Lesson 3 General Exercises - Correct order",
+  "ln": 132,
+  "no": 3
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "s": "What did the bird do to get water ?",
+  "words": [
+   "did",
+   "What",
+   "do",
+   "get",
+   "to",
+   "the bird",
+   "water ?"
+  ],
+  "sb": "131",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131",
+  "section": "Lesson 3 General Exercises - Correct order",
+  "ln": 132,
+  "no": 4
  }
 ]

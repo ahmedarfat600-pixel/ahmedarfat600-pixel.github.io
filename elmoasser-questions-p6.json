@@ -5707,5 +5707,359 @@
   "no": 4,
   "section": "Accumulative Dictation - Lessons 1&2",
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "3",
+  "q": "The rose lived in a ................ .",
+  "o": [
+   "garden",
+   "dry desert",
+   "forest",
+   "park"
+  ],
+  "a": 1,
+  "sb": "131",
+  "ln": 132,
+  "no": 1,
+  "section": "Lesson 3 General Exercises - Reading text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "3",
+  "q": "The opposite of the underlined word \"unpleasant\" is ................ .",
+  "o": [
+   "pleasant",
+   "ugly",
+   "simple",
+   "important"
+  ],
+  "a": 0,
+  "sb": "131",
+  "ln": 132,
+  "no": 2,
+  "section": "Lesson 3 General Exercises - Reading text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "3",
+  "q": "What was the rose proud of ?",
+  "a": "",
+  "sb": "131",
+  "ln": 132,
+  "no": 3,
+  "section": "Lesson 3 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "3",
+  "q": "How did the bird get water ?",
+  "a": "",
+  "sb": "131",
+  "ln": 132,
+  "no": 4,
+  "section": "Lesson 3 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "3",
+  "q": "Give a suitable title to the text.",
+  "a": "",
+  "sb": "131",
+  "ln": 132,
+  "no": 5,
+  "section": "Lesson 3 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "3",
+  "q": "I can ................ [making] this decision myself.",
+  "a": "make",
+  "alt": [
+   "make"
+  ],
+  "sb": "131",
+  "ln": 132,
+  "no": 1,
+  "section": "Lesson 3 General Exercises - Read and write the correct form of the word[s] between brackets",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "3",
+  "q": "................ [Do] you able to plant flowers ?",
+  "a": "Are",
+  "alt": [
+   "Are"
+  ],
+  "sb": "131",
+  "ln": 132,
+  "no": 2,
+  "section": "Lesson 3 General Exercises - Read and write the correct form of the word[s] between brackets",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3, printed 131"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "3",
+  "q": "The soft, colorful parts of a flower are called ................ .",
+  "o": [
+   "thorns",
+   "petals",
+   "leaves",
+   "stems"
+  ],
+  "a": 1,
+  "sb": "132",
+  "ln": 133,
+  "no": 1,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "3",
+  "q": "................ is when something is not nice and makes you feel unhappy or uncomfortable.",
+  "o": [
+   "Enjoyable",
+   "Bright",
+   "Proud",
+   "Unpleasant"
+  ],
+  "a": 3,
+  "sb": "132",
+  "ln": 133,
+  "no": 2,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "3",
+  "q": "She is able ................ English very well.",
+  "o": [
+   "speaking",
+   "to speak",
+   "speak",
+   "speaks"
+  ],
+  "a": 1,
+  "sb": "132",
+  "ln": 133,
+  "no": 3,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "3",
+  "q": "................ you touch a cactus ? - No, I can't.",
+  "o": [
+   "Are",
+   "Will",
+   "Can",
+   "Does"
+  ],
+  "a": 2,
+  "sb": "132",
+  "ln": 133,
+  "no": 4,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "3",
+  "q": "Complete with a word from the box (said - became - soft - thirsty - cactus): In a dry desert, there lived a rose with [1] ................ red petals.",
+  "a": "soft",
+  "alt": [
+   "soft"
+  ],
+  "sb": "132",
+  "ln": 133,
+  "no": 1,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "3",
+  "q": "Complete with a word from the box (said - became - soft - thirsty - cactus): She was very proud and often made fun of the rough [2] ................ covered in sharp thorns.",
+  "a": "cactus",
+  "alt": [
+   "cactus"
+  ],
+  "sb": "132",
+  "ln": 133,
+  "no": 2,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "3",
+  "q": "Complete with a word from the box (said - became - soft - thirsty - cactus): During a very hot summer, the desert became even drier, and the rose became weak and [3] ................ .",
+  "a": "thirsty",
+  "alt": [
+   "thirsty"
+  ],
+  "sb": "132",
+  "ln": 133,
+  "no": 3,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "3",
+  "q": "Complete with a word from the box (said - became - soft - thirsty - cactus): Feeling sorry, she said sorry, and the kind cactus shared his water with her, and they [4] ................ good friends.",
+  "a": "became",
+  "alt": [
+   "became"
+  ],
+  "sb": "132",
+  "ln": 133,
+  "no": 4,
+  "section": "Lesson 3 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lesson 3 - SB, AB & Previous Exams, printed 132"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: ................ | Past: fixed",
+  "a": "fix",
+  "alt": [
+   "fix"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 1,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: cross | Past: ................",
+  "a": "crossed",
+  "alt": [
+   "crossed"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 2,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: ................ | Past: drove",
+  "a": "drive",
+  "alt": [
+   "drive"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 3,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: bring | Past: ................",
+  "a": "brought",
+  "alt": [
+   "brought"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 4,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: throw | Past: ................",
+  "a": "threw",
+  "alt": [
+   "threw"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 5,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: ................ | Past: let",
+  "a": "let",
+  "alt": [
+   "let"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 6,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: join | Past: ................",
+  "a": "joined",
+  "alt": [
+   "joined"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 7,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Write the missing form - Present: ................ | Past: suggested",
+  "a": "suggest",
+  "alt": [
+   "suggest"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 8,
+  "section": "Lessons 1&2 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
  }
 ]

@@ -104,11 +104,13 @@ function KEM({g,u,kind}){const[D0,setD0]=h.useState(null),[un,setUn]=h.useState(
       drows.map((x, i) => {
         const k = dKey(i), st = st2[k];
         return e.jsxs("div", { className: "hub-q", children: [
-          e.jsxs("div", { className: "hub-qline", children: ["إملاء تراكمي", x.sb ? " · ص " + x.sb : ""] }),
-          e.jsxs("div", { style: { display: "flex", gap: 8, alignItems: "center", marginTop: 6, flexWrap: "wrap" }, children: [
+          e.jsxs("div", { className: "hub-qline", children: ["إملاء تراكمي · " + (i + 1), x.sb ? " · ص " + x.sb : ""] }),
+          e.jsxs("div", { style: { display: "flex", gap: 8, alignItems: "center", marginTop: 6, flexWrap: "nowrap" }, children: [
             e.jsx("button", { type: "button", className: "hub-listen", onClick: () => Oe(x.word), children: "اسمع" }),
-            e.jsx("span", { style: { opacity: 0.75, fontSize: 14 }, children: x.ar || "" }),
-            e.jsx("input", { value: txt[k] || "", disabled: !!st, onChange: ev => setTxt({ ...txt, [k]: ev.target.value }), dir: "ltr", placeholder: "اكتب الكلمة", style: { flex: 1, minWidth: 120, padding: "8px 10px", borderRadius: 10, border: "2px solid #6b5ea8", background: "transparent", color: "inherit", fontSize: 15, fontFamily: "inherit" } }),
+            e.jsx("span", { style: { opacity: 0.75, fontSize: 14, flex: 1, minWidth: 0 }, children: x.ar || "" })
+          ] }),
+          e.jsxs("div", { style: { display: "flex", gap: 8, alignItems: "center", marginTop: 6, flexWrap: "nowrap" }, children: [
+            e.jsx("input", { value: txt[k] || "", disabled: !!st, onChange: ev => setTxt({ ...txt, [k]: ev.target.value }), dir: "ltr", placeholder: "اكتب الكلمة", style: { flex: "0 0 170px", width: 170, padding: "8px 10px", borderRadius: 10, border: "2px solid #6b5ea8", background: "transparent", color: "inherit", fontSize: 15, fontFamily: "inherit" } }),
             e.jsx("button", { type: "button", className: "hub-listen", disabled: !!st, onClick: () => setSt2({ ...st2, [k]: FANS(x.word, txt[k]) === 1 ? "right" : "wrong" }), children: "تحقق" })
           ] }),
           st ? e.jsx("p", { className: "hub-fb " + (st === "right" ? "ok" : "no"), dir: "ltr", children: st === "right" ? "Correct." : "Answer: " + x.word }) : null
