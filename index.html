@@ -139,7 +139,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v899';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v900';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script type="module" crossorigin src="/assets/main-b63737c1.js?v=897"></script>
@@ -2649,4 +2649,14 @@ function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
 setInterval(go,1500);go();
 })();
 </script>
-<style id="fd-light-ink">:root{--fd-inkA:#e8f7ff;--fd-inkB:#cfe9f2;--fd-inkC:#9adbe4}html:not(.dark){--fd-inkA:#2b2436;--fd-inkB:#4b4453;--fd-inkC:#41606a}</style></body></html>
+<style id="fd-light-ink">:root{--fd-inkA:#e8f7ff;--fd-inkB:#cfe9f2;--fd-inkC:#9adbe4}html:not(.dark){--fd-inkA:#2b2436;--fd-inkB:#4b4453;--fd-inkC:#41606a}</style><script id="fd-ovfix">(function(){try{if(window.__FDOVFIX)return;window.__FDOVFIX=1;
+function fix(){try{
+ if((location.hash||'').indexOf('/prim6')<0)return;
+ var sh=document.querySelectorAll('.hub-sheet');
+ for(var i=0;i<sh.length;i++){var els=sh[i].querySelectorAll('div,table,p,h3,h4,ul,ol');
+  for(var j=0;j<els.length;j++){var e=els[j];
+   if(e.scrollWidth-e.clientWidth>3&&getComputedStyle(e).overflowX==='visible'){
+    e.style.setProperty('overflow-x','auto','important');
+    e.style.setProperty('-webkit-overflow-scrolling','touch','important');}}}
+}catch(e){}}
+setInterval(fix,1500);fix();}catch(e){}})();</script></body></html>
