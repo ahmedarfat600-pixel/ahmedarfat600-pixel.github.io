@@ -142,5 +142,46 @@
    "What do you like to do in this weather ?"
   ],
   "words": 60
+ },
+ {
+  "u": 2,
+  "l": "3",
+  "ln": 88,
+  "sb": "87",
+  "section": "General Exercises on Lesson 3 - Write a paragraph",
+  "prompt": "The importance of the Nile River",
+  "elements": [
+   "How does it help people ?",
+   "What animals live in it ?"
+  ],
+  "words": 60
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "ln": 95,
+  "sb": "94",
+  "section": "General Exercises on Lessons 4&5 - Write a story",
+  "prompt": "A trip to a famous place",
+  "elements": [
+   "What did you see there ?",
+   "What did you do there ?"
+  ],
+  "words": 60
+ },
+ {
+  "u": 2,
+  "l": "4&5",
+  "ln": 93,
+  "sb": "92",
+  "section": "Lessons 4&5 Pop Quiz on Writing Skill",
+  "prompt": "A place you visited",
+  "elements": [
+   "When and where the story takes place",
+   "Who is in the story",
+   "What happens (first, next, finally)",
+   "A problem and a solution"
+  ],
+  "words": 60
  }
 ]
