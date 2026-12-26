@@ -25,10 +25,10 @@ window.addEventListener('pagehide',flush);
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
 })();
 </script>
-<script>window.__V='fasluna-v795';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+<script>window.__V='fasluna-v796';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=795"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=796"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -113,8 +113,8 @@ html{scroll-padding-top:180px}
 .sec-book-head{position:sticky!important;top:var(--fd-top,150px)!important;z-index:14!important;padding:5px 2px!important;margin:6px 2px!important}
 .sec-book-head[data-fdbg]{background:#fff0b8!important}
 .fd-dark .sec-book-head[data-fdbg]{background:#150e2e!important}
-.sec-book-head[data-fdbg]::after{content:"";position:absolute;left:0;right:0;top:100%;height:18px;background:linear-gradient(to bottom,#fff0b8,rgba(255,240,184,0));pointer-events:none}
-.fd-dark .sec-book-head[data-fdbg]::after{background:linear-gradient(to bottom,#150e2e,rgba(21,14,46,0))}
+.sec-book-head[data-fdbg]::after{content:"";position:absolute;left:-16px;right:-16px;top:100%;height:30px;background:linear-gradient(to bottom,#fff0b8 0%,#fff0b8 34%,rgba(255,240,184,0) 100%);pointer-events:none}
+.fd-dark .sec-book-head[data-fdbg]::after{background:linear-gradient(to bottom,#150e2e 0%,#150e2e 34%,rgba(21,14,46,0) 100%)}
 
 html.dark .hub-sheet textarea{background:#1b1430!important;color:#f3eeff!important;border-color:#4b3a72!important}html.dark .hub-sheet textarea::placeholder{color:#a99fc7!important}</style>
 </head><body><div id="root"></div><style id="fx-css">@keyframes fxpop{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes fxshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}@keyframes fxin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.fx-ok{animation:fxpop .45s ease}.fx-bad{animation:fxshake .4s ease}#root.fx-in{animation:fxin .28s ease-out}button:active,a:active{transform:scale(.97);transition:transform .08s}#fx-tg{position:fixed;right:10px;left:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:22px;border:2px solid #d9d2f3;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}#fx-tg svg{width:22px;height:22px}@media (prefers-reduced-motion:reduce){.fx-ok,.fx-bad,#root.fx-in{animation:none}}</style>
