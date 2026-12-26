@@ -183,5 +183,40 @@
     "blank": null
    }
   ]
+ },
+ {
+  "u": 3,
+  "l": "4",
+  "head": "Conjugation of verbs",
+  "head_ar": "تصريف الأفعال",
+  "sb": "126",
+  "section": "Lesson 4 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "admire",
+    "past": "admired",
+    "blank": null
+   },
+   {
+    "present": "dry up",
+    "past": "dried up",
+    "blank": null
+   },
+   {
+    "present": "treat",
+    "past": "treated",
+    "blank": null
+   },
+   {
+    "present": "shine",
+    "past": "shone",
+    "blank": null
+   },
+   {
+    "present": "lose",
+    "past": "lost",
+    "blank": null
+   }
+  ]
  }
 ]
