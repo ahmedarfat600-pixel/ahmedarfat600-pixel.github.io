@@ -139,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v869';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v878';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=869"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=878"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -2005,4 +2005,47 @@ window.__ROWLEVEL=function(){try{
   if(c.style.getPropertyValue('align-self')!=='stretch')c.style.setProperty('align-self','stretch','important');
   if(c.style.getPropertyValue('justify-content')!=='center')c.style.setProperty('justify-content','center','important');}
 }catch(e){}};
-setInterval(function(){window.__ROWLEVEL()},500);</script></body></html>
+setInterval(function(){window.__ROWLEVEL()},500);</script>
+<script>
+/* exam-review vocabulary sheets (printed 59, 102, 145) + chooser chip label normaliser */
+(function(){
+var SETS=[
+ {id:"ev1sheet",title:"كلمات امتحان الوحدة ١",page:"59",unit:"الوحدة ٢",
+  sub:"المفردات الخمسة عشر اللي بيطبعها الكتاب في صفحة مراجعة امتحان الوحدة، زي ما هي على الصفحة.",
+  words:["buy souvenirs","visit the ancient sites","make furniture","take photos","coral reefs","snorkel","loom","protected area","playground","harvest","accompany","fishing net","dye","salute the flag","pack schoolbags"]},
+ {id:"ev2sheet",title:"كلمات امتحان الوحدة ٢",page:"102",unit:"الوحدة ٣",
+  sub:"المفردات الخمسة عشر اللي بيطبعها الكتاب في صفحة مراجعة امتحان الوحدة، زي ما هي على الصفحة.",
+  words:["natural fertilizer","herbs","pull out","hibiscus","basil","weather","shade","wet","crocodile","tilapia","parsley","clouds","water","protect","oil"]},
+ {id:"ev3sheet",title:"كلمات امتحان الوحدة ٣",page:"145",unit:"الوحدة ٤",
+  sub:"المفردات الخمسة عشر اللي بيطبعها الكتاب في صفحة مراجعة امتحان الوحدة، زي ما هي على الصفحة.",
+  words:["community","vehicles","cactus","mechanic","garbage bags","petals","paramedic","tailor","treat","traffic officer","thorns","award","street cleaner","peck","nanoscience"]}
+];
+function pic(w){var m=window.__BOOKPIC||{};var c=[w,w+"s",w.replace(/s$/,""),w.replace(/\bthe\b\s*/g,"")];if(w==="pack schoolbags")c.push("pack schoolbag");if(w==="playground")c.push("play in the playground");if(w==="loom")c.push("looms");for(var i=0;i<c.length;i++){if(m[c[i]])return m[c[i]]}var nm=function(x){return String(x).toLowerCase().replace(/\bthe\b\s*/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim().replace(/s$/,"")};var n=nm(w);for(var k in m){if(nm(k)===n)return m[k]}return ""}
+function mk(st){var s=document.createElement("div");s.className="hub-sheet hub-orange";s.id=st.id;s.style.marginTop="16px";
+ var h=document.createElement("h3");h.className="hub-h";h.textContent=st.title;
+ var sp=document.createElement("span");sp.className="hub-badge";sp.style.cssText="background:#e8590c;color:#fff;font-size:12px;margin-inline-start:6px";sp.textContent="ص "+st.page;h.appendChild(sp);
+ var pn=document.createElement("p");pn.className="fpara";pn.textContent=st.sub;
+ var g=document.createElement("div");g.className="hub-cards";g.style.cssText="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:stretch";
+ st.words.forEach(function(w){
+  var c=document.createElement("div");c.className="hub-card hub-orange";c.style.cssText="display:flex;flex-direction:column;align-items:stretch;align-self:stretch;height:auto;justify-content:center";
+  var f=document.createElement("button");f.type="button";f.className="hub-card-face";f.style.cssText="display:flex;flex-direction:column;align-items:stretch;width:100%;border:0;background:transparent";
+  var src=pic(w);
+  if(src){var im=document.createElement("img");im.className="ev-pic";im.src=src;im.alt="";im.style.cssText="display:block;width:100%;height:auto;max-height:none;aspect-ratio:1.52;margin:0 0 6px;object-fit:contain;background:transparent;border-radius:10px;order:2";f.appendChild(im)}
+  var en=document.createElement("bdi");en.dir="ltr";en.className="hub-word";en.style.cssText="min-height:0;order:1;text-align:center";en.textContent=w;
+  f.appendChild(en);
+  var l=document.createElement("button");l.type="button";l.className="hub-listen";l.style.cssText="order:3;margin-top:6px";l.textContent="اسمع";
+  l.addEventListener("click",function(ev0){try{ev0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(w)}catch(e){}});
+  f.appendChild(l);c.appendChild(f);g.appendChild(c)});
+ s.appendChild(h);s.appendChild(pn);s.appendChild(g);return s}
+function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
+ var hs=document.querySelectorAll("h3.hub-h");
+ SETS.forEach(function(st){
+  var anchor=null;for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf(st.unit)>-1){anchor=hs[i];break}}
+  if(!anchor)return;
+  var el=document.getElementById(st.id);
+  if(el){if(el.nextElementSibling!==anchor)anchor.parentNode.insertBefore(el,anchor);return}
+  anchor.parentNode.insertBefore(mk(st),anchor)})}catch(e){}}
+setInterval(go,1500);go();
+})();
+</script>
+</body></html>
