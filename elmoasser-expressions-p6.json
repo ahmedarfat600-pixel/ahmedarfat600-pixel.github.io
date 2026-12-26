@@ -1,1 +1,245 @@
-[{"u": 1, "guide_page": 26, "en": "do activities", "ar": "يمارس أنشطة", "l": "1", "ln": 27, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 1, "guide_page": 26, "en": "smile for the camera", "ar": "يبتسم للكاميرا", "l": "1", "ln": 27, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 1, "guide_page": 26, "en": "play with drums", "ar": "يعزف على الطبول", "l": "1", "ln": 27, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 1, "guide_page": 26, "en": "with Arabic designs", "ar": "ذات تصميمات عربية", "l": "1", "ln": 27, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 1, "guide_page": 26, "en": "walk through", "ar": "يمشي عبر", "l": "1", "ln": 27, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 1, "guide_page": 26, "en": "for a few minutes", "ar": "لدقائق قليلة", "l": "1", "ln": 27, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 1, "guide_page": 30, "en": "in the south of Sinai", "ar": "في جنوب سيناء", "l": "2", "ln": 31, "section": "Lesson 2 Important expressions and prepositions"}, {"u": 1, "guide_page": 30, "en": "known for", "ar": "معروف بـ", "l": "2", "ln": 31, "section": "Lesson 2 Important expressions and prepositions"}, {"u": 1, "guide_page": 30, "en": "home to", "ar": "موطن لـ", "l": "2", "ln": 31, "section": "Lesson 2 Important expressions and prepositions"}, {"u": 1, "guide_page": 30, "en": "follow the rules", "ar": "يتبع القواعد", "l": "2", "ln": 31, "section": "Lesson 2 Important expressions and prepositions"}, {"u": 1, "guide_page": 45, "en": "get dressed", "ar": "يرتدي الملابس", "l": "4&5", "ln": 46, "section": "Lessons 4&5 Important expressions and prepositions"}, {"u": 1, "guide_page": 45, "en": "stand in line", "ar": "يقف في طابور", "l": "4&5", "ln": 46, "section": "Lessons 4&5 Important expressions and prepositions"}, {"u": 1, "guide_page": 45, "en": "at noon", "ar": "في وقت الظهيرة", "l": "4&5", "ln": 46, "section": "Lessons 4&5 Important expressions and prepositions"}, {"u": 1, "guide_page": 45, "en": "a bit tricky", "ar": "صعبة إلى حد ما", "l": "4&5", "ln": 46, "section": "Lessons 4&5 Important expressions and prepositions"}, {"u": 1, "guide_page": 45, "en": "try my best", "ar": "ابذل ما بوسعي", "l": "4&5", "ln": 46, "section": "Lessons 4&5 Important expressions and prepositions"}, {"u": 1, "guide_page": 45, "en": "Bye for now.", "ar": "إلى اللقاء الآن.", "l": "4&5", "ln": 46, "section": "Lessons 4&5 Important expressions and prepositions"}, {"u": 2, "guide_page": 69, "en": "good for health", "ar": "جيد للصحة", "l": "1", "ln": 70, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 2, "guide_page": 69, "en": "take time", "ar": "يستغرق وقتًا", "l": "1", "ln": 70, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 2, "guide_page": 69, "en": "look incredible", "ar": "تبدو مذهلة", "l": "1", "ln": 70, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 2, "guide_page": 69, "en": "check for", "ar": "يتأكد من وجود", "l": "1", "ln": 70, "section": "Lesson 1 Important expressions and prepositions"}, {"u": 2, "guide_page": 69, "en": "since ancient times", "ar": "منذ العصور القديمة", "l": "1", "ln": 70, "section": "Lesson 1 Important expressions and prepositions"}]
+[
+ {
+  "u": 1,
+  "guide_page": 26,
+  "en": "do activities",
+  "ar": "يمارس أنشطة",
+  "l": "1",
+  "ln": 27,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 26,
+  "en": "smile for the camera",
+  "ar": "يبتسم للكاميرا",
+  "l": "1",
+  "ln": 27,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 26,
+  "en": "play with drums",
+  "ar": "يعزف على الطبول",
+  "l": "1",
+  "ln": 27,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 26,
+  "en": "with Arabic designs",
+  "ar": "ذات تصميمات عربية",
+  "l": "1",
+  "ln": 27,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 26,
+  "en": "walk through",
+  "ar": "يمشي عبر",
+  "l": "1",
+  "ln": 27,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 26,
+  "en": "for a few minutes",
+  "ar": "لدقائق قليلة",
+  "l": "1",
+  "ln": 27,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 30,
+  "en": "in the south of Sinai",
+  "ar": "في جنوب سيناء",
+  "l": "2",
+  "ln": 31,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 30,
+  "en": "known for",
+  "ar": "معروف بـ",
+  "l": "2",
+  "ln": 31,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 30,
+  "en": "home to",
+  "ar": "موطن لـ",
+  "l": "2",
+  "ln": 31,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 30,
+  "en": "follow the rules",
+  "ar": "يتبع القواعد",
+  "l": "2",
+  "ln": 31,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 45,
+  "en": "get dressed",
+  "ar": "يرتدي الملابس",
+  "l": "4&5",
+  "ln": 46,
+  "section": "Lessons 4&5 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 45,
+  "en": "stand in line",
+  "ar": "يقف في طابور",
+  "l": "4&5",
+  "ln": 46,
+  "section": "Lessons 4&5 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 45,
+  "en": "at noon",
+  "ar": "في وقت الظهيرة",
+  "l": "4&5",
+  "ln": 46,
+  "section": "Lessons 4&5 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 45,
+  "en": "a bit tricky",
+  "ar": "صعبة إلى حد ما",
+  "l": "4&5",
+  "ln": 46,
+  "section": "Lessons 4&5 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 45,
+  "en": "try my best",
+  "ar": "ابذل ما بوسعي",
+  "l": "4&5",
+  "ln": 46,
+  "section": "Lessons 4&5 Important expressions and prepositions"
+ },
+ {
+  "u": 1,
+  "guide_page": 45,
+  "en": "Bye for now.",
+  "ar": "إلى اللقاء الآن.",
+  "l": "4&5",
+  "ln": 46,
+  "section": "Lessons 4&5 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 69,
+  "en": "good for health",
+  "ar": "جيد للصحة",
+  "l": "1",
+  "ln": 70,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 69,
+  "en": "take time",
+  "ar": "يستغرق وقتًا",
+  "l": "1",
+  "ln": 70,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 69,
+  "en": "look incredible",
+  "ar": "تبدو مذهلة",
+  "l": "1",
+  "ln": 70,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 69,
+  "en": "check for",
+  "ar": "يتأكد من وجود",
+  "l": "1",
+  "ln": 70,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 69,
+  "en": "since ancient times",
+  "ar": "منذ العصور القديمة",
+  "l": "1",
+  "ln": 70,
+  "section": "Lesson 1 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 74,
+  "en": "full of dark clouds",
+  "ar": "مليء بالغيوم الداكنة",
+  "l": "2",
+  "ln": 75,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 74,
+  "en": "rain heavily",
+  "ar": "تمطر بغزارة",
+  "l": "2",
+  "ln": 75,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 74,
+  "en": "clear sky",
+  "ar": "سماء صافية",
+  "l": "2",
+  "ln": 75,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 74,
+  "en": "stay indoors",
+  "ar": "يبقى بالداخل",
+  "l": "2",
+  "ln": 75,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 74,
+  "en": "write back soon",
+  "ar": "عاود الكتابة قريبًا",
+  "l": "2",
+  "ln": 75,
+  "section": "Lesson 2 Important expressions and prepositions"
+ },
+ {
+  "u": 2,
+  "guide_page": 74,
+  "en": "check the weather",
+  "ar": "التحقق من الطقس",
+  "l": "2",
+  "ln": 75,
+  "section": "Lesson 2 Important expressions and prepositions"
+ }
+]
