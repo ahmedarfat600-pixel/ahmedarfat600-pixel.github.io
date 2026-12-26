@@ -139,10 +139,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v894';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v895';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=894"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=895"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -2358,6 +2358,14 @@ setInterval(go,1500);go();
 /* Unit 4 Lesson 1 general exercises, printed 160: the El-Moasser exercises for the lesson. */
 (function(){
 window.__U4EX=1;
+function reveal(ans){
+ var wrap=el("div","margin-top:2px");
+ var a=el("div","font-size:13px;line-height:1.8;color:#7ee0e8;font-weight:700;display:none",ans);a.dir="ltr";a.style.textAlign="left";
+ var b=el("button","padding:3px 10px;border-radius:8px;border:1px solid rgba(126,224,232,.5);background:rgba(255,255,255,.05);color:#7ee0e8;font-size:12px;font-weight:700","\u25be");
+ b.type="button";
+ b.addEventListener("click",function(){if(a.style.display==="none"){a.style.display="block";b.style.display="none"}});
+ wrap.appendChild(b);wrap.appendChild(a);return wrap}
+
 function optButtons(choices,correct){
  var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
  var btns=[];
@@ -2434,22 +2442,46 @@ function mk(){
  var bx=el("div","display:flex;flex-wrap:wrap;gap:6px;direction:ltr;margin:2px 0 8px");
  BOXW.forEach(function(w){bx.appendChild(el("span","background:rgba(255,255,255,.08);border-radius:8px;padding:2px 8px;font-size:12.5px;color:#e8f7ff",w))});
  b3.appendChild(bx);
+ var blankN=0;
  TEXT.forEach(function(r){
-  var line=el("div","font-size:13.5px;line-height:1.95;color:#e8f7ff;margin:4px 0");line.dir="ltr";line.style.textAlign="left";
+  var line=el("div","font-size:13.5px;line-height:2.1;color:#e8f7ff;margin:4px 0");line.dir="ltr";line.style.textAlign="left";
   line.appendChild(el("span","",r[0]));
-  line.appendChild(el("span","color:#ffd166;font-weight:700",r[1]));
+  var slot=el("span","display:inline-flex;gap:4px;align-items:center;vertical-align:middle;margin:0 4px");
+  var num=++blankN;
+  var bk=el("button","min-width:74px;padding:2px 8px;border-radius:7px;border:1px dashed rgba(126,224,232,.6);background:rgba(255,255,255,.05);color:#7ee0e8;font-size:12.5px;font-weight:700","("+num+")");
+  bk.type="button";
+  var chips=el("div","display:none;flex-wrap:wrap;gap:4px;margin:4px 0;direction:ltr");
+  var mk=el("span","font-size:12px;font-weight:700","");
+  var done=false;
+  BOXW.forEach(function(w){
+   var c=el("button","padding:2px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:#e8f7ff;font-size:12px",w);
+   c.type="button";
+   c.addEventListener("click",function(){
+    if(done)return;done=true;chips.style.display="none";
+    var right=(w===r[1]);
+    bk.textContent=w;
+    bk.style.borderStyle="solid";
+    bk.style.background=right?"rgba(126,224,232,.18)":"rgba(255,107,107,.16)";
+    bk.style.borderColor=right?"rgba(126,224,232,.55)":"rgba(255,107,107,.5)";
+    bk.style.color=right?"#7ee0e8":"#ff8787";
+    if(right){mk.textContent="\u2713";mk.style.color="#7ee0e8"}
+    else{mk.textContent="\u2717 "+r[1];mk.style.color="#ff8787"}});
+   chips.appendChild(c)});
+  bk.addEventListener("click",function(){if(!done)chips.style.display=(chips.style.display==="none"?"flex":"none")});
+  slot.appendChild(bk);slot.appendChild(mk);
+  line.appendChild(slot);
   line.appendChild(el("span","",r[2]));
-  b3.appendChild(line)});
+  b3.appendChild(line);b3.appendChild(chips)});
  s.appendChild(b3);
  var b4=box();b4.appendChild(exhead(4,"Put the words in the correct order to make sentences."));
  ORD.forEach(function(r,i){
   b4.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
-  b4.appendChild(ltr(r[1],"font-size:13px;line-height:1.8;color:#ffd166;font-weight:700"))});
+  b4.appendChild(reveal(r[1]))});
  s.appendChild(b4);
  var b5=box();b5.appendChild(exhead(5,"Punctuate the following."));
  PUN.forEach(function(r,i){
   b5.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
-  b5.appendChild(ltr(r[1],"font-size:13px;line-height:1.8;color:#ffd166;font-weight:700"))});
+  b5.appendChild(reveal(r[1]))});
  s.appendChild(b5);
  return s}
 function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
@@ -2460,6 +2492,80 @@ function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
  var e=document.getElementById("u4ex160");if(!e){e=mk()}
  if(cont.lastElementChild!==e||e.parentElement!==cont)cont.appendChild(e);
 }catch(err){window.__U4EXERR=String(err&&err.stack||err)}}
+setInterval(go,1500);go();
+})();
+</script>
+
+<script>
+/* Unit 4 Lesson 1 general exercises, printed 161: SB, AB and previous exams. */
+(function(){
+window.__U4EX2=1;
+var TXT="Energy is something we all need every day to light our homes, cook, watch TV, and charge our phones. In Egypt, we use electricity, gas, and solar power. But energy is not endless, so we must use it wisely. Some energy comes from nature, like solar and wind, which are clean and do not pollute. Egypt has lots of sunshine, so using more solar panels saves money and helps the planet. Other energy types, like oil and gas, can harm the Earth. We can save energy by turning off lights and devices when not in use and walking or biking short distances. Wasting energy causes climate change, which affects animals and their homes. Small daily actions can make a big difference.";
+var MC=[["The main idea of the text is how to","energy.",["waste","save","lose","sell"],1],
+        ["The underlined word \u0022pollute\u0022 means \u0022","\u0022.",["make dirty","make bright","make quiet","make strong"],0]];
+var OPEN=["What types of energy do people use in Egypt?","How can we save energy at home or outside?","How does wasting energy affect the Earth and animals?"];
+var ORD=[["did – use – Egyptians – What – the Ancient – materials ?","What materials did the Ancient Egyptians use?",1],
+         ["is – buildings – modern – Stone – in – used.","Stone is used in modern buildings.",1]];
+function el(t,css,txt){var e=document.createElement(t);if(css)e.style.cssText=css;if(txt!=null)e.textContent=txt;return e}
+function ltr(t,css){var e=el("div",css||"",t);e.dir="ltr";e.style.textAlign="left";return e}
+function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
+function exhead(n,txt){var h=el("div","display:flex;gap:8px;align-items:baseline;margin-bottom:8px");
+ h.appendChild(el("span","font-weight:800;color:#0b7285;background:#7ee0e8;border-radius:8px;padding:1px 8px;font-size:13px",String(n)));
+ var t=el("span","font-weight:800;color:#e8f7ff;font-size:14px;text-align:left;flex:1",txt);t.dir="ltr";
+ h.appendChild(t);return h}
+function optButtons(choices,correct){
+ var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
+ var btns=[];
+ choices.forEach(function(c,j){
+  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;text-align:left;width:100%");
+  b.type="button";b.dir="ltr";
+  b.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
+  b.appendChild(el("span","",c));
+  b.appendChild(el("span","margin-inline-start:auto",""));
+  b.addEventListener("click",function(){
+   if(g.__done)return;g.__done=1;
+   btns.forEach(function(x,i){
+    if(i===correct){x.style.background="rgba(126,224,232,.18)";x.style.borderColor="rgba(126,224,232,.55)";x.style.color="#7ee0e8";x.style.fontWeight="700";x.lastChild.textContent="\u2713";x.lastChild.style.color="#7ee0e8"}});
+   if(j!==correct){b.style.background="rgba(255,107,107,.16)";b.style.borderColor="rgba(255,107,107,.5)";b.style.color="#ff8787";b.lastChild.textContent="\u2717";b.lastChild.style.color="#ff8787"}});
+  btns.push(b);g.appendChild(b)});
+ return g}
+function mk(){
+ var s=el("div");s.className="hub-sheet hub-teal";s.id="u4ex161";s.style.marginTop="16px";
+ var h=el("h3","","تدريبات درس ١ · ص 161");h.className="hub-h";
+ var p=el("p","","صفحة تدريبات كتاب الطالب والتقييمات والاختبارات السابقة زي ما هي مطبوعة، والتصحيح بعد ما تختار.");p.className="fpara";
+ s.appendChild(h);s.appendChild(p);
+ var b1=box();b1.appendChild(exhead(1,"Read the text and answer the questions:"));
+ var t=el("div","font-size:13.5px;line-height:2;color:#e8f7ff;margin-bottom:8px");t.dir="ltr";t.style.textAlign="left";t.textContent=TXT;b1.appendChild(t);
+ b1.appendChild(ltr("A. Choose the correct answer from a, b, c or d.","font-weight:800;color:#7ee0e8;font-size:13px;margin:8px 0 2px"));
+ MC.forEach(function(q,i){
+  b1.appendChild(ltr((i+1)+". "+q[0]+" ............ "+(q[1]||""),"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
+  b1.appendChild(optButtons(q[2],q[3]))});
+ b1.appendChild(ltr("B. Answer the following questions.","font-weight:800;color:#7ee0e8;font-size:13px;margin:10px 0 2px"));
+ OPEN.forEach(function(q,i){b1.appendChild(ltr((i+3)+". "+q,"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0"))});
+ s.appendChild(b1);
+ var b2=box();b2.appendChild(exhead(2,"Put the words in the correct order to make sentences."));
+ ORD.forEach(function(r,i){
+  b2.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
+  var ans=el("div","font-size:13px;line-height:1.8;color:#7ee0e8;font-weight:700;display:none");ans.dir="ltr";ans.style.textAlign="left";ans.textContent=r[1];
+  var b=el("button","margin-top:2px;padding:3px 10px;border-radius:8px;border:1px solid rgba(126,224,232,.5);background:rgba(255,255,255,.05);color:#7ee0e8;font-size:12px;font-weight:700","\u25be");
+  b.type="button";
+  b.addEventListener("click",function(){if(ans.style.display==="none"){ans.style.display="block";b.style.display="none"}});
+  b2.appendChild(b);b2.appendChild(ans)});
+ s.appendChild(b2);
+ var b3=box();b3.appendChild(exhead(3,"Write a paragraph of SIXTY (60) words using the words below."));
+ b3.appendChild(ltr("Materials in Ancient Egypt","font-weight:700;color:#e8f7ff;font-size:13.5px;margin:2px 0"));
+ b3.appendChild(ltr("Guiding elements :","font-size:13px;color:#cfe9f2;margin:4px 0 2px"));
+ b3.appendChild(ltr("\u2022 used in        \u2022 fields","font-size:13px;color:#cfe9f2"));
+ s.appendChild(b3);
+ return s}
+function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
+ var hs=document.querySelectorAll("h3.hub-h"),u4=null;
+ for(var i=0;i<hs.length;i++){if((hs[i].textContent||"").indexOf("الوحدة ٤")>=0){u4=hs[i];break}}
+ if(!u4)return;
+ var cont=u4.parentElement;if(!cont)return;
+ var e=document.getElementById("u4ex161");if(!e){e=mk()}
+ if(cont.lastElementChild!==e||e.parentElement!==cont)cont.appendChild(e);
+}catch(err){window.__U4EX2ERR=String(err&&err.stack||err)}}
 setInterval(go,1500);go();
 })();
 </script>
