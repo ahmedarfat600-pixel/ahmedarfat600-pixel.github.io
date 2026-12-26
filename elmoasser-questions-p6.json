@@ -5389,5 +5389,323 @@
   "ln": 130,
   "section": "Lesson 3 Demonstrate understanding of specific details",
   "no": 2
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "2",
+  "q": "The garbage near the park looks ................ .",
+  "o": [
+   "safe",
+   "good",
+   "terrible",
+   "nice"
+  ],
+  "a": 2,
+  "sb": "123",
+  "ln": 124,
+  "no": 1,
+  "section": "Lesson 2 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "2",
+  "q": "We must stop ................ water. It's important to do that.",
+  "o": [
+   "solving",
+   "helping",
+   "making",
+   "wasting"
+  ],
+  "a": 3,
+  "sb": "123",
+  "ln": 124,
+  "no": 2,
+  "section": "Lesson 2 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "2",
+  "q": "Sara ................ able to solve some problems.",
+  "o": [
+   "can",
+   "is",
+   "could",
+   "can't"
+  ],
+  "a": 1,
+  "sb": "123",
+  "ln": 124,
+  "no": 3,
+  "section": "Lesson 2 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "2",
+  "q": "Can you ................ your grandparents today ?",
+  "o": [
+   "visit",
+   "visited",
+   "visiting",
+   "visits"
+  ],
+  "a": 0,
+  "sb": "123",
+  "ln": 124,
+  "no": 4,
+  "section": "Lesson 2 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "2",
+  "q": "The main idea of this text is about ................ .",
+  "o": [
+   "How to grow flowers",
+   "How a community worked to fix a garden",
+   "How to make fences",
+   "How to break fences"
+  ],
+  "a": 1,
+  "sb": "123",
+  "ln": 124,
+  "no": 1,
+  "section": "Lesson 2 General Exercises - Reading text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "2",
+  "q": "Some parents helped with ................ .",
+  "o": [
+   "pulling weeds",
+   "planting flowers",
+   "fixing the fences",
+   "visiting the garden"
+  ],
+  "a": 2,
+  "sb": "123",
+  "ln": 124,
+  "no": 2,
+  "section": "Lesson 2 General Exercises - Reading text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "2",
+  "q": "What problem did the community garden have?",
+  "a": "",
+  "sb": "123",
+  "ln": 124,
+  "no": 3,
+  "section": "Lesson 2 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "2",
+  "q": "What was the first thing the children did to help the garden?",
+  "a": "",
+  "sb": "123",
+  "ln": 124,
+  "no": 4,
+  "section": "Lesson 2 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "2",
+  "q": "How did the garden change after everyone helped?",
+  "a": "",
+  "sb": "123",
+  "ln": 124,
+  "no": 5,
+  "section": "Lesson 2 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete with a word from the box (help - problems - traffic - clean - signs): Our town has some challenges. We have problems with [1] ................ and waste.",
+  "a": "traffic",
+  "alt": [
+   "traffic"
+  ],
+  "sb": "124",
+  "ln": 125,
+  "no": 1,
+  "section": "Lesson 2 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete with a word from the box (help - problems - traffic - clean - signs): We need to [2] ................ the streets.",
+  "a": "clean",
+  "alt": [
+   "clean"
+  ],
+  "sb": "124",
+  "ln": 125,
+  "no": 2,
+  "section": "Lesson 2 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete with a word from the box (help - problems - traffic - clean - signs): We can also make [3] ................ that tell people to drive slowly.",
+  "a": "signs",
+  "alt": [
+   "signs"
+  ],
+  "sb": "124",
+  "ln": 125,
+  "no": 3,
+  "section": "Lesson 2 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete with a word from the box (help - problems - traffic - clean - signs): Everyone can [4] ................ to make our community better.",
+  "a": "help",
+  "alt": [
+   "help"
+  ],
+  "sb": "124",
+  "ln": 125,
+  "no": 4,
+  "section": "Lesson 2 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "................ [Do] they able to tidy the flat?",
+  "a": "Are",
+  "alt": [
+   "Are"
+  ],
+  "sb": "124",
+  "ln": 125,
+  "no": 1,
+  "section": "Lesson 2 General Exercises - SB, AB & Previous Exams - Read and write the correct form of the word[s] between brackets",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "We can't ................ [crossed] the road safely in the morning.",
+  "a": "cross",
+  "alt": [
+   "cross"
+  ],
+  "sb": "124",
+  "ln": 125,
+  "no": 2,
+  "section": "Lesson 2 General Exercises - SB, AB & Previous Exams - Read and write the correct form of the word[s] between brackets",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "2",
+  "q": "Punctuate: what can we do to stop wasting water",
+  "a": "What can we do to stop wasting water?",
+  "sb": "124",
+  "ln": 125,
+  "no": 1,
+  "section": "Lesson 2 General Exercises - Punctuate",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "punct",
+  "u": 3,
+  "l": "2",
+  "q": "Punctuate: let's help our community",
+  "a": "Let's help our community.",
+  "sb": "124",
+  "ln": 125,
+  "no": 2,
+  "section": "Lesson 2 General Exercises - Punctuate",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete using the words from the box (community - garbage bags - Emergency - Vehicles): ................ are things that people use to travel, like cars, buses, and bikes.",
+  "a": "Vehicles",
+  "alt": [
+   "Vehicles"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 1,
+  "section": "Accumulative Dictation - Lessons 1&2",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete using the words from the box (community - garbage bags - Emergency - Vehicles): A / An ................ is a group of people who live or work together in the same place.",
+  "a": "community",
+  "alt": [
+   "community"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 2,
+  "section": "Accumulative Dictation - Lessons 1&2",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete using the words from the box (community - garbage bags - Emergency - Vehicles): A / An ................ is a sudden situation that needs quick help.",
+  "a": "Emergency",
+  "alt": [
+   "Emergency"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 3,
+  "section": "Accumulative Dictation - Lessons 1&2",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "2",
+  "q": "Complete using the words from the box (community - garbage bags - Emergency - Vehicles): We put trash in ................ before taking it outside.",
+  "a": "garbage bags",
+  "alt": [
+   "garbage bags"
+  ],
+  "sb": "125",
+  "ln": 126,
+  "no": 4,
+  "section": "Accumulative Dictation - Lessons 1&2",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
  }
 ]

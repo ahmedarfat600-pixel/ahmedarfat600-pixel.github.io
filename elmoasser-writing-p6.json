@@ -255,5 +255,20 @@
   ],
   "words": 60,
   "model": "There are many herbs in our garden. Herbs like basil, mint, and parsley grow well with care. These herbs are used in many Egyptian dishes. Some add flavor, and others are good for health. Grandpa grows hibiscus and jasmine. Hibiscus is used to make a tasty drink, and jasmine smells nice at night. Growing herbs takes time and hard work. Plants need water, sunlight, and care every day to grow well."
+ },
+ {
+  "u": 3,
+  "l": "2",
+  "ln": 125,
+  "sb": "124",
+  "section": "Lesson 2 General Exercises - Write a paragraph",
+  "prompt": "A problem in your neighborhood",
+  "elements": [
+   "garbage",
+   "terrible"
+  ],
+  "words": 60,
+  "model": "",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124"
  }
 ]

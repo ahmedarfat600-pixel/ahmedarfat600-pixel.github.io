@@ -218,5 +218,56 @@
     "blank": null
    }
   ]
+ },
+ {
+  "u": 3,
+  "l": "2",
+  "head": "Conjugation of verbs",
+  "head_ar": "تصريف الأفعال",
+  "sb": "125",
+  "section": "Accumulative Dictation - Lessons 1&2 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "fix",
+    "past": "fixed",
+    "blank": null
+   },
+   {
+    "present": "cross",
+    "past": "crossed",
+    "blank": null
+   },
+   {
+    "present": "drive",
+    "past": "drove",
+    "blank": null
+   },
+   {
+    "present": "bring",
+    "past": "brought",
+    "blank": null
+   },
+   {
+    "present": "throw",
+    "past": "threw",
+    "blank": null
+   },
+   {
+    "present": "let",
+    "past": "let",
+    "blank": null
+   },
+   {
+    "present": "join",
+    "past": "joined",
+    "blank": null
+   },
+   {
+    "present": "suggest",
+    "past": "suggested",
+    "blank": null
+   }
+  ],
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
  }
 ]

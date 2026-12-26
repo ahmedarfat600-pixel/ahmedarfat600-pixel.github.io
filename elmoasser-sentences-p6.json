@@ -217,5 +217,41 @@
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide",
   "section": "Lesson 1 General Exercises - Correct order",
   "ln": 116
+ },
+ {
+  "u": 3,
+  "l": "2",
+  "s": "Hassan is able to speak English very well.",
+  "words": [
+   "is",
+   "speak",
+   "well",
+   "Hassan",
+   "English",
+   "able to",
+   "very"
+  ],
+  "sb": "124",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124",
+  "section": "Lesson 2 General Exercises - Correct order",
+  "ln": 125,
+  "no": 1
+ },
+ {
+  "u": 3,
+  "l": "2",
+  "s": "She is able to draw beautifully.",
+  "words": [
+   "able to",
+   "She",
+   "draw",
+   "is",
+   "beautifully"
+  ],
+  "sb": "124",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lesson 2 General Exercises, printed 123-124",
+  "section": "Lesson 2 General Exercises - Correct order",
+  "ln": 125,
+  "no": 2
  }
 ]
