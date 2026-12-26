@@ -218,5 +218,46 @@
     "blank": null
    }
   ]
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "head": "Conjugation of verbs",
+  "head_ar": "تصريف الأفعال",
+  "sb": "133",
+  "section": "Lessons 4&5 Conjugation of verbs",
+  "pairs": [
+   {
+    "present": "donate",
+    "past": "donated",
+    "blank": null
+   },
+   {
+    "present": "treat",
+    "past": "treated",
+    "blank": null
+   },
+   {
+    "present": "detect",
+    "past": "detected",
+    "blank": null
+   },
+   {
+    "present": "fight",
+    "past": "fought",
+    "blank": null
+   },
+   {
+    "present": "throw away",
+    "past": "threw away",
+    "blank": null
+   },
+   {
+    "present": "feed",
+    "past": "fed",
+    "blank": null
+   }
+  ],
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 133"
  }
 ]
