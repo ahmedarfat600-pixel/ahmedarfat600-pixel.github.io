@@ -139,7 +139,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v897';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v899';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script type="module" crossorigin src="/assets/main-b63737c1.js?v=897"></script>
@@ -2098,7 +2098,7 @@ function langSheet(){
  var s=head("مراجعة الوحدات ١-٣ · اللغة","154","القواعد الثلاثة زي ما بيطبعها الكتاب في صفحة المراجعة، بجدولها وأمثلتها.");
  L.forEach(function(g){
   var box=document.createElement("div");box.className="hub-card hub-teal";box.style.cssText="display:block;padding:12px;margin-top:12px";
-  var h=document.createElement("div");h.style.cssText="font-weight:800;font-size:16px;color:#e8f7ff";h.textContent=g[0];box.appendChild(h);
+  var h=document.createElement("div");h.style.cssText="font-weight:800;font-size:16px;color:var(--fd-inkA)";h.textContent=g[0];box.appendChild(h);
   var ha=document.createElement("div");ha.style.cssText="font-size:13px;opacity:.85;margin:4px 0 8px";ha.textContent=g[1];box.appendChild(ha);
   g[2].forEach(function(r){
    var row=document.createElement("div");row.style.cssText="display:grid;grid-template-columns:auto 1fr;gap:8px;padding:7px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.7";
@@ -2140,8 +2140,8 @@ var PTS=[["carve – statues","Ancient Egyptians carved statues from granite.","
 ["gold – jewelry","They used gold and small colorful stones to make jewelry.","استخدموا الذهب والأحجار الصغيرة الملونة لصنع المجوهرات."]];
 function el(t,css,txt){var e=document.createElement(t);if(css)e.style.cssText=css;if(txt!=null)e.textContent=txt;return e}
 function blockHead(en,ar){
- var h=el("div","margin:0 0 2px;font-weight:800;font-size:15px;color:#e8f7ff;line-height:1.6",ar);
- var e2=el("div","font-size:12.5px;color:#9adbe4;margin:0 0 8px;line-height:1.6",en);
+ var h=el("div","margin:0 0 2px;font-weight:800;font-size:15px;color:var(--fd-inkA);line-height:1.6",ar);
+ var e2=el("div","font-size:12.5px;color:var(--fd-inkC);margin:0 0 8px;line-height:1.6",en);
  var w=el("div");w.appendChild(h);w.appendChild(e2);return w}
 function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
 function row2(a,b){var r=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.7");r.appendChild(a);r.appendChild(b);return r}
@@ -2154,18 +2154,18 @@ function mk(){
  p.className="fpara";s.appendChild(h);s.appendChild(p);
  /* 1 conjugation */
  var b1=box();b1.appendChild(blockHead("Conjugation of verbs · Regular","تصريف الأفعال"));
- var hr=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 0 4px;font-size:12px;color:#9adbe4;font-weight:700;direction:ltr");
+ var hr=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 0 4px;font-size:12px;color:var(--fd-inkC);font-weight:700;direction:ltr");
  hr.appendChild(ltr("Present"));hr.appendChild(ltr("Past"));b1.appendChild(hr);
  CONJ.forEach(function(r){
   var a=el("div","display:flex;flex-direction:column;gap:1px");
-  var w=ltr(r[0],"font-weight:700;color:#e8f7ff");var g=el("span","font-size:12px;opacity:.8",r[1]);
+  var w=ltr(r[0],"font-weight:700;color:var(--fd-inkA)");var g=el("span","font-size:12px;opacity:.8",r[1]);
   a.appendChild(w);a.appendChild(g);
   var rw=row2(a,ltr(r[2],"color:#ffd166;font-weight:700"));rw.dir="ltr";b1.appendChild(rw)});
  s.appendChild(b1);
  /* 2 expressions */
  var b2=box();b2.appendChild(blockHead("Important expressions and prepositions","تعبيرات وحروف جر هامة"));
  EXPR.forEach(function(r){
-  var a=ltr(r[0],"font-weight:700;color:#e8f7ff");
+  var a=ltr(r[0],"font-weight:700;color:var(--fd-inkA)");
   var g=el("div","text-align:right;opacity:.85",r[1]);
   b2.appendChild(row2(a,g))});
  s.appendChild(b2);
@@ -2174,7 +2174,7 @@ function mk(){
  DEFS.forEach(function(r){
   var r2=el("div","padding:8px 0;border-top:1px solid rgba(255,255,255,.12);line-height:1.7");
   r2.appendChild(ltr(r[0],"font-weight:800;color:#ffd166;font-size:14.5px"));
-  r2.appendChild(ltr(r[1],"font-size:13.5px;color:#e8f7ff"));
+  r2.appendChild(ltr(r[1],"font-size:13.5px;color:var(--fd-inkA)"));
   r2.appendChild(el("div","font-size:13px;opacity:.8;margin-top:2px",r[2]));
   b3.appendChild(r2)});
  s.appendChild(b3);
@@ -2183,7 +2183,7 @@ function mk(){
  PTS.forEach(function(r){
   var r2=el("div","padding:8px 0;border-top:1px solid rgba(255,255,255,.12);line-height:1.75");
   r2.appendChild(ltr(r[0],"font-weight:800;color:#ffd166;font-size:14px"));
-  r2.appendChild(ltr(r[1],"font-size:13.5px;color:#e8f7ff"));
+  r2.appendChild(ltr(r[1],"font-size:13.5px;color:var(--fd-inkA)"));
   r2.appendChild(el("div","font-size:13px;opacity:.8;margin-top:2px",r[2]));
   b4.appendChild(r2)});
  s.appendChild(b4);
@@ -2204,15 +2204,15 @@ function mk156(){
   var src=picw(r[0]);
   if(src){var im=el("img","display:block;width:100%;height:auto;max-height:none;aspect-ratio:1.52;margin:0 0 6px;object-fit:contain;background:transparent;border-radius:10px;order:1");im.src=src;im.alt="";im.className="ev-pic";f.appendChild(im)}
   var en=el("bdi","min-height:0;order:2;text-align:center;font-weight:700");en.dir="ltr";en.className="hub-word";en.textContent=r[0];f.appendChild(en);
-  var ar=el("div","order:3;text-align:center;font-size:12.5px;color:#cfe9f2",r[1]);f.appendChild(ar);
+  var ar=el("div","order:3;text-align:center;font-size:12.5px;color:var(--fd-inkB)",r[1]);f.appendChild(ar);
   var l=el("button","order:4;margin-top:6px","اسمع");l.type="button";l.className="hub-listen";
   l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(r[0])}catch(e){}});
   f.appendChild(l);c.appendChild(f);g.appendChild(c)});
  b1.appendChild(g);s.appendChild(b1);
  var b2=box();b2.id="u4extra156";b2.appendChild(blockHead("Extra vocabulary","المفردات المساعدة"));
  EXTRA.forEach(function(r){
-  var a=ltr(r[0],"font-weight:700;color:#e8f7ff;font-size:13.5px");
-  var g2=el("div","text-align:right;color:#cfe9f2;font-size:13px",r[1]);
+  var a=ltr(r[0],"font-weight:700;color:var(--fd-inkA);font-size:13.5px");
+  var g2=el("div","text-align:right;color:var(--fd-inkB);font-size:13px",r[1]);
   var l=el("button","padding:4px 10px;font-size:12px;border-radius:10px;white-space:nowrap","اسمع");l.type="button";l.className="hub-listen";
   l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(r[2]||r[0])}catch(e){}});
   var row=el("div","display:grid;grid-template-columns:1.15fr 1fr auto;gap:6px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.12)");
@@ -2276,7 +2276,7 @@ function optButtons(choices,correct){
  var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
  var btns=[];
  choices.forEach(function(c,j){
-  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;text-align:left;width:100%");
+  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:var(--fd-inkB);text-align:left;width:100%");
   b.type="button";b.dir="ltr";
   b.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
   var t=el("span","",c);b.appendChild(t);
@@ -2290,12 +2290,12 @@ function optButtons(choices,correct){
  return g}
 function tfRow(text,correct){
  var w=el("div","margin:6px 0");
- var line=el("div","font-size:13.5px;line-height:1.9;color:#e8f7ff");line.dir="ltr";line.style.textAlign="left";line.textContent=text;
+ var line=el("div","font-size:13.5px;line-height:1.9;color:var(--fd-inkA)");line.dir="ltr";line.style.textAlign="left";line.textContent=text;
  w.appendChild(line);
  var row=el("div","display:flex;gap:8px;margin-top:4px;direction:ltr");
  var btns=[];
  ["T","F"].forEach(function(lab,j){
-  var b=el("button","min-width:64px;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;font-weight:700;font-size:13px",lab);
+  var b=el("button","min-width:64px;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:var(--fd-inkB);font-weight:700;font-size:13px",lab);
   b.type="button";
   b.addEventListener("click",function(){
    if(row.__done)return;row.__done=1;
@@ -2314,7 +2314,7 @@ function mk158(){
   tag.appendChild(el("span","font-weight:800;color:#ffd166;font-size:14px",(i+1)+"."));
   if(q[5])tag.appendChild(el("span","font-size:11px;background:#0b7285;color:#fff;border-radius:6px;padding:1px 6px",q[5]));
   b.appendChild(tag);
-  var stem=el("div","font-size:14px;line-height:1.9;color:#e8f7ff");
+  var stem=el("div","font-size:14px;line-height:1.9;color:var(--fd-inkA)");
   stem.dir="ltr";stem.style.textAlign="left";
   stem.textContent=q[0]+" ............ "+(q[1]||"");
   b.appendChild(stem);
@@ -2327,15 +2327,15 @@ function mk159(){
   var who=el("div","font-weight:800;font-size:13.5px;margin-bottom:4px",r[0]);
   who.style.color=(r[0]==="Nour")?"#7ee0e8":"#ffd166";
   b.appendChild(who);
-  b.appendChild(ltr(r[1],"font-size:14px;line-height:1.9;color:#e8f7ff"));
-  b.appendChild(el("div","font-size:13px;line-height:1.8;color:#cfe9f2;margin-top:4px",r[2]));
+  b.appendChild(ltr(r[1],"font-size:14px;line-height:1.9;color:var(--fd-inkA)"));
+  b.appendChild(el("div","font-size:13px;line-height:1.8;color:var(--fd-inkB);margin-top:4px",r[2]));
   s.appendChild(b)});
  var b2=box();
  b2.appendChild(el("div","font-weight:800;color:#7ee0e8;font-size:13.5px;margin-bottom:6px","Learn"));
- b2.appendChild(ltr("1. What materials did the ancient Egyptians use ?","font-size:14px;line-height:1.9;color:#e8f7ff"));
+ b2.appendChild(ltr("1. What materials did the ancient Egyptians use ?","font-size:14px;line-height:1.9;color:var(--fd-inkA)"));
  b2.appendChild(ltr("- Stone, clay, papyrus, linen, wood and gold.","font-size:13.5px;line-height:1.8;color:#ffd166"));
  b2.appendChild(el("div","font-weight:800;color:#7ee0e8;font-size:13.5px;margin:10px 0 6px","Practice"));
- b2.appendChild(ltr("2. Where did Nour see a picture of a papyrus scroll ?","font-size:14px;line-height:1.9;color:#e8f7ff"));
+ b2.appendChild(ltr("2. Where did Nour see a picture of a papyrus scroll ?","font-size:14px;line-height:1.9;color:var(--fd-inkA)"));
  s.appendChild(b2);
  return s}
 function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
@@ -2370,7 +2370,7 @@ function optButtons(choices,correct){
  var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
  var btns=[];
  choices.forEach(function(c,j){
-  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;text-align:left;width:100%");
+  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:var(--fd-inkB);text-align:left;width:100%");
   b.type="button";b.dir="ltr";
   b.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
   b.appendChild(el("span","",c));
@@ -2384,11 +2384,11 @@ function optButtons(choices,correct){
  return g}
 function tfRow(text,correct){
  var w=el("div","margin:6px 0");
- var line=el("div","font-size:13.5px;line-height:1.9;color:#e8f7ff");line.dir="ltr";line.style.textAlign="left";line.textContent=text;
+ var line=el("div","font-size:13.5px;line-height:1.9;color:var(--fd-inkA)");line.dir="ltr";line.style.textAlign="left";line.textContent=text;
  w.appendChild(line);
  var row=el("div","display:flex;gap:8px;margin-top:4px;direction:ltr");
  ["T","F"].forEach(function(lab,j){
-  var b=el("button","min-width:64px;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;font-weight:700;font-size:13px",lab);
+  var b=el("button","min-width:64px;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:var(--fd-inkB);font-weight:700;font-size:13px",lab);
   b.type="button";
   b.addEventListener("click",function(){
    if(row.__done)return;row.__done=1;
@@ -2423,7 +2423,7 @@ function ltr(t,css){var e=el("div",css||"",t);e.dir="ltr";e.style.textAlign="lef
 function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
 function exhead(n,txt){var h=el("div","display:flex;gap:8px;align-items:baseline;margin-bottom:8px");
  var num=el("span","font-weight:800;color:#0b7285;background:#7ee0e8;border-radius:8px;padding:1px 8px;font-size:13px",String(n));
- var t=el("span","font-weight:800;color:#e8f7ff;font-size:14px;text-align:left;flex:1",txt);t.dir="ltr";
+ var t=el("span","font-weight:800;color:var(--fd-inkA);font-size:14px;text-align:left;flex:1",txt);t.dir="ltr";
  h.appendChild(num);h.appendChild(t);return h}
 function mk(){
  var s=el("div");s.className="hub-sheet hub-teal";s.id="u4ex160";s.style.marginTop="16px";
@@ -2435,16 +2435,16 @@ function mk(){
  s.appendChild(b1);
  var b2=box();b2.appendChild(exhead(2,"Choose the correct answer from a, b, c or d."));
  MC.forEach(function(q,i){
-  b2.appendChild(ltr((i+1)+". "+q[0]+" ............ "+(q[1]||""),"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
+  b2.appendChild(ltr((i+1)+". "+q[0]+" ............ "+(q[1]||""),"font-size:13.5px;line-height:1.9;color:var(--fd-inkA);margin:6px 0 2px"));
   b2.appendChild(optButtons(q[2],q[3]))});
  s.appendChild(b2);
  var b3=box();b3.appendChild(exhead(3,"Read and complete the text with the words in the box."));
  var bx=el("div","display:flex;flex-wrap:wrap;gap:6px;direction:ltr;margin:2px 0 8px");
- BOXW.forEach(function(w){bx.appendChild(el("span","background:rgba(255,255,255,.08);border-radius:8px;padding:2px 8px;font-size:12.5px;color:#e8f7ff",w))});
+ BOXW.forEach(function(w){bx.appendChild(el("span","background:rgba(255,255,255,.08);border-radius:8px;padding:2px 8px;font-size:12.5px;color:var(--fd-inkA)",w))});
  b3.appendChild(bx);
  var blankN=0;
  TEXT.forEach(function(r){
-  var line=el("div","font-size:13.5px;line-height:2.1;color:#e8f7ff;margin:4px 0");line.dir="ltr";line.style.textAlign="left";
+  var line=el("div","font-size:13.5px;line-height:2.1;color:var(--fd-inkA);margin:4px 0");line.dir="ltr";line.style.textAlign="left";
   line.appendChild(el("span","",r[0]));
   var slot=el("span","display:inline-flex;gap:4px;align-items:center;vertical-align:middle;margin:0 4px");
   var num=++blankN;
@@ -2454,7 +2454,7 @@ function mk(){
   var mk=el("span","font-size:12px;font-weight:700","");
   var done=false;
   BOXW.forEach(function(w){
-   var c=el("button","padding:2px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:#e8f7ff;font-size:12px",w);
+   var c=el("button","padding:2px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:var(--fd-inkA);font-size:12px",w);
    c.type="button";
    c.addEventListener("click",function(){
     if(done)return;done=true;chips.style.display="none";
@@ -2475,12 +2475,12 @@ function mk(){
  s.appendChild(b3);
  var b4=box();b4.appendChild(exhead(4,"Put the words in the correct order to make sentences."));
  ORD.forEach(function(r,i){
-  b4.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
+  b4.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:var(--fd-inkA);margin:6px 0 2px"));
   b4.appendChild(reveal(r[1]))});
  s.appendChild(b4);
  var b5=box();b5.appendChild(exhead(5,"Punctuate the following."));
  PUN.forEach(function(r,i){
-  b5.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
+  b5.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:var(--fd-inkA);margin:6px 0 2px"));
   b5.appendChild(reveal(r[1]))});
  s.appendChild(b5);
  return s}
@@ -2511,13 +2511,13 @@ function ltr(t,css){var e=el("div",css||"",t);e.dir="ltr";e.style.textAlign="lef
 function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
 function exhead(n,txt){var h=el("div","display:flex;gap:8px;align-items:baseline;margin-bottom:8px");
  h.appendChild(el("span","font-weight:800;color:#0b7285;background:#7ee0e8;border-radius:8px;padding:1px 8px;font-size:13px",String(n)));
- var t=el("span","font-weight:800;color:#e8f7ff;font-size:14px;text-align:left;flex:1",txt);t.dir="ltr";
+ var t=el("span","font-weight:800;color:var(--fd-inkA);font-size:14px;text-align:left;flex:1",txt);t.dir="ltr";
  h.appendChild(t);return h}
 function optButtons(choices,correct){
  var g=el("div","display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:6px;direction:ltr");
  var btns=[];
  choices.forEach(function(c,j){
-  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:#cfe9f2;text-align:left;width:100%");
+  var b=el("button","display:flex;gap:6px;align-items:center;font-size:13px;line-height:1.6;padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);color:var(--fd-inkB);text-align:left;width:100%");
   b.type="button";b.dir="ltr";
   b.appendChild(el("span","opacity:.7","abcd".charAt(j)+"."));
   b.appendChild(el("span","",c));
@@ -2535,17 +2535,17 @@ function mk(){
  var p=el("p","","صفحة تدريبات كتاب الطالب والتقييمات والاختبارات السابقة زي ما هي مطبوعة، والتصحيح بعد ما تختار.");p.className="fpara";
  s.appendChild(h);s.appendChild(p);
  var b1=box();b1.appendChild(exhead(1,"Read the text and answer the questions:"));
- var t=el("div","font-size:13.5px;line-height:2;color:#e8f7ff;margin-bottom:8px");t.dir="ltr";t.style.textAlign="left";t.textContent=TXT;b1.appendChild(t);
+ var t=el("div","font-size:13.5px;line-height:2;color:var(--fd-inkA);margin-bottom:8px");t.dir="ltr";t.style.textAlign="left";t.textContent=TXT;b1.appendChild(t);
  b1.appendChild(ltr("A. Choose the correct answer from a, b, c or d.","font-weight:800;color:#7ee0e8;font-size:13px;margin:8px 0 2px"));
  MC.forEach(function(q,i){
-  b1.appendChild(ltr((i+1)+". "+q[0]+" ............ "+(q[1]||""),"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
+  b1.appendChild(ltr((i+1)+". "+q[0]+" ............ "+(q[1]||""),"font-size:13.5px;line-height:1.9;color:var(--fd-inkA);margin:6px 0 2px"));
   b1.appendChild(optButtons(q[2],q[3]))});
  b1.appendChild(ltr("B. Answer the following questions.","font-weight:800;color:#7ee0e8;font-size:13px;margin:10px 0 2px"));
- OPEN.forEach(function(q,i){b1.appendChild(ltr((i+3)+". "+q,"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0"))});
+ OPEN.forEach(function(q,i){b1.appendChild(ltr((i+3)+". "+q,"font-size:13.5px;line-height:1.9;color:var(--fd-inkA);margin:6px 0"))});
  s.appendChild(b1);
  var b2=box();b2.appendChild(exhead(2,"Put the words in the correct order to make sentences."));
  ORD.forEach(function(r,i){
-  b2.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:#e8f7ff;margin:6px 0 2px"));
+  b2.appendChild(ltr((i+1)+". "+r[0],"font-size:13.5px;line-height:1.9;color:var(--fd-inkA);margin:6px 0 2px"));
   var ans=el("div","font-size:13px;line-height:1.8;color:#7ee0e8;font-weight:700;display:none");ans.dir="ltr";ans.style.textAlign="left";ans.textContent=r[1];
   var b=el("button","margin-top:2px;padding:3px 10px;border-radius:8px;border:1px solid rgba(126,224,232,.5);background:rgba(255,255,255,.05);color:#7ee0e8;font-size:12px;font-weight:700","\u25be");
   b.type="button";
@@ -2553,9 +2553,9 @@ function mk(){
   b2.appendChild(b);b2.appendChild(ans)});
  s.appendChild(b2);
  var b3=box();b3.appendChild(exhead(3,"Write a paragraph of SIXTY (60) words using the words below."));
- b3.appendChild(ltr("Materials in Ancient Egypt","font-weight:700;color:#e8f7ff;font-size:13.5px;margin:2px 0"));
- b3.appendChild(ltr("Guiding elements :","font-size:13px;color:#cfe9f2;margin:4px 0 2px"));
- b3.appendChild(ltr("\u2022 used in        \u2022 fields","font-size:13px;color:#cfe9f2"));
+ b3.appendChild(ltr("Materials in Ancient Egypt","font-weight:700;color:var(--fd-inkA);font-size:13.5px;margin:2px 0"));
+ b3.appendChild(ltr("Guiding elements :","font-size:13px;color:var(--fd-inkB);margin:4px 0 2px"));
+ b3.appendChild(ltr("\u2022 used in        \u2022 fields","font-size:13px;color:var(--fd-inkB)"));
  s.appendChild(b3);
  return s}
 function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
@@ -2586,8 +2586,8 @@ function el(t,css,txt){var e=document.createElement(t);if(css)e.style.cssText=cs
 function ltr(t,css){var e=el("div",css||"",t);e.dir="ltr";e.style.textAlign="left";return e}
 function box(){var b=el("div","display:block;padding:12px;margin-top:12px");b.className="hub-card hub-teal";return b}
 function blockHead(en,ar){var w=el("div");
- w.appendChild(el("div","margin:0 0 2px;font-weight:800;font-size:15px;color:#e8f7ff;line-height:1.6",ar));
- w.appendChild(el("div","font-size:12.5px;color:#9adbe4;margin:0 0 8px;line-height:1.6",en));return w}
+ w.appendChild(el("div","margin:0 0 2px;font-weight:800;font-size:15px;color:var(--fd-inkA);line-height:1.6",ar));
+ w.appendChild(el("div","font-size:12.5px;color:var(--fd-inkC);margin:0 0 8px;line-height:1.6",en));return w}
 function row2(a,b){var r=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.7");r.appendChild(a);r.appendChild(b);return r}
 function say(w){var l=el("button","order:4;margin-top:6px","اسمع");l.type="button";l.className="hub-listen";
  l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(w)}catch(e){}});return l}
@@ -2602,30 +2602,30 @@ function mk(){
   var c=el("div","display:flex;flex-direction:column;align-items:stretch;align-self:stretch;height:auto;justify-content:center");c.className="hub-card hub-teal";
   var f=el("button","display:flex;flex-direction:column;align-items:stretch;width:100%;border:0;background:transparent");f.type="button";f.className="hub-card-face";
   var en=el("bdi","min-height:0;order:1;text-align:center;font-weight:700");en.dir="ltr";en.className="hub-word";en.textContent=r[0];f.appendChild(en);
-  f.appendChild(el("div","order:2;text-align:center;font-size:12.5px;color:#cfe9f2",r[1]));
+  f.appendChild(el("div","order:2;text-align:center;font-size:12.5px;color:var(--fd-inkB)",r[1]));
   f.appendChild(say(r[0]));c.appendChild(f);g.appendChild(c)});
  b1.appendChild(g);s.appendChild(b1);
  var b2=box();b2.appendChild(blockHead("Extra vocabulary","المفردات المساعدة"));
  EXTRA.forEach(function(r){
-  var a=ltr(r[0],"font-weight:700;color:#e8f7ff;font-size:13.5px");
-  var g2=el("div","text-align:right;color:#cfe9f2;font-size:13px",r[1]);
+  var a=ltr(r[0],"font-weight:700;color:var(--fd-inkA);font-size:13.5px");
+  var g2=el("div","text-align:right;color:var(--fd-inkB);font-size:13px",r[1]);
   var l=el("button","padding:4px 10px;font-size:12px;border-radius:10px;white-space:nowrap","اسمع");l.type="button";l.className="hub-listen";
   l.addEventListener("click",function(e0){try{e0.stopPropagation()}catch(e){};try{if(window.__spk)window.__spk(r[0])}catch(e){}});
   var row=el("div","display:grid;grid-template-columns:1.15fr 1fr auto;gap:6px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.12)");
   row.appendChild(a);row.appendChild(g2);row.appendChild(l);b2.appendChild(row)});
  s.appendChild(b2);
  var b3=box();b3.appendChild(blockHead("Conjugation of verbs · Regular","تصريف الأفعال"));
- var hr=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 0 4px;font-size:12px;color:#9adbe4;font-weight:700;direction:ltr");
+ var hr=el("div","display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px 0 4px;font-size:12px;color:var(--fd-inkC);font-weight:700;direction:ltr");
  hr.appendChild(ltr("Present"));hr.appendChild(ltr("Past"));b3.appendChild(hr);
  CONJ.forEach(function(r){
   var a=el("div","display:flex;flex-direction:column;gap:1px");
-  a.appendChild(ltr(r[0],"font-weight:700;color:#e8f7ff"));
-  a.appendChild(el("span","font-size:12px;color:#cfe9f2",r[1]));
+  a.appendChild(ltr(r[0],"font-weight:700;color:var(--fd-inkA)"));
+  a.appendChild(el("span","font-size:12px;color:var(--fd-inkB)",r[1]));
   var rw=row2(a,ltr(r[2],"color:#ffd166;font-weight:700"));rw.dir="ltr";b3.appendChild(rw)});
  s.appendChild(b3);
  var b4=box();b4.appendChild(blockHead("Important expressions and prepositions","تعبيرات وحروف جر هامة"));
  EXPR.forEach(function(r){
-  var a=ltr(r[0],"font-weight:700;color:#e8f7ff");
+  var a=ltr(r[0],"font-weight:700;color:var(--fd-inkA)");
   var g3=el("div","text-align:right;opacity:.85",r[1]);
   b4.appendChild(row2(a,g3))});
  s.appendChild(b4);
@@ -2633,8 +2633,8 @@ function mk(){
  DEFS.forEach(function(r){
   var r2=el("div","padding:8px 0;border-top:1px solid rgba(255,255,255,.12);line-height:1.7");
   r2.appendChild(ltr(r[0],"font-weight:800;color:#ffd166;font-size:14.5px"));
-  r2.appendChild(ltr(r[1],"font-size:13.5px;color:#e8f7ff"));
-  r2.appendChild(el("div","font-size:13px;color:#cfe9f2;margin-top:2px",r[2]));
+  r2.appendChild(ltr(r[1],"font-size:13.5px;color:var(--fd-inkA)"));
+  r2.appendChild(el("div","font-size:13px;color:var(--fd-inkB);margin-top:2px",r[2]));
   b5.appendChild(r2)});
  s.appendChild(b5);
  return s}
@@ -2649,4 +2649,4 @@ function go(){try{if((location.hash||"").indexOf("/prim6")<0)return;
 setInterval(go,1500);go();
 })();
 </script>
-</body></html>
+<style id="fd-light-ink">:root{--fd-inkA:#e8f7ff;--fd-inkB:#cfe9f2;--fd-inkC:#9adbe4}html:not(.dark){--fd-inkA:#2b2436;--fd-inkB:#4b4453;--fd-inkC:#41606a}</style></body></html>
