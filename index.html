@@ -104,10 +104,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v853';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v854';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=853"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=854"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1948,4 +1948,14 @@ body.fd-prep1map .fd-gradelist .fgroup > *{display:block!important;height:auto!i
   window.addEventListener('hashchange',function(){setTimeout(setTop,700)});
 })();
 </script>
-</body></html>
+<script>/* A row holds whatever the book prints: a compact card beside a picture card takes the row's
+   height and centres its word and listen button in it, so the buttons stay level. The site's own
+   card rule pins align-self:start, so this is set on the element, not in a stylesheet. */
+window.__ROWLEVEL=function(){try{
+ if((location.hash||'').indexOf('/prim6')<0)return;
+ var cs=document.querySelectorAll('.hub-cards > [data-bpk="compact"]');
+ for(var i=0;i<cs.length;i++){var c=cs[i];
+  if(c.style.getPropertyValue('align-self')!=='stretch')c.style.setProperty('align-self','stretch','important');
+  if(c.style.getPropertyValue('justify-content')!=='center')c.style.setProperty('justify-content','center','important');}
+}catch(e){}};
+setInterval(function(){window.__ROWLEVEL()},500);</script></body></html>
