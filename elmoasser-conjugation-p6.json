@@ -9,35 +9,43 @@
   "pairs": [
    {
     "present": "organize",
-    "past": "organized"
+    "past": "organized",
+    "blank": null
    },
    {
     "present": "name",
-    "past": "named"
+    "past": "named",
+    "blank": null
    },
    {
     "present": "explain",
-    "past": "explained"
+    "past": "explained",
+    "blank": null
    },
    {
     "present": "cover",
-    "past": "covered"
+    "past": "covered",
+    "blank": null
    },
    {
     "present": "realize",
-    "past": "realized"
+    "past": "realized",
+    "blank": null
    },
    {
     "present": "leave",
-    "past": "left"
+    "past": "left",
+    "blank": null
    },
    {
     "present": "ride",
-    "past": "rode"
+    "past": "rode",
+    "blank": null
    },
    {
     "present": "come",
-    "past": "came"
+    "past": "came",
+    "blank": null
    }
   ]
  },
@@ -51,35 +59,43 @@
   "pairs": [
    {
     "present": "flow",
-    "past": null
+    "past": "flowed",
+    "blank": "past"
    },
    {
     "present": "flood",
-    "past": null
+    "past": "flooded",
+    "blank": "past"
    },
    {
-    "present": null,
-    "past": "brought"
+    "present": "bring",
+    "past": "brought",
+    "blank": "present"
    },
    {
     "present": "provide",
-    "past": null
+    "past": "provided",
+    "blank": "past"
    },
    {
     "present": "organize",
-    "past": null
+    "past": "organized",
+    "blank": "past"
    },
    {
-    "present": null,
-    "past": "explained"
+    "present": "explain",
+    "past": "explained",
+    "blank": "present"
    },
    {
     "present": "cover",
-    "past": null
+    "past": "covered",
+    "blank": "past"
    },
    {
-    "present": null,
-    "past": "realized"
+    "present": "realize",
+    "past": "realized",
+    "blank": "present"
    }
   ]
  }
