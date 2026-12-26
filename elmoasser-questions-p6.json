@@ -6061,5 +6061,541 @@
   "no": 8,
   "section": "Lessons 1&2 Conjugation of verbs",
   "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 125"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "They teach their children to ................ money to help poor people.",
+  "o": [
+   "waste",
+   "donate",
+   "throw",
+   "fight"
+  ],
+  "a": 1,
+  "sb": "134",
+  "ln": 135,
+  "no": 1,
+  "section": "Lessons 4&5 Pop Quiz on Vocabulary - El-Moasser Exercises",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 134"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "Dr. El Sayed became a global ................ in nanoscience.",
+  "o": [
+   "expert",
+   "engineer",
+   "mechanic",
+   "doctor"
+  ],
+  "a": 0,
+  "sb": "134",
+  "ln": 135,
+  "no": 2,
+  "section": "Lessons 4&5 Pop Quiz on Vocabulary - El-Moasser Exercises",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 134"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "I read a ................ that talks about a famous scientist.",
+  "o": [
+   "hobby",
+   "recipe",
+   "menu",
+   "biography"
+  ],
+  "a": 3,
+  "sb": "134",
+  "ln": 135,
+  "no": 3,
+  "section": "Lessons 4&5 Pop Quiz on Vocabulary - El-Moasser Exercises",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 134"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "Winning the competition was a great ................ for her.",
+  "o": [
+   "achievement",
+   "tool",
+   "meal",
+   "weather"
+  ],
+  "a": 0,
+  "sb": "134",
+  "ln": 135,
+  "no": 4,
+  "section": "Lessons 4&5 Pop Quiz on Vocabulary - El-Moasser Exercises",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 134"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "Doctors use gold nanoparticles to treat ................ .",
+  "o": [
+   "nanoscience",
+   "awards",
+   "expert",
+   "cancer"
+  ],
+  "a": 3,
+  "sb": "134",
+  "ln": 135,
+  "no": 5,
+  "section": "Lessons 4&5 Pop Quiz on Vocabulary - SB, AB & Previous Exams",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 134"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "Dr. El-Sayed won many ................ for his discoveries.",
+  "o": [
+   "awards",
+   "gifts",
+   "rules",
+   "worlds"
+  ],
+  "a": 0,
+  "sb": "134",
+  "ln": 135,
+  "no": 6,
+  "section": "Lessons 4&5 Pop Quiz on Vocabulary - SB, AB & Previous Exams",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 134"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "What did Dr. Mostafa El-Sayed become expert in ?",
+  "a": "He became a global expert in chemistry and nanoscience.",
+  "alt": [
+   "he became a global expert in chemistry and nanoscience",
+   "a global expert in chemistry and nanoscience"
+  ],
+  "sb": "135",
+  "ln": 136,
+  "no": 1,
+  "section": "Lessons 4&5 Demonstrate understanding of specific details",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 135"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "4&5",
+  "q": "Where was Mostafa El-Sayed born ?",
+  "a": "",
+  "sb": "135",
+  "ln": 136,
+  "no": 2,
+  "section": "Lessons 4&5 Demonstrate understanding of specific details",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Lessons 4&5, printed 135"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "The study of very tiny things is called ................ .",
+  "o": [
+   "biology",
+   "history",
+   "nanoscience",
+   "geography"
+  ],
+  "a": 2,
+  "sb": "137",
+  "ln": 138,
+  "no": 1,
+  "section": "Lessons 4&5 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "To give money or goods to help a person or organization is to ................ .",
+  "o": [
+   "waste",
+   "collect",
+   "discover",
+   "donate"
+  ],
+  "a": 3,
+  "sb": "137",
+  "ln": 138,
+  "no": 2,
+  "section": "Lessons 4&5 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "We can't ................ the teacher clearly.",
+  "o": [
+   "heard",
+   "hear",
+   "hears",
+   "hearing"
+  ],
+  "a": 1,
+  "sb": "137",
+  "ln": 138,
+  "no": 3,
+  "section": "Lessons 4&5 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "I ................ go to the park today. I have a lot of work to do.",
+  "o": [
+   "can",
+   "can't",
+   "able",
+   "should"
+  ],
+  "a": 1,
+  "sb": "137",
+  "ln": 138,
+  "no": 4,
+  "section": "Lessons 4&5 General Exercises - Choose",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "The main idea in the text is \"................\".",
+  "o": [
+   "Water pollution",
+   "Food waste",
+   "Bad weather",
+   "Traffic problems"
+  ],
+  "a": 1,
+  "sb": "137",
+  "ln": 138,
+  "no": 1,
+  "section": "Lessons 4&5 General Exercises - Reading text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "mcq",
+  "u": 3,
+  "l": "4&5",
+  "q": "The underlined word \"properly\" means \"................\".",
+  "o": [
+   "quick",
+   "slow",
+   "right",
+   "loud"
+  ],
+  "a": 2,
+  "sb": "137",
+  "ln": 138,
+  "no": 2,
+  "section": "Lessons 4&5 General Exercises - Reading text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "4&5",
+  "q": "What happens when people throw away too much food ?",
+  "a": "",
+  "sb": "137",
+  "ln": 138,
+  "no": 3,
+  "section": "Lessons 4&5 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "4&5",
+  "q": "Name two ways to reduce food waste.",
+  "a": "",
+  "sb": "137",
+  "ln": 138,
+  "no": 4,
+  "section": "Lessons 4&5 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "write",
+  "u": 3,
+  "l": "4&5",
+  "q": "How can food banks help the community ?",
+  "a": "",
+  "sb": "137",
+  "ln": 138,
+  "no": 5,
+  "section": "Lessons 4&5 General Exercises - Written questions",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5, printed 137"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete with a word from the box (Nanoscience - scientist - love - University - chemistry): Dr. Mostafa El-Sayed is a brilliant Egyptian scientist! He was born in Egypt in 1933 and had a great [1] ................ for learning from a young age.",
+  "a": "love",
+  "alt": [
+   "love"
+  ],
+  "sb": "138",
+  "ln": 139,
+  "no": 1,
+  "section": "Lessons 4&5 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete with a word from the box (Nanoscience - scientist - love - University - chemistry): He studied at Ain Shams [2] ................ in Cairo before going to the United States to continue his scientific research.",
+  "a": "University",
+  "alt": [
+   "University"
+  ],
+  "sb": "138",
+  "ln": 139,
+  "no": 2,
+  "section": "Lessons 4&5 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete with a word from the box (Nanoscience - scientist - love - University - chemistry): Dr. El-Sayed became a global expert in [3] ................ and nanoscience.",
+  "a": "chemistry",
+  "alt": [
+   "chemistry"
+  ],
+  "sb": "138",
+  "ln": 139,
+  "no": 3,
+  "section": "Lessons 4&5 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete with a word from the box (Nanoscience - scientist - love - University - chemistry): [4] ................ is the study of very tiny things - much smaller than a human hair.",
+  "a": "Nanoscience",
+  "alt": [
+   "Nanoscience"
+  ],
+  "sb": "138",
+  "ln": 139,
+  "no": 4,
+  "section": "Lessons 4&5 General Exercises - SB, AB & Previous Exams - Complete the text",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Hassan is able to ................ [spoke] English very well.",
+  "a": "speak",
+  "alt": [
+   "speak"
+  ],
+  "sb": "138",
+  "ln": 139,
+  "no": 1,
+  "section": "Lessons 4&5 General Exercises - SB, AB & Previous Exams - Read and write the correct form of the word[s] between brackets",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "She is able to ................ [drew] beautifully.",
+  "a": "draw",
+  "alt": [
+   "draw"
+  ],
+  "sb": "138",
+  "ln": 139,
+  "no": 2,
+  "section": "Lessons 4&5 General Exercises - SB, AB & Previous Exams - Read and write the correct form of the word[s] between brackets",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete using the words from the box (Unpleasant - award - peek - scientist): To ................ means to hit or pick up something with a beak, like a bird does.",
+  "a": "peek",
+  "alt": [
+   "peek",
+   "peck"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 1,
+  "section": "Accumulative Dictation - Lessons 3, 4&5",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete using the words from the box (Unpleasant - award - peek - scientist): ................ is when something makes you feel unhappy or uncomfortable.",
+  "a": "Unpleasant",
+  "alt": [
+   "unpleasant"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 2,
+  "section": "Accumulative Dictation - Lessons 3, 4&5",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete using the words from the box (Unpleasant - award - peek - scientist): Dr. Mostafa El-Sayed is a brilliant Egyptian ................ .",
+  "a": "scientist",
+  "alt": [
+   "scientist"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 3,
+  "section": "Accumulative Dictation - Lessons 3, 4&5",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Complete using the words from the box (Unpleasant - award - peek - scientist): My brother received a / an ................ in the science competition.",
+  "a": "award",
+  "alt": [
+   "award"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 4,
+  "section": "Accumulative Dictation - Lessons 3, 4&5",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Write the missing form - Present: ................ | Past: admired",
+  "a": "admire",
+  "alt": [
+   "admire"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 1,
+  "section": "Lessons 3, 4&5 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Write the missing form - Present: judge | Past: ................",
+  "a": "judged",
+  "alt": [
+   "judged"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 2,
+  "section": "Lessons 3, 4&5 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Write the missing form - Present: lose | Past: ................",
+  "a": "lost",
+  "alt": [
+   "lost"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 3,
+  "section": "Lessons 3, 4&5 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Write the missing form - Present: fight | Past: ................",
+  "a": "fought",
+  "alt": [
+   "fought"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 4,
+  "section": "Lessons 3, 4&5 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Write the missing form - Present: ................ | Past: fed",
+  "a": "feed",
+  "alt": [
+   "feed"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 5,
+  "section": "Lessons 3, 4&5 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Write the missing form - Present: donate | Past: ................",
+  "a": "donated",
+  "alt": [
+   "donated"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 6,
+  "section": "Lessons 3, 4&5 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
+ },
+ {
+  "t": "short",
+  "u": 3,
+  "l": "4&5",
+  "q": "Write the missing form - Present: ................ | Past: detected",
+  "a": "detect",
+  "alt": [
+   "detect"
+  ],
+  "sb": "139",
+  "ln": 140,
+  "no": 7,
+  "section": "Lessons 3, 4&5 Conjugation of verbs",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 Accumulative Dictation, printed 139"
  }
 ]

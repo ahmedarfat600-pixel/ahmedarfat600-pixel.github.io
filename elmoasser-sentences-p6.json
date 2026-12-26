@@ -325,5 +325,40 @@
   "section": "Lesson 3 General Exercises - Correct order",
   "ln": 132,
   "no": 4
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "s": "Dr. Mostafa is a great scientist.",
+  "words": [
+   "scientist",
+   "a",
+   "Dr.",
+   "Mostafa",
+   "great",
+   "is"
+  ],
+  "sb": "138",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138",
+  "section": "Lessons 4&5 General Exercises - Correct order",
+  "ln": 139,
+  "no": 1
+ },
+ {
+  "u": 3,
+  "l": "4&5",
+  "s": "We can reduce food waste.",
+  "words": [
+   "reduce",
+   "can",
+   "We",
+   "waste",
+   "food"
+  ],
+  "sb": "138",
+  "source": "El-Moasser Grade 6, Term 1 - Unit 3 General Exercises on Lessons 4&5 - SB, AB & Previous Exams, printed 138",
+  "section": "Lessons 4&5 General Exercises - Correct order",
+  "ln": 139,
+  "no": 2
  }
 ]
