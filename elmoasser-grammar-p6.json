@@ -215,5 +215,91 @@
     "ar": "ابحث عن now أو at the moment لتعرف أن الحدث يقع الآن."
    }
   ]
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "sb": "120",
+  "ln": 121,
+  "section": "Lesson 3 Language in use - Talking about ability in the present",
+  "head": "Talking about ability in the present - can / can't / (be) able to",
+  "head_ar": "التعبير عن القدرة في زمن المضارع",
+  "usage": {
+   "en": "We use can / can't and (be) able to to talk about ability in the present.",
+   "ar": "نستخدم can / can't و (be) able to للتعبير عن القدرة في زمن المضارع."
+  },
+  "tables": [
+   {
+    "title": "1. can / can't - Affirmative Statements",
+    "title_ar": "الجمل الخبرية المثبتة",
+    "rows": [
+     [
+      "Subject",
+      "can + [inf.]",
+      "I can bring some garbage bags."
+     ]
+    ]
+   },
+   {
+    "title": "2. can / can't - Negative Statements",
+    "title_ar": "الجمل الخبرية المنفية",
+    "rows": [
+     [
+      "Subject",
+      "can't + [inf.]",
+      "He can't cross the road safely in the morning."
+     ]
+    ]
+   },
+   {
+    "title": "3. can / can't - Interrogative",
+    "title_ar": "صيغة الاستفهام",
+    "rows": [
+     [
+      "Can + subject",
+      "[inf.] ... ?",
+      "Can you drive a car ? - Yes, I can. - No, I can't."
+     ]
+    ]
+   },
+   {
+    "title": "4. (be) able to - Affirmative Statements",
+    "title_ar": "الجمل الخبرية المثبتة",
+    "rows": [
+     [
+      "I",
+      "am ['m] able to + [inf.]",
+      "She is able to speak with the traffic officer."
+     ],
+     [
+      "He / She / It",
+      "is ['s] able to + [inf.]",
+      "They are able to clean the street."
+     ],
+     [
+      "We / They / You",
+      "are ['re] able to + [inf.]",
+      ""
+     ]
+    ]
+   },
+   {
+    "title": "5. (be) able to - Interrogative",
+    "title_ar": "صيغة الاستفهام",
+    "rows": [
+     [
+      "Am / Is / Are + subject",
+      "able to + [inf.] ... ?",
+      "Is she able to play the piano ? - Yes, she is."
+     ],
+     [
+      "",
+      "",
+      "Are they able to play tennis ? - No, they aren't."
+     ]
+    ]
+   }
+  ],
+  "source": "El-Moasser Grade 6 Term 1 - Unit 3 Lesson 3, printed 120-121"
  }
 ]
