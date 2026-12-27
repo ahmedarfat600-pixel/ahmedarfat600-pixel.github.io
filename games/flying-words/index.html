@@ -325,9 +325,9 @@ function wave(){const r=G;r.age=0;r.feedback=0;r.settled=false;r.hinted=false;r.
  r.target.classList.remove('shift');void r.target.offsetWidth;r.target.classList.add('shift');const q=r.qs[r.i];
  r.target.replaceChildren(el('div','sub','اختار الكلمة اللي معناها'),el('div','meaning',q.w.ar),el('div','sub num-ui','كلمة '+ar(r.attempted+1)+' من '+ar(r.qs.length)));
  r.progress.replaceChildren(...r.qs.map((_,i)=>el('i',i<r.attempted?'seen':i===r.attempted?'now':'')));r.progress.setAttribute('aria-label','الكلمة '+ar(r.attempted+1)+' من '+ar(r.qs.length));
- r.words=q.opts.map((x,i)=>{const b=button(x.en,'word',()=>catchWord(i));b.lang='en';b.dataset.correct=x===q.w?'1':'0';r.lanes[i].replaceChildren(b);return b;});
+ r.words=q.opts.map((x,i)=>{const b=button(x.en,'word',()=>catchWord(i));b.lang='en';if(String(x.en).length>12)b.style.fontSize='15px';b.dataset.correct=x===q.w?'1':'0';r.lanes[i].replaceChildren(b);return b;});
  tone(290,135,.2,.1);message(rm?'اختار الكلمة قبل ما الوقت يخلص':'أسرع! الكلمة هتطير');place();}
-function place(){const r=G,p=Math.min(1.2,r.age/r.duration),room=r.flight.clientWidth;r.words.forEach((b,i)=>{const w=b.offsetWidth;const x=rm?(room-w)*[.68,.28,.56][i]:room-w-8-p*(room+8)+[0,16,-12][i]*(1-Math.min(1,p));b.style.transform=`translateX(${x}px)`;});}
+function place(){const r=G,p=Math.min(1.2,r.age/r.duration),room=r.flight.clientWidth;r.words.forEach((b,i)=>{const w=b.offsetWidth;const raw=rm?(room-w)*[.68,.28,.56][i]:room-w-8-p*(room+8)+[0,16,-12][i]*(1-Math.min(1,p));const x=Math.max(0,raw);b.style.transform=`translateX(${x}px)`;b.style.opacity=raw<0?'.6':'';});}
 function frame(now){const r=G;if(!r?.live)return;const dt=Math.min(100,now-r.last);r.last=now;
  if(!r.paused){r.age+=dt;place();
   if(r.hintEnd&&r.age>=r.hintEnd){r.words.forEach(w=>w.classList.remove('hint'));r.hintEnd=0;}
