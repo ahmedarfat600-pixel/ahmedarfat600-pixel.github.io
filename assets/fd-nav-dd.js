@@ -36,6 +36,18 @@
     if(!box||box===document.body) box=p.parentElement;
     if(box&&box.parentNode) box.parentNode.removeChild(box);
   }
+
+  function ownGrade(){
+    var g='';
+    try{
+      var s=JSON.parse(localStorage.getItem('loc:session')||'null');
+      if(s&&s.uid){ var u=JSON.parse(localStorage.getItem('loc:users/'+s.uid)||'null'); if(u&&u.grade) g=String(u.grade); }
+      if(!g&&s&&s.grade) g=String(s.grade);
+    }catch(e){}
+    if(!g){ try{ var last=localStorage.getItem(LS_G)||''; if(/^#\/(prim[1-6]|prep[1-3])$/.test(last)) g=last.replace('#\/',''); }catch(e){} }
+    if(!g){ var m=(location.hash||'').match(/^#\/(prim[1-6]|prep[1-3])/); if(m) g=m[1]; }
+    return g;
+  }
   function sections(){
     var out=[];
     qa('.hub-chips a[href],.hub-subnav a[href]').forEach(function(a){
@@ -196,11 +208,20 @@
     });
     if(item&&!item.__fdWired){
       item.__fdWired=1;
+      /* the tab must go somewhere: the student's own grade, not the hardcoded
+         #/prep1 the app puts on the anchor. The sections list stays reachable
+         by long-press, so nothing the dropdown offered is lost. */
       item.addEventListener('click',function(e){
         e.preventDefault(); e.stopPropagation();
-        var p=q('#fd-dd');
-        if(p&&p.getAttribute('data-open')==='1') close(); else open();
+        var g=ownGrade();
+        var href='#/'+(g||'prep1');
+        if((location.hash||'')!==href) location.hash=href; else { try{window.dispatchEvent(new HashChangeEvent('hashchange'))}catch(err){} }
+        close();
       },true);
+      item.addEventListener('contextmenu',function(e){ e.preventDefault(); var p=q('#fd-dd'); if(p&&p.getAttribute('data-open')==='1') close(); else open(); });
+      var pt=null;
+      item.addEventListener('touchstart',function(){ pt=setTimeout(function(){ open() },550) },{passive:true});
+      item.addEventListener('touchend',function(){ if(pt) clearTimeout(pt) },{passive:true});
     }
   }
   window.__fdNavOpen=open; window.__fdNavClose=close;
