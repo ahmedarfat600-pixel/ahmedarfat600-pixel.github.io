@@ -15,5 +15,6 @@ html.dark .who,html.dark .note,html.dark .intro,html.dark .sub,html.dark .tiny,h
 html.dark .linkbtn,html.dark .quit,html.dark .foot,html.dark .rung .n,html.dark .life span,
 html.dark .score,html.dark .best,html.dark .lbl,html.dark .pick .lbl{color:#EDE6FF!important}
 html.dark .note,html.dark .intro,html.dark .sub,html.dark .tiny,html.dark .foot,html.dark .life span{color:#CFC4EE!important}
-/* states that sit on a light highlight keep their own dark text */
-html.dark .rung.now,html.dark .rung.now .n,html.dark .chip.on,html.dark .big,html.dark .big *{color:#1B1233!important}
+/* the gold highlight needs dark text; the purple buttons keep white text */
+html.dark .rung.now,html.dark .rung.now .n{color:#1B1233!important}
+html.dark .big,html.dark .big *,html.dark .chip.on,html.dark .chip.on *{color:#FFFFFF!important}
