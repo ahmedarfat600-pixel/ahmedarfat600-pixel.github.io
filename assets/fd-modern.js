@@ -284,6 +284,7 @@ function mapWire(){try{
     var dest=null;
     if(t==='ابدأ')dest='/foundation.html#lesson/1/1';
     else if(t==='تعلّم')dest='/foundation.html';
+    else if(t==='تدرّب')dest='/practice.html';
     else if(t==='العب')dest='#/games';
     else if(t==='تابع')dest='#/me';
     if(dest){e.preventDefault();e.stopPropagation();if(dest.charAt(0)==='#'){location.hash=dest}else{location.href=dest}return}}
