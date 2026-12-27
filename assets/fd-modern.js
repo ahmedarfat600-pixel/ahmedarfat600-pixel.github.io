@@ -254,7 +254,17 @@ function darkFix(){try{
    e.style.setProperty('border-color','#4b3a72','important');
    e.dataset.fddfx='1';}}
 }catch(e){}}
-function run(){homeCards();panel();picker();navClear();darkFix()}
+function mapWire(){try{
+ if(window.__fdMapWire)return;window.__fdMapWire=1;
+ document.addEventListener('click',function(e){
+  var n=e.target;var guard=0;
+  while(n&&guard++<4){
+   var t=(n.textContent||'').replace(/\s+/g,' ').trim();
+   if(n.tagName==='BUTTON'&&/^خريطة A1[–-]C2$/.test(t)){e.preventDefault();e.stopPropagation();location.href='/foundation.html';return}
+   n=n.parentNode}
+ },true);
+}catch(e){}}
+function run(){homeCards();panel();picker();navClear();darkFix();mapWire()}
 window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout(run,600);setInterval(darkFix,800);
 var root=document.getElementById('root');
 if(root&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,450)}).observe(root,{childList:true})}
