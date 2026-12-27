@@ -297,6 +297,7 @@
       function more() {
         list.slice(shown, shown + 60).forEach(function (w) {
           var c = el('button', 'fd-rf-word'); c.type = 'button';
+          c.appendChild(fdPic(w.en));
           var en = el('b', 'hub-word', w.en); en.dir = 'ltr'; c.appendChild(en);
           if (w.ar) c.appendChild(el('span', null, w.ar));
           c.setAttribute('aria-label', w.en + (w.ar ? ' — ' + w.ar : ''));
@@ -314,6 +315,37 @@
       more();
       root2.appendChild(box);
     });
+  }
+
+
+  /* word pictures: the app maps a word to its emoji through cards-data.json.
+     These cards had no image slot at all, which is what made every primary-grade
+     word card pictureless. Same lookup, same asset. */
+  var FD_EMMAP = null;
+  function fdEmMap() {
+    if (FD_EMMAP) return FD_EMMAP;
+    FD_EMMAP = {};
+    fetch('/cards-data.json', { cache: 'force-cache' }).then(function (r) { return r.json() }).then(function (d) {
+      ['gem', 'moasser', 'extra', 'p6', 'prims'].forEach(function (b) {
+        ((d && d[b]) || []).forEach(function (u) {
+          (u.w || []).forEach(function (w) {
+            var k = String(w.en || '').toLowerCase();
+            if (k && !FD_EMMAP[k]) FD_EMMAP[k] = w.i;
+          });
+        });
+      });
+      try { document.dispatchEvent(new Event('fd-emmap-ready')) } catch (e) {}
+    }).catch(function () {});
+    return FD_EMMAP;
+  }
+  function fdPic(en) {
+    var img = document.createElement('img');
+    img.className = 'hub-em'; img.alt = ''; img.setAttribute('aria-hidden', 'true');
+    img.style.cssText = 'width:56px;height:56px;display:block;margin:0 auto 6px';
+    var f = fdEmMap()[String(en || '').toLowerCase()];
+    if (f) img.src = /\.svg$/.test(f) ? '/emoji/' + f : '/emoji/' + f + '.svg';
+    else img.style.display = 'none';
+    return img;
   }
 
   function run() {
