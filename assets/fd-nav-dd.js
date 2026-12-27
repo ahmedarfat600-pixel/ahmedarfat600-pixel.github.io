@@ -105,7 +105,7 @@
   function stripTop(){
     if(!/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) return;
     // the welcome hero (logo block + illustration) belongs to الرئيسية, not to منهجي
-    qa('.fdm-hero').forEach(function(h){if(h.parentNode)h.parentNode.removeChild(h)});
+    qa('.fdm-hero,.auth-brand').forEach(function(h){if(h.parentNode)h.parentNode.removeChild(h)});
     // 1) the blocks that push the units below the fold: logo block, today's challenge, welcome card
     function hideBlock(test){
       var hit=null;
