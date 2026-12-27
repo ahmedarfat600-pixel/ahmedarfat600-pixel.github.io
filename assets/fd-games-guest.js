@@ -10,7 +10,8 @@
     try{
       if(!/^#\/games\/?$/.test(location.hash||'')){var old=document.getElementById('fd-guest-games');if(old&&old.parentNode)old.parentNode.removeChild(old);return}
       if(document.getElementById('fd-guest-games')) return;
-      if(document.querySelector('a[href^="/games/"]')) return;   // the app already listed them
+      var shown=[].slice.call(document.querySelectorAll('a[href^="/games/"]')).filter(function(a){return a.getBoundingClientRect().height>10});
+      if(shown.length) return;   // the app already listed them, visibly
       var main=document.querySelector('main')||document.getElementById('root');
       if(!main) return;
       var box=document.createElement('section'); box.id='fd-guest-games'; box.setAttribute('dir','rtl');
