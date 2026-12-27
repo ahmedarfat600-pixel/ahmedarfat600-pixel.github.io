@@ -34,7 +34,7 @@
   }
   function relabel(){
     var g=grade(); if(!g) return;
-    var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش في وحدات الكتاب';
+    var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش من كتاب الصف';
     document.querySelectorAll('button.hub-chip').forEach(function(b){
       var t=(b.textContent||'').trim();
       var m=/^(\d+)\s*·\s*(\d+)$/.exec(t);
@@ -48,7 +48,7 @@
     });
     counts(g).then(function(c){
       if(!c) return;
-      var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش في وحدات الكتاب';
+      var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش من كتاب الصف';
       document.querySelectorAll('.fd-allcards-h').forEach(function(h){
         h.style.setProperty('white-space','normal','important');
         h.style.setProperty('overflow','visible','important');
