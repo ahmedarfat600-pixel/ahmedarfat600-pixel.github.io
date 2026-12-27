@@ -79,11 +79,13 @@
     var subEl = null;
     if (sub) { subEl = el('p', 'fd-rf-sub', sub); box.appendChild(subEl); }
     function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+    var W=['صفر','سؤال واحد','سؤالان','ثلاثة أسئلة','أربعة أسئلة','خمسة أسئلة','ستة أسئلة','سبعة أسئلة','ثمانية أسئلة','تسعة أسئلة','عشرة أسئلة','أحد عشر سؤالًا','اثنا عشر سؤالًا','ثلاثة عشر سؤالًا','أربعة عشر سؤالًا','خمسة عشر سؤالًا'];
+    function wq(n){return W[n]||ar(n)+' سؤالًا'}
     var body = el('div'); box.appendChild(body);
     function render() {
       var qs = shuffle(questions).slice(0, 15), ans = {}, done = false;
       // the header must state the number the student actually gets
-      if (subEl) subEl.textContent = ar(qs.length) + ' سؤال من منهج ' + GN[grade] + '، والتصحيح أول ما تسلّم.';
+      if (subEl) subEl.textContent = wq(qs.length) + ' من منهج ' + GN[grade] + '، والتصحيح أول ما تسلّم.';
       body.innerHTML = '';
       var list = el('div'); body.appendChild(list);
       qs.forEach(function (x, i) {
@@ -122,6 +124,18 @@
           store('fd-exams', JSON.stringify(ex.slice(-50))); } catch (e) {}
         foot.innerHTML = '';
         foot.appendChild(el('p', 'fd-rf-score', 'النتيجة: ' + score + ' من ' + qs.length));
+        /* the score belongs where he is looking, not at the bottom of a 4,900px card */
+        var old=box.querySelector('.fd-rf-result'); if(old&&old.parentNode)old.parentNode.removeChild(old);
+        var pct=Math.round(100*score/qs.length);
+        var panel=el('div','fd-rf-result');
+        panel.style.cssText='margin:12px 0 4px;padding:14px 16px;border-radius:16px;background:rgba(29,158,98,.12);border:1px solid rgba(29,158,98,.35);text-align:center';
+        var big=el('div','fd-rf-score','النتيجة: '+ar(score)+' من '+ar(qs.length)+' — '+ar(pct)+'٪');
+        big.style.cssText='font-size:22px;font-weight:900;line-height:1.5';
+        panel.appendChild(big);
+        panel.appendChild(el('p','fd-rf-why','يعني '+ar(score)+' إجابة صح من '+wq(qs.length).replace(/^سؤال/,'')+'، والتصحيح تحت كل سؤال.'));
+        var anchor=subEl?subEl.nextSibling:box.children[1]||null;
+        box.insertBefore(panel, anchor);
+        panel.scrollIntoView({block:'center'});
         var again = el('button', 'fd-rf-btn', 'امتحان جديد'); again.type = 'button';
         again.addEventListener('click', render); foot.appendChild(again);
         window.scrollTo(0, 0);
