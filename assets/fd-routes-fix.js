@@ -76,10 +76,14 @@
   function mcqBox(title, sub, questions, grade, kind) {
     var box = el('section', 'fd-rf-card');
     box.appendChild(el('h2', null, title));
-    if (sub) box.appendChild(el('p', 'fd-rf-sub', sub));
+    var subEl = null;
+    if (sub) { subEl = el('p', 'fd-rf-sub', sub); box.appendChild(subEl); }
+    function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
     var body = el('div'); box.appendChild(body);
     function render() {
       var qs = shuffle(questions).slice(0, 15), ans = {}, done = false;
+      // the header must state the number the student actually gets
+      if (subEl) subEl.textContent = ar(qs.length) + ' سؤال من منهج ' + GN[grade] + '، والتصحيح أول ما تسلّم.';
       body.innerHTML = '';
       var list = el('div'); body.appendChild(list);
       qs.forEach(function (x, i) {
