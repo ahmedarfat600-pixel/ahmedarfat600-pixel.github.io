@@ -6,8 +6,8 @@ html.dark #fd-lessons{--fdl-bg:#171225;--fdl-card:#221a35;--fdl-ink:#f2edff;--fd
 #fd-lessons .fdl-top{display:flex;align-items:center;gap:8px;justify-content:space-between;margin-bottom:10px}
 #fd-lessons h2{font-size:19px;margin:0;font-weight:800}
 #fd-lessons .fdl-x{border:1px solid var(--fdl-line);background:var(--fdl-card);color:var(--fdl-ink);border-radius:12px;padding:8px 12px;font:inherit;font-weight:700;cursor:pointer}
-#fd-lessons .fdl-row{display:flex;gap:8px;overflow-x:auto;padding:6px 0;scrollbar-width:none}
-#fd-lessons .fdl-row::-webkit-scrollbar{display:none}
+#fd-lessons .fdl-row{display:flex;flex-wrap:wrap;gap:8px;padding:6px 0;overflow:visible}
+
 #fd-lessons .fdl-chip{flex:0 0 auto;border:1.5px solid var(--fdl-line);background:var(--fdl-card);color:var(--fdl-ink);
  border-radius:12px;padding:9px 13px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
 #fd-lessons .fdl-chip[aria-pressed="true"]{background:var(--fdl-accent);border-color:var(--fdl-accent);color:#fff}
