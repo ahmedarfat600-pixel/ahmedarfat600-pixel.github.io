@@ -52,7 +52,29 @@
       if(window.__fdContrastFixed!==n) window.__fdContrastFixed=n;
     }catch(e){}
   }
-  function boot(){setTimeout(fix,1200);setTimeout(fix,2600);setTimeout(fix,5200);setInterval(fix,4000)}
-  addEventListener('hashchange',function(){setTimeout(fix,700)});
+
+  function dockSections(){
+    try{
+      var bs=document.querySelectorAll('button,a');
+      for(var i=0;i<bs.length;i++){
+        var b=bs[i];
+        if((b.textContent||'').indexOf('الأقسام')<0) continue;
+        if(b.getBoundingClientRect().height<18) continue;
+        if(b.getAttribute('data-fd-docked')==='1') continue;
+        b.setAttribute('data-fd-docked','1');
+        b.style.setProperty('position','sticky','important');
+        b.style.setProperty('top','6px','important');
+        b.style.setProperty('bottom','auto','important');
+        b.style.setProperty('right','auto','important');
+        b.style.setProperty('left','auto','important');
+        b.style.setProperty('float','left','important');
+        b.style.setProperty('margin','6px 10px 8px 10px','important');
+        b.style.setProperty('z-index','30','important');
+      }
+    }catch(e){}
+  }
+
+  function boot(){setTimeout(function(){fix();dockSections()},1200);setTimeout(function(){fix();dockSections()},2600);setTimeout(function(){fix();dockSections()},5200);setInterval(function(){fix();dockSections()},4000)}
+  addEventListener('hashchange',function(){setTimeout(function(){fix();dockSections()},700)});
   if(document.readyState!=='loading') boot(); else addEventListener('DOMContentLoaded',boot);
 })();
