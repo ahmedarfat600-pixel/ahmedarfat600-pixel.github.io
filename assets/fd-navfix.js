@@ -1,0 +1,71 @@
+/* fd-navfix: make the bottom bar reach the student's own grade, and keep it working on /foundation.
+   Additive: touches only the bar's links and adds its own picker sheet. */
+(function(){
+  if(window.__fdNavFix) return; window.__fdNavFix=1;
+  var GR=[['prim1','أولى ابتدائي'],['prim2','تانية ابتدائي'],['prim3','تالتة ابتدائي'],['prim4','رابعة ابتدائي'],
+          ['prim5','خامسة ابتدائي'],['prim6','سادسة ابتدائي'],['prep1','أولى إعدادي'],['prep2','تانية إعدادي'],['prep3','تالتة إعدادي']];
+  var onFoundation=(location.pathname||'').replace(/\/+$/,'').indexOf('/foundation')===0;
+  function bar(){return document.querySelector('.fdm-bottomnav')}
+  function myGrade(){
+    try{var s=JSON.parse(localStorage.getItem('loc:session')||'{}');var g=s.grade||s.g||s['الصف']||'';
+      if(typeof g==='string'&&/^(prim|prep)[1-6]$/.test(g))return g;}catch(e){}
+    try{var d=JSON.parse(localStorage.getItem('fd-grade')||'null');if(typeof d==='string'&&/^(prim|prep)[1-6]$/.test(d))return d}catch(e){}
+    return '';
+  }
+  function go(g){ if(onFoundation){location.href='/#/'+g} else {location.hash='#/'+g} }
+  function picker(){
+    var old=document.getElementById('fd-gpick'); if(old){old.remove();return}
+    var w=document.createElement('div'); w.id='fd-gpick'; w.dir='rtl';
+    w.style.cssText='position:fixed;inset:0;z-index:2147482000;background:rgba(12,8,22,.62);display:flex;align-items:flex-end';
+    var s=document.createElement('div');
+    s.style.cssText='width:100%;background:var(--fd-card,#221a35);color:inherit;border-radius:18px 18px 0 0;padding:16px 14px 22px;box-shadow:0 -8px 30px rgba(0,0,0,.35)';
+    var h=document.createElement('div'); h.textContent='اختار صفك'; h.style.cssText='font-weight:800;font-size:17px;margin-bottom:12px;text-align:center';
+    s.appendChild(h);
+    var grid=document.createElement('div'); grid.style.cssText='display:grid;grid-template-columns:1fr 1fr;gap:8px';
+    GR.forEach(function(p){
+      var b=document.createElement('button'); b.type='button'; b.textContent=p[1];
+      b.style.cssText='padding:13px 10px;border-radius:12px;border:1.5px solid rgba(150,130,220,.45);background:transparent;color:inherit;font:inherit;font-weight:700;font-size:15px;cursor:pointer';
+      b.onclick=function(){w.remove();go(p[0])};
+      grid.appendChild(b);
+    });
+    s.appendChild(grid);
+    var x=document.createElement('button'); x.type='button'; x.textContent='إلغاء';
+    x.style.cssText='display:block;width:100%;margin-top:10px;padding:12px;border-radius:12px;border:0;background:rgba(150,130,220,.18);color:inherit;font:inherit;font-weight:700;cursor:pointer';
+    x.onclick=function(){w.remove()};
+    s.appendChild(x);
+    w.appendChild(s); w.addEventListener('click',function(e){if(e.target===w)w.remove()});
+    document.body.appendChild(w);
+  }
+  function fix(){
+    var n=bar(); if(!n) return false;
+    n.querySelectorAll('a').forEach(function(a){
+      var k=a.dataset&&a.dataset.k;
+      if(!k) return;
+      if(onFoundation){ /* a hash link inside /foundation cannot move the app: make them absolute */
+        a.setAttribute('href','/#'+({home:'/',book:'/grades',game:'/games',found:'/foundation',me:'/me'}[k]||'/'));
+      }
+      if(k==='book'){
+        var g=myGrade();
+        if(onFoundation){a.setAttribute('href','/#/'+(g||'grades'))}
+        else{a.setAttribute('href',g?('#/'+g):'#/grades')}
+        a.onclick=function(ev){ if(!g){ev.preventDefault();picker();} };
+      }
+    });
+    return true;
+  }
+  var t=0,iv=setInterval(function(){t++;if(fix()||t>60)clearInterval(iv)},250);
+  window.addEventListener('hashchange',function(){setTimeout(fix,400)});
+  window.addEventListener('popstate',function(){setTimeout(fix,400)});
+  /* keep the inline «أكّد اسمك» signup block off the grade pages for a guest; it stays on the home page */
+  function tidyOnboarding(){
+    var onGrade=/^#\/(prim|prep)[1-6](\/|$)/.test(location.hash||'');
+    document.querySelectorAll('#root section, #root div').forEach(function(el){
+      if(!onGrade) return;
+      var t2=(el.innerText||'').trim();
+      if(t2.indexOf('أكّد اسمك')===0 && el.offsetHeight>80 && el.querySelector('input')){
+        el.style.setProperty('display','none','important');
+      }
+    });
+  }
+  setInterval(tidyOnboarding,900);
+})();
