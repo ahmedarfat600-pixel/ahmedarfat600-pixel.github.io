@@ -1,0 +1,1468 @@
+{
+ "code": "A1-U06",
+ "level": "A1",
+ "unit": 6,
+ "title": "الجسم والصحة",
+ "titleEn": "Body and Health",
+ "goal": "في آخر الوحدة تكون عرفت أسماء أجزاء جسمك بالإنجليزي، وتقول عندك إيه بـ have got، وتقول تقدر تعمل إيه بـ can، وتوصف تعبك للدكتور بجمل بسيطة.",
+ "letters": [
+  {
+   "l": "h",
+   "name": "إيتش",
+   "sound": "هـ",
+   "ex": "head",
+   "exAr": "راس",
+   "i": "1f9e0",
+   "tip": "هـ خفيفة زي «هِد»."
+  },
+  {
+   "l": "f",
+   "name": "إف",
+   "sound": "ف",
+   "ex": "face",
+   "exAr": "وش",
+   "i": "1f642",
+   "tip": "ف، زي أول face وfoot وfinger."
+  },
+  {
+   "l": "t",
+   "name": "تي",
+   "sound": "ت",
+   "ex": "tooth",
+   "exAr": "سِنة",
+   "i": "1f9b7",
+   "tip": "ت، مش «ط»."
+  },
+  {
+   "l": "s",
+   "name": "إس",
+   "sound": "س",
+   "ex": "sick",
+   "exAr": "عيّان",
+   "i": "1f912",
+   "tip": "س، زي أول sick وstomach."
+  },
+  {
+   "l": "n",
+   "name": "إن",
+   "sound": "ن",
+   "ex": "nose",
+   "exAr": "مناخير",
+   "i": "1f443",
+   "tip": "ن، زي أول nose وnurse."
+  },
+  {
+   "l": "e",
+   "name": "إي",
+   "sound": "إ زي في bed",
+   "ex": "eye",
+   "exAr": "عين",
+   "i": "1f441",
+   "tip": "eye بتتقال «آي» زي اسم الحرف i."
+  }
+ ],
+ "pairs": [
+  {
+   "a": "hear",
+   "b": "here",
+   "ar": "هير / هير",
+   "note": "hear (يسمع) وhere (هنا) بيتنطقوا زي بعض، المعنى بيبان من الجملة."
+  },
+  {
+   "a": "see",
+   "b": "sea",
+   "ar": "سي / سي",
+   "note": "see (يشوف) وsea (بحر) بيتنطقوا زي بعض تقريبًا."
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "type": "كلمات 1",
+   "name": "أجزاء الجسم",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "جسمك من راسك لرجليك. دوس على أي كلمة تسمعها، وبعدين جاوب التمرين."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "head",
+       "ar": "راس",
+       "i": "1f9e0"
+      },
+      {
+       "en": "face",
+       "ar": "وش",
+       "i": "1f642"
+      },
+      {
+       "en": "hair",
+       "ar": "شعر"
+      },
+      {
+       "en": "eye",
+       "ar": "عين",
+       "i": "1f441"
+      },
+      {
+       "en": "ear",
+       "ar": "ودن",
+       "i": "1f442"
+      },
+      {
+       "en": "nose",
+       "ar": "مناخير",
+       "i": "1f443"
+      },
+      {
+       "en": "mouth",
+       "ar": "بُق",
+       "i": "1f444"
+      },
+      {
+       "en": "tooth",
+       "ar": "سِنة",
+       "i": "1f9b7"
+      },
+      {
+       "en": "hand",
+       "ar": "إيد",
+       "i": "270b"
+      },
+      {
+       "en": "arm",
+       "ar": "دراع",
+       "i": "1f4aa"
+      },
+      {
+       "en": "leg",
+       "ar": "رجل (ساق)",
+       "i": "1f9b5"
+      },
+      {
+       "en": "foot",
+       "ar": "قدم",
+       "i": "1f9b6"
+      },
+      {
+       "en": "finger",
+       "ar": "صباع",
+       "i": "261d"
+      },
+      {
+       "en": "back",
+       "ar": "ضهر"
+      },
+      {
+       "en": "stomach",
+       "ar": "بطن"
+      },
+      {
+       "en": "heart",
+       "ar": "قلب",
+       "i": "2764"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "بنشوف بإيه؟",
+       "o": [
+        "ear",
+        "eye",
+        "nose"
+       ],
+       "a": 1,
+       "why": "العين = eye."
+      },
+      {
+       "q": "«إيد» بالإنجليزي:",
+       "o": [
+        "hand",
+        "leg",
+        "back"
+       ],
+       "a": 0,
+       "why": "الإيد = hand."
+      },
+      {
+       "q": "القلب اسمه إيه؟",
+       "o": [
+        "stomach",
+        "heart",
+        "head"
+       ],
+       "a": 1,
+       "why": "القلب = heart."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «مناخير».",
+       "a": "nose",
+       "why": "Nose = مناخير."
+      },
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «شعر».",
+       "a": "hair",
+       "why": "Hair = شعر."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "كلمات 2",
+   "name": "الصحة والتعب",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "كلمات الصحة: لما تتعب وتروح للدكتور. دوس تسمع، وبعدين اختار."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "doctor",
+       "ar": "دكتور",
+       "i": "1fa7a"
+      },
+      {
+       "en": "nurse",
+       "ar": "ممرضة"
+      },
+      {
+       "en": "hospital",
+       "ar": "مستشفى",
+       "i": "1f3e5"
+      },
+      {
+       "en": "medicine",
+       "ar": "دوا",
+       "i": "1f48a"
+      },
+      {
+       "en": "sick",
+       "ar": "عيّان",
+       "i": "1f912"
+      },
+      {
+       "en": "healthy",
+       "ar": "صحته كويسة",
+       "i": "1f4aa"
+      },
+      {
+       "en": "tired",
+       "ar": "تعبان"
+      },
+      {
+       "en": "hungry",
+       "ar": "جعان"
+      },
+      {
+       "en": "thirsty",
+       "ar": "عطشان"
+      },
+      {
+       "en": "hot",
+       "ar": "حران / سخن",
+       "i": "1f975"
+      },
+      {
+       "en": "cold",
+       "ar": "بردان",
+       "i": "1f976"
+      },
+      {
+       "en": "headache",
+       "ar": "صداع"
+      },
+      {
+       "en": "toothache",
+       "ar": "وجع سنان"
+      },
+      {
+       "en": "fever",
+       "ar": "سخونية",
+       "i": "1f912"
+      },
+      {
+       "en": "cough",
+       "ar": "كحة"
+      },
+      {
+       "en": "pain",
+       "ar": "وجع"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "لما تعيى بتروح لمين؟",
+       "o": [
+        "teacher",
+        "doctor",
+        "farmer"
+       ],
+       "a": 1,
+       "why": "الدكتور = doctor."
+      },
+      {
+       "q": "«جعان» بالإنجليزي:",
+       "o": [
+        "thirsty",
+        "tired",
+        "hungry"
+       ],
+       "a": 2,
+       "why": "جعان = hungry."
+      },
+      {
+       "q": "وجع الراس اسمه إيه؟",
+       "o": [
+        "toothache",
+        "headache",
+        "cough"
+       ],
+       "a": 1,
+       "why": "الصداع = headache."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «مستشفى».",
+       "a": "hospital",
+       "why": "Hospital = مستشفى."
+      },
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «دوا».",
+       "a": "medicine",
+       "why": "Medicine = دوا."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "type": "صوتيات",
+   "name": "أصوات الجسم",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "أصوات كلمات الجسم: h زي head، وf زي face، وeye بتتقال «آي»."
+    },
+    {
+     "k": "abc"
+    },
+    {
+     "k": "pairs"
+    },
+    {
+     "k": "record",
+     "items": [
+      {
+       "en": "head",
+       "ar": "راس"
+      },
+      {
+       "en": "face",
+       "ar": "وش"
+      },
+      {
+       "en": "eye",
+       "ar": "عين"
+      },
+      {
+       "en": "doctor",
+       "ar": "دكتور"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "كلمة head بتبدأ بصوت إيه؟",
+       "o": [
+        "h",
+        "f",
+        "s"
+       ],
+       "a": 0,
+       "why": "head بتبدأ بـ h."
+      },
+      {
+       "q": "كلمة eye بتتقال إزاي؟",
+       "o": [
+        "إي",
+        "آي",
+        "أو"
+       ],
+       "a": 1,
+       "why": "eye = «آي»."
+      },
+      {
+       "q": "كلمة face بتبدأ بحرف إيه؟",
+       "o": [
+        "v",
+        "f",
+        "p"
+       ],
+       "a": 1,
+       "why": "face بتبدأ بـ f."
+      },
+      {
+       "q": "hear وhere بيتنطقوا إزاي؟",
+       "o": [
+        "مختلفين خالص",
+        "زي بعض",
+        "here أطول"
+       ],
+       "a": 1,
+       "why": "الاتنين «هير»."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الحرف الأول في كلمة nose.",
+       "a": "n",
+       "why": "Nose بتبدأ بـ n."
+      },
+      {
+       "q": "اكتب الحرف الأول في كلمة tooth.",
+       "a": "t",
+       "why": "Tooth بتبدأ بـ t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "type": "جرامر 1",
+   "name": "have got / has got",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "have got = عندي. مع he وshe بنقول has got."
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "I have got two eyes.",
+       "ar": "عندي عينين."
+      },
+      {
+       "en": "She has got long hair.",
+       "ar": "هي شعرها طويل."
+      },
+      {
+       "en": "He has got a big nose.",
+       "ar": "هو مناخيره كبيرة."
+      },
+      {
+       "en": "We have got ten fingers.",
+       "ar": "عندنا عشر صوابع."
+      },
+      {
+       "en": "I have got a headache.",
+       "ar": "عندي صداع."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "I ___ two hands.",
+       "o": [
+        "has got",
+        "have got",
+        "is got"
+       ],
+       "a": 1,
+       "why": "مع I بنقول have got."
+      },
+      {
+       "q": "She ___ long hair.",
+       "o": [
+        "have got",
+        "has got",
+        "are got"
+       ],
+       "a": 1,
+       "why": "مع she بنقول has got."
+      },
+      {
+       "q": "He ___ a toothache.",
+       "o": [
+        "has got",
+        "have got",
+        "am got"
+       ],
+       "a": 0,
+       "why": "مع he بنقول has got."
+      },
+      {
+       "q": "They ___ strong legs.",
+       "o": [
+        "has got",
+        "have got",
+        "is got"
+       ],
+       "a": 1,
+       "why": "مع they بنقول have got."
+      },
+      {
+       "q": "«عندي صداع» بالإنجليزي:",
+       "o": [
+        "I has got a headache.",
+        "I have got a headache.",
+        "I am got a headache."
+       ],
+       "a": 1,
+       "why": "مع I: have got."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "I ___ got two ears. (عندي)",
+       "a": "have",
+       "why": "مع I بنقول have got."
+      },
+      {
+       "q": "She ___ got blue eyes. (عندها)",
+       "a": "has",
+       "why": "مع she بنقول has got."
+      },
+      {
+       "q": "We ___ got ten toes. (عندنا)",
+       "a": "have",
+       "why": "مع we بنقول have got."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "type": "جرامر 2",
+   "name": "can / cannot",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "can = يقدر، cannot / can’t = ما يقدرش. بعدها الفعل زي ما هو من غير أي إضافة."
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "I can see with my eyes.",
+       "ar": "أنا أقدر أشوف بعينيّ."
+      },
+      {
+       "en": "I can hear with my ears.",
+       "ar": "أنا أقدر أسمع بودانيّ."
+      },
+      {
+       "en": "She can run very fast.",
+       "ar": "هي تقدر تجري بسرعة أوي."
+      },
+      {
+       "en": "He cannot swim.",
+       "ar": "هو ما يقدرش يعوم."
+      },
+      {
+       "en": "Can you jump? Yes, I can.",
+       "ar": "تقدر تنط؟ أيوه أقدر."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "I ___ swim.",
+       "o": [
+        "can",
+        "cans",
+        "am can"
+       ],
+       "a": 0,
+       "why": "بعد I بنقول can على طول."
+      },
+      {
+       "q": "She can ___ fast.",
+       "o": [
+        "runs",
+        "run",
+        "running"
+       ],
+       "a": 1,
+       "why": "بعد can الفعل زي ما هو: run."
+      },
+      {
+       "q": "He ___ fly. (ما يقدرش)",
+       "o": [
+        "can",
+        "cannot",
+        "cans"
+       ],
+       "a": 1,
+       "why": "ما يقدرش = cannot."
+      },
+      {
+       "q": "___ you hear me?",
+       "o": [
+        "Can",
+        "Are",
+        "Is"
+       ],
+       "a": 0,
+       "why": "السؤال عن القدرة بيبدأ بـ Can."
+      },
+      {
+       "q": "«أنا أقدر أجري» بالإنجليزي:",
+       "o": [
+        "I can run.",
+        "I cans run.",
+        "I am run."
+       ],
+       "a": 0,
+       "why": "I can run."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "I ___ see with my eyes. (أقدر)",
+       "a": "can",
+       "why": "can = أقدر."
+      },
+      {
+       "q": "She can ___ very fast. (تجري)",
+       "a": "run",
+       "why": "بعد can الفعل زي ما هو."
+      },
+      {
+       "q": "He ___ swim. (ما يقدرش)",
+       "a": "cannot",
+       "why": "cannot = ما يقدرش."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "type": "استماع",
+   "name": "اسمع واختار",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "دوس على «اسمع» واختار اللي سمعته. تقدر تسمع أكتر من مرة."
+    },
+    {
+     "k": "listen",
+     "items": [
+      {
+       "en": "i have got a headache",
+       "o": [
+        "I have got a headache.",
+        "I have got a toothache.",
+        "She has got a headache."
+       ],
+       "a": 0,
+       "why": "سمعت headache = صداع."
+      },
+      {
+       "en": "she can run very fast",
+       "o": [
+        "She cannot run fast.",
+        "She can run very fast.",
+        "He can run very fast."
+       ],
+       "a": 1,
+       "why": "she can run."
+      },
+      {
+       "en": "the doctor is in the hospital",
+       "o": [
+        "The doctor is in the hospital.",
+        "The nurse is in the hospital.",
+        "The doctor is in the school."
+       ],
+       "a": 0,
+       "why": "سمعت doctor in the hospital."
+      },
+      {
+       "en": "i am hungry and thirsty",
+       "o": [
+        "I am tired and thirsty.",
+        "I am hungry and thirsty.",
+        "I am hungry and cold."
+       ],
+       "a": 1,
+       "why": "جعان وعطشان."
+      },
+      {
+       "en": "wash your hands please",
+       "o": [
+        "Wash your face, please.",
+        "Brush your teeth, please.",
+        "Wash your hands, please."
+       ],
+       "a": 2,
+       "why": "اغسل إيديك."
+      },
+      {
+       "en": "he has got a fever",
+       "o": [
+        "He has got a fever.",
+        "He has got a cough.",
+        "She has got a fever."
+       ],
+       "a": 0,
+       "why": "سخونية = fever."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«I am thirsty» معناها إيه؟",
+       "o": [
+        "أنا جعان",
+        "أنا عطشان",
+        "أنا تعبان"
+       ],
+       "a": 1,
+       "why": "thirsty = عطشان."
+      },
+      {
+       "q": "بنغسل سناننا بإيه؟",
+       "o": [
+        "brush",
+        "spoon",
+        "key"
+       ],
+       "a": 0,
+       "why": "الفرشة = brush."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "type": "قراءة",
+   "name": "يوم صحي",
+   "blocks": [
+    {
+     "k": "read",
+     "title": "يوم صحي",
+     "lines": [
+      {
+       "en": "I get up at six every day.",
+       "ar": "أنا بصحى الساعة ستة كل يوم."
+      },
+      {
+       "en": "I wash my face and brush my teeth.",
+       "ar": "بغسل وشي وبغسل سناني بالفرشة."
+      },
+      {
+       "en": "I eat a good breakfast.",
+       "ar": "باكل فطار كويس."
+      },
+      {
+       "en": "I walk to school with my friend.",
+       "ar": "بمشي للمدرسة مع صاحبي."
+      },
+      {
+       "en": "At school, I run and play football.",
+       "ar": "في المدرسة بجري وبلعب كورة."
+      },
+      {
+       "en": "I drink water when I am thirsty.",
+       "ar": "بشرب مية لما أعطش."
+      },
+      {
+       "en": "In the evening, I read a book.",
+       "ar": "بالليل بقرأ كتاب."
+      },
+      {
+       "en": "I sleep early and feel healthy.",
+       "ar": "بنام بدري وبحس إني صحتي كويسة."
+      }
+     ],
+     "qs": [
+      {
+       "q": "بيصحى الساعة كام؟",
+       "o": [
+        "At five",
+        "At six",
+        "At seven"
+       ],
+       "a": 1,
+       "why": "I get up at six."
+      },
+      {
+       "q": "بيروح المدرسة إزاي؟",
+       "o": [
+        "By bus",
+        "By car",
+        "He walks"
+       ],
+       "a": 2,
+       "why": "I walk to school."
+      },
+      {
+       "q": "بيشرب إيه لما يعطش؟",
+       "o": [
+        "Milk",
+        "Water",
+        "Juice"
+       ],
+       "a": 1,
+       "why": "I drink water."
+      },
+      {
+       "q": "بينام إمتى؟",
+       "o": [
+        "Late",
+        "Early",
+        "At school"
+       ],
+       "a": 1,
+       "why": "I sleep early."
+      }
+     ]
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "wash",
+       "ar": "يغسل"
+      },
+      {
+       "en": "brush",
+       "ar": "يغسل بالفرشة / فرشة"
+      },
+      {
+       "en": "breakfast",
+       "ar": "فطار",
+       "i": "1f373"
+      },
+      {
+       "en": "walk",
+       "ar": "يمشي",
+       "i": "1f6b6"
+      },
+      {
+       "en": "drink",
+       "ar": "يشرب",
+       "i": "1f964"
+      },
+      {
+       "en": "sleep",
+       "ar": "ينام",
+       "i": "1f634"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «أنا بغسل وشي.»",
+       "a": "I wash my face",
+       "why": "I wash my face."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا أقدر أجري بسرعة.»",
+       "a": "I can run fast",
+       "why": "I can run fast."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "type": "محادثة",
+   "name": "عند الدكتور",
+   "blocks": [
+    {
+     "k": "dlg",
+     "title": "عند الدكتور",
+     "lines": [
+      {
+       "who": "A",
+       "en": "Good morning, doctor.",
+       "ar": "صباح الخير يا دكتور."
+      },
+      {
+       "who": "B",
+       "en": "Good morning. What is the problem?",
+       "ar": "صباح الخير. إيه المشكلة؟"
+      },
+      {
+       "who": "A",
+       "en": "I have got a headache and a fever.",
+       "ar": "عندي صداع وسخونية."
+      },
+      {
+       "who": "B",
+       "en": "Open your mouth, please.",
+       "ar": "افتح بقك لو سمحت."
+      },
+      {
+       "who": "A",
+       "en": "I feel tired and hot.",
+       "ar": "حاسس إني تعبان وسخن."
+      },
+      {
+       "who": "B",
+       "en": "Take this medicine and rest.",
+       "ar": "خد الدوا ده وارتاح."
+      },
+      {
+       "who": "A",
+       "en": "Can I go to school tomorrow?",
+       "ar": "أقدر أروح المدرسة بكرة؟"
+      },
+      {
+       "who": "B",
+       "en": "Rest today. You can go tomorrow.",
+       "ar": "ارتاح النهاردة. تقدر تروح بكرة."
+      },
+      {
+       "who": "A",
+       "en": "Thank you, doctor.",
+       "ar": "شكراً يا دكتور."
+      }
+     ],
+     "qs": [
+      {
+       "q": "الولد عنده إيه؟",
+       "o": [
+        "A toothache",
+        "A headache and a fever",
+        "A cough"
+       ],
+       "a": 1,
+       "why": "I have got a headache and a fever."
+      },
+      {
+       "q": "الدكتور قال له يعمل إيه؟",
+       "o": [
+        "Run and play",
+        "Take medicine and rest",
+        "Eat a lot"
+       ],
+       "a": 1,
+       "why": "Take this medicine and rest."
+      },
+      {
+       "q": "يقدر يروح المدرسة إمتى؟",
+       "o": [
+        "Today",
+        "Tomorrow",
+        "Never"
+       ],
+       "a": 1,
+       "why": "You can go tomorrow."
+      }
+     ]
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "What is the problem?",
+       "ar": "إيه المشكلة؟"
+      },
+      {
+       "en": "I have got a fever.",
+       "ar": "عندي سخونية."
+      },
+      {
+       "en": "Take this medicine.",
+       "ar": "خد الدوا ده."
+      },
+      {
+       "en": "I feel tired.",
+       "ar": "حاسس إني تعبان."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «عندي صداع.»",
+       "a": "I have got a headache",
+       "why": "I have got a headache."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا تعبان.»",
+       "a": "I am tired",
+       "why": "I am tired."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "type": "كتابة",
+   "name": "اكتب عن جسمك وصحتك",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "رتّب الكلمات، وبعدين اكتب الجملة بنفسك."
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "I",
+        "have",
+        "got",
+        "two",
+        "eyes."
+       ],
+       "why": "الترتيب: I have got two eyes.",
+       "ar": "عندي عينين."
+      },
+      {
+       "words": [
+        "She",
+        "has",
+        "got",
+        "long",
+        "hair."
+       ],
+       "why": "الترتيب: She has got long hair.",
+       "ar": "هي شعرها طويل."
+      },
+      {
+       "words": [
+        "I",
+        "can",
+        "run",
+        "very",
+        "fast."
+       ],
+       "why": "الترتيب: I can run very fast.",
+       "ar": "أنا أقدر أجري بسرعة أوي."
+      },
+      {
+       "words": [
+        "He",
+        "cannot",
+        "swim."
+       ],
+       "why": "الترتيب: He cannot swim.",
+       "ar": "هو ما يقدرش يعوم."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «هي عندها عينين كبار.»",
+       "a": "She has got big eyes",
+       "why": "She has got big eyes."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا أقدر أعوم.»",
+       "a": "I can swim",
+       "why": "I can swim."
+      }
+     ]
+    },
+    {
+     "k": "write",
+     "items": [
+      {
+       "q": "اكتب جملتين عن جسمك: عندك إيه وتقدر تعمل إيه؟",
+       "model": "I have got two hands. I can write and draw.",
+       "hint": "I have got … وبعدين I can …"
+      },
+      {
+       "q": "اكتب إنت حاسس بإيه النهاردة.",
+       "model": "I feel healthy and happy today.",
+       "hint": "I feel … today."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "type": "لعبة ومشروع",
+   "name": "لعبة أول حرف",
+   "blocks": [
+    {
+     "k": "game",
+     "rounds": [
+      {
+       "en": "head",
+       "o": [
+        "h",
+        "f",
+        "s"
+       ],
+       "ans": "h"
+      },
+      {
+       "en": "face",
+       "o": [
+        "v",
+        "f",
+        "p"
+       ],
+       "ans": "f"
+      },
+      {
+       "en": "eye",
+       "o": [
+        "e",
+        "i",
+        "a"
+       ],
+       "ans": "e"
+      },
+      {
+       "en": "nose",
+       "o": [
+        "m",
+        "n",
+        "k"
+       ],
+       "ans": "n"
+      },
+      {
+       "en": "tooth",
+       "o": [
+        "d",
+        "t",
+        "k"
+       ],
+       "ans": "t"
+      },
+      {
+       "en": "doctor",
+       "o": [
+        "d",
+        "b",
+        "t"
+       ],
+       "ans": "d"
+      },
+      {
+       "en": "sick",
+       "o": [
+        "z",
+        "s",
+        "c"
+       ],
+       "ans": "s"
+      },
+      {
+       "en": "hand",
+       "o": [
+        "h",
+        "n",
+        "d"
+       ],
+       "ans": "h"
+      }
+     ]
+    },
+    {
+     "k": "project",
+     "items": [
+      "المس كل جزء في جسمك وقول اسمه بالإنجليزي.",
+      "قول ٣ حاجات تقدر تعملها: I can run. I can swim.",
+      "اغسل إيديك وسنانك وقول بالإنجليزي إنت بتعمل إيه.",
+      "علّم حد في البيت ٣ كلمات من الوحدة."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "type": "مراجعة",
+   "name": "مراجعة الوحدة",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "مراجعة سريعة على كل حاجة في الوحدة."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«ودن» بالإنجليزي:",
+       "o": [
+        "eye",
+        "ear",
+        "nose"
+       ],
+       "a": 1,
+       "why": "الودن = ear."
+      },
+      {
+       "q": "«ممرضة» بالإنجليزي:",
+       "o": [
+        "nurse",
+        "doctor",
+        "teacher"
+       ],
+       "a": 0,
+       "why": "الممرضة = nurse."
+      },
+      {
+       "q": "She ___ got long hair.",
+       "o": [
+        "have",
+        "has",
+        "is"
+       ],
+       "a": 1,
+       "why": "مع she: has got."
+      },
+      {
+       "q": "I can ___ with my ears.",
+       "o": [
+        "see",
+        "hear",
+        "eat"
+       ],
+       "a": 1,
+       "why": "السمع بالودان: hear."
+      },
+      {
+       "q": "«عطشان» بالإنجليزي:",
+       "o": [
+        "hungry",
+        "thirsty",
+        "tired"
+       ],
+       "a": 1,
+       "why": "عطشان = thirsty."
+      },
+      {
+       "q": "وجع السنان اسمه:",
+       "o": [
+        "headache",
+        "toothache",
+        "fever"
+       ],
+       "a": 1,
+       "why": "وجع السنان = toothache."
+      },
+      {
+       "q": "He ___ swim. (ما يقدرش)",
+       "o": [
+        "cannot",
+        "can",
+        "cans"
+       ],
+       "a": 0,
+       "why": "cannot = ما يقدرش."
+      },
+      {
+       "q": "«قلب» بالإنجليزي:",
+       "o": [
+        "stomach",
+        "back",
+        "heart"
+       ],
+       "a": 2,
+       "why": "القلب = heart."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «رجل (ساق)».",
+       "a": "leg",
+       "why": "Leg = رجل (ساق)."
+      },
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «عيّان».",
+       "a": "sick",
+       "why": "Sick = عيّان."
+      },
+      {
+       "q": "She ___ got blue eyes. (عندها)",
+       "a": "has",
+       "why": "مع she: has got."
+      }
+     ]
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "I",
+        "can",
+        "hear",
+        "with",
+        "my",
+        "ears."
+       ],
+       "why": "الترتيب: I can hear with my ears.",
+       "ar": "أنا أقدر أسمع بودانيّ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "type": "اختبار إتقان",
+   "name": "اختبار إتقان",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اختبار الوحدة: ١٠ أسئلة. لازم تجيب ٨ من ١٠ عشان الوحدة تتحسب خلصت."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«بُق» بالإنجليزي:",
+       "o": [
+        "mouth",
+        "nose",
+        "ear"
+       ],
+       "a": 0,
+       "why": "البُق = mouth."
+      },
+      {
+       "q": "«سخونية» بالإنجليزي:",
+       "o": [
+        "cough",
+        "fever",
+        "pain"
+       ],
+       "a": 1,
+       "why": "السخونية = fever."
+      },
+      {
+       "q": "I ___ got two hands.",
+       "o": [
+        "has",
+        "have",
+        "is"
+       ],
+       "a": 1,
+       "why": "مع I: have got."
+      },
+      {
+       "q": "He ___ got a big nose.",
+       "o": [
+        "have",
+        "has",
+        "are"
+       ],
+       "a": 1,
+       "why": "مع he: has got."
+      },
+      {
+       "q": "She can ___ fast.",
+       "o": [
+        "runs",
+        "running",
+        "run"
+       ],
+       "a": 2,
+       "why": "بعد can الفعل زي ما هو."
+      },
+      {
+       "q": "___ you swim?",
+       "o": [
+        "Can",
+        "Are",
+        "Is"
+       ],
+       "a": 0,
+       "why": "سؤال القدرة: Can you…?"
+      },
+      {
+       "q": "«بطن» بالإنجليزي:",
+       "o": [
+        "back",
+        "stomach",
+        "finger"
+       ],
+       "a": 1,
+       "why": "البطن = stomach."
+      },
+      {
+       "q": "لما تعيى بتاخد إيه؟",
+       "o": [
+        "medicine",
+        "breakfast",
+        "homework"
+       ],
+       "a": 0,
+       "why": "الدوا = medicine."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «دكتور».",
+       "a": "doctor",
+       "why": "Doctor = دكتور."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا أقدر أجري.»",
+       "a": "I can run",
+       "why": "I can run."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

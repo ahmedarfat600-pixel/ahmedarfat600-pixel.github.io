@@ -95,3 +95,40 @@ window.addEventListener('hashchange',function(){setTimeout(run,400)});setTimeout
  var img=document.createElement('img');img.src='/assets/fd-logo.svg';img.alt='شعار فصلنا — ملعب الإنجليزي';img.width=260;img.height=90;img.style.maxWidth='78%';img.style.height='auto';
  d.appendChild(img);root.insertBefore(d,root.firstChild)}
 window.addEventListener('hashchange',function(){setTimeout(run,400)});setTimeout(run,1000)}catch(e){}})();
+/* grades 1-3 (prim1/2/3): home cards + additive panel route (data: book-/words-/assess-primN.json) */
+(function(){try{
+var G={prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي'};
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function route(){return (location.hash||'#/').replace(/^#\/?/,'').split('?')[0].split('/').filter(Boolean)}
+function homeCards(){var r=route();if(r.length)return;var root=document.getElementById('root');if(!root||root.querySelector('.fdm-prim123'))return;
+ var wrap=document.createElement('section');wrap.className='fdm-card fdm-prim123';
+ var h='<h3>صفوف أولى وتانية وتالتة ابتدائي</h3><p>وحدات كتاب المدرسة وكلماتها بالمعنى العربي (ترجمة قياسية).</p><div class="fdm-chips">';
+ Object.keys(G).forEach(function(g){h+='<a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/'+g+'">'+G[g]+'</a>'});
+ wrap.innerHTML=h+'</div>';root.appendChild(wrap)}
+function panel(){var r=route(),g=r[0];var old=document.getElementById('fdm-prim123-panel');
+ if(!G[g]){if(old)old.remove();return}
+ if(old&&old.dataset.g===g)return;if(old)old.remove();
+ var p=document.createElement('div');p.id='fdm-prim123-panel';p.dataset.g=g;
+ p.style.cssText='position:fixed;inset:0;z-index:80;overflow:auto;background:var(--fdm-bg,#f6f3ff);color:var(--fdm-ink,#241b3a);padding:16px 14px 90px;font-family:inherit';
+ p.innerHTML='<div style="max-width:760px;margin:0 auto"><a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/">‹ رجوع للرئيسية</a>'
+  +'<h2 style="margin:14px 0 4px">'+G[g]+'</h2><p style="margin:0 0 8px;opacity:.75">وحدات وكلمات كتاب المدرسة — المعنى العربي ترجمة قياسية.</p>'
+  +'<div class="fdm-chips" id="fdm-p123-chips"></div><div id="fdm-p123-body"><p>بيحمّل…</p></div></div>';
+ document.body.appendChild(p);
+ Promise.all([fetch('/book-'+g+'.json').then(function(x){return x.json()}),fetch('/words-'+g+'.json').then(function(x){return x.json()})])
+ .then(function(d){var book=d[0],words=d[1],chips=p.querySelector('#fdm-p123-chips'),body=p.querySelector('#fdm-p123-body');
+  function show(u){var ws=words.filter(function(w){return !u||w.u===u});
+   var units=(book.units||[]).map(function(un,i){return (!u||u===i+1)?'<div class="fdm-card"><h3>الوحدة '+(i+1)+': '+esc(un.title)+'</h3><p>'+(un.lessons||[]).map(function(l){return 'درس '+l.l+': '+esc(l.title)}).join(' • ')+'</p></div>':''}).join('');
+   body.innerHTML=units+'<div class="fdm-card"><h3>الكلمات ('+ws.length+')</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">'
+    +ws.map(function(w){return '<div style="border:1px solid var(--fdm-border,#ddd6f5);border-radius:14px;padding:10px"><b dir="ltr" style="display:block;text-align:left">'+esc(w.en)+'</b><span>'+esc(w.ar)+'</span><small style="display:block;opacity:.65">وحدة '+esc(w.u)+(w.l?' • درس '+esc(w.l):'')+'</small></div>'}).join('')
+    +'</div></div>'}
+  var all=document.createElement('button');all.type='button';all.className='fdm-chip fdm-on';all.textContent='كل الوحدات';
+  all.onclick=function(){chips.querySelectorAll('.fdm-chip').forEach(function(c){c.classList.remove('fdm-on')});all.classList.add('fdm-on');show(0)};chips.appendChild(all);
+  (book.units||[]).forEach(function(un,i){var b=document.createElement('button');b.type='button';b.className='fdm-chip';b.textContent='وحدة '+(i+1);
+   b.onclick=function(){chips.querySelectorAll('.fdm-chip').forEach(function(c){c.classList.remove('fdm-on')});b.classList.add('fdm-on');show(i+1)};chips.appendChild(b)});
+  show(0)})
+ .catch(function(){p.querySelector('#fdm-p123-body').innerHTML='<p>مش قادر يحمّل بيانات الصف. اتأكد إنك على النت وجرب تاني.</p>'})}
+function run(){homeCards();panel()}
+window.addEventListener('hashchange',function(){setTimeout(run,350)});setTimeout(run,700);
+var root=document.getElementById('root');
+if(root&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,450)}).observe(root,{childList:true})}
+}catch(e){}})();

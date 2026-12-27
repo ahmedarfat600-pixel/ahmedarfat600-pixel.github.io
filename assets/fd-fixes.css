@@ -1,0 +1,15 @@
+/* Faslna functional fixes layer (additive) */
+.fd-fix-card{margin:12px auto;max-width:760px;padding:14px 16px;border:2px solid #d9d2f3;border-radius:16px;background:#fff;color:#2b2540;direction:rtl}
+html.dark .fd-fix-card{background:#2a2145;color:#f1ecff;border-color:#5b4a96}
+.fd-fix-card h3{margin:0 0 8px}
+.fd-fix-btn{display:inline-block;margin:6px 4px;padding:10px 18px;border:0;border-radius:999px;background:#7c5cd6;color:#fff;font:inherit;font-weight:800;cursor:pointer;text-decoration:none}
+.fd-fix-btn.alt{background:#efe9ff;color:#4b2e8f}
+html.dark .fd-fix-btn.alt{background:#3d3260;color:#d9ccff}
+.fd-fix-q{margin:12px 0;padding:12px;border:1px solid #e3dcf6;border-radius:14px}
+.fd-fix-q [dir=ltr]{text-align:left}
+.fd-fix-opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:10px;border:2px solid #d9d2f3;background:#fff;color:#222;font:inherit;cursor:pointer}
+.fd-fix-opt.is-right{border-color:#2e9e5b;background:#e8f7ee}
+.fd-fix-opt.is-wrong{border-color:#e53935;background:#fdecec}
+.fd-fix-more{display:block;margin:12px auto;padding:12px 22px;border:0;border-radius:999px;background:#7c5cd6;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.fd-fix-code{font-size:26px;font-weight:900;letter-spacing:2px;direction:ltr;text-align:center}
+@media print{body *{visibility:hidden}#fd-prep1-sheet,#fd-prep1-sheet *{visibility:visible}#fd-prep1-sheet{position:absolute;inset:0}.fd-fix-btn{display:none}}
