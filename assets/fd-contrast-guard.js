@@ -92,7 +92,25 @@
     }catch(e){}
   }
 
-  function boot(){setTimeout(function(){fix();dockSections()},1200);setTimeout(function(){fix();dockSections()},2600);setTimeout(function(){fix();dockSections()},5200);setInterval(function(){fix();dockSections();coldSections()},4000)}
+
+  function wrapSubnav(){
+    try{
+      var rows=document.querySelectorAll('.hub-subnav');
+      for(var i=0;i<rows.length;i++){
+        var r=rows[i];
+        if(r.getAttribute('data-fdwrap')==='1') continue;
+        if(r.scrollWidth<=r.clientWidth+4) continue;
+        r.setAttribute('data-fdwrap','1');
+        r.style.setProperty('flex-wrap','wrap','important');
+        r.style.setProperty('overflow-x','visible','important');
+        r.style.setProperty('overflow-y','visible','important');
+        r.style.setProperty('row-gap','6px','important');
+        r.style.setProperty('padding-inline','4px','important');
+      }
+    }catch(e){}
+  }
+
+  function boot(){setTimeout(function(){fix();dockSections();wrapSubnav()},1200);setTimeout(function(){fix();dockSections()},2600);setTimeout(function(){fix();dockSections()},5200);setInterval(function(){fix();dockSections();coldSections();wrapSubnav()},4000)}
   addEventListener('hashchange',function(){setTimeout(function(){fix();dockSections()},700)});
   if(document.readyState!=='loading') boot(); else addEventListener('DOMContentLoaded',boot);
 })();
