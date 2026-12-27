@@ -8,8 +8,8 @@ var SCENE='<svg class="fd-scene" viewBox="0 0 800 340" preserveAspectRatio="xMid
 +'<g fill="#fff"><path d="M90 120l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M720 160l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M250 88l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>'
 +'<path d="M0 250 Q200 180 420 238 T800 225 V340 H0Z" fill="url(#fdHill1)"/>'
 +'<path d="M0 292 Q260 232 520 282 T800 272 V340 H0Z" fill="url(#fdHill2)"/>'
-+'<g font-family="Arial Black,Arial" font-weight="900"><text x="46" y="72" font-size="42" fill="#fcd34d" transform="rotate(-10 46 72)">A</text>'
-+'<text x="726" y="60" font-size="38" fill="#f9a8d4" transform="rotate(9 726 60)">B</text>'
++'<g font-family="Arial Black,Arial" font-weight="900"><text x="58" y="72" font-size="42" fill="#fcd34d" transform="rotate(-10 58 72)">A</text>'
++'<text x="714" y="60" font-size="38" fill="#f9a8d4" transform="rotate(9 714 60)">B</text>'
 +'<text x="596" y="86" font-size="24" fill="#ffffff" opacity=".9">C</text></g></svg>';
 function route(){return (location.hash||'#/').replace(/^#/,'')}
 function isHomeGames(){var r=route();return r==='/'||r===''||r.indexOf('/games')===0}
@@ -19,7 +19,7 @@ function hero(){
   if(!isHomeGames()){if(old)old.remove();return}
   if(old){if(root.firstElementChild!==old)root.insertBefore(old,root.firstElementChild);return}
   var h=document.createElement('section');h.className='fd-hero fd-title-hero';h.setAttribute('aria-label','ملعب الإنجليزي');
-  h.innerHTML=SCENE+'<div class="fd-lockup"><img src="/assets/fd-logo.svg" alt="فصلنا"><span class="fd-brand">فصلنا</span></div>'
+  h.innerHTML=SCENE+'<div class="fd-lockup"><img src="/assets/fd-icon.svg" alt="فصلنا" width="52" height="52"><span class="fd-brand">فصلنا</span></div>'
     +'<h1>ملعب الإنجليزي</h1>';
   root.insertBefore(h,root.firstChild);
 }
