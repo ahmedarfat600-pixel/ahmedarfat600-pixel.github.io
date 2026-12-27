@@ -114,6 +114,7 @@ function menu(){
   c.appendChild(mk('div','sub','قصة من كتابك، وانت اللي تكمّلها. اختار الجملة اللي بتيجي بعد كده، ودوس على أي جملة تسمعها.'));
   var chips=mk('div','chips');
   var grades=[];S.forEach(function(x){if(grades.indexOf(x.g)<0)grades.push(x.g)});
+  c.appendChild(mk('div','sub','القصص المتاحة حاليًا لصفوف: '+grades.map(function(g){return GN[g]||g}).join(' · ')+'.'));
   grades.forEach(function(g){
     var b=mk('button','chip',GN[g]||g);b.type='button';
     b.addEventListener('click',function(){snd('tap');start(g)});
