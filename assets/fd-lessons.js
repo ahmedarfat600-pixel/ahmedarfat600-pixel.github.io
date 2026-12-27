@@ -59,7 +59,7 @@
         list.innerHTML='';
         var pick=rows.filter(function(r){return inUnit(r)===curU && (curL==='all'||lessonOf(r)===curL)});
         var pg=pick.map(function(r){return String(r.sb||'').trim()}).filter(function(v){return v});
-        var pgTxt=pg.length? ' · صفحات الكتاب '+ar(pg[0])+(pg.length>1&&pg[pg.length-1]!==pg[0]?'–'+ar(pg[pg.length-1]):'') : '';
+        var pgTxt=pg.length? ' · صفحات الكتاب '+ar(pg[0])+(pg.length>1&&pg[pg.length-1]!==pg[0]?' إلى '+ar(pg[pg.length-1]):'') : '';
         list.appendChild(el('div','fdl-meta',(curU==='?'?'غير محدد':'الوحدة '+ar(curU))+' · '+ar(pick.length)+' سؤال'+pgTxt));
         pick.forEach(function(r,i){
           var card=el('div','fdl-q');
