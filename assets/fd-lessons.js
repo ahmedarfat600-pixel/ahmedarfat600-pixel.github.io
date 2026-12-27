@@ -1,0 +1,111 @@
+/* fd-lessons.js - كتاب المعاصر: أسئلة الكتاب درس درس (additive screen) */
+(function(){
+  if(window.__fdLessons) return; window.__fdLessons=1;
+  var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
+  var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
+  var cache={};
+  function load(g){
+    if(!cache[g]) cache[g]=fetch('/elmoasser-questions-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []});
+    return cache[g];
+  }
+  function lessonOf(r){
+    if(r && r.ln!==undefined && r.ln!==null && r.ln!=='') return String(r.ln);
+    var s=String((r&&r.section)||'');
+    var m=s.match(/Lessons?\s+([0-9]{1,2})(?:\s*(?:&|and)\s*([0-9]{1,2}))?/i);
+    if(m) return m[2]? m[1]+'&'+m[2] : m[1];
+    return '';
+  }
+  function lkey(l){var m=String(l).split('&');return (+m[0]||99)*10+(+(m[1]||0))}
+  function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e}
+  function close(){var p=document.getElementById('fd-lessons');if(p)p.remove();document.documentElement.classList.remove('fdl-open')}
+  function open(g){
+    close();
+    var p=el('div');p.id='fd-lessons';p.dir='rtl';
+    var top=el('div','fdl-top');
+    var h=el('h2',null,'أسئلة كتاب المعاصر — '+NAMES[g]);
+    var x=el('button','fdl-x','رجوع');x.onclick=function(){location.hash='#/'+g};
+    top.appendChild(h);top.appendChild(x);p.appendChild(top);
+    var note=el('div','fdl-meta','اختر الوحدة، بعدين الدرس، وهتلاقي أسئلة الكتاب بنفس ترتيبها.');
+    p.appendChild(note);
+    var unitsRow=el('div','fdl-row');p.appendChild(unitsRow);
+    var lessRow=el('div','fdl-row');p.appendChild(lessRow);
+    var list=el('div');p.appendChild(list);
+    document.body.appendChild(p);
+    document.documentElement.classList.add('fdl-open');
+    p.scrollTop=0;
+    load(g).then(function(rows){
+      rows=rows||[];
+      if(!rows.length){list.appendChild(el('div','fdl-empty','الأسئلة مش متاحة دلوقتي.'));return}
+      var units=[];rows.forEach(function(r){var u=+r.u||0;if(units.indexOf(u)<0)units.push(u)});
+      units.sort(function(a,b){return a-b});
+      var curU=units[0],curL='all';
+      function drawLessons(){
+        lessRow.innerHTML='';
+        var ls=[];rows.forEach(function(r){if((+r.u||0)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
+        ls.sort(function(a,b){return lkey(a)-lkey(b)});
+        var all=el('button','fdl-chip','كل دروس الوحدة');all.setAttribute('aria-pressed',curL==='all');
+        all.onclick=function(){curL='all';drawLessons();drawList()};lessRow.appendChild(all);
+        ls.forEach(function(l){
+          var b=el('button','fdl-chip',l? 'درس '+ar(String(l).replace('&',' و')) : 'غير محدد');
+          b.setAttribute('aria-pressed',curL===l);
+          b.onclick=function(){curL=l;drawLessons();drawList()};lessRow.appendChild(b);
+        });
+      }
+      function drawList(){
+        list.innerHTML='';
+        var pick=rows.filter(function(r){return (+r.u||0)===curU && (curL==='all'||lessonOf(r)===curL)});
+        var pg=pick.map(function(r){return String(r.sb||'').trim()}).filter(function(v){return v});
+        var pgTxt=pg.length? ' · صفحات الكتاب '+ar(pg[0])+(pg.length>1&&pg[pg.length-1]!==pg[0]?'–'+ar(pg[pg.length-1]):'') : '';
+        list.appendChild(el('div','fdl-meta','الوحدة '+ar(curU)+' · '+ar(pick.length)+' سؤال'+pgTxt));
+        pick.forEach(function(r,i){
+          var card=el('div','fdl-q');
+          var head=el('div','fdl-qh');
+          head.appendChild(el('span','fdl-n',ar(i+1)+'.'));
+          if(r.sb) head.appendChild(el('span','fdl-pg','صفحة '+ar(String(r.sb))));
+          card.appendChild(head);
+          card.appendChild(el('p',null,String(r.q||'').replace(/</g,'&lt;')));
+          var o=r.o||[];
+          for(var k=0;k<o.length;k++) card.appendChild(el('div','fdl-o',String(o[k]).replace(/</g,'&lt;')));
+          list.appendChild(card);
+        });
+        if(!pick.length) list.appendChild(el('div','fdl-empty','مفيش أسئلة في الدرس ده.'));
+        var hasPage=rows.some(function(r){return r.sb});
+        if(!hasPage) list.appendChild(el('div','fdl-note','أرقام صفحات الكتاب مش موجودة في ملف أسئلة الصف ده.'));
+      }
+      units.forEach(function(u){
+        var b=el('button','fdl-chip','الوحدة '+ar(u));
+        b.setAttribute('aria-pressed',u===curU);
+        b.onclick=function(){curU=u;curL='all';
+          [].forEach.call(unitsRow.children,function(c){c.setAttribute('aria-pressed',false)});
+          b.setAttribute('aria-pressed',true);drawLessons();drawList()};
+        unitsRow.appendChild(b);
+      });
+      drawLessons();drawList();
+    });
+  }
+  function route(){
+    var m=(location.hash||'').match(/^#\/(prep[123])\/lessons/);
+    if(m){open(m[1]);return}
+    close();
+  }
+  window.addEventListener('hashchange',route);
+  document.addEventListener('DOMContentLoaded',route);
+  route();
+  /* chip on the grade pages */
+  function chip(){
+    var m=(location.hash||'').match(/^#\/(prep[123])\/?$/);
+    var old=document.getElementById('fd-lessons-chip');
+    if(!m){if(old)old.remove();return}
+    if(old)return;
+    var host=document.querySelector('#root .hub-h')||document.querySelector('#root h1')||document.querySelector('#root');
+    if(!host)return;
+    var a=document.createElement('a');
+    a.id='fd-lessons-chip';a.href='#/'+m[1]+'/lessons';
+    a.textContent='أسئلة الكتاب درس درس';
+    a.style.cssText='display:inline-block;margin:10px 0;padding:11px 16px;border-radius:12px;background:#5b36c4;color:#fff;font-weight:800;text-decoration:none';
+    host.parentNode.insertBefore(a,host.nextSibling);
+  }
+  window.addEventListener('hashchange',function(){setTimeout(chip,300)});
+  setInterval(chip,1200);
+})();
