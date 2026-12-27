@@ -30,6 +30,7 @@ The app is shipped as an export: index.html plus a compiled bundle in assets/, w
 | assets/fd-routes-fix.js + .css + index.html | donor file 1: renders /<grade>/mock, /<grade>/assessments, prim1-3 and prep1/assess from the existing data files; keeps منهجي on the student's grade | those hashes rendered blank; page content only, no shell, no hiding - checked before loading | 0c95011 |
 | assets/fd-wordimg.js + index.html | donor file 2: fills a src-less word image from word-icons.json, never replaces an existing src | prim1/2/3/prim5 cards had no picture outside cards-data.json | 2f72234 |
 | assets/fd-mock-first.js + index.html | puts the mock/assessments card first on its route, under the breadcrumb | the sign-in panel met a no-profile visitor first, so the exam sat at y1675 and the route read as empty - the same complaint as the games tab | 1da65db |
+| assets/fd-routes-fix.js | the mock/assessment header states the number of questions actually rendered, computed after the shuffle | it was a typed «١٥» that could disagree with the set, and ١٥/١٠ are hard to tell apart at that size - next step is words, «خمسة عشر سؤالًا» | 09618b8 |
 
 ## Open faults
 
