@@ -32,6 +32,7 @@ for (const e of fs.readdirSync(ROOT, { withFileTypes: true })) {
   if (/\.(json|png|webmanifest|html)$/.test(n)) {
     if (SKIP_PAGES.has(n) || /^ctl-.*\.html$/.test(n)) continue;
     if (n === 'offline-manifest.json' || n === 'offline-info.json') continue; // never list themselves
+    if (/-ans\.json$/.test(n)) continue; // answer files stay out of the offline cache
     addFile(n);
   }
 }

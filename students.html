@@ -61,6 +61,8 @@ html.dark .chip.bad{background:#3a1a17;color:#ff9b8f}
 .months button[aria-pressed="true"]{background:#e3f6ea;border-color:var(--ok);color:var(--ok)}
 html.dark .months button[aria-pressed="true"]{background:#12351f;color:#7fe0a4}
 .hide{display:none!important}
+/* lock gate: no register UI is shown until unlocked (UI-level only, see note in lock screen) */
+body.locked .bar,body.locked .tabs,body.locked #view,body.locked #toast{display:none!important}
 .toast{position:fixed;bottom:16px;right:50%;transform:translateX(50%);background:#241a3d;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:60}
 .toast.on{opacity:1}
 .tabic{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:10px;flex:none;
@@ -74,7 +76,7 @@ html.dark .months button[aria-pressed="true"]{background:#12351f;color:#7fe0a4}
 @media print{.bar,.tabs,.btn,.pill{display:none!important}body{background:#fff}}
 </style>
 </head>
-<body>
+<body class="locked">
 <div class="bar">
   <a class="back" href="/#/me" aria-label="رجوع للتطبيق">‹</a>
   <h1>سجل الطلاب</h1>
@@ -89,13 +91,15 @@ html.dark .months button[aria-pressed="true"]{background:#12351f;color:#7fe0a4}
   <button type="button" data-tab="backup"><span class="tabic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="m8 11 4 4 4-4"/><path d="M5 18h14"/></svg></span>نسخة احتياطية</button>
 </nav>
 <main class="wrap" id="view"></main>
-<div id="lock" class="hide" style="position:fixed;inset:0;background:var(--bg);z-index:80;display:flex;align-items:center;justify-content:center;padding:20px">
+<div id="lock" role="dialog" aria-modal="true" aria-labelledby="lockTitle" style="position:fixed;inset:0;background:var(--bg);z-index:80;display:flex;align-items:center;justify-content:center;padding:20px">
   <div class="card" style="max-width:340px;width:100%;text-align:center">
-    <h2 style="font-size:18px">السجل مقفول</h2>
-    <div class="mut">اكتب الرقم السري عشان تفتح سجل الطلاب</div>
-    <input id="pinIn" type="password" inputmode="numeric" autocomplete="off" style="text-align:center;font-size:22px;letter-spacing:6px;margin-top:10px">
+    <h2 id="lockTitle" style="font-size:18px">السجل مقفول</h2>
+    <div class="mut" id="lockMsg">اكتب الرقم السري عشان تفتح سجل الطلاب</div>
+    <input id="pinIn" type="password" inputmode="numeric" autocomplete="current-password" aria-label="الرقم السري" style="text-align:center;font-size:22px;letter-spacing:6px;margin-top:10px">
+    <input id="pinIn2" type="password" inputmode="numeric" autocomplete="new-password" aria-label="أعد كتابة الرقم السري" placeholder="أعد كتابة الرقم السري" class="hide" style="text-align:center;font-size:22px;letter-spacing:6px;margin-top:10px">
     <button type="button" class="btn" id="pinGo" style="width:100%;margin-top:10px">افتح</button>
-    <div class="mut" id="pinErr" style="color:var(--bad);margin-top:6px;min-height:20px"></div>
+    <div class="mut" id="pinErr" role="alert" style="color:var(--bad);margin-top:6px;min-height:20px"></div>
+    <div class="mut" style="font-size:12px">القفل ده بيقفل الشاشة على الجهاز ده بس — مش تشفير، والحماية الحقيقية لبيانات المزامنة من قواعد Firestore.</div>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -196,7 +200,7 @@ function mergeStates(local,remote){
 }
 function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function go(hash){location.hash=hash}
-function render(){
+function render(){if(document.body.classList.contains('locked'))return;
   var v=$('#view');
   if(currentId&&!stu(currentId))currentId=null;
   if(currentId){v.innerHTML=studentHTML(currentId);wireStudent(currentId)}
@@ -562,12 +566,12 @@ function wireBackup(){
   if(ps)ps.onclick=function(){
     var v=$('#pinSet').value.trim();
     if(v.length<4){toast('الرقم 4 أرقام على الأقل');return}
-    sha(v).then(function(h){try{localStorage.setItem('fd-teacher-lock',h)}catch(e){};toast('اتقفل');render()})};
+    storePin(v).then(function(){toast('اتقفل');render()})};
   var po=$('#pinOff');
   if(po)po.onclick=async function(){
     var v=await askPassword('شيل القفل','اكتب الرقم السري الحالي');
     if(v==null)return;
-    sha(v).then(function(h){if(h===lockHash()){try{localStorage.removeItem('fd-teacher-lock')}catch(e){};toast('اتشال القفل');render()}else{toast('الرقم غلط')}})};
+    verifyPin(v).then(function(ok){if(ok){try{localStorage.removeItem('fd-teacher-lock')}catch(e){};toast('اتشال القفل — هيتطلب رقم جديد أول مرة تفتح');render()}else{toast('الرقم غلط')}})};
   $('#wipe').onclick=function(){if(!confirm('هتمسح كل الطلاب والحضور والدرجات والمدفوعات من الجهاز. متأكد؟'))return;
     S={students:[],attendance:{},exams:[],marks:{},payments:{}};save();currentId=null;view='roster';render();toast('اتمسح')};
 }
@@ -595,21 +599,45 @@ document.querySelectorAll('#tabs button').forEach(function(b){
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&currentId){currentId=null;render()}});
 function sha(t){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
 function lockHash(){try{return localStorage.getItem('fd-teacher-lock')}catch(e){return null}}
+/* UI-level lock only: PIN hash (salted SHA-256) in localStorage. This hides the
+   register UI on this device; it does NOT encrypt local data and is NOT a
+   substitute for Firestore security rules, which are the real protection. */
+function storePin(v){var salt=Array.from(crypto.getRandomValues(new Uint8Array(8))).map(function(x){return x.toString(16).padStart(2,'0')}).join('');
+  return sha(salt+':'+v).then(function(h){try{localStorage.setItem('fd-teacher-lock','s1:'+salt+':'+h)}catch(e){}})}
+function verifyPin(v){var s=lockHash()||'';
+  if(s.indexOf('s1:')===0){var p=s.split(':');return sha(p[1]+':'+v).then(function(h){return h===p[2]})}
+  return sha(v).then(function(h){return h===s})}
+var _syncStarted=false;
+function unlock(){var o=document.getElementById('lock');o.classList.add('hide');o.style.display='none';
+  document.body.classList.remove('locked');render();
+  if(!_syncStarted){_syncStarted=true;try{if(syncOn()&&syncState().uid&&syncPw())setTimeout(function(){syncNow()},1500)}catch(e){}}}
 function showLock(){
+  var setup=!lockHash();
   var o=document.getElementById('lock');o.classList.remove('hide');o.style.display='flex';
-  var inp=document.getElementById('pinIn');inp.value='';inp.focus();
+  document.body.classList.add('locked');
+  var inp=document.getElementById('pinIn'),inp2=document.getElementById('pinIn2'),err=document.getElementById('pinErr');
+  document.getElementById('lockTitle').textContent=setup?'إنشاء رقم سري للسجل':'السجل مقفول';
+  document.getElementById('lockMsg').textContent=setup?'أول مرة تفتح السجل على الجهاز ده. اختار رقم سري (4 أرقام على الأقل) — هيتطلب كل مرة تفتح الصفحة.':'اكتب الرقم السري عشان تفتح سجل الطلاب';
+  inp2.classList.toggle('hide',!setup);
+  document.getElementById('pinGo').textContent=setup?'حفظ وفتح السجل':'افتح';
+  inp.value='';inp2.value='';err.textContent='';inp.focus();
   document.getElementById('pinGo').onclick=function(){
-    sha(inp.value).then(function(h){
-      if(h===lockHash()){o.classList.add('hide');o.style.display='none';render()}
-      else{document.getElementById('pinErr').textContent='الرقم غلط';inp.value='';inp.focus()}});
+    var v=inp.value.trim();
+    if(setup){
+      if(v.length<4){err.textContent='الرقم 4 أرقام على الأقل';inp.focus();return}
+      if(v!==inp2.value.trim()){err.textContent='الرقمين مش زي بعض';inp2.value='';inp2.focus();return}
+      storePin(v).then(unlock);return;
+    }
+    verifyPin(v).then(function(ok){
+      if(ok){unlock()}
+      else{err.textContent='الرقم غلط';inp.value='';inp.focus()}});
   };
-  inp.onkeydown=function(e){if(e.key==='Enter')document.getElementById('pinGo').click()};
+  inp.onkeydown=function(e){if(e.key==='Enter'){if(setup)inp2.focus();else document.getElementById('pinGo').click()}};
+  inp2.onkeydown=function(e){if(e.key==='Enter')document.getElementById('pinGo').click()};
 }
 if(location.hash.indexOf('#s/')===0){currentId=location.hash.slice(3)}
 try{if(localStorage.getItem('faslna-dark')==='1')document.documentElement.classList.add('dark')}catch(e){}
-load();if(lockHash()){showLock()}else{render()}
-// local-first: the page is already usable from localStorage; sync only runs when it can
-try{if(syncOn()&&syncState().uid&&syncPw())setTimeout(function(){syncNow()},1500)}catch(e){}
+load();showLock(); /* gate first: setup on first use, PIN afterwards; sync starts in unlock() */
 })();
 </script>
 </body>
