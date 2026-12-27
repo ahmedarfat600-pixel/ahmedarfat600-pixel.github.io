@@ -370,10 +370,23 @@ function menu(){
   app.appendChild(el('h1','title','تحدي الحروف'));
   var ow=el('div','owlwrap');ow.innerHTML=owlSvg();app.appendChild(ow);
   var ds=el('div','tiny','حروف وأصوات: الكلمة بتبدأ بأنهي حرف، واختار الكلمة اللي بتبدأ بحرف معين. ١٠ أسئلة.');ds.style.textAlign='center';app.appendChild(ds);
+  var pg=el('div','pick clay');pg.appendChild(el('div','lbl','أو اختار صفك'));
+  var box=el('div','chipgrid');
+  [['prep1','أولى إعدادي'],['prep2','تانية إعدادي'],['prep3','تالتة إعدادي'],['prim6','سنة ستة ابتدائي'],['prim4','رابعة ابتدائي'],['prim5','خامسة ابتدائي']].forEach(function(x){
+    var b=el('button','ghost',x[1]);b.type='button';
+    b.addEventListener('click',function(){snd('tap',.5);pickGrade(x[0])});box.appendChild(b)});
+  pg.appendChild(box);app.appendChild(pg);
   var b=best();
   if(b>0){var bp=el('div','best');bp.innerHTML='<span aria-hidden="true">🏅</span><span>أفضل نتيجة: '+ar(b)+' من '+ar(N)+'</span>';app.appendChild(bp)}
   var go=el('button','big','يلا نبدأ');go.type='button';
   go.addEventListener('click',function(){snd('tap',.5);run()});app.appendChild(go);
+}
+function pickGrade(g){
+  loadJson('/games/letters/letters-by-grade.json').then(function(d){
+    var src=d&&d[g];
+    if(src){var ks=Object.keys(src).filter(function(k){return src[k]&&src[k].length>=4});if(ks.length>=6){L=src;KEYS=ks}}
+    run();
+  }).catch(function(){run()});
 }
 function run(){st={i:0,right:0,streak:0,best:0,wrongs:[]};ask()}
 function ask(){
