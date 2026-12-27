@@ -20,7 +20,7 @@
   },
   {
    "h": "p.71 - General Revision 2 (continued)",
-   "t": "B) Answer the questions:\n3. Where does Hesham live? ……………………………………\n4. Where does his father work? ……………………………………\n5. When did they go to the swimming pool? ……………………………………\n4. Reorder the words to make correct sentences Put the words in the correct order\nto make sentences:\n1. had – the spring – We – night – last – performance.\n2. black – hibernate – Do – bears – the winter – in?\n5. Punctuate the following sentences:\n1. my sister dosen t work in Cairo\n2. what animals did the students see near the lake\n6. Write a paragraph of about 60 words on the following topic:\n(A visit to the zoo)"
+   "t": "B) Answer the questions:\n3. Where does Hesham live? ……………………………………\n4. Where does his father work? ……………………………………\n5. When did they go to the swimming pool? ……………………………………\n4. Reorder the words to make correct sentences Put the words in the correct order\nto make sentences:\n1. had – the spring – @@We@@ – night – last – performance.\n2. black – hibernate – @@Do@@ – bears – the winter – in?\n5. Punctuate the following sentences:\n1. my sister dosen t work in Cairo\n2. what animals did the students see near the lake\n6. Write a paragraph of about 60 words on the following topic:\n(A visit to the zoo)"
   }
  ],
  "_verified": [
@@ -29,6 +29,7 @@
   "p.71 Q5.1: the page really prints 'my sister dosen t work in Cairo' (book typo for doesn't). Kept as printed.",
   "All four blocks re-read as page images (PDF pages 68-72 of p6assmt.pdf) and match the book item for item.",
   "p.68: dropped a duplicated plain-text copy of the word box (the book draws one box: \"Ancient - museum - tomb - stories - discovered\"), restored the space in \"1. Choose\", and removed a stray closing quote after \"1922\" - read against the page image.",
-  "p.68: the book prints a closing quote after «in 1922» and a bold caption line «Ancient museum tomb stories discovered» above the word box; the quote is restored so the text matches the page word for word, the caption is not drawn separately because Main asked for one box rendering (both lines print on page 68). The book also prints «1.Choose» with no space; the screen shows «1. Choose» as Main asked - disclosed, easy to revert."
+  "p.68: the book prints a closing quote after «in 1922» and a bold caption line «Ancient museum tomb stories discovered» above the word box; the quote is restored so the text matches the page word for word, the caption is not drawn separately because Main asked for one box rendering (both lines print on page 68). The book also prints «1.Choose» with no space; the screen shows «1. Choose» as Main asked - disclosed, easy to revert.",
+  "p.71 Q4: the book underlines «We» (item 1) and «Do» (item 2) to mark the capital the student must keep; both are marked @@word@@ in the text and drawn underlined, nothing else underlined."
  ]
 }
