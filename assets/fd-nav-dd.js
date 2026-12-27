@@ -104,24 +104,48 @@
   function close(){var p=q('#fd-dd'); if(p){p.style.display='none';p.removeAttribute('data-open')}}
   function stripTop(){
     if(!/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) return;
-    // 1) the logo block ("فصلنا" + tagline) and any big illustration above the content
-    qa('div,section,a').forEach(function(d){
-      var t=txt(d);
-      if(t==='فصلنا ملعب الانجليزي'||t==='فصلنا ملعب الإنجليزي'||t==='فصلنا'){
+    // 1) the blocks that push the units below the fold: logo block, today's challenge, welcome card
+    function hideBlock(test){
+      var hit=null;
+      qa('div,section,a').forEach(function(d){
+        if(hit) return;
+        var t=txt(d);
+        if(!test(t)) return;
         var r=d.getBoundingClientRect();
-        if(r.height>=50&&r.height<260){d.style.display='none';return}
-        var up=d.parentElement;
-        for(var i=0;i<3&&up&&up!==document.body;i++){
-          var rr=up.getBoundingClientRect();
-          if(rr.height>=50&&rr.height<260&&txt(up).length<40){up.style.display='none';break}
-          up=up.parentElement;
-        }
+        if(r.height<40||r.height>420) return;
+        hit=d;
+      });
+      if(!hit) return;
+      var up=hit, best=hit;
+      for(var i=0;i<4&&up&&up!==document.body;i++){
+        var rr=up.getBoundingClientRect();
+        if(rr.height>420) break;
+        if(txt(up).length<=txt(hit).length+12) best=up;
+        up=up.parentElement;
       }
+      best.style.setProperty('display','none','important');
+    }
+    // logo block: anything carrying the tagline, or the word فصلنا on its own
+    qa('div,section,a,span,p').forEach(function(d){
+      var t=txt(d);
+      if(t.indexOf('ملعب الانجليزي')<0&&t.indexOf('ملعب الإنجليزي')<0&&t!=='فصلنا') return;
+      var up=d,best=null;
+      for(var i=0;i<6&&up&&up!==document.body;i++){
+        var r=up.getBoundingClientRect();
+        if(r.height>=40&&r.height<=420) best=up;
+        up=up.parentElement;
+      }
+      if(best) best.style.setProperty('display','none','important');
     });
-    qa('img,svg').forEach(function(im){
-      var r=im.getBoundingClientRect();
-      if(r.width>180&&r.height>90&&r.top<1400&&r.top>-300) im.style.display='none';
+    // a big decorative panel painted with a background image (the open-book illustration)
+    qa('div,section').forEach(function(d){
+      var r=d.getBoundingClientRect();
+      if(r.height<150||r.width<300||r.top>1500) return;
+      var cs=null; try{cs=getComputedStyle(d)}catch(e){}
+      if(cs&&cs.backgroundImage&&cs.backgroundImage!=='none') d.style.setProperty('display','none','important');
     });
+    hideBlock(function(t){return t.indexOf('تحدي اليوم')===0&&t.length<160});
+    hideBlock(function(t){return t.indexOf('أهلًا بيك في فصلنا')===0||t.indexOf('اهلا بيك في فصلنا')===0});
     // 2) the review card becomes one slim line with its button inline
     qa('div,section').forEach(function(c){
       var t=txt(c);
@@ -173,5 +197,5 @@
   function boot(){clearTimeout(t);t=setTimeout(function(){try{wire()}catch(e){}},600)}
   boot();
   window.addEventListener('hashchange',function(){setTimeout(function(){try{wire()}catch(e){}},700)});
-  setInterval(function(){try{pad();collectGrades()}catch(e){}},2500);
+  setInterval(function(){try{pad();collectGrades();stripTop()}catch(e){}},2000);
 })();
