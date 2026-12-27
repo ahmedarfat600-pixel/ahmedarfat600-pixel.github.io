@@ -106,5 +106,23 @@
   "lic": "CC0",
   "by": "Bild von bere von awstburg auf Pixabay\n\nhttps://pixabay.com/",
   "src": "https://commons.wikimedia.org/wiki/File:Chiapas_Rainforest_crop.jpg"
+ },
+ "meat": {
+  "f": "/img/word/meat.jpg",
+  "lic": "Public domain",
+  "by": "Unknown photographer",
+  "src": "https://commons.wikimedia.org/wiki/File:FoodMeat.jpg"
+ },
+ "olive": {
+  "f": "/img/word/olive.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "en:User:Nickfraser",
+  "src": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg"
+ },
+ "fan": {
+  "f": "/img/word/fan.jpg",
+  "lic": "Public domain",
+  "by": "Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Brise_Fan_LACMA_M.78.108.10.jpg"
  }
 }
