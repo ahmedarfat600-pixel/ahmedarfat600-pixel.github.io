@@ -64,5 +64,29 @@
   "lic": "CC BY-SA 3.0",
   "by": "タクナワン",
   "src": "https://commons.wikimedia.org/wiki/File:Felling_axe.jpg"
+ },
+ "cup": {
+  "f": "/img/word/cup.jpg",
+  "lic": "Public domain",
+  "by": "Vincennes Porcelain (France, circa 1739–1756), Francois Bin",
+  "src": "https://commons.wikimedia.org/wiki/File:Cup_and_Saucer_LACMA_47.35.6a-b_(1_of_3).jpg"
+ },
+ "fork": {
+  "f": "/img/word/fork.jpg",
+  "lic": "CC BY-SA 3.0 us",
+  "by": "Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Assorted_forks.jpg"
+ },
+ "bun": {
+  "f": "/img/word/bun.jpg",
+  "lic": "CC BY 2.0",
+  "by": "jeffreyw",
+  "src": "https://commons.wikimedia.org/wiki/File:Sesame_seed_hamburger_buns.jpg"
+ },
+ "ruler": {
+  "f": "/img/word/ruler.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Geof",
+  "src": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be,15.365.jpg"
  }
 }
