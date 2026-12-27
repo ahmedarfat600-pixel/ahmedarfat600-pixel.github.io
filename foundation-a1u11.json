@@ -1,0 +1,1467 @@
+{
+ "code": "A1-U11",
+ "level": "A1",
+ "unit": 11,
+ "title": "التسوق والنقود",
+ "titleEn": "Shopping and Money",
+ "goal": "في آخر الوحدة تكون عرفت تشتري حاجات بالإنجليزي، وتسأل عن السعر بـ How much، وتقول عايز إيه بـ I would like.",
+ "letters": [
+  {
+   "l": "s",
+   "name": "إس",
+   "sound": "س",
+   "ex": "shop",
+   "exAr": "محل",
+   "i": "1f3ec",
+   "tip": "س، زي أول shop وsell وsugar."
+  },
+  {
+   "l": "b",
+   "name": "بي",
+   "sound": "ب",
+   "ex": "buy",
+   "exAr": "يشتري",
+   "i": "1f6d2",
+   "tip": "ب، زي أول buy وbag وbread."
+  },
+  {
+   "l": "m",
+   "name": "إم",
+   "sound": "م",
+   "ex": "money",
+   "exAr": "فلوس",
+   "i": "1f4b0",
+   "tip": "م، زي أول money وmilk وmarket."
+  },
+  {
+   "l": "c",
+   "name": "سي",
+   "sound": "ك",
+   "ex": "cheap",
+   "exAr": "رخيص",
+   "i": "1f3f7",
+   "tip": "هنا c بتتقال ك، زي cheap وcake وcustomer."
+  },
+  {
+   "l": "p",
+   "name": "بي",
+   "sound": "پ",
+   "ex": "price",
+   "exAr": "سعر",
+   "i": "1f3f7",
+   "tip": "پ خفيفة، زي price وpound وpotato."
+  },
+  {
+   "l": "t",
+   "name": "تي",
+   "sound": "ت",
+   "ex": "toy",
+   "exAr": "لعبة",
+   "i": "1f9f8",
+   "tip": "ت، مش «ط»، زي toy وtea وtomato."
+  }
+ ],
+ "pairs": [
+  {
+   "a": "buy",
+   "b": "by",
+   "ar": "باي / باي",
+   "note": "buy (يشتري) وby (بـ / جنب) بيتنطقوا زي بعض، المعنى بيبان من الجملة."
+  },
+  {
+   "a": "price",
+   "b": "prize",
+   "ar": "برايس / برايز",
+   "note": "price (سعر) آخرها س، وprize (جايزة) آخرها ز."
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "type": "كلمات 1",
+   "name": "في المحل",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "كلمات التسوق والفلوس. دوس على أي كلمة تسمعها، وبعدين جاوب التمرين."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "shopping",
+       "ar": "التسوق / الشرا",
+       "i": "1f6cd"
+      },
+      {
+       "en": "buy",
+       "ar": "يشتري",
+       "i": "1f6d2"
+      },
+      {
+       "en": "sell",
+       "ar": "يبيع",
+       "i": "1f3ea"
+      },
+      {
+       "en": "price",
+       "ar": "سعر",
+       "i": "1f3f7"
+      },
+      {
+       "en": "money",
+       "ar": "فلوس",
+       "i": "1f4b0"
+      },
+      {
+       "en": "pound",
+       "ar": "جنيه",
+       "i": "1f4b5"
+      },
+      {
+       "en": "cheap",
+       "ar": "رخيص",
+       "i": "1f3f7"
+      },
+      {
+       "en": "expensive",
+       "ar": "غالي",
+       "i": "1f4b3"
+      },
+      {
+       "en": "shop assistant",
+       "ar": "البائع في المحل",
+       "i": "1f9d1"
+      },
+      {
+       "en": "customer",
+       "ar": "زبون",
+       "i": "1f6cd"
+      },
+      {
+       "en": "bag",
+       "ar": "شنطة / كيس",
+       "i": "1f6cd"
+      },
+      {
+       "en": "basket",
+       "ar": "سلة",
+       "i": "1f9fa"
+      },
+      {
+       "en": "list",
+       "ar": "قائمة / ليستة",
+       "i": "1f4dd"
+      },
+      {
+       "en": "size",
+       "ar": "مقاس",
+       "i": "1f4cf"
+      },
+      {
+       "en": "colour",
+       "ar": "لون",
+       "i": "1f3a8"
+      },
+      {
+       "en": "new",
+       "ar": "جديد",
+       "i": "2728"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "عكس cheap (رخيص) إيه؟",
+       "o": [
+        "new",
+        "expensive",
+        "small"
+       ],
+       "a": 1,
+       "why": "غالي = expensive."
+      },
+      {
+       "q": "«فلوس» بالإنجليزي:",
+       "o": [
+        "money",
+        "price",
+        "pound"
+       ],
+       "a": 0,
+       "why": "فلوس = money."
+      },
+      {
+       "q": "اللي بيبيع في المحل اسمه:",
+       "o": [
+        "customer",
+        "shop assistant",
+        "basket"
+       ],
+       "a": 1,
+       "why": "البائع = shop assistant، والزبون = customer."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «يشتري».",
+       "a": "buy",
+       "why": "Buy = يشتري."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «سعر».",
+       "a": "price",
+       "why": "Price = سعر."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "كلمات 2",
+   "name": "بنشتري إيه؟",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "حاجات بنشتريها من السوق والمحل كل يوم."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "bread",
+       "ar": "عيش",
+       "i": "1f35e"
+      },
+      {
+       "en": "milk",
+       "ar": "لبن",
+       "i": "1f95b"
+      },
+      {
+       "en": "cheese",
+       "ar": "جبنة",
+       "i": "1f9c0"
+      },
+      {
+       "en": "egg",
+       "ar": "بيضة",
+       "i": "1f95a"
+      },
+      {
+       "en": "apple",
+       "ar": "تفاحة",
+       "i": "1f34e"
+      },
+      {
+       "en": "banana",
+       "ar": "موزة",
+       "i": "1f34c"
+      },
+      {
+       "en": "orange",
+       "ar": "برتقالة",
+       "i": "1f34a"
+      },
+      {
+       "en": "tomato",
+       "ar": "طماطم",
+       "i": "1f345"
+      },
+      {
+       "en": "potato",
+       "ar": "بطاطس",
+       "i": "1f954"
+      },
+      {
+       "en": "rice",
+       "ar": "رز",
+       "i": "1f35a"
+      },
+      {
+       "en": "sugar",
+       "ar": "سكر",
+       "i": "1f36c"
+      },
+      {
+       "en": "tea",
+       "ar": "شاي",
+       "i": "2615"
+      },
+      {
+       "en": "juice",
+       "ar": "عصير",
+       "i": "1f9c3"
+      },
+      {
+       "en": "cake",
+       "ar": "كيكة / جاتوه",
+       "i": "1f370"
+      },
+      {
+       "en": "toy",
+       "ar": "لعبة",
+       "i": "1f9f8"
+      },
+      {
+       "en": "notebook",
+       "ar": "كشكول",
+       "i": "1f4d3"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«لبن» بالإنجليزي:",
+       "o": [
+        "milk",
+        "juice",
+        "tea"
+       ],
+       "a": 0,
+       "why": "لبن = milk."
+      },
+      {
+       "q": "أي واحدة فاكهة؟",
+       "o": [
+        "potato",
+        "banana",
+        "rice"
+       ],
+       "a": 1,
+       "why": "الموز فاكهة، والبطاطس والرز لأ."
+      },
+      {
+       "q": "بنعمل الشاي بإيه؟",
+       "o": [
+        "sugar",
+        "cheese",
+        "egg"
+       ],
+       "a": 0,
+       "why": "السكر = sugar."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «عيش».",
+       "a": "bread",
+       "why": "Bread = عيش."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «تفاحة».",
+       "a": "apple",
+       "why": "Apple = تفاحة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "type": "صوتيات",
+   "name": "أصوات التسوق",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اسمع الحروف والأصوات، ولاحظ الكلمات اللي بتتنطق زي بعض."
+    },
+    {
+     "k": "abc"
+    },
+    {
+     "k": "pairs"
+    },
+    {
+     "k": "record",
+     "items": [
+      {
+       "en": "shop",
+       "ar": "محل",
+       "i": "1f3ec"
+      },
+      {
+       "en": "buy",
+       "ar": "يشتري",
+       "i": "1f6d2"
+      },
+      {
+       "en": "money",
+       "ar": "فلوس",
+       "i": "1f4b0"
+      },
+      {
+       "en": "cheap",
+       "ar": "رخيص",
+       "i": "1f3f7"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "كلمة cheap بتبدأ بصوت:",
+       "o": [
+        "تش",
+        "ش",
+        "ك"
+       ],
+       "a": 0,
+       "why": "cheap بتتقال «تشيب»، أولها تش."
+      },
+      {
+       "q": "كلمة price آخرها صوت:",
+       "o": [
+        "ز",
+        "س",
+        "ش"
+       ],
+       "a": 1,
+       "why": "price آخرها س، وprize آخرها ز."
+      },
+      {
+       "q": "أي كلمة بتتنطق زي buy؟",
+       "o": [
+        "by",
+        "sell",
+        "bag"
+       ],
+       "a": 0,
+       "why": "buy وby بيتنطقوا زي بعض."
+      },
+      {
+       "q": "كلمة toy بتبدأ بصوت:",
+       "o": [
+        "ت",
+        "ط",
+        "د"
+       ],
+       "a": 0,
+       "why": "toy أولها ت خفيفة."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «غالي».",
+       "a": "expensive",
+       "why": "Expensive = غالي."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «شنطة».",
+       "a": "bag",
+       "why": "Bag = شنطة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "type": "جرامر 1",
+   "name": "How much is it?",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "لما تسأل عن سعر حاجة واحدة: How much is it؟ وعن حاجات كتير: How much are they؟"
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "How much is it?",
+       "ar": "ده بكام؟"
+      },
+      {
+       "en": "It is ten pounds.",
+       "ar": "ده بعشرة جنيه."
+      },
+      {
+       "en": "How much are the apples?",
+       "ar": "التفاح بكام؟"
+      },
+      {
+       "en": "They are twenty pounds.",
+       "ar": "دول بعشرين جنيه."
+      },
+      {
+       "en": "This bag is cheap, but that bag is expensive.",
+       "ar": "الشنطة دي رخيصة، بس الشنطة اللي هناك غالية."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "___ is this toy?",
+       "o": [
+        "How many",
+        "How much",
+        "How old"
+       ],
+       "a": 1,
+       "why": "السعر بنسأل عنه بـ How much."
+      },
+      {
+       "q": "How much ___ the eggs?",
+       "o": [
+        "is",
+        "are",
+        "be"
+       ],
+       "a": 1,
+       "why": "البيض كتير، بنقول are."
+      },
+      {
+       "q": "It is five ___.",
+       "o": [
+        "pound",
+        "pounds",
+        "money"
+       ],
+       "a": 1,
+       "why": "بعد رقم أكبر من واحد بنقول pounds."
+      },
+      {
+       "q": "«ده بكام؟» بالإنجليزي:",
+       "o": [
+        "How much is it?",
+        "How many is it?",
+        "What is it?"
+       ],
+       "a": 0,
+       "why": "How much is it? = ده بكام؟"
+      },
+      {
+       "q": "عكس cheap (رخيص) إيه؟",
+       "o": [
+        "cheap",
+        "expensive",
+        "new"
+       ],
+       "a": 1,
+       "why": "عكس رخيص = expensive (غالي)."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «ده بكام؟»",
+       "a": "How much is it",
+       "why": "How much is it? = ده بكام؟"
+      },
+      {
+       "q": "اكتب بالإنجليزي: «رخيص».",
+       "a": "cheap",
+       "why": "Cheap = رخيص."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «عشرة جنيه».",
+       "a": "ten pounds",
+       "why": "Ten pounds = عشرة جنيه."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "type": "جرامر 2",
+   "name": "I would like…",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "لما تطلب حاجة بأدب بتقول I would like، ولما تسأل «ممكن آخد؟» بتقول Can I have…؟"
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "I would like some bread, please.",
+       "ar": "أنا عايز عيش، لو سمحت."
+      },
+      {
+       "en": "Can I have a kilo of apples?",
+       "ar": "ممكن آخد كيلو تفاح؟"
+      },
+      {
+       "en": "I want a new bag.",
+       "ar": "أنا عايز شنطة جديدة."
+      },
+      {
+       "en": "Do you have any milk?",
+       "ar": "عندك لبن؟"
+      },
+      {
+       "en": "Here you are. Thank you!",
+       "ar": "اتفضل. شكرًا!"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "I ___ like some cheese, please.",
+       "o": [
+        "would",
+        "am",
+        "do"
+       ],
+       "a": 0,
+       "why": "I would like = أنا عايز (بأدب)."
+      },
+      {
+       "q": "___ I have a bag, please?",
+       "o": [
+        "Do",
+        "Can",
+        "Am"
+       ],
+       "a": 1,
+       "why": "Can I have…؟ = ممكن آخد…؟"
+      },
+      {
+       "q": "«عندك عصير؟» بالإنجليزي:",
+       "o": [
+        "Do you have any juice?",
+        "Are you juice?",
+        "You have juice?"
+       ],
+       "a": 0,
+       "why": "Do you have any…؟ = عندك…؟"
+      },
+      {
+       "q": "I want ___ new notebook.",
+       "o": [
+        "a",
+        "an",
+        "two"
+       ],
+       "a": 0,
+       "why": "قبل notebook بنقول a."
+      },
+      {
+       "q": "البائع بيديك الحاجة وبيقول:",
+       "o": [
+        "Here you are.",
+        "How much?",
+        "Good night."
+       ],
+       "a": 0,
+       "why": "Here you are = اتفضل."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «أنا عايز لبن، لو سمحت». (I would …)",
+       "a": "I would like some milk please",
+       "why": "I would like some milk, please."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «ممكن آخد شنطة؟» (Can …)",
+       "a": "Can I have a bag",
+       "why": "Can I have a bag? = ممكن آخد شنطة؟"
+      },
+      {
+       "q": "اكتب بالإنجليزي: «جنيه».",
+       "a": "pound",
+       "why": "Pound = جنيه."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "type": "استماع",
+   "name": "اسمع واختار",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اسمع الجملة واختار اللي سمعته بالظبط."
+    },
+    {
+     "k": "listen",
+     "items": [
+      {
+       "en": "how much is this bag",
+       "o": [
+        "How much is this bag?",
+        "How much is this toy?",
+        "How many bags?"
+       ],
+       "a": 0,
+       "why": "سمعت How much is this bag."
+      },
+      {
+       "en": "it is fifteen pounds",
+       "o": [
+        "It is fifty pounds.",
+        "It is fifteen pounds.",
+        "It is five pounds."
+       ],
+       "a": 1,
+       "why": "سمعت fifteen (خمستاشر)."
+      },
+      {
+       "en": "i would like some apples please",
+       "o": [
+        "I would like some oranges, please.",
+        "I want some apples.",
+        "I would like some apples, please."
+       ],
+       "a": 2,
+       "why": "سمعت apples, please."
+      },
+      {
+       "en": "this toy is expensive",
+       "o": [
+        "This toy is cheap.",
+        "That toy is expensive.",
+        "This toy is expensive."
+       ],
+       "a": 2,
+       "why": "سمعت This toy is expensive."
+      },
+      {
+       "en": "can i have a kilo of rice",
+       "o": [
+        "Can I have a kilo of rice?",
+        "Can I have some rice?",
+        "Do you have rice?"
+       ],
+       "a": 0,
+       "why": "سمعت a kilo of rice."
+      },
+      {
+       "en": "the bread is cheap today",
+       "o": [
+        "The bread is expensive today.",
+        "The cake is cheap today.",
+        "The bread is cheap today."
+       ],
+       "a": 2,
+       "why": "سمعت bread is cheap."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«يبيع» بالإنجليزي:",
+       "o": [
+        "buy",
+        "sell",
+        "shop"
+       ],
+       "a": 1,
+       "why": "يبيع = sell، ويشتري = buy."
+      },
+      {
+       "q": "بنحط الحاجات اللي بنشتريها في إيه؟",
+       "o": [
+        "basket",
+        "list",
+        "size"
+       ],
+       "a": 0,
+       "why": "السلة = basket."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "type": "قراءة",
+   "name": "في السوق",
+   "blocks": [
+    {
+     "k": "read",
+     "title": "في السوق",
+     "lines": [
+      {
+       "en": "Sara goes to the market with her mother.",
+       "ar": "سارة بتروح السوق مع مامتها."
+      },
+      {
+       "en": "They have a list.",
+       "ar": "معاهم قائمة بالحاجات."
+      },
+      {
+       "en": "They buy bread, cheese and eggs.",
+       "ar": "بيشتروا عيش وجبنة وبيض."
+      },
+      {
+       "en": "The apples are cheap today.",
+       "ar": "التفاح رخيص النهارده."
+      },
+      {
+       "en": "Sara wants a toy, but it is expensive.",
+       "ar": "سارة عايزة لعبة، بس هي غالية."
+      },
+      {
+       "en": "Her mother buys her a notebook.",
+       "ar": "مامتها بتشتري لها كشكول."
+      },
+      {
+       "en": "They pay twenty pounds.",
+       "ar": "بيدفعوا عشرين جنيه."
+      },
+      {
+       "en": "Sara is happy.",
+       "ar": "سارة مبسوطة."
+      }
+     ],
+     "qs": [
+      {
+       "q": "سارة راحت السوق مع مين؟",
+       "o": [
+        "Her father",
+        "Her mother",
+        "Her friend"
+       ],
+       "a": 1,
+       "why": "راحت مع مامتها."
+      },
+      {
+       "q": "التفاح عامل إيه النهارده؟",
+       "o": [
+        "Expensive",
+        "Cheap",
+        "New"
+       ],
+       "a": 1,
+       "why": "التفاح رخيص النهارده."
+      },
+      {
+       "q": "دفعوا كام؟",
+       "o": [
+        "Ten pounds",
+        "Twenty pounds",
+        "Fifty pounds"
+       ],
+       "a": 1,
+       "why": "دفعوا عشرين جنيه."
+      }
+     ]
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "mother",
+       "ar": "أم / ماما",
+       "i": "1f469"
+      },
+      {
+       "en": "pay",
+       "ar": "يدفع",
+       "i": "1f4b5"
+      },
+      {
+       "en": "happy",
+       "ar": "مبسوط / سعيد",
+       "i": "1f60a"
+      },
+      {
+       "en": "kilo",
+       "ar": "كيلو",
+       "i": "2696"
+      },
+      {
+       "en": "today",
+       "ar": "النهارده",
+       "i": "1f4c5"
+      },
+      {
+       "en": "want",
+       "ar": "عايز / يريد",
+       "i": "1f6cd"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «سوق».",
+       "a": "market",
+       "why": "Market = سوق."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «بيضة».",
+       "a": "egg",
+       "why": "Egg = بيضة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "type": "محادثة",
+   "name": "بكام دي؟",
+   "blocks": [
+    {
+     "k": "dlg",
+     "title": "بكام دي؟",
+     "lines": [
+      {
+       "who": "A",
+       "en": "Good morning. I would like some apples, please.",
+       "ar": "صباح الخير. أنا عايز تفاح، لو سمحت."
+      },
+      {
+       "who": "B",
+       "en": "Here you are. A kilo of apples.",
+       "ar": "اتفضل. كيلو تفاح."
+      },
+      {
+       "who": "A",
+       "en": "How much is it?",
+       "ar": "ده بكام؟"
+      },
+      {
+       "who": "B",
+       "en": "It is fifteen pounds.",
+       "ar": "ده بخمستاشر جنيه."
+      },
+      {
+       "who": "A",
+       "en": "And how much is the cheese?",
+       "ar": "وطيب الجبنة بكام؟"
+      },
+      {
+       "who": "B",
+       "en": "The cheese is thirty pounds.",
+       "ar": "الجبنة بتلاتين جنيه."
+      },
+      {
+       "who": "A",
+       "en": "OK. Can I have a bag, please?",
+       "ar": "تمام. ممكن آخد كيس، لو سمحت؟"
+      },
+      {
+       "who": "B",
+       "en": "Yes, of course. Here you are.",
+       "ar": "أيوه طبعًا. اتفضل."
+      },
+      {
+       "who": "A",
+       "en": "Thank you. Bye!",
+       "ar": "شكرًا. سلام!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "كيلو التفاح بكام؟",
+       "o": [
+        "Fifteen pounds",
+        "Thirty pounds",
+        "Five pounds"
+       ],
+       "a": 0,
+       "why": "التفاح بخمستاشر جنيه."
+      },
+      {
+       "q": "الجبنة بكام؟",
+       "o": [
+        "Fifteen pounds",
+        "Twenty pounds",
+        "Thirty pounds"
+       ],
+       "a": 2,
+       "why": "الجبنة بتلاتين جنيه."
+      }
+     ]
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "How much is it?",
+       "ar": "ده بكام؟"
+      },
+      {
+       "en": "I would like some apples, please.",
+       "ar": "أنا عايز تفاح، لو سمحت."
+      },
+      {
+       "en": "Can I have a bag, please?",
+       "ar": "ممكن آخد كيس، لو سمحت؟"
+      },
+      {
+       "en": "Here you are.",
+       "ar": "اتفضل."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «جبنة».",
+       "a": "cheese",
+       "why": "Cheese = جبنة."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «زبون».",
+       "a": "customer",
+       "why": "Customer = زبون."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "type": "كتابة",
+   "name": "اكتب قائمة مشترياتك",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "رتّب الجمل، وبعدين اكتب قائمة الحاجات اللي عايز تشتريها."
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "How",
+        "much",
+        "is",
+        "this",
+        "bag?"
+       ],
+       "why": "الترتيب: How much is this bag?",
+       "ar": "الشنطة دي بكام؟"
+      },
+      {
+       "words": [
+        "I",
+        "would",
+        "like",
+        "some",
+        "bread",
+        "please."
+       ],
+       "why": "الترتيب: I would like some bread please.",
+       "ar": "أنا عايز عيش لو سمحت."
+      },
+      {
+       "words": [
+        "The",
+        "toy",
+        "is",
+        "expensive."
+       ],
+       "why": "الترتيب: The toy is expensive.",
+       "ar": "اللعبة غالية."
+      },
+      {
+       "words": [
+        "Can",
+        "I",
+        "have",
+        "a",
+        "kilo",
+        "of",
+        "apples?"
+       ],
+       "why": "الترتيب: Can I have a kilo of apples?",
+       "ar": "ممكن آخد كيلو تفاح؟"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «قائمة».",
+       "a": "list",
+       "why": "List = قائمة."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «جديد».",
+       "a": "new",
+       "why": "New = جديد."
+      }
+     ]
+    },
+    {
+     "k": "write",
+     "items": [
+      {
+       "q": "اكتب جملتين: عايز تشتري إيه، وبكام.",
+       "model": "I would like some apples. They are fifteen pounds.",
+       "hint": "I would like … They are … pounds."
+      },
+      {
+       "q": "اكتب جملتين عن حاجة رخيصة وحاجة غالية.",
+       "model": "The bread is cheap. The toy is expensive.",
+       "hint": "The … is cheap. The … is expensive."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "type": "لعبة ومشروع",
+   "name": "لعبة أول حرف",
+   "blocks": [
+    {
+     "k": "game",
+     "rounds": [
+      {
+       "en": "shop",
+       "o": [
+        "s",
+        "c",
+        "z"
+       ],
+       "ans": "s"
+      },
+      {
+       "en": "buy",
+       "o": [
+        "b",
+        "d",
+        "p"
+       ],
+       "ans": "b"
+      },
+      {
+       "en": "money",
+       "o": [
+        "m",
+        "n",
+        "w"
+       ],
+       "ans": "m"
+      },
+      {
+       "en": "cheap",
+       "o": [
+        "c",
+        "k",
+        "g"
+       ],
+       "ans": "c"
+      },
+      {
+       "en": "price",
+       "o": [
+        "p",
+        "b",
+        "q"
+       ],
+       "ans": "p"
+      },
+      {
+       "en": "toy",
+       "o": [
+        "t",
+        "d",
+        "p"
+       ],
+       "ans": "t"
+      },
+      {
+       "en": "milk",
+       "o": [
+        "m",
+        "n",
+        "l"
+       ],
+       "ans": "m"
+      },
+      {
+       "en": "cake",
+       "o": [
+        "c",
+        "k",
+        "s"
+       ],
+       "ans": "c"
+      }
+     ]
+    },
+    {
+     "k": "project",
+     "items": [
+      "قول أسماء ٥ حاجات بتشتريها من السوق بالإنجليزي.",
+      "اسأل حد في البيت: How much is it؟ عن حاجة، وخليه يرد بالسعر بالإنجليزي.",
+      "اعمل قائمة مشتريات بالإنجليزي من ٥ حاجات.",
+      "علّم حد في البيت ٣ كلمات تسوق من الوحدة."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "type": "مراجعة",
+   "name": "مراجعة الوحدة",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "مراجعة سريعة على كل اللي أخدناه في الوحدة."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«غالي» بالإنجليزي:",
+       "o": [
+        "cheap",
+        "expensive",
+        "new"
+       ],
+       "a": 1,
+       "why": "غالي = expensive."
+      },
+      {
+       "q": "How much ___ the bananas?",
+       "o": [
+        "is",
+        "are",
+        "be"
+       ],
+       "a": 1,
+       "why": "الموز كتير، بنقول are."
+      },
+      {
+       "q": "I ___ like some tea, please.",
+       "o": [
+        "would",
+        "am",
+        "can"
+       ],
+       "a": 0,
+       "why": "I would like = أنا عايز بأدب."
+      },
+      {
+       "q": "«عيش» بالإنجليزي:",
+       "o": [
+        "cake",
+        "bread",
+        "rice"
+       ],
+       "a": 1,
+       "why": "عيش = bread."
+      },
+      {
+       "q": "It is twenty ___.",
+       "o": [
+        "pound",
+        "pounds",
+        "money"
+       ],
+       "a": 1,
+       "why": "عشرين جنيه = twenty pounds."
+      },
+      {
+       "q": "«ممكن آخد شنطة؟» بالإنجليزي:",
+       "o": [
+        "Can I have a bag?",
+        "Do I bag?",
+        "I have bag?"
+       ],
+       "a": 0,
+       "why": "Can I have…؟ = ممكن آخد…؟"
+      },
+      {
+       "q": "«سكر» بالإنجليزي:",
+       "o": [
+        "sugar",
+        "cheese",
+        "egg"
+       ],
+       "a": 0,
+       "why": "سكر = sugar."
+      },
+      {
+       "q": "عكس buy (يشتري) إيه؟",
+       "o": [
+        "sell",
+        "shop",
+        "pay"
+       ],
+       "a": 0,
+       "why": "يبيع = sell."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «فلوس».",
+       "a": "money",
+       "why": "Money = فلوس."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «عصير».",
+       "a": "juice",
+       "why": "Juice = عصير."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «مقاس».",
+       "a": "size",
+       "why": "Size = مقاس."
+      }
+     ]
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "This",
+        "bag",
+        "is",
+        "cheap."
+       ],
+       "why": "الترتيب: This bag is cheap.",
+       "ar": "الشنطة دي رخيصة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "type": "اختبار إتقان",
+   "name": "اختبار إتقان",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اختبار الوحدة كلها. جاوب على مهلك، وبعدين شوف نتيجتك."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«تسوق» بالإنجليزي:",
+       "o": [
+        "shopping",
+        "selling",
+        "money"
+       ],
+       "a": 0,
+       "why": "تسوق = shopping."
+      },
+      {
+       "q": "___ is this notebook?",
+       "o": [
+        "How many",
+        "How much",
+        "How old"
+       ],
+       "a": 1,
+       "why": "السعر: How much."
+      },
+      {
+       "q": "They are thirty ___.",
+       "o": [
+        "pound",
+        "pounds",
+        "price"
+       ],
+       "a": 1,
+       "why": "تلاتين جنيه = thirty pounds."
+      },
+      {
+       "q": "«أنا عايز جبنة، لو سمحت» بالإنجليزي:",
+       "o": [
+        "I would like some cheese, please.",
+        "I am cheese, please.",
+        "Cheese I like please."
+       ],
+       "a": 0,
+       "why": "I would like some cheese, please."
+      },
+      {
+       "q": "«بطاطس» بالإنجليزي:",
+       "o": [
+        "tomato",
+        "potato",
+        "banana"
+       ],
+       "a": 1,
+       "why": "بطاطس = potato."
+      },
+      {
+       "q": "Do you have ___ milk?",
+       "o": [
+        "any",
+        "a",
+        "many"
+       ],
+       "a": 0,
+       "why": "Do you have any milk? = عندك لبن؟"
+      },
+      {
+       "q": "«لون» بالإنجليزي:",
+       "o": [
+        "size",
+        "colour",
+        "list"
+       ],
+       "a": 1,
+       "why": "لون = colour."
+      },
+      {
+       "q": "البائع بيديك الحاجة وبيقول:",
+       "o": [
+        "Here you are.",
+        "How much is it?",
+        "Turn left."
+       ],
+       "a": 0,
+       "why": "Here you are = اتفضل."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «لعبة».",
+       "a": "toy",
+       "why": "Toy = لعبة."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «كشكول».",
+       "a": "notebook",
+       "why": "Notebook = كشكول."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
