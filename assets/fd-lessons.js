@@ -4,7 +4,16 @@
   var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
   var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
   function ar(n){return String(n)}  /* ordinary digits on this screen: 5 and 0 must never be confusable */
-  var cache={};
+  var cache={},idxCache=null;
+  function unitCount(g){
+    if(!idxCache){idxCache=fetch('/curriculum-index.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return {}})}
+    return idxCache.then(function(ix){
+      var v=ix&&ix[g]&&ix[g].units;
+      if(!v) return 6;
+      var n=Object.keys(v).filter(function(k){return /^[0-9]+$/.test(k)}).length;
+      return n||6;
+    });
+  }
   function load(g){
     if(!cache[g]) cache[g]=fetch('/elmoasser-questions-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []});
     return cache[g];
@@ -52,9 +61,11 @@
     load(g).then(function(rows){
       rows=rows||[];
       if(!rows.length){list.appendChild(el('div','fdl-empty','الأسئلة مش متاحة دلوقتي.'));return}
-      var units=[];rows.forEach(function(r){var u=+r.u||0;if(u>0&&units.indexOf(u)<0)units.push(u)});
-      units.sort(function(a,b){return a-b});
-      var hasUnknown=rows.some(function(r){return !(+r.u>0)});
+      unitCount(g).then(function(N){
+      var units=[],hasUnknown=false;
+      for(var i=1;i<=N;i++) units.push(i);
+      rows.forEach(function(r){var u=+r.u||0;if(!(u>=1&&u<=N)) hasUnknown=true});
+      function inUnit(r){var u=+r.u||0;return (u>=1&&u<=N)?u:'?'}
       var curU=units.length?units[0]:'?',curL='all';
       function drawLessons(){
         lessRow.innerHTML='';
@@ -91,7 +102,6 @@
         var hasPage=rows.some(function(r){return r.sb});
         if(!hasPage) list.appendChild(el('div','fdl-note','أرقام صفحات الكتاب مش موجودة في ملف أسئلة الصف ده.'));
       }
-      function inUnit(r){var u=+r.u||0;return u>0?u:'?'}
       function addUnitChip(u,label){
         var b=el('button','fdl-chip',label);
         b.setAttribute('aria-pressed',u===curU);
@@ -101,8 +111,9 @@
         unitsRow.appendChild(b);
       }
       units.forEach(function(u){addUnitChip(u,'الوحدة '+ar(u))});
-      if(hasUnknown) addUnitChip('?','غير محدد');
+      if(hasUnknown) addUnitChip('?','مراجعات وامتحانات');
       drawLessons();drawList();
+      });
     });
   }
   function route(){
