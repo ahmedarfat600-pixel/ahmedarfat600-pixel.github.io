@@ -95,40 +95,96 @@ window.addEventListener('hashchange',function(){setTimeout(run,400)});setTimeout
  var img=document.createElement('img');img.src='/assets/fd-logo.svg';img.alt='شعار فصلنا — ملعب الإنجليزي';img.width=260;img.height=90;img.style.maxWidth='78%';img.style.height='auto';
  d.appendChild(img);root.insertBefore(d,root.firstChild)}
 window.addEventListener('hashchange',function(){setTimeout(run,400)});setTimeout(run,1000)}catch(e){}})();
-/* grades 1-3 (prim1/2/3): home cards + additive panel route (data: book-/words-/assess-primN.json) */
+/* grades 1-3 (prim1/2/3): home cards + routed screens (map, words, assessments, game) */
 (function(){try{
 var G={prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي'};
-function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function slug(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
 function route(){return (location.hash||'#/').replace(/^#\/?/,'').split('?')[0].split('/').filter(Boolean)}
-function homeCards(){var r=route();if(r.length)return;var root=document.getElementById('root');if(!root||root.querySelector('.fdm-prim123'))return;
+var cache={};
+function load(g){if(cache[g])return Promise.resolve(cache[g]);
+ return Promise.all([
+  fetch('/book-'+g+'.json').then(function(r){return r.json()}).catch(function(){return null}),
+  fetch('/words-'+g+'.json').then(function(r){return r.json()}).catch(function(){return []}),
+  fetch('/assess-'+g+'.json').then(function(r){return r.json()}).catch(function(){return null})
+ ]).then(function(d){cache[g]={book:d[0],words:d[1]||[],assess:d[2]};return cache[g]})}
+function homeCards(){var r=route();if(r.length)return;var root=document.getElementById('root');
+ if(!root||root.querySelector('.fdm-prim123'))return;
  var wrap=document.createElement('section');wrap.className='fdm-card fdm-prim123';
  var h='<h3>صفوف أولى وتانية وتالتة ابتدائي</h3><p>وحدات كتاب المدرسة وكلماتها بالمعنى العربي (ترجمة قياسية).</p><div class="fdm-chips">';
  Object.keys(G).forEach(function(g){h+='<a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/'+g+'">'+G[g]+'</a>'});
  wrap.innerHTML=h+'</div>';root.appendChild(wrap)}
-function panel(){var r=route(),g=r[0];var old=document.getElementById('fdm-prim123-panel');
- if(!G[g]){if(old)old.remove();return}
- if(old&&old.dataset.g===g)return;if(old)old.remove();
- var p=document.createElement('div');p.id='fdm-prim123-panel';p.dataset.g=g;
+var TABS=[['','خريطة المنهج'],['words','الكلمات'],['assess','التقييمات'],['games','ألعاب']];
+function tabs(g,cur){var h='<div class="fdm-chips" style="margin:6px 0 12px">';
+ TABS.forEach(function(t){var href='#/'+g+(t[0]?'/'+t[0]:'');h+='<a class="fdm-chip'+(t[0]===cur?' fdm-on':'')+'" style="display:inline-flex;align-items:center;text-decoration:none" href="'+href+'">'+t[1]+'</a>'});
+ return h+'</div>'}
+function audioBtn(en){return '<button type="button" class="fdm-chip" data-say="'+esc(slug(en))+'" style="padding:2px 8px">🔊</button>'}
+function wireAudio(p){p.querySelectorAll('[data-say]').forEach(function(b){b.onclick=function(){try{var a=new Audio('/words/'+b.dataset.say+'.mp3');a.play().catch(function(){b.style.opacity='.4'});a.onerror=function(){b.style.opacity='.4'}}catch(e){}}})}
+function renderMap(p,g,d){var book=d.book||{},words=d.words||[];
+ var h='<h2 style="margin:6px 0 2px">'+G[g]+'</h2><p style="margin:0 0 10px;opacity:.75">وحدات كتاب المدرسة — '+words.length+' كلمة. المعاني ترجمة قياسية.</p>';
+ h+='<div class="fdm-card"><h3>الوحدات والدروس</h3>';
+ (book.units||[]).forEach(function(un,i){
+  var ws=words.filter(function(w){return w.u===i+1}).length;
+  h+='<div style="border:1px solid var(--fdm-border,#ddd6f5);border-radius:14px;padding:10px;margin:8px 0">'
+   +'<b>الوحدة '+(i+1)+': '+esc(un.title)+'</b> <small style="opacity:.7">('+ws+' كلمة)</small><div style="margin-top:6px;opacity:.85">'
+   +(un.lessons||[]).map(function(l){return 'درس '+esc(l.l)+': '+esc(l.title)}).join(' • ')
+   +'</div><div style="margin-top:8px"><a class="fdm-chip" style="display:inline-flex;text-decoration:none" href="#/'+g+'/words?u='+(i+1)+'">كلمات الوحدة</a></div></div>'});
+ h+='</div>';
+ if(!(book.units||[]).length)h+='<p>مفيش بيانات كتاب للصف ده.</p>';
+ return h}
+function renderWords(p,g,d,u){var words=(d.words||[]).filter(function(w){return !u||w.u===u});
+ var h='<h2 style="margin:6px 0 2px">'+G[g]+' — الكلمات</h2><div class="fdm-chips" style="margin:8px 0">'
+  +'<a class="fdm-chip'+(u?'':' fdm-on')+'" style="display:inline-flex;text-decoration:none" href="#/'+g+'/words">كل الوحدات</a>';
+ for(var i=1;i<=6;i++)h+='<a class="fdm-chip'+(u===i?' fdm-on':'')+'" style="display:inline-flex;text-decoration:none" href="#/'+g+'/words?u='+i+'">وحدة '+i+'</a>';
+ h+='</div><p style="opacity:.75;margin:0 0 8px">'+words.length+' كلمة</p><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">';
+ h+=words.map(function(w){return '<div style="border:1px solid var(--fdm-border,#ddd6f5);border-radius:14px;padding:10px"><b dir="ltr" style="display:block;text-align:left">'+esc(w.en)+'</b><span>'+esc(w.ar)+'</span><small style="display:block;opacity:.65">وحدة '+esc(w.u)+(w.l?' • درس '+esc(w.l):'')+'</small>'+audioBtn(w.en)+'</div>'}).join('');
+ return h+'</div>'}
+function renderAssess(p,g,d){var A=d.assess;
+ var h='<h2 style="margin:6px 0 2px">'+G[g]+' — التقييمات</h2>';
+ if(!A||!A.length)return h+'<div class="fdm-card"><p>مفيش ملف تقييمات للصف ده على المنصة لحد دلوقتي. اللي موجود: كلمات ووحدات كتاب المدرسة.</p></div>';
+ h+='<p style="opacity:.75;margin:0 0 10px">محتوى كراسة التقييمات زي ما هو، '+A.length+' وحدة.</p>';
+ A.forEach(function(un,i){
+  h+='<div class="fdm-card"><h3>الوحدة '+esc(un.n!=null?un.n:i+1)+(un.title?': '+esc(un.title):'')+'</h3>';
+  (un.blocks||[]).forEach(function(b,j){
+   h+='<details style="margin:6px 0"><summary style="cursor:pointer">'+esc(b.h||('ورقة '+(j+1)))+'</summary><pre style="white-space:pre-wrap;font-family:inherit;margin:8px 0 0">'+esc(b.t||'')+'</pre></details>'});
+  h+='</div>'});
+ return h}
+function renderGame(p,g,d){var words=(d.words||[]);if(words.length<4)return '<p>مفيش كلمات كفاية للعبة.</p>';
+ var h='<h2 style="margin:6px 0 2px">'+G[g]+' — لعبة الكلمات</h2><div id="fdm-p123-game"><p style="opacity:.75">اختار المعنى الصح للكلمة.</p><div id="fdm-g-q" style="font-size:22px;margin:12px 0" dir="ltr"></div><div id="fdm-g-opts" style="display:grid;gap:8px"></div><p id="fdm-g-score" style="opacity:.75"></p></div>';
+ setTimeout(function(){startGame(p,g,words)},60);return h}
+function startGame(p,g,words){var box=p.querySelector('#fdm-g-q');if(!box)return;var score=0,n=0,cur=null;
+ function next(){n++;var pool=words.slice();cur=pool[Math.floor(Math.random()*pool.length)];
+  var opts=[cur];while(opts.length<4&&pool.length>1){var c=pool[Math.floor(Math.random()*pool.length)];if(opts.every(function(o){return o.ar!==c.ar}))opts.push(c)}
+  opts.sort(function(){return Math.random()-.5});
+  box.textContent=cur.en;
+  var o=p.querySelector('#fdm-g-opts');o.innerHTML='';
+  opts.forEach(function(w){var b=document.createElement('button');b.type='button';b.className='fdm-chip';b.style.padding='10px';b.textContent=w.ar;
+   b.onclick=function(){if(w.ar===cur.ar){score++;b.style.background='#2e9e5b'}else{b.style.background='#b4392f'}
+    p.querySelector('#fdm-g-score').textContent='صح '+score+' من '+n;setTimeout(next,700)};o.appendChild(b)});
+  p.querySelector('#fdm-g-score').textContent='صح '+score+' من '+(n-1)}
+ next()}
+function render(p,g,sub,q){p.dataset.g=g;p.dataset.sub=sub||'';p.dataset.q=q||'';
+ var u=q&&q.indexOf('u=')===0?Number(q.slice(2)):0;
  p.style.cssText='position:fixed;inset:0;z-index:80;overflow:auto;background:var(--fdm-bg,#f6f3ff);color:var(--fdm-ink,#241b3a);padding:16px 14px 90px;font-family:inherit';
- p.innerHTML='<div style="max-width:760px;margin:0 auto"><a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/">‹ رجوع للرئيسية</a>'
-  +'<h2 style="margin:14px 0 4px">'+G[g]+'</h2><p style="margin:0 0 8px;opacity:.75">وحدات وكلمات كتاب المدرسة — المعنى العربي ترجمة قياسية.</p>'
-  +'<div class="fdm-chips" id="fdm-p123-chips"></div><div id="fdm-p123-body"><p>بيحمّل…</p></div></div>';
- document.body.appendChild(p);
- Promise.all([fetch('/book-'+g+'.json').then(function(x){return x.json()}),fetch('/words-'+g+'.json').then(function(x){return x.json()})])
- .then(function(d){var book=d[0],words=d[1],chips=p.querySelector('#fdm-p123-chips'),body=p.querySelector('#fdm-p123-body');
-  function show(u){var ws=words.filter(function(w){return !u||w.u===u});
-   var units=(book.units||[]).map(function(un,i){return (!u||u===i+1)?'<div class="fdm-card"><h3>الوحدة '+(i+1)+': '+esc(un.title)+'</h3><p>'+(un.lessons||[]).map(function(l){return 'درس '+l.l+': '+esc(l.title)}).join(' • ')+'</p></div>':''}).join('');
-   body.innerHTML=units+'<div class="fdm-card"><h3>الكلمات ('+ws.length+')</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">'
-    +ws.map(function(w){return '<div style="border:1px solid var(--fdm-border,#ddd6f5);border-radius:14px;padding:10px"><b dir="ltr" style="display:block;text-align:left">'+esc(w.en)+'</b><span>'+esc(w.ar)+'</span><small style="display:block;opacity:.65">وحدة '+esc(w.u)+(w.l?' • درس '+esc(w.l):'')+'</small></div>'}).join('')
-    +'</div></div>'}
-  var all=document.createElement('button');all.type='button';all.className='fdm-chip fdm-on';all.textContent='كل الوحدات';
-  all.onclick=function(){chips.querySelectorAll('.fdm-chip').forEach(function(c){c.classList.remove('fdm-on')});all.classList.add('fdm-on');show(0)};chips.appendChild(all);
-  (book.units||[]).forEach(function(un,i){var b=document.createElement('button');b.type='button';b.className='fdm-chip';b.textContent='وحدة '+(i+1);
-   b.onclick=function(){chips.querySelectorAll('.fdm-chip').forEach(function(c){c.classList.remove('fdm-on')});b.classList.add('fdm-on');show(i+1)};chips.appendChild(b)});
-  show(0)})
- .catch(function(){p.querySelector('#fdm-p123-body').innerHTML='<p>مش قادر يحمّل بيانات الصف. اتأكد إنك على النت وجرب تاني.</p>'})}
+ p.innerHTML='<div style="max-width:760px;margin:0 auto"><a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/">‹ الرئيسية</a>'
+  +'<a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none;margin-inline-start:8px" href="#/'+g+'">'+G[g]+'</a>'
+  +tabs(g,sub||'')+'<div id="fdm-p123-body"><p>بيحمّل…</p></div></div>';
+ var body=p.querySelector('#fdm-p123-body');
+ load(g).then(function(d){
+  if(sub==='words')body.innerHTML=renderWords(p,g,d,u);
+  else if(sub==='assess')body.innerHTML=renderAssess(p,g,d);
+  else if(sub==='games')body.innerHTML=renderGame(p,g,d);
+  else body.innerHTML=renderMap(p,g,d);
+  wireAudio(p);
+ }).catch(function(){body.innerHTML='<p>مش قادر يحمّل بيانات الصف. اتأكد إنك على النت وجرب تاني.</p>'})}
+function panel(){var r=route(),g=r[0],sub=r[1]||'',q=(location.hash.split('?')[1]||'');
+ var old=document.getElementById('fdm-prim123-panel');
+ if(!G[g]){if(old)old.remove();return}
+ if(!old){old=document.createElement('div');old.id='fdm-prim123-panel';document.body.appendChild(old)}
+ if(old.dataset.g===g&&old.dataset.sub===sub&&old.dataset.q===q)return;
+ render(old,g,sub,q)}
 function run(){homeCards();panel()}
-window.addEventListener('hashchange',function(){setTimeout(run,350)});setTimeout(run,700);
+window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout(run,600);
 var root=document.getElementById('root');
 if(root&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,450)}).observe(root,{childList:true})}
 }catch(e){}})();
