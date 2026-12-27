@@ -1,3 +1,18 @@
+// DEPLOYED 2026-12-27 2:38 PM via the Firebase console (version entry "Today • 2:38 PM").
+// Deploy with: firebase deploy --only firestore:rules --project faslna-eg-2027
+
+//
+// Change from rules-2026-12-17-board.rules: site/admins is no longer world-readable.
+//   site/settings stays world-readable - guests load it before sign-in.
+//   site/admins is admin-only. isAdmin() below reads it with get(), and rules get()
+//   bypasses read rules, so admin checks keep working without opening the list.
+//
+// CLIENT IMPACT before deploying: the app subscribes to site/admins when a user is
+// signed in and uses it to decide whether to show admin UI. After this change a
+// signed-in non-admin gets permission-denied on that subscription. Firestore logs
+// the denial and returns no data, so the app shows no admin UI - the desired result -
+// but the client should attach an error handler so the denial is not treated as a
+// load failure. Nothing else in the rules changes.
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -9,7 +24,9 @@ service cloud.firestore {
         (exists(/databases/$(database)/documents/site/admins) &&
          email() in get(/databases/$(database)/documents/site/admins).data.emails));
     }
-    match /site/{doc} { allow read: if true; allow write: if isAdmin(); }
+    match /site/settings { allow read: if true; allow write: if isAdmin(); }
+    match /site/admins { allow read: if isAdmin(); allow write: if isAdmin(); }
+    match /site/{doc} { allow read: if isAdmin(); allow write: if isAdmin(); }
     match /users/{uid} { allow read, write: if signedIn() && request.auth.uid == uid; allow read, write: if isAdmin(); }
     match /users/{uid}/ledger/{docId} {
       allow read, write: if signedIn() && request.auth.uid == uid;
@@ -49,4 +66,3 @@ service cloud.firestore {
     }
   }
 }
-
