@@ -6836,5 +6836,498 @@
   "book_mark": "مجاب عنه في نهاية الكتاب",
   "note": "Marked «مجاب عنه في نهاية الكتاب»; the back matter's model answers stop at Unit 3 Lesson 2, so this page's model is not in the book. Answer kept teacher-side only.",
   "a_src": "none"
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 1. Read and complete the dialog",
+  "n": 1,
+  "type": "dialog",
+  "dialog": [
+   {
+    "who": "Adam",
+    "text": "What is Al Galala City ?"
+   },
+   {
+    "who": "Youssef",
+    "text": "It is a [1] .......... city in Egypt."
+   },
+   {
+    "who": "Adam",
+    "text": "[2] .......... is it located ?"
+   },
+   {
+    "who": "Youssef",
+    "text": "It is near Ain Sokhna on the Al Galala Plateau."
+   },
+   {
+    "who": "Adam",
+    "text": "Why was it [3] .......... ?"
+   },
+   {
+    "who": "Youssef",
+    "text": "It was built to [4] .......... crowding in older cities."
+   },
+   {
+    "who": "Adam",
+    "text": "What can people find there ?"
+   },
+   {
+    "who": "Youssef",
+    "text": "Hotels, beaches, a water park, and a [5] .......... ."
+   }
+  ],
+  "word_box": [
+   "built",
+   "reduce",
+   "cable car",
+   "modern",
+   "Where",
+   "who"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 2. Write the correct form",
+  "n": 1,
+  "type": "bracket_form",
+  "q": "Last month, my cousin .......... [makes] the decoration for my birthday party.",
+  "word": "makes",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 2. Write the correct form",
+  "n": 2,
+  "type": "bracket_form",
+  "q": "Where .......... [do] you go yesterday ?",
+  "word": "do",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 2. Write the correct form",
+  "n": 3,
+  "type": "bracket_form",
+  "q": "I had a sandwich and .......... [drink] juice for breakfast.",
+  "word": "drink",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 2. Write the correct form",
+  "n": 4,
+  "type": "bracket_form",
+  "q": "They didn't .......... [finished] their homework.",
+  "word": "finished",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 2. Write the correct form",
+  "n": 5,
+  "type": "bracket_form",
+  "q": "Last summer, Mazen .......... [traveling] to Alexandria.",
+  "word": "traveling",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 1,
+  "q": "To .......... is to give reasons for or against something.",
+  "o": [
+   "pack",
+   "explore",
+   "allow",
+   "argue"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 2,
+  "q": ".......... is a group of things tied together.",
+  "o": [
+   "Moral",
+   "Bundle",
+   "Plateau",
+   "Wisdom"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 3,
+  "q": "We should use .......... energy like solar power.",
+  "o": [
+   "crowded",
+   "sustainable",
+   "weak",
+   "shiny"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 4,
+  "q": "We .......... tickets for the movie.",
+  "o": [
+   "book",
+   "decorate",
+   "reduce",
+   "follow"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 5,
+  "q": "The passengers .......... the plane quickly.",
+  "o": [
+   "built",
+   "packed",
+   "discussed",
+   "boarded"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 6,
+  "q": "Yara .......... a new dress last Friday.",
+  "o": [
+   "buying",
+   "buy",
+   "buys",
+   "bought"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 7,
+  "q": "Did you .......... to the zoo yesterday?",
+  "o": [
+   "go",
+   "goes",
+   "going",
+   "went"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 8,
+  "q": "How did the students .......... the problem ?",
+  "o": [
+   "solving",
+   "solves",
+   "solve",
+   "solved"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 9,
+  "q": "He cleaned his room and .......... his bed.",
+  "o": [
+   "making",
+   "makes",
+   "made",
+   "make"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 3. Choose the correct answer",
+  "n": 10,
+  "q": "The baby didn't .......... well.",
+  "o": [
+   "slept",
+   "sleep",
+   "sleeps",
+   "sleeping"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 4. Read and circle the odd one out",
+  "n": 4,
+  "type": "odd_one_out",
+  "rows": [
+   {
+    "n": 1,
+    "words": [
+     "explore",
+     "visit",
+     "city",
+     "travel"
+    ]
+   },
+   {
+    "n": 2,
+    "words": [
+     "smart",
+     "empty",
+     "peaceful",
+     "vision"
+    ]
+   },
+   {
+    "n": 3,
+    "words": [
+     "reduced",
+     "offered",
+     "plan",
+     "studied"
+    ]
+   },
+   {
+    "n": 4,
+    "words": [
+     "passport",
+     "setting",
+     "characters",
+     "moral"
+    ]
+   },
+   {
+    "n": 5,
+    "words": [
+     "builders",
+     "electricity",
+     "engineers",
+     "vets"
+    ]
+   }
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "passage",
+  "section": "Sample Test 2 for Al-Azhar students - 5. Read the passage",
+  "title": "Benban Solar Park",
+  "text": "Egypt is a sunny country, making it ideal for solar energy. One major project is Benban Solar Park near Aswan. The project is important because it saves money by using sunlight instead of expensive fuel. It protects the environment. The project brings jobs to Upper Egypt. Benban Solar Park is a smart and valuable project for Egypt.",
+  "bold_words": [
+   "expensive"
+  ]
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 5.A Write T or F",
+  "n": 1,
+  "type": "true_false",
+  "q": "Egypt is a rainy country.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 5.A Write T or F",
+  "n": 2,
+  "type": "true_false",
+  "q": "The project is important because it saves money.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 5.A Write T or F",
+  "n": 3,
+  "type": "true_false",
+  "q": "The project brings jobs to Upper Egypt.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 5.B Choose the correct answer",
+  "n": 4,
+  "q": "Benban Solar Park is near ..........",
+  "o": [
+   "Giza",
+   "Cairo",
+   "Luxor",
+   "Aswan"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "question",
+  "section": "Sample Test 2 for Al-Azhar students - 5.B Choose the correct answer",
+  "n": 5,
+  "q": "The underlined word \"expensive\" is the opposite of ..........",
+  "o": [
+   "cheap",
+   "smart",
+   "ugly",
+   "beautiful"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "sb": 239,
+  "source": "El-Moasser Grade 6 Term 1, student book page 239",
+  "test": "Sample Test 2 for Al-Azhar students",
+  "kind": "writing_skill",
+  "section": "Sample Test 2 for Al-Azhar students - 6. Write a short paragraph",
+  "title": "Lotus Chalice",
+  "task": "Write a short paragraph of FIVE (5) sentences on: Lotus Chalice",
+  "guiding": [
+   "eternal",
+   "symbol",
+   "beauty",
+   "afterlife",
+   "special"
+  ],
+  "book_mark": "مجاب عنه في نهاية الكتاب",
+  "note": "Marked «مجاب عنه في نهاية الكتاب»; the back matter's model answers stop at Unit 3 Lesson 2, so this page's model is not in the book. Answer kept teacher-side only.",
+  "a_src": "none"
  }
 ]
