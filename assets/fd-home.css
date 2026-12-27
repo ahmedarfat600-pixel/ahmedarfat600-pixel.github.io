@@ -488,3 +488,11 @@ html,body{overflow-x:clip!important}
 .hub-fb,.hub-why{position:static!important;clear:both!important;line-height:1.6!important;overflow-wrap:break-word}
 .ws-count,.hub-progress{overflow-wrap:break-word!important;line-height:1.6!important}
 img{max-width:100%}
+
+/* v1006: the grade grid is the page's content, not a header. It scrolls away with the page;
+   one section strip stays pinned at the top so a student still has a way back.
+   The old sticky pair took 402+146 px of an 844 px screen, leaving about four lines. */
+.hub-nav2{position:static!important}
+.hub-subnav{position:sticky!important;top:0!important;max-height:56px!important;overflow-y:hidden!important;z-index:40!important}
+body:not(.fd-dark) .hub-subnav{background:#fff!important}
+.fd-dark .hub-subnav{background:#150e2e!important}

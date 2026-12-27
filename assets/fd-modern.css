@@ -58,5 +58,5 @@ html.dark body,body.fd-dark{background-image:radial-gradient(circle at 8% 0%,rgb
 .hub-chip,.fdm-chip{box-shadow:0 2px 0 rgba(60,30,140,.14)}
 
 /* dark mode: the sticky section nav on the legacy screens carries its own invert(1), which cancels the page's invert and leaves a white block on a dark page. Let it darken with the page. */
-html.dark nav.hub-nav2{filter:none!important;background:#fff!important;border-bottom-color:#e8e2f7!important}
+html.dark nav.hub-nav2{filter:none!important;background:#150e2e!important;border-bottom-color:#2a1d52!important}
 html.dark nav.hub-nav2 a,html.dark nav.hub-nav2 button,html.dark nav.hub-nav2 .hub-nav2-row{filter:none!important}
