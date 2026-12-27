@@ -26,7 +26,13 @@
         if((i.value||'').trim().split(/\s+/).length<2) setVal(i,'زائر تلميذ');
       });
       var lab=gradeLabel();
-      if(lab){var c=exact(lab); if(c&&c.getAttribute('aria-pressed')!=='true'&&!c.classList.contains('on')) c.click()}
+      if(lab){
+        var c=exact(lab);
+        if(c&&c.getAttribute('aria-pressed')!=='true'&&!c.classList.contains('on')){
+          c.click();
+          return;              /* let the app register the choice first */
+        }
+      }
       var b=exact('تسجيل كزائر')||exact('أؤكد اسمي وأبدأ')||exact('كمّل كزائر');
       if(b) b.click();
       if(hasSession()&&/[?&]u=/.test(location.hash||'')){
