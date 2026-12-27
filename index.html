@@ -140,7 +140,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v985';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v986';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج (ملف الكلمات): "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script>/* progress chip: finished foundation lessons over the lessons that actually exist */
@@ -165,6 +165,47 @@ window.__fdProgText=function(){try{
   try{localStorage.setItem('fd-open',JSON.stringify(window.__fdOpen))}catch(e){}
   window.dispatchEvent(new Event('fd-open-ready'));
  }catch(e){}}).catch(function(){});
+}catch(e){}})();
+</script>
+<script>/* grade 6: the book's General Revision 1-2 pages were transcribed but no screen showed them. Additive: draw them as a card on the grade-6 page, no answers invented. */
+(function(){try{
+  var busy=false;
+  function grade(){var m=location.hash.match(/^#\/(prim6)\/?$/);return m?m[1]:''}
+  function draw(){
+    if(!grade()||document.getElementById('fd-gr'))return;
+    if(!document.querySelector('.fcard')||busy)return;
+    busy=true;
+    fetch('/assess-p6-general-revision.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      busy=false;
+      if(!d||!d.blocks||!d.blocks.length||!grade()||document.getElementById('fd-gr'))return;
+      var host=document.querySelector('.fcard')||document.body;
+      var box=document.createElement('div');box.id='fd-gr';
+      box.setAttribute('style','width:100%;max-width:100%;box-sizing:border-box;margin:14px 0 6px;padding:12px 10px;border-radius:14px;border:1px solid rgba(0,0,0,.10);background:rgba(0,0,0,.02);overflow-wrap:anywhere;direction:rtl;text-align:right');
+      var h=document.createElement('h3');
+      h.setAttribute('style','margin:0 0 10px;font-size:16px;font-weight:800;color:#3b2f6b;text-align:center');
+      h.textContent='مراجعة عامة (من كتاب التقييمات)';
+      box.appendChild(h);
+      d.blocks.forEach(function(b){
+        var t=document.createElement('h4');
+        t.setAttribute('style','margin:14px 0 6px;font-size:13px;font-weight:700;color:#6b5aa8;direction:ltr;text-align:left');
+        t.textContent=b.h||'';box.appendChild(t);
+        String(b.t||'').split('\n').forEach(function(line){
+          if(!line.trim())return;
+          var q=document.createElement('p');
+          q.setAttribute('dir','ltr');
+          q.setAttribute('style','margin:0 0 4px;font-size:13px;line-height:1.6;direction:ltr;text-align:left;unicode-bidi:isolate;white-space:pre-wrap;color:inherit');
+          q.textContent=line;box.appendChild(q);
+        });
+      });
+      var note=document.createElement('p');
+      note.setAttribute('style','margin:10px 0 0;font-size:12px;line-height:1.5;text-align:center;opacity:.75');
+      note.textContent='منقولة من صفحات الكتاب كما هي، من غير إجابات.';
+      box.appendChild(note);
+      host.appendChild(box);
+    }).catch(function(){busy=false});
+  }
+  setInterval(draw,1200);
+  window.addEventListener('hashchange',function(){var e=document.getElementById('fd-gr');if(e)e.remove();busy=false;setTimeout(draw,600)});
 }catch(e){}})();
 </script>
 <script type="module" crossorigin src="/assets/main-b63737c1.js?v=937"></script>

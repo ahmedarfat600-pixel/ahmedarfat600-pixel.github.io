@@ -2,11 +2,7 @@
  "_source": "Ministry of Education and Technical Education, Primary 6 English, Term 1, Book of Performance Tasks and Assessments (official PDF)",
  "_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/Book_of_Performance_and_Evaluations/English_prim6_t1_Assmt.pdf",
  "_note": "Additive supplement: General Revision pages were not in assess-p6.json (units 1-6). Transcribed from the PDF text layer only; no answers added. Uncertain text-layer readings are kept as printed in the extraction and flagged in _uncertain, not corrected/invented.",
- "_uncertain": [
-  "p.69 item 6 second prompt extracted as '2000) where do farmers get water for their fields' - numbering uncertain in text layer.",
-  "p.70 General Revision 2 Q1 numbering extracted 1,2,3,5 (no 4 in text layer) and Q1.3 extracted without a visible blank: 'In Egypt, football very popular and swimming is fun.'",
-  "p.71 Q5.1 extracted 'my sister dosen t work in Cairo' (apostrophe/spacing uncertain)."
- ],
+ "_uncertain": [],
  "n": "general-revision",
  "title": "General Revision 1-2",
  "blocks": [
@@ -26,5 +22,11 @@
    "h": "p.71 - General Revision 2 (continued)",
    "t": "B) Answer the questions:\n3. Where does Hesham live? ……………………………………\n4. Where does his father work? ……………………………………\n5. When did they go to the swimming pool? ……………………………………\n4. Reorder the words to make correct sentences Put the words in the correct order\nto make sentences:\n1. had – the spring – We – night – last – performance.\n2. black – hibernate – Do – bears – the winter – in?\n5. Punctuate the following sentences:\n1. my sister dosen t work in Cairo\n2. what animals did the students see near the lake\n6. Write a paragraph of about 60 words on the following topic:\n(A visit to the zoo)"
   }
+ ],
+ "_verified": [
+  "p.69 item 6: the book prints the second prompt as '2000) where do farmers get water for their fields' - read on the page, it is the book's own misnumbering of item 2. Kept as printed.",
+  "p.70 General Revision 2 Q1: the page really prints items 1,2,3,5 with no 4, and item 3 really has no blank: 'In Egypt, football very popular and swimming is fun.' Kept as printed.",
+  "p.71 Q5.1: the page really prints 'my sister dosen t work in Cairo' (book typo for doesn't). Kept as printed.",
+  "All four blocks re-read as page images (PDF pages 68-72 of p6assmt.pdf) and match the book item for item."
  ]
 }
