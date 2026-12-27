@@ -27,6 +27,9 @@ The app is shipped as an export: index.html plus a compiled bundle in assets/, w
 | assets/fd-games-guest.js + .css + index.html | lists the twelve standalone games on #/games when the app renders no game link | the games route renders its tiles only for a profile, so a new visitor got an empty page (1146 chars, no list); the twelve pages already ship | bd62fb0, e84390d |
 | assets/fd-games-guest.css | colours with !important in both themes | the app's dark rules beat ours on h2/p/a and the card's text vanished into its own background in dark | 01ca8d9 |
 | assets/fd-nav-dd.js | hide a bottom-bar item that carries a <strong> child (the app's injected current-grade chip) | it took the slot of «تأسيس» and printed a grade chip inside the bar, so the bar read الرئيسية · منهجي · ألعاب · خامسة ابتدائي · أنا | 1978039 |
+| assets/fd-routes-fix.js + .css + index.html | donor file 1: renders /<grade>/mock, /<grade>/assessments, prim1-3 and prep1/assess from the existing data files; keeps منهجي on the student's grade | those hashes rendered blank; page content only, no shell, no hiding - checked before loading | 0c95011 |
+| assets/fd-wordimg.js + index.html | donor file 2: fills a src-less word image from word-icons.json, never replaces an existing src | prim1/2/3/prim5 cards had no picture outside cards-data.json | 2f72234 |
+| assets/fd-mock-first.js + index.html | puts the mock/assessments card first on its route, under the breadcrumb | the sign-in panel met a no-profile visitor first, so the exam sat at y1675 and the route read as empty - the same complaint as the games tab | 1da65db |
 
 ## Open faults
 
