@@ -10,7 +10,7 @@
     return cache[g];
   }
   function lessonOf(r){
-    if(r && r.ln!==undefined && r.ln!==null && r.ln!=='') return String(r.ln);
+    if(r && r.ln!==undefined && r.ln!==null && r.ln!=='' && +r.ln>0) return String(r.ln);
     var s=String((r&&r.section)||'');
     var m=s.match(/Lessons?\s+([0-9]{1,2})(?:\s*(?:&|and)\s*([0-9]{1,2}))?/i);
     if(m) return m[2]? m[1]+'&'+m[2] : m[1];

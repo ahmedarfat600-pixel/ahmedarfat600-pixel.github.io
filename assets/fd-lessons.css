@@ -9,7 +9,7 @@ html.dark #fd-lessons{--fdl-bg:#171225;--fdl-card:#221a35;--fdl-ink:#f2edff;--fd
 #fd-lessons .fdl-row{display:flex;flex-wrap:wrap;gap:8px;padding:6px 0;overflow:visible}
 
 #fd-lessons .fdl-chip{flex:0 0 auto;border:1.5px solid var(--fdl-line);background:var(--fdl-card);color:var(--fdl-ink);
- border-radius:12px;padding:9px 13px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+ border-radius:10px;padding:7px 10px;font:inherit;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
 #fd-lessons .fdl-chip[aria-pressed="true"]{background:var(--fdl-accent);border-color:var(--fdl-accent);color:#fff}
 html.dark #fd-lessons .fdl-chip[aria-pressed="true"]{color:#1b1430}
 #fd-lessons .fdl-meta{color:var(--fdl-dim);font-size:13px;margin:6px 2px 10px}
