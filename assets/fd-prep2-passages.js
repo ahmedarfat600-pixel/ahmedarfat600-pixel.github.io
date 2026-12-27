@@ -1,0 +1,48 @@
+/* fd-prep2-passages.js — item 6: the تانية إعدادي passages screen reads the
+   book's own passage file instead of the bundle's short array.
+   Additive: it inserts its own section and never removes the app's nodes. */
+(function(){
+  'use strict';
+  if(window.__fdP2Passages) return; window.__fdP2Passages=1;
+  var rows=null, busy=false;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function arr(v){ if(Array.isArray(v)) return v; if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}} return v?[v]:[] }
+  function onRoute(){return /^#\/prep2\/passages\/?$/.test(location.hash||'')}
+  function load(){
+    if(rows) return Promise.resolve(rows);
+    return fetch('/elmoasser-passages-prep2.json',{cache:'force-cache'}).then(function(r){return r.json()})
+      .then(function(d){rows=Array.isArray(d)?d:[];return rows});
+  }
+  function render(){
+    try{
+      if(!onRoute()){var old=document.getElementById('fd-p2-passages');if(old&&old.parentNode)old.parentNode.removeChild(old);return}
+      if(document.getElementById('fd-p2-passages')||busy) return;
+      var root=document.getElementById('root')||document.querySelector('main');
+      if(!root) return;
+      busy=true;
+      var box=document.createElement('section');
+      box.className='fd-fix-card'; box.id='fd-p2-passages'; box.setAttribute('dir','rtl');
+      box.innerHTML='<h3>القطع — تانية إعدادي</h3><p>بنجهّز القطع من كتاب المعاصر…</p>';
+      root.appendChild(box);
+      load().then(function(list){
+        if(!document.body.contains(box)){busy=false;return}
+        if(!list.length){box.innerHTML='<h3>القطع — تانية إعدادي</h3><p>القطع مش متاحة دلوقتي.</p>';busy=false;return}
+        var h='<h3>القطع — تانية إعدادي ('+list.length+' قطعة)</h3>';
+        h+=list.map(function(p,i){
+          var xs=arr(p.x).join('\n\n'), trs=arr(p.tr).join('\n\n');
+          return '<article class="fd-p2-p" data-u="'+esc(p.u)+'" style="border-top:1px solid #e6e0f5;padding:10px 0">'+
+            '<div style="font-weight:800">'+(i+1)+'. '+esc(p.section||p.source||'')+' · صفحة '+esc(p.sb||'')+'</div>'+
+            (xs?'<div dir="ltr" style="white-space:pre-wrap;margin:6px 0">'+esc(xs)+'</div>':'')+
+            (trs?'<details><summary style="cursor:pointer;font-weight:700">الترجمة</summary><div style="white-space:pre-wrap;margin:6px 0">'+esc(trs)+'</div></details>':'')+
+            '</article>';
+        }).join('');
+        box.innerHTML=h;
+        busy=false;
+      }).catch(function(){box.innerHTML='<h3>القطع — تانية إعدادي</h3><p>تعذّر تحميل القطع.</p>';busy=false});
+    }catch(e){busy=false}
+  }
+  function boot(){setTimeout(render,900);setTimeout(render,2200);setTimeout(render,4000)}
+  addEventListener('hashchange',function(){setTimeout(render,500)});
+  var t=0;try{new MutationObserver(function(){clearTimeout(t);t=setTimeout(render,200)}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+  if(document.readyState!=='loading') boot(); else addEventListener('DOMContentLoaded',boot);
+})();
