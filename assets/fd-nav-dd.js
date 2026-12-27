@@ -10,12 +10,23 @@
   var grades=[];
   function collectGrades(){
     grades=[];
+    var ORD={'prim1':1,'prim2':2,'prim3':3,'prim4':4,'prim5':5,'prim6':6,'prep1':7,'prep2':8,'prep3':9};
+    var bar=null; qa('nav a').forEach(function(a){if(txt(a)==='منهجي'&&a.getBoundingClientRect().height>=40)bar=a.closest('nav')});
     qa('a[href]').forEach(function(a){
+      if(bar&&bar.contains(a)) return;
       var h=a.getAttribute('href')||'';
-      if(/^#\/(prim[1-6]|prep[1-3])\/?$/.test(h)){
-        var t=txt(a); if(t&&!grades.some(function(g){return g.href===h})) grades.push({href:h,label:t});
-      }
+      var m=h.match(/^#\/(prim[1-6]|prep[1-3])\/?$/);
+      if(!m) return;
+      var t=txt(a);
+      if(!/ابتدائي|إعدادي/.test(t)) return;
+      if(grades.some(function(g){return g.href.replace(/\/$/,'')===h.replace(/\/$/,'')})) return;
+      grades.push({href:h.replace(/\/$/,''),label:t,ord:ORD[m[1]]||99});
     });
+    grades.sort(function(a,b){return a.ord-b.ord});
+    if(grades.length<9){
+      var FIX=[['#/prim1','أولى ابتدائي'],['#/prim2','تانية ابتدائي'],['#/prim3','تالتة ابتدائي'],['#/prim4','رابعة ابتدائي'],['#/prim5','خامسة ابتدائي'],['#/prim6','سنة ستة ابتدائي'],['#/prep1','أولى إعدادي'],['#/prep2','تانية إعدادي'],['#/prep3','تالتة إعدادي']];
+      grades=FIX.map(function(x,i){return {href:x[0],label:x[1],ord:i+1}});
+    }
   }
   function killPills(){
     var p=q('.hub-g');
@@ -31,7 +42,7 @@
       var h=a.getAttribute('href')||''; if(h.length<3) return;
       if(!out.some(function(x){return x.href===h})) out.push({href:h,label:txt(a)});
     });
-    return out.slice(0,12);
+    return out;
   }
   function curGrade(){
     var m=(location.hash||'').match(/^#\/(prim[1-6]|prep[1-3])/);
@@ -61,6 +72,7 @@
     var gl=document.createElement('div'); gl.className='fd-dd-lab'; gl.textContent='الصف'; gwrap.appendChild(gl);
     var cg=curGrade()||localStorage.getItem(LS_G)||'';
     grades.forEach(function(g){
+      if(txt({textContent:g.label})==='منهجي') return;
       var b=document.createElement('button'); b.type='button'; b.className='fd-dd-item'+(g.href===cg?' is-on':'');
       b.textContent=g.label; b.setAttribute('data-href',g.href);
       b.onclick=function(){localStorage.setItem(LS_G,g.href);location.hash=g.href;close()};
@@ -92,15 +104,49 @@
   function close(){var p=q('#fd-dd'); if(p){p.style.display='none';p.removeAttribute('data-open')}}
   function stripTop(){
     if(!/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) return;
+    // 1) the logo block ("فصلنا" + tagline) and any big illustration above the content
+    qa('div,section,a').forEach(function(d){
+      var t=txt(d);
+      if(t==='فصلنا ملعب الانجليزي'||t==='فصلنا ملعب الإنجليزي'||t==='فصلنا'){
+        var r=d.getBoundingClientRect();
+        if(r.height>=50&&r.height<260){d.style.display='none';return}
+        var up=d.parentElement;
+        for(var i=0;i<3&&up&&up!==document.body;i++){
+          var rr=up.getBoundingClientRect();
+          if(rr.height>=50&&rr.height<260&&txt(up).length<40){up.style.display='none';break}
+          up=up.parentElement;
+        }
+      }
+    });
     qa('img,svg').forEach(function(im){
       var r=im.getBoundingClientRect();
-      if(r.width>180&&r.height>100&&r.top<1200&&r.top>-200) im.style.display='none';
+      if(r.width>180&&r.height>90&&r.top<1400&&r.top>-300) im.style.display='none';
     });
-    qa('div,section').forEach(function(d){
-      var t=txt(d);
-      if(t==='فصلنا'||t==='ملعب الانجليزي'||t==='ملعب الإنجليزي'){
-        var b=d.parentElement; if(b&&b.getBoundingClientRect().height>60&&b.getBoundingClientRect().height<220) b.style.display='none';
-      }
+    // 2) the review card becomes one slim line with its button inline
+    qa('div,section').forEach(function(c){
+      var t=txt(c);
+      if(t.indexOf('مراجعة أخطائي')!==0||t.length>240) return;
+      if(c.getAttribute('data-fd-slim')==='1') return;
+      c.setAttribute('data-fd-slim','1');
+      c.style.setProperty('display','flex','important');
+      c.style.setProperty('align-items','center','important');
+      c.style.setProperty('justify-content','space-between','important');
+      c.style.setProperty('gap','10px','important');
+      c.style.setProperty('padding','8px 12px','important');
+      c.style.setProperty('min-height','0','important');
+      qa('p',c).forEach(function(pp){pp.style.setProperty('display','none','important')});
+      qa('button,a',c).forEach(function(b){
+        b.style.setProperty('font-size','12.5px','important');
+        b.style.setProperty('padding','6px 12px','important');
+        b.style.setProperty('margin','0','important');
+        b.style.setProperty('width','auto','important');
+      });
+      qa('h2,h3,h4,strong,div',c).forEach(function(h){
+        if(txt(h).indexOf('مراجعة أخطائي')===0){
+          h.style.setProperty('font-size','14px','important');
+          h.style.setProperty('margin','0','important');
+        }
+      });
     });
   }
   function wire(){
