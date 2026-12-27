@@ -18,8 +18,11 @@
     for(var i=0;i<4&&p&&p!==document.body;i++){ if(qa('.fdm-chip',p).length>=3) return p; p=p.parentElement }
     return c.parentElement;
   }
-  function closed(){try{return localStorage.getItem(LS)==='1'}catch(e){return false}}
-  function setClosed(v){try{localStorage.setItem(LS,v?'1':'0')}catch(e){}; apply()}
+  /* in memory only: a fresh visit always shows the sections, and the label can
+     never claim the row is open while it is hidden */
+  var isClosed=false;
+  function closed(){return isClosed}
+  function setClosed(v){isClosed=!!v; apply()}
   function apply(){
     var b=btn();
     /* hide the chips themselves, never their row: the «الأقسام» button lives in
