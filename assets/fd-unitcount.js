@@ -32,9 +32,17 @@
     });
     document.querySelectorAll('.fd-allcards-h').forEach(function(h){
       var t=(h.textContent||'');
-      var m=/(\d+)\s*في\s*(\d+)\s*وحدات/.exec(t);
-      if(m&&+m[2]>6) h.textContent=t.replace(/(\d+)\s*في\s*(\d+)\s*وحدات/,'$1 في 6 وحدات');
-      h.textContent=(h.textContent||'').replace(/بدون وحدة/g, (g==='prim4'?'مسرد الكتاب':'كلمات مش في وحدات الكتاب'));
+      var mt=/^(?:[^:]*:\s*)?(\d+)\s*كلمة/.exec(t); if(!mt) return;
+      var total=+mt[1], inUnits=0, home=0;
+      document.querySelectorAll('button.hub-chip').forEach(function(b){
+        var s2=(b.textContent||'').trim();
+        var m2=/^(\d+)\s*·\s*(\d+)$/.exec(s2);
+        if(m2){ if(+m2[1]>=1&&+m2[1]<=6) inUnits+=+m2[2]; return }
+        var m3=new RegExp('^'+wordless+'\\s*·\\s*(\\d+)$').exec(s2);
+        if(m3) home+=+m3[1];
+      });
+      if(!inUnits) return;
+      h.textContent='خريطة المنهج (ملف الكلمات): '+total+' كلمة · '+inUnits+' في 6 وحدات'+(home?(' · '+home+' '+wordless):'');
     });
   }
   wrapHead();
