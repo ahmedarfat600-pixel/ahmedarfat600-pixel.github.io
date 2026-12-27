@@ -141,7 +141,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order",card.getAttribute("data-bpk")==="pic"?"4":"3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v1098';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v1099';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج (ملف الكلمات): "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script>/* progress chip: finished foundation lessons over the lessons that actually exist */
@@ -389,6 +389,9 @@ body.fdm-scrollnav:not(.fdm-secnav-on) .hub-subnav{display:none!important}
 body.fdm-scrollnav.fdm-secnav-on .hub-subnav{position:static!important;top:auto!important}
 #fdm-secnav-btn{position:fixed;inset-inline-start:12px;top:8px;z-index:70;border:0;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:600;background:#6d4bd8;color:#fff;box-shadow:0 6px 18px rgba(70,40,160,.28);cursor:pointer}
 body.fd-dark #fdm-secnav-btn{background:#8b6cf0;color:#12081f}
+/* dark: the sign-in card on the account-type routes must not stay a white panel */
+body.fd-dark .auth,body.fd-dark .auth-card,body.fd-dark .auth-hero{background:#1b1430!important;color:#f3eeff!important;border-color:#4b3a72!important}
+body.fd-dark .auth-card input,body.fd-dark .auth input{background:#241a3f!important;color:#f3eeff!important;border-color:#4b3a72!important}
 #fdm-topfade{position:fixed;top:0;inset-inline-start:0;width:210px;height:78px;z-index:68;pointer-events:none;background:linear-gradient(to bottom,#f7f4fb 0%,rgba(247,244,251,.92) 48%,rgba(247,244,251,0) 100%)}
 body.fd-dark #fdm-topfade{background:linear-gradient(to bottom,#150e28 0%,rgba(21,14,40,.92) 48%,rgba(21,14,40,0) 100%)}
 /* dark: exercise bodies and word cards must not stay white */
