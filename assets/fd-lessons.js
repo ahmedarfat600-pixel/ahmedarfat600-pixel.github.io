@@ -73,8 +73,9 @@
       var units=[],hasUnknown=false,lessonsOf={};
       for(var i=1;i<=N;i++) units.push(i);
       if(IX&&IX.units){ Object.keys(IX.units).forEach(function(u){lessonsOf[u]=Object.keys(IX.units[u].lessons||{})}) }
-      rows.forEach(function(r){var u=+r.u||0;if(!(u>=1&&u<=N)) hasUnknown=true});
-      function inUnit(r){var u=+r.u||0;return (u>=1&&u<=N)?u:'?'}
+      var hasReview=false;
+      rows.forEach(function(r){var u=+r.u||0;if(!(u>=1&&u<=N)){ if(u>N) hasReview=true; else hasUnknown=true }});
+      function inUnit(r){var u=+r.u||0;if(u>=1&&u<=N) return u;return (u>N)?'R':'?'}
       var curU=units.length?units[0]:'?',curL='all';
       function drawLessons(){
         lessRow.innerHTML='';
@@ -96,7 +97,8 @@
         var pick=rows.filter(function(r){return inUnit(r)===curU && (curL==='all'||lessonOf(r)===curL)});
         var pg=pick.map(function(r){return String(r.sb||'').trim()}).filter(function(v){return v});
         var pgTxt=pg.length? ' · صفحات الكتاب <span dir="ltr">'+ar(pg[0])+(pg.length>1&&pg[pg.length-1]!==pg[0]?'–'+ar(pg[pg.length-1]):'')+'</span>' : '';
-        var meta=(curU==='?'?'غير محدد':'الوحدة '+ar(curU))+' · '+ar(pick.length)+' سؤال'+pgTxt;
+        var uLabel=(curU==='?')?'أسئلة بدون وحدة':(curU==='R'?'مراجعات وامتحانات':'الوحدة '+ar(curU));
+        var meta=uLabel+' · '+ar(pick.length)+' سؤال'+pgTxt;
         list.appendChild(el('div','fdl-meta',meta));
         pick.forEach(function(r,i){
           var card=el('div','fdl-q');
@@ -122,6 +124,7 @@
         unitsRow.appendChild(b);
       }
       units.forEach(function(u){addUnitChip(u,'الوحدة '+ar(u))});
+      if(hasReview) addUnitChip('R','مراجعات وامتحانات');
       if(hasUnknown) addUnitChip('?','أسئلة بدون وحدة');
       drawLessons();drawList();
       });
