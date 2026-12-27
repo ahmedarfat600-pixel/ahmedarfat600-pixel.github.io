@@ -3,7 +3,7 @@
   if(window.__fdLessons) return; window.__fdLessons=1;
   var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
   var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
-  function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
+  function ar(n){return String(n)}  /* ordinary digits on this screen: 5 and 0 must never be confusable */
   var cache={};
   function load(g){
     if(!cache[g]) cache[g]=fetch('/elmoasser-questions-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []});
