@@ -293,11 +293,11 @@ function chips(){
  var r=r2();if(r[0]!=='mindmaps')return;
  var nodes=[].slice.call(document.querySelectorAll('button,a')),tpl=null;
  for(var i=0;i<nodes.length;i++){var t=(nodes[i].textContent||'').replace(/\s+/g,' ').trim();
-  if(/^(أولى|تانية|تالتة) إعدادي$|^ستة ابتدائي$/.test(t)){tpl=nodes[i]}}
+  if(/^(أولى|تانية|تالتة) إعدادي$|^ستة ابتدائي$/.test(t)){if(!tpl||t==='أولى إعدادي')tpl=nodes[i]}}
  if(!tpl)return;
  var row=tpl.parentNode;if(!row||row.dataset.fdmm==='1')return;
  row.dataset.fdmm='1';
- Object.keys(MG).forEach(function(g){
+ Object.keys(MG).reverse().forEach(function(g){
   var a=document.createElement(tpl.tagName.toLowerCase()==='a'?'a':'button');
   a.className=String(tpl.className||'').split(/\s+/).filter(function(c){return c&&!/(^|-)(on|active|sel|current|chosen)($|-)/.test(c)}).join(' ');
   a.setAttribute('style',String(tpl.getAttribute('style')||'').replace(/outline[^;]*;?/g,''));
