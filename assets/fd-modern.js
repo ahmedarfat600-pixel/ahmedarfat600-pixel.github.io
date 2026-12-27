@@ -141,11 +141,10 @@ function renderWords(p,g,d,u){var words=(d.words||[]).filter(function(w){return 
  h+='</div><p style="opacity:.75;margin:0 0 8px">'+words.length+' كلمة</p><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">';
  var ic=d.icons||{}, ph=d.photos||{};
  h+=words.map(function(w){var key=String(w.en||'').toLowerCase(), f=ic[key], p=ph[key];
-  var media=p?'<img src="'+esc(p.f)+'" alt="" loading="lazy" style="width:100%;height:112px;object-fit:contain;background:rgba(0,0,0,.06);border-radius:10px;display:block;margin:0 0 8px">'
-             :(f?'<img src="/emoji/'+esc(f)+'" alt="" loading="lazy" style="width:54px;height:54px;display:block;margin:0 auto 6px">':'');
-  var cred=p?'<small style="display:block;opacity:.5;font-size:9px" dir="ltr">'+esc(String(p.by||'').replace(/[.،]$/,''))+' · '+esc(p.lic)+'</small>':'';
+  var cred=p?'<small style="position:absolute;inset-inline-start:0;bottom:0;width:100%;opacity:.5;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" dir="ltr">'+esc(String(p.by||'').replace(/[.،]$/,'').split(' from ')[0])+' · '+esc(p.lic)+'</small>':'';
+  var media='<div style="position:relative;height:104px;margin:0 0 8px">'+(p?'<img src="'+esc(p.f)+'" alt="" loading="lazy" style="width:100%;height:84px;object-fit:contain;background:rgba(0,0,0,.06);border-radius:10px;display:block">':(f?'<img src="/emoji/'+esc(f)+'" alt="" loading="lazy" style="width:54px;height:54px;display:block;margin:15px auto 0">':''))+cred+'</div>';
   return '<div style="border:1px solid var(--fdm-border,#ddd6f5);border-radius:14px;padding:10px">'
-   +media+cred
+   +media
    +'<b dir="ltr" style="display:block;text-align:left">'+esc(w.en)+'</b><span>'+esc(w.ar)+'</span><small style="display:block;opacity:.65">وحدة '+esc(w.u)+(w.l?' • درس '+esc(w.l):'')+'</small>'+audioBtn(w.en)+'</div>'}).join('');
  return h+'</div>'}
 function renderAssess(p,g,d){var A=d.assess;
