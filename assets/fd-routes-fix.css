@@ -1,0 +1,46 @@
+/* Faslna Routes Fix — mock / assessments / word cards rendered by
+   fd-routes-fix.js. Page content only (no sheet), so the bottom-sheet
+   max-55% rule in fd-menus-final/fd-layers-fix is untouched. */
+.fd-rf-card{max-width:760px;margin:14px auto;padding:18px;border-radius:20px;direction:rtl;
+ background:#fff;color:#241d3a;border:1px solid rgba(106,63,209,.16);
+ box-shadow:0 10px 28px rgba(58,32,130,.10);font-family:'Cairo',system-ui,sans-serif}
+body.fd-dark .fd-rf-card,html.dark .fd-rf-card{background:#1d1533;color:#f4efff;
+ border-color:rgba(167,139,250,.26)}
+.fd-rf-card h2{margin:0 0 6px;font-size:21px;font-weight:900}
+.fd-rf-card h3{margin:14px 0 8px;font-size:17px;font-weight:800}
+.fd-rf-sub{margin:0 0 12px;opacity:.75;font-size:14px}
+.fd-rf-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.fd-rf-chip{border:1px solid rgba(106,63,209,.35);background:transparent;color:inherit;
+ border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:800;
+ cursor:pointer;text-decoration:none}
+.fd-rf-chip.fd-rf-on{background:#6a3fd1;color:#fff;border-color:#6a3fd1}
+.fd-rf-q{padding:12px 0;border-top:1px solid rgba(106,63,209,.14)}
+.fd-rf-qline{font-weight:800;margin-bottom:8px;line-height:1.6}
+.fd-rf-opt{display:block;width:100%;text-align:start;margin:6px 0;padding:11px 14px;
+ border-radius:14px;border:1px solid rgba(106,63,209,.3);background:transparent;color:inherit;
+ font:inherit;cursor:pointer}
+.fd-rf-opt.fd-rf-sel{border-color:#6a3fd1;background:rgba(106,63,209,.12);font-weight:800}
+.fd-rf-opt.fd-rf-right{border-color:#1d9e62;background:rgba(29,158,98,.16);font-weight:800}
+.fd-rf-opt.fd-rf-wrong{border-color:#d64545;background:rgba(214,69,69,.14)}
+.fd-rf-why{margin:6px 0 0;font-size:14px;opacity:.85}
+.fd-rf-foot{margin-top:16px;text-align:center}
+.fd-rf-btn{border:0;border-radius:999px;padding:12px 26px;background:#6a3fd1;color:#fff;
+ font:inherit;font-weight:900;cursor:pointer}
+.fd-rf-btn.fd-rf-alt{background:transparent;color:#6a3fd1;border:1px solid #6a3fd1;
+ padding:8px 18px;margin-top:8px}
+body.fd-dark .fd-rf-btn.fd-rf-alt,html.dark .fd-rf-btn.fd-rf-alt{color:#b3a8d9;border-color:#b3a8d9}
+.fd-rf-score{font-size:19px;font-weight:900}
+.fd-rf-block{padding:12px 0;border-top:1px solid rgba(106,63,209,.14)}
+.fd-rf-block h4{margin:0 0 6px;font-size:15px}
+.fd-rf-text{white-space:pre-wrap;line-height:1.9;font-size:15px}
+.fd-rf-answers{margin-top:8px;padding:10px 14px;border-radius:14px;background:rgba(29,158,98,.10)}
+.fd-rf-answers p{margin:4px 0;line-height:1.7}
+.fd-rf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.fd-rf-word{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 10px;
+ border-radius:16px;border:1px solid rgba(106,63,209,.25);background:transparent;color:inherit;
+ font:inherit;cursor:pointer}
+.fd-rf-word b{font-size:17px}
+.fd-rf-word span{font-size:14px;opacity:.8}
+.fd-rf-word img{width:38px;height:38px}
+.fd-rf-more{display:block;margin:14px auto 0}
+@media print{.fd-rf-card{box-shadow:none}.fd-rf-btn{display:none}}
