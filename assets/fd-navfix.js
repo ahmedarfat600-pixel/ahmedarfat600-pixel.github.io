@@ -53,6 +53,23 @@
     });
     return true;
   }
+
+  /* the app routes bar taps itself, so intercept in the capture phase before it does */
+  document.addEventListener('click',function(ev){
+    var a=ev.target&&ev.target.closest?ev.target.closest('.fdm-bottomnav a'):null;
+    if(!a) return;
+    var k=a.dataset&&a.dataset.k; if(!k) return;
+    if(onFoundation){
+      ev.preventDefault(); ev.stopPropagation();
+      location.href='/#'+({home:'/',book:'/'+(myGrade()||''),game:'/games',found:'/foundation',me:'/me'}[k]||'/');
+      return;
+    }
+    if(k==='book'){
+      ev.preventDefault(); ev.stopPropagation();
+      var g=myGrade(); if(g){location.hash='#/'+g} else {picker()}
+    }
+  },true);
+
   var t=0,iv=setInterval(function(){t++;if(fix()||t>60)clearInterval(iv)},250);
   window.addEventListener('hashchange',function(){setTimeout(fix,400)});
   window.addEventListener('popstate',function(){setTimeout(fix,400)});
