@@ -18,7 +18,9 @@
     try{
       if(done) return;
       if(!CONTENT.test(location.hash||'')) return;
-      if(hasSession()){ done=true; return }
+      var txt=document.body?document.body.innerText:'';
+      var needConfirm=/أكّد اسمك|الخطوة الأخيرة/.test(txt)||/سجّل دخولك في خطوة واحدة/.test(txt);
+      if(hasSession()&&!needConfirm){ done=true; return }
       if(n++>60) return;
       var ins=[].slice.call(document.querySelectorAll('input')).filter(vis);
       ins.forEach(function(i){
