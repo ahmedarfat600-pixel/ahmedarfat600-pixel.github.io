@@ -115,7 +115,7 @@ function homeCards(){var r=route();if(r.length)return;var root=document.getEleme
  Object.keys(G).forEach(function(g){h+='<a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/'+g+'">'+G[g]+'</a>'});
  wrap.innerHTML=h+'</div>';root.appendChild(wrap)}
 var TABS=[['','خريطة المنهج'],['words','الكلمات'],['assess','التقييمات'],['games','ألعاب']];
-function tabs(g,cur){var h='<div class="fdm-chips" style="margin:6px 0 12px">';
+function tabs(g,cur){var h='<div class="fdm-chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px">';
  TABS.forEach(function(t){var href='#/'+g+(t[0]?'/'+t[0]:'');h+='<a class="fdm-chip'+(t[0]===cur?' fdm-on':'')+'" style="display:inline-flex;align-items:center;text-decoration:none" href="'+href+'">'+t[1]+'</a>'});
  return h+'</div>'}
 function audioBtn(en){return '<button type="button" class="fdm-chip" data-say="'+esc(slug(en))+'" style="padding:2px 8px">🔊</button>'}
@@ -165,7 +165,7 @@ function startGame(p,g,words){var box=p.querySelector('#fdm-g-q');if(!box)return
  next()}
 function render(p,g,sub,q){p.dataset.g=g;p.dataset.sub=sub||'';p.dataset.q=q||'';
  var u=q&&q.indexOf('u=')===0?Number(q.slice(2)):0;
- p.style.cssText='position:fixed;inset:0;z-index:80;overflow:auto;background:var(--fdm-bg,#f6f3ff);color:var(--fdm-ink,#241b3a);padding:16px 14px 90px;font-family:inherit';
+ p.style.cssText='position:fixed;inset:0;z-index:60;overflow:auto;background:var(--fdm-bg,#f6f3ff);color:var(--fdm-ink,#241b3a);padding:78px 14px 96px;font-family:inherit';
  p.innerHTML='<div style="max-width:760px;margin:0 auto"><a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#/">‹ الرئيسية</a>'
   +'<a class="fdm-chip" style="display:inline-flex;align-items:center;text-decoration:none;margin-inline-start:8px" href="#/'+g+'">'+G[g]+'</a>'
   +tabs(g,sub||'')+'<div id="fdm-p123-body"><p>بيحمّل…</p></div></div>';
@@ -183,7 +183,19 @@ function panel(){var r=route(),g=r[0],sub=r[1]||'',q=(location.hash.split('?')[1
  if(!old){old=document.createElement('div');old.id='fdm-prim123-panel';document.body.appendChild(old)}
  if(old.dataset.g===g&&old.dataset.sub===sub&&old.dataset.q===q)return;
  render(old,g,sub,q)}
-function run(){homeCards();panel()}
+function picker(){
+ try{
+  var anchors=[].slice.call(document.querySelectorAll('a,button')).filter(function(e){return (e.textContent||'').trim()==='رابعة ابتدائي'});
+  anchors.forEach(function(a){var par=a.parentNode;if(!par||par.dataset.fdp123==='1')return;par.dataset.fdp123='1';
+   var names={prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي'};
+   Object.keys(names).forEach(function(g){
+    var c=a.cloneNode(true);c.textContent=names[g];
+    if(c.tagName==='A')c.setAttribute('href','#/'+g);else c.onclick=function(){location.hash='#/'+g};
+    c.dataset.fdp123g=g;par.insertBefore(c,a)});
+   var mark=function(){par.querySelectorAll('[data-fdp123g]').forEach(function(c){var on=(location.hash||'').replace(/^#\/?/,'').split('/')[0]===c.dataset.fdp123g;c.style.outline=on?'2px solid currentColor':'none'})};
+   window.addEventListener('hashchange',mark);mark()});
+ }catch(e){}}
+function run(){homeCards();panel();picker()}
 window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout(run,600);
 var root=document.getElementById('root');
 if(root&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,450)}).observe(root,{childList:true})}
