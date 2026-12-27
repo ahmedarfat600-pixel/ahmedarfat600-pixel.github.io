@@ -10,10 +10,11 @@
     return cache[g];
   }
   function lessonOf(r){
-    if(r && r.ln!==undefined && r.ln!==null && r.ln!=='' && +r.ln>0) return String(r.ln);
+    if(r && r.ln!==undefined && r.ln!==null && r.ln!=='' && +r.ln>0) return String(+r.ln);
     var s=String((r&&r.section)||'');
-    var m=s.match(/Lessons?\s+([0-9]{1,2})(?:\s*(?:&|and)\s*([0-9]{1,2}))?/i);
-    if(m) return m[2]? m[1]+'&'+m[2] : m[1];
+    if(/Lessons\s+[0-9]{1,2}\s*(?:&|and)\s*[0-9]{1,2}/i.test(s)) return '';
+    var m=s.match(/(?:^|[^A-Za-z])Lesson\s+([0-9]{1,2})(?![0-9])/i);
+    if(m && +m[1]>0) return String(+m[1]);
     return '';
   }
   function lkey(l){var m=String(l).split('&');return (+m[0]||99)*10+(+(m[1]||0))}
@@ -37,27 +38,29 @@
     load(g).then(function(rows){
       rows=rows||[];
       if(!rows.length){list.appendChild(el('div','fdl-empty','الأسئلة مش متاحة دلوقتي.'));return}
-      var units=[];rows.forEach(function(r){var u=+r.u||0;if(units.indexOf(u)<0)units.push(u)});
+      var units=[];rows.forEach(function(r){var u=+r.u||0;if(u>0&&units.indexOf(u)<0)units.push(u)});
       units.sort(function(a,b){return a-b});
-      var curU=units[0],curL='all';
+      var hasUnknown=rows.some(function(r){return !(+r.u>0)});
+      var curU=units.length?units[0]:'?',curL='all';
       function drawLessons(){
         lessRow.innerHTML='';
-        var ls=[];rows.forEach(function(r){if((+r.u||0)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
+        var ls=[];rows.forEach(function(r){if(inUnit(r)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
         ls.sort(function(a,b){return lkey(a)-lkey(b)});
+        ls=ls.filter(function(l){return l}).concat(ls.indexOf('')>=0?['']:[]);
         var all=el('button','fdl-chip','كل دروس الوحدة');all.setAttribute('aria-pressed',curL==='all');
         all.onclick=function(){curL='all';drawLessons();drawList()};lessRow.appendChild(all);
         ls.forEach(function(l){
-          var b=el('button','fdl-chip',l? 'درس '+ar(String(l).replace('&',' و')) : 'غير محدد');
+          var b=el('button','fdl-chip',l? 'درس '+ar(l) : 'غير محدد');
           b.setAttribute('aria-pressed',curL===l);
           b.onclick=function(){curL=l;drawLessons();drawList()};lessRow.appendChild(b);
         });
       }
       function drawList(){
         list.innerHTML='';
-        var pick=rows.filter(function(r){return (+r.u||0)===curU && (curL==='all'||lessonOf(r)===curL)});
+        var pick=rows.filter(function(r){return inUnit(r)===curU && (curL==='all'||lessonOf(r)===curL)});
         var pg=pick.map(function(r){return String(r.sb||'').trim()}).filter(function(v){return v});
         var pgTxt=pg.length? ' · صفحات الكتاب '+ar(pg[0])+(pg.length>1&&pg[pg.length-1]!==pg[0]?'–'+ar(pg[pg.length-1]):'') : '';
-        list.appendChild(el('div','fdl-meta','الوحدة '+ar(curU)+' · '+ar(pick.length)+' سؤال'+pgTxt));
+        list.appendChild(el('div','fdl-meta',(curU==='?'?'غير محدد':'الوحدة '+ar(curU))+' · '+ar(pick.length)+' سؤال'+pgTxt));
         pick.forEach(function(r,i){
           var card=el('div','fdl-q');
           var head=el('div','fdl-qh');
@@ -73,14 +76,17 @@
         var hasPage=rows.some(function(r){return r.sb});
         if(!hasPage) list.appendChild(el('div','fdl-note','أرقام صفحات الكتاب مش موجودة في ملف أسئلة الصف ده.'));
       }
-      units.forEach(function(u){
-        var b=el('button','fdl-chip','الوحدة '+ar(u));
+      function inUnit(r){var u=+r.u||0;return u>0?u:'?'}
+      function addUnitChip(u,label){
+        var b=el('button','fdl-chip',label);
         b.setAttribute('aria-pressed',u===curU);
         b.onclick=function(){curU=u;curL='all';
           [].forEach.call(unitsRow.children,function(c){c.setAttribute('aria-pressed',false)});
           b.setAttribute('aria-pressed',true);drawLessons();drawList()};
         unitsRow.appendChild(b);
-      });
+      }
+      units.forEach(function(u){addUnitChip(u,'الوحدة '+ar(u))});
+      if(hasUnknown) addUnitChip('?','غير محدد');
       drawLessons();drawList();
     });
   }
