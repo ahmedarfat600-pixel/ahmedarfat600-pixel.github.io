@@ -4,7 +4,11 @@
   var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
   var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
   function ar(n){return String(n)}  /* ordinary digits on this screen: 5 and 0 must never be confusable */
-  var cache={},idxCache=null;
+  var cache={},idxCache=null,curCache={};
+  function indexOf(g){
+    if(!curCache[g]) curCache[g]=fetch('/curriculum/'+g+'.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return null});
+    return curCache[g];
+  }
   function unitCount(g){
     if(!idxCache){idxCache=fetch('/curriculum-index.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return {}})}
     return idxCache.then(function(ix){
@@ -65,14 +69,18 @@
       rows=rows||[];
       if(!rows.length){list.appendChild(el('div','fdl-empty','الأسئلة مش متاحة دلوقتي.'));return}
       unitCount(g).then(function(N){
-      var units=[],hasUnknown=false;
+      indexOf(g).then(function(IX){
+      var units=[],hasUnknown=false,lessonsOf={};
       for(var i=1;i<=N;i++) units.push(i);
+      if(IX&&IX.units){ Object.keys(IX.units).forEach(function(u){lessonsOf[u]=Object.keys(IX.units[u].lessons||{})}) }
       rows.forEach(function(r){var u=+r.u||0;if(!(u>=1&&u<=N)) hasUnknown=true});
       function inUnit(r){var u=+r.u||0;return (u>=1&&u<=N)?u:'?'}
       var curU=units.length?units[0]:'?',curL='all';
       function drawLessons(){
         lessRow.innerHTML='';
-        var ls=[];rows.forEach(function(r){if(inUnit(r)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
+        var ls=[];
+        if(curU!=='?' && lessonsOf[curU] && lessonsOf[curU].length){ ls=lessonsOf[curU].slice() }
+        rows.forEach(function(r){if(inUnit(r)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
         ls.sort(function(a,b){return lkey(a)-lkey(b)});
         ls=ls.filter(function(l){return l}).concat(ls.indexOf('')>=0?['']:[]);
         var all=el('button','fdl-chip','كل دروس الوحدة');all.setAttribute('aria-pressed',curL==='all');
@@ -116,6 +124,7 @@
       units.forEach(function(u){addUnitChip(u,'الوحدة '+ar(u))});
       if(hasUnknown) addUnitChip('?','أسئلة بدون وحدة');
       drawLessons();drawList();
+      });
       });
     });
   }
