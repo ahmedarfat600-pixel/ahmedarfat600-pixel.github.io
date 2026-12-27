@@ -143,7 +143,7 @@ function renderWords(p,g,d,u){var words=(d.words||[]).filter(function(w){return 
  h+=words.map(function(w){var key=String(w.en||'').toLowerCase(), f=ic[key], p=ph[key];
   var media=p?'<img src="'+esc(p.f)+'" alt="" loading="lazy" style="width:100%;height:112px;object-fit:contain;background:rgba(0,0,0,.06);border-radius:10px;display:block;margin:0 0 8px">'
              :(f?'<img src="/emoji/'+esc(f)+'" alt="" loading="lazy" style="width:54px;height:54px;display:block;margin:0 auto 6px">':'');
-  var cred=p?'<small style="display:block;opacity:.5;font-size:9px" dir="ltr">'+esc(p.by)+' · '+esc(p.lic)+'</small>':'';
+  var cred=p?'<small style="display:block;opacity:.5;font-size:9px" dir="ltr">'+esc(String(p.by||'').replace(/[.،]$/,''))+' · '+esc(p.lic)+'</small>':'';
   return '<div style="border:1px solid var(--fdm-border,#ddd6f5);border-radius:14px;padding:10px">'
    +media+cred
    +'<b dir="ltr" style="display:block;text-align:left">'+esc(w.en)+'</b><span>'+esc(w.ar)+'</span><small style="display:block;opacity:.65">وحدة '+esc(w.u)+(w.l?' • درس '+esc(w.l):'')+'</small>'+audioBtn(w.en)+'</div>'}).join('');

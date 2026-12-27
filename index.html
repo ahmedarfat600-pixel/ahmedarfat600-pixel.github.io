@@ -140,7 +140,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v952';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v954';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script type="module" crossorigin src="/assets/main-b63737c1.js?v=937"></script>
@@ -296,7 +296,7 @@ html.dark .hub-sheet textarea{background:#1b1430!important;color:#f3eeff!importa
   .fbtn:active,.btn:active,.hub-sheet-btn:active,.kac-btn:active,.hub-opt:active,.hub-listen:active,.hub-chip:active{transform:none}
 }
 </style>
-<link rel="stylesheet" href="/assets/fd-modern.css"><script src="/assets/fd-modern.js?v=952" defer></script>
+<link rel="stylesheet" href="/assets/fd-modern.css"><script src="/assets/fd-modern.js?v=954" defer></script>
 <style id="fd-bar-space">body{padding-bottom:0}#root{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}@media print{body,#root,main,.hub-wrap,.hub-page,.hub-screen,.hub-section{padding-bottom:0!important}}</style>
 <link rel="stylesheet" href="/assets/fd-fixes.css"><script src="/assets/fd-fixes.js" defer></script>
 <link rel="stylesheet" href="/assets/fd-engine.css"><script src="/assets/fd-engine.js" defer></script>
@@ -313,13 +313,15 @@ body.fdm-scrollnav:not(.fdm-secnav-on) .hub-subnav{display:none!important}
 body.fdm-scrollnav.fdm-secnav-on .hub-subnav{position:static!important;top:auto!important}
 #fdm-secnav-btn{position:fixed;inset-inline-start:12px;top:8px;z-index:70;border:0;border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;font-weight:600;background:#6d4bd8;color:#fff;box-shadow:0 6px 18px rgba(70,40,160,.28);cursor:pointer}
 body.fd-dark #fdm-secnav-btn{background:#8b6cf0;color:#12081f}
+#fdm-topfade{position:fixed;top:0;inset-inline-start:0;width:210px;height:78px;z-index:68;pointer-events:none;background:linear-gradient(to bottom,#f7f4fb 0%,rgba(247,244,251,.92) 48%,rgba(247,244,251,0) 100%)}
+body.fd-dark #fdm-topfade{background:linear-gradient(to bottom,#150e28 0%,rgba(21,14,40,.92) 48%,rgba(21,14,40,0) 100%)}
 /* dark: exercise bodies and word cards must not stay white */
 body.fd-dark .hub-sec .hub-card,body.fd-dark .hub-sec .hub-card-face,body.fd-dark .hub-sec .hub-def,body.fd-dark .hub-sec .hub-word,body.fd-dark .hub-sec input,body.fd-dark .hub-sec .hub-mini{background:#1b1430!important;color:#f3eeff!important;border-color:#4b3a72!important}
 body.fd-dark .hub-card-face{background:#1b1430ee!important;color:#f3eeff!important}
 body.fd-dark .hub-sec .hub-tbl,body.fd-dark .hub-sec .hub-tr{border-color:#4b3a72!important}
 body.fd-dark .hub-sec .hub-sheet-btn strong,body.fd-dark .hub-sec strong{color:#f3eeff!important}
 body.fd-dark .hub-sec .hub-sheet-btn strong{white-space:normal!important;overflow-wrap:anywhere}</style>
-</head><body><div id="root"></div><style id="fx-css">@keyframes fxpop{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes fxshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}@keyframes fxin{from{opacity:0}to{opacity:1}}.fx-ok{animation:fxpop .45s ease}.fx-bad{animation:fxshake .4s ease}#root.fx-in{animation:fxin .28s ease-out}button:active,a:active{transform:scale(.97);transition:transform .08s}#fx-tg{position:fixed;right:10px;left:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:22px;border:2px solid #d9d2f3;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}#fx-tg svg{width:22px;height:22px}@media (prefers-reduced-motion:reduce){.fx-ok,.fx-bad,#root.fx-in{animation:none}}</style>
+</head><body><div id="fdm-topfade" aria-hidden="true"></div><div id="root"></div><style id="fx-css">@keyframes fxpop{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes fxshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}@keyframes fxin{from{opacity:0}to{opacity:1}}.fx-ok{animation:fxpop .45s ease}.fx-bad{animation:fxshake .4s ease}#root.fx-in{animation:fxin .28s ease-out}button:active,a:active{transform:scale(.97);transition:transform .08s}#fx-tg{position:fixed;right:10px;left:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:22px;border:2px solid #d9d2f3;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}#fx-tg svg{width:22px;height:22px}@media (prefers-reduced-motion:reduce){.fx-ok,.fx-bad,#root.fx-in{animation:none}}</style>
 <script id="fx-js">(function(){var K='fd-fx',ac=null,on=localStorage.getItem(K)!=='0',lastTap=0,tapT=0;window.__fx={log:[],get on(){return on}};
 function ctx(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ac&&ac.state==='suspended'){try{ac.resume()}catch(e){}}return ac}
 function tone(f,t0,d,type,g,f2){var c=ctx();if(!c)return;var o=c.createOscillator(),v=c.createGain();o.type=type;o.frequency.setValueAtTime(f,c.currentTime+t0);if(f2)o.frequency.exponentialRampToValueAtTime(f2,c.currentTime+t0+d);v.gain.setValueAtTime(0.0001,c.currentTime+t0);v.gain.exponentialRampToValueAtTime(g,c.currentTime+t0+0.015);v.gain.exponentialRampToValueAtTime(0.0001,c.currentTime+t0+d);o.connect(v);v.connect(c.destination);o.start(c.currentTime+t0);o.stop(c.currentTime+t0+d+0.02)}
