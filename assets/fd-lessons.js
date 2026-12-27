@@ -9,15 +9,23 @@
     if(!cache[g]) cache[g]=fetch('/elmoasser-questions-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []});
     return cache[g];
   }
+  /* lesson label as the book prints it: "3" or a pair "1-2". Junk (0, empty) becomes '' -> غير محدد */
+  function pair(a,b){a=+a;b=+b;if(!(a>0))return '';if(!(b>0)||b===a)return String(a);return a+'-'+b}
   function lessonOf(r){
-    if(r && r.ln!==undefined && r.ln!==null && r.ln!=='' && +r.ln>0) return String(+r.ln);
+    var ln=(r&&r.ln!==undefined&&r.ln!==null)?String(r.ln).trim():'';
+    if(ln){
+      var m2=ln.match(/^([0-9]{1,2})\s*(?:[-&و+]|and)\s*([0-9]{1,2})$/i);
+      if(m2){var v=pair(m2[1],m2[2]);if(v)return v}
+      else if(/^[0-9]{1,2}$/.test(ln)&&+ln>0) return String(+ln);
+    }
     var s=String((r&&r.section)||'');
-    if(/Lessons\s+[0-9]{1,2}\s*(?:&|and)\s*[0-9]{1,2}/i.test(s)) return '';
+    var m3=s.match(/Lessons?\s+([0-9]{1,2})\s*(?:&|and|و|-|–)\s*([0-9]{1,2})/i);
+    if(m3){var v3=pair(m3[1],m3[2]);if(v3)return v3}
     var m=s.match(/(?:^|[^A-Za-z])Lesson\s+([0-9]{1,2})(?![0-9])/i);
     if(m && +m[1]>0) return String(+m[1]);
     return '';
   }
-  function lkey(l){var m=String(l).split('&');return (+m[0]||99)*10+(+(m[1]||0))}
+  function lkey(l){var m=String(l).split('-');return (+m[0]||99)*10+(+(m[1]||0))}
   function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e}
   function close(){var p=document.getElementById('fd-lessons');if(p)p.remove();document.documentElement.classList.remove('fdl-open')}
   function open(g){
@@ -50,7 +58,7 @@
         var all=el('button','fdl-chip','كل دروس الوحدة');all.setAttribute('aria-pressed',curL==='all');
         all.onclick=function(){curL='all';drawLessons();drawList()};lessRow.appendChild(all);
         ls.forEach(function(l){
-          var b=el('button','fdl-chip',l? 'درس '+ar(l) : 'غير محدد');
+          var b=el('button','fdl-chip',l? 'درس '+ar(l).replace('-',' و') : 'غير محدد');
           b.setAttribute('aria-pressed',curL===l);
           b.onclick=function(){curL=l;drawLessons();drawList()};lessRow.appendChild(b);
         });
@@ -65,7 +73,7 @@
           var card=el('div','fdl-q');
           var head=el('div','fdl-qh');
           head.appendChild(el('span','fdl-n',ar(i+1)+'.'));
-          if(r.sb) head.appendChild(el('span','fdl-pg','صفحة '+ar(String(r.sb))));
+          if(r.sb) head.appendChild(el('span','fdl-pg','صفحة '+ar(String(r.sb)).replace(/\s*-\s*/,' و')));
           card.appendChild(head);
           card.appendChild(el('p',null,String(r.q||'').replace(/</g,'&lt;')));
           var o=r.o||[];
