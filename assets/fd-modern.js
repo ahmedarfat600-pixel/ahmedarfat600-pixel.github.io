@@ -126,16 +126,23 @@ var TABS=[['','خريطة المنهج'],['words','الكلمات'],['assess','�
 function tabs(g,cur){var h='<div class="fdm-chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px">';
  TABS.forEach(function(t){var href='#/'+g+(t[0]?'/'+t[0]:'');h+='<a class="fdm-chip'+(t[0]===cur?' fdm-on':'')+'" style="display:inline-flex;align-items:center;text-decoration:none" href="'+href+'">'+t[1]+'</a>'});
  return h+'</div>'}
-function audioBtn(en){return '<button type="button" class="fdm-chip" data-say="'+esc(slug(en))+'" style="padding:2px 8px">🔊</button>'}
+function audioBtn(en){return '<button type="button" class="fdm-chip" data-say="'+esc(slug(en))+'" data-txt="'+esc(String(en||''))+'" style="padding:2px 8px">🔊</button>'}
 var ABASE=null;
 function abase(){if(ABASE)return ABASE;ABASE=fetch('/audio-base.json').then(function(r){return r.json()}).catch(function(){return{}});return ABASE}
 function wireAudio(p){p.querySelectorAll('[data-say]').forEach(function(b){b.onclick=function(){try{
-  var say=b.dataset.say,a=new Audio('/words/'+say+'.mp3'),tried=false;
-  function fallback(){if(tried){b.style.opacity='.4';return}tried=true;
-   abase().then(function(m){var base=m&&m[say];if(!base){b.style.opacity='.4';return}
-    var b2=new Audio('/words/'+base+'.mp3');b2.onerror=function(){b.style.opacity='.4'};b2.play().catch(function(){b.style.opacity='.4'})}).catch(function(){b.style.opacity='.4'})}
-  a.onerror=fallback;a.play().catch(fallback);
- }catch(e){}}})}
+  var say=b.dataset.say,txt=b.dataset.txt||say;
+  /* same chain as window.__spk: the recording, then the audio map, then the base form,
+     then the device voice. The button dims only when no path at all is left. */
+  function tts(){try{if(!window.speechSynthesis){b.style.opacity='.4';return}var u=new SpeechSynthesisUtterance(String(txt));u.lang='en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){b.style.opacity='.4'}}
+  if(window.__spk&&window.__spk(txt))return;
+  var C=[say];
+  try{var mp=window.__AUDIOMAP&&window.__AUDIOMAP[say];if(mp){C=[mp]}}catch(e){}
+  abase().then(function(m){var base=m&&m[say];if(base)C.push(base);
+   var mm=say.match(/^(.*?)(ing|ied|ed|es|s|d)$/);if(mm&&mm[1].length>2){C.push(mm[1]+(mm[2]==='ied'?'y':''));C.push(mm[1]);}
+   var i=0;(function nx(){if(i>=C.length){tts();return}var u=C[i++];var a=new Audio('/words/'+u+'.mp3');
+    var f=function(){nx()};a.onerror=f;var pr=a.play();if(pr&&pr.catch)pr.catch(f)})();
+  }).catch(function(){tts()});
+}catch(e){}}})}
 function renderMap(p,g,d){var book=d.book||{},words=d.words||[];
  var h='<h2 style="margin:6px 0 2px">'+G[g]+'</h2><p style="margin:0 0 10px;opacity:.75">وحدات كتاب المدرسة — '+words.length+' كلمة. المعاني ترجمة قياسية.</p>';
  h+='<div class="fdm-card"><h3>الوحدات والدروس</h3>';
