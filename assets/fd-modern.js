@@ -237,6 +237,10 @@ function darkFix(){try{
   if(cls===''&&(bg==='rgb(255, 255, 255)'||/rgba\(255, 255, 255/.test(bg))){
    e.style.setProperty('background-color','#1b1430','important');
    e.style.setProperty('color','#f3eeff','important');
+   e.dataset.fddfx='1';}
+  var bt=getComputedStyle(e).borderTopColor, bw=parseFloat(getComputedStyle(e).borderTopWidth)||0;
+  if(bw>0&&(bt==='rgb(255, 255, 255)'||/rgba\(255, 255, 255/.test(bt))){
+   e.style.setProperty('border-color','#4b3a72','important');
    e.dataset.fddfx='1';}}
 }catch(e){}}
 function run(){homeCards();panel();picker();navClear();darkFix()}
