@@ -180,6 +180,12 @@
   }
   function wire(){
     collectGrades();
+    // the app injects the current grade as its own bar item, which takes the
+    // slot of «تأسيس» and prints a grade chip inside the bar. One navigation
+    // layer: the bar keeps its five items, the grade lives in «منهجي».
+    qa('.fdm-bottomnav a,.fdm-bottomnav button').forEach(function(a){
+      if(a.querySelector('strong')&&!a.__fdHidden){a.__fdHidden=1;a.style.setProperty('display','none','important')}
+    });
     if(/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) killPills();
     pad();
     stripTop();
