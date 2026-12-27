@@ -180,7 +180,7 @@
   }
   function wire(){
     collectGrades();
-    killPills();
+    if(/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) killPills();
     pad();
     stripTop();
     var nav=null,item=null;
