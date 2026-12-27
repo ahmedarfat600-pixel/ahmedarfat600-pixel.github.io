@@ -140,10 +140,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v919';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v920';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=919"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=920"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1968,7 +1968,7 @@ body.fd-prep1map .fd-gradelist .fgroup > *{display:block!important;height:auto!i
       if(b.width&&b.left<r.left-1&&b.right>r.left+1){row.scrollLeft-=(b.right-r.left);row.__t=now();return}
     }
   }
-  setInterval(function(){var rows=document.querySelectorAll('.hub-nav2-row,.hub-subnav');for(var i=0;i<rows.length;i++)settle(rows[i])},900);
+  setInterval(function(){var rows=document.querySelectorAll('.hub-nav2-row,.hub-subnav');for(var i=0;i<rows.length;i++){var r0=rows[i];if(r0.style.getPropertyValue('flex-wrap')!=='wrap'){r0.style.setProperty('flex-wrap','wrap','important');r0.style.setProperty('overflow','visible','important');r0.style.setProperty('row-gap','8px','important')}settle(r0)}},900);
 })();
 </script>
 
