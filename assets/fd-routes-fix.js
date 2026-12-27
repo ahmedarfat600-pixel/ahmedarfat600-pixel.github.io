@@ -354,12 +354,14 @@
       var map = fdEmMap();
       [].slice.call(document.querySelectorAll('button.fd-rf-word img.hub-em')).forEach(function (img) {
         var cur = img.getAttribute('src') || '';
-        if (cur && cur.indexOf('data:') !== 0) return;   /* a lazy-load placeholder is not a picture */
-        var b = img.parentNode && img.parentNode.querySelector('.hub-word');
-        var k = String((b && b.textContent) || '').toLowerCase();
-        var f = map[k];
-        if (f) {
-          img.src = /\.svg$/.test(f) ? '/emoji/' + f : '/emoji/' + f + '.svg';
+        if (!cur || cur.indexOf('data:') === 0) {          /* a lazy-load placeholder is not a picture */
+          var b = img.parentNode && img.parentNode.querySelector('.hub-word');
+          var k = String((b && b.textContent) || '').toLowerCase();
+          var f = map[k];
+          if (f) img.src = /\.svg$/.test(f) ? '/emoji/' + f : '/emoji/' + f + '.svg';
+        }
+        var s2 = img.getAttribute('src') || '';
+        if (s2 && s2.indexOf('data:') !== 0) {             /* inline !important beats the app's hiding CSS */
           img.style.setProperty('display', 'block', 'important');
           img.style.setProperty('width', '56px', 'important');
           img.style.setProperty('height', '56px', 'important');
