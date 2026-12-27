@@ -58,7 +58,7 @@
         var all=el('button','fdl-chip','كل دروس الوحدة');all.setAttribute('aria-pressed',curL==='all');
         all.onclick=function(){curL='all';drawLessons();drawList()};lessRow.appendChild(all);
         ls.forEach(function(l){
-          var b=el('button','fdl-chip',l? 'درس '+ar(l).replace('-',' و') : 'غير محدد');
+          var b=el('button','fdl-chip',l? 'درس '+(l.indexOf('-')>=0? '<span dir="ltr">'+ar(l)+'</span>' : ar(l)) : 'غير محدد');
           b.setAttribute('aria-pressed',curL===l);
           b.onclick=function(){curL=l;drawLessons();drawList()};lessRow.appendChild(b);
         });
@@ -67,13 +67,14 @@
         list.innerHTML='';
         var pick=rows.filter(function(r){return inUnit(r)===curU && (curL==='all'||lessonOf(r)===curL)});
         var pg=pick.map(function(r){return String(r.sb||'').trim()}).filter(function(v){return v});
-        var pgTxt=pg.length? ' · صفحات الكتاب '+ar(pg[0])+(pg.length>1&&pg[pg.length-1]!==pg[0]?' إلى '+ar(pg[pg.length-1]):'') : '';
-        list.appendChild(el('div','fdl-meta',(curU==='?'?'غير محدد':'الوحدة '+ar(curU))+' · '+ar(pick.length)+' سؤال'+pgTxt));
+        var pgTxt=pg.length? ' · صفحات الكتاب <span dir="ltr">'+ar(pg[0])+(pg.length>1&&pg[pg.length-1]!==pg[0]?'–'+ar(pg[pg.length-1]):'')+'</span>' : '';
+        var meta=(curU==='?'?'غير محدد':'الوحدة '+ar(curU))+' · '+ar(pick.length)+' سؤال'+pgTxt;
+        list.appendChild(el('div','fdl-meta',meta));
         pick.forEach(function(r,i){
           var card=el('div','fdl-q');
           var head=el('div','fdl-qh');
           head.appendChild(el('span','fdl-n',ar(i+1)+'.'));
-          if(r.sb) head.appendChild(el('span','fdl-pg','صفحة '+ar(String(r.sb)).replace(/\s*-\s*/,' و')));
+          if(r.sb){var sv=ar(String(r.sb).replace(/\s+/g,''));head.appendChild(el('span','fdl-pg','صفحة '+(sv.indexOf('-')>=0?'<span dir="ltr">'+sv+'</span>':sv)))}
           card.appendChild(head);
           card.appendChild(el('p',null,String(r.q||'').replace(/</g,'&lt;')));
           var o=r.o||[];
