@@ -41,8 +41,8 @@
         var cs=getComputedStyle(e);
         var fg=lum(cs.color); if(fg===null) continue;
         var bg=bgOf(e);
-        if(dark && bg>0.62 && fg>0.55){ e.style.setProperty('color','#1e1830','important'); n++ }
-        else if(!dark && bg<0.35 && fg<0.45){ e.style.setProperty('color','#f4f1ff','important'); n++ }
+        if(bg>0.62 && fg>0.55){ e.style.setProperty('color','#1e1830','important'); n++ }
+        else if(bg<0.35 && fg<0.45){ e.style.setProperty('color','#f4f1ff','important'); n++ }
       }
       // keep the last card clear of the tab bar
       var bar=document.querySelector('.fd-bar,.fd-bottom,.fdm-bar,nav.fd-nav');
@@ -74,7 +74,25 @@
     }catch(e){}
   }
 
-  function boot(){setTimeout(function(){fix();dockSections()},1200);setTimeout(function(){fix();dockSections()},2600);setTimeout(function(){fix();dockSections()},5200);setInterval(function(){fix();dockSections()},4000)}
+
+  var userTouched=false;
+  document.addEventListener('click',function(){userTouched=true},true);
+  function coldSections(){
+    try{
+      if(userTouched) return;
+      var bs=document.querySelectorAll('button,a');
+      for(var i=0;i<bs.length;i++){
+        var b=bs[i];
+        if((b.textContent||'').indexOf('الأقسام')<0) continue;
+        if(b.getAttribute('aria-expanded')==='true'){
+          b.setAttribute('aria-expanded','false');
+          b.textContent='☰ الأقسام';
+        }
+      }
+    }catch(e){}
+  }
+
+  function boot(){setTimeout(function(){fix();dockSections()},1200);setTimeout(function(){fix();dockSections()},2600);setTimeout(function(){fix();dockSections()},5200);setInterval(function(){fix();dockSections();coldSections()},4000)}
   addEventListener('hashchange',function(){setTimeout(function(){fix();dockSections()},700)});
   if(document.readyState!=='loading') boot(); else addEventListener('DOMContentLoaded',boot);
 })();
