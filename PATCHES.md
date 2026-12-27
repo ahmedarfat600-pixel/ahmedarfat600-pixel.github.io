@@ -24,6 +24,8 @@ The app is shipped as an export: index.html plus a compiled bundle in assets/, w
 | assets/fd-nav-dd.js, fd-nav-dd.css | brand wrapper and its children hidden on grade routes | a white corner showed on the dark page | 5f53901 |
 | assets/fd-nav-dd.js | the pill layer is only removed on grade routes | keep the games route's DOM untouched | aaa744b |
 | assets/fd-layers-ours.css + index.html | one line of our own after fd-title.css: body padding-bottom 104px + safe-area, closed scrims get pointer-events none | Ahmed's layers package: the bottom bar is 82px and 96px left only 14px, which a notch phone eats; the rest of the package targets shells that do not exist in this build and its hide list would kill our bottom bar and the منهجي breadcrumb | 1fa09f0 |
+| assets/fd-games-guest.js + .css + index.html | lists the twelve standalone games on #/games when the app renders no game link | the games route renders its tiles only for a profile, so a new visitor got an empty page (1146 chars, no list); the twelve pages already ship | bd62fb0, e84390d |
+| assets/fd-games-guest.css | colours with !important in both themes | the app's dark rules beat ours on h2/p/a and the card's text vanished into its own background in dark | 01ca8d9 |
 
 ## Open faults
 
