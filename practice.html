@@ -28,6 +28,7 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .q{background:var(--card2);border:1px solid var(--line);border-radius:15px;padding:13px;margin-bottom:10px}
 .qq{font-weight:800;margin-bottom:8px;font-size:15.5px;line-height:1.8}
 .opts{display:grid;gap:7px}
+.qq .blk{display:inline-block;min-width:46px;border-bottom:2px dotted #8f7fc0;margin:0 3px;height:1.05em}
 .opt{text-align:start;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:13px;padding:11px 14px;font:inherit;font-size:14.5px;cursor:pointer;direction:ltr}
 .opt.ok{border-color:var(--ok);background:rgba(67,196,110,.14)}
 .opt.no{border-color:var(--no);background:rgba(239,90,106,.14)}
@@ -78,7 +79,8 @@ function iso(t){
   s=s.replace(/([_A-Za-z][A-Za-z0-9'\u2019\-\/\.\,\;\:\.!\?\(\)\_\+\=\"\s]*[A-Za-z0-9\.!\?\)\_\"])/g,function(m){return '<bdi dir="ltr" style="unicode-bidi:isolate">'+m+'</bdi>'});
   return s.replace(/\u0001/g,'&amp;').replace(/\u0002/g,'&lt;').replace(/\u0003/g,'&gt;');
 }
-function qqBox(t){var d=el('div','qq');if(isAr(t)){d.appendChild(document.createTextNode(t))}else{var sp=document.createElement('span');sp.dir='ltr';sp.style.display='block';sp.style.textAlign='left';sp.textContent=t;d.appendChild(sp)}return d}
+function blankify(h){return String(h).replace(/_{3,}/g,'<span class="blk"></span>').replace(/\.{4,}/g,'<span class="blk"></span>')}
+function qqBox(t){var d=el('div','qq');d.innerHTML=blankify(iso(t));return d}
 function fbPanel(ok,ansText,why){
   var fb=el('div','fb '+(ok?'ok':'no'));
   fb.appendChild(el('div','v',ok?'صح':'مش صح'));
