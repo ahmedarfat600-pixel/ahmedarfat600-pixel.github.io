@@ -121,7 +121,15 @@ function tabs(g,cur){var h='<div class="fdm-chips" style="display:flex;flex-wrap
  TABS.forEach(function(t){var href='#/'+g+(t[0]?'/'+t[0]:'');h+='<a class="fdm-chip'+(t[0]===cur?' fdm-on':'')+'" style="display:inline-flex;align-items:center;text-decoration:none" href="'+href+'">'+t[1]+'</a>'});
  return h+'</div>'}
 function audioBtn(en){return '<button type="button" class="fdm-chip" data-say="'+esc(slug(en))+'" style="padding:2px 8px">🔊</button>'}
-function wireAudio(p){p.querySelectorAll('[data-say]').forEach(function(b){b.onclick=function(){try{var a=new Audio('/words/'+b.dataset.say+'.mp3');a.play().catch(function(){b.style.opacity='.4'});a.onerror=function(){b.style.opacity='.4'}}catch(e){}}})}
+var ABASE=null;
+function abase(){if(ABASE)return ABASE;ABASE=fetch('/audio-base.json').then(function(r){return r.json()}).catch(function(){return{}});return ABASE}
+function wireAudio(p){p.querySelectorAll('[data-say]').forEach(function(b){b.onclick=function(){try{
+  var say=b.dataset.say,a=new Audio('/words/'+say+'.mp3'),tried=false;
+  function fallback(){if(tried){b.style.opacity='.4';return}tried=true;
+   abase().then(function(m){var base=m&&m[say];if(!base){b.style.opacity='.4';return}
+    var b2=new Audio('/words/'+base+'.mp3');b2.onerror=function(){b.style.opacity='.4'};b2.play().catch(function(){b.style.opacity='.4'})}).catch(function(){b.style.opacity='.4'})}
+  a.onerror=fallback;a.play().catch(fallback);
+ }catch(e){}}})}
 function renderMap(p,g,d){var book=d.book||{},words=d.words||[];
  var h='<h2 style="margin:6px 0 2px">'+G[g]+'</h2><p style="margin:0 0 10px;opacity:.75">وحدات كتاب المدرسة — '+words.length+' كلمة. المعاني ترجمة قياسية.</p>';
  h+='<div class="fdm-card"><h3>الوحدات والدروس</h3>';
