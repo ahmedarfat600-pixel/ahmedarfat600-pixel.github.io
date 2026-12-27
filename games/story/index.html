@@ -43,6 +43,20 @@ function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()
 var st=null;
 function start(g){
   var pool=S.filter(function(x){return x.g===g});
+  /* a grade with no stories must say so, not open an empty round */
+  if(!pool.length){
+    hud.textContent='';
+    app.textContent='';
+    var mc=mk('section','card');
+    mc.appendChild(mk('div','title','مفيش قصص للصف ده لسه'));
+    mc.appendChild(mk('div','sub','القصص بتتضاف صف صف. جرّب صف تاني من اللي فوق، أو العب «رتّب الجملة» - فيه جمل من كتابك.'));
+    var back=mk('button','btn ghost','رجوع للصفوف');
+    back.type='button';
+    back.addEventListener('click',function(){snd('tap');menu()});
+    mc.appendChild(back);
+    app.appendChild(mc);
+    return;
+  }
   var story=pool[Math.floor(Math.random()*pool.length)];
   var sents=story.s.slice(0,MAX);
   st={g:g,story:story,sents:sents,shown:1,score:0,right:0,pool:S};
