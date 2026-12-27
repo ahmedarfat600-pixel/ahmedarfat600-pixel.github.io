@@ -348,6 +348,22 @@
     return img;
   }
 
+
+  function fdFillPics() {
+    try {
+      var map = fdEmMap();
+      [].slice.call(document.querySelectorAll('button.fd-rf-word img.hub-em')).forEach(function (img) {
+        if (img.getAttribute('src')) return;
+        var b = img.parentNode && img.parentNode.querySelector('.hub-word');
+        var k = String((b && b.textContent) || '').toLowerCase();
+        var f = map[k];
+        if (f) { img.src = /\.svg$/.test(f) ? '/emoji/' + f : '/emoji/' + f + '.svg'; img.style.display = 'block'; }
+      });
+    } catch (e) {}
+  }
+  document.addEventListener('fd-emmap-ready', fdFillPics);
+  setInterval(fdFillPics, 1500);
+
   function run() {
     syncStudentGrade();
     var r = route(), grade = r[0];
