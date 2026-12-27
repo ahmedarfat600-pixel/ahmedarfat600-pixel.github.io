@@ -19,10 +19,12 @@
       if(done) return;
       if(!CONTENT.test(location.hash||'')) return;
       if(hasSession()){ done=true; return }
-      if(n++>24) return;
+      if(n++>60) return;
       var ins=[].slice.call(document.querySelectorAll('input')).filter(vis);
-      var nameIn=ins.filter(function(i){return (i.type||'text')==='text'})[0];
-      if(nameIn&&(nameIn.value||'').trim().split(/\s+/).length<2) setVal(nameIn,'زائر تلميذ');
+      ins.forEach(function(i){
+        if((i.type||'text')!=='text') return;
+        if((i.value||'').trim().split(/\s+/).length<2) setVal(i,'زائر تلميذ');
+      });
       var lab=gradeLabel();
       if(lab){var c=exact(lab); if(c&&c.getAttribute('aria-pressed')!=='true'&&!c.classList.contains('on')) c.click()}
       var b=exact('تسجيل كزائر')||exact('أؤكد اسمي وأبدأ')||exact('كمّل كزائر');
@@ -33,8 +35,9 @@
     }catch(e){}
   }
   function boot(){
-    var t=[300,900,1600,2600,4000,6000,8500,11000];
+    var t=[300,700,1200,1800,2500,3300,4200,5200,6300,7500,8800,10200,11700,13300,15000];
     t.forEach(function(ms){setTimeout(step,ms)});
+    setInterval(step,1200);
     addEventListener('hashchange',function(){n=0;done=false;t.forEach(function(ms){setTimeout(step,ms)})});
   }
   if(document.readyState!=='loading') boot(); else addEventListener('DOMContentLoaded',boot);
