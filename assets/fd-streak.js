@@ -25,7 +25,7 @@
       [].forEach.call(document.querySelectorAll('div,span,p,b,strong'),function(el){
         if(el.children.length) return;
         var t=(el.textContent||'').trim();
-        if(t!=='يوم متالي'&&t!=='يوم متالي ') return;
+        if(!/^يوم مت(ا|ت)الي$/.test(t)) return;
         var card=el.parentElement; if(!card) return;
         var num=null;
         [].forEach.call(card.querySelectorAll('*'),function(c){
