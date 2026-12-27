@@ -140,10 +140,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v924';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v925';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=924"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=925"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -234,6 +234,31 @@ html{scroll-padding-top:calc(var(--fd-top,180px) + 14px)}
 .fd-dark .sec-book-head[data-fdbg]::after{background:linear-gradient(to bottom,#150e2e 0%,#150e2e 34%,rgba(21,14,46,0) 100%)}
 
 html.dark .hub-sheet textarea{background:#1b1430!important;color:#f3eeff!important;border-color:#4b3a72!important}html.dark .hub-sheet textarea::placeholder{color:#a99fc7!important}</style>
+<script id="fd-g5-tiles">
+/* خامسة ابتدائي was missing from the home and games tile grids while the grade page itself works.
+   The grid is re-rendered by the app, so the tile is put back on a ticker. */
+(function(){
+  var HOME={href:'#/prim5',cls:'hub-tile hub-teal ',title:'خامسة ابتدائي',sub:'٦ وحدات: كلمات، قطع، ألعاب وامتحانات',after:'#/prim4'};
+  var GAMES={href:'#/prim5/games',cls:'hub-tile hub-teal ',title:'ألعاب خامسة ابتدائي',sub:'ألعاب من كل وحدة في المنهج',after:'#/prim4/games'};
+  function put(cfg){
+    var box=document.querySelector('.hub-tiles');if(!box)return;
+    if(box.querySelector('a[href="'+cfg.href+'"]'))return;
+    var a=document.createElement('a');a.className=cfg.cls;a.setAttribute('href',cfg.href);
+    var st=document.createElement('strong');st.textContent=cfg.title;
+    var sp=document.createElement('span');sp.textContent=cfg.sub;
+    a.appendChild(st);a.appendChild(sp);
+    var ref=cfg.after?box.querySelector('a[href="'+cfg.after+'"]'):null;
+    if(ref&&ref.parentNode===box)box.insertBefore(a,ref.nextSibling);else box.appendChild(a);
+  }
+  function tick(){
+    var h=(location.hash||'').replace(/\?.*$/,'');
+    if(h===''||h==='#/'||h==='#')put(HOME);
+    if(h==='#/games')put(GAMES);
+  }
+  setInterval(tick,700);setTimeout(tick,1500);
+  window.addEventListener('hashchange',function(){setTimeout(tick,300)});
+})();
+</script>
 <style id="fd-tabs-css">.hub-chips,.hub-sheet .hub-chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important;overflow:visible!important;max-width:100%!important}.hub-chip,.hub-sheet .hub-chip{white-space:pre-line!important;flex:0 1 auto!important;max-width:100%!important;text-align:center!important;line-height:1.3!important;height:auto!important;min-height:44px!important;padding:8px 12px!important}.hub-sheet .hub-chip.is-on,.hub-sheet .hub-chip[aria-pressed="true"]{box-shadow:0 0 0 2px #fff,0 0 0 4px rgba(255,255,255,.4)!important;font-weight:800!important}</style></head><body><div id="root"></div><style id="fx-css">@keyframes fxpop{0%{transform:scale(1)}40%{transform:scale(1.08)}100%{transform:scale(1)}}@keyframes fxshake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}@keyframes fxin{from{opacity:0}to{opacity:1}}.fx-ok{animation:fxpop .45s ease}.fx-bad{animation:fxshake .4s ease}#root.fx-in{animation:fxin .28s ease-out}button:active,a:active{transform:scale(.97);transition:transform .08s}#fx-tg{position:fixed;right:10px;left:auto;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:22px;border:2px solid #d9d2f3;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}#fx-tg svg{width:22px;height:22px}@media (prefers-reduced-motion:reduce){.fx-ok,.fx-bad,#root.fx-in{animation:none}}</style>
 <script id="fx-js">(function(){var K='fd-fx',ac=null,on=localStorage.getItem(K)!=='0',lastTap=0,tapT=0;window.__fx={log:[],get on(){return on}};
 function ctx(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ac&&ac.state==='suspended'){try{ac.resume()}catch(e){}}return ac}
