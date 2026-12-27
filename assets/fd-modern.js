@@ -260,8 +260,7 @@ if(!document.getElementById('fd-mm-css')){var st=document.createElement('style')
  +'#fd-mm-panel .fd-mm-w{background:#fff;border:1px solid #ddd6f5;border-radius:14px;padding:10px;text-align:center}'
  +'#fd-mm-panel{opacity:1!important;filter:none!important;isolation:isolate;mix-blend-mode:normal!important}'
  +'#fd-mm-panel *{mix-blend-mode:normal!important}'
- +'html.dark #fd-mm-panel,body.fd-dark #fd-mm-panel{background:#150e28!important;color:#f3eeff!important}'
- +'html.dark #fd-mm-panel .fd-mm-card,html.dark #fd-mm-panel .fd-mm-w,body.fd-dark #fd-mm-panel .fd-mm-card,body.fd-dark #fd-mm-panel .fd-mm-w{background:#1f1738;border-color:#4b3a72;color:#f3eeff}';
+;
  document.head.appendChild(st)}
 var MG={prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي'};
 function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
