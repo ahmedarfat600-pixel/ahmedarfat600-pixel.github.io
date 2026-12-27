@@ -50,6 +50,12 @@
       if(!c) return;
       var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش في وحدات الكتاب';
       document.querySelectorAll('.fd-allcards-h').forEach(function(h){
+        h.style.setProperty('white-space','normal','important');
+        h.style.setProperty('overflow','visible','important');
+        h.style.setProperty('max-height','none','important');
+        h.style.setProperty('height','auto','important');
+        var card=h.closest('.fdm-card')||h.parentElement;
+        if(card){card.style.setProperty('height','auto','important');card.style.setProperty('max-height','none','important');card.style.setProperty('overflow','visible','important')}
         h.textContent='خريطة المنهج (ملف الكلمات): '+c.total+' كلمة · '+c.inUnits+' في 6 وحدات'
           +(c.reviews?(' · '+c.reviews+' في المراجعات'):'')
           +(c.home?(' · '+c.home+' '+wordless):'');
