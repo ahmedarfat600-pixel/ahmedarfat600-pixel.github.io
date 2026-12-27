@@ -7,6 +7,22 @@
   var rows=null, busy=false;
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function arr(v){ if(Array.isArray(v)) return v; if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}} return v?[v]:[] }
+
+  function slugOf(t){return String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+  function listenBtn(text){
+    var b=document.createElement('button'); b.type='button'; b.className='fd-listen';
+    b.textContent='اسمع'; b.style.cssText='margin:6px 0;padding:8px 14px;border-radius:12px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;font:inherit;font-weight:800;cursor:pointer';
+    var au=null;
+    b.onclick=function(){
+      var s=slugOf(text); if(!s) return;
+      if(!au){au=new Audio('/words/'+s+'.mp3'); au.onerror=function(){b.textContent='التسجيل بيتجهز'; b.disabled=true; b.style.opacity='.7'}}
+      if(au.paused){b.textContent='إيقاف'; au.play().catch(function(){b.textContent='التسجيل بيتجهز';b.disabled=true;b.style.opacity='.7'})}
+      else{b.textContent='اسمع'; au.pause(); au.currentTime=0}
+      au.onended=function(){b.textContent='اسمع'};
+    };
+    return b;
+  }
+
   function onRoute(){return /^#\/prep2\/passages\/?$/.test(location.hash||'')}
   function load(){
     if(rows) return Promise.resolve(rows);
@@ -37,6 +53,7 @@
             '</article>';
         }).join('');
         box.innerHTML=h;
+        [].slice.call(box.querySelectorAll('article')).forEach(function(art){var en=art.querySelector('div[dir="ltr"]');if(en){var txt=en.textContent;art.appendChild(listenBtn(txt))}});
         busy=false;
       }).catch(function(){box.innerHTML='<h3>القطع — تانية إعدادي</h3><p>تعذّر تحميل القطع.</p>';busy=false});
     }catch(e){busy=false}
