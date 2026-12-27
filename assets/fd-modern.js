@@ -260,21 +260,18 @@ function fdStats(){try{
  for(i=0;i<all.length;i++){var e=all[i];var tx=e.textContent||'';
   if(tx.indexOf('تقدمك:')>=0&&tx.length<best&&tx.length<90){chip=e;best=tx.length}}
  if(!chip)return;
- var host=chip.parentNode;if(!host||host.querySelector('.fd-lvlstats'))return;
- if(!window.__fdStatsP){window.__fdStatsP=fetch('/foundation-map.json').then(function(r){return r.json()}).catch(function(){return null})}
- window.__fdStatsP.then(function(m){
-  try{
-   if(!m||!m.levels||!host)return;
-   var lv=m.levels.filter(function(x){return x.code==='A1'})[0];if(!lv||!lv.units)return;
-   var units=0,lessons=0;
-   lv.units.forEach(function(u){var r=(u.lessons||[]).filter(function(l){return l.ready}).length;if(r)units++;lessons+=r});
-   if(!units||!lessons)return;
-   var d=document.createElement('span');d.className='fd-lvlstats';d.dir='rtl';
-   d.style.cssText='padding:4px 10px;border-radius:999px;font-weight:800;font-size:12px;background:#e7f7ee;color:#12603a;border:2px solid #9ad9b4;white-space:nowrap';
-   d.textContent=units+' وحدات شغالة من '+lv.units.length+' · '+lessons+' درس مفتوح';
-   if(chip.nextSibling)host.insertBefore(d,chip.nextSibling);else host.appendChild(d);
-  }catch(e){}
- });
+ var o=window.__fdOpen;
+ if(o&&window.__fdProgText){var want=window.__fdProgText();
+  if(want&&chip.textContent!==want){var cn=chip.childNodes&&chip.childNodes[0];
+   if(cn&&cn.nodeType===3){cn.nodeValue=want}else{chip.textContent=want}}}
+ if(!o||!o.units)return;
+ var host=chip.parentNode;if(!host)return;
+ var d=host.querySelector('.fd-lvlstats');
+ if(!d){d=document.createElement('span');d.className='fd-lvlstats';d.dir='rtl';
+  d.style.cssText='padding:4px 10px;border-radius:999px;font-weight:800;font-size:12px;background:#e7f7ee;color:#12603a;border:2px solid #9ad9b4;white-space:nowrap';
+  if(chip.nextSibling)host.insertBefore(d,chip.nextSibling);else host.appendChild(d)}
+ var want2=o.units+' وحدات شغالة من '+o.unitsTotal;
+ if(d.textContent!==want2)d.textContent=want2;
 }catch(e){}}
 function mapWire(){try{
  if(window.__fdMapWire)return;window.__fdMapWire=1;
