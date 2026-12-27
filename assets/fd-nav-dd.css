@@ -11,3 +11,5 @@ html.dark #fd-dd .fd-dd-item.is-on{background:#2b2148;color:#c9b8ff}
 body.fd-grade .auth-brand{display:none!important}
 body.fd-grade .fdm-hero{display:none!important}
 body.fd-grade .fd-bg{background-image:none!important}
+body.fd-grade img[src*="fd-logo"]{display:none!important}
+body.fd-grade *::before,body.fd-grade *::after{background-image:none!important}
