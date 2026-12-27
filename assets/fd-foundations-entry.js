@@ -8,6 +8,8 @@
   function go(){
     var h=location.hash||'';
     if(!/^#\/foundations(\/|$|\?)/.test(h)) return;
+    /* an explicit door to the old foundation hub carries ?full=1 */
+    if(/[?&]full(=|&|$)/.test(h)) return;
     var m=/^#\/foundations\/([A-C][12])/i.exec(h);
     var lvl=m?m[1].toUpperCase():'';
     try{ location.replace('/foundation.html'+(lvl?('#/'+lvl):'')+''); }catch(e){ location.href='/foundation.html' }
