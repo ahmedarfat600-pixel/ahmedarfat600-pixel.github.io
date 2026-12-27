@@ -47,9 +47,15 @@ function crumb(){var r=route();if(!GRADES[r[0]])return;var root=document.getElem
  root.insertBefore(c,root.firstChild)}
 /* profile/progress presentation additions */
 function profile(){var r=route();if(r[0]!=='me'&&r[0]!=='report')return;var root=document.getElementById('root');if(!root||root.querySelector('.fdm-profile'))return;
- var pts=0,streak=0;try{var d=JSON.parse(localStorage.getItem('fd-daily')||'{}');streak=d.streak||0;var p=JSON.parse(localStorage.getItem('fd-points')||localStorage.getItem('fd-score')||'0');pts=typeof p==='number'?p:(p.points||p.total||0)}catch(e){}
- var level=Math.floor(pts/500)+1,pct=Math.min(100,Math.round((pts%500)/5));
- var c=el('section','fdm-card fdm-profile','<h3>تقدمك</h3><div class="fdm-stats"><div class="fdm-stat"><b>'+pts+'</b><span>نقطة</span></div><div class="fdm-stat"><b>'+streak+'</b><span>يوم متتالي</span></div><div class="fdm-stat"><b>'+level+'</b><span>المستوى</span></div></div><div class="fdm-progress" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+pct+'%"></i></div><p style="margin-top:8px">فاضل '+(500-(pts%500))+' نقطة للمستوى اللي جاي.</p><p style="margin-top:4px;opacity:.75;font-size:13px">المستوى كل 500 نقطة، والشهادة كل 100 نقطة.</p>');
+ /* one number, one level rule: read the canonical summary fd-unify writes
+    (same xp the bundle and the arena use), never a second counter. */
+ var pts=0,streak=0,level=1;try{var u=JSON.parse(localStorage.getItem('fd-unified-v1')||'null');
+  if(u&&typeof u.xp==='number'){pts=u.xp;streak=u.streak||0;level=u.level||(Math.floor(pts/100)+1)}
+  else{var L2=JSON.parse(localStorage.getItem('fd-log')||'{}');pts=Math.floor(L2.xp||0)||0;level=Math.floor(pts/100)+1;
+   var dd=JSON.parse(localStorage.getItem('fd-daily')||'{}');streak=dd.streak||0}
+ }catch(e){}
+ var pct=Math.max(0,Math.min(100,Math.round(pts%100)));
+ var c=el('section','fdm-card fdm-profile','<h3>تقدمك</h3><div class="fdm-stats"><div class="fdm-stat"><b>'+pts+'</b><span>نقطة</span></div><div class="fdm-stat"><b>'+streak+'</b><span>يوم متتالي</span></div><div class="fdm-stat"><b>'+level+'</b><span>المستوى</span></div></div><div class="fdm-progress" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+pct+'%"></i></div><p style="margin-top:8px">فاضل '+(100-(pts%100))+' نقطة للمستوى اللي جاي.</p><p style="margin-top:4px;opacity:.75;font-size:13px">نفس رقم شاشة النقاط والمسابقة: المستوى كل 100 نقطة.</p>');
  root.insertBefore(c,root.firstChild)}
 function run(){nav();markNav();remember();home();games();crumb();profile()}
 window.addEventListener('hashchange',function(){setTimeout(run,350)});
