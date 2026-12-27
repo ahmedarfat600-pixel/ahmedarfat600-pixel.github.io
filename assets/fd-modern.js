@@ -203,6 +203,16 @@ function navClear(){try{
  var r=route(),g=r[0]||'';
  var bookish=/^(prep1|prep2|prep3|prim1|prim2|prim3)$/.test(g);
  document.body.classList.toggle('fdm-scrollnav',bookish);
+ if(!bookish){document.body.classList.remove('fdm-secnav-on');var b0=document.getElementById('fdm-secnav-btn');if(b0)b0.style.display='none';return}
+ var open=false;try{open=localStorage.getItem('fdm-secnav-open')==='1'}catch(e){}
+ document.body.classList.toggle('fdm-secnav-on',open);
+ var b=document.getElementById('fdm-secnav-btn');
+ if(!b){b=document.createElement('button');b.id='fdm-secnav-btn';b.type='button';
+  b.onclick=function(){var on=document.body.classList.toggle('fdm-secnav-on');try{localStorage.setItem('fdm-secnav-open',on?'1':'0')}catch(e){};sync()};
+  document.body.appendChild(b)}
+ b.style.display='';
+ function sync(){b.textContent=document.body.classList.contains('fdm-secnav-on')?'× إغلاق الأقسام':'☰ الأقسام';b.setAttribute('aria-expanded',document.body.classList.contains('fdm-secnav-on')?'true':'false')}
+ sync();
 }catch(e){}}
 function run(){homeCards();panel();picker();navClear()}
 window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout(run,600);
