@@ -353,7 +353,8 @@
     try {
       var map = fdEmMap();
       [].slice.call(document.querySelectorAll('button.fd-rf-word img.hub-em')).forEach(function (img) {
-        if (img.getAttribute('src')) return;
+        var cur = img.getAttribute('src') || '';
+        if (cur && cur.indexOf('data:') !== 0) return;   /* a lazy-load placeholder is not a picture */
         var b = img.parentNode && img.parentNode.querySelector('.hub-word');
         var k = String((b && b.textContent) || '').toLowerCase();
         var f = map[k];
