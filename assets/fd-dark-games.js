@@ -25,9 +25,13 @@
       if(!isWhite(st.backgroundColor)) continue;
       el.style.setProperty('background',SURF,'important');
       el.style.setProperty('background-color',SURF,'important');
-      if(isWhite(st.color)===false && st.color && /rgb/.test(st.color)){
-        var cm=/rgb\((\d+),\s*(\d+),\s*(\d+)/.exec(st.color);
-        if(cm && +cm[1]<110 && +cm[2]<110) el.style.setProperty('color',INK,'important');
+      var kids=[el].concat([].slice.call(el.querySelectorAll('*')));
+      for(var k=0;k<kids.length && k<60;k++){
+        var kc=getComputedStyle(kids[k]).color||'';
+        var cm=/rgb\((\d+),\s*(\d+),\s*(\d+)/.exec(kc);
+        if(!cm) continue;
+        var luma=(0.299*+cm[1]+0.587*+cm[2]+0.114*+cm[3])/255;
+        if(luma<0.45) kids[k].style.setProperty('color',INK,'important');
       }
       n++;
     }
