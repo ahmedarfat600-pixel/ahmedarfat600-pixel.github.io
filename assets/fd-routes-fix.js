@@ -335,7 +335,7 @@
         });
       });
       try { document.dispatchEvent(new Event('fd-emmap-ready')) } catch (e) {}
-    }).catch(function () {});
+    }).catch(function () { FD_EMMAP = null; });   /* a failed fetch must not poison the map for good */
     return FD_EMMAP;
   }
   function fdPic(en) {
@@ -352,6 +352,7 @@
   function fdFillPics() {
     try {
       var map = fdEmMap();
+      if (!map || !Object.keys(map).length) { FD_EMMAP = null; map = fdEmMap(); }
       [].slice.call(document.querySelectorAll('button.fd-rf-word img.hub-em')).forEach(function (img) {
         var cur = img.getAttribute('src') || '';
         if (!cur || cur.indexOf('data:') === 0) {          /* a lazy-load placeholder is not a picture */
