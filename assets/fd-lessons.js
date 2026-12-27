@@ -1,7 +1,7 @@
 /* fd-lessons.js - كتاب المعاصر: أسئلة الكتاب درس درس (additive screen) */
 (function(){
   if(window.__fdLessons) return; window.__fdLessons=1;
-  var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
+  var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
   var AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
   function ar(n){return String(n)}  /* ordinary digits on this screen: 5 and 0 must never be confusable */
   var cache={},idxCache=null;
@@ -14,8 +14,11 @@
       return n||6;
     });
   }
+  var QFILE={prim4:'elmoasser-questions-prim4.json',prim5:'elmoasser-questions-prim5.json',prim6:'elmoasser-questions-p6.json',
+              prep1:'elmoasser-questions-prep1.json',prep2:'elmoasser-questions-prep2.json',prep3:'elmoasser-questions-prep3.json'};
   function load(g){
-    if(!cache[g]) cache[g]=fetch('/elmoasser-questions-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []});
+    var f=QFILE[g]||('/elmoasser-questions-'+g+'.json');
+    if(!cache[g]) cache[g]=fetch('/'+f,{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return []});
     return cache[g];
   }
   /* lesson label as the book prints it: "3" or a pair "1-2". Junk (0, empty) becomes '' -> غير محدد */
@@ -111,13 +114,13 @@
         unitsRow.appendChild(b);
       }
       units.forEach(function(u){addUnitChip(u,'الوحدة '+ar(u))});
-      if(hasUnknown) addUnitChip('?','مراجعات وامتحانات');
+      if(hasUnknown) addUnitChip('?','أسئلة بدون وحدة');
       drawLessons();drawList();
       });
     });
   }
   function route(){
-    var m=(location.hash||'').match(/^#\/(prep[123])\/lessons/);
+    var m=(location.hash||'').match(/^#\/(prep[123]|prim[456])\/lessons/);
     if(m){open(m[1]);return}
     close();
   }
@@ -126,7 +129,7 @@
   route();
   /* chip on the grade pages */
   function chip(){
-    var m=(location.hash||'').match(/^#\/(prep[123])\/?$/);
+    var m=(location.hash||'').match(/^#\/(prep[123]|prim[456])\/?$/);
     var old=document.getElementById('fd-lessons-chip');
     if(!m){if(old)old.remove();return}
     if(old)return;
