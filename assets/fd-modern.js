@@ -254,6 +254,28 @@ function darkFix(){try{
    e.style.setProperty('border-color','#4b3a72','important');
    e.dataset.fddfx='1';}}
 }catch(e){}}
+function fdStats(){try{
+ if(location.hash.indexOf('foundations')<0)return;
+ var all=document.querySelectorAll('*'),chip=null,best=1e9,i;
+ for(i=0;i<all.length;i++){var e=all[i];var tx=e.textContent||'';
+  if(tx.indexOf('تقدمك:')>=0&&tx.length<best&&tx.length<90){chip=e;best=tx.length}}
+ if(!chip)return;
+ var host=chip.parentNode;if(!host||host.querySelector('.fd-lvlstats'))return;
+ if(!window.__fdStatsP){window.__fdStatsP=fetch('/foundation-map.json').then(function(r){return r.json()}).catch(function(){return null})}
+ window.__fdStatsP.then(function(m){
+  try{
+   if(!m||!m.levels||!host)return;
+   var lv=m.levels.filter(function(x){return x.code==='A1'})[0];if(!lv||!lv.units)return;
+   var units=0,lessons=0;
+   lv.units.forEach(function(u){var r=(u.lessons||[]).filter(function(l){return l.ready}).length;if(r)units++;lessons+=r});
+   if(!units||!lessons)return;
+   var d=document.createElement('span');d.className='fd-lvlstats';d.dir='rtl';
+   d.style.cssText='padding:4px 10px;border-radius:999px;font-weight:800;font-size:12px;background:#e7f7ee;color:#12603a;border:2px solid #9ad9b4;white-space:nowrap';
+   d.textContent=units+' وحدات شغالة من '+lv.units.length+' · '+lessons+' درس مفتوح';
+   if(chip.nextSibling)host.insertBefore(d,chip.nextSibling);else host.appendChild(d);
+  }catch(e){}
+ });
+}catch(e){}}
 function mapWire(){try{
  if(window.__fdMapWire)return;window.__fdMapWire=1;
  document.addEventListener('click',function(e){
@@ -261,11 +283,18 @@ function mapWire(){try{
   while(n&&guard++<4){
    var t=(n.textContent||'').replace(/\s+/g,' ').trim();
    if(n.tagName==='BUTTON'&&/^خريطة A1[–-]C2$/.test(t)){e.preventDefault();e.stopPropagation();location.href='/foundation.html';return}
+   if(n.tagName==='BUTTON'&&location.hash.indexOf('foundations')>=0){
+    var dest=null;
+    if(t==='ابدأ')dest='/foundation.html#lesson/1/1';
+    else if(t==='تعلّم')dest='/foundation.html';
+    else if(t==='العب')dest='#/games';
+    else if(t==='تابع')dest='#/me';
+    if(dest){e.preventDefault();e.stopPropagation();if(dest.charAt(0)==='#'){location.hash=dest}else{location.href=dest}return}}
    n=n.parentNode}
  },true);
 }catch(e){}}
 function run(){homeCards();panel();picker();navClear();darkFix();mapWire()}
-window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout(run,600);setInterval(darkFix,800);
+window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout(run,600);setInterval(function(){darkFix();fdStats()},800);
 var root=document.getElementById('root');
 if(root&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,450)}).observe(root,{childList:true})}
 }catch(e){}})();
