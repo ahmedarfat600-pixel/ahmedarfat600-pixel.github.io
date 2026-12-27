@@ -189,13 +189,22 @@ function picker(){
   anchors.forEach(function(a){var par=a.parentNode;if(!par||par.dataset.fdp123==='1')return;par.dataset.fdp123='1';
    var names={prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي'};
    Object.keys(names).forEach(function(g){
-    var c=a.cloneNode(true);c.textContent=names[g];
+    var c=a.cloneNode(true);
+    (function(){var done=false;var kids=[].slice.call(c.querySelectorAll('*'));
+     kids.forEach(function(e){if(done)return;if(e.children.length===0&&(e.textContent||'').trim()==='رابعة ابتدائي'){e.textContent=names[g];done=true}});
+     if(!done){for(var i=0;i<c.childNodes.length;i++){var nd=c.childNodes[i];if(nd.nodeType===3&&(nd.nodeValue||'').trim()){nd.nodeValue=names[g];done=true;break}}}
+     if(!done)c.textContent=names[g];})();
     if(c.tagName==='A')c.setAttribute('href','#/'+g);else c.onclick=function(){location.hash='#/'+g};
     c.dataset.fdp123g=g;par.insertBefore(c,a)});
    var mark=function(){par.querySelectorAll('[data-fdp123g]').forEach(function(c){var on=(location.hash||'').replace(/^#\/?/,'').split('/')[0]===c.dataset.fdp123g;c.style.outline=on?'2px solid currentColor':'none'})};
    window.addEventListener('hashchange',mark);mark()});
  }catch(e){}}
-function run(){homeCards();panel();picker()}
+function navClear(){try{
+ var r=route(),g=r[0]||'';
+ var bookish=/^(prep1|prep2|prep3|prim1|prim2|prim3)$/.test(g);
+ document.body.classList.toggle('fdm-scrollnav',bookish);
+}catch(e){}}
+function run(){homeCards();panel();picker();navClear()}
 window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout(run,600);
 var root=document.getElementById('root');
 if(root&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,450)}).observe(root,{childList:true})}
