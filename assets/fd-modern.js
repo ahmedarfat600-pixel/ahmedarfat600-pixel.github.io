@@ -251,3 +251,64 @@ window.addEventListener('hashchange',function(){setTimeout(run,200)});setTimeout
 var root=document.getElementById('root');
 if(root&&window.MutationObserver){var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,450)}).observe(root,{childList:true})}
 }catch(e){}})();
+
+/* mind maps for the five primary grades: same shape as the four that exist */
+(function(){try{
+if(!document.getElementById('fd-mm-css')){var st=document.createElement('style');st.id='fd-mm-css';
+ st.textContent='#fd-mm-panel{background:#f6f3ff;color:#241b3a}'
+ +'#fd-mm-panel .fd-mm-card{background:#fff;border:1px solid #ddd6f5;border-radius:16px;padding:12px}'
+ +'#fd-mm-panel .fd-mm-w{background:#fff;border:1px solid #ddd6f5;border-radius:14px;padding:10px;text-align:center}'
+ +'#fd-mm-panel{opacity:1!important;filter:none!important;isolation:isolate;mix-blend-mode:normal!important}'
+ +'#fd-mm-panel *{mix-blend-mode:normal!important}'
+ +'html.dark #fd-mm-panel,body.fd-dark #fd-mm-panel{background:#150e28!important;color:#f3eeff!important}'
+ +'html.dark #fd-mm-panel .fd-mm-card,html.dark #fd-mm-panel .fd-mm-w,body.fd-dark #fd-mm-panel .fd-mm-card,body.fd-dark #fd-mm-panel .fd-mm-w{background:#1f1738;border-color:#4b3a72;color:#f3eeff}';
+ document.head.appendChild(st)}
+var MG={prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي'};
+function esc2(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function r2(){return (location.hash||'#/').replace(/^#\/?/,'').split('?')[0].split('/').filter(Boolean)}
+var D={};
+function data(g){if(D[g])return Promise.resolve(D[g]);D[g]=fetch('/mindmaps-'+g+'.json').then(function(r){return r.json()}).catch(function(){return null});return D[g]}
+function panel(g,u){
+ var el=document.getElementById('fd-mm-panel');
+ if(!el){el=document.createElement('div');el.id='fd-mm-panel';document.body.appendChild(el)}
+ el.dataset.g=g;el.dataset.u=u||'';
+ el.style.cssText='position:fixed;inset:0;z-index:60;overflow:auto;padding:78px 14px 96px;font-family:inherit';
+ el.innerHTML='<div style="max-width:760px;margin:0 auto"><a class="fdm-chip" style="display:inline-flex;text-decoration:none" href="#/mindmaps">‹ خرائط ذهنية</a>'
+  +'<h2 style="margin:12px 0 6px">خريطة الوحدة — '+MG[g]+'</h2><div id="fd-mm-body"><p>بيحمّل…</p></div></div>';
+ data(g).then(function(d){
+  var body=el.querySelector('#fd-mm-body');if(!body)return;
+  if(!d||!d.units){body.innerHTML='<p>مفيش بيانات للصف ده.</p>';return}
+  var cur=d.units.filter(function(x){return String(x.n)===String(u)})[0]||d.units[0];
+  var chips='<div class="fdm-chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px">';
+  d.units.forEach(function(x){chips+='<a class="fdm-chip'+(x.n===cur.n?' fdm-on':'')+'" style="display:inline-flex;text-decoration:none" href="#/mindmaps/'+g+'/'+x.n+'">'+(x.n?('وحدة '+x.n):'بدون وحدة')+'</a>'});
+  chips+='</div>';
+  var words=(cur.words||[]).map(function(w){
+    return '<div class="fd-mm-w">'
+     +(w.i?'<img src="/emoji/'+esc2(w.i)+'" alt="" loading="lazy" style="width:44px;height:44px;display:block;margin:0 auto 6px">':'')
+     +'<b dir="ltr" style="display:block">'+esc2(w.en)+'</b><span style="font-size:13px;opacity:.85">'+esc2(w.ar)+'</span></div>'}).join('');
+  body.innerHTML=chips+'<div class="fd-mm-card"><h3 style="margin:0 0 4px">'+(cur.n?('الوحدة '+cur.n):'بدون وحدة')+(cur.title?': '+esc2(cur.title):'')+'</h3>'
+   +'<small style="opacity:.7"> · '+cur.words.length+' كلمة</small>'
+   +'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-top:10px">'+words+'</div></div>';
+ })}
+function chips(){
+ var r=r2();if(r[0]!=='mindmaps')return;
+ var nodes=[].slice.call(document.querySelectorAll('button,a')),tpl=null;
+ for(var i=0;i<nodes.length;i++){var t=(nodes[i].textContent||'').replace(/\s+/g,' ').trim();
+  if(/^(أولى|تانية|تالتة) إعدادي$|^ستة ابتدائي$/.test(t)){tpl=nodes[i]}}
+ if(!tpl)return;
+ var row=tpl.parentNode;if(!row||row.dataset.fdmm==='1')return;
+ row.dataset.fdmm='1';
+ Object.keys(MG).forEach(function(g){
+  var a=document.createElement(tpl.tagName.toLowerCase()==='a'?'a':'button');
+  a.className=String(tpl.className||'').split(/\s+/).filter(function(c){return c&&!/(^|-)(on|active|sel|current|chosen)($|-)/.test(c)}).join(' ');
+  a.setAttribute('style',String(tpl.getAttribute('style')||'').replace(/outline[^;]*;?/g,''));
+  if(a.tagName==='A'){a.href='#/mindmaps/'+g}else{a.type='button';a.onclick=function(){location.hash='#/mindmaps/'+g}}
+  a.textContent=MG[g];row.insertBefore(a,row.firstChild)});
+}
+function run(){var r=r2();
+ if(r[0]==='mindmaps'&&MG[r[1]]){panel(r[1],r[2])}
+ else{var el=document.getElementById('fd-mm-panel');if(el)el.remove()}
+ chips()}
+window.addEventListener('hashchange',function(){setTimeout(run,220);setTimeout(run,1200)});setTimeout(run,900);
+setInterval(function(){try{run()}catch(e){}},1500);
+}catch(e){}})();
