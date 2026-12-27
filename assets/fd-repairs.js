@@ -21,9 +21,13 @@
   function closed(){try{return localStorage.getItem(LS)==='1'}catch(e){return false}}
   function setClosed(v){try{localStorage.setItem(LS,v?'1':'0')}catch(e){}; apply()}
   function apply(){
-    var box=chipsBox(); if(!box) return;
     var b=btn();
-    box.style.setProperty('display', closed()?'none':'','important');
+    /* hide the chips themselves, never their row: the «الأقسام» button lives in
+       that row and would go with it, leaving no way to open the sections again */
+    qa('.fdm-chip').forEach(function(c){
+      if(c===b||c.contains(b)) return;
+      c.style.setProperty('display', closed()?'none':'','important');
+    });
     if(b){ b.setAttribute('aria-expanded', closed()?'false':'true');
       var t=txt(b); var want=closed()?'☰ الأقسام':'× إغلاق الأقسام';
       if(t!==want&&t.indexOf('الأقسام')>=0){ b.textContent=want } }
