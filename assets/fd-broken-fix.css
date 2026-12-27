@@ -1,0 +1,9 @@
+/* Faslna broken-fix (additive, loaded last): sheets never fill screen,
+   closed scrims never eat taps, questions/content always visible. */
+.fdm2-sheet,.fdc2-sheet,.hub-sheet,[class*="sheet"],[class*="drawer"]{
+  max-height:min(55dvh,55vh)!important;overflow-y:auto!important}
+body:not(.fdm2-open) .fdm2-scrim,body:not(.fdc2-open) .fdc2-scrim{
+  pointer-events:none!important;opacity:0!important;visibility:hidden!important}
+.hub-q,.hub-passage,.pp-card{visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+@media print{.fdm2-bar,.fdm2-sheet,.fdm2-scrim{display:none!important}body{padding:0!important}}
