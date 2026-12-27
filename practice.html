@@ -20,7 +20,7 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .lead{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:0 0 12px}
 .lead b{color:var(--acc)}
 .lead .small{font-size:13px;color:var(--mut);margin-top:4px}
-.lvrow{display:flex;gap:7px;overflow-x:auto;padding:2px 0 12px;direction:rtl}
+.lvrow{display:flex;flex-wrap:wrap;gap:7px;padding:2px 0 12px;direction:rtl}
 .chip{flex:none;border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:22px;padding:7px 15px;font-weight:800;cursor:pointer;font-size:14px;font-family:inherit}
 .chip.on{background:var(--acc2);border-color:var(--acc);color:#fff}
 .bar{height:8px;border-radius:99px;background:var(--card2);overflow:hidden;margin:0 0 12px}
@@ -72,12 +72,18 @@ var ar=function(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢�
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
 function txt(t,c,s){var e=document.createElement(t);if(c)e.className=c;e.textContent=s;return e}
 function isAr(s){return /[\u0600-\u06FF]/.test(String(s||''))}
+function iso(t){
+  var s=String(t==null?'':t).replace(/&/g,'\u0001').replace(/</g,'\u0002').replace(/>/g,'\u0003');
+  s=s.replace(/([A-Za-z0-9])\s*\u060C\s*([A-Za-z])/g,'$1, $2');
+  s=s.replace(/([_A-Za-z][A-Za-z0-9'\u2019\-\/\.\,\;\:\.!\?\(\)\_\+\=\"\s]*[A-Za-z0-9\.!\?\)\_\"])/g,function(m){return '<bdi dir="ltr" style="unicode-bidi:isolate">'+m+'</bdi>'});
+  return s.replace(/\u0001/g,'&amp;').replace(/\u0002/g,'&lt;').replace(/\u0003/g,'&gt;');
+}
 function qqBox(t){var d=el('div','qq');if(isAr(t)){d.appendChild(document.createTextNode(t))}else{var sp=document.createElement('span');sp.dir='ltr';sp.style.display='block';sp.style.textAlign='left';sp.textContent=t;d.appendChild(sp)}return d}
 function fbPanel(ok,ansText,why){
   var fb=el('div','fb '+(ok?'ok':'no'));
   fb.appendChild(el('div','v',ok?'صح':'مش صح'));
   if(!ok&&ansText!=null){var a=el('div','a');a.appendChild(document.createTextNode('الصح: '));var sp=document.createElement('span');sp.dir='ltr';sp.style.display='inline-block';sp.textContent=ansText;a.appendChild(sp);fb.appendChild(a)}
-  if(why){var wl=el('div','wl');wl.appendChild(el('b','','ليه؟ '));wl.appendChild(el('span','',why));fb.appendChild(wl)}
+  if(why){var wl=el('div','wl');wl.appendChild(el('b','','ليه؟ '));var wv=document.createElement('span');wv.innerHTML=iso(why);wl.appendChild(wv);fb.appendChild(wl)}
   return fb;
 }
 function readyUnits(m){
