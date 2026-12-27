@@ -101,14 +101,15 @@ var G={prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function slug(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
 function route(){return (location.hash||'#/').replace(/^#\/?/,'').split('?')[0].split('/').filter(Boolean)}
-var cache={}, ICONS=null;
+var cache={}, ICONS=null, PHOTOS=null;
 function icons(){if(ICONS)return ICONS;ICONS=fetch('/word-icons.json').then(function(r){return r.json()}).catch(function(){return{}});return ICONS}
+function photos(){if(PHOTOS)return PHOTOS;PHOTOS=fetch('/word-photos.json').then(function(r){return r.json()}).catch(function(){return{}});return PHOTOS}
 function load(g){if(cache[g])return Promise.resolve(cache[g]);
- return Promise.all([icons(),
+ return Promise.all([icons(),photos(),
   fetch('/book-'+g+'.json').then(function(r){return r.json()}).catch(function(){return null}),
   fetch('/words-'+g+'.json').then(function(r){return r.json()}).catch(function(){return []}),
   fetch('/assess-'+g+'.json').then(function(r){return r.json()}).catch(function(){return null})
- ]).then(function(d){cache[g]={icons:d[0]||{},book:d[1],words:d[2]||[],assess:d[3]};return cache[g]})}
+ ]).then(function(d){cache[g]={icons:d[0]||{},photos:d[1]||{},book:d[2],words:d[3]||[],assess:d[4]};return cache[g]})}
 function homeCards(){var r=route();if(r.length)return;var root=document.getElementById('root');
  if(!root||root.querySelector('.fdm-prim123'))return;
  var wrap=document.createElement('section');wrap.className='fdm-card fdm-prim123';
@@ -138,10 +139,13 @@ function renderWords(p,g,d,u){var words=(d.words||[]).filter(function(w){return 
   +'<a class="fdm-chip'+(u?'':' fdm-on')+'" style="display:inline-flex;text-decoration:none" href="#/'+g+'/words">كل الوحدات</a>';
  for(var i=1;i<=6;i++)h+='<a class="fdm-chip'+(u===i?' fdm-on':'')+'" style="display:inline-flex;text-decoration:none" href="#/'+g+'/words?u='+i+'">وحدة '+i+'</a>';
  h+='</div><p style="opacity:.75;margin:0 0 8px">'+words.length+' كلمة</p><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">';
- var ic=d.icons||{};
- h+=words.map(function(w){var f=ic[String(w.en||'').toLowerCase()];
+ var ic=d.icons||{}, ph=d.photos||{};
+ h+=words.map(function(w){var key=String(w.en||'').toLowerCase(), f=ic[key], p=ph[key];
+  var media=p?'<img src="'+esc(p.f)+'" alt="" loading="lazy" style="width:100%;height:112px;object-fit:contain;background:rgba(0,0,0,.06);border-radius:10px;display:block;margin:0 0 8px">'
+             :(f?'<img src="/emoji/'+esc(f)+'" alt="" loading="lazy" style="width:54px;height:54px;display:block;margin:0 auto 6px">':'');
+  var cred=p?'<small style="display:block;opacity:.5;font-size:9px" dir="ltr">'+esc(p.by)+' · '+esc(p.lic)+'</small>':'';
   return '<div style="border:1px solid var(--fdm-border,#ddd6f5);border-radius:14px;padding:10px">'
-   +(f?'<img src="/emoji/'+esc(f)+'" alt="" loading="lazy" style="width:54px;height:54px;display:block;margin:0 auto 6px">':'')
+   +media+cred
    +'<b dir="ltr" style="display:block;text-align:left">'+esc(w.en)+'</b><span>'+esc(w.ar)+'</span><small style="display:block;opacity:.65">وحدة '+esc(w.u)+(w.l?' • درس '+esc(w.l):'')+'</small>'+audioBtn(w.en)+'</div>'}).join('');
  return h+'</div>'}
 function renderAssess(p,g,d){var A=d.assess;

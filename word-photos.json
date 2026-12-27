@@ -1,0 +1,26 @@
+{
+ "panda": {
+  "f": "/img/word/panda.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "J. Patrick Fischer",
+  "src": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+ },
+ "ostrich": {
+  "f": "/img/word/ostrich.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Yathin sk",
+  "src": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+ },
+ "parrot": {
+  "f": "/img/word/parrot.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Wikimedia Commons contributor",
+  "src": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg"
+ },
+ "mango": {
+  "f": "/img/word/mango.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Iifar",
+  "src": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+ }
+}
