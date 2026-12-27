@@ -182,7 +182,7 @@ function computedCounts(){var r=route();
   fetch('/wordcard-dict.json',{cache:'force-cache'}).then(function(x){return x.json()}).then(function(d){
    var root=document.getElementById('root');if(!root||document.getElementById('fd-dict-count'))return;
    var card=document.createElement('section');card.className='fd-fix-card';card.id='fd-dict-count';
-   card.innerHTML='<h3>القاموس الكامل</h3><p>عدد كلمات القاموس المحسوب من ملف البيانات: <b>'+Object.keys(d).length+' كلمة</b>.</p>';
+   card.innerHTML='<h3>القاموس الكامل</h3><p>عدد كلمات القاموس المحسوب من ملف البيانات: <b>'+Object.keys(d).length+' كلمة</b>.</p><p style="opacity:.75;font-size:13px">ده رقم القاموس الكامل اللي بيدوّر فيه البحث. تحت في قسم البحث رقم تاني: كلمات المنهج اللي ليها معنى محفوظ وبتشتغل أوفلاين. الرقمين مقاييس مختلفة مش تناقض.</p>';
    root.insertBefore(card,root.firstChild)}).catch(function(){})}
  if(r[0]==='prep1'&&(r.length===1||r[1]==='book'||r[1]==='words')&&!countsDone.prep1){countsDone.prep1=1;
   fetch('/words-prep1.json',{cache:'force-cache'}).then(function(x){return x.json()}).then(function(rows){
