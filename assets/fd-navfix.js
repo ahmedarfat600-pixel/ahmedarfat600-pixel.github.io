@@ -79,7 +79,7 @@
     document.querySelectorAll('#root section, #root div').forEach(function(el){
       if(!onGrade) return;
       var t2=(el.innerText||'').trim();
-      if(t2.indexOf('أكّد اسمك')===0 && el.offsetHeight>40){
+      if(/^(الخطوة الأخيرة\s*)?أكّد اسمك/.test(t2) && el.offsetHeight>40){
         el.style.setProperty('display','none','important');
       }
     });
