@@ -31,6 +31,7 @@ The app is shipped as an export: index.html plus a compiled bundle in assets/, w
 | assets/fd-wordimg.js + index.html | donor file 2: fills a src-less word image from word-icons.json, never replaces an existing src | prim1/2/3/prim5 cards had no picture outside cards-data.json | 2f72234 |
 | assets/fd-mock-first.js + index.html | puts the mock/assessments card first on its route, under the breadcrumb | the sign-in panel met a no-profile visitor first, so the exam sat at y1675 and the route read as empty - the same complaint as the games tab | 1da65db |
 | assets/fd-routes-fix.js | the mock/assessment header states the number of questions actually rendered, computed after the shuffle | it was a typed «١٥» that could disagree with the set, and ١٥/١٠ are hard to tell apart at that size - next step is words, «خمسة عشر سؤالًا» | 09618b8 |
+| assets/fd-repairs.js + index.html | the «☰ الأقسام» button collapses the section chips and reopens them, and a section pick closes the row; the hero's A/B/C SVG letters are clamped inside the viewBox | the button flipped its own label and aria-expanded and hid nothing; one letter sat ~2px outside the frame at 390 | e9949fc, 9a42de9 |
 
 ## Open faults
 
