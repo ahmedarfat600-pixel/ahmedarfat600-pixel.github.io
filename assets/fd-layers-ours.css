@@ -14,3 +14,6 @@ body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
 
 /* print stays white and unpadded, as before */
 @media print{body{padding:0!important}}
+
+/* repair: the grade sub-nav wrapped instead of clipping its first chip at the left edge */
+.hub-subnav{flex-wrap:wrap!important;overflow-x:visible!important;overflow-y:visible!important;row-gap:6px!important;padding-inline:4px!important}
