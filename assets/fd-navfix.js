@@ -55,7 +55,7 @@
   }
 
   /* the app routes bar taps itself, so intercept in the capture phase before it does */
-  document.addEventListener('click',function(ev){
+  window.addEventListener('click',function(ev){
     var a=ev.target&&ev.target.closest?ev.target.closest('.fdm-bottomnav a'):null;
     if(!a) return;
     var k=a.dataset&&a.dataset.k; if(!k) return;
