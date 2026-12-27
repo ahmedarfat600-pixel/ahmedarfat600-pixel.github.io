@@ -16,6 +16,22 @@
     };
     window.__fdmaphead.__wrapped=1;
   }
+  var cntCache={};
+  function counts(g){
+    var f='/words-'+g+'.json';
+    if(!cntCache[f]) cntCache[f]=fetch(f,{cache:'force-cache'}).then(function(r){return r.json()}).catch(function(){return null});
+    return cntCache[f].then(function(d){
+      if(!d) return null;
+      var rows=Array.isArray(d)?d:(d.words||[]);
+      var total=rows.length,inU=0,rev=0,home=0;
+      rows.forEach(function(r){
+        var u=+r.u;
+        if(r.u===''||r.u===null||r.u===undefined||isNaN(u)||u===0){home++;return}
+        if(u>=1&&u<=6) inU++; else rev++;
+      });
+      return {total:total,inUnits:inU,reviews:rev,home:home};
+    });
+  }
   function relabel(){
     var g=grade(); if(!g) return;
     var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش في وحدات الكتاب';
@@ -30,19 +46,14 @@
       var t=(b.textContent||'').trim(), m0=/^بدون وحدة\s*·\s*(\d+)$/.exec(t);
       if(m0) b.textContent=wordless+' · '+m0[1];
     });
-    document.querySelectorAll('.fd-allcards-h').forEach(function(h){
-      var t=(h.textContent||'');
-      var mt=/^(?:[^:]*:\s*)?(\d+)\s*كلمة/.exec(t); if(!mt) return;
-      var total=+mt[1], inUnits=0, home=0;
-      document.querySelectorAll('button.hub-chip').forEach(function(b){
-        var s2=(b.textContent||'').trim();
-        var m2=/^(\d+)\s*·\s*(\d+)$/.exec(s2);
-        if(m2){ if(+m2[1]>=1&&+m2[1]<=6) inUnits+=+m2[2]; return }
-        var m3=new RegExp('^'+wordless+'\\s*·\\s*(\\d+)$').exec(s2);
-        if(m3) home+=+m3[1];
+    counts(g).then(function(c){
+      if(!c) return;
+      var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش في وحدات الكتاب';
+      document.querySelectorAll('.fd-allcards-h').forEach(function(h){
+        h.textContent='خريطة المنهج (ملف الكلمات): '+c.total+' كلمة · '+c.inUnits+' في 6 وحدات'
+          +(c.reviews?(' · '+c.reviews+' في المراجعات'):'')
+          +(c.home?(' · '+c.home+' '+wordless):'');
       });
-      if(!inUnits) return;
-      h.textContent='خريطة المنهج (ملف الكلمات): '+total+' كلمة · '+inUnits+' في 6 وحدات'+(home?(' · '+home+' '+wordless):'');
     });
   }
   wrapHead();
