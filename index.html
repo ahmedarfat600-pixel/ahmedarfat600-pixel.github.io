@@ -1099,13 +1099,22 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     if(a.length===3&&/^\d+$/.test(a[2]))return {base:'#/'+a[0]+'/'+a[1],unit:parseInt(a[2],10)};
     return null;}
   var _rewriting=false, _pending=null;
-  var _bookFix=false;
+  var _bookFix=false, _bookWait=null, _bookSeen='';
   function fixEmptyBook(){
     var a=segs();
     if(a.length!==2||a[1]!=='book')return;
-    var fg=document.querySelector('.fgroup');
-    var empty=!fg||(fg.innerText||'').replace(/\s+/g,'').length<30;
-    if(empty&&!_bookFix){_bookFix=true;location.replace('#/'+a[0]);setTimeout(function(){_bookFix=false;},400);}
+    var key=location.hash||'';
+    if(_bookSeen===key)return;
+    _bookSeen=key; clearTimeout(_bookWait);
+    /* a cold deep link draws nothing for the first moment. Judge emptiness only after the
+       page has settled, or a refresh on a real book page bounces to the grade map. */
+    _bookWait=setTimeout(function(){
+      var b=segs();
+      if(b.length!==2||b[1]!=='book'||(location.hash||'')!==key||_bookFix)return;
+      var fg=document.querySelector('.fgroup');
+      var empty=!fg||(fg.innerText||'').replace(/\s+/g,'').length<30;
+      if(empty){_bookFix=true;location.replace('#/'+b[0]);setTimeout(function(){_bookFix=false;},400);}
+    },2500);
   }
   function applyUnit(){
     var u=unitRoute();
