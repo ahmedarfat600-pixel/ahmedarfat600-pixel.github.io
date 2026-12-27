@@ -140,7 +140,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v979';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v980';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script>/* progress chip: finished foundation lessons over the lessons that actually exist */
@@ -1772,7 +1772,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       order.sort(function(a,b){if(a===0)return 1;if(b===0)return -1;return a-b});
       var host=document.querySelector('.fcard')||document.body;
       var box=document.createElement('div');box.id='fd-map';box.className='fd-map';
-      var head=document.createElement('h3');head.className='fd-allcards-h';head.textContent='خريطة المنهج: '+rows.length+' كلمة في '+order.length+' وحدات';
+      var head=document.createElement('h3');head.className='fd-allcards-h';var _un=0;rows.forEach(function(r){if(r.u==null||r.u==='')_un++});var _uc=order.filter(function(x){return x!==0}).length;head.textContent='خريطة المنهج: '+rows.length+' كلمة في '+_uc+' وحدات'+(_un?(' + '+_un+' بدون وحدة'):'');
       var chips=document.createElement('div');chips.className='hub-chips';chips.setAttribute('data-fdwrapr','1');
       chips.style.setProperty('flex-wrap','wrap','important');
       chips.style.setProperty('overflow-x','visible','important');
