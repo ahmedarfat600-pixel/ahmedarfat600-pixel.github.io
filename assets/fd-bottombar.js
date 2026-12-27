@@ -20,19 +20,20 @@ var tries=0;
 var iv=setInterval(function(){tries++;if(polish()||tries>40)clearInterval(iv)},150);
 window.addEventListener('hashchange',function(){setTimeout(polish,380)});
 }catch(e){}})();
-/* v933: strip anything inside a tab that is not its icon or its label */
+/* v933/v934: clear stray page text from a tab, keep its icon and its own label */
 (function(){try{
+  var L={home:'الرئيسية',book:'منهجي',game:'ألعاب',found:'تأسيس',me:'أنا'};
   function tidy(){
     var nav=document.querySelector('.fdm-bottomnav');if(!nav)return;
     nav.querySelectorAll('a').forEach(function(a){
       [].slice.call(a.childNodes).forEach(function(n){
-        if(n.nodeType===3&&n.textContent.trim()){n.textContent=''}
-        else if(n.nodeType===1&&n.tagName!=='SVG'&&n.tagName!=='SPAN'){n.style.display='none'}
+        if(n.nodeType===3){n.textContent=''}
       });
-      a.querySelectorAll('span').forEach(function(s,i){if(i>0)s.remove()});
-      var sp=a.querySelector('span');var k=a.dataset.k;
-      var L={home:'الرئيسية',book:'منهجي',game:'ألعاب',found:'تأسيس',me:'أنا'};
-      if(sp&&k&&L[k])sp.textContent=L[k];
+      var svg=a.querySelector('svg');
+      if(svg){svg.style.display='';svg.style.width='24px';svg.style.height='24px'}
+      var spans=[].slice.call(a.querySelectorAll('span'));
+      var label=spans.filter(function(s){return !s.querySelector('svg')&&(s.textContent||'').trim().length>0})[0]||spans[spans.length-1];
+      if(label){var k=a.dataset.k;if(k&&L[k])label.textContent=L[k];label.style.display='block';label.style.fontSize='11px'}
     });
   }
   var t=0,iv=setInterval(function(){t++;tidy();if(t>60)clearInterval(iv)},300);

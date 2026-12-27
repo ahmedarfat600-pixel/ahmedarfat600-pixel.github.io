@@ -86,6 +86,4 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px)) !important}
 }
 @media print{.fdm-bottomnav{display:none !important}body{padding-bottom:0 !important}}
 /* v933: every tab shows its own icon and short label only - stray text nodes are removed */
-.fdm-bottomnav a{overflow:hidden}
-.fdm-bottomnav a>*:not(svg):not(span){display:none!important}
 .fdm-bottomnav a span{display:block;max-width:64px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
