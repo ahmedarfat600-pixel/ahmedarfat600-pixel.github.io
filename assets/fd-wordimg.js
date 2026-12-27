@@ -43,7 +43,7 @@
   var icons = null, illus = null, illusLoading = false;
   function loadIllus() {
     var r0 = route()[0];
-    if (illus || illusLoading || (r0 !== 'dictionary' && r0 !== 'foundations')) return;
+    if (illus || illusLoading) return; /* all routes: every word gets an image */
     illusLoading = true;
     fetch('/assets/word-illus/manifest.json', { cache: 'force-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
@@ -95,7 +95,7 @@
       if (existing) { w.dataset.fdwi = 'have'; return; } /* photo/art already there */
       var hit = srcFor(word);
       if (!hit) {
-        if ((onDict || route()[0] === 'foundations') && !illus) { loadIllus(); return; }
+        if (!illus) { loadIllus(); return; }
         hit = { src: GENERIC, kind: 'generic' };
       }
       var im = card.querySelector('img:not([src]),img[src=""]');
@@ -108,6 +108,7 @@
       if (card.classList && card.classList.contains('hub-card')) im.classList.add('hub-em');
       im.setAttribute('data-fdwi-src', hit.kind);
       im.style.removeProperty('display');
+      im.onerror = function () { im.onerror = null; if (im.src.indexOf(GENERIC) < 0) im.src = GENERIC; };
       im.src = hit.src;
       w.dataset.fdwi = hit.kind;
     });
@@ -161,7 +162,7 @@
       ticking = false;
       try {
         fill();
-        if (route()[0] === 'dictionary') { loadIllus(); loadCounts(); paintCounts(); }
+        loadIllus(); if (route()[0] === 'dictionary') { loadCounts(); paintCounts(); }
       } catch (e) {}
     }, 80);
   }
