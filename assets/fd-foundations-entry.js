@@ -19,7 +19,8 @@
     }
     var hub=false;
     try{hub=sessionStorage.getItem('fd-hub-open')==='1'}catch(e){}
-    if(hub && /^#\/foundations\/?$/.test(h)){ try{sessionStorage.removeItem('fd-hub-open')}catch(e){} return; }
+    if(hub && /^#\/foundations\/?$/.test(h)) return;      /* the hub was asked for by name: stay */
+    if(hub){ try{sessionStorage.removeItem('fd-hub-open')}catch(e){} }  /* left the hub: normal rules again */
     var m=/^#\/foundations\/([A-C][12])/i.exec(h);
     var lvl=m?m[1].toUpperCase():'';
     try{ location.replace('/foundation.html'+(lvl?('#/'+lvl):'')+''); }catch(e){ location.href='/foundation.html' }
