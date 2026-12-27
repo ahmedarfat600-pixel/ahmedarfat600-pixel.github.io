@@ -23,8 +23,14 @@ The app is shipped as an export: index.html plus a compiled bundle in assets/, w
 | assets/fd-nav-dd.js, fd-nav-dd.css | a `body.fd-grade` class drives the rules, so no render can bring the blocks back | the removal was losing a race with the render | ced6256 |
 | assets/fd-nav-dd.js, fd-nav-dd.css | brand wrapper and its children hidden on grade routes | a white corner showed on the dark page | 5f53901 |
 | assets/fd-nav-dd.js | the pill layer is only removed on grade routes | keep the games route's DOM untouched | aaa744b |
+| assets/fd-layers-ours.css + index.html | one line of our own after fd-title.css: body padding-bottom 104px + safe-area, closed scrims get pointer-events none | Ahmed's layers package: the bottom bar is 82px and 96px left only 14px, which a notch phone eats; the rest of the package targets shells that do not exist in this build and its hide list would kill our bottom bar and the منهجي breadcrumb | 1fa09f0 |
 
 ## Open faults
 
 - Ghost faces watermark behind the unit chips on grade routes and on the games page. Not an img, not a background-image on any element, not a mask, not a pseudo-element background. Parked.
 - A small white pill clipped at the right edge of the dark grade page, under the dark toggle. Parked as cosmetic.
+
+## Checked against this build (v1022)
+
+- Ahmed's حزمة إصلاح الطبقات (3 files): read, not deployed. Its z-index scale, its sheet cap and its restore rules target .fdm2-*, .fdc2-*, .fds-*, .fdt-*, .fde-* and .fds-collapsed, all of which count 0 elements on the live pages. Its hide list names .fdm-bottomnav (our bottom bar, 1 live element) and .fd-crumb, so it is refused. Only the body padding was taken.
+- Hidden content, measured on the live page at 390 with a seeded guest: #/prep1/games 5 cards 5 visible, #/prep1/read 10/10, #/prep2/passages 7/7, no clipped scroll box anywhere, no .fds-collapsed element. Nothing is hidden today.
