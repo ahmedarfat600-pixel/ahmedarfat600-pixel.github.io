@@ -1,0 +1,1872 @@
+[
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "brochure",
+  "ar": "كتيب - نشرة",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "exhibition",
+  "ar": "معرض",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "luggage",
+  "ar": "حقائب السفر",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "souvenir",
+  "ar": "هدية تذكارية",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "book",
+  "ar": "يحجز",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "board",
+  "ar": "يركب [السفينة أو القطار أو الطائرة]",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "information desk",
+  "ar": "مكتب استعلامات",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "key vocabulary",
+  "en": "guided tour",
+  "ar": "رحلة منظمة",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "fly",
+  "ar": "يسافر جوًا",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "passport",
+  "ar": "جواز سفر",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "spot",
+  "ar": "بقعة - مكان",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "solar boat",
+  "ar": "قارب شمسي",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "unusual",
+  "ar": "غير معتاد",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "pack",
+  "ar": "يحزم الأمتعة",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "travel plan",
+  "ar": "خطة السفر",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "mummies",
+  "ar": "مومياوات",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "entrance",
+  "ar": "مدخل",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "vocabulary",
+  "en": "amazing shows",
+  "ar": "عروض مذهلة",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "suicases",
+  "ar": "حقائب السفر",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "smart screens",
+  "ar": "شاشات ذكية",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "location",
+  "ar": "موقع",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "pharaohs",
+  "ar": "الفراعنة",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "wonders",
+  "ar": "عجائب",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "Grand Egyptian Museum [GEM]",
+  "ar": "المتحف المصري الكبير",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "King Khufu",
+  "ar": "الملك خوفو",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "extra vocabulary",
+  "en": "golden",
+  "ar": "ذهبي",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "expression",
+  "en": "belong to",
+  "ar": "يخص / ينتمي إلى",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "expression",
+  "en": "come alive",
+  "ar": "ينتعش - يعود للحياة",
+  "sb": 198,
+  "source": "El-Moasser Grade 6 Term 1, student book page 198"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "The Grand Egyptian Museum (GEM)",
+  "n": 1,
+  "en": "The GEM is one of the newest and most exciting places to visit.",
+  "ar": "يعتبر المتحف المصري من أحدث الأماكن واكثرها متعة للزيارة.",
+  "guiding": [
+   "newest",
+   "exciting"
+  ],
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "The Grand Egyptian Museum (GEM)",
+  "n": 2,
+  "en": "Work on the museum took almost 20 years to finish.",
+  "ar": "استغرق العمل في المتحف ما يقرب من ٢٠ عاماً للانتهاء منه.",
+  "guiding": [
+   "work",
+   "20 years"
+  ],
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "The Grand Egyptian Museum (GEM)",
+  "n": 3,
+  "en": "The museum stands near the Pyramids in Giza.",
+  "ar": "يقع المتحف بالقرب من أهرامات الجيزة.",
+  "guiding": [
+   "stand",
+   "pyramids"
+  ],
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "The Grand Egyptian Museum (GEM)",
+  "n": 4,
+  "en": "Visitors can enjoy ancient and modern Egypt in one trip.",
+  "ar": "يمكن للزوار الاستمتاع بمصر القديمة والحديثة في رحلة واحدة.",
+  "guiding": [
+   "visitors",
+   "trip"
+  ],
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "The Grand Egyptian Museum (GEM)",
+  "n": 5,
+  "en": "Visitors can see statues, golden jewelry, tools, and, real mummies there.",
+  "ar": "يمكن للزوار مشاهدة التماثيل والمجموهرات الذهبية والأدوات والمومياوات الحقيقية.",
+  "guiding": [
+   "see",
+   "statues"
+  ],
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "The Grand Egyptian Museum (GEM)",
+  "n": 6,
+  "en": "The museum uses modern technology, like smart screens.",
+  "ar": "يستخدم المتحف التقنيات الحديثة مثل الشاشات الذكية.",
+  "guiding": [
+   "technology",
+   "screen"
+  ],
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 1,
+  "q": "I carry my .................... when I travel.",
+  "o": [
+   "luggage",
+   "exhibition",
+   "resources",
+   "place"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199",
+  "a_teacher": 0,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 2,
+  "q": "I enjoyed the .................... of the mummies at the museum.",
+  "o": [
+   "class",
+   "exhibition",
+   "playground",
+   "hospital"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199",
+  "a_teacher": 0,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 3,
+  "q": "We .................... a hotel room for two days in Hurghada.",
+  "o": [
+   "stayed",
+   "explored",
+   "packed",
+   "booked"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199",
+  "a_teacher": 0,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 4,
+  "q": "To .................... the plane, you should have a ticket.",
+  "o": [
+   "fly",
+   "board",
+   "brochure",
+   "guide"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199",
+  "a_teacher": 0,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "AB"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 5,
+  "q": "I bought a small pyramid as a .................... from the gift shop.",
+  "o": [
+   "painting",
+   "color",
+   "souvenir",
+   "sport"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199",
+  "a_teacher": 0,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "SB"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 6,
+  "q": "The museum is in a special .................... so visitors can see the pyramids too.",
+  "o": [
+   "spot",
+   "luggage",
+   "pan",
+   "tour"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 199,
+  "source": "El-Moasser Grade 6 Term 1, student book page 199",
+  "a_teacher": 0,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "passage",
+  "title": "The Grand Egyptian Museum",
+  "paras": [
+   {
+    "en": "Egypt is one of the oldest countries in the world. It has pyramids, ancient temples, strong pharaohs, and amazing stories from history. Each year, tourists from many countries come to explore the wonders of this unusual land. In Egypt, history lives in every corner.",
+    "ar": "مصر واحدة من أقدم دول العالم. لديها أهرامات، معابد قديمة، فراعنة أقوياء وقصص مذهلة من التاريخ. كل عام، يأتي السياح من دول عديدة لاستكشاف عجائب هذه الأرض الفريدة. في مصر، التاريخ يعيش في كل ركن."
+   },
+   {
+    "en": "One of the newest and most exciting places to visit is the Grand Egyptian Museum (GEM). Work on the museum took almost 20 years to finish. It stands near the Pyramids in Giza. The museum was built in this spot so visitors can enjoy both ancient and modern Egypt in one trip.",
+    "ar": "من أحدث وأكثر الأماكن تشويقًا والتي يمكن زيارتها هو المتحف المصري الكبير. استغرق العمل على بناء المتحف حوالي ٢٠ سنة. يقع المتحف بالقرب من الأهرامات في الجيزة. تم بناء المتحف في هذا الموقع حتى يتمكن الزوار من الاستمتاع بمصر القديمة والحديثة في زيارة واحدة."
+   },
+   {
+    "en": "Visitors can see statues, golden jewelry, tools, real mummies, and even the Solar Boat that belonged to King Khufu. The objects are shown in a special way that tells the story of Egypt from the beginning to the end of the time of the pharaohs.",
+    "ar": "يمكن للزوار رؤية تماثيل، ومجوهرات ذهبية، وأدوات، ومومياوات حقيقية، وحتى قارب الشمس الذي يخص الملك خوفو. يتم عرض الأشياء بطريقة خاصة تروي قصة مصر من البداية وحتى نهاية عصر الفراعنة."
+   },
+   {
+    "en": "At the entrance, there is an information desk where visitors can ask questions or get help. The museum also uses modern technology, like smart screens and amazing shows, to help people learn in a fun way.",
+    "ar": "يوجد عند مدخل المتحف مكتب استعلامات حيث يستطيع الزوار طرح الأسئلة أو طلب المساعدة. كما يستخدم المتحف التكنولوجيا الحديثة مثل الشاشات الذكية والعروض المذهلة لمساعدة الناس على التعلم بطريقة ممتعة."
+   },
+   {
+    "en": "The Grand Egyptian Museum is not just a building; it is a place where Egypt's story comes alive.",
+    "ar": "المتحف المصري الكبير ليس مجرد مبنى، إنه مكان تعاد فيه قصة مصر للحياة."
+   }
+  ],
+  "sb": 200,
+  "source": "El-Moasser Grade 6 Term 1, student book page 200"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Learn / Practice",
+  "n": 1,
+  "q": "Why do tourists visit Egypt?",
+  "a_text": "To explore the wonders of this unusual land.",
+  "a_src": "book",
+  "a_src_page": 200,
+  "sb": 200,
+  "source": "El-Moasser Grade 6 Term 1, student book page 200"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "question",
+  "section": "Learn / Practice",
+  "n": 2,
+  "q": "How long did it take to finish the museum?",
+  "a_teacher": 0,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "sb": 200,
+  "source": "El-Moasser Grade 6 Term 1, student book page 200"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Listen and write T or F",
+  "n": 1,
+  "type": "true_false",
+  "q": "The family is planning a trip to the USA.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Listen and write T or F",
+  "n": 2,
+  "type": "true_false",
+  "q": "They need to get their passports ready.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Listen and write T or F",
+  "n": 3,
+  "type": "true_false",
+  "q": "They will pack their school bags.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Listen and write T or F",
+  "n": 4,
+  "type": "true_false",
+  "q": "They will buy souvenirs to remember the visit.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Complete the text",
+  "n": 1,
+  "type": "gap_fill",
+  "text": "When you plan a trip, you should first make a travel plan. Before you leave, you must [1] .................... your suitcases. You should [2] .................... a hotel room online for your stay. You should prepare a list of places that you will [3] .................... . You can search [4] .................... for the interesting places to visit.",
+  "word_box": [
+   "online",
+   "book",
+   "visit",
+   "pack",
+   "board"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Put the words in the correct order",
+  "n": 1,
+  "type": "reorder",
+  "q": "is - a - Egypt - country - great.",
+  "book_tag": "A",
+  "bold_words": [
+   "Egypt"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Put the words in the correct order",
+  "n": 2,
+  "type": "reorder",
+  "q": "see - can - statues - Visitors - and - jewelry.",
+  "book_tag": "A",
+  "bold_words": [
+   "Visitors"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Put the words in the correct order",
+  "n": 3,
+  "type": "reorder",
+  "q": "can - help - Where - ask - visitors - for ?",
+  "book_tag": "B",
+  "bold_words": [
+   "Where"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Put the words in the correct order",
+  "n": 4,
+  "type": "reorder",
+  "q": "Museum - technology - The Grand - modern - uses - Egyptian.",
+  "book_tag": "B",
+  "bold_words": [
+   "The Grand"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Punctuate",
+  "n": 1,
+  "type": "punctuate",
+  "q": "The Grand egyptian Museum is in giza.",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 201,
+  "source": "El-Moasser Grade 6 Term 1, student book page 201",
+  "kind": "question",
+  "section": "General Exercises on Lesson 1 - Punctuate",
+  "n": 2,
+  "type": "punctuate",
+  "q": "what can you see in the museum",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Choose the correct answer",
+  "n": 1,
+  "q": "The tourist phoned the hotel to .................... a room.",
+  "o": [
+   "pack",
+   "book",
+   "buy",
+   "sell"
+  ],
+  "book_tag": "AB",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Choose the correct answer",
+  "n": 2,
+  "q": "I went to the .................... when I didn't know where to go.",
+  "o": [
+   "bedroom",
+   "swimming pool",
+   "toy shop",
+   "information desk"
+  ],
+  "book_tag": "SB",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Choose the correct answer",
+  "n": 3,
+  "q": "You must .................... a passport to enter a different country.",
+  "o": [
+   "is",
+   "has",
+   "have",
+   "are"
+  ],
+  "book_tag": "AB",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Choose the correct answer",
+  "n": 4,
+  "q": "We .................... eat too much junk food.",
+  "o": [
+   "shouldn't",
+   "must",
+   "are",
+   "should"
+  ],
+  "book_tag": "SB",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "kind": "passage",
+  "title": "The Grand Egyptian Museum in Giza",
+  "sb": 202,
+  "text": "The Grand Egyptian Museum in Giza is one of the newest places to visit in Egypt. It is close to the Pyramids, so visitors can see both the museum and the Pyramids on the same day. Inside the museum, people can see statues, jewelry, tools, and mummies from ancient Egypt. There is an information desk where visitors can ask questions and get maps. The museum also has smart screens and shows that help people learn in a fun way. Families can buy souvenirs in the gift shop and eat in the restaurant after their visit.",
+  "source": "El-Moasser Grade 6 Term 1, student book page 202"
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Reading A",
+  "n": 1,
+  "q": "The Grand Egyptian Museum is in ....................",
+  "o": [
+   "Luxor",
+   "Giza",
+   "Aswan",
+   "Alexandria"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Reading A",
+  "n": 2,
+  "q": "Visitors can buy souvenirs in the ....................",
+  "o": [
+   "classroom",
+   "library",
+   "gift shop",
+   "ticket office"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Reading B",
+  "n": 3,
+  "q": "Where is the Grand Egyptian Museum?",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Reading B",
+  "n": 4,
+  "q": "What can people see inside the museum?",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "question",
+  "section": "SB, AB & Previous Exams on Lesson 1 - Reading B",
+  "n": 5,
+  "q": "What can families do after they finish visiting the museum?",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "1",
+  "sb": 202,
+  "source": "El-Moasser Grade 6 Term 1, student book page 202",
+  "kind": "writing",
+  "section": "SB, AB & Previous Exams on Lesson 1",
+  "title": "Planning a trip",
+  "words": 60,
+  "guiding": [
+   "statues",
+   "entrance"
+  ],
+  "book_tag": "مجاب عنه في نهاية الكتاب",
+  "a_src": "none",
+  "note": "The book marks this writing task as answered at the end of the book, but the back matter stops at Unit 3 Lesson 2 and prints no model for it; no answer shown to a student."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "smart city",
+  "ar": "مدينة ذكية"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "national plan",
+  "ar": "خطة قومية"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "cable car",
+  "ar": "عربة قطار هوائي [تليفريك]"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "Al Galala City",
+  "ar": "مدينة الجلالة"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "overcrowded",
+  "ar": "مكتظ - مزدحم جدًا"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "luxury",
+  "ar": "فخم/فاخر/رفاهية"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "peaceful",
+  "ar": "هادئ - آمن"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "sustainable",
+  "ar": "مستدام - صديق البيئة"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "plateau",
+  "ar": "هضبة - مرتفع"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "vision",
+  "ar": "رؤية"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "key vocabulary",
+  "en": "water park",
+  "ar": "ملاهي مائية"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "devised",
+  "ar": "مصمم - مبتكر"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "medicine",
+  "ar": "الطب"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "crowding",
+  "ar": "الازدحام"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "engineering",
+  "ar": "الهندسة"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "leading",
+  "ar": "رائد"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "empty",
+  "ar": "فارغ - خالي"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "abroad",
+  "ar": "خارج البلاد"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "transportation links",
+  "ar": "خطوط نقل"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "government",
+  "ar": "حكومة"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "attraction",
+  "ar": "عامل جذب"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "university",
+  "ar": "جامعة"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "extra vocabulary",
+  "en": "Mediterranean Sea",
+  "ar": "البحر المتوسط"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "conjugation",
+  "form": "Regular",
+  "present": "prove",
+  "past": "proved",
+  "ar": "يثبت"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "conjugation",
+  "form": "Regular",
+  "present": "devise",
+  "past": "devised",
+  "ar": "يبتكر - يصمم"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "conjugation",
+  "form": "Irregular",
+  "present": "teach",
+  "past": "taught",
+  "ar": "يعلم - يدرس"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "conjugation",
+  "form": "Irregular",
+  "present": "run",
+  "past": "ran",
+  "ar": "يجري - يدير"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "expression",
+  "en": "compared to",
+  "ar": "مقارنة بـ"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "expression",
+  "en": "run businesses",
+  "ar": "يدير أعمال / شركات"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "expression",
+  "en": "come true",
+  "ar": "يتحقق"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "sb": 203,
+  "source": "El-Moasser Grade 6 Term 1, student book page 203",
+  "kind": "expression",
+  "en": "plan to",
+  "ar": "يخطط لـ ...."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "Al Galala City",
+  "n": 1,
+  "en": "Al Galala City was part of a national plan devised in 2015 to reduce crowding in older cities.",
+  "ar": "مدينة الجلالة كانت جزءًا من خطة وطنية وضعت عام ٢٠١٥ للحد من الازدحام في المدن القديمة.",
+  "guiding": [
+   "part",
+   "devised"
+  ],
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "Al Galala City",
+  "n": 2,
+  "en": "It is one of Egypt's leading smart cities with clean air and sea views.",
+  "ar": "إنها إحدى المدن الذكية الرائدة في مصر وتتميز بهوائها النقي وإطلالاتها البحرية.",
+  "guiding": [
+   "leading",
+   "cities"
+  ],
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "Al Galala City",
+  "n": 3,
+  "en": "The city has luxury hotels, beaches, and a famous cable car.",
+  "ar": "تضم المدينة فنادق فاخرة وشواطئ وعربة قطار هوائي.",
+  "guiding": [
+   "luxury",
+   "beach"
+  ],
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "Al Galala City",
+  "n": 4,
+  "en": "Al Galala is a center for education and science.",
+  "ar": "الجلالة مركز للتعليم والعلوم.",
+  "guiding": [
+   "center",
+   "education"
+  ],
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "main point",
+  "section": "Main points on listening and reading texts",
+  "topic": "Al Galala City",
+  "n": 5,
+  "en": "More families are moving in to enjoy its peaceful environment.",
+  "ar": "تنتقل المزيد من العائلات للاستمتاع ببيئتها الهادئة.",
+  "guiding": [
+   "families",
+   "move"
+  ],
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 1,
+  "q": "Cairo is a/an .................... city because many people prefer to live there.",
+  "o": [
+   "ancient",
+   "overcrowded",
+   "empty",
+   "peaceful"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 2,
+  "q": "We had a .................... holiday by the sea with no noise.",
+  "o": [
+   "loud",
+   "messy",
+   "noisy",
+   "peaceful"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 3,
+  "q": "When people moved from the city, it became ....................",
+  "o": [
+   "empty",
+   "crowded",
+   "smart",
+   "ancient"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 4,
+  "q": ".................... cities use clean energy to protect the environment.",
+  "o": [
+   "Crowded",
+   "Sustainable",
+   "Noisy",
+   "Empty"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "SB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 5,
+  "q": "Egypt's .................... for smart, sustainable cities is achievable.",
+  "o": [
+   "tradition",
+   "vision",
+   "meal",
+   "story"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "AB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Vocabulary",
+  "n": 6,
+  "q": "She bought a .................... watch made of gold.",
+  "o": [
+   "broken",
+   "plastic",
+   "luxury",
+   "noisy"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 204,
+  "source": "El-Moasser Grade 6 Term 1, student book page 204",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "passage",
+  "title": "Al Galala: Egypt's City Above The Clouds",
+  "paras": [
+   {
+    "en": "Al Galala City is a modern city in Egypt, built on the Al Galala Plateau near Ain Sokhna. It was part of a national plan devised in 2015 to reduce crowding in older cities. Today, it is one of Egypt's leading smart cities with clean air and sea views.",
+    "ar": "مدينة الجلالة هي مدينة حديثة في مصر، بُنيت على هضبة الجلالة بالقرب من العين السخنة. كانت جزءًا من خطة وطنية وُضعت في عام ٢٠١٥ لتقليل الازدحام في المدن القديمة. اليوم، هي واحدة من المدن الذكية الرائدة في مصر بهوائها النقي وإطلالاتها على البحر."
+   },
+   {
+    "en": "The city has luxury hotels, beaches, a water park, and a famous cable car that offers great views from the mountain to the sea. Al Galala is also a center for education and science. Galala University welcomes students from Egypt and abroad to study medicine, engineering, and more.",
+    "ar": "تحتوي المدينة على فنادق فاخرة وشواطئ وحدائق مائية وتليفريك شهير يوفر إطلالات رائعة من الجبل إلى البحر. الجلالة هي أيضًا مركز للتعليم والعلوم. ترحب جامعة الجلالة بالطلاب من مصر والخارج لدراسة الطب والهندسة والمزيد من التخصصات."
+   },
+   {
+    "en": "In the past, the area was empty, but now it is full of life. People work in hotels, teach, or run businesses. More families are moving in to enjoy its peaceful environment.",
+    "ar": "في الماضي، كانت المنطقة خالية، لكنها الآن مليئة بالحياة. يعمل الناس في الفنادق، أو يدرسون، أو يديرون أعمالًا تجارية. ينتقل المزيد من العائلات إلى مدينة الجلالة للاستمتاع ببيئتها الهادئة."
+   },
+   {
+    "en": "The government plans to build more homes, parks, and transportation links. Al Galala is a great example of Egypt's vision for smart, sustainable cities.",
+    "ar": "تخطط الحكومة لبناء المزيد من المنازل والحدائق وخطوط النقل. مدينة الجلالة هي مثال رائع لرؤية مصر للمدن الذكية والمستدامة."
+   }
+  ],
+  "sb": 205,
+  "source": "El-Moasser Grade 6 Term 1, student book page 205"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Learn / Practice",
+  "n": 1,
+  "q": "The opposite of the underlined word \"modern\" is ....................",
+  "o": [
+   "bad",
+   "old",
+   "noisy",
+   "smart"
+  ],
+  "a_text": "b. old",
+  "a_src": "book",
+  "a_src_page": 205,
+  "note": "Book prints the answer circled on the page.",
+  "sb": 205,
+  "source": "El-Moasser Grade 6 Term 1, student book page 205"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Learn / Practice",
+  "n": 2,
+  "q": "The underlined word \"smart\" has the same meaning as ....................",
+  "o": [
+   "beautiful",
+   "ugly",
+   "intelligent",
+   "messy"
+  ],
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "sb": 205,
+  "source": "El-Moasser Grade 6 Term 1, student book page 205"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "grammar",
+  "section": "Language in use",
+  "title": "The Past Simple Tense - verb (to be)",
+  "sb": 206,
+  "source": "El-Moasser Grade 6 Term 1, student book page 206",
+  "usage_ar": "نستخدم الماضي البسيط لـ: أحداث بدأت وانتهت في الماضي؛ أحداث وقعت واحدة تلو الأخرى؛ عادات في الماضي.",
+  "usage_en": "We use the past simple for: actions that started and finished in the past; actions that happened one after another in the past; habits in the past.",
+  "ex": [
+   "She baked a delicious cake yesterday.",
+   "We entered the museum, took photos, and bought souvenirs.",
+   "They played outside after school every day."
+  ],
+  "forms": {
+   "affirmative": [
+    [
+     "I / He / She / It",
+     "was"
+    ],
+    [
+     "They / You / We",
+     "were"
+    ]
+   ],
+   "negative": [
+    [
+     "I / He / She / It",
+     "was not (wasn't)"
+    ],
+    [
+     "They / You / We",
+     "were not (weren't)"
+    ]
+   ],
+   "interrogative": [
+    [
+     "Was",
+     "I / he / she / it ... ?"
+    ],
+    [
+     "Were",
+     "they / you / we ... ?"
+    ]
+   ]
+  },
+  "ex_aff": [
+   "Rami was at the Pyramids yesterday.",
+   "They were at the zoo last week."
+  ],
+  "ex_neg": [
+   "She wasn't at home two hours ago.",
+   "We weren't at the museum last week."
+  ],
+  "ex_int": [
+   "Was she happy in New York? - Yes, she was.",
+   "Were they busy yesterday? - No, they weren't."
+  ]
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "grammar",
+  "section": "Language in use",
+  "title": "Past simple questions with was/were",
+  "sb": 207,
+  "source": "El-Moasser Grade 6 Term 1, student book page 207",
+  "rule_ar": "نستخدم was/were في السؤال. لا نستخدم did مع الفعل to be.",
+  "usage_en": "Question word (When - Where ...) + was/were + subject + rest of the question? We use was/were in the question. We don't use \"did\" with verb to be.",
+  "ex": [
+   "How was the lesson yesterday?",
+   "Was Maher at home yesterday? (correct)",
+   "Did Maher be at home yesterday? (wrong)"
+  ]
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "grammar",
+  "section": "Language in use",
+  "title": "Past simple with regular and irregular verbs",
+  "sb": 207,
+  "source": "El-Moasser Grade 6 Term 1, student book page 207",
+  "rule_ar": "تتحول الأفعال المنتظمة للماضي بإضافة -ed أو -d أو -ied لمصدر الفعل: ed تضاف لمعظم الأفعال المنتظمة (watch → watched)، d تضاف إلى الأفعال المنتهية بـ e (change → changed)، ied تضاف للأفعال المنتهية بـ y قبلها حرف ساكن (cry → cried). الأفعال غير المنتظمة لها صيغ مميزة تتغير بأشكال مختلفة، ويتكون الماضي منها بالتصريف الثاني للفعل.",
+  "usage_en": "For regular verbs, add \"-ed\", \"-d\" or \"-ied\" to the main verb. Irregular verbs have special past forms.",
+  "ex": [
+   "They listened to stories about ancient Egyptians.",
+   "They bought tickets for the museum."
+  ],
+  "columns": [
+   {
+    "suffix": "ed",
+    "rule": "تضاف لمعظم الأفعال المنتظمة",
+    "example": "watch → watched"
+   },
+   {
+    "suffix": "d",
+    "rule": "تضاف إلى الأفعال المنتهية بـ e",
+    "example": "change → changed"
+   },
+   {
+    "suffix": "ied",
+    "rule": "تضاف للأفعال المنتهية بـ y قبلها حرف ساكن",
+    "example": "cry → cried"
+   }
+  ]
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "grammar",
+  "section": "Language in use",
+  "title": "Past simple: negative, questions and time phrases",
+  "sb": 208,
+  "source": "El-Moasser Grade 6 Term 1, student book page 208",
+  "rule_ar": "النفي: الفاعل + did not (didn't) + مصدر الفعل. السؤال بـ هل: Did + الفاعل + مصدر الفعل. الإجابة المختصرة: Yes, + الفاعل + did / No, + الفاعل + didn't. السؤال بكلمة استفهام: كلمة الاستفهام + did + الفاعل + مصدر الفعل. لاحظ أن بعد Did دائمًا يأتي الفعل في المصدر.",
+  "usage_en": "Negative: subject + did not (didn't) + inf. Yes/No question: Did + subject + inf. Short answers: Yes, subject did. / No, subject didn't. Wh-question: Question word + did + subject + [inf.].",
+  "ex": [
+   "She didn't go on a guided tour.",
+   "Did you listen to stories? - Yes, I did.",
+   "Did she clean the tent? - No, she didn't.",
+   "Where did you go yesterday? - I went to the museum yesterday."
+  ],
+  "time_phrases": [
+   "in the past",
+   "ago",
+   "yesterday",
+   "last year",
+   "last month",
+   "last week",
+   "last Tuesday"
+  ]
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Choose the correct answer",
+  "n": 1,
+  "q": "He .................... very happy yesterday.",
+  "o": [
+   "was",
+   "were",
+   "is",
+   "has"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Choose the correct answer",
+  "n": 2,
+  "q": "They .................... a lot of homework yesterday.",
+  "o": [
+   "has",
+   "is",
+   "was",
+   "had"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Choose the correct answer",
+  "n": 3,
+  "q": "The archaeologists .................... many old tools last year.",
+  "o": [
+   "find",
+   "finds",
+   "found",
+   "finding"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Choose the correct answer",
+  "n": 4,
+  "q": "Did you .................... a cake for your birthday yesterday?",
+  "o": [
+   "made",
+   "make",
+   "makes",
+   "making"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Choose the correct answer",
+  "n": 5,
+  "q": "Did he .................... to the cinema last week?",
+  "o": [
+   "went",
+   "go",
+   "goes",
+   "going"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "AB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Choose the correct answer",
+  "n": 6,
+  "q": "When I went to Alexandria, I .................... in a holiday flat.",
+  "o": [
+   "sleeps",
+   "sleep",
+   "sleeping",
+   "slept"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Choose the correct answer",
+  "n": 7,
+  "q": ".................... Maher at home yesterday?",
+  "o": [
+   "Was",
+   "Were",
+   "Is",
+   "Are"
+  ],
+  "src": "El-Moasser Exercises",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "SB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 1,
+  "q": "Noha and Gameela .................... [make] pizza last night.",
+  "word": "make",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 2,
+  "q": "He didn't .................... [went] on vacation with his family.",
+  "word": "went",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 3,
+  "q": "Did your mom .................... [had] a new dress for the party?",
+  "word": "had",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 4,
+  "q": "Where did you .................... [found] your books?",
+  "word": "found",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 5,
+  "q": ".................... [Be] there any children on the trip yesterday?",
+  "word": "Be",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 6,
+  "q": "They .................... [have] dinner an hour ago.",
+  "word": "have",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "SB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 7,
+  "q": "Did you .................... [finished] the report yesterday?",
+  "word": "finished",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "SB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 8,
+  "q": "They .................... [paint] their house yesterday.",
+  "word": "paint",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "AB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 9,
+  "q": ".................... [Do] you enjoy the trip last week?",
+  "word": "Do",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only.",
+  "book_tag": "AB"
+ },
+ {
+  "u": 5,
+  "l": "2",
+  "kind": "question",
+  "section": "Pop Quiz on Language in use - Write the correct form of the word between brackets",
+  "n": 10,
+  "q": "They .................... [don't] go to the museum a week ago.",
+  "word": "don't",
+  "type": "bracket_form",
+  "sb": 209,
+  "source": "El-Moasser Grade 6 Term 1, student book page 209",
+  "a_teacher": null,
+  "a_src": "none",
+  "note": "Book prints no answer for this item; answer kept teacher-side only."
+ }
+]
