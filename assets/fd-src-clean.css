@@ -1,0 +1,4 @@
+/* source labels hidden in the interface at Ahmed's request (شيل المصادر مش عايزها).
+   Display only: no field removed, no file rewritten, reversible by removing this sheet. */
+.fdm-badge,[class*="source-badge"],[class*="src-badge"],[data-source-badge]{display:none!important}
+.fd-src-hidden{display:none!important}
