@@ -24,23 +24,24 @@
   function closed(){return isClosed}
   function setClosed(v){touched=true; isClosed=!!v; apply()}
   function apply(){
-    /* on load we change nothing: the page renders the sections the way the app
-       renders them, and only a tap on the button or a section changes the row */
-    if(!touched) return;
     var b=btn();
-    /* hide the chips themselves, never their row: the «الأقسام» button lives in
-       that row and would go with it, leaving no way to open the sections again */
-    qa('.fdm-chip').forEach(function(c){
-      if(c===b||c.contains(b)) return;
-      c.style.setProperty('display', closed()?'none':'','important');
-    });
     if(b){
-      /* the dark-mode toggle is fixed at the top right (44px at right:8); give the
-         button 60px of clearance so the two never sit on each other */
+      /* the dark toggle is fixed at the top right (44px at right:8): 60px keeps them apart */
       b.style.setProperty('right','60px','important'); b.style.setProperty('left','auto','important');
-      b.setAttribute('aria-expanded', closed()?'false':'true');
-      var t=txt(b); var want=closed()?'☰ الأقسام':'× إغلاق الأقسام';
-      if(t!==want&&t.indexOf('الأقسام')>=0){ b.textContent=want } }
+    }
+    if(touched){
+      qa('.fdm-chip').forEach(function(c){
+        if(c===b||c.contains(b)) return;
+        c.style.setProperty('display', isClosed?'none':'','important');
+      });
+    }
+    /* the label must describe what is on screen, whatever set the state */
+    if(b){
+      var shown=qa('.fdm-chip').filter(function(c){return c!==b&&c.getBoundingClientRect().height>10}).length;
+      var want=shown?'× إغلاق الأقسام':'☰ الأقسام';
+      b.setAttribute('aria-expanded', shown?'true':'false');
+      if(txt(b)!==want && txt(b).indexOf('الأقسام')>=0) b.textContent=want;
+    }
   }
   function wire(){
     var b=btn();
