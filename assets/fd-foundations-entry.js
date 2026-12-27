@@ -8,8 +8,18 @@
   function go(){
     var h=location.hash||'';
     if(!/^#\/foundations(\/|$|\?)/.test(h)) return;
-    /* an explicit door to the old foundation hub carries ?full=1 */
-    if(/[?&]full(=|&|$)/.test(h)) return;
+    /* an explicit door to the old foundation hub carries ?full=1: the hub is
+       the app's own #/foundations route, so drop the query and let the router
+       match it - and remember not to redirect that hash when it arrives. */
+    if(/[?&]full(=|&|$)/.test(h)){
+      try{sessionStorage.setItem('fd-hub-open','1')}catch(e){}
+      try{history.replaceState(null,'',location.pathname+(location.search||'')+'#/foundations')}catch(e){}
+      if(location.hash!=='#/foundations'){location.hash='#/foundations'}
+      return;
+    }
+    var hub=false;
+    try{hub=sessionStorage.getItem('fd-hub-open')==='1'}catch(e){}
+    if(hub && /^#\/foundations\/?$/.test(h)){ try{sessionStorage.removeItem('fd-hub-open')}catch(e){} return; }
     var m=/^#\/foundations\/([A-C][12])/i.exec(h);
     var lvl=m?m[1].toUpperCase():'';
     try{ location.replace('/foundation.html'+(lvl?('#/'+lvl):'')+''); }catch(e){ location.href='/foundation.html' }
