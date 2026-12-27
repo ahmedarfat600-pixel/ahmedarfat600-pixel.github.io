@@ -19,7 +19,9 @@
     var eng=load('fd-eng-stats-v1')||{};
     Object.keys(eng.days||{}).forEach(function(k){var d=eng.days[k];if(d&&(d.a>0||d.g>0||d.r>0))days[k]=1});
     var ex=load('fd-exams'); if(!Array.isArray(ex))ex=[];
-    return {xp:Math.max(n(L.xp),n(load('fd-points')),n(load('fd-score'))),q:n(t.q),qc:n(t.qc),exams:ex.length,streak:streak(days)};
+    /* the app's own card counts exams from fd-log.t.ex; use whichever is larger so
+       the two cards can never disagree */
+    return {xp:Math.max(n(L.xp),n(load('fd-points')),n(load('fd-score'))),q:n(t.q),qc:n(t.qc),exams:Math.max(ex.length,n(t.ex)),streak:streak(days)};
   }
   function run(){
     try{
