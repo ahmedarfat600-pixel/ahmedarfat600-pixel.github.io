@@ -1,9 +1,10 @@
 {
- "_generated": "placement from prim6-book-units.json (ministry Scope and Sequence) then elmoasser-vocabulary-p6.json; anything else unassigned",
+ "_generated": "placement from prim6-book-units.json (ministry Scope and Sequence) then elmoasser-vocabulary-p6.json; 2026-12-27 added single-unit matches from bundle lesson vocabulary P6LV (83 also in elmoasser-vocabulary-p6 units 4-6, 30 lesson-only); anything else unassigned",
  "counts": {
   "ministry": 63,
   "elmoasser": 117,
-  "unassigned": 601,
+  "elmoasser_lesson_vocab_added": 113,
+  "unassigned": 488,
   "total": 781
  },
  "words": [
@@ -122,8 +123,8 @@
   {
    "en": "tourist",
    "ar": "سائح",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 1,
    "lesson": null
   },
@@ -298,8 +299,8 @@
   {
    "en": "end",
    "ar": "ينتهي",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 2,
    "lesson": null
   },
@@ -426,24 +427,24 @@
   {
    "en": "stay indoors",
    "ar": "يبقى داخل البيت",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 2,
    "lesson": null
   },
   {
    "en": "clear sky",
    "ar": "سماء صافية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 2,
    "lesson": null
   },
   {
    "en": "full of dark clouds",
    "ar": "مليئة بالغيوم الداكنة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 2,
    "lesson": null
   },
@@ -522,8 +523,8 @@
   {
    "en": "flood",
    "ar": "فيضان",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 3,
    "lesson": null
   },
@@ -850,8 +851,8 @@
   {
    "en": "food waste",
    "ar": "هدر الطعام",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 3,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 4,
    "lesson": null
   },
@@ -978,8 +979,8 @@
   {
    "en": "farm",
    "ar": "مزرعة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 5,
    "lesson": null
   },
@@ -1034,16 +1035,16 @@
   {
    "en": "energy",
    "ar": "طاقة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 5,
    "lesson": null
   },
   {
    "en": "solar power",
    "ar": "الطاقة الشمسية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 5,
    "lesson": null
   },
@@ -1066,8 +1067,8 @@
   {
    "en": "gas",
    "ar": "غاز",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 5,
    "lesson": null
   },
@@ -1210,8 +1211,8 @@
   {
    "en": "worker",
    "ar": "عامل",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 6,
    "lesson": null
   },
@@ -1242,8 +1243,8 @@
   {
    "en": "water saver",
    "ar": "موفر للمياه",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": 6,
    "lesson": null
   },
@@ -1442,8 +1443,8 @@
   {
    "en": "pollution",
    "ar": "تلوث",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1506,8 +1507,8 @@
   {
    "en": "classrooms",
    "ar": "فصول",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1530,16 +1531,16 @@
   {
    "en": "greeting",
    "ar": "تحية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "closing",
    "ar": "خاتمة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1658,8 +1659,8 @@
   {
    "en": "factories",
    "ar": "مصانع",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1730,8 +1731,8 @@
   {
    "en": "indoors",
    "ar": "جوه",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1778,8 +1779,8 @@
   {
    "en": "depend on",
    "ar": "يعتمد على",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1802,8 +1803,8 @@
   {
    "en": "skeletons",
    "ar": "هياكل عظمية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1866,16 +1867,16 @@
   {
    "en": "now",
    "ar": "دلوقتي",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "at the moment",
    "ar": "في اللحظة دي",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1898,8 +1899,8 @@
   {
    "en": "garbage",
    "ar": "زبالة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 3,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -1914,16 +1915,16 @@
   {
    "en": "waterfalls",
    "ar": "شلالات",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "lakes",
    "ar": "بحيرات",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2002,8 +2003,8 @@
   {
    "en": "poster",
    "ar": "بوستر",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 3,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2026,8 +2027,8 @@
   {
    "en": "signs",
    "ar": "لافتات",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 3,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2130,8 +2131,8 @@
   {
    "en": "achievement",
    "ar": "إنجاز",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2186,8 +2187,8 @@
   {
    "en": "materials",
    "ar": "خامات",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2218,8 +2219,8 @@
   {
    "en": "climate change",
    "ar": "تغيّر المناخ",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2282,24 +2283,24 @@
   {
    "en": "liquid",
    "ar": "سائل",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "shiny",
    "ar": "لامع",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "iron",
    "ar": "حديد",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2314,8 +2315,8 @@
   {
    "en": "man-made",
    "ar": "مصنوع",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2330,8 +2331,8 @@
   {
    "en": "tips",
    "ar": "نصايح",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2346,8 +2347,8 @@
   {
    "en": "flooding",
    "ar": "فيضان",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2362,8 +2363,8 @@
   {
    "en": "irrigation",
    "ar": "ري",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2378,8 +2379,8 @@
   {
    "en": "electricity",
    "ar": "كهرباء",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2410,24 +2411,24 @@
   {
    "en": "pharaohs",
    "ar": "الفراعنة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "wonders",
    "ar": "عجائب",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "mummies",
    "ar": "مومياوات",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2450,8 +2451,8 @@
   {
    "en": "smart screens",
    "ar": "شاشات ذكية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2482,40 +2483,40 @@
   {
    "en": "plateau",
    "ar": "هضبة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "devised",
    "ar": "وضعت (خطة)",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "leading",
    "ar": "رائدة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "luxury",
    "ar": "فاخرة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "abroad",
    "ar": "من الخارج",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2546,8 +2547,8 @@
   {
    "en": "overcrowded",
    "ar": "مزدحمة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2602,32 +2603,32 @@
   {
    "en": "wise",
    "ar": "حكيم",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "unity",
    "ar": "الوحدة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "ideal",
    "ar": "مثالي",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "panels",
    "ar": "ألواح",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2650,8 +2651,8 @@
   {
    "en": "development",
    "ar": "التنمية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2666,40 +2667,40 @@
   {
    "en": "alabaster",
    "ar": "مرمر",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "tomb",
    "ar": "مقبرة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "ceremonies",
    "ar": "طقوس",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "eternal life",
    "ar": "الحياة الأبدية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "afterlife",
    "ar": "الحياة بعد الموت",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2778,16 +2779,16 @@
   {
    "en": "government",
    "ar": "الحكومة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "solar stations",
    "ar": "محطات شمسية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2810,40 +2811,40 @@
   {
    "en": "dripping",
    "ar": "بتنقّط",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "overflowed",
    "ar": "بتفيض",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "precious",
    "ar": "غالية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "curious",
    "ar": "فضولية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "posters",
    "ar": "بوسترات",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2858,24 +2859,24 @@
   {
    "en": "firmly",
    "ar": "بحزم",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "spread",
    "ar": "تنتشر",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "certificates",
    "ar": "شهادات تقدير",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -2970,8 +2971,8 @@
   {
    "en": "lessons",
    "ar": "حصص",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3002,8 +3003,8 @@
   {
    "en": "strong",
    "ar": "قوية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3018,8 +3019,8 @@
   {
    "en": "longest",
    "ar": "أطول",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3098,40 +3099,40 @@
   {
    "en": "natural resources",
    "ar": "موارد طبيعية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "Eastern Desert",
    "ar": "الصحرا الشرقية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "wisely",
    "ar": "بحكمة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "grains",
    "ar": "حبوب",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "low",
    "ar": "قليل",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3170,8 +3171,8 @@
   {
    "en": "save lives",
    "ar": "ينقذوا أرواح",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 3,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3250,8 +3251,8 @@
   {
    "en": "Solar Boat",
    "ar": "المركب الشمسية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3282,8 +3283,8 @@
   {
    "en": "amazing",
    "ar": "مذهلة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3466,8 +3467,8 @@
   {
    "en": "Lake Nasser",
    "ar": "بحيرة ناصر",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3594,8 +3595,8 @@
   {
    "en": "bin",
    "ar": "سلة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 3,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3618,8 +3619,8 @@
   {
    "en": "palm trees",
    "ar": "نخيل",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3698,8 +3699,8 @@
   {
    "en": "clever",
    "ar": "شاطرين",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3762,8 +3763,8 @@
   {
    "en": "attraction",
    "ar": "مزار",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3850,8 +3851,8 @@
   {
    "en": "falcon",
    "ar": "صقر",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3962,8 +3963,8 @@
   {
    "en": "solar energy",
    "ar": "طاقة شمسية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -3986,8 +3987,8 @@
   {
    "en": "leaking",
    "ar": "بتسرّب",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -4098,16 +4099,16 @@
   {
    "en": "steel",
    "ar": "صلب",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "stand in line",
    "ar": "يقف في الطابور",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -4138,8 +4139,8 @@
   {
    "en": "subject",
    "ar": "مادة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -4210,8 +4211,8 @@
   {
    "en": "university",
    "ar": "جامعة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -4346,16 +4347,16 @@
   {
    "en": "camel",
    "ar": "جمل",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "park",
    "ar": "حديقة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -4698,8 +4699,8 @@
   {
    "en": "joy",
    "ar": "فرحة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -4970,8 +4971,8 @@
   {
    "en": "cheerful",
    "ar": "مبتهج / مرح",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5018,8 +5019,8 @@
   {
    "en": "colorful",
    "ar": "ملوّن/زاهي الألوان",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5090,8 +5091,8 @@
   {
    "en": "deep",
    "ar": "عميق",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5162,8 +5163,8 @@
   {
    "en": "engineering",
    "ar": "هندسة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5234,8 +5235,8 @@
   {
    "en": "fix",
    "ar": "يصلح",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5290,8 +5291,8 @@
   {
    "en": "golden",
    "ar": "ذهبي",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5330,8 +5331,8 @@
   {
    "en": "hard",
    "ar": "صعب",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 6,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5442,8 +5443,8 @@
   {
    "en": "land",
    "ar": "أرض / يابسة",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5466,8 +5467,8 @@
   {
    "en": "learn",
    "ar": "يتعلم",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 1,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5490,8 +5491,8 @@
   {
    "en": "light",
    "ar": "ضوء / نور",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5570,8 +5571,8 @@
   {
    "en": "medicine",
    "ar": "طب / دواء",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5642,8 +5643,8 @@
   {
    "en": "noisy",
    "ar": "صاخب",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 3,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5786,8 +5787,8 @@
   {
    "en": "recycling",
    "ar": "إعادة التدوير",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -5826,8 +5827,8 @@
   {
    "en": "rocks",
    "ar": "صخور",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 4,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -6002,16 +6003,16 @@
   {
    "en": "swim",
    "ar": "يسبح",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 2,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
   {
    "en": "symbol",
    "ar": "رمز",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -6170,8 +6171,8 @@
   {
    "en": "unusual",
    "ar": "غير عادي",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },
@@ -6194,8 +6195,8 @@
   {
    "en": "vision",
    "ar": "رؤية",
-   "unit": null,
-   "source": "unassigned",
+   "unit": 5,
+   "source": "elmoasser-lesson-vocab (bundle P6LV / elmoasser-vocabulary-p6)",
    "was_u": null,
    "lesson": null
   },

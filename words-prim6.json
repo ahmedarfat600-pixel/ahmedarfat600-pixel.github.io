@@ -86,7 +86,7 @@
 {
 "en": "tourist",
 "ar": "سائح",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -218,7 +218,7 @@
 {
 "en": "end",
 "ar": "ينتهي",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -314,19 +314,19 @@
 {
 "en": "stay indoors",
 "ar": "يبقى داخل البيت",
-"u": null,
+"u": 2,
 "l": null
 },
 {
 "en": "clear sky",
 "ar": "سماء صافية",
-"u": null,
+"u": 2,
 "l": null
 },
 {
 "en": "full of dark clouds",
 "ar": "مليئة بالغيوم الداكنة",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -386,7 +386,7 @@
 {
 "en": "flood",
 "ar": "فيضان",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -632,7 +632,7 @@
 {
 "en": "food waste",
 "ar": "هدر الطعام",
-"u": null,
+"u": 3,
 "l": null
 },
 {
@@ -728,7 +728,7 @@
 {
 "en": "farm",
 "ar": "مزرعة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -770,13 +770,13 @@
 {
 "en": "energy",
 "ar": "طاقة",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "solar power",
 "ar": "الطاقة الشمسية",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -794,7 +794,7 @@
 {
 "en": "gas",
 "ar": "غاز",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -902,7 +902,7 @@
 {
 "en": "worker",
 "ar": "عامل",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -926,7 +926,7 @@
 {
 "en": "water saver",
 "ar": "موفر للمياه",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -1076,7 +1076,7 @@
 {
 "en": "pollution",
 "ar": "تلوث",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1124,7 +1124,7 @@
 {
 "en": "classrooms",
 "ar": "فصول",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -1142,13 +1142,13 @@
 {
 "en": "greeting",
 "ar": "تحية",
-"u": null,
+"u": 1,
 "l": null
 },
 {
 "en": "closing",
 "ar": "خاتمة",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -1238,7 +1238,7 @@
 {
 "en": "factories",
 "ar": "مصانع",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1292,7 +1292,7 @@
 {
 "en": "indoors",
 "ar": "جوه",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -1328,7 +1328,7 @@
 {
 "en": "depend on",
 "ar": "يعتمد على",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -1346,7 +1346,7 @@
 {
 "en": "skeletons",
 "ar": "هياكل عظمية",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -1394,13 +1394,13 @@
 {
 "en": "now",
 "ar": "دلوقتي",
-"u": null,
+"u": 2,
 "l": null
 },
 {
 "en": "at the moment",
 "ar": "في اللحظة دي",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -1418,7 +1418,7 @@
 {
 "en": "garbage",
 "ar": "زبالة",
-"u": null,
+"u": 3,
 "l": null
 },
 {
@@ -1430,13 +1430,13 @@
 {
 "en": "waterfalls",
 "ar": "شلالات",
-"u": null,
+"u": 2,
 "l": null
 },
 {
 "en": "lakes",
 "ar": "بحيرات",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -1496,7 +1496,7 @@
 {
 "en": "poster",
 "ar": "بوستر",
-"u": null,
+"u": 3,
 "l": null
 },
 {
@@ -1514,7 +1514,7 @@
 {
 "en": "signs",
 "ar": "لافتات",
-"u": null,
+"u": 3,
 "l": null
 },
 {
@@ -1592,7 +1592,7 @@
 {
 "en": "achievement",
 "ar": "إنجاز",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -1634,7 +1634,7 @@
 {
 "en": "materials",
 "ar": "خامات",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1658,7 +1658,7 @@
 {
 "en": "climate change",
 "ar": "تغيّر المناخ",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1706,19 +1706,19 @@
 {
 "en": "liquid",
 "ar": "سائل",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "shiny",
 "ar": "لامع",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "iron",
 "ar": "حديد",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1730,7 +1730,7 @@
 {
 "en": "man-made",
 "ar": "مصنوع",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1742,7 +1742,7 @@
 {
 "en": "tips",
 "ar": "نصايح",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1754,7 +1754,7 @@
 {
 "en": "flooding",
 "ar": "فيضان",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1766,7 +1766,7 @@
 {
 "en": "irrigation",
 "ar": "ري",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1778,7 +1778,7 @@
 {
 "en": "electricity",
 "ar": "كهرباء",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -1802,19 +1802,19 @@
 {
 "en": "pharaohs",
 "ar": "الفراعنة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "wonders",
 "ar": "عجائب",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "mummies",
 "ar": "مومياوات",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -1832,7 +1832,7 @@
 {
 "en": "smart screens",
 "ar": "شاشات ذكية",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -1856,31 +1856,31 @@
 {
 "en": "plateau",
 "ar": "هضبة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "devised",
 "ar": "وضعت (خطة)",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "leading",
 "ar": "رائدة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "luxury",
 "ar": "فاخرة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "abroad",
 "ar": "من الخارج",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -1904,7 +1904,7 @@
 {
 "en": "overcrowded",
 "ar": "مزدحمة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -1946,25 +1946,25 @@
 {
 "en": "wise",
 "ar": "حكيم",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "unity",
 "ar": "الوحدة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "ideal",
 "ar": "مثالي",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "panels",
 "ar": "ألواح",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -1982,7 +1982,7 @@
 {
 "en": "development",
 "ar": "التنمية",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -1994,31 +1994,31 @@
 {
 "en": "alabaster",
 "ar": "مرمر",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "tomb",
 "ar": "مقبرة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "ceremonies",
 "ar": "طقوس",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "eternal life",
 "ar": "الحياة الأبدية",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "afterlife",
 "ar": "الحياة بعد الموت",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -2078,13 +2078,13 @@
 {
 "en": "government",
 "ar": "الحكومة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
 "en": "solar stations",
 "ar": "محطات شمسية",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -2102,31 +2102,31 @@
 {
 "en": "dripping",
 "ar": "بتنقّط",
-"u": null,
+"u": 6,
 "l": null
 },
 {
 "en": "overflowed",
 "ar": "بتفيض",
-"u": null,
+"u": 6,
 "l": null
 },
 {
 "en": "precious",
 "ar": "غالية",
-"u": null,
+"u": 6,
 "l": null
 },
 {
 "en": "curious",
 "ar": "فضولية",
-"u": null,
+"u": 6,
 "l": null
 },
 {
 "en": "posters",
 "ar": "بوسترات",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -2138,19 +2138,19 @@
 {
 "en": "firmly",
 "ar": "بحزم",
-"u": null,
+"u": 6,
 "l": null
 },
 {
 "en": "spread",
 "ar": "تنتشر",
-"u": null,
+"u": 6,
 "l": null
 },
 {
 "en": "certificates",
 "ar": "شهادات تقدير",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -2222,7 +2222,7 @@
 {
 "en": "lessons",
 "ar": "حصص",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -2246,7 +2246,7 @@
 {
 "en": "strong",
 "ar": "قوية",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -2258,7 +2258,7 @@
 {
 "en": "longest",
 "ar": "أطول",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -2318,31 +2318,31 @@
 {
 "en": "natural resources",
 "ar": "موارد طبيعية",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "Eastern Desert",
 "ar": "الصحرا الشرقية",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "wisely",
 "ar": "بحكمة",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "grains",
 "ar": "حبوب",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "low",
 "ar": "قليل",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -2372,7 +2372,7 @@
 {
 "en": "save lives",
 "ar": "ينقذوا أرواح",
-"u": null,
+"u": 3,
 "l": null
 },
 {
@@ -2432,7 +2432,7 @@
 {
 "en": "Solar Boat",
 "ar": "المركب الشمسية",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -2456,7 +2456,7 @@
 {
 "en": "amazing",
 "ar": "مذهلة",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -2594,7 +2594,7 @@
 {
 "en": "Lake Nasser",
 "ar": "بحيرة ناصر",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -2690,7 +2690,7 @@
 {
 "en": "bin",
 "ar": "سلة",
-"u": null,
+"u": 3,
 "l": null
 },
 {
@@ -2708,7 +2708,7 @@
 {
 "en": "palm trees",
 "ar": "نخيل",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -2768,7 +2768,7 @@
 {
 "en": "clever",
 "ar": "شاطرين",
-"u": null,
+"u": 2,
 "l": null
 },
 {
@@ -2816,7 +2816,7 @@
 {
 "en": "attraction",
 "ar": "مزار",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -2882,7 +2882,7 @@
 {
 "en": "falcon",
 "ar": "صقر",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -2966,7 +2966,7 @@
 {
 "en": "solar energy",
 "ar": "طاقة شمسية",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -2984,7 +2984,7 @@
 {
 "en": "leaking",
 "ar": "بتسرّب",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -3068,13 +3068,13 @@
 {
 "en": "steel",
 "ar": "صلب",
-"u": null,
+"u": 4,
 "l": null
 },
 {
 "en": "stand in line",
 "ar": "يقف في الطابور",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -3098,7 +3098,7 @@
 {
 "en": "subject",
 "ar": "مادة",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -3152,7 +3152,7 @@
 {
 "en": "university",
 "ar": "جامعة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -3254,13 +3254,13 @@
 {
 "en": "camel",
 "ar": "جمل",
-"u": null,
+"u": 6,
 "l": null
 },
 {
 "en": "park",
 "ar": "حديقة",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -3518,7 +3518,7 @@
 {
 "en": "joy",
 "ar": "فرحة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -3722,7 +3722,7 @@
 {
 "en": "cheerful",
 "ar": "مبتهج / مرح",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -3758,7 +3758,7 @@
 {
 "en": "colorful",
 "ar": "ملوّن/زاهي الألوان",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -3812,7 +3812,7 @@
 {
 "en": "deep",
 "ar": "عميق",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -3866,7 +3866,7 @@
 {
 "en": "engineering",
 "ar": "هندسة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -3920,7 +3920,7 @@
 {
 "en": "fix",
 "ar": "يصلح",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -3962,7 +3962,7 @@
 {
 "en": "golden",
 "ar": "ذهبي",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -3992,7 +3992,7 @@
 {
 "en": "hard",
 "ar": "صعب",
-"u": null,
+"u": 6,
 "l": null
 },
 {
@@ -4076,7 +4076,7 @@
 {
 "en": "land",
 "ar": "أرض / يابسة",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -4094,7 +4094,7 @@
 {
 "en": "learn",
 "ar": "يتعلم",
-"u": null,
+"u": 1,
 "l": null
 },
 {
@@ -4112,7 +4112,7 @@
 {
 "en": "light",
 "ar": "ضوء / نور",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -4172,7 +4172,7 @@
 {
 "en": "medicine",
 "ar": "طب / دواء",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -4226,7 +4226,7 @@
 {
 "en": "noisy",
 "ar": "صاخب",
-"u": null,
+"u": 3,
 "l": null
 },
 {
@@ -4334,7 +4334,7 @@
 {
 "en": "recycling",
 "ar": "إعادة التدوير",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -4364,7 +4364,7 @@
 {
 "en": "rocks",
 "ar": "صخور",
-"u": null,
+"u": 4,
 "l": null
 },
 {
@@ -4496,13 +4496,13 @@
 {
 "en": "swim",
 "ar": "يسبح",
-"u": null,
+"u": 2,
 "l": null
 },
 {
 "en": "symbol",
 "ar": "رمز",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -4622,7 +4622,7 @@
 {
 "en": "unusual",
 "ar": "غير عادي",
-"u": null,
+"u": 5,
 "l": null
 },
 {
@@ -4640,7 +4640,7 @@
 {
 "en": "vision",
 "ar": "رؤية",
-"u": null,
+"u": 5,
 "l": null
 },
 {
