@@ -103,7 +103,9 @@
   }
   function close(){var p=q('#fd-dd'); if(p){p.style.display='none';p.removeAttribute('data-open')}}
   function stripTop(){
-    if(!/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) return;
+    var isGrade=/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'');
+    try{document.body.classList.toggle('fd-grade',isGrade)}catch(e){}
+    if(!isGrade) return;
     // the welcome hero (logo block + illustration) belongs to الرئيسية, not to منهجي
     qa('.fdm-hero,.auth-brand').forEach(function(h){if(h.parentNode)h.parentNode.removeChild(h)});
     qa('.fd-bg').forEach(function(b){b.style.setProperty('background-image','none','important')});

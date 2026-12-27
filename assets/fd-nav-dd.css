@@ -8,3 +8,6 @@ html.dark #fd-dd .fd-dd-head{color:#b9a4ff}
 #fd-dd .fd-dd-item.is-on{background:#efe8ff;font-weight:800;color:#5b36c4}
 html.dark #fd-dd .fd-dd-item.is-on{background:#2b2148;color:#c9b8ff}
 #fd-dd .fd-dd-item:active{background:#e4d9ff}
+body.fd-grade .auth-brand{display:none!important}
+body.fd-grade .fdm-hero{display:none!important}
+body.fd-grade .fd-bg{background-image:none!important}
