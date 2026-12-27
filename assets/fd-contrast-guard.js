@@ -1,0 +1,58 @@
+/* fd-contrast-guard.js — repair: nothing renders light-on-light.
+   On a dark page, any element whose background and text are both light gets a
+   readable text colour; on a light page, the mirror case. Also keeps the last
+   card clear of the bottom tab bar. Display-only, additive. */
+(function(){
+  'use strict';
+  if(window.__fdContrast) return; window.__fdContrast=1;
+  function lum(c){
+    var m=/rgba?\(([^)]+)\)/.exec(c||''); if(!m) return null;
+    var p=m[1].split(',').map(function(x){return parseFloat(x)});
+    if(p.length>3&&p[3]===0) return null;
+    var r=p[0]/255,g=p[1]/255,b=p[2]/255;
+    return 0.2126*r+0.7152*g+0.0722*b;
+  }
+  function bgOf(el){
+    var n=el;
+    while(n&&n!==document.documentElement){
+      var c=getComputedStyle(n).backgroundColor; var l=lum(c);
+      if(l!==null) return l;
+      n=n.parentElement;
+    }
+    return lum(getComputedStyle(document.body).backgroundColor)||1;
+  }
+  function darkPage(){
+    var b=document.body;
+    if(!b) return false;
+    if(/(^|\s)(fd-dark|dark)(\s|$)/.test(b.className)) return true;
+    var l=lum(getComputedStyle(b).backgroundColor);
+    return l!==null && l<0.35;
+  }
+  function fix(){
+    try{
+      var dark=darkPage();
+      var els=document.querySelectorAll('p,li,div,span,td,h1,h2,h3,h4,b,strong,small,label,a,button,summary,figcaption');
+      var n=0;
+      for(var i=0;i<els.length&&n<400;i++){
+        var e=els[i];
+        if(!e.offsetParent) continue;
+        if(e.children.length>2) continue;
+        var t=(e.textContent||'').trim(); if(!t) continue;
+        var cs=getComputedStyle(e);
+        var fg=lum(cs.color); if(fg===null) continue;
+        var bg=bgOf(e);
+        if(dark && bg>0.62 && fg>0.55){ e.style.setProperty('color','#1e1830','important'); n++ }
+        else if(!dark && bg<0.35 && fg<0.45){ e.style.setProperty('color','#f4f1ff','important'); n++ }
+      }
+      // keep the last card clear of the tab bar
+      var bar=document.querySelector('.fd-bar,.fd-bottom,.fdm-bar,nav.fd-nav');
+      var h=bar?Math.round(bar.getBoundingClientRect().height):72;
+      var main=document.getElementById('root')||document.querySelector('main');
+      if(main && !main.getAttribute('data-fdpad')){ main.style.setProperty('padding-bottom',(h+28)+'px','important'); main.setAttribute('data-fdpad','1') }
+      if(window.__fdContrastFixed!==n) window.__fdContrastFixed=n;
+    }catch(e){}
+  }
+  function boot(){setTimeout(fix,1200);setTimeout(fix,2600);setTimeout(fix,5200);setInterval(fix,4000)}
+  addEventListener('hashchange',function(){setTimeout(fix,700)});
+  if(document.readyState!=='loading') boot(); else addEventListener('DOMContentLoaded',boot);
+})();
