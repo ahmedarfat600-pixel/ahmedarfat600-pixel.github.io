@@ -358,7 +358,14 @@
         var b = img.parentNode && img.parentNode.querySelector('.hub-word');
         var k = String((b && b.textContent) || '').toLowerCase();
         var f = map[k];
-        if (f) { img.src = /\.svg$/.test(f) ? '/emoji/' + f : '/emoji/' + f + '.svg'; img.style.display = 'block'; }
+        if (f) {
+          img.src = /\.svg$/.test(f) ? '/emoji/' + f : '/emoji/' + f + '.svg';
+          img.style.setProperty('display', 'block', 'important');
+          img.style.setProperty('width', '56px', 'important');
+          img.style.setProperty('height', '56px', 'important');
+          img.style.setProperty('aspect-ratio', 'auto', 'important');
+          img.style.setProperty('object-fit', 'contain', 'important');
+        }
       });
     } catch (e) {}
   }
