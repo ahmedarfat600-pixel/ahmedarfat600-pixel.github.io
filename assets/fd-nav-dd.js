@@ -106,6 +106,7 @@
     if(!/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) return;
     // the welcome hero (logo block + illustration) belongs to الرئيسية, not to منهجي
     qa('.fdm-hero,.auth-brand').forEach(function(h){if(h.parentNode)h.parentNode.removeChild(h)});
+    qa('.fd-bg').forEach(function(b){b.style.setProperty('background-image','none','important')});
     // 1) the blocks that push the units below the fold: logo block, today's challenge, welcome card
     function hideBlock(test){
       var hit=null;
@@ -197,6 +198,14 @@
   window.__fdNavOpen=open; window.__fdNavClose=close;
   var t=0;
   function boot(){clearTimeout(t);t=setTimeout(function(){try{wire()}catch(e){}},600)}
+  try{
+    var mo=new MutationObserver(function(){try{
+      if(!/^#\/(prim[1-6]|prep[1-3])/.test(location.hash||'')) return;
+      qa('.fdm-hero,.auth-brand').forEach(function(h){if(h.parentNode)h.parentNode.removeChild(h)});
+      qa('.fd-bg').forEach(function(b){if(b.style.backgroundImage!=='none')b.style.setProperty('background-image','none','important')});
+    }catch(e){}});
+    mo.observe(document.body,{childList:true,subtree:true});
+  }catch(e){}
   boot();
   window.addEventListener('hashchange',function(){setTimeout(function(){try{wire()}catch(e){}},700)});
   setInterval(function(){try{pad();collectGrades();stripTop()}catch(e){}},2000);
