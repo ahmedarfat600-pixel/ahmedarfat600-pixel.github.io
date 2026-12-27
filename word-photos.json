@@ -22,5 +22,47 @@
   "lic": "CC BY-SA 4.0",
   "by": "Iifar",
   "src": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+ },
+ "rabbit": {
+  "f": "/img/word/rabbit.jpg",
+  "lic": "CC BY 3.0",
+  "by": "JM Ligero Loarte",
+  "src": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg"
+ },
+ "whale": {
+  "f": "/img/word/whale.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Michaël CATANZARITI",
+  "src": "https://commons.wikimedia.org/wiki/File:Southern_right_whale.jpg"
+ },
+ "jellyfish": {
+  "f": "/img/word/jellyfish.jpg",
+  "lic": "CC BY-SA 2.0",
+  "by": "Dan90266",
+  "src": "https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg"
+ },
+ "eggplant": {
+  "f": "/img/word/eggplant.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Joydeep",
+  "src": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG"
+ },
+ "spoon": {
+  "f": "/img/word/spoon.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Donovan Govan.",
+  "src": "https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg"
+ },
+ "rose": {
+  "f": "/img/word/rose.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Stan Shebs",
+  "src": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg"
+ },
+ "axe": {
+  "f": "/img/word/axe.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "タクナワン",
+  "src": "https://commons.wikimedia.org/wiki/File:Felling_axe.jpg"
  }
 }
