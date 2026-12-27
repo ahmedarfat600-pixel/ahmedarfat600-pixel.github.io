@@ -28,7 +28,7 @@
       var lab=gradeLabel();
       if(lab){
         var c=exact(lab);
-        if(c&&c.getAttribute('aria-pressed')!=='true'&&!c.classList.contains('on')){
+        if(c&&c.getAttribute('aria-pressed')!=='true'&&!c.classList.contains('is-on')&&!c.classList.contains('on')){
           c.click();
           return;              /* let the app register the choice first */
         }
