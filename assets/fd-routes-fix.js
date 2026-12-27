@@ -113,8 +113,15 @@
           var q = list.children[i];
           q.querySelectorAll('.fd-rf-opt').forEach(function (b, j) {
             b.disabled = true;
-            if (j === x.a) b.classList.add('fd-rf-right');
-            else if (ans[i] === j) b.classList.add('fd-rf-wrong');
+            var tag = null;
+            if (j === x.a) { b.classList.add('fd-rf-right'); tag = 'صح'; }
+            else if (ans[i] === j) { b.classList.add('fd-rf-wrong'); tag = 'غلط'; }
+            /* colour is not a label: say it in words too */
+            if (tag) {
+              var old = b.querySelector('.fd-rf-tag'); if (old && old.parentNode) old.parentNode.removeChild(old);
+              var sp = el('span', 'fd-rf-tag', tag);
+              b.appendChild(sp);
+            }
           });
           if (x.why) { var w = q.querySelector('.fd-rf-why'); w.textContent = x.why; w.hidden = false; }
         });

@@ -44,3 +44,8 @@ body.fd-dark .fd-rf-btn.fd-rf-alt,html.dark .fd-rf-btn.fd-rf-alt{color:#b3a8d9;b
 .fd-rf-word img{width:38px;height:38px}
 .fd-rf-more{display:block;margin:14px auto 0}
 @media print{.fd-rf-card{box-shadow:none}.fd-rf-btn{display:none}}
+/* the marking is colour and a word, so it survives colour blindness and a screen reader */
+.fd-rf-opt{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.fd-rf-tag{flex:0 0 auto;font-size:12.5px;font-weight:900;padding:2px 8px;border-radius:999px;line-height:1.5}
+.fd-rf-right .fd-rf-tag{background:#1d9e62;color:#fff}
+.fd-rf-wrong .fd-rf-tag{background:#d64545;color:#fff}
