@@ -12,6 +12,12 @@
   /* lesson label as the book prints it: "3" or a pair "1-2". Junk (0, empty) becomes '' -> غير محدد */
   function pair(a,b){a=+a;b=+b;if(!(a>0))return '';if(!(b>0)||b===a)return String(a);return a+'-'+b}
   function lessonOf(r){
+    var lf=(r&&r.l!==undefined&&r.l!==null)?String(r.l).trim():'';
+    if(lf){
+      var m1=lf.match(/^([0-9]{1,2})\s*(?:[-&و+]|and)\s*([0-9]{1,2})$/i);
+      if(m1){var v1=pair(m1[1],m1[2]);if(v1)return v1}
+      else if(/^[0-9]{1,2}$/.test(lf)&&+lf>0) return String(+lf);
+    }
     var ln=(r&&r.ln!==undefined&&r.ln!==null)?String(r.ln).trim():'';
     if(ln){
       var m2=ln.match(/^([0-9]{1,2})\s*(?:[-&و+]|and)\s*([0-9]{1,2})$/i);
