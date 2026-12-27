@@ -140,10 +140,10 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v921';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v922';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
-<script type="module" crossorigin src="/assets/main-b63737c1.js?v=921"></script>
+<script type="module" crossorigin src="/assets/main-b63737c1.js?v=922"></script>
 
 <script src="/wordcard.js" defer></script>
 <script src="/passagelayout.js" defer></script>
@@ -1441,6 +1441,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var g=grade();
     if(!g||location.hash.indexOf('/words')<0)return;
     if(document.getElementById('ws-res'))return;            /* the grade has its own words page */
+    var done=window.__fdwpDone||'';
     if(done===g&&document.getElementById('fd-wordpage'))return;
     var anchor=document.querySelector('.fcard .fgroup')||document.querySelector('.fcard');
     if(!anchor||!anchor.parentNode)return;
@@ -1450,12 +1451,12 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     fetch('/words-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(rows){
       if(!rows||!rows.length)return;
       if(grade()!==g)return;
-      render(host,rows);done=g;
+      render(host,rows);done=g;window.__fdwpDone=g;
     }).catch(function(){});
   }
   fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
   setInterval(build,1200);
-  window.addEventListener('hashchange',function(){done='';setTimeout(build,600)});
+  window.addEventListener('hashchange',function(){done='';window.__fdwpDone='';setTimeout(build,600)});
   setTimeout(build,1800);
 })();
 </script>
@@ -1550,6 +1551,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     var g=grade();
     if(!g||location.hash.indexOf('/words')<0)return;
     if(document.getElementById('ws-res'))return;            /* the grade has its own words page */
+    var done=window.__fdwpDone||'';
     if(done===g&&document.getElementById('fd-wordpage'))return;
     var anchor=document.querySelector('.fcard .fgroup')||document.querySelector('.fcard');
     if(!anchor||!anchor.parentNode)return;
@@ -1559,12 +1561,12 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
     fetch('/words-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.ok?r.json():null}).then(function(rows){
       if(!rows||!rows.length)return;
       if(grade()!==g)return;
-      render(host,rows);done=g;
+      render(host,rows);done=g;window.__fdwpDone=g;
     }).catch(function(){});
   }
   fetch('/word-icons.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){map=d}).catch(function(){});
   setInterval(build,1200);
-  window.addEventListener('hashchange',function(){done='';setTimeout(build,600)});
+  window.addEventListener('hashchange',function(){done='';window.__fdwpDone='';setTimeout(build,600)});
   setTimeout(build,1800);
 })();
 </script>
