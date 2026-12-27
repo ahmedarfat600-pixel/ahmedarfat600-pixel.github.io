@@ -140,7 +140,7 @@ window.__BOOKFIX=function(){try{
   if(sp){sp.style.setProperty("order","3","important");sp.style.setProperty("margin-top","6px","important")}
   }catch(e){}
  }
-}catch(e){}};</script><script>window.__V='fasluna-v983';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
+}catch(e){}};</script><script>window.__V='fasluna-v984';(function(){var f=window.fetch;window.fetch=function(u,o){try{if(typeof u==='string'&&/\.json(\?|$)/.test(u)&&u.indexOf('v=')<0){u+=(u.indexOf('?')<0?'?':'&')+'v='+window.__V}}catch(e){}return f.call(this,u,o)}})();</script><script>/* map heading: say how many words are actually placed in units and how many have none */
 window.__fdmaphead=function(tot,ucnt,units){var un=0;(units||[]).forEach(function(u){if(!u.n)un+=u.c||0});var placed=tot-un;return "خريطة المنهج: "+tot+" كلمة · "+placed+" في "+ucnt+" وحدات · "+un+" بدون وحدة"};
 </script>
 <script>/* progress chip: finished foundation lessons over the lessons that actually exist */
@@ -1838,16 +1838,15 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       var head=document.createElement('h3');head.className='fd-allcards-h';head.textContent='كتاب المعاصر: '+d.units.length+' وحدات';
       var chips=document.createElement('div');chips.className='hub-chips';chips.setAttribute('data-fdwrapr','1');
       var body=document.createElement('div');body.className='fd-book-body';
+      function dedupeVocab(v){var seen={},list=[],fold=0;(v||[]).forEach(function(w){
+        var k=String(w.en||'').toLowerCase().replace(/\s+/g,' ').trim()+'|'+String(w.ar||'').replace(/\s+/g,' ').trim();
+        if(k!=='|'&&seen[k]){fold++;return}
+        seen[k]=1;list.push(w);
+      });return {list:list,fold:fold}}
       function paint(un){
         body.innerHTML='';
         if(un.vocab&&un.vocab.length){
-          /* the book file repeats a word inside the same unit; draw it once and say how many repeats were folded */
-          var _seen={},_list=[],_fold=0;
-          un.vocab.forEach(function(w){
-            var k=String(w.en||'').toLowerCase().replace(/\s+/g,' ').trim()+'|'+String(w.ar||'').replace(/\s+/g,' ').trim();
-            if(k!=='|'&&_seen[k]){_fold++;return}
-            _seen[k]=1;_list.push(w);
-          });
+          var _d=dedupeVocab(un.vocab),_list=_d.list,_fold=_d.fold;
           var t=document.createElement('h4');t.className='fd-sec-h';t.textContent='كلمات الوحدة ('+_list.length+(_fold?' · '+_fold+' مكرر اتلم':'')+')';body.appendChild(t);
           var grid=document.createElement('div');grid.className='fd-map-body';
           _list.forEach(function(w){
@@ -1882,7 +1881,7 @@ document.addEventListener('input',function(e){if(e.target&&e.target.id==='ws-inp
       d.units.sort(function(a,b){var x=(a.u==null||a.u==='')?0:a.u,y=(b.u==null||b.u==='')?0:b.u;if(x===0)return 1;if(y===0)return -1;return x-y});
       d.units.forEach(function(un,i){
         var b=document.createElement('button');b.type='button';b.className='hub-chip hub-orange'+(i===0?' is-on':'');
-        b.textContent=(un.u||i+1)+' · '+((un.vocab||[]).length);
+        b.textContent=(un.u||i+1)+' · '+dedupeVocab(un.vocab).list.length;
         b.setAttribute('data-u',String(un.u==null?0:un.u));
         b.addEventListener('click',function(){[].forEach.call(chips.children,function(x){x.classList.remove('is-on')});b.classList.add('is-on');paint(un)});
         chips.appendChild(b);
