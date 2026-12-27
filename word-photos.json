@@ -88,5 +88,23 @@
   "lic": "CC BY-SA 3.0",
   "by": "Geof",
   "src": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be,15.365.jpg"
+ },
+ "cow": {
+  "f": "/img/word/cow.jpg",
+  "lic": "CC BY 4.0",
+  "by": "Hayden Soloviev",
+  "src": "https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee,_Quebec.jpg"
+ },
+ "grass": {
+  "f": "/img/word/grass.jpg",
+  "lic": "CC BY 2.0",
+  "by": "Berglund from Richardson, Texas, USA",
+  "src": "https://commons.wikimedia.org/wiki/File:The_Lawn_UVa_2007.jpg"
+ },
+ "jungle": {
+  "f": "/img/word/jungle.jpg",
+  "lic": "CC0",
+  "by": "Bild von bere von awstburg auf Pixabay\n\nhttps://pixabay.com/",
+  "src": "https://commons.wikimedia.org/wiki/File:Chiapas_Rainforest_crop.jpg"
  }
 }
