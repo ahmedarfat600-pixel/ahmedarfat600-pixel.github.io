@@ -29,7 +29,10 @@
       });
       var lab=gradeLabel();
       if(lab){
-        var c=exact(lab);
+        var c=null;
+        var chips=[].slice.call(document.querySelectorAll('button.hub-chip,.hub-chip')).filter(vis);
+        for(var ci=0;ci<chips.length;ci++){ if((chips[ci].textContent||'').trim()===lab){ c=chips[ci]; break } }
+        if(!c) c=exact(lab);
         if(c&&c.getAttribute('aria-pressed')!=='true'&&!c.classList.contains('is-on')&&!c.classList.contains('on')){
           c.click();
           return;              /* let the app register the choice first */
