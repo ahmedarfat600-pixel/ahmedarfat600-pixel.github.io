@@ -843,5 +843,159 @@
   "ln": 142,
   "section": "Correction Notes - Write the correction",
   "no": 3
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 1,
+  "q": "Soha ..... [is] angry yesterday.",
+  "answer": "was",
+  "reason": "ماضي بسيط لوجود [yesterday]",
+  "section": "Practice - correction with reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 2,
+  "q": "We ..... [don't] go on vacation last year.",
+  "answer": "didn't",
+  "reason": "النفي بـ [didn't] مع الماضي البسيط",
+  "section": "Practice - correction with reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 3,
+  "q": "I ..... [am not] at school yesterday.",
+  "answer": "wasn't",
+  "reason": "نستخدم [wasn't] في الماضي البسيط لوجود [yesterday]",
+  "section": "Practice - correction with reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 4,
+  "q": "My mom ..... [makes] cakes last night.",
+  "answer": "made",
+  "reason": "ماضي بسيط لوجود [last]",
+  "section": "Practice - correction with reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 1,
+  "q": "..... [Do] you do your homework yesterday ?",
+  "answer": "Did",
+  "reason": null,
+  "section": "Write the reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 2,
+  "q": "..... [Did] they at home last night ?",
+  "answer": "Were",
+  "reason": null,
+  "section": "Write the reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 3,
+  "q": "They ..... [doesn't] go to school last week.",
+  "answer": "didn't",
+  "reason": null,
+  "section": "Write the reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 4,
+  "q": "They ..... [find] many old tools last month.",
+  "answer": "found",
+  "reason": null,
+  "section": "Write the reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 5,
+  "q": "Lara didn't ..... [had] lunch yesterday.",
+  "answer": "have",
+  "reason": null,
+  "section": "Write the reason",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 1,
+  "q": "They ..... [are] in my class last year.",
+  "answer": null,
+  "reason": "نستخدم [verb to be] في الماضي لوجود [last year]",
+  "section": "Write the correction",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 2,
+  "q": "We ..... [don't] have a good meal last night.",
+  "answer": null,
+  "reason": "نستخدم النفي في الماضي البسيط لوجود [last]",
+  "section": "Write the correction",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 3,
+  "q": "I didn't ..... [drove] to work yesterday.",
+  "answer": null,
+  "reason": "نستخدم [المصدر] بعد [didn't]",
+  "section": "Write the correction",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 4,
+  "q": "Where ..... [do] you find your books yesterday ?",
+  "answer": null,
+  "reason": "ماضي بسيط لوجود [yesterday]",
+  "section": "Write the correction",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
+ },
+ {
+  "u": 5,
+  "l": "",
+  "sb": 228,
+  "no": 5,
+  "q": "We ..... [don't] travel to Aswan in the past.",
+  "answer": null,
+  "reason": "ماضي بسيط لوجود [in the past]",
+  "section": "Write the correction",
+  "source": "El-Moasser Grade 6 Term 1, student book page 228"
  }
 ]
