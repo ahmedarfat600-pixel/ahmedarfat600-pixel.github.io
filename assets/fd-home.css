@@ -456,3 +456,35 @@ body:not(.fd-dark) .hub-subnav{box-shadow:0 16px 0 0 #fff,0 20px 18px -14px rgba
 .fd-dark .hub-q{background:#241a4a!important;border:1px solid rgba(124,92,214,.28)!important;color:#f4efff!important}
 .fd-dark .hub-q *{color:#f4efff!important}
 .fd-dark .hub-q .hub-opt,.fd-dark .hub-q button{background:#2a1d52!important;border:1px solid rgba(124,92,214,.35)!important;color:#f7f3ff!important}
+
+/* ===== UI overlap fix (v919, from Ahmed's screen recording 2026-12-27) =====
+   Symptoms: doubled/garbled text while scrolling or flipping cards, headings
+   clipped under the sticky bars, chip rows clipped at the edges, exercise
+   text overlapping inputs/feedback. Causes fixed here + in index.html:
+   (1) #root page-enter animation used transform, which breaks position:sticky
+       descendants and ghosts old/new content — transform removed in index.html.
+   (2) Sticky stack (nav + subnav) had translucent/no background in places and
+       stale top offsets, so content showed through and headings hid under it.
+   (3) Chip strips are nowrap scroll rows in RTL with no inline padding, so the
+       first/last chips sit half-clipped at the edges.
+   (4) Exercise sheets had overflow:visible forced, letting long question text
+       and feedback paint over the next block. */
+html,body{overflow-x:clip!important}
+.hub-nav2,.hub-subnav{background:#fdfbff!important;isolation:isolate}
+.fd-dark .hub-nav2,.fd-dark .hub-subnav{background:#150e2e!important}
+.hub-nav2{box-shadow:0 1px 0 rgba(20,10,50,.08)!important}
+.hub-subnav{box-shadow:0 6px 14px rgba(20,10,50,.08)!important}
+.hub-nav2-row,.hub-subnav,.hub-chips{scroll-padding-inline:14px!important;padding-inline:6px!important;overscroll-behavior-x:contain}
+.hub-nav2-row>*,.hub-subnav>*,.hub-chips>*{scroll-snap-align:start}
+.fgroup h2,.hub-h,.sec-book-head{scroll-margin-top:calc(var(--fd-top,180px) + 14px)!important}
+.hub-card{overflow:hidden!important;contain:layout paint}
+.hub-card-face{overflow:hidden!important;overflow-wrap:break-word!important;word-break:normal!important;line-height:1.35!important}
+.hub-word,.hub-def{overflow-wrap:break-word!important;word-break:normal!important}
+#fd-book-native .hub-sheet,.hub-sheet{overflow:hidden!important}
+.hub-sheet .hub-qline,.hub-sheet p{line-height:1.75!important;overflow-wrap:break-word}
+.hub-sheet input,.hub-sheet textarea,.hub-sheet .hub-line,.hub-sheet .hub-blank{display:block!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;margin:6px 0 10px!important}
+.hub-sheet .hub-opts{display:grid!important;grid-template-columns:1fr!important;gap:8px!important}
+.hub-sheet .hub-opt{width:100%!important;text-align:start!important;white-space:normal!important;height:auto!important;line-height:1.45!important;padding:10px 14px!important}
+.hub-fb,.hub-why{position:static!important;clear:both!important;line-height:1.6!important;overflow-wrap:break-word}
+.ws-count,.hub-progress{overflow-wrap:break-word!important;line-height:1.6!important}
+img{max-width:100%}
