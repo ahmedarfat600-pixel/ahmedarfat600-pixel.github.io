@@ -20,10 +20,13 @@
   }
   /* in memory only: a fresh visit always shows the sections, and the label can
      never claim the row is open while it is hidden */
-  var isClosed=false;
+  var isClosed=false, touched=false;
   function closed(){return isClosed}
-  function setClosed(v){isClosed=!!v; apply()}
+  function setClosed(v){touched=true; isClosed=!!v; apply()}
   function apply(){
+    /* on load we change nothing: the page renders the sections the way the app
+       renders them, and only a tap on the button or a section changes the row */
+    if(!touched) return;
     var b=btn();
     /* hide the chips themselves, never their row: the «الأقسام» button lives in
        that row and would go with it, leaving no way to open the sections again */
