@@ -5,32 +5,37 @@
 :root{--bg:#fff;--fg:#171226;--mut:#6b6478;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4}
 html.dark{--bg:#140f20;--fg:#f2edff;--mut:#a79fc0;--card:#221a35;--line:#3a2f57;--acc:#8b6bff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:14px 12px 40px}
-h1{font-size:20px;margin:4px 0 6px}
-.sub{color:var(--mut);font-size:14px;margin-bottom:14px}
-h2{font-size:16px;margin:16px 0 8px;color:var(--mut)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
-a.t,div.t{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;font-weight:700;font-size:14.5px}
-a.t{border-color:var(--acc)}
-div.t{opacity:.72}
-div.t span,a.t span{display:block;font-weight:600;font-size:11.5px;margin-top:3px;opacity:.85}
-a.back{display:inline-block;margin-top:18px;color:var(--acc);font-weight:700;text-decoration:none}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 92px}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin:0 -12px 12px;padding:11px 14px;display:flex;align-items:center;gap:10px;justify-content:space-between}
+header h1{font-size:16px;margin:0;font-weight:800}
+header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);white-space:nowrap}
+h2{font-size:15px;margin:16px 0 9px;color:var(--mut);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+a.t{display:block;text-decoration:none;color:inherit;background:var(--card);border:1.6px solid var(--acc);border-radius:14px;padding:14px 13px;font-weight:800;font-size:16px}
+.quiet{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:6px}
+.quiet div{font-size:12.5px;color:var(--mut);background:transparent;border:1px dashed var(--line);border-radius:9px;padding:7px 9px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:space-around;align-items:center;background:var(--card);border-top:1px solid var(--line);padding:8px 4px 10px}
+nav a{flex:1;text-align:center;text-decoration:none;color:var(--mut);font-size:12.5px;font-weight:700;padding:4px 0}
+nav a.on{color:var(--acc)}
+nav a span{display:block;font-size:19px;line-height:1.1}
 </style></head><body>
-<h1>أقسام التأسيس</h1>
-<div class="sub">الخانات اللي عليها إطار بنفسجي بتفتح شاشة فيها محتوى. الباقي لسه بيتحضر ومكتوب عليه قيد الإنشاء، مش لينك بيفتح صفحة فاضية.</div>
+<header><h1>أقسام التأسيس</h1><a href="/foundation">خريطة التأسيس</a></header>
+<p style="color:var(--mut);font-size:14px;margin:0 2px 6px">الشاشات اللي شغالة دلوقتي تحت، ووراها باقي الأقسام اللي لسه بتتحضر.</p>
 <div id="out"></div>
-<a class="back" href="/index.html#/hub">رجوع</a>
+<nav>
+  <a href="/index.html#/"><span>🏠</span>الرئيسية</a>
+  <a href="/index.html#/hub"><span>📚</span>منهجي</a>
+  <a href="/index.html#/games"><span>🎮</span>ألعاب</a>
+  <a class="on" href="/foundation"><span>🎯</span>تأسيس</a>
+  <a href="/index.html#/me"><span>👤</span>أنا</a>
+</nav>
 <script>
 try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
 var SEC=[["lvlmap", "🗺️ خريطة A1–C2", "/foundation"], ["map", "خريطة التعلم", null], ["mission", "🎯 مهمة اليوم", null], ["srs", "🧠 مراجعة ذكية", null], ["exam", "📝 اختبارات", null], ["vis", "🧠 خرائط ورسومات", null], ["letters", "الحروف", "/foundation-basics.html#letters"], ["howread", "إزاي تقرأ", "/foundation-basics.html#howread"], ["sounds", "الأصوات والكلمات", "/foundation-basics.html#sounds"], ["speak", "🎤 تكلم", null], ["grammar", "📚 القواعد", null], ["games", "🎮 ألعاب", "/index.html#/games"], ["vocab", "كلمات بالموضوع والأفعال", "/index.html#/hub"], ["stories", "قصص قصيرة", "/index.html#/hub"], ["listen", "استماع", null], ["shadow", "Shadowing", null], ["write", "كتابة", null], ["hand", "✍️ حسّن خطك", null], ["spl", "🔤 إملاء وتهجئة", null], ["trans", "ترجمة", null], ["numbers", "الأرقام", "/foundation-basics.html#numbers"], ["colors", "الألوان", "/foundation-basics.html#colors"], ["greet", "التحيات", "/foundation-basics.html#greet"], ["sent", "أول جمل", "/foundation-basics.html#sent"], ["quiz", "اختبر نفسك", null], ["dlg", "💬 محادثات", null], ["parw", "📝 اكتب فقرة", null], ["pre", "🧸 حضانة Preschool", null], ["songs", "🎵 أغاني Songs", null], ["spr", "✏️ قواعد الإملاء", null], ["pron", "🔊 النطق", null], ["pk", "🎧 تدريب المستويات", null], ["pvu", "🧩 Phrasal verbs", null], ["idu", "💬 Idioms", null], ["vou", "📚 Vocabulary in Use", null], ["phn", "🔤 الأصوات والنطق", null], ["gru", "📐 Grammar in Use", null], ["cou", "🔗 Collocations in Use", null], ["draw", "🎨 ارسم واتعلم", null], ["fng3", "🎯 تحديات", "/index.html#/games"], ["fng2", "🎮 ألعاب ٢", "/index.html#/games"], ["fng", "🎲 ألعاب جديدة", "/index.html#/games"], ["plan", "🗓️ خطة اليوم", null], ["mb", "🔁 تكرار أخطاء الكورس", null], ["course", "🎓 الكورس", null], ["cert", "🏅 شهادات الأساسيات", null], ["parent", "👨‍🏫 تقرير التقدم", null], ["offline", "📴 بدون إنترنت", null]];
-var out=document.getElementById('out');
 function clean(t){return String(t).replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F\u200D]/gu,'').replace(/\s+/g,' ').trim()}
 SEC=SEC.map(function(s){return [s[0],clean(s[1]),s[2]]});
-function group(title,arr){
-  if(!arr.length)return '';
-  return '<h2>'+title+'</h2><div class="grid">'+arr.map(function(s){
-    return s[2]?('<a class="t" href="'+s[2]+'">'+s[1]+'</a>'):('<div class="t">'+s[1]+'<span>قيد الإنشاء</span></div>');
-  }).join('')+'</div>';
-}
-out.innerHTML=group('شغال دلوقتي',SEC.filter(function(s){return s[2]}))+group('قيد الإنشاء',SEC.filter(function(s){return !s[2]}));
+var live=SEC.filter(function(s){return s[2]}), wait=SEC.filter(function(s){return !s[2]});
+document.getElementById('out').innerHTML=
+  '<h2>شغال دلوقتي ('+live.length+')</h2><div class="grid">'+live.map(function(s){return '<a class="t" href="'+s[2]+'">'+s[1]+'</a>'}).join('')+'</div>'+
+  '<h2>قيد الإنشاء ('+wait.length+')</h2><div class="quiet">'+wait.map(function(s){return '<div>'+s[1]+'</div>'}).join('')+'</div>';
 </script></body></html>
