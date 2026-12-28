@@ -74,14 +74,19 @@ if(!GRADES[G]){
 /* v1210: رابعة's passages and vocabulary tabs were wired for a few minutes to
    elmoasser-passages-prim4.json / elmoasser-vocabulary-prim4.json. Those two files are the
    ministry student book with proposed Arabic, not المعاصر, so the wiring was taken out again.
-   Do not wire them: the المعاصر files for this grade are being built separately. */
+   Do not wire those two files.
+   v1232: the المعاصر vocabulary for رابعة landed as elmoasser-vocabulary-prim4-moasser.json -
+   694 rows, 30 printed pages, and its front matter names the book: "El-Moasser Guide, based on
+   English for Primary Schools, Grade 4, Term 1, Cairo: GPS for Printing, Publishing and
+   Distribution, 2026-2027 (cover: Almotamayzoon)". That is the file wired below, not the ministry one.
+   The passages tab stays unwired until the المعاصر passages file exists. */
 /* per-grade file names: the primary grades were imported under their own names
    (سادسة uses p6), and a couple of tabs have no file for some grades - those tabs are not shown */
 var SRC={
   prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.json',p:'elmoasser-passages-prep1.json',w:'elmoasser-writing-prep1.json',v:'elmoasser-words-prep1.json'},
   prep2:{q:'elmoasser-questions-prep2.json',t:'elmoasser-typed-prep2.json',p:'elmoasser-passages-prep2.json',w:'elmoasser-writing-prep2.json',v:'elmoasser-vocab-prep2.json'},
   prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
-  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json'},
+  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4-moasser.json'},
   prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
   prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
 };
@@ -324,10 +329,16 @@ function render(){
       h=note+'<div class="words">'+list.map(function(r){
         var wv=r.word||r.en||'';
         var g=GRADE?GRADE[norm(wv)]:null;
-        var arw=(r.ar?r.ar:(g&&g.ar?g.ar:''));
+        /* v1232: a row whose own file has no Arabic is shown with no meaning at all, and never
+           borrows one from the grade word list - that would put a meaning on the page the book
+           does not print there. Three rows in رابعة's المعاصر vocabulary are like this because the
+           page was not clean at reading resolution; the note says so in a line, not a paragraph. */
+        var noAr=(r.ar===undefined||r.ar===null||String(r.ar).trim()==='');
+        var arw=noAr?'':(r.ar?r.ar:(g&&g.ar?g.ar:''));
         var pv=posLabel(r.pos||r.kind||'');
         var wp=[];if(r.section)wp.push(esc(r.section));if(r.page)wp.push('صفحة '+esc(r.page));if(r.sb)wp.push('صفحة '+esc(r.sb));
-        return '<div class="w"><b>'+esc(wv)+'</b>'+(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'')+'<small>'+wp.join(' · ')+'</small></div>';
+        var arHtml=noAr?'<span class="arw" style="opacity:.65">المعنى العربي مش مقروء في صورة الصفحة</span>':(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'');
+        return '<div class="w"><b>'+esc(wv)+'</b>'+arHtml+'<small>'+wp.join(' · ')+'</small></div>';
       }).join('')+'</div>';
     }
     out.innerHTML=h;
