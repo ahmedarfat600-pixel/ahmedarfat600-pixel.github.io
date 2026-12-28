@@ -57,6 +57,19 @@ html.dark .ex-opt.is-wrong{border-color:#f87171;color:#f87171}
 .gr-why.no{color:#c0392b}
 html.dark .gr-why.ok{color:#4ade80}
 html.dark .gr-why.no{color:#f87171}
+.rd-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:10px 0}
+.rd-card p{margin:8px 0 0;text-align:left}
+.rd-sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:12px 0}
+.rd-note{color:var(--mut);font-size:13px;margin:6px 0 10px}
+.rd-item{border-top:1px solid var(--line);padding:10px 0}
+.rd-item:first-of-type{border-top:0}
+.rd-l{font-size:12.5px;color:var(--mut);font-weight:700}
+.rd-en{text-align:left}
+.rd-en p{margin:6px 0 0}
+.rd-row{display:flex;gap:8px;margin-top:8px}
+.rd-listen{padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-weight:700;font-size:13.5px}
+.rd-ar{background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:9px 11px;margin-top:8px;font-size:14px}
+.rd-h{font-size:14.5px;margin:16px 0 8px;color:var(--mut);font-weight:800}
 </style></head><body>
 <header><h1 id="ttl">فصلنا</h1><a href="/">الرئيسية</a></header>
 <div id="out"></div>
@@ -461,6 +474,126 @@ function screenExamPrep1(){
   };
   draw();
 }
+/* read: أولى إعدادي's reading screen, ported from the old app. Its three content sources are the
+   curriculum passage (curriculum-prep1-passages.json), the المعاصر passages with audio and
+   translation (elmoasser-reading-prep1-moasser.json, 32 rows, each with its recording in
+   /audio/<au>.mp3) and the book's reading/listening notes (elmoasser-notes-prep1-moasser.json, 38
+   rows). The old screen's «اسمع القطعة» speaks with the device voice; here every listen button plays
+   a recording, and a passage with no recording says «قيد التسجيل» and is disabled. */
+var RCACHE=null, MCACHE=null, NCACHE=null;
+function slugOfText(t){return String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
+function screenRead(g){
+  if(g!=='prep1') return screenOld('#/'+g+'/read');
+  document.title='القراءة · '+NAMES[g]+' · فصلنا';
+  document.getElementById('ttl').textContent='القراءة · '+NAMES[g];
+  navBar('');
+  var out=document.getElementById('out'), unit=1, units=null, moass=null, notes=null, tfAns={}, openAns={}, mcqAns={};
+  function audioBtn(src,label){
+    if(!src) return '<button type="button" class="rd-listen" disabled style="opacity:.6">قيد التسجيل</button>';
+    return '<button type="button" class="rd-listen" data-aud="'+esc(src)+'">'+(label||'اسمع')+'</button>';
+  }
+  function draw(){
+    if(!units){out.innerHTML='<div class="note">بحسب وحدات المنهج...</div>';return}
+    var u=units[unit-1], pa=(RCACHE||{})[String(unit)]||{};
+    var chips=units.map(function(x){return '<button type="button" class="ex-chip'+(x.n===unit?' on':'')+'" data-rd="'+x.n+'">وحدة '+x.n+'</button>'}).join('');
+    var head='<div class="gr-unit"><span class="ex-num" style="flex:0 0 26px;height:26px">'+u.n+'</span><div><strong dir="ltr" style="display:block;text-align:left">'+esc(u.title)+'</strong><div style="font-size:13.5px;color:var(--mut)">'+esc(u.titleAr)+'</div></div></div>';
+    /* 1. the curriculum passage, with its own recording if one exists */
+    var pSlug=slugOfText(pa.passage||'');
+    var pAudio=(typeof AUDIDX!=='undefined'&&AUDIDX&&AUDIDX[pSlug])?'/words/'+pSlug+'.mp3':null;
+    var passage='<div class="rd-card" dir="ltr"><strong>'+esc(pa.title||'')+'</strong><p>'+esc(pa.passage||'')+'</p></div>'+
+      '<div style="margin:8px 0 14px">'+audioBtn(pAudio,'اسمع القطعة')+'</div>';
+    /* 2. المعاصر passages for this unit, each with its recording and its translation */
+    var mrows=(moass||[]).filter(function(r){return r.u===unit});
+    var mSec='';
+    if(mrows.length){
+      mSec='<div class="rd-sec"><strong>قطع كتاب المعاصر (مع الصوت والترجمة)</strong>'+
+        '<p class="rd-note">قطع القراءة والاستماع بتاعة الوحدة، معاد صياغتها باختصار. اضغط تشغيل للاستماع وزر الترجمة للعربي.</p>'+
+        mrows.map(function(r,i){
+          var id='m'+unit+'-'+i;
+          return '<div class="rd-item"><div class="rd-l">'+esc(r.l||'')+'</div>'+
+            '<div class="rd-en" dir="ltr"><strong>'+esc(r.q||'')+'</strong><p>'+esc(r.a||'')+'</p></div>'+
+            '<div class="rd-row">'+audioBtn('/audio/'+r.au+'.mp3','اسمع')+'<button type="button" class="rd-listen" data-tr="'+id+'">الترجمة</button></div>'+
+            '<div class="rd-ar" id="'+id+'" hidden>'+esc(r.ar||'')+'</div></div>';
+        }).join('')+'</div>';
+    }
+    /* 3. the book's reading and listening notes */
+    var nrows=(notes||[]).filter(function(r){return r.u===unit});
+    var nSec='';
+    if(nrows.length){
+      nSec='<div class="rd-sec"><strong>ملاحظات الكتاب (General Notes on Reading and Listening)</strong>'+
+        '<p class="rd-note">كلمات مقارنة، تراكيب، تعبيرات وحروف جر، وبناء الكلمات من صفحات الملاحظات في الكتاب.</p>'+
+        nrows.map(function(r,i){
+          var id='n'+unit+'-'+i;
+          return '<div class="rd-item"><div class="rd-en" dir="ltr"><strong>'+esc(r.q||'')+'</strong><p>'+esc(r.a||'')+'</p></div>'+
+            '<div class="rd-row"><button type="button" class="rd-listen" data-tr="'+id+'">الترجمة</button></div>'+
+            '<div class="rd-ar" id="'+id+'" hidden>'+esc(r.ar||'')+'</div></div>';
+        }).join('')+'</div>';
+    }
+    /* 4. the questions on the passage */
+    var qSec='';
+    if(pa.tf){
+      qSec+='<h3 class="rd-h">١. صح أو غلط (True / False)</h3>'+pa.tf.map(function(r,i){
+        var p=tfAns[i];
+        var btns=[true,false].map(function(v){
+          var cls=p===undefined?'':(v===r.a?' is-right':(v===p?' is-wrong':''));
+          return '<button type="button" class="ex-opt'+cls+'" data-tf="'+i+'" data-v="'+(v?'1':'0')+'"'+(p===undefined?'':' disabled')+'>'+(v?'True':'False')+'</button>';
+        }).join('');
+        return '<div class="ex-q"><div class="ex-en" dir="ltr">'+esc(r.s)+'</div><div class="ex-opts">'+btns+'</div>'+
+          (p===undefined?'':'<p class="gr-why '+(p===r.a?'ok':'no')+'">'+esc(r.why||'')+'</p>')+'</div>';
+      }).join('');
+      qSec+='<h3 class="rd-h">٢. اختار الإجابة (Choose)</h3>'+pa.mcq.map(function(r,i){
+        var k=ksh(r.options,r.a,'m'+unit+i), p=mcqAns['c'+i];
+        return '<div class="ex-q"><div class="ex-en" dir="ltr">'+esc(r.q)+'</div><div class="ex-opts">'+k.options.map(function(o,d){
+          var cls=p===undefined?'':(d===k.a?' is-right':(d===p?' is-wrong':''));
+          return '<button type="button" class="ex-opt'+cls+'" data-mc="c'+i+'" data-o="'+d+'"'+(p===undefined?'':' disabled')+'>'+esc(o)+'</button>';
+        }).join('')+'</div></div>';
+      }).join('');
+      qSec+='<h3 class="rd-h">٣. جاوب (Answer)</h3>'+pa.open.map(function(r,i){
+        var sh=openAns[i];
+        return '<div class="ex-q"><div class="ex-en" dir="ltr">'+esc(r.q)+'</div>'+
+          '<button type="button" class="ex-opt" data-op="'+i+'" style="margin-top:6px">'+(sh?'اخفي الإجابة':'فكر وبعدين اضغط')+'</button>'+
+          (sh?'<p class="gr-why ok" dir="ltr">'+esc(r.a)+'</p>':'')+'</div>';
+      }).join('');
+      qSec+='<h3 class="rd-h">٤. لاقي الغلطة (Find the mistake)</h3>'+pa.mistakes.map(function(r,i){
+        var k=ksh(r.options,r.a,'k'+unit+i), p=mcqAns['k'+i];
+        return '<div class="ex-q"><div class="ex-en" dir="ltr"><span style="text-decoration:underline wavy #c0392b">'+esc(r.wrong)+'</span></div><div class="ex-opts">'+k.options.map(function(o,d){
+          var cls=p===undefined?'':(d===k.a?' is-right':(d===p?' is-wrong':''));
+          return '<button type="button" class="ex-opt'+cls+'" data-mc="k'+i+'" data-o="'+d+'"'+(p===undefined?'':' disabled')+'>'+esc(o)+'</button>';
+        }).join('')+'</div></div>';
+      }).join('');
+      if(pa.dialog){
+        var dk=ksh(pa.dialog.options,pa.dialog.a,'d'+unit), dp=mcqAns['d'];
+        qSec+='<h3 class="rd-h">٥. كمّل الحوار (Complete the dialogue)</h3><div class="ex-q"><div class="ex-en" dir="ltr">'+
+          (pa.dialog.lines||[]).map(function(l){return '<div>'+esc(l)+'</div>'}).join('')+'</div><div class="ex-opts">'+dk.options.map(function(o,d){
+            var cls=dp===undefined?'':(d===dk.a?' is-right':(d===dp?' is-wrong':''));
+            return '<button type="button" class="ex-opt'+cls+'" data-mc="d" data-o="'+d+'"'+(dp===undefined?'':' disabled')+'>'+esc(o)+'</button>';
+          }).join('')+'</div></div>';
+      }
+      if(pa.writing) qSec+='<div class="rd-sec"><strong>اكتب</strong><p>'+esc(pa.writing.task)+'</p><ul>'+(pa.writing.tips||[]).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></div>';
+    }
+    out.innerHTML='<h2>قطعة القراءة وأنواع الأسئلة</h2><div class="ex-chips">'+chips+'</div>'+head+passage+mSec+nSec+qSec;
+  }
+  out.onclick=function(e){
+    var t=e.target.closest?e.target.closest('button'):null; if(!t) return;
+    var rd=t.getAttribute('data-rd'); if(rd){unit=+rd;tfAns={};openAns={};mcqAns={};draw();return}
+    var tr=t.getAttribute('data-tr'); if(tr){var el=document.getElementById(tr); if(el){var hid=el.hasAttribute('hidden'); if(hid)el.removeAttribute('hidden'); else el.setAttribute('hidden',''); t.textContent=hid?'اخفي الترجمة':'الترجمة'} return}
+    var aud=t.getAttribute('data-aud');
+    if(aud){ try{ var a=new Audio(aud); a.play(); t.textContent='إيقاف'; a.onended=function(){t.textContent='اسمع'} }catch(err){} return }
+    var tf=t.getAttribute('data-tf'); if(tf!==null){var i=+tf; if(tfAns[i]!==undefined)return; tfAns[i]=(t.getAttribute('data-v')==='1'); draw(); return}
+    var op=t.getAttribute('data-op'); if(op!==null){var j=+op; openAns[j]=!openAns[j]; draw(); return}
+    var mc=t.getAttribute('data-mc'); if(mc!==null){ if(mcqAns[mc]!==undefined)return; mcqAns[mc]=+t.getAttribute('data-o'); draw(); return}
+  };
+  function load(){
+    var need=[];
+    if(!RCACHE) need.push(fetch('/curriculum-prep1-passages.json').then(function(r){return r.json()}).then(function(d){RCACHE=d||{}}));
+    if(!UCACHE) need.push(fetch('/curriculum-prep1-units.json').then(function(r){return r.json()}).then(function(d){UCACHE=d||[]}));
+    if(!MCACHE) need.push(fetch('/elmoasser-reading-prep1-moasser.json').then(function(r){return r.json()}).then(function(d){MCACHE=d||[]}));
+    if(!NCACHE) need.push(fetch('/elmoasser-notes-prep1-moasser.json').then(function(r){return r.json()}).then(function(d){NCACHE=d||[]}));
+    Promise.all(need.concat([passageAudio()])).then(function(){units=UCACHE;moass=MCACHE;notes=NCACHE;draw()})
+      .catch(function(){out.innerHTML='<div class="note">مش قادر أحمّل شاشة القراءة.</div>'});
+  }
+  load();
+}
 function route(){
   var h=location.hash||'#/';
   if(h==='#/grades') return screenGrades();
@@ -477,6 +610,8 @@ function route(){
   if(sh&&EXAM[sh[1]]) return screenSheet(sh[1]);
   var gr=/^#\/(prep[123]|prim[4-6])\/grammar$/.exec(h);
   if(gr&&gr[1]==='prep1') return screenGrammar(gr[1]);
+  var rdr=/^#\/(prep[123]|prim[4-6])\/read$/.exec(h);
+  if(rdr&&rdr[1]==='prep1') return screenRead(rdr[1]);
   var pw=/^#\/(prim[1-3])$/.exec(h);
   if(pw) return screenWords(pw[1]);   /* prim1-prim3 land on the words screen today */
   screenOld(h);
