@@ -86,12 +86,20 @@ var W={rows:[],unit:'all',grade:'',audio:{}};
 var AU=null;
 /* v1220: the recorded mp3 is the voice; the device voice is only a fallback for a word with no
    recording, and words that fall back are listed on the screen instead of passing silently. */
+function tts(w){try{var u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);window.__voice='tts'}catch(e){window.__voice='none'}}
 function speak(w){
   var path=W.audio[w];
   if(path){
-    try{ if(!AU)AU=new Audio(); AU.pause(); AU.src=path; AU.currentTime=0; var pr=AU.play(); if(pr&&pr.catch)pr.catch(function(){}); return 'mp3'; }catch(e){}
+    try{
+      if(!AU){AU=new Audio()}
+      AU.onerror=function(){tts(w)};
+      AU.pause(); AU.src=path; AU.currentTime=0;
+      var pr=AU.play();
+      if(pr&&pr.catch)pr.catch(function(){tts(w)});
+      window.__voice='mp3'; return 'mp3';
+    }catch(e){}
   }
-  try{var u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);return 'tts'}catch(e){return 'none'}
+  tts(w); return 'tts';
 }
 function renderWords(){
   var rows=W.rows, unit=W.unit;
