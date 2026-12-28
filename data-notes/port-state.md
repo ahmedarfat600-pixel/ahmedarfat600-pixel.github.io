@@ -50,3 +50,11 @@ Both lifted from the bundle as pure literals (no functions in the extracted text
 - **The decision (main's, 29 Dec):** precache the shell, the 47 content JSONs, the passages and the illustration manifest; a pupil's own grade's word clips arrive through a deliberate download button on that grade's words screen, not a silent runtime cache, because a browser evicts under storage pressure.
 - **Settled cold-install figure, parts next to the sum:** JSON 6.73 + passage clips 9.32 + illustration manifest 4.96 + pages 0.32 + the read screen's 32 recordings 6.36 = **27.69 MB**. The read clips are in because the read screen is a wired route and a listen button that needs data is the fault we are removing.
 - Deliberate per-grade download: 0.4 to 6.0 MB (أولى إعدادي 6.0, تانية إعدادي 2.5, تالتة إعدادي 2.6, أولى ابتدائي 0.7, تانية ابتدائي 0.4, تالتة ابتدائي 0.4, رابعة 1.3, خامسة 4.0, سادسة 4.3).
+
+## سادسة's two book files (measured 29 Dec, 00:26)
+The book screen reads files, never the bundle:
+- «أسئلة الاختيار» → `elmoasser-questions-p6.json`: 1,130 rows, **530 with options**; the other 600 are short-answer 278, write 133, untagged 171, punctuation 18, each rendered as «سؤال مكتوب، مش اختيار من متعدد» with the answer on reveal.
+- «تمارين مكتوبة» → `elmoasser-typed-p6.json`: 429 rows, **0 with options**, units 2:117, 3:162, 4:34, 5:115, 6:1, **no unit 1**; the unit-6 row is a cloze passage tagged `text`, not an exercise.
+- Distinct printed pages: written file 69, multiple-choice file 133.
+- The bundle's 2,588 سادسة questions are the **exam** screen's bank (`P6X` → `exam-bank-prim6.json`): units 1:648, 2:469, 3:495, 4:444, 5:451, 6:81.
+Conclusion for the morning report: MCQ coverage is broad; the written-answer dimension is 429 rows over units 2-6 with nothing for unit 1. Incomplete in one dimension, not an empty unit.
