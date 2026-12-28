@@ -53,7 +53,7 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 <div id="out"></div>
 <script>
 try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
-var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
+var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
 var G=(function(){var m=/[?&]g=([a-z0-9]+)/i.exec(location.search);return m?m[1].toLowerCase():'prep1'})();
 /* v1180: an unsupported grade must never silently show another grade's book */
 if(!GRADES[G]){
@@ -67,14 +67,18 @@ if(!GRADES[G]){
   document.getElementById('out').innerHTML='<div class="item">شاشة الكتاب دلوقتي بتعرض أولى وتانية وتالتة إعدادي بس. ارجع لصفحة الصف من اللينك فوق.</div>';
   throw new Error('unsupported grade: '+G);
 }
-var VOCAB={prep1:'elmoasser-words-prep1.json',prep2:'elmoasser-vocab-prep2.json',prep3:'elmoasser-vocab-prep3.json'};
-var FILES={
-  q:{file:'/elmoasser-questions-'+G+'.json',label:'أسئلة الاختيار'},
-  t:{file:'/elmoasser-typed-'+G+'.json',label:'تمارين مكتوبة'},
-  p:{file:'/elmoasser-passages-'+G+'.json',label:'قطع'},
-  w:{file:'/elmoasser-writing-'+G+'.json',label:'كتابة'},
-  v:{file:'/'+VOCAB[G],label:'كلمات'}
+/* per-grade file names: the primary grades were imported under their own names
+   (سادسة uses p6), and a couple of tabs have no file for some grades - those tabs are not shown */
+var SRC={
+  prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.json',p:'elmoasser-passages-prep1.json',w:'elmoasser-writing-prep1.json',v:'elmoasser-words-prep1.json'},
+  prep2:{q:'elmoasser-questions-prep2.json',t:'elmoasser-typed-prep2.json',p:'elmoasser-passages-prep2.json',w:'elmoasser-writing-prep2.json',v:'elmoasser-vocab-prep2.json'},
+  prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
+  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json'},
+  prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
+  prim6:{q:'elmoasser-questions-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
 };
+var LABELS={q:'أسئلة الاختيار',t:'تمارين مكتوبة',p:'قطع',w:'كتابة',v:'كلمات'};
+var FILES={};(function(){var m=SRC[G]||{};Object.keys(LABELS).forEach(function(k){if(m[k])FILES[k]={file:'/'+m[k],label:LABELS[k]}})})();
 document.title='كتاب '+GRADES[G]+' — المعاصر · فصلنا';
 document.getElementById('ttl').textContent='كتاب '+GRADES[G]+' — المعاصر';
 document.getElementById('back').href='/index.html#/'+G;
@@ -114,6 +118,7 @@ function key(r){
   return c?c:unitKey(r)
 }
 function label(k){
+  if(k==='u0') return 'بدون وحدة';
   if(k.charAt(0)==='u') return 'وحدة '+k.slice(1);
   if(k==='R1') return 'مراجعة 1';
   if(k==='R2') return 'مراجعة 2';
@@ -154,9 +159,12 @@ function counts(rows){
   order.sort(function(a,b){ return rankOf(a)-rankOf(b)||a.localeCompare(b) });
   return {per:per,order:order};
 }
+var renderSeq=0;
 function render(){
+  var mine=++renderSeq;
   var pre=(cur==='v')?gradeList():Promise.resolve(null);
   pre.then(function(){return load(cur)}).then(function(rows){
+    if(mine!==renderSeq) return;
     var nm={}; rows.forEach(function(r){var n=storyName(r);if(n)nm[n]=1});
     storyMulti=Object.keys(nm).length>1;
     var c=counts(rows), chips=document.getElementById('chips'), out=document.getElementById('out');
@@ -234,13 +242,15 @@ function render(){
       else { note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب زي ما هي مطبوعة بالإنجليزي ('+rows.length+' كلمة). '+
         matched+' منها ليها معنى عربي في قائمة كلمات الصف ('+(GRADE&&GRADE.__count?GRADE.__count:'')+' كلمة) وبنعرضه جنبها؛ الباقي إنجليزي بس زي الكتاب.</div>' }
       h=note+'<div class="words">'+list.map(function(r){
-        var g=GRADE?GRADE[norm(r.word)]:null;
+        var wv=r.word||r.en||'';
+        var g=GRADE?GRADE[norm(wv)]:null;
         var arw=(r.ar?r.ar:(g&&g.ar?g.ar:''));
-        return '<div class="w"><b>'+esc(r.word)+'</b>'+(arw?'<span class="arw">'+esc(arw)+(r.pos?' · '+esc(r.pos):'')+'</span>':'')+'<small>'+esc(r.section||'')+(r.page?' · صفحة '+esc(r.page):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</small></div>';
+        var pv=r.pos||r.kind||'';
+        return '<div class="w"><b>'+esc(wv)+'</b>'+(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'')+'<small>'+esc(r.section||'')+(r.page?' · صفحة '+esc(r.page):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</small></div>';
       }).join('')+'</div>';
     }
     out.innerHTML=h;
-  }).catch(function(){document.getElementById('sum').textContent='تعذر تحميل البيانات';document.getElementById('out').innerHTML=''});
+  }).catch(function(){if(mine!==renderSeq)return;document.getElementById('sum').textContent='تعذر تحميل البيانات';document.getElementById('out').innerHTML=''});
 }
 var TABS=Object.keys(FILES).map(function(k){return '<button type="button" data-k="'+k+'">'+FILES[k].label+'</button>'}).join('');
 document.getElementById('tabs').innerHTML=TABS;
