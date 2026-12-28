@@ -58,8 +58,38 @@
     fixCrumb();
     var n=0, t=setInterval(function(){ fixCrumb(); if(++n>25) clearInterval(t) },200);
   }
+
+  /* v1152: a non-grade route must not wear the grade you came from. */
+  var ROUTENAMES={games:'الألعاب',dictionary:'القاموس',hub:'أقسام التأسيس',mock:'الامتحانات',lessons:'أسئلة الكتاب',sheet:'ورقة الأسئلة',timed:'امتحان مؤقت',foundations:'التأسيس'};
+  function fixCrumbAny(){
+    var m=/(?:^|#\/)([a-z0-9]+)(?:\/|$)/.exec(location.hash||'');
+    var slug=m?m[1]:'';
+    if(!slug||NAMES[slug]) return;
+    var want=ROUTENAMES[slug]; if(!want) return;
+    var gradeNames=Object.keys(NAMES).map(function(k){return NAMES[k]});
+    var nodes=document.querySelectorAll('.fdm-crumb,.fd-crumb,.fd-breadcrumb');
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      if(el.getAttribute('data-fd-crumb')===want) continue;
+      var w=document.createTreeWalker(el,4,null), n=null, changed=false;
+      while((n=w.nextNode())){
+        var v=n.nodeValue||'';
+        for(var j=0;j<gradeNames.length;j++){
+          if(v.indexOf(gradeNames[j])>=0){ v=v.split(gradeNames[j]).join(want); changed=true }
+        }
+        if(v!==n.nodeValue) n.nodeValue=v;
+      }
+      if(changed) el.setAttribute('data-fd-crumb',want);
+    }
+  }
+  function watchAny(){
+    fixCrumbAny();
+    var n=0,t=setInterval(function(){ fixCrumbAny(); if(++n>20) clearInterval(t) },200);
+  }
   var g=pick();
   if(g) boot(g);
+  window.addEventListener('hashchange',watchAny);
+  watchAny();
   document.addEventListener('click',function(e){
     var b=e.target&&e.target.closest?e.target.closest('button.hub-chip'):null;
     if(!b) return;
