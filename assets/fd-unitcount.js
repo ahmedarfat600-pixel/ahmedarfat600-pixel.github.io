@@ -23,13 +23,13 @@
     return cntCache[f].then(function(d){
       if(!d) return null;
       var rows=Array.isArray(d)?d:(d.words||[]);
-      var total=rows.length,inU=0,rev=0,home=0;
+      var total=rows.length,inU=0,rev=0,home=0,grps={};
       rows.forEach(function(r){
         var u=+r.u;
-        if(r.u===''||r.u===null||r.u===undefined||isNaN(u)||u===0){home++;return}
+        if(r.u===''||r.u===null||r.u===undefined||isNaN(u)||u===0){home++;if(r.grp)grps[r.grp]=(grps[r.grp]||0)+1;return}
         if(u>=1&&u<=6) inU++; else rev++;
       });
-      return {total:total,inUnits:inU,reviews:rev,home:home};
+      return {total:total,inUnits:inU,reviews:rev,home:home,grps:grps};
     });
   }
   function relabel(){
@@ -56,9 +56,14 @@
         h.style.setProperty('height','auto','important');
         var card=h.closest('.fdm-card')||h.parentElement;
         if(card){card.style.setProperty('height','auto','important');card.style.setProperty('max-height','none','important');card.style.setProperty('overflow','visible','important')}
+        var order=['مراجعة 1','مراجعة 2','القصة 1','القصة 2','كلمات من تمارين الكتاب','كلمات مش في الكتاب','كلمات من صفحات الملحق'];
+        var extra='';
+        order.forEach(function(k){ if(c.grps&&c.grps[k]) extra+=' · '+c.grps[k]+' '+k });
+        var otherHome=c.home;
+        if(c.grps){Object.keys(c.grps).forEach(function(k){otherHome-=c.grps[k]})}
+        if(otherHome>0) extra+=' · '+otherHome+' '+wordless;
         h.textContent='خريطة المنهج (ملف الكلمات): '+c.total+' كلمة · '+c.inUnits+' في 6 وحدات'
-          +(c.reviews?(' · '+c.reviews+' في المراجعات'):'')
-          +(c.home?(' · '+c.home+' '+wordless):'');
+          +(c.reviews?(' · '+c.reviews+' في المراجعات'):'')+extra;
       });
     });
   }
