@@ -34,6 +34,22 @@ html.dark .ex-opt.is-wrong{border-color:#f87171;color:#f87171}
 .ex-score{background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:13px;text-align:center;font-weight:800;margin:6px 0 10px}
 .ex-score span{display:block;font-weight:600;font-size:13.5px;color:var(--mut);margin-top:4px}
 .ex-go{margin-top:12px;width:100%;padding:13px;border-radius:14px;border:1.6px solid var(--acc);background:var(--card);color:inherit;font:inherit;font-weight:800}
+@media print{
+ body{background:#fff!important;color:#000!important;padding:0;margin:0}
+ header,nav{display:none!important}
+ #out>*:not(#ws-print){display:none!important}
+ #ws-print{display:block!important;background:#fff!important;color:#000!important;padding:0!important;margin:0!important;border:0!important}
+ #ws-print .ws-card{break-inside:avoid;page-break-inside:avoid}
+ #ws-print .ws-key{break-before:page;page-break-before:always}
+}
+.ws-card{margin:0 0 12px}
+.ws-num{display:inline-block;min-width:20px;font-weight:800}
+.ws-opts{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:4px}
+#ws-print{background:#fff;color:#000;padding:12px;margin-top:10px;border-radius:8px}
+#ws-print h3{margin:0 0 4px;text-align:center;font-size:17px}
+#ws-print .ws-box{display:flex;justify-content:space-between;margin:6px 0 14px;font-size:14px}
+#ws-print .ws-key h3{margin-top:18px}
+#ws-print .ws-key div{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
 </style></head><body>
 <header><h1 id="ttl">فصلنا</h1><a href="/">الرئيسية</a></header>
 <div id="out"></div>
@@ -256,6 +272,63 @@ function screenExam(g){
   };
   draw();
 }
+/* sheet: the printable worksheet, ported from the old screen. Same bank as the exam, same
+   options (units, 10/20/30 questions, optional answer-key page). The printed page is white with
+   black text and nothing else from the app - the screen around it is not printed. */
+var SHEETNOTE={prep2:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF من أسئلة كتاب المعاصر (اختيار من متعدد، والإجابات من مفتاح دليل المعلم). اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.',
+ prep3:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF من أسئلة كتاب المعاصر (اختيار من متعدد، والإجابات من مفتاح دليل المعلم). اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.',
+ prim6:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF من أسئلة أصلية على كلمات الوحدات (اختيار من متعدد). اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.'};
+var SHEETTITLE={prep2:'English Worksheet - Prep 2',prep3:'English Worksheet - Prep 3',prim6:'English Worksheet - Primary 6'};
+function screenSheet(g){
+  var cfg=EXAM[g]; if(!cfg) return screenOld('#/'+g+'/sheet');
+  document.title='ورقة عمل '+NAMES[g]+' · فصلنا';
+  document.getElementById('ttl').textContent='ورقة عمل '+NAMES[g];
+  navBar('');
+  var out=document.getElementById('out'), sel=[1,2,3,4,5,6], cnt=20, key=true, qs=null;
+  var L4=['A','B','C','D','E'];
+  function draw(){
+    var chips=[1,2,3,4,5,6].map(function(n){return '<button type="button" class="ex-chip'+(sel.indexOf(n)>=0?' on':'')+'" data-u="'+n+'">وحدة '+n+'</button>'}).join('');
+    var cnts=[10,20,30].map(function(c){return '<button type="button" class="ex-chip'+(cnt===c?' on':'')+'" data-c="'+c+'">'+c+' سؤال</button>'}).join('');
+    var paper='';
+    if(qs){
+      var cards=qs.map(function(m,i){
+        var opts=m.o.map(function(o,d){return '<span>( '+L4[d]+' ) '+esc(o)+'</span>'}).join('');
+        return '<div class="ws-card" dir="ltr" style="text-align:left"><div><span class="ws-num">'+(i+1)+'.</span> '+esc(m.q)+'</div><div class="ws-opts">'+opts+'</div></div>';
+      }).join('');
+      var ans=key?'<div class="ws-key" dir="ltr" style="text-align:left"><h3>Answer Key</h3><div>'+qs.map(function(m,i){return '<span>'+(i+1)+' - '+L4[m.a]+'</span>'}).join('')+'</div></div>':'';
+      paper='<button type="button" class="ex-go" id="wsprint" style="margin:12px 0 0">اطبع / احفظ PDF</button>'+
+        '<div id="ws-print"><h3 dir="ltr">'+esc(SHEETTITLE[g])+'</h3>'+
+        '<div class="ws-box" dir="ltr"><span>Name: ____________________</span><span>Date: ____ / ____ / ______</span></div>'+
+        cards+ans+'</div>';
+    }
+    out.innerHTML='<h2>ورقة عمل للطباعة / PDF</h2><div class="note" style="margin-bottom:10px">'+esc(SHEETNOTE[g])+'</div>'+
+      '<div class="ex-chips">'+chips+'</div><div class="ex-chips" style="margin-top:8px">'+cnts+'</div>'+
+      '<label style="display:flex;gap:8px;align-items:center;margin:12px 0;font-size:14px"><input type="checkbox" id="wskey"'+(key?' checked':'')+'> اطبع صفحة مفتاح الإجابة</label>'+
+      '<button type="button" class="ex-go" id="wsgo">'+(qs?'ورقة جديدة':'اعمل الورقة')+'</button>'+paper;
+  }
+  function make(){
+    var go=function(all){
+      var pool=all.filter(function(r){return notListening(r)&&sel.indexOf(r.u)>=0});
+      qs=shuf(pool.slice()).slice(0,cnt).map(function(r){
+        var opts=shuf(r.o.map(function(o,i){return {o:o,i:i}}));
+        return {q:r.q,o:opts.map(function(x){return x.o}),a:opts.map(function(x){return x.i}).indexOf(r.a)};
+      });
+      draw();
+    };
+    if(EXCACHE[g]) return go(EXCACHE[g]);
+    fetch('/'+cfg.f).then(function(r){return r.json()}).then(function(a){EXCACHE[g]=a||[];go(EXCACHE[g])})
+      .catch(function(){out.innerHTML='<div class="note">مش قادر أحمّل أسئلة الورقة.</div>'});
+  }
+  out.onclick=function(e){
+    var t=e.target.closest?e.target.closest('button'):null; if(!t) return;
+    var u=t.getAttribute('data-u'); if(u){var n=+u,k=sel.indexOf(n); if(k>=0)sel.splice(k,1); else sel.push(n); sel.sort(); draw(); return}
+    var c=t.getAttribute('data-c'); if(c){cnt=+c; draw(); return}
+    if(t.id==='wsgo'){ if(sel.length) make(); return }
+    if(t.id==='wsprint'){ window.print(); return }
+  };
+  out.onchange=function(e){ if(e.target&&e.target.id==='wskey'){key=e.target.checked; draw()} };
+  draw();
+}
 function route(){
   var h=location.hash||'#/';
   if(h==='#/grades') return screenGrades();
@@ -267,6 +340,8 @@ function route(){
   if(pa&&PASSFILE[pa[1]]) return screenPassages(pa[1]);
   var ex=/^#\/(prep[123]|prim[4-6])\/exam$/.exec(h);
   if(ex&&EXAM[ex[1]]) return screenExam(ex[1]);
+  var sh=/^#\/(prep[123]|prim[4-6])\/sheet$/.exec(h);
+  if(sh&&EXAM[sh[1]]) return screenSheet(sh[1]);
   var pw=/^#\/(prim[1-3])$/.exec(h);
   if(pw) return screenWords(pw[1]);   /* prim1-prim3 land on the words screen today */
   screenOld(h);
