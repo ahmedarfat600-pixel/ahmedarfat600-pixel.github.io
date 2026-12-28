@@ -395,6 +395,72 @@ function screenGrammar(g){
   if(UCACHE){units=UCACHE;draw();}
   else fetch('/curriculum-prep1-units.json').then(function(r){return r.json()}).then(function(a){UCACHE=a||[];units=UCACHE;draw()}).catch(function(){out.innerHTML='<div class="note">مش قادر أحمّل القواعد.</div>'});
 }
+/* exam for أولى إعدادي: the old screen does not draw from a question bank, it assembles ten questions
+   from the curriculum - each selected unit's practice quiz, its passage MCQs (labelled with the
+   passage title), its "find the correct sentence" mistakes, and its dialogue - with a why line on
+   each. The data is the two curriculum files lifted out of the bundle, so the questions and the why
+   lines are the old screen's own. Units 3, 4 and 5 start selected, as the old screen starts them
+   (its note: that is the announced November exam). */
+var PCACHE=null;
+function screenExamPrep1(){
+  var g='prep1';
+  document.title='امتحان '+NAMES[g]+' · فصلنا';
+  document.getElementById('ttl').textContent='امتحان '+NAMES[g];
+  navBar('');
+  var out=document.getElementById('out'), sel=[3,4,5], qs=null, ans={};
+  function pick(){
+    out.innerHTML='<h2>امتحان تجريبي</h2><div class="note" style="margin-bottom:10px">اختار الوحدات، وهيطلعلك ١٠ أسئلة متنوعة (قواعد، كلمات، قراءة، أخطاء، حوار). الاختيار المبدئي هو وحدات ٣ و٤ و٥ زي مقرر امتحان نوفمبر المعلن.</div>'+
+      '<div class="ex-chips">'+[1,2,3,4,5,6].map(function(n){return '<button type="button" class="ex-chip'+(sel.indexOf(n)>=0?' on':'')+'" data-u="'+n+'">وحدة '+n+'</button>'}).join('')+'</div>'+
+      '<button type="button" class="ex-go" id="exgo">ابدأ الامتحان</button>';
+  }
+  function start(){
+    var go=function(units,pass){
+      var pool=[];
+      sel.forEach(function(n){
+        var u=units[n-1], pa=pass[String(n)];
+        (u.quiz||[]).forEach(function(l){pool.push({q:l.q,options:l.options,a:l.a,why:l.why})});
+        if(pa){
+          (pa.mcq||[]).forEach(function(l){pool.push({q:'('+pa.title+') '+l.q,options:l.options,a:l.a,why:'راجع القطعة.'})});
+          (pa.mistakes||[]).forEach(function(l){pool.push({q:'Find the correct sentence: '+l.wrong,options:l.options,a:l.a,why:'راجع القاعدة.'})});
+          if(pa.dialog) pool.push({q:(pa.dialog.lines||[]).join('  '),options:pa.dialog.options,a:pa.dialog.a,why:'الحوار.'});
+        }
+      });
+      qs=shuf(pool.slice()).slice(0,10).map(function(r){
+        var opts=shuf(r.options.map(function(o,i){return {o:o,i:i}}));
+        return {q:r.q,o:opts.map(function(x){return x.o}),a:opts.map(function(x){return x.i}).indexOf(r.a),why:r.why};
+      });
+      ans={}; draw();
+    };
+    if(UCACHE&&PCACHE) return go(UCACHE,PCACHE);
+    Promise.all([UCACHE?Promise.resolve(UCACHE):fetch('/curriculum-prep1-units.json').then(function(r){return r.json()}),
+                 PCACHE?Promise.resolve(PCACHE):fetch('/curriculum-prep1-passages.json').then(function(r){return r.json()})])
+      .then(function(res){UCACHE=res[0]||[];PCACHE=res[1]||{};go(UCACHE,PCACHE)})
+      .catch(function(){out.innerHTML='<div class="note">مش قادر أحمّل أسئلة الامتحان.</div>'});
+  }
+  function run(){
+    if(!qs.length){out.innerHTML='<div class="note">مفيش أسئلة في الوحدات اللي اخترتها.</div><button type="button" class="ex-go" data-new="1">امتحان جديد</button>';return}
+    var done=Object.keys(ans).length, right=qs.filter(function(m,i){return ans[i]===m.a}).length;
+    var body=qs.map(function(m,i){
+      var p=ans[i];
+      var opts=m.o.map(function(o,d){var cls=p===undefined?'':(d===m.a?' is-right':(d===p?' is-wrong':''));return '<button type="button" class="ex-opt'+cls+'" data-q="'+i+'" data-o="'+d+'"'+(p===undefined?'':' disabled')+'>'+esc(o)+'</button>'}).join('');
+      var why=(p!==undefined&&p!==m.a)?'<p class="gr-why no">'+esc(m.why||'')+'</p>':'';
+      return '<div class="ex-q"><div class="ex-qt"><span class="ex-num">'+(i+1)+'</span><div class="ex-en">'+esc(m.q)+'</div></div><div class="ex-opts">'+opts+'</div>'+why+'</div>';
+    }).join('');
+    var tail=(done===qs.length?'<div class="ex-score">'+right+' من '+qs.length+'<span>'+(right>=9?'ممتاز!':right>=6?'شاطر! كمّل':'راجع الوحدات وحاول تاني')+'</span></div>':'')+
+      '<button type="button" class="ex-go" data-new="1">امتحان جديد</button>';
+    out.innerHTML='<h2>امتحان تجريبي</h2><div class="ex-bar" role="status">تم حل '+done+' من '+qs.length+' · النتيجة '+right+'</div>'+body+tail;
+  }
+  function draw(){ if(qs) run(); else pick(); }
+  out.onclick=function(e){
+    var t=e.target.closest?e.target.closest('button'):null; if(!t) return;
+    var u=t.getAttribute('data-u'); if(u){var n=+u,k=sel.indexOf(n); if(k>=0)sel.splice(k,1); else sel.push(n); sel.sort(); draw(); return}
+    if(t.id==='exgo'){ if(sel.length) start(); return }
+    if(t.hasAttribute('data-new')){ qs=null; ans={}; draw(); return }
+    var qi=t.getAttribute('data-q'), oi=t.getAttribute('data-o');
+    if(qi!==null&&oi!==null){ qi=+qi; if(ans[qi]!==undefined)return; ans[qi]=+oi; draw(); }
+  };
+  draw();
+}
 function route(){
   var h=location.hash||'#/';
   if(h==='#/grades') return screenGrades();
@@ -405,6 +471,7 @@ function route(){
   var pa=/^#\/(prep[123]|prim[56])\/passages$/.exec(h);
   if(pa&&PASSFILE[pa[1]]) return screenPassages(pa[1]);
   var ex=/^#\/(prep[123]|prim[4-6])\/exam$/.exec(h);
+  if(ex&&ex[1]==='prep1') return screenExamPrep1();
   if(ex&&EXAM[ex[1]]) return screenExam(ex[1]);
   var sh=/^#\/(prep[123]|prim[4-6])\/sheet$/.exec(h);
   if(sh&&EXAM[sh[1]]) return screenSheet(sh[1]);
