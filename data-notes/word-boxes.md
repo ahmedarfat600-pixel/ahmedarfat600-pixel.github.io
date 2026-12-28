@@ -1,0 +1,72 @@
+# Word boxes in the gap-fill blocks (تالتة / Prep 3)
+
+Recorded 2026-12-28, build v1203.
+
+## The split was wrong
+
+The working note carried a 25/6 split: 25 of the 31 gap-fill blocks have a printed word
+box, six (pp. 73, 117, 161, 206, 246, 287) have none. **That split is wrong. All 31 blocks
+have a printed box.** The note is retracted here so nobody finds it and believes it.
+
+## How it was caught
+
+1. Full-page scans of pp. 161 and 287 showed the box printed under item 3, not missing.
+2. Full-page scans of pp. 73, 117, 206 and 246 showed the same.
+3. Cause of the original error: on these Al-Azhar sample-test pages item 3 is headed
+   «Read and complete the text» — without «with the words in the box» — and the word list
+   is printed on the next line anyway. Anything keyed off the heading text alone reads
+   these six as box-free. A block is box-free only when the page shows no word list.
+
+## Source of every box
+
+Each box was read off the printed page (crop or full-page scan), never from another
+list. As an independent check, 22 of these blocks already carried the word list inside
+their `section` label from an earlier transcription; the pixel reading matched that label
+word for word on 21 of them. The one disagreement was p. 206, where the old label read
+«defect» and the printed box reads «affect» — the printed page wins and the label was
+corrected in this build.
+
+p. 187's crop is clipped by the scan along the bottom of the word line, so the final
+letter of «develop» cannot be seen. It is recorded as «develop» on two agreeing sources:
+the four other words read cleanly off the crop, and the section label already in the data
+(develop – smart – waste – pollution – control). A re-crop of that one strip would settle it.
+
+## The 31 blocks
+
+| page | box, printed order | blanks | distractor (box word no answer uses) |
+| --- | --- | --- | --- |
+| 67 | surgeon – save – science – purpose – heart | 4 | save |
+| 70 | strengths – confidence – determination – abilities – weakness | 4 | weakness |
+| 73 | mind – disease – enjoyed – wonder – walk | 4 | walk |
+| 88 | language – facial – social – connection – siblings | 4 | social |
+| 96 | reconnect – meaningful – silence – distractions – frustrated | 4 | distractions |
+| 104 | damage – friendship – mistakes – disappointed – misunderstanding | 4 | damage |
+| 117 | letters – books – messages – problems – communicate | 4 | books |
+| 133 | advanced – surgeries – emotions – solve – patients | 4 | advanced |
+| 139 | shiny – connection – feedback – customized – notice | 4 | shiny |
+| 149 | creativity – worried – medicine – drones – protected | 4 | medicine |
+| 155 | feedback – customized – advanced – emotions – confused | 4 | confused |
+| 158 | mirror – errors – efficiency – enhances – healthcare | 4 | mirror |
+| 161 | limits – robots – do – control – follow | 4 | control |
+| 182 | protect – balance – screens – activities – lazy | 4 | protect |
+| 187 | develop – smart – waste – pollution – control | 4 | pollution |
+| 194 | reduce – change – control – useful – goal | 4 | goal |
+| 200 | mentally – balance – product – effects – relaxed | 4 | product |
+| 203 | protect – museums – culture – connected – citizens | 4 | citizens |
+| 206 | tired – affect – balance – spend – swim | 4 | swim |
+| 221 | app – designers – prototypes – create – useful | 4 | useful |
+| 226 | confused – challenge – confident – understand – time | 4 | time |
+| 233 | focus – improve – view – practical – colors | 4 | colors |
+| 240 | solutions – view – schedule – practical – prototype | 4 | solutions |
+| 243 | solve – determination – replace – proud – solutions | 4 | solve |
+| 246 | students – test – reminder – feedback – delete | 4 | delete |
+| 262 | explore – challenges – moral – respond – various | 4 | explore |
+| 268 | useless – setting – moral – interesting – characters | 4 | useless |
+| 275 | conflicts – enjoy – points – powerful – dislike | 4 | dislike |
+| 281 | critically – empathy – spark – moral – view | 4 | critically |
+| 284 | practice – hobby – important – wise – knowledge | 4 | important |
+| 287 | critically – empathy – solution – games – characters | 4 | games |
+
+Every block prints five words for four blanks, and in every one exactly one box word is
+unused by the answers. Blocks on pp. 44, 51 and 60 (Unit 1) also carry their boxes; they
+were done earlier and are not part of the 31.
