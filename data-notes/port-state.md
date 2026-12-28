@@ -58,3 +58,12 @@ The book screen reads files, never the bundle:
 - Distinct printed pages: written file 69, multiple-choice file 133.
 - The bundle's 2,588 سادسة questions are the **exam** screen's bank (`P6X` → `exam-bank-prim6.json`): units 1:648, 2:469, 3:495, 4:444, 5:451, 6:81.
 Conclusion for the morning report: MCQ coverage is broad; the written-answer dimension is 429 rows over units 2-6 with nothing for unit 1. Incomplete in one dimension, not an empty unit.
+
+## سادسة merged book file (v1235-v1237, behind a flag)
+- File: `elmoasser-merged-p6.json`, md5 f2e84635b2f417b1bcd85665ec5c01a9, 1,867 rows. Reached only as `/book?g=prim6&merged=elmoasser-merged-p6.json`; the default path still loads the old two files, so nothing changed on the live app.
+- Split rule: **presence of options and nothing else.** Questions tab 496 (101/105/113/93/80/4 by unit), written tab 1,371 (179/281/350/244/306/11). 496 + 1,371 = 1,867.
+- Shape difference that would have broken the screen: MCQ rows keep options in `options` with the printed letters inside them ("a. bracelet") and the answer in `a` as text ("c. necklace"), while the screen expects `o` plus an answer index. The merged path strips the letters, matches the answer text back to its option (496/496 matched, 0 unresolved, printed letter as fallback), and the page then marks exactly one ✓ per question (unit 4: 93 items, 372 options, 93 marks).
+- Written rows: 264 have a blank answer and all 264 carry a note. The written tab did not render notes before; it now shows them under the item in the file's own words (unit 4 shows 214).
+- Timing at 390: unit 4's 244 written items paint in ~1.6 s; the full 1,371-item tab is about the same. No hang.
+- Pages in this file are the book's own (159/160 in unit 4), fixing the old file's 165/185 shift.
+- `elmoasser-merged-p6-dryrun.json` is the local merge built to prove the mechanism before the real file arrived; it goes at cutover.
