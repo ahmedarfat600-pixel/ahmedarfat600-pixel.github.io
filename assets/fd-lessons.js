@@ -84,7 +84,9 @@
       function drawLessons(){
         lessRow.innerHTML='';
         var ls=[];
-        if(curU!=='?' && lessonsOf[curU] && lessonsOf[curU].length){ ls=lessonsOf[curU].map(function(x){return x==='none'?'':normL(x)}) }
+        if(curU!=='?' && lessonsOf[curU] && lessonsOf[curU].length){
+          ls=lessonsOf[curU].map(function(x){var v=normL(x==='none'?'':x);return /^[0-9]{1,2}(-[0-9]{1,2})?$/.test(v)?v:''})
+        }
         rows.forEach(function(r){if(inUnit(r)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
         ls.sort(function(a,b){return lkey(a)-lkey(b)});
         ls=ls.map(function(l){return l==='none'?'':l});
