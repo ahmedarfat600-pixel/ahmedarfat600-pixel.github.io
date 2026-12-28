@@ -138,7 +138,7 @@ function pageOf(r){var v=r.sb||r.page||'';return String(v).replace(/\s+/g,'').tr
 var POSAR={'n':'اسم','noun':'اسم','v':'فعل','verb':'فعل','adj':'صفة','adjective':'صفة','adv':'ظرف','adverb':'ظرف',
   'collocation':'تعبير','expression':'تعبير','phr':'تعبير','phrase':'تعبير','prep':'حرف جر','preposition':'حرف جر',
   'syn/ant':'مرادف/مضاد','affix':'سابقة/لاحقة','suffix':'لاحقة','prefix':'سابقة','irregular verb':'فعل شاذ',
-  'key':'كلمة أساسية','extra':'كلمة زيادة','review':'مراجعة','revision':'مراجعة','vocabulary':'كلمة'};
+  'key':'','extra':'','review':'','revision':'','vocabulary':''};   /* category labels, not parts of speech: show nothing */
 function posLabel(v){
   var t=String(v==null?'':v).trim();
   if(!t) return '';
