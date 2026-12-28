@@ -64,8 +64,8 @@ var D={},GRADE=null,cur='q',unit='all';
 function norm(x){return String(x||'').toLowerCase().replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim()}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function arr(v){if(Array.isArray(v))return v;if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}}return v?[v]:[]}
-function key(r){ if(cur==='v') return String(r.unit||''); return 'u'+r.u }
-function label(k){ return cur==='v'?k:('وحدة '+k.replace('u','')) }
+function key(r){ if(cur==='v'){ if(r.unit) return String(r.unit); return 'u'+r.u } return 'u'+r.u }
+function label(k){ return cur==='v'?k.replace(/^u/,'وحدة '):('وحدة '+k.replace('u','')) }
 function load(k){
   if(D[k]) return Promise.resolve(D[k]);
   return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){D[k]=Array.isArray(d)?d:(d.items||[]);return D[k]});
@@ -108,11 +108,13 @@ function render(){
     var h='';
     if(cur==='q'){
       h=list.map(function(r,i){
+        var nk=(r.flag==='needs-key');
         var opts=arr(r.o).map(function(o,j){
-          var ok=(typeof r.a==='number'&&r.a===j);
+          var ok=(!nk && typeof r.a==='number' && r.a===j);
           return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
         }).join('');
-        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi></div><ul class="opts">'+opts+'</ul>'+
+        var badge=nk?'<span class="badge">مش متصحح</span>':'';
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='t'){
