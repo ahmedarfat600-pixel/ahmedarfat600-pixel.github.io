@@ -27,6 +27,7 @@
   }
   /* lesson label as the book prints it: "3" or a pair "1-2". Junk (0, empty) becomes '' -> غير محدد */
   function pair(a,b){a=+a;b=+b;if(!(a>0))return '';if(!(b>0)||b===a)return String(a);return a+'-'+b}
+  function normL(v){var m=/^([0-9]{1,2})\s*(?:[-&و+]|and)\s*([0-9]{1,2})$/i.exec(String(v).trim());return m?pair(m[1],m[2]):String(v).trim()}
   function lessonOf(r){
     var lf=(r&&r.l!==undefined&&r.l!==null)?String(r.l).trim():'';
     if(lf){
@@ -83,7 +84,7 @@
       function drawLessons(){
         lessRow.innerHTML='';
         var ls=[];
-        if(curU!=='?' && lessonsOf[curU] && lessonsOf[curU].length){ ls=lessonsOf[curU].slice() }
+        if(curU!=='?' && lessonsOf[curU] && lessonsOf[curU].length){ ls=lessonsOf[curU].map(function(x){return x==='none'?'':normL(x)}) }
         rows.forEach(function(r){if(inUnit(r)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
         ls.sort(function(a,b){return lkey(a)-lkey(b)});
         ls=ls.map(function(l){return l==='none'?'':l});
