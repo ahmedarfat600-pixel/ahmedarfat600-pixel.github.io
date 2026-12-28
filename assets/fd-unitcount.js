@@ -116,7 +116,19 @@
       });
     });
   }
+  /* v1191: a grade page can render the same map twice; keep one card */
+  function dedupeMaps(){
+    var seen={};
+    [].forEach.call(document.querySelectorAll('.fd-allcards-h'),function(h){
+      var card=h.closest('.fdm-card')||h.parentElement;
+      if(!card) return;
+      var chips=[].map.call(card.querySelectorAll('button.hub-chip'),function(b){return (b.textContent||'').trim()}).join(',');
+      var key=(h.textContent||'').trim()+'|'+chips;
+      if(seen[key]){ card.style.setProperty('display','none','important'); }
+      else seen[key]=1;
+    });
+  }
   wrapHead();
-  setInterval(function(){wrapHead();relabel()},500);
+  setInterval(function(){wrapHead();relabel();dedupeMaps()},500);
   window.addEventListener('hashchange',function(){setTimeout(relabel,600)});
 })();
