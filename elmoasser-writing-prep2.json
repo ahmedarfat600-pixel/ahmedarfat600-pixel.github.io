@@ -541,5 +541,23 @@
   "section": "Unit 6 - Sample Test for Al-Azhar Students",
   "model": [],
   "src": "El-Moasser Prep 2 - 2027 T1"
+ },
+ {
+  "l": "R",
+  "prompt": "Write a paragraph of (90 - 100) words on: \"The Importance of Innovation in Modern Life\"",
+  "sb": "318",
+  "section": "Review 2 - Lesson 1",
+  "model": [],
+  "u": 6,
+  "src": "El-Moasser Prep 2 - 2027 T1"
+ },
+ {
+  "l": "R",
+  "prompt": "Write a short email about (90 - 100) words to a friend telling them about a recent visit to a museum or art exhibition. Mention something you found impressive or mysterious, and how it relates to culture or tradition.",
+  "sb": "320",
+  "section": "Review 2 - Lesson 2",
+  "model": [],
+  "u": 6,
+  "src": "El-Moasser Prep 2 - 2027 T1"
  }
 ]

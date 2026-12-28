@@ -1,0 +1,170 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كتاب المعاصر · فصلنا</title>
+<style>
+:root{--bg:#fff;--fg:#171226;--mut:#5b5468;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4;--ok:#1a7f4b;--warn:#a05a00}
+html.dark{--bg:#140f20;--fg:#f2edff;--mut:#b3aac9;--card:#221a35;--line:#3a2f57;--acc:#8b6bff;--ok:#4ade80;--warn:#f0b45a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 112px;overflow-x:hidden}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin:0 -12px 12px;padding:11px 14px;display:flex;align-items:center;gap:10px;justify-content:space-between}
+header h1{font-size:16px;margin:0;font-weight:800}
+header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);white-space:nowrap}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.tabs button{font:inherit;font-size:14px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:inherit;cursor:pointer}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-weight:700;margin-bottom:10px;line-height:1.7;font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.chips button{font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;cursor:pointer}
+.chips button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:9px;overflow-wrap:anywhere;max-width:100%}
+.q,.opts li,.ans,.model{overflow-wrap:anywhere}
+.q{font-weight:700;margin-bottom:7px}
+.q bdi{font-weight:700}
+.opts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.opts li{border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-size:14.5px}
+.opts li.ok{border-color:var(--ok);color:var(--ok);font-weight:800}
+.meta{color:var(--mut);font-size:12.5px;margin-top:7px}
+.badge{display:block;width:fit-content;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;margin-top:8px;background:var(--warn);color:#fff}
+.words .arw{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.ans{margin-top:7px;font-size:14.5px;border-inline-start:3px solid var(--ok);padding-inline-start:9px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.words .w{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.words .w b{display:block;direction:ltr;font-weight:800}
+.words .w small{color:var(--mut);font-size:11.5px}
+.pass p{margin:0 0 8px}
+.pass .en{direction:ltr;text-align:left}
+.pass .ar{color:var(--mut);font-size:14.5px}
+.model{margin-top:7px;font-size:14.5px;color:var(--mut)}
+</style>
+<link rel="stylesheet" href="/assets/fd-modern.css">
+<script src="/assets/fd-modern.js" defer></script>
+</head><body>
+<header><h1 id="ttl">كتاب المعاصر</h1><a id="back" href="/index.html#/prep1">رجوع للصف</a></header>
+<div class="tabs" id="tabs"></div>
+<div class="sum" id="sum">بيحمّل…</div>
+<div class="chips" id="chips"></div>
+<div id="out"></div>
+<script>
+try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
+var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
+var G=(function(){var m=/[?&]g=(prep[123])/.exec(location.search);return m?m[1]:'prep1'})();
+var VOCAB={prep1:'elmoasser-words-prep1.json',prep2:'elmoasser-vocab-prep2.json',prep3:'elmoasser-vocab-prep3.json'};
+var FILES={
+  q:{file:'/elmoasser-questions-'+G+'.json',label:'أسئلة الاختيار'},
+  t:{file:'/elmoasser-typed-'+G+'.json',label:'تمارين مكتوبة'},
+  p:{file:'/elmoasser-passages-'+G+'.json',label:'قطع'},
+  w:{file:'/elmoasser-writing-'+G+'.json',label:'كتابة'},
+  v:{file:'/'+VOCAB[G],label:'كلمات'}
+};
+document.title='كتاب '+GRADES[G]+' — المعاصر · فصلنا';
+document.getElementById('ttl').textContent='كتاب '+GRADES[G]+' — المعاصر';
+document.getElementById('back').href='/index.html#/'+G;
+document.getElementById('back').textContent='رجوع للصف';
+var D={},GRADE=null,cur='q',unit='all';
+function norm(x){return String(x||'').toLowerCase().replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim()}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function arr(v){if(Array.isArray(v))return v;if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}}return v?[v]:[]}
+function key(r){ if(cur==='v') return String(r.unit||''); return 'u'+r.u }
+function label(k){ return cur==='v'?k:('وحدة '+k.replace('u','')) }
+function load(k){
+  if(D[k]) return Promise.resolve(D[k]);
+  return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){D[k]=Array.isArray(d)?d:(d.items||[]);return D[k]});
+}
+function gradeList(){
+  if(GRADE) return Promise.resolve(GRADE);
+  if(G!=='prep1'){GRADE={__count:0};return Promise.resolve(GRADE)}
+  return fetch('/words-prep1.json').then(function(r){return r.json()}).then(function(d){
+    var rows=Array.isArray(d)?d:(d.words||[]); GRADE={};
+    rows.forEach(function(r){var k=norm(r.en);if(k&&!GRADE[k])GRADE[k]=r});
+    GRADE.__count=rows.length; return GRADE;
+  }).catch(function(){GRADE={__count:0};return GRADE});
+}
+function counts(rows){
+  var per={},order=[];
+  rows.forEach(function(r){var k=key(r);if(!per[k]){per[k]=0;order.push(k)}per[k]++});
+  order.sort(function(a,b){
+    function n(x){var m=/(\d+)/.exec(x);return m?+m[1]:99}
+    if(cur==='v'){ if(/Review/.test(a)&&!/Review/.test(b))return 1; if(/Review/.test(b)&&!/Review/.test(a))return -1 }
+    return n(a)-n(b)||a.localeCompare(b)
+  });
+  return {per:per,order:order};
+}
+function render(){
+  var pre=(cur==='v')?gradeList():Promise.resolve(null);
+  pre.then(function(){return load(cur)}).then(function(rows){
+    var c=counts(rows), chips=document.getElementById('chips'), out=document.getElementById('out');
+    chips.innerHTML='';
+    var all=document.createElement('button');all.type='button';all.textContent='الكل · '+rows.length;
+    if(unit==='all')all.className='on';
+    all.onclick=function(){unit='all';render()};chips.appendChild(all);
+    c.order.forEach(function(k){
+      var b=document.createElement('button');b.type='button';b.textContent=label(k)+' · '+c.per[k];
+      if(unit===k)b.className='on';
+      b.onclick=function(){unit=k;render()};chips.appendChild(b);
+    });
+    var list=unit==='all'?rows:rows.filter(function(r){return key(r)===unit});
+    var parts=c.order.map(function(k){return label(k)+': '+c.per[k]}).join(' · ');
+    document.getElementById('sum').textContent=FILES[cur].label+': '+rows.length+' عنصر · '+c.order.length+' أقسام — '+parts;
+    var h='';
+    if(cur==='q'){
+      h=list.map(function(r,i){
+        var opts=arr(r.o).map(function(o,j){
+          var ok=(typeof r.a==='number'&&r.a===j);
+          return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
+        }).join('');
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi></div><ul class="opts">'+opts+'</ul>'+
+          '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
+      }).join('');
+    } else if(cur==='t'){
+      h=list.map(function(r){
+        var badge=(r.flag==='needs-key')?'<span class="badge">مش متصحح</span>':'';
+        var opts=(Array.isArray(r.o)&&r.o.length)?('<ul class="opts">'+r.o.map(function(o,j){return '<li><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi></li>'}).join('')+'</ul>'):'';
+        var ans=(r.a&&String(r.a).trim())?('<div class="ans"><bdi>'+esc(r.a)+'</bdi></div>'):'';
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>'+opts+ans+
+          '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
+      }).join('');
+    } else if(cur==='p'){
+      h=list.map(function(r){
+        var en=arr(r.x).map(function(s){return '<p class="en">'+esc(s)+'</p>'}).join('');
+        var ar=arr(r.tr).map(function(s){return '<p class="ar">'+esc(s)+'</p>'}).join('');
+        var note=r.note?('<div class="meta">'+esc(r.note)+'</div>'):'';
+        return '<div class="item pass">'+en+ar+note+'<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tr_source?' · '+esc(r.tr_source):'')+'</div></div>';
+      }).join('');
+    } else if(cur==='w'){
+      h=list.map(function(r){
+        var m=arr(r.model).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
+        var el2=arr(r.elements).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
+        return '<div class="item"><div class="q">'+esc(r.prompt)+(r.words?' <span class="meta">('+esc(r.words)+' كلمة)</span>':'')+'</div>'+
+          (el2?('<div class="model"><b>العناصر:</b>'+el2+'</div>'):'')+
+          (m?('<div class="model">'+m+'</div>'):'<div class="meta">الكتاب مش حاطط نموذج للإجابة دي</div>')+
+          '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
+      }).join('');
+    } else {
+      var matched=list.filter(function(r){return GRADE&&GRADE[norm(r.word)]}).length;
+      var hasAr=list.filter(function(r){return r.ar}).length;
+      var note='';
+      if(hasAr){ note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب ('+rows.length+' كلمة) بمعانيها العربية زي ما هي في الكتاب'+(list.filter(function(r){return r.pos}).length?'، ومعاها نوع الكلمة (اسم/فعل/صفة)':'' )+'.</div>' }
+      else { note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب زي ما هي مطبوعة بالإنجليزي ('+rows.length+' كلمة). '+
+        matched+' منها ليها معنى عربي في قائمة كلمات الصف ('+(GRADE&&GRADE.__count?GRADE.__count:'')+' كلمة) وبنعرضه جنبها؛ الباقي إنجليزي بس زي الكتاب.</div>' }
+      h=note+'<div class="words">'+list.map(function(r){
+        var g=GRADE?GRADE[norm(r.word)]:null;
+        var arw=(r.ar?r.ar:(g&&g.ar?g.ar:''));
+        return '<div class="w"><b>'+esc(r.word)+'</b>'+(arw?'<span class="arw">'+esc(arw)+(r.pos?' · '+esc(r.pos):'')+'</span>':'')+'<small>'+esc(r.section||'')+(r.page?' · صفحة '+esc(r.page):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</small></div>';
+      }).join('')+'</div>';
+    }
+    out.innerHTML=h;
+  }).catch(function(){document.getElementById('sum').textContent='تعذر تحميل البيانات';document.getElementById('out').innerHTML=''});
+}
+var TABS=Object.keys(FILES).map(function(k){return '<button type="button" data-k="'+k+'">'+FILES[k].label+'</button>'}).join('');
+document.getElementById('tabs').innerHTML=TABS;
+document.getElementById('tabs').addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  cur=b.getAttribute('data-k');unit='all';
+  [].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.className=(x.getAttribute('data-k')===cur?'on':'')});
+  render();
+});
+document.querySelector('.tabs button').className='on';
+render();
+</script>
+<script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
+</body></html>

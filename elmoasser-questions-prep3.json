@@ -9924,5 +9924,3078 @@
   "src": "El-Moasser Prep 3 - 2027 T1",
   "ln": 4,
   "block": "b. Choose the correct answer"
+ },
+ {
+  "u": 6,
+  "q": "1. What is the main idea of the passage?",
+  "o": [
+   "Technology should be banned in schools completely.",
+   "Digital technology has both positive and negative effects on teenagers.",
+   "Parents should control all their children's online activities.",
+   "Students should only use old learning methods."
+  ],
+  "a": 1,
+  "section": "Review 2 - Lesson 1 - A. Choose the correct answer from a,b,c or d",
+  "sb": "289",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "A. Choose the correct answer from a,b,c or d",
+  "asrc": "passage"
+ },
+ {
+  "u": 6,
+  "q": "2. According to the passage, what do experts warn about too much screen time?",
+  "o": [
+   "It improves mental health and sleep routines.",
+   "It can negatively impact mental health and sleep routines.",
+   "It has no effect on students' academic performance.",
+   "It helps students focus better on their studies."
+  ],
+  "a": 1,
+  "section": "Review 2 - Lesson 1 - A. Choose the correct answer from a,b,c or d",
+  "sb": "289",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "A. Choose the correct answer from a,b,c or d",
+  "asrc": "passage"
+ },
+ {
+  "u": 6,
+  "q": "1. Students who show ............ can overcome difficult challenges.",
+  "o": [
+   "dishonesty",
+   "determination",
+   "irresponsibility",
+   "greed"
+  ],
+  "a": 1,
+  "section": "Review 2 - Lesson 2 - Choose the correct answer from a, b, c or d",
+  "sb": "290",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. The opposite of \"fair\" is ............ .",
+  "o": [
+   "confident",
+   "unfair",
+   "honest",
+   "practical"
+  ],
+  "a": 1,
+  "section": "Review 2 - Lesson 2 - Choose the correct answer from a, b, c or d",
+  "sb": "290",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. The suffix \"-ful\" in \"helpful\" means \"............\".",
+  "o": [
+   "without",
+   "full of",
+   "not",
+   "together"
+  ],
+  "a": 1,
+  "section": "Review 2 - Lesson 2 - Choose the correct answer from a, b, c or d",
+  "sb": "290",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. Many ............ believe that technology can improve education.",
+  "o": [
+   "experts",
+   "projects",
+   "notifications",
+   "perspectives"
+  ],
+  "a": 0,
+  "section": "Review 2 - Lesson 2 - Choose the correct answer from a, b, c or d",
+  "sb": "290",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "5. You ............ turn off your phone during exams.",
+  "o": [
+   "must",
+   "can",
+   "shouldn't",
+   "mustn't"
+  ],
+  "a": 3,
+  "section": "Review 2 - Lesson 2 - Choose the correct answer from a, b, c or d",
+  "sb": "290",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. Nancy enjoyed ............ .",
+  "o": [
+   "writing stories",
+   "drawing maps",
+   "growing food",
+   "painting walls"
+  ],
+  "a": 2,
+  "section": "Review 2 - The Story - B. Choose the correct answer from a, b, c or d",
+  "sb": "290",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "B. Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. Being ............ helped Zeina become a good leader.",
+  "o": [
+   "strong",
+   "perfect",
+   "strict",
+   "honest"
+  ],
+  "a": 3,
+  "section": "Review 2 - The Story - B. Choose the correct answer from a, b, c or d",
+  "sb": "290",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "B. Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. When something is ............ , it makes you feel sad.",
+  "o": [
+   "exciting",
+   "depressing",
+   "funny",
+   "amazing"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 1: A New Challenge - Pop Quiz on Vocabulary",
+  "sb": "294",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. The words \"honest\" and \"trustful\" are \"............\".",
+  "o": [
+   "opposites",
+   "synonyms",
+   "antonyms",
+   "different"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 1: A New Challenge - Pop Quiz on Vocabulary",
+  "sb": "294",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. The word \"............\" is the antonym of \"solution\".",
+  "o": [
+   "challenge",
+   "interest",
+   "power",
+   "honesty"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 1: A New Challenge - Pop Quiz on Vocabulary",
+  "sb": "294",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. He is very \"............\". He always tells the truth.",
+  "o": [
+   "busy",
+   "disappointed",
+   "late",
+   "honest"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 1: A New Challenge - Pop Quiz on Vocabulary",
+  "sb": "294",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina was always ............ and liked to notice everything around her.",
+  "o": [
+   "busy",
+   "curious",
+   "sad",
+   "lazy"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina wanted to create a ............ to make the playground beautiful.",
+  "o": [
+   "club",
+   "library",
+   "theater",
+   "garden"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "3. At the playground the ground was all ............ .",
+  "o": [
+   "grass",
+   "sand",
+   "concrete",
+   "dust"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "4. Nancy was kind and always ............ about how she felt .",
+  "o": [
+   "funny",
+   "careless",
+   "fake",
+   "honest"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "5. Nancy thought that the playground was a little ............ .",
+  "o": [
+   "depressing",
+   "exciting",
+   "amazing",
+   "funny"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "6. Zeina imagined students eating lunch among ............ and plants.",
+  "o": [
+   "classrooms",
+   "paper",
+   "flowers",
+   "chairs"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "7. Students threw trash on the ............ .",
+  "o": [
+   "bins",
+   "ground",
+   "baskets",
+   "bags"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 7,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "8. Zeina knew her idea of making a garden wasn't ............ .",
+  "o": [
+   "hard",
+   "good",
+   "easy",
+   "helpful"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 8,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "9. Zeina believed that the garden could bring the ............ together.",
+  "o": [
+   "school",
+   "playground",
+   "garden",
+   "plants"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 1: A New Challenge - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "296",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 9,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "1. The playground was empty and ............ .",
+  "o": [
+   "brown",
+   "gray",
+   "yellow",
+   "green"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. On Zeina's first day at school, she looked around the ............ .",
+  "o": [
+   "pool",
+   "theater",
+   "playground",
+   "library"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Nancy thought the gray playground was a little ............ .",
+  "o": [
+   "honest",
+   "curious",
+   "depressing",
+   "new"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina suggested that she and Nancy could ............ how to plant together.",
+  "o": [
+   "learn",
+   "leave",
+   "complain",
+   "play"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina felt sad when she saw students throw ............ .",
+  "o": [
+   "trash",
+   "books",
+   "plants",
+   "ideas"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina had an idea to make the ............ better.",
+  "o": [
+   "library",
+   "house",
+   "laboratory",
+   "playground"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Zeina was a new student in a ............ school.",
+  "o": [
+   "primary",
+   "secondary",
+   "kindergarten",
+   "preparatory"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Nancy looked ............ when Zeina told her about her idea.",
+  "o": [
+   "bored",
+   "surprised",
+   "nervous",
+   "sad"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. The ground at school was all ............ and there were just a few benches.",
+  "o": [
+   "soft",
+   "grass",
+   "plants",
+   "concrete"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina didn't know if anyone would listen to a ............ student .",
+  "o": [
+   "new",
+   "old",
+   "busy",
+   "near"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Nancy was kind and ............ .",
+  "o": [
+   "honest",
+   "careless",
+   "helpless",
+   "hopeless"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina always shows ............ .",
+  "o": [
+   "difficulty",
+   "honesty",
+   "weakness",
+   "noise"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 1: A New Challenge - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "298",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. My favorite subject is ............ .",
+  "o": [
+   "determination",
+   "planning",
+   "biography",
+   "biology"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Pop Quiz on Vocabulary",
+  "sb": "300",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. A good leader should be full of power and ............ .",
+  "o": [
+   "courage",
+   "sadness",
+   "unkindness",
+   "laziness"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Pop Quiz on Vocabulary",
+  "sb": "300",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. ............ is important for achieving goals and tasks.",
+  "o": [
+   "Teamwork",
+   "Bullying",
+   "Sleeping",
+   "Fight"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Pop Quiz on Vocabulary",
+  "sb": "300",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. Doctors help their patients to ............ and get better.",
+  "o": [
+   "fail",
+   "die",
+   "recover",
+   "steal"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Pop Quiz on Vocabulary",
+  "sb": "300",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "5. You should take ............ and do your task well.",
+  "o": [
+   "responsibility",
+   "recipes",
+   "hobbies",
+   "vegetables"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Pop Quiz on Vocabulary",
+  "sb": "300",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "6. The words \"bravery\" and \"courage\" are ............ .",
+  "o": [
+   "antonyms",
+   "synonyms",
+   "opposites",
+   "different"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Pop Quiz on Vocabulary",
+  "sb": "300",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina wrote a simple ............ to explain her plan.",
+  "o": [
+   "list",
+   "poster",
+   "story",
+   "proposal"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "302",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina showed ............ when she spoke in front of the student's council.",
+  "o": [
+   "anger",
+   "fear",
+   "courage",
+   "sadness"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "302",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "3. When Zeina spoke at the meeting, her hands were ............ .",
+  "o": [
+   "shaking",
+   "writing",
+   "waving",
+   "drawing"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "302",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina's proposal included both the good and ............ sides.",
+  "o": [
+   "funny",
+   "difficult",
+   "short",
+   "long"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "302",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "5. Ms. Hoda was a/an ............ teacher.",
+  "o": [
+   "math",
+   "science",
+   "biology",
+   "art"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "302",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "6. Zeina felt ............ when students laughed.",
+  "o": [
+   "happy",
+   "hurt",
+   "pleased",
+   "calm"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "302",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "7. Zeina showed ............ after students laughed at her idea.",
+  "o": [
+   "giving up",
+   "happiness",
+   "determination",
+   "excitement"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "302",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 7,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina wrote a simple ............ to explain her idea.",
+  "o": [
+   "letter",
+   "proposal",
+   "story",
+   "poster"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina spoke in front of the student ............ meeting.",
+  "o": [
+   "class",
+   "park",
+   "council",
+   "library"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Nancy was good with ............ .",
+  "o": [
+   "books",
+   "tools",
+   "plants",
+   "rules"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Noha loved ............ .",
+  "o": [
+   "music",
+   "reading",
+   "painting",
+   "math"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina felt ............ when students laughed.",
+  "o": [
+   "happy",
+   "hurt",
+   "pleased",
+   "calm"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Ms. Hoda was a/an ............ teacher.",
+  "o": [
+   "math",
+   "biology",
+   "art",
+   "science"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Zeina's idea became a ............ project.",
+  "o": [
+   "fun",
+   "shared",
+   "hard",
+   "brave"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Sarah was very ............ .",
+  "o": [
+   "lazy",
+   "quiet",
+   "organized",
+   "kind"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina showed ............ and calm when she spoke at the student council.",
+  "o": [
+   "courage",
+   "worried",
+   "sad",
+   "angry"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Many students have different ............ .",
+  "o": [
+   "problems",
+   "talents",
+   "works",
+   "jobs"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Ms. Hoda thought ............ idea was smart.",
+  "o": [
+   "Amal's",
+   "Sarah's",
+   "Zeina's",
+   "Nancy's"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina wanted to create a ............ behind her school.",
+  "o": [
+   "garden",
+   "cafeteria",
+   "café",
+   "library"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 2: Taking Initiative and Building a Team - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "304",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. To ............ means to stop doing something because it's too hard.",
+  "o": [
+   "forget",
+   "damage",
+   "ignore",
+   "quit"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Pop Quiz on Vocabulary",
+  "sb": "306",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. Farmers put the ............ and watered them to grow taller.",
+  "o": [
+   "seeds",
+   "recipes",
+   "hobbies",
+   "sails"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Pop Quiz on Vocabulary",
+  "sb": "306",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. She felt ............ when she lost the race.",
+  "o": [
+   "happy",
+   "delighted",
+   "frustrated",
+   "strong"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Pop Quiz on Vocabulary",
+  "sb": "306",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. There is an initiative asking people for ............ to help the poor.",
+  "o": [
+   "donations",
+   "organs",
+   "sticks",
+   "doors"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Pop Quiz on Vocabulary",
+  "sb": "306",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. When the project ran into a trouble, Zeina showed ............ .",
+  "o": [
+   "donation",
+   "climate",
+   "initiative",
+   "sadness"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina asked the ............ for donations.",
+  "o": [
+   "teachers",
+   "government",
+   "students",
+   "local community"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "3. The team worked together to ............ the problem.",
+  "o": [
+   "solve",
+   "ignore",
+   "quit",
+   "give up"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "4. When it rained for two weeks, some of the plants ............ .",
+  "o": [
+   "grew",
+   "died",
+   "got taller",
+   "picked"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "5. Amal felt ............ after the plants died.",
+  "o": [
+   "happy",
+   "lazy",
+   "upset",
+   "confident"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "6. The team needed money to buy ............ and tools.",
+  "o": [
+   "seeds",
+   "trees",
+   "food",
+   "grass"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "7. The team built a better ............ to solve the problem.",
+  "o": [
+   "house",
+   "water system",
+   "garden",
+   "cafeteria"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 7,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "8. It rained for ............ weeks, and some of the plants died.",
+  "o": [
+   "three",
+   "eight",
+   "six",
+   "two"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 3: Facing Problems with Determination - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "308",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 8,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "1. The team needed money to buy tools, seeds, and ............ .",
+  "o": [
+   "soil",
+   "rain",
+   "plants",
+   "community"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. When the plants died, Amal wanted the team to ............ .",
+  "o": [
+   "continue",
+   "ask for help",
+   "quit",
+   "buy more"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. The team felt ............ because they had solved the problems together.",
+  "o": [
+   "frustrated",
+   "proud",
+   "lonely",
+   "afraid"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina told Amal she understood that she was ............ .",
+  "o": [
+   "happy",
+   "excited",
+   "frustrated",
+   "strong"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina was always ............ about how the money would be used.",
+  "o": [
+   "frustrated",
+   "disappointed",
+   "honest",
+   "careless"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Amal was ............ when the plants died.",
+  "o": [
+   "excited",
+   "upset",
+   "happy",
+   "calm"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Instead of giving up, Zeina showed ............ .",
+  "o": [
+   "determination",
+   "sadness",
+   "hopelessness",
+   "disappointment"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. The team decided to change their ............ .",
+  "o": [
+   "school",
+   "project",
+   "team",
+   "plan"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina asked the local community for ............ .",
+  "o": [
+   "growing",
+   "donations",
+   "building",
+   "farming"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. The team built better ............ system.",
+  "o": [
+   "learning",
+   "growing",
+   "watering",
+   "soil"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Some members wanted to ............ , but Zeina encouraged them to go on.",
+  "o": [
+   "compose",
+   "innovate",
+   "create",
+   "quit"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. The students considered which plants suit their ............ best.",
+  "o": [
+   "behavior",
+   "emotion",
+   "limit",
+   "climate"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 3: Facing Problems with Determination - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "310",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Some people always ............ bad luck when things go wrong.",
+  "o": [
+   "blame",
+   "bake",
+   "read",
+   "swim"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 4: Growing Success - Pop Quiz on Vocabulary",
+  "sb": "311",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. ............ are bad for fruit and vegetables.",
+  "o": [
+   "Bees",
+   "Flowers",
+   "Chemicals",
+   "Seeds"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - Pop Quiz on Vocabulary",
+  "sb": "311",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. The words \"harmful\" and \"damaging\" are ............ .",
+  "o": [
+   "antonyms",
+   "synonyms",
+   "similar",
+   "meanings"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 4: Growing Success - Pop Quiz on Vocabulary",
+  "sb": "311",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. ............ means not harmful to nature.",
+  "o": [
+   "Eco-friendly",
+   "Curious",
+   "Silly",
+   "Modern"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 4: Growing Success - Pop Quiz on Vocabulary",
+  "sb": "311",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "5. We should ............ trash to help our environment.",
+  "o": [
+   "increase",
+   "steal",
+   "reduce",
+   "produce"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - Pop Quiz on Vocabulary",
+  "sb": "311",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. The garden looked amazing after ............ months.",
+  "o": [
+   "two",
+   "four",
+   "three",
+   "six"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "2. Students started eating lunch ............ .",
+  "o": [
+   "outside",
+   "inside",
+   "in the library",
+   "in classes"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "3. There were colorful flowers, tomatoes, and ............ in the school garden.",
+  "o": [
+   "fruits",
+   "snacks",
+   "palm trees",
+   "lettuce"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "4. The students felt ............ after the garden finally became amazing.",
+  "o": [
+   "disappointed",
+   "proud",
+   "sad",
+   "worried"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "5. Zeina learned that to be a leader means to be ............ .",
+  "o": [
+   "careless",
+   "lazy",
+   "responsible",
+   "busy"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "6. Zeina didn't ............ anyone when plants didn't grow well.",
+  "o": [
+   "blame",
+   "care",
+   "deal",
+   "answer"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "7. During the project, the students learned about global ............ .",
+  "o": [
+   "growing",
+   "plants",
+   "responsibility",
+   "community"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 7,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "8. The students used natural ............ .",
+  "o": [
+   "views",
+   "buildings",
+   "machines",
+   "fertilizers"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 4: Growing Success - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "313",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 8,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina learned something new about being a ............ .",
+  "o": [
+   "scientist",
+   "visitor",
+   "leader",
+   "student"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. After ............ months of hard work, the garden finally looked amazing.",
+  "o": [
+   "six",
+   "three",
+   "two",
+   "four"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. The students used ............ methods to plant the garden.",
+  "o": [
+   "proud",
+   "chemical",
+   "eco-friendly",
+   "bad"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Instead of blaming people, Zeina worked to find ............ .",
+  "o": [
+   "problems",
+   "chemicals",
+   "solutions",
+   "leaders"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Students were no longer just classmates, they were ............ .",
+  "o": [
+   "teachers",
+   "a team",
+   "leaders",
+   "visitors"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Leadership means being ............ for both successes and mistakes.",
+  "o": [
+   "runner",
+   "responsible",
+   "athlete",
+   "sports person"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Some students from other classes ............ the beautiful garden.",
+  "o": [
+   "damaged",
+   "grew",
+   "planted",
+   "enjoyed"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. The students used only ............ for the plants.",
+  "o": [
+   "chemicals",
+   "mistakes",
+   "natural fertilizers",
+   "shared purpose"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Students started eating outside in the ............ .",
+  "o": [
+   "garden",
+   "cafeteria",
+   "classroom",
+   "street"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. The students used eco-friendly methods to ............ the environment.",
+  "o": [
+   "harm",
+   "destroy",
+   "hurt",
+   "protect"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. The garden helped students learn about global ............ .",
+  "o": [
+   "problems",
+   "responsibility",
+   "history",
+   "economy"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. The cafeteria used fresh ............ from the garden.",
+  "o": [
+   "fruit",
+   "vegetables",
+   "sweets",
+   "drinks"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 4: Growing Success - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "316",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Pollution has a bad ............ on the environment.",
+  "o": [
+   "impact",
+   "food",
+   "hobby",
+   "learner"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 5: The Impact of Growth - Pop Quiz on Vocabulary",
+  "sb": "317",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. Good leaders always ............ their teams.",
+  "o": [
+   "discourage",
+   "damage",
+   "ignore",
+   "inspire"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 5: The Impact of Growth - Pop Quiz on Vocabulary",
+  "sb": "317",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. The words \"dedicated\" and \"careless\" are ............ .",
+  "o": [
+   "synonyms",
+   "antonyms",
+   "meanings",
+   "similar"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - Pop Quiz on Vocabulary",
+  "sb": "317",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. Farmers work in the field of ............ to grow food.",
+  "o": [
+   "agriculture",
+   "industry",
+   "trade",
+   "design"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 5: The Impact of Growth - Pop Quiz on Vocabulary",
+  "sb": "317",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "5. She is ............ to her studies and does her homework on time.",
+  "o": [
+   "lazy",
+   "late",
+   "angry",
+   "dedicated"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 5: The Impact of Growth - Pop Quiz on Vocabulary",
+  "sb": "317",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "6. I ............ my friends. I always ask them for advice.",
+  "o": [
+   "teach",
+   "trust",
+   "copy",
+   "blame"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - Pop Quiz on Vocabulary",
+  "sb": "317",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. The biggest change wasn't in the garden; it was in the ............ .",
+  "o": [
+   "teachers",
+   "plants",
+   "students",
+   "ground"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "2. Students showed more ............ for the environment.",
+  "o": [
+   "anger",
+   "carelessness",
+   "surprise",
+   "respect"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "3. Nancy discovered love for growing food and wanted to study ............ .",
+  "o": [
+   "engineering",
+   "agriculture",
+   "chemistry",
+   "math"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "4. Amal became one of the most ............ gardeners.",
+  "o": [
+   "dedicated",
+   "quite",
+   "irresponsible",
+   "careless"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "5. Zeina didn't pretend to be ............ .",
+  "o": [
+   "busy",
+   "angry",
+   "shy",
+   "perfect"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "6. The garden project helped students ............ as people.",
+  "o": [
+   "quit",
+   "give up",
+   "grow",
+   "leave"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "7. Being honest with others helps people ............ you.",
+  "o": [
+   "trust",
+   "doubt",
+   "distrust",
+   "forget"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 7,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "8. Zeina always talked about her ............ .",
+  "o": [
+   "weakness",
+   "limits",
+   "greatness",
+   "position"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 8,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "9. The garden project affected students' ............ .",
+  "o": [
+   "decrease",
+   "reduction",
+   "growth",
+   "neglect"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "320",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 9,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "1. The students learned to show more ............ for the environment.",
+  "o": [
+   "respect",
+   "trash",
+   "art",
+   "agriculture"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Amal became a very ............ gardener.",
+  "o": [
+   "lazy",
+   "sad",
+   "dedicated",
+   "imperfect"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Noha's ............ and drawings made the garden beautiful.",
+  "o": [
+   "inventions",
+   "music",
+   "signs",
+   "food"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. ............ always talked about her limits and didn't pretend to be perfect.",
+  "o": [
+   "Noha",
+   "Zeina",
+   "Amal",
+   "Nadia"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. The garden project changed the ............ .",
+  "o": [
+   "plants",
+   "ground",
+   "students",
+   "teachers"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. The garden became a ............ of what students could do together.",
+  "o": [
+   "feeling",
+   "rule",
+   "symbol",
+   "plan"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Nancy discovered her love for growing food and wanted to study ............ .",
+  "o": [
+   "English",
+   "agriculture",
+   "chemistry",
+   "science"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Small ideas can ............ to big changes.",
+  "o": [
+   "read",
+   "lead",
+   "feel",
+   "feed"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina learned something new about being a ............ .",
+  "o": [
+   "student",
+   "leader",
+   "reader",
+   "teacher"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Nancy showed love for ............ .",
+  "o": [
+   "growing",
+   "engineering",
+   "teaching",
+   "playing"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. Noha's ............ made the garden beautiful.",
+  "o": [
+   "inventions",
+   "music",
+   "signs",
+   "food"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Amal became a very dedicated ............ .",
+  "o": [
+   "leader",
+   "teacher",
+   "learner",
+   "gardener"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 5: The Impact of Growth - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "322",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. ............ means valuable in a different way.",
+  "o": [
+   "Special",
+   "Common",
+   "Normal",
+   "Easy"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 6: Looking Forward - Pop Quiz on Vocabulary",
+  "sb": "323",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. A good leader has some qualities such as honesty and ............ .",
+  "o": [
+   "sickness",
+   "sadness",
+   "unkindness",
+   "courage"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 6: Looking Forward - Pop Quiz on Vocabulary",
+  "sb": "323",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. The words \"special\" and \"unique\" are ............ .",
+  "o": [
+   "opposites",
+   "antonyms",
+   "different",
+   "synonyms"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 6: Looking Forward - Pop Quiz on Vocabulary",
+  "sb": "323",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. ............ means strong desire to achieve something big.",
+  "o": [
+   "Courage",
+   "Bravery",
+   "Ambition",
+   "Leadership"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - Pop Quiz on Vocabulary",
+  "sb": "323",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "5. The antonym of the word \"valuable\" is \"............\".",
+  "o": [
+   "useful",
+   "helpful",
+   "worthless",
+   "unusual"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - Pop Quiz on Vocabulary",
+  "sb": "323",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Pop Quiz on Vocabulary",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina was chosen ............ of the student council.",
+  "o": [
+   "president",
+   "teacher",
+   "symbol",
+   "helper"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina learned about being a real ............ from the garden project.",
+  "o": [
+   "student",
+   "classmate",
+   "leader",
+   "gardener"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "3. Leadership means helping others and being ............ .",
+  "o": [
+   "alone",
+   "honest",
+   "nervous",
+   "unusual"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina's ............ became bigger than just a garden.",
+  "o": [
+   "weakness",
+   "sadness",
+   "business",
+   "ambition"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "5. Zeina believed that everyone has something ............ to offer.",
+  "o": [
+   "special",
+   "useless",
+   "helpless",
+   "weak"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 5,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "6. When we work together with ............ , we can solve any problem.",
+  "o": [
+   "games",
+   "rudeness",
+   "respect",
+   "dishonor"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 6,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "7. The school garden became a ............ of what students could do together.",
+  "o": [
+   "leadership",
+   "symbol",
+   "law",
+   "program"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 7,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "8. ............ happens when people show courage to try new things.",
+  "o": [
+   "Failure",
+   "Sadness",
+   "Disappointment",
+   "Growth"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 8,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "9. Small idea can ............ to big changes.",
+  "o": [
+   "lead",
+   "leave",
+   "forget",
+   "throw"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 6: Looking Forward - Questions and answers - Choose the correct answer from a, b, c or d",
+  "sb": "325",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 9,
+  "block": "Questions and answers - Choose the correct answer from a, b, c or d",
+  "asrc": "book"
+ },
+ {
+  "u": 6,
+  "q": "1. Students added more ............ to the garden.",
+  "o": [
+   "caves",
+   "fountains",
+   "plants",
+   "pools"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina's big ............ was to change the school for the better.",
+  "o": [
+   "ambition",
+   "symbol",
+   "bravery",
+   "resilience"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. At the end of the story, Zeina was chosen ............ of the student council.",
+  "o": [
+   "student",
+   "teacher",
+   "manager",
+   "president"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. The garden became a ............ of teamwork and success.",
+  "o": [
+   "problem",
+   "president",
+   "symbol",
+   "student"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 1 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. ............ told new students that everyone has something special to offer.",
+  "o": [
+   "Dina",
+   "Zeina",
+   "Amal",
+   "Huda"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. The students painted benches and created quiet spaces for ............ .",
+  "o": [
+   "running",
+   "planting",
+   "speaking",
+   "reading"
+  ],
+  "a": 3,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. The garden became a ............ of what students could do together.",
+  "o": [
+   "rule",
+   "symbol",
+   "problem",
+   "game"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina learned a lot from the ............ project.",
+  "o": [
+   "reading",
+   "science",
+   "garden",
+   "art"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 2 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina learned that ............ happens in plants as well as in people.",
+  "o": [
+   "growth",
+   "leadership",
+   "giving up",
+   "leaving"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "2. The students added plants and ............ .",
+  "o": [
+   "brought toys",
+   "bought swings",
+   "painted benches",
+   "colored trees"
+  ],
+  "a": 2,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "3. People should show ............ and strength when things go wrong.",
+  "o": [
+   "courage",
+   "quit",
+   "sadness",
+   "weakness"
+  ],
+  "a": 0,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "4. Small ideas can lead to big ............ .",
+  "o": [
+   "problems",
+   "changes",
+   "gardens",
+   "symbols"
+  ],
+  "a": 1,
+  "section": "Story - Chapter 6: Looking Forward - General Exercises - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "328",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "General Exercises - Model 3 - Choose the correct answer from a, b, c or d"
+ },
+ {
+  "u": 6,
+  "q": "1. On Zeina's first day at school, she looked around the ............ .",
+  "o": [
+   "pool",
+   "theater",
+   "playground",
+   "library"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Model 1 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. Zeina felt ............ when some students laughed at her idea.",
+  "o": [
+   "happy",
+   "hurt",
+   "pleased",
+   "calm"
+  ],
+  "a": 1,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Model 1 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. Amal became a very ............ gardener.",
+  "o": [
+   "lazy",
+   "sad",
+   "dedicated",
+   "modern"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Model 1 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. Nancy enjoyed ............ .",
+  "o": [
+   "writing stories",
+   "drawing maps",
+   "growing food",
+   "painting benches"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 1 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Model 1 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. The team built a better watering ............ .",
+  "o": [
+   "system",
+   "fence",
+   "garden",
+   "tool"
+  ],
+  "a": 0,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Model 2 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. Sarah was very ............ .",
+  "o": [
+   "careless",
+   "quiet",
+   "organized",
+   "nervous"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Model 2 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. A good leader is responsible for both success and ............ .",
+  "o": [
+   "mistakes",
+   "projects",
+   "hobbies",
+   "games"
+  ],
+  "a": 0,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Model 2 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. Zeina asked the community for ............ for the project.",
+  "o": [
+   "meals",
+   "photos",
+   "donations",
+   "posters"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 2 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Model 2 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina showed ............ and decided to talk at the council meeting.",
+  "o": [
+   "sadness",
+   "laziness",
+   "hobbies",
+   "courage"
+  ],
+  "a": 3,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Model 3 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. Nancy wanted to study ............ because she liked growing food.",
+  "o": [
+   "history",
+   "Arabic",
+   "English",
+   "agriculture"
+  ],
+  "a": 3,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Model 3 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. Zeina wrote a simple ............ to explain her idea.",
+  "o": [
+   "letter",
+   "email",
+   "proposal",
+   "poster"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Model 3 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. After ............ months, the garden looked amazing.",
+  "o": [
+   "three",
+   "six",
+   "two",
+   "ten"
+  ],
+  "a": 0,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 3 - Choose the correct answer from a, b, c or d",
+  "sb": "329",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Model 3 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. The biggest change happened in the garden and the ............ .",
+  "o": [
+   "teachers",
+   "gardeners",
+   "doctors",
+   "students"
+  ],
+  "a": 3,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 4 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Model 4 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. The garden was ............ after three months.",
+  "o": [
+   "amazing",
+   "gray",
+   "dry",
+   "ugly"
+  ],
+  "a": 0,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 4 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Model 4 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. Zeina believed that a ............ shouldn't always have all the answers.",
+  "o": [
+   "teacher",
+   "student",
+   "class",
+   "leader"
+  ],
+  "a": 3,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 4 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Model 4 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. The students learned about the ............ responsibility.",
+  "o": [
+   "global",
+   "small",
+   "private",
+   "personal"
+  ],
+  "a": 0,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 4 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Model 4 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina ............ because the garden was full of green plants and colors.",
+  "o": [
+   "cried",
+   "smiled",
+   "shouted",
+   "refused"
+  ],
+  "a": 1,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 5 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Model 5 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. The garden project started with just a/an ............ .",
+  "o": [
+   "seed",
+   "icon",
+   "idea",
+   "project"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 5 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Model 5 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. After the project, students became more ............ with the school.",
+  "o": [
+   "careful",
+   "careless",
+   "hopeless",
+   "disappointed"
+  ],
+  "a": 0,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 5 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Model 5 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. Honesty leads to ............ .",
+  "o": [
+   "discourage",
+   "quit",
+   "failure",
+   "trust"
+  ],
+  "a": 3,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 5 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Model 5 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "1. Zeina believed that everyone had something special to ............ .",
+  "o": [
+   "lose",
+   "hide",
+   "offer",
+   "take"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 6 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 1,
+  "block": "Model 6 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "2. The garden became a symbol of ............ .",
+  "o": [
+   "teamwork",
+   "studying",
+   "sadness",
+   "boring"
+  ],
+  "a": 0,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 6 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 2,
+  "block": "Model 6 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "3. Being ............ helped Zeina to be a good leader.",
+  "o": [
+   "dishonest",
+   "busy",
+   "negative",
+   "honest"
+  ],
+  "a": 3,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 6 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 3,
+  "block": "Model 6 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
+ },
+ {
+  "u": 6,
+  "q": "4. This story is a symbol of ............ , respect and determination.",
+  "o": [
+   "giving up",
+   "quit",
+   "courage",
+   "selfish"
+  ],
+  "a": 2,
+  "section": "Story - General Exercises on Story \"The School Garden Project\" - Model 6 - Choose the correct answer from a, b, c or d",
+  "sb": "330",
+  "src": "El-Moasser Prep 3 - 2027 T1",
+  "ln": 4,
+  "block": "Model 6 - Choose the correct answer from a, b, c or d",
+  "flag": "needs-key"
  }
 ]

@@ -139,19 +139,26 @@
   setTimeout(go,300);
 })();
 
-/* v1174: أولى إعدادي has its Al-Moasser data for the first time. The bundle has no book
-   section for this grade, so a card opens the screen built from those files. Additive. */
+/* v1174/v1177: the Al-Moasser book screens. Prep 1, 2 and 3 each get a card on their grade
+   page that opens the book built from that grade's own files. Additive. */
 (function(){
+  var DATA={
+    prep1:{name:'أولى إعدادي',n:[539,819,40,42,743]},
+    prep2:{name:'تانية إعدادي',n:[641,1199,40,39,689]},
+    prep3:{name:'تالتة إعدادي',n:[834,966,64,41,520]}
+  };
   function go(){
-    if(!/^#\/prep1\/?(\?|$)/.test(location.hash||'')) return;
-    if(document.getElementById('fd-p1-book-card')) return;
+    var m=/^#\/(prep[123])\/?(\?|$)/.exec(location.hash||'');
+    if(!m) return;
+    var g=m[1], d=DATA[g], id='fd-book-card-'+g;
+    if(document.getElementById(id)) return;
     var root=document.getElementById('root'); if(!root) return;
     var box=document.createElement('section');
-    box.id='fd-p1-book-card'; box.dir='rtl';
+    box.id=id; box.dir='rtl';
     box.style.cssText='margin:14px 0;padding:14px;border-radius:16px;background:var(--fdm-surface,#221a35);border:1.6px solid #5b36c4;color:inherit';
-    box.innerHTML='<div style="font-weight:800;font-size:16px;margin-bottom:6px">كتاب المعاصر — أولى إعدادي</div>'+
-      '<div style="font-size:13.5px;opacity:.85;line-height:1.7;margin-bottom:10px">539 سؤال اختيار · 819 تمرين مكتوب · 40 قطعة · 42 كتابة · 743 كلمة. كلها من كتاب الصف نفسه.</div>'+
-      '<a href="/prep1-book.html" style="display:block;text-align:center;text-decoration:none;background:#5b36c4;color:#fff;font-weight:800;padding:11px;border-radius:12px">افتح كتاب أولى إعدادي</a>';
+    box.innerHTML='<div style="font-weight:800;font-size:16px;margin-bottom:6px">كتاب المعاصر — '+d.name+'</div>'+
+      '<div style="font-size:13.5px;opacity:.85;line-height:1.7;margin-bottom:10px">'+d.n[0]+' سؤال اختيار · '+d.n[1]+' تمرين مكتوب · '+d.n[2]+' قطعة · '+d.n[3]+' كتابة · '+d.n[4]+' كلمة. كلها من كتاب الصف نفسه.</div>'+
+      '<a href="/book.html?g='+g+'" style="display:block;text-align:center;text-decoration:none;background:#5b36c4;color:#fff;font-weight:800;padding:11px;border-radius:12px">افتح كتاب '+d.name+'</a>';
     root.appendChild(box);
   }
   addEventListener('hashchange',function(){setTimeout(go,400)});
