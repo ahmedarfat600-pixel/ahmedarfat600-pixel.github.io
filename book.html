@@ -96,7 +96,17 @@ var FILES={};(function(){var m=SRC[G]||{};Object.keys(LABELS).forEach(function(k
    Rows that carry options are the questions tab; rows without are the written tab. Reached only as
    ?g=prim6&merged=elmoasser-merged-p6.json - the default path above is untouched, so nothing changes
    on the live app until the file is signed off. */
-var MGFILE=(function(){var m=/[?&]merged=([a-z0-9\-\.]+\.json)/i.exec(location.search);return (m&&/^elmoasser-merged-p6/.test(m[1]))?('/'+m[1]):null})();
+/* v1238: the merged file is now the DEFAULT for سادسة - the file it replaces had unit 1 empty and
+   unit 4 at 34 rows where the book prints 337. Revert is one line: drop the `if(G==='prim6')` return
+   below, or reach the old pair live with ?g=prim6&data=old without any rebuild. Both old files stay
+   in the repo untouched. */
+var MGFILE=(function(){
+  var m=/[?&]merged=([a-z0-9\-\.]+\.json)/i.exec(location.search);
+  if(m&&/^elmoasser-merged-p6/.test(m[1])) return '/'+m[1];
+  if(/[?&]data=old/.test(location.search)) return null;
+  if(G==='prim6') return '/elmoasser-merged-p6.json';
+  return null;
+})();
 if(MGFILE){FILES.q={file:MGFILE,label:LABELS.q};FILES.t={file:MGFILE,label:LABELS.t};}
 document.title='كتاب '+GRADES[G]+' — المعاصر · فصلنا';
 document.getElementById('ttl').textContent='كتاب '+GRADES[G]+' — المعاصر';
