@@ -27,6 +27,9 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .opts li{border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-size:14.5px}
 .opts li.ok{border-color:var(--ok);color:var(--ok);font-weight:800}
 .meta{color:var(--mut);font-size:12.5px;margin-top:7px}
+.boxline{direction:rtl;text-align:right;background:var(--bg);border:1px dashed var(--acc);border-radius:10px;padding:7px 11px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+.boxline .bl{color:var(--mut);font-size:12.5px;font-weight:700;margin-inline-end:6px}
+.boxline .bw{font-weight:800;direction:ltr;unicode-bidi:isolate}
 .badge{display:block;width:fit-content;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;margin-top:8px;background:var(--warn);color:#fff}
 .words .arw{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
 .ans{margin-top:7px;font-size:14.5px;border-inline-start:3px solid var(--ok);padding-inline-start:9px}
@@ -238,12 +241,21 @@ function render(){
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='t'){
+      var lastBlk=null;
       h=list.map(function(r){
         var badge=(r.flag==='needs-key')?'<span class="badge">مش متصحح</span>':'';
+        /* v1196: a gap-fill block prints the book's own word box above its blanks,
+           once per block. Only blocks whose printed page we hold carry a box. */
+        var boxHtml='';
+        var blkKey=String(r.block||'')+'|'+String(r.sb||'');
+        if(Array.isArray(r.box)&&r.box.length&&blkKey!==lastBlk){
+          boxHtml='<div class="boxline"><span class="bl">الكلمات:</span>'+r.box.map(function(w){return '<span class="bw">'+esc(w)+'</span>'}).join(' – ')+'</div>';
+        }
+        if(r.block)lastBlk=blkKey;
         var opts=(Array.isArray(r.o)&&r.o.length)?('<ul class="opts">'+r.o.map(function(o,j){return '<li><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi></li>'}).join('')+'</ul>'):'';
         var ansTxt=showAns?cleanAns(r.a):'';
         var ans=ansTxt?('<div class="ans"><bdi>'+esc(ansTxt)+'</bdi></div>'):'';
-        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>'+opts+ans+
+        return '<div class="item">'+boxHtml+'<div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>'+opts+ans+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
