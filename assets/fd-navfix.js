@@ -125,3 +125,16 @@
   if(document.readyState!=='loading') go(); else addEventListener('DOMContentLoaded',go);
   setTimeout(go,300);
 })();
+
+/* v1164: prim1/prim2/prim3 have no route in this bundle - their words files do exist.
+   Send those three doors to a real words screen built from the grade's own file. */
+(function(){
+  function go(){
+    var m=/^#\/(prim1|prim2|prim3)\/?(\?|$)/.exec(location.hash||'');
+    if(!m) return;
+    location.replace('/grade.html?g='+m[1]);
+  }
+  addEventListener('hashchange',go);
+  if(document.readyState!=='loading') go(); else addEventListener('DOMContentLoaded',go);
+  setTimeout(go,300);
+})();
