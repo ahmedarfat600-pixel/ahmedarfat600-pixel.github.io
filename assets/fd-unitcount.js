@@ -34,9 +34,31 @@
       return {total:total,inUnits:inU,reviews:rev,home:home,grps:grps};
     });
   }
+
+  function chipKey(t){
+    t=(t||'').trim();
+    var m=/^(\d)\s*·/.exec(t); if(m) return +m[1];
+    if(t.indexOf('مراجعة 1')===0) return 7;
+    if(t.indexOf('مراجعة 2')===0) return 8;
+    if(t.indexOf('القصة 1')===0) return 9;
+    if(t.indexOf('القصة 2')===0) return 10;
+    return 99;
+  }
+  function orderChips(){
+    var chips=[].slice.call(document.querySelectorAll('button.hub-chip'));
+    var graded=chips.filter(function(b){return /^(\d)\s*·\s*\d+$/.test((b.textContent||'').trim())||/^(مراجعة|القصة)\s*[12]\s*·/.test((b.textContent||'').trim())});
+    if(graded.length<2) return;
+    var box=graded[0].parentElement; if(!box) return;
+    var mine=chips.filter(function(b){return b.parentElement===box});
+    if(mine.length<2) return;
+    var sorted=mine.slice().sort(function(a,b){return chipKey(a.textContent)-chipKey(b.textContent)});
+    var same=mine.every(function(b,i){return b===sorted[i]});
+    if(same) return;
+    sorted.forEach(function(b){box.appendChild(b)});
+  }
   function relabel(){
     var g=grade(); if(!g) return;
-    var wordless=(g==='prim4')?'مسرد الكتاب':'برّه الوحدات';
+    var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش في وحدات';
     document.querySelectorAll('button.hub-chip').forEach(function(b){
       var t=(b.textContent||'').trim();
       var m=/^(\d+)\s*·\s*(\d+)$/.exec(t);
@@ -49,9 +71,10 @@
       var t=(b.textContent||'').trim(), m0=/^بدون وحدة\s*·\s*(\d+)$/.exec(t);
       if(m0) b.textContent=wordless+' · '+m0[1];
     });
+    orderChips();
     counts(g).then(function(c){
       if(!c) return;
-      var wordless=(g==='prim4')?'مسرد الكتاب':'برّه الوحدات';
+      var wordless=(g==='prim4')?'مسرد الكتاب':'كلمات مش في وحدات';
       document.querySelectorAll('.fd-allcards-h').forEach(function(h){
         h.style.setProperty('white-space','normal','important');
         h.style.setProperty('overflow','visible','important');
