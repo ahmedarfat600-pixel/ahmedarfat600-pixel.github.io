@@ -143,7 +143,7 @@ function posLabel(v){
   var t=String(v==null?'':v).trim();
   if(!t) return '';
   var k=t.replace(/[()\[\].]/g,'').trim().toLowerCase();
-  return POSAR[k]||t;   /* unknown keys keep the book's own word */
+  return Object.prototype.hasOwnProperty.call(POSAR,k)?POSAR[k]:t;   /* unknown keys keep the book's own word */
 }
 function cleanAns(a){
   var t=String(a==null?'':a);
