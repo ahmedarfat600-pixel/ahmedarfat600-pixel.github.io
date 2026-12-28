@@ -192,7 +192,17 @@ function computedCounts(){var r=route();
    card.innerHTML='<h3>كلمات أولى إعدادي (محسوبة من ملف الكلمات)</h3><p>الإجمالي: <b>'+rows.length+' كلمة</b> · '+
     Object.keys(per).sort().map(function(u){return 'وحدة '+u+': '+per[u]+' كلمة'}).join(' · ')+'</p>';
    root.appendChild(card)}).catch(function(){})}}
+function pruneStale(){
+ var r=route(),slug=r[0]||'';
+ function kill(el,reset){if(el&&el.parentNode){el.parentNode.removeChild(el)}if(reset)reset()}
+ if(slug!=='prep1') kill(document.getElementById('fd-prep1-counts'),function(){countsDone.prep1=0});
+ if(slug!=='dictionary') kill(document.getElementById('fd-dict-count'),function(){countsDone.dict=0});
+ var pb=document.querySelectorAll('[id^="fd-passbook-"]');
+ for(var i=0;i<pb.length;i++){ if(pb[i].getAttribute('data-g')!==slug) pb[i].parentNode.removeChild(pb[i]) }
+ if(slug!=='prep2') kill(document.getElementById('fd-p2-passages'));
+}
 function run(){if(prep1RouteFix())return;
+ pruneStale();
  prep1Subnav();prep1Page(route()[1]);capWords();prim5Cards();watchAnswers();
  parentCard();hidePassageless();dedupMemory();fixSpacing();computedCounts()}
 window.addEventListener('hashchange',function(){setTimeout(run,300)});
