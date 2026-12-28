@@ -1,0 +1,56 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فصلنا</title>
+<style>
+:root{--bg:#fff;--fg:#171226;--mut:#6b6478;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4}
+html.dark{--bg:#140f20;--fg:#f2edff;--mut:#a79fc0;--card:#221a35;--line:#3a2f57;--acc:#8b6bff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 96px}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin:0 -12px 12px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+header h1{font-size:16px;margin:0;font-weight:800}
+header a{font-size:13px;font-weight:700;color:var(--acc);text-decoration:none}
+h2{font-size:15px;margin:16px 0 9px;color:var(--mut);font-weight:700}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+a.t{display:block;text-decoration:none;color:inherit;background:var(--card);border:1.6px solid var(--acc);border-radius:14px;padding:15px 13px;font-weight:800;font-size:16px;text-align:center}
+a.t small{display:block;font-weight:600;font-size:12.5px;color:var(--mut);margin-top:4px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;font-size:14px;color:var(--mut)}
+nav{position:fixed;inset:auto 0 0 0;display:flex;justify-content:space-around;background:var(--card);border-top:1px solid var(--line);padding:8px 4px 10px}
+nav a{text-decoration:none;color:var(--mut);font-size:12.5px;font-weight:700;text-align:center;flex:1}
+nav a.on{color:var(--acc)}
+</style></head><body>
+<header><h1 id="ttl">فصلنا</h1><a href="/">الرئيسية</a></header>
+<div id="out"></div>
+<nav id="nav"></nav>
+<script>
+try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
+/* fd2 shell: renders a route without the old bundle. Only routes listed in PORTED render here;
+   anything else points at the old app rather than pretending to work. */
+var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
+var PORTED={'#/grades':1};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function navBar(on){
+  var items=[['#/','الرئيسية','home'],['#/grades','منهجي','grades'],['#/games','ألعاب','games'],['#/foundations','تأسيس','foundations'],['#/me','أنا','me']];
+  document.getElementById('nav').innerHTML=items.map(function(i){return '<a href="'+i[0]+'"'+(i[2]===on?' class="on"':'')+'>'+i[1]+'</a>'}).join('');
+}
+function screenGrades(){
+  document.title='منهجي · فصلنا';
+  document.getElementById('ttl').textContent='منهجي';
+  navBar('grades');
+  var order=['prep1','prep2','prep3','prim4','prim5','prim6','prim1','prim2','prim3'];
+  document.getElementById('out').innerHTML='<h2>اختار صفك</h2><div class="grid">'+
+    order.map(function(g){return '<a class="t" href="#/'+g+'">'+NAMES[g]+'</a>'}).join('')+'</div>';
+}
+function screenOld(route){
+  document.getElementById('ttl').textContent='فصلنا';
+  navBar('');
+  document.getElementById('out').innerHTML='<h2>الشاشة دي لسه على النسخة القديمة</h2>'+
+    '<div class="note">«'+esc(route)+'» بتتفتح من التطبيق القديم لحد ما تتنقل. <a href="/'+esc(route)+'">افتحها</a>.</div>';
+}
+function route(){
+  var h=location.hash||'#/';
+  if(PORTED[h]){ if(h==='#/grades') return screenGrades(); }
+  screenOld(h);
+}
+window.addEventListener('hashchange',route);
+route();
+</script></body></html>
