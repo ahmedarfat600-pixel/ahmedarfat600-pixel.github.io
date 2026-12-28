@@ -50,6 +50,13 @@ html.dark .ex-opt.is-wrong{border-color:#f87171;color:#f87171}
 #ws-print .ws-box{display:flex;justify-content:space-between;margin:6px 0 14px;font-size:14px}
 #ws-print .ws-key h3{margin-top:18px}
 #ws-print .ws-key div{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
+.gr-unit{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin:10px 0}
+.gr-rule{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:10px}
+.gr-why{margin:9px 0 0;font-size:13.5px;font-weight:700}
+.gr-why.ok{color:#1a7f4b}
+.gr-why.no{color:#c0392b}
+html.dark .gr-why.ok{color:#4ade80}
+html.dark .gr-why.no{color:#f87171}
 </style></head><body>
 <header><h1 id="ttl">فصلنا</h1><a href="/">الرئيسية</a></header>
 <div id="out"></div>
@@ -339,6 +346,55 @@ function screenSheet(g){
   out.onchange=function(e){ if(e.target&&e.target.id==='wskey'){key=e.target.checked; draw()} };
   draw();
 }
+/* grammar: أولى إعدادي's grammar screen, ported from the old app. Its data is the bundle's own
+   curriculum (units with rules and a practice quiz), lifted out unchanged into
+   curriculum-prep1-units.json. The option order uses the old screen's own deterministic shuffle -
+   seeded from the question text, so each question shows its options in the same order on every
+   visit - copied exactly rather than replaced with a random shuffle. */
+var UCACHE=null;
+function ksh(o,a,k){
+  if(!o||o.length<2) return {options:o,a:a};
+  var sd=0,t=String(k)+'|'+o.join('|');
+  for(var i=0;i<t.length;i++) sd=(sd*31+t.charCodeAt(i))>>>0;
+  var rnd=function(){sd=(sd*1664525+1013904223)>>>0;return sd/4294967296};
+  var p=o.map(function(x,i){return {x:x,i:i}});
+  for(var i2=p.length-1;i2>0;i2--){var j=Math.floor(rnd()*(i2+1)),y=p[i2];p[i2]=p[j];p[j]=y}
+  return {options:p.map(function(y){return y.x}),a:p.map(function(y){return y.i}).indexOf(a)};
+}
+function screenGrammar(g){
+  if(g!=='prep1') return screenOld('#/'+g+'/grammar');
+  document.title='القواعد · '+NAMES[g]+' · فصلنا';
+  document.getElementById('ttl').textContent='القواعد · '+NAMES[g];
+  navBar('');
+  var out=document.getElementById('out'), unit=1, ans={}, units=null;
+  function draw(){
+    if(!units){out.innerHTML='<div class="note">بحسب وحدات المنهج...</div>';return}
+    var u=units[unit-1];
+    var quiz=u.quiz.map(function(x){var r=ksh(x.options,x.a,x.q);return {q:x.q,o:r.options,a:r.a,why:x.why}});
+    var done=Object.keys(ans).length, right=quiz.filter(function(m,i){return ans[i]===m.a}).length;
+    var chips=units.map(function(x){return '<button type="button" class="ex-chip'+(x.n===unit?' on':'')+'" data-gn="'+x.n+'">وحدة '+x.n+'</button>'}).join('');
+    var head='<div class="gr-unit"><span class="ex-num" style="flex:0 0 26px;height:26px">'+u.n+'</span><div><strong dir="ltr" style="display:block;text-align:left">'+esc(u.title)+'</strong><div style="font-size:13.5px;color:var(--mut)">'+esc(u.titleAr)+'</div></div></div>';
+    var rules=(u.rules||[]).map(function(r){
+      return '<div class="gr-rule"><strong>'+esc(r.head)+'</strong><p style="margin:6px 0">'+esc(r.body)+'</p><ul dir="ltr" style="margin:0;padding-inline-start:18px;text-align:left">'+(r.examples||[]).map(function(e){return '<li>'+esc(e)+'</li>'}).join('')+'</ul></div>';
+    }).join('');
+    var items=quiz.map(function(m,i){
+      var p=ans[i];
+      var opts=m.o.map(function(o,d){var cls=p===undefined?'':(d===m.a?' is-right':(d===p?' is-wrong':''));return '<button type="button" class="ex-opt'+cls+'" data-gq="'+i+'" data-go="'+d+'"'+(p===undefined?'':' disabled')+'>'+esc(o)+'</button>'}).join('');
+      var why=p===undefined?'':'<p class="gr-why '+(p===m.a?'ok':'no')+'">'+(p===m.a?'برافو! ':'مش دي. ')+esc(m.why||'')+'</p>';
+      return '<div class="ex-q"><div class="ex-qt"><span class="ex-num">'+(i+1)+'</span><div class="ex-en">'+esc(m.q)+'</div></div><div class="ex-opts">'+opts+'</div>'+why+'</div>';
+    }).join('');
+    out.innerHTML='<h2>القواعد</h2><div class="ex-chips">'+chips+'</div>'+head+rules+'<h2>تدريب</h2>'+
+      '<div class="ex-bar" role="status">تم حل '+done+' من '+quiz.length+' · النتيجة '+right+'</div>'+items;
+  }
+  out.onclick=function(e){
+    var t=e.target.closest?e.target.closest('button'):null; if(!t) return;
+    var gn=t.getAttribute('data-gn'); if(gn){unit=+gn;ans={};draw();return}
+    var qi=t.getAttribute('data-gq'), oi=t.getAttribute('data-go');
+    if(qi!==null&&oi!==null){qi=+qi; if(ans[qi]!==undefined)return; ans[qi]=+oi; draw();}
+  };
+  if(UCACHE){units=UCACHE;draw();}
+  else fetch('/curriculum-prep1-units.json').then(function(r){return r.json()}).then(function(a){UCACHE=a||[];units=UCACHE;draw()}).catch(function(){out.innerHTML='<div class="note">مش قادر أحمّل القواعد.</div>'});
+}
 function route(){
   var h=location.hash||'#/';
   if(h==='#/grades') return screenGrades();
@@ -352,6 +408,8 @@ function route(){
   if(ex&&EXAM[ex[1]]) return screenExam(ex[1]);
   var sh=/^#\/(prep[123]|prim[4-6])\/sheet$/.exec(h);
   if(sh&&EXAM[sh[1]]) return screenSheet(sh[1]);
+  var gr=/^#\/(prep[123]|prim[4-6])\/grammar$/.exec(h);
+  if(gr&&gr[1]==='prep1') return screenGrammar(gr[1]);
   var pw=/^#\/(prim[1-3])$/.exec(h);
   if(pw) return screenWords(pw[1]);   /* prim1-prim3 land on the words screen today */
   screenOld(h);
