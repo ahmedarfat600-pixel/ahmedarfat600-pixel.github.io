@@ -26,10 +26,21 @@ word for word on 21 of them. The one disagreement was p. 206, where the old labe
 «defect» and the printed box reads «affect» — the printed page wins and the label was
 corrected in this build.
 
-p. 187's crop is clipped by the scan along the bottom of the word line, so the final
-letter of «develop» cannot be seen. It is recorded as «develop» on two agreeing sources:
-the four other words read cleanly off the crop, and the section label already in the data
-(develop – smart – waste – pollution – control). A re-crop of that one strip would settle it.
+p. 187 is the one entry on the table below that is **unconfirmed**. The scan itself is
+clipped along the bottom of the word line - the pixels below the letters are not in the
+image, so no re-crop of it can recover them and the final letter of «develop» cannot be
+seen. It is recorded as «develop» because the other four words read cleanly and the
+answer to blank (3) is develop, but that is one reading plus our own label, not two
+sources. A fresh scan of p. 187 is needed to close it.
+
+## Changed after the first report (v1204)
+
+- The word list was trimmed out of 24 `section` labels. Those labels had been typed with
+  the box words in brackets, and the meta line under every row then repeated the box that
+  is already printed above it. The labels now end at «...with the words in the box».
+- pp. 206 and 246: the eight rows that held only a blank marker now carry their printed
+  sentences, read off the full-page scans. 32 rows in eight blocks (pp. 194, 200, 203,
+  221, 226, 233, 240, 243) still hold only a blank marker and are waiting on their pages.
 
 ## The 31 blocks
 
