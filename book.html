@@ -111,14 +111,15 @@ function storyName(r){
   if(/^chapter\b/i.test(rest)) return '';
   return rest.split(/\s+[-–—]\s+/)[0].split(/\s*\(/)[0].trim();
 }
-var storyMulti=false;
+var storyMulti=false, u0label='بدون وحدة';
+function key0(r){ var c=catOf(r); return c?c:unitKey(r) }
 function key(r){
   var c=catOf(r);
   if(c==='S0'&&storyMulti){var n=storyName(r);if(n)return 'N:'+n}
   return c?c:unitKey(r)
 }
 function label(k){
-  if(k==='u0') return 'بدون وحدة';
+  if(k==='u0') return u0label;
   if(k.charAt(0)==='u') return 'وحدة '+k.slice(1);
   if(k==='R1') return 'مراجعة 1';
   if(k==='R2') return 'مراجعة 2';
@@ -165,6 +166,8 @@ function render(){
   var pre=(cur==='v')?gradeList():Promise.resolve(null);
   pre.then(function(){return load(cur)}).then(function(rows){
     if(mine!==renderSeq) return;
+    var z=rows.filter(function(r){return key0(r)==='u0'});
+    u0label=(z.length&&z.every(function(r){return /^MA/i.test(String(r.sb||''))}))?'تدريبات كتاب الوزارة':'بدون وحدة';
     var nm={}; rows.forEach(function(r){var n=storyName(r);if(n)nm[n]=1});
     storyMulti=Object.keys(nm).length>1;
     var c=counts(rows), chips=document.getElementById('chips'), out=document.getElementById('out');

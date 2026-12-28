@@ -155,10 +155,22 @@
   var DATA={
     prep1:{name:'أولى إعدادي',n:[539,819,40,42,743]},
     prep2:{name:'تانية إعدادي',n:[641,1199,40,39,689]},
-    prep3:{name:'تالتة إعدادي',n:[834,966,64,41,520]}
+    prep3:{name:'تالتة إعدادي',n:[834,966,70,41,520]},
+    prim4:{name:'رابعة ابتدائي',n:[1600,590,null,73,null]},
+    prim5:{name:'خامسة ابتدائي',n:[1431,1006,111,81,866]},
+    prim6:{name:'سادسة ابتدائي',n:[1130,null,72,49,574]}
   };
+  function desc(n){
+    var p=[];
+    if(n[0])p.push(n[0]+' سؤال اختيار');
+    if(n[1])p.push(n[1]+' تمرين مكتوب');
+    if(n[2])p.push(n[2]+' قطعة');
+    if(n[3])p.push(n[3]+' كتابة');
+    if(n[4])p.push(n[4]+' كلمة');
+    return p.join(' · ')+'. كلها من كتاب الصف نفسه.';
+  }
   function go(){
-    var m=/^#\/(prep[123])\/?(\?|$)/.exec(location.hash||'');
+    var m=/^#\/(prep[123]|prim[456])\/?(\?|$)/.exec(location.hash||'');
     if(!m) return;
     var g=m[1], d=DATA[g], id='fd-book-card-'+g;
     if(document.getElementById(id)) return;
@@ -167,7 +179,7 @@
     box.id=id; box.dir='rtl';
     box.style.cssText='margin:14px 0;padding:14px;border-radius:16px;background:var(--fdm-surface,#221a35);border:1.6px solid #5b36c4;color:inherit';
     box.innerHTML='<div style="font-weight:800;font-size:16px;margin-bottom:6px">كتاب المعاصر — '+d.name+'</div>'+
-      '<div style="font-size:13.5px;opacity:.85;line-height:1.7;margin-bottom:10px">'+d.n[0]+' سؤال اختيار · '+d.n[1]+' تمرين مكتوب · '+d.n[2]+' قطعة · '+d.n[3]+' كتابة · '+d.n[4]+' كلمة. كلها من كتاب الصف نفسه.</div>'+
+      '<div style="font-size:13.5px;opacity:.85;line-height:1.7;margin-bottom:10px">'+desc(d.n)+'</div>'+
       '<a href="/book.html?g='+g+'" style="display:block;text-align:center;text-decoration:none;background:#5b36c4;color:#fff;font-weight:800;padding:11px;border-radius:12px">افتح كتاب '+d.name+'</a>';
     root.appendChild(box);
   }
