@@ -90,9 +90,10 @@ function renderWords(){
   rows.forEach(function(r){var k=String(r.u==null?'0':r.u);if(!per[k]){per[k]=0;order.push(k)}per[k]++});
   order.sort(function(a,b){return (+a)-(+b)});
   var list=rows.filter(function(r){return unit==='all'||String(r.u==null?'0':r.u)===unit});
-  var sum=NAMES[W.grade]+': '+rows.length+' كلمة · '+order.length+' وحدات · '+order.map(function(k){return 'وحدة '+k+': '+per[k]}).join(' · ');
+  var ulab=function(k){return k==='0'?'بدون وحدة':'وحدة '+k};
+  var sum=NAMES[W.grade]+': '+rows.length+' كلمة · '+order.length+' وحدات · '+order.map(function(k){return ulab(k)+': '+per[k]}).join(' · ');
   var chips='<button type="button" data-u="all" class="'+(unit==='all'?'on':'')+'" style="font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;margin:0 0 6px 6px">كل الوحدات</button>'+
-    order.map(function(k){return '<button type="button" data-u="'+k+'" style="font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;margin:0 0 6px 6px">وحدة '+k+' · '+per[k]+'</button>'}).join('');
+    order.map(function(k){return '<button type="button" data-u="'+k+'" style="font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;margin:0 0 6px 6px">'+ulab(k)+' · '+per[k]+'</button>'}).join('');
   var cards=list.map(function(r,i){return '<button type="button" class="wcard" data-w="'+esc(r.en||r.word||'')+'" style="display:block;width:100%;text-align:right;font:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:7px;color:inherit;cursor:pointer"><b style="font-size:16px">'+esc(r.en||r.word||'')+'</b>'+(r.ar?'<span style="color:var(--mut);font-size:14px;margin-right:8px">'+esc(r.ar)+'</span>':'')+'</button>'}).join('');
   document.getElementById('out').innerHTML='<h2>كلمات '+NAMES[W.grade]+'</h2><div class="note" style="margin-bottom:10px">'+sum+'</div><div id="wchips">'+chips+'</div><div id="wlist" style="margin-top:8px">'+cards+'</div>';
   document.getElementById('wchips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;W.unit=b.getAttribute('data-u');renderWords()});
