@@ -89,7 +89,7 @@
 
 /* v1150: routes that render nothing but the site blurb must not be offered as doors. */
 (function(){
-  var DEAD={'#/arena':1,'#/daily':1,'#/weekly':1,'#/quiz':1};
+  var DEAD={'#/arena':1,'#/daily':1,'#/weekly':1,'#/quiz':1,'#/mindmaps':1};
   function sweep(){
     var as=document.querySelectorAll('a[href]');
     for(var i=0;i<as.length;i++){
