@@ -13,3 +13,7 @@ html.dark .fd-fix-btn.alt{background:#3d3260;color:#d9ccff}
 .fd-fix-more{display:block;margin:12px auto;padding:12px 22px;border:0;border-radius:999px;background:#7c5cd6;color:#fff;font:inherit;font-weight:800;cursor:pointer}
 .fd-fix-code{font-size:26px;font-weight:900;letter-spacing:2px;direction:ltr;text-align:center}
 @media print{body *{visibility:hidden}#fd-prep1-sheet,#fd-prep1-sheet *{visibility:visible}#fd-prep1-sheet{position:absolute;inset:0}.fd-fix-btn{display:none}}
+/* v1172: the credit card drew a 64px empty circle (white 3px ring, no photo) that reads as a
+   hole on dark and worse on light. The photo was never supplied, so the ring is hidden and the
+   card stands on its text. Display-only; nothing is removed from the document. */
+.hub-credit::before{content:none!important}
