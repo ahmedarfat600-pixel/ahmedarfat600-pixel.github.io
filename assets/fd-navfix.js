@@ -111,3 +111,17 @@
   function start(){sweep();setInterval(sweep,1200)}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
+
+/* v1163: #/<grade>/games renders a heading and nothing else on every grade. Send it to the
+   games index, which is real and lets him pick his grade there. */
+(function(){
+  function go(){
+    var m=/^#\/(prep1|prep2|prep3|prim1|prim2|prim3|prim4|prim5|prim6)\/games\/?(\?|$)/.exec(location.hash||'');
+    if(!m) return;
+    try{ sessionStorage.setItem('fd-grade-games',m[1]) }catch(e){}
+    location.replace('/index.html#/games');
+  }
+  addEventListener('hashchange',go);
+  if(document.readyState!=='loading') go(); else addEventListener('DOMContentLoaded',go);
+  setTimeout(go,300);
+})();
