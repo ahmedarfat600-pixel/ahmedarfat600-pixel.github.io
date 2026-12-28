@@ -88,7 +88,7 @@
         var otherHome=c.home;
         if(c.grps){Object.keys(c.grps).forEach(function(k){otherHome-=c.grps[k]})}
         if(otherHome>0) extra+=' · '+otherHome+' '+wordless;
-        h.textContent='خريطة المنهج (ملف الكلمات): '+c.total+' كلمة · '+c.inUnits+' في 6 وحدات'+extra;
+        h.textContent='قائمة كلمات الصف (مش كلمات الكتاب): '+c.total+' كلمة · '+c.inUnits+' في 6 وحدات'+extra;
       });
     });
   }

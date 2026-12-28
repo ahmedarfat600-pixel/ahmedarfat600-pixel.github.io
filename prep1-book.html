@@ -24,7 +24,8 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .opts li{border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-size:14.5px}
 .opts li.ok{border-color:var(--ok);color:var(--ok);font-weight:800}
 .meta{color:var(--mut);font-size:12.5px;margin-top:7px}
-.badge{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;margin-inline-start:6px;background:var(--warn);color:#fff}
+.badge{display:block;width:fit-content;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;margin-top:8px;background:var(--warn);color:#fff}
+.words .arw{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
 .ans{margin-top:7px;font-size:14.5px;border-inline-start:3px solid var(--ok);padding-inline-start:9px}
 .words{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
 .words .w{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
@@ -52,7 +53,8 @@ var FILES={
   w:{file:'/elmoasser-writing-prep1.json',label:'كتابة'},
   v:{file:'/elmoasser-words-prep1.json',label:'كلمات'}
 };
-var D={},cur='q',unit='all';
+var D={},GRADE=null,cur='q',unit='all';
+function norm(x){return String(x||'').toLowerCase().replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim()}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function arr(v){if(Array.isArray(v))return v;if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}}return v?[v]:[]}
 function key(r){ if(cur==='v') return String(r.unit||''); return 'u'+r.u }
@@ -60,6 +62,14 @@ function label(k){ return cur==='v'?k:('وحدة '+k.replace('u','')) }
 function load(k){
   if(D[k]) return Promise.resolve(D[k]);
   return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){D[k]=Array.isArray(d)?d:(d.items||[]);return D[k]});
+}
+function gradeList(){
+  if(GRADE) return Promise.resolve(GRADE);
+  return fetch('/words-prep1.json').then(function(r){return r.json()}).then(function(d){
+    var rows=Array.isArray(d)?d:(d.words||[]); GRADE={};
+    rows.forEach(function(r){var k=norm(r.en);if(k&&!GRADE[k])GRADE[k]=r});
+    GRADE.__count=rows.length; return GRADE;
+  }).catch(function(){GRADE={__count:0};return GRADE});
 }
 function counts(rows){
   var per={},order=[];
@@ -72,7 +82,8 @@ function counts(rows){
   return {per:per,order:order};
 }
 function render(){
-  load(cur).then(function(rows){
+  var pre=(cur==='v')?gradeList():Promise.resolve(null);
+  pre.then(function(){return load(cur)}).then(function(rows){
     var c=counts(rows), chips=document.getElementById('chips'), out=document.getElementById('out');
     chips.innerHTML='';
     var all=document.createElement('button');all.type='button';all.textContent='الكل · '+rows.length;
@@ -117,8 +128,12 @@ function render(){
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else {
-      h='<div class="words">'+list.map(function(r){
-        return '<div class="w"><b>'+esc(r.word)+'</b><small>'+esc(r.section||'')+(r.page?' · صفحة '+esc(r.page):'')+'</small></div>';
+      var matched=list.filter(function(r){return GRADE&&GRADE[norm(r.word)]}).length;
+      var note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب زي ما هي مطبوعة بالإنجليزي ('+rows.length+' كلمة). '+
+        matched+' منها ليها معنى عربي في قائمة كلمات الصف ('+(GRADE&&GRADE.__count?GRADE.__count:'')+' كلمة) وبنعرضه جنبها؛ الباقي إنجليزي بس زي الكتاب.</div>';
+      h=note+'<div class="words">'+list.map(function(r){
+        var g=GRADE?GRADE[norm(r.word)]:null;
+        return '<div class="w"><b>'+esc(r.word)+'</b>'+(g&&g.ar?'<span class="arw">'+esc(g.ar)+'</span>':'')+'<small>'+esc(r.section||'')+(r.page?' · صفحة '+esc(r.page):'')+'</small></div>';
       }).join('')+'</div>';
     }
     out.innerHTML=h;
