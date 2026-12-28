@@ -329,7 +329,7 @@ function render(){
         /* v1236: a written row may carry a note saying why its answer line is blank (the merged
            سادسة file does, 264 of them). Show it in the file's own words under the item, so a pupil
            reading it does not think the app lost the answer. */
-        var noteHtml=r.note?('<div class="meta" style="opacity:.85">ملاحظة: '+esc(r.note)+'</div>'):'';
+        var noteHtml=r.note?('<div class="meta" style="opacity:.85">ملاحظة: <span dir="ltr" style="display:inline-block;text-align:left">'+esc(r.note)+'</span></div>'):'';
         return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
