@@ -5,7 +5,7 @@
 :root{--bg:#fff;--fg:#171226;--mut:#5b5468;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4;--ok:#1a7f4b;--warn:#a05a00}
 html.dark{--bg:#140f20;--fg:#f2edff;--mut:#b3aac9;--card:#221a35;--line:#3a2f57;--acc:#8b6bff;--ok:#4ade80;--warn:#f0b45a}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 112px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 112px;overflow-x:hidden}
 header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin:0 -12px 12px;padding:11px 14px;display:flex;align-items:center;gap:10px;justify-content:space-between}
 header h1{font-size:16px;margin:0;font-weight:800}
 header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);white-space:nowrap}
@@ -16,7 +16,8 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
 .chips button{font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;cursor:pointer}
 .chips button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
-.item{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:9px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:9px;overflow-wrap:anywhere;max-width:100%}
+.q,.opts li,.ans,.model{overflow-wrap:anywhere}
 .q{font-weight:700;margin-bottom:7px}
 .q bdi{font-weight:700}
 .opts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
@@ -90,7 +91,7 @@ function render(){
       h=list.map(function(r,i){
         var opts=arr(r.o).map(function(o,j){
           var ok=(typeof r.a==='number'&&r.a===j);
-          return '<li class="'+(ok?'ok':'')+'">'+esc(String.fromCharCode(97+j))+'. <bdi>'+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
+          return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
         }).join('');
         return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi></div><ul class="opts">'+opts+'</ul>'+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
