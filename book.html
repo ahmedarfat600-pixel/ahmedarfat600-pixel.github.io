@@ -193,7 +193,21 @@ function load(k){
   return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){
     var rows=(Array.isArray(d)?d:(d.items||d.rows||d.passages||d.words||[])).map(normRow);
     if(MGFILE){
-      /* one file, two tabs: options mean questions, no options mean written */
+      /* one file, two tabs. The split rule is the presence of options and nothing else - not the
+         type field, which the file uses loosely ("short", "text"). In this file the MCQ rows keep
+         their options in `options` with the letters printed inside them ("a. bracelet"), and the
+         answer in `a` as "c. necklace"; so the letters are stripped here and the answer is turned
+         back into an index by matching the text, with the printed letter as the fallback. */
+      rows.forEach(function(r){
+        if(Array.isArray(r.options)&&r.options.length&&!arr(r.o).length){
+          r.o=r.options.map(function(o){return String(o).replace(/^\s*[a-dA-D]\s*[\.\)]\s*/,'').trim()});
+          var at=String(r.a==null?'':r.a).replace(/^\s*[a-dA-D]\s*[\.\)]\s*/,'').trim().toLowerCase();
+          var idx=-1;
+          for(var i=0;i<r.o.length;i++){ if(r.o[i].toLowerCase()===at){idx=i;break} }
+          if(idx<0){var m=/^\s*([a-dA-D])/.exec(String(r.a==null?'':r.a)); if(m) idx='abcd'.indexOf(m[1].toLowerCase());}
+          if(idx>=0){ r.a_text=String(r.a); r.a=idx; }
+        }
+      });
       var opt=rows.filter(function(r){return arr(r.o).length>0});
       var wr=rows.filter(function(r){return arr(r.o).length===0});
       D.q=opt; D.t=wr; D.raw=rows;
