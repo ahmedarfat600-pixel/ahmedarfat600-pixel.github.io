@@ -135,6 +135,16 @@ function rankOf(k){
   return 999;
 }
 function pageOf(r){var v=r.sb||r.page||'';return String(v).replace(/\s+/g,'').trim()}
+var POSAR={'n':'اسم','noun':'اسم','v':'فعل','verb':'فعل','adj':'صفة','adjective':'صفة','adv':'ظرف','adverb':'ظرف',
+  'collocation':'تعبير','expression':'تعبير','phr':'تعبير','phrase':'تعبير','prep':'حرف جر','preposition':'حرف جر',
+  'syn/ant':'مرادف/مضاد','affix':'سابقة/لاحقة','suffix':'لاحقة','prefix':'سابقة','irregular verb':'فعل شاذ',
+  'key':'كلمة أساسية','extra':'كلمة زيادة','review':'مراجعة','revision':'مراجعة','vocabulary':'كلمة'};
+function posLabel(v){
+  var t=String(v==null?'':v).trim();
+  if(!t) return '';
+  var k=t.replace(/[()\[\].]/g,'').trim().toLowerCase();
+  return POSAR[k]||t;   /* unknown keys keep the book's own word */
+}
 function cleanAns(a){
   var t=String(a==null?'':a);
   t=t.replace(/\s*\[needs key\]\s*/gi,' ');
@@ -263,7 +273,7 @@ function render(){
         var wv=r.word||r.en||'';
         var g=GRADE?GRADE[norm(wv)]:null;
         var arw=(r.ar?r.ar:(g&&g.ar?g.ar:''));
-        var pv=r.pos||r.kind||'';
+        var pv=posLabel(r.pos||r.kind||'');
         return '<div class="w"><b>'+esc(wv)+'</b>'+(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'')+'<small>'+esc(r.section||'')+(r.page?' · صفحة '+esc(r.page):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</small></div>';
       }).join('')+'</div>';
     }
