@@ -17,6 +17,23 @@ a.t small{display:block;font-weight:600;font-size:12.5px;color:var(--mut);margin
 nav{position:fixed;inset:auto 0 0 0;display:flex;justify-content:space-around;background:var(--card);border-top:1px solid var(--line);padding:8px 4px 10px}
 nav a{text-decoration:none;color:var(--mut);font-size:12.5px;font-weight:700;text-align:center;flex:1}
 nav a.on{color:var(--acc)}
+.ex-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ex-chip{padding:9px 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;font:inherit;font-weight:700;font-size:13.5px}
+.ex-chip.on{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.ex-bar{position:sticky;top:0;z-index:5;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:13.5px;font-weight:700;margin-bottom:10px}
+.ex-q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:10px}
+.ex-qt{display:flex;gap:8px;align-items:flex-start;margin-bottom:9px}
+.ex-num{flex:0 0 24px;height:24px;border-radius:8px;background:var(--acc);color:#fff;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ex-en{direction:ltr;text-align:left;font-size:15px;line-height:1.5}
+.ex-opts{display:flex;flex-direction:column;gap:7px;direction:ltr}
+.ex-opt{text-align:left;padding:10px 12px;border-radius:11px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-size:14.5px;direction:ltr}
+.ex-opt.is-right{border-color:#1a7f4b;color:#1a7f4b;font-weight:800}
+.ex-opt.is-wrong{border-color:#c0392b;color:#c0392b;font-weight:800}
+html.dark .ex-opt.is-right{border-color:#4ade80;color:#4ade80}
+html.dark .ex-opt.is-wrong{border-color:#f87171;color:#f87171}
+.ex-score{background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:13px;text-align:center;font-weight:800;margin:6px 0 10px}
+.ex-score span{display:block;font-weight:600;font-size:13.5px;color:var(--mut);margin-top:4px}
+.ex-go{margin-top:12px;width:100%;padding:13px;border-radius:14px;border:1.6px solid var(--acc);background:var(--card);color:inherit;font:inherit;font-weight:800}
 </style></head><body>
 <header><h1 id="ttl">فصلنا</h1><a href="/">الرئيسية</a></header>
 <div id="out"></div>
@@ -176,6 +193,69 @@ function screenPassages(g){
     });
   }).catch(function(){out.innerHTML='<div class="note">مش قادر أحمّل القطع.</div>'});
 }
+/* exam (untimed): the old app's own question bank, lifted out of the bundle into
+   exam-bank-<grade>.json with the same questions and the same answer indexes, so a pupil gets the
+   same exam as today. Ten questions, shuffled, from the units he picks; units 1-3 are on to start
+   with, exactly as the old screen starts them. Listening items are left out, as the old screen
+   leaves them out - there is no audio attached to them on this screen. */
+var EXAM={prep2:{f:'exam-bank-prep2.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد من أسئلة كتاب المعاصر (الإجابات من مفتاح دليل المعلم).'},
+ prep3:{f:'exam-bank-prep3.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد من أسئلة كتاب المعاصر (الإجابات من مفتاح دليل المعلم).'},
+ prim6:{f:'exam-bank-prim6.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد من أسئلة الكتاب بصياغتنا.'}};
+var EXCACHE={};
+function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function notListening(r){return !/^\(?Listening\)?\s*:?\s/i.test(String(r.q||''))}
+function screenExam(g){
+  var cfg=EXAM[g]; if(!cfg) return screenOld('#/'+g+'/exam');
+  document.title='امتحان '+NAMES[g]+' · فصلنا';
+  document.getElementById('ttl').textContent='امتحان '+NAMES[g];
+  navBar('');
+  var out=document.getElementById('out'), sel=[1,2,3], qs=null, ans={};
+  function pick(){
+    out.innerHTML='<h2>امتحان تجريبي</h2><div class="note" style="margin-bottom:10px">'+esc(cfg.note)+'</div>'+
+      '<div class="ex-chips">'+[1,2,3,4,5,6].map(function(n){return '<button type="button" class="ex-chip'+(sel.indexOf(n)>=0?' on':'')+'" data-u="'+n+'">وحدة '+n+'</button>'}).join('')+'</div>'+
+      '<button type="button" class="ex-go" id="exgo">ابدأ الامتحان</button>';
+  }
+  function start(){
+    var go=function(all){
+      var pool=all.filter(function(r){return notListening(r)&&sel.indexOf(r.u)>=0});
+      qs=shuf(pool.slice()).slice(0,10).map(function(r){
+        var opts=shuf(r.o.map(function(o,i){return {o:o,i:i}}));
+        return {q:r.q,o:opts.map(function(x){return x.o}),a:opts.map(function(x){return x.i}).indexOf(r.a)};
+      });
+      ans={}; draw();
+    };
+    if(EXCACHE[g]) return go(EXCACHE[g]);
+    fetch('/'+cfg.f).then(function(r){return r.json()}).then(function(a){EXCACHE[g]=a||[];go(EXCACHE[g])})
+      .catch(function(){out.innerHTML='<div class="note">مش قادر أحمّل أسئلة الامتحان.</div>'});
+  }
+  function run(){
+    if(!qs.length){out.innerHTML='<div class="note">مفيش أسئلة في الوحدات اللي اخترتها.</div><button type="button" class="ex-go" data-new="1">امتحان جديد</button>';return}
+    var done=Object.keys(ans).length, right=qs.filter(function(m,i){return ans[i]===m.a}).length;
+    var body=qs.map(function(m,i){
+      var p=ans[i];
+      var opts=m.o.map(function(o,d){
+        var cls=p===undefined?'':(d===m.a?' is-right':(d===p?' is-wrong':''));
+        return '<button type="button" class="ex-opt'+cls+'" data-q="'+i+'" data-o="'+d+'"'+(p===undefined?'':' disabled')+'>'+esc(o)+'</button>';
+      }).join('');
+      return '<div class="ex-q"><div class="ex-qt"><span class="ex-num">'+(i+1)+'</span><div class="ex-en">'+esc(m.q)+'</div></div>'+
+        '<div class="ex-opts">'+opts+'</div></div>';
+    }).join('');
+    var tail=(done===qs.length?'<div class="ex-score">'+right+' من '+qs.length+'<span>'+(right>=9?'ممتاز!':right>=6?'شاطر! كمّل':'راجع الوحدات وحاول تاني')+'</span></div>':'')+
+      '<button type="button" class="ex-go" data-new="1">امتحان جديد</button>';
+    out.innerHTML='<h2>امتحان تجريبي</h2><div class="ex-bar" role="status">تم حل '+done+' من '+qs.length+' · النتيجة '+right+'</div>'+body+tail;
+  }
+  function draw(){ if(qs) run(); else pick(); }
+  out.onclick=function(e){
+    var t=e.target.closest?e.target.closest('button'):null; if(!t) return;
+    var u=t.getAttribute('data-u');
+    if(u){ var n=+u, k=sel.indexOf(n); if(k>=0)sel.splice(k,1); else sel.push(n); sel.sort(); draw(); return }
+    if(t.id==='exgo'){ if(sel.length) start(); return }
+    if(t.hasAttribute('data-new')){ qs=null; ans={}; draw(); return }
+    var qi=t.getAttribute('data-q'), oi=t.getAttribute('data-o');
+    if(qi!==null&&oi!==null){ qi=+qi; if(ans[qi]!==undefined) return; ans[qi]=+oi; draw(); }
+  };
+  draw();
+}
 function route(){
   var h=location.hash||'#/';
   if(h==='#/grades') return screenGrades();
@@ -185,6 +265,8 @@ function route(){
   if(w) return screenWords(w[1]);
   var pa=/^#\/(prep[123]|prim[56])\/passages$/.exec(h);
   if(pa&&PASSFILE[pa[1]]) return screenPassages(pa[1]);
+  var ex=/^#\/(prep[123]|prim[4-6])\/exam$/.exec(h);
+  if(ex&&EXAM[ex[1]]) return screenExam(ex[1]);
   var pw=/^#\/(prim[1-3])$/.exec(h);
   if(pw) return screenWords(pw[1]);   /* prim1-prim3 land on the words screen today */
   screenOld(h);
