@@ -379,7 +379,7 @@
  {
   "u": 1,
   "l": "4",
-  "q": "My mom taught me a new recipe for Egyptian Koshari. It's a ______ meal with many ingredients.",
+  "q": "My mom taught me a new recipe for Egyptian Koshari. It's a ______ meal with many .........",
   "o": [
    "recipe",
    "ingredients",
@@ -396,7 +396,7 @@
  {
   "u": 1,
   "l": "4",
-  "q": "My mom taught me a new recipe for Egyptian Koshari. It's a delicious meal with many ______.",
+  "q": "My mom taught me a new recipe for Egyptian Koshari. It's a ......... meal with many ______.",
   "o": [
    "recipe",
    "ingredients",

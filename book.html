@@ -13,6 +13,9 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .tabs button{font:inherit;font-size:14px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:inherit;cursor:pointer}
 .tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 .sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-weight:700;margin-bottom:10px;line-height:1.7;font-size:14.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl button,.ctl select{font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:inherit;cursor:pointer;max-width:100%}
+.ctl button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
 .chips button{font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;cursor:pointer}
 .chips button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
@@ -41,13 +44,29 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 </head><body>
 <header><h1 id="ttl">كتاب المعاصر</h1><a id="back" href="/index.html#/prep1">رجوع للصف</a></header>
 <div class="tabs" id="tabs"></div>
+<div class="ctl" id="ctl">
+  <button type="button" id="ansbtn">إظهار الإجابات</button>
+  <select id="pgsel" aria-label="صفحة الكتاب"><option value="all">كل الصفحات</option></select>
+</div>
 <div class="sum" id="sum">بيحمّل…</div>
 <div class="chips" id="chips"></div>
 <div id="out"></div>
 <script>
 try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
 var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
-var G=(function(){var m=/[?&]g=(prep[123])/.exec(location.search);return m?m[1]:'prep1'})();
+var G=(function(){var m=/[?&]g=([a-z0-9]+)/i.exec(location.search);return m?m[1].toLowerCase():'prep1'})();
+/* v1180: an unsupported grade must never silently show another grade's book */
+if(!GRADES[G]){
+  document.title='كتاب المعاصر · فصلنا';
+  document.getElementById('ttl').textContent='كتاب المعاصر';
+  document.getElementById('back').href='/index.html#/'+G;
+  document.getElementById('ctl').style.display='none';
+  document.getElementById('tabs').style.display='none';
+  document.getElementById('chips').style.display='none';
+  document.getElementById('sum').textContent='كتاب الصف ده لسه مش مربوط على الشاشة دي.';
+  document.getElementById('out').innerHTML='<div class="item">شاشة الكتاب دلوقتي بتعرض أولى وتانية وتالتة إعدادي بس. ارجع لصفحة الصف من اللينك فوق.</div>';
+  throw new Error('unsupported grade: '+G);
+}
 var VOCAB={prep1:'elmoasser-words-prep1.json',prep2:'elmoasser-vocab-prep2.json',prep3:'elmoasser-vocab-prep3.json'};
 var FILES={
   q:{file:'/elmoasser-questions-'+G+'.json',label:'أسئلة الاختيار'},
@@ -60,12 +79,62 @@ document.title='كتاب '+GRADES[G]+' — المعاصر · فصلنا';
 document.getElementById('ttl').textContent='كتاب '+GRADES[G]+' — المعاصر';
 document.getElementById('back').href='/index.html#/'+G;
 document.getElementById('back').textContent='رجوع للصف';
-var D={},GRADE=null,cur='q',unit='all';
+var D={},GRADE=null,cur='q',unit='all',page='all',showAns=false;
 function norm(x){return String(x||'').toLowerCase().replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim()}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function arr(v){if(Array.isArray(v))return v;if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}}return v?[v]:[]}
-function key(r){ if(cur==='v'){ if(r.unit) return String(r.unit); return 'u'+r.u } return 'u'+r.u }
-function label(k){ return cur==='v'?k.replace(/^u/,'وحدة '):('وحدة '+k.replace('u','')) }
+/* category: review / story sections get their own chip, exactly as the vocab tab already did */
+function catOf(r){
+  var sec=String((r&&r.section)||'').trim();
+  var m=/^(?:Unit\s*\d+\s*[-–—]\s*)?(Review\s*[12])\b/i.exec(sec);
+  if(m) return 'R'+/[12]/.exec(m[1])[0];
+  m=/^(?:Unit\s*\d+\s*[-–—]\s*)?(Story\s*[12])\b/i.exec(sec);
+  if(m) return 'S'+/[12]/.exec(m[1])[0];
+  if(/^(?:The\s+)?Story\b/i.test(sec)) return 'S0';
+  var u=String((r&&r.unit)||'').trim();
+  if(/^Review\s*[12]$/i.test(u)) return 'R'+u.slice(-1);
+  return '';
+}
+function unitKey(r){
+  if(cur==='v'){ if(r.unit) return 'u'+String(r.unit).replace(/^Unit\s*/i,'').trim(); return 'u'+r.u }
+  return 'u'+r.u;
+}
+function storyName(r){
+  var sec=String((r&&r.section)||'').trim();
+  var m=/^(?:The\s+)?Story\s*(?:[12])?\s*[-:–—]?\s*(.*)$/i.exec(sec);
+  if(!m) return '';
+  var rest=m[1].trim();
+  if(/^chapter\b/i.test(rest)) return '';
+  return rest.split(/\s+[-–—]\s+/)[0].split(/\s*\(/)[0].trim();
+}
+var storyMulti=false;
+function key(r){
+  var c=catOf(r);
+  if(c==='S0'&&storyMulti){var n=storyName(r);if(n)return 'N:'+n}
+  return c?c:unitKey(r)
+}
+function label(k){
+  if(k.charAt(0)==='u') return 'وحدة '+k.slice(1);
+  if(k==='R1') return 'مراجعة 1';
+  if(k==='R2') return 'مراجعة 2';
+  if(k==='S1') return 'قصة 1';
+  if(k==='S2') return 'قصة 2';
+  if(k==='S0') return 'القصة';
+  if(k.indexOf('N:')===0) return 'قصة: '+k.slice(2);
+  return k;
+}
+function rankOf(k){
+  if(k.charAt(0)==='u'){var n=parseInt(k.slice(1),10);return isNaN(n)?900:n*10}
+  if(k==='R1')return 400;if(k==='R2')return 600;if(k==='S1')return 700;if(k==='S2')return 710;if(k==='S0')return 700;if(k.indexOf('N:')===0)return 700;
+  return 999;
+}
+function pageOf(r){var v=r.sb||r.page||'';return String(v).replace(/\s+/g,'').trim()}
+function cleanAns(a){
+  var t=String(a==null?'':a);
+  t=t.replace(/\s*\[needs key\]\s*/gi,' ');
+  t=t.replace(/\s{2,}/g,' ').replace(/^[\s.,;:·-]+|[\s.,;:·-]+$/g,'').trim();
+  return t;
+}
 function load(k){
   if(D[k]) return Promise.resolve(D[k]);
   return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){D[k]=Array.isArray(d)?d:(d.items||[]);return D[k]});
@@ -82,16 +151,14 @@ function gradeList(){
 function counts(rows){
   var per={},order=[];
   rows.forEach(function(r){var k=key(r);if(!per[k]){per[k]=0;order.push(k)}per[k]++});
-  order.sort(function(a,b){
-    function n(x){var m=/(\d+)/.exec(x);return m?+m[1]:99}
-    if(cur==='v'){ if(/Review/.test(a)&&!/Review/.test(b))return 1; if(/Review/.test(b)&&!/Review/.test(a))return -1 }
-    return n(a)-n(b)||a.localeCompare(b)
-  });
+  order.sort(function(a,b){ return rankOf(a)-rankOf(b)||a.localeCompare(b) });
   return {per:per,order:order};
 }
 function render(){
   var pre=(cur==='v')?gradeList():Promise.resolve(null);
   pre.then(function(){return load(cur)}).then(function(rows){
+    var nm={}; rows.forEach(function(r){var n=storyName(r);if(n)nm[n]=1});
+    storyMulti=Object.keys(nm).length>1;
     var c=counts(rows), chips=document.getElementById('chips'), out=document.getElementById('out');
     chips.innerHTML='';
     var all=document.createElement('button');all.type='button';all.textContent='الكل · '+rows.length;
@@ -102,15 +169,32 @@ function render(){
       if(unit===k)b.className='on';
       b.onclick=function(){unit=k;render()};chips.appendChild(b);
     });
-    var list=unit==='all'?rows:rows.filter(function(r){return key(r)===unit});
+    /* printed-page filter, built from the pages this tab actually carries */
+    var pgs=[],seen={};
+    rows.forEach(function(r){var p=pageOf(r);if(p&&!seen[p]){seen[p]=1;pgs.push(p)}});
+    pgs.sort(function(a,b){var na=parseInt(a,10),nb=parseInt(b,10);if(isNaN(na))na=9999;if(isNaN(nb))nb=9999;return na-nb||a.localeCompare(b)});
+    var sel=document.getElementById('pgsel');
+    if(page!=='all'&&pgs.indexOf(page)<0)page='all';
+    sel.innerHTML='<option value="all">كل الصفحات</option>'+pgs.map(function(x){return '<option value="'+esc(x)+'">صفحة '+esc(x)+'</option>'}).join('');
+    sel.value=page;sel.style.display=pgs.length?'':'none';
+    sel.onchange=function(){page=this.value;render()};
+    var ab=document.getElementById('ansbtn');
+    ab.className=showAns?'on':'';ab.textContent=showAns?'إخفاء الإجابات':'إظهار الإجابات';
+    ab.onclick=function(){showAns=!showAns;render()};
+    var list=rows.filter(function(r){
+      if(unit!=='all'&&key(r)!==unit)return false;
+      if(page!=='all'&&pageOf(r)!==page)return false;
+      return true;
+    });
     var parts=c.order.map(function(k){return label(k)+': '+c.per[k]}).join(' · ');
-    document.getElementById('sum').textContent=FILES[cur].label+': '+rows.length+' عنصر · '+c.order.length+' أقسام — '+parts;
+    document.getElementById('sum').textContent=FILES[cur].label+': '+rows.length+' عنصر · '+c.order.length+' أقسام — '+parts+
+      (page!=='all'?' · صفحة '+page+': '+list.length+' عنصر':'');
     var h='';
     if(cur==='q'){
       h=list.map(function(r,i){
         var nk=(r.flag==='needs-key');
         var opts=arr(r.o).map(function(o,j){
-          var ok=(!nk && typeof r.a==='number' && r.a===j);
+          var ok=(showAns && !nk && typeof r.a==='number' && r.a===j);
           return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
         }).join('');
         var badge=nk?'<span class="badge">مش متصحح</span>':'';
@@ -121,7 +205,8 @@ function render(){
       h=list.map(function(r){
         var badge=(r.flag==='needs-key')?'<span class="badge">مش متصحح</span>':'';
         var opts=(Array.isArray(r.o)&&r.o.length)?('<ul class="opts">'+r.o.map(function(o,j){return '<li><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi></li>'}).join('')+'</ul>'):'';
-        var ans=(r.a&&String(r.a).trim())?('<div class="ans"><bdi>'+esc(r.a)+'</bdi></div>'):'';
+        var ansTxt=showAns?cleanAns(r.a):'';
+        var ans=ansTxt?('<div class="ans"><bdi>'+esc(ansTxt)+'</bdi></div>'):'';
         return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>'+opts+ans+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
