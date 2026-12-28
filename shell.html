@@ -70,7 +70,17 @@ var GFILES={prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.j
  prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
  prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}};
 var GLABEL={q:'سؤال اختيار',t:'تمرين مكتوب',p:'قطعة',w:'كتابة',v:'كلمة'};
-var SECTIONS=[['words','الكلمات'],['passages','القطع والأسئلة'],['grammar','القواعد'],['games','الألعاب'],['exam','امتحان'],['timed','امتحان بوقت'],['sheet','ورقة عمل PDF'],['assess','التقييمات'],['book','كتاب المعاصر']];
+/* the sections each grade actually has. This is not one list for everybody: the old app only has
+   a grammar screen for prep1, and has no sub-routes at all for prim4/prim5, so a uniform list
+   linked pupils to routes that do not exist. Only real routes are listed here. */
+var SECLAB={words:'الكلمات',passages:'القطع والأسئلة',grammar:'القواعد',games:'الألعاب',exam:'امتحان',timed:'امتحان بوقت',sheet:'ورقة عمل PDF',assess:'التقييمات',read:'القراءة',gem:'الجواهر',book:'كتاب المعاصر'};
+var SECBYG={
+ prep1:['words','grammar','games','exam','read','gem','book'],
+ prep2:['words','passages','exam','sheet','assess','timed','games'],
+ prep3:['words','passages','exam','sheet','assess','timed','games'],
+ prim4:['words','book'],
+ prim5:['words','passages','book'],
+ prim6:['words','passages','exam','sheet','timed','games','book']};
 function countRows(f){return fetch('/'+f).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return 0;return (Array.isArray(d)?d:(d.rows||d.passages||d.words||[])).length}).catch(function(){return 0})}
 function screenGrade(g){
   document.title=NAMES[g]+' · فصلنا';
@@ -82,9 +92,9 @@ function screenGrade(g){
   Promise.all(keys.map(function(k){return countRows(mp[k])})).then(function(nums){
     var parts=[];
     keys.forEach(function(k,i){if(nums[i])parts.push(nums[i]+' '+GLABEL[k])});
-    var secs=SECTIONS.filter(function(s){return !(s[0]==='book'&&!mp.q)}).map(function(s){
-      var href=(s[0]==='book')?'/book.html?g='+g:'#/'+g+'/'+s[0];
-      return '<a class="t" href="'+href+'" style="font-size:14px;padding:11px 9px">'+s[1]+'</a>';
+    var secs=(SECBYG[g]||['words']).map(function(k){
+      var href=(k==='book')?((g==='prep1')?'#/'+g+'/book':'/book.html?g='+g):'#/'+g+'/'+k;
+      return '<a class="t" href="'+href+'" style="font-size:14px;padding:11px 9px">'+SECLAB[k]+'</a>';
     }).join('');
     out.innerHTML='<h2>كتاب المعاصر — '+NAMES[g]+'</h2>'+
       '<div class="note" style="margin-bottom:10px">'+parts.join(' · ')+'. كلها من كتاب الصف نفسه.</div>'+

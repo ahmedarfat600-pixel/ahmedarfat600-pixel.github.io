@@ -1,0 +1,12 @@
+# Fixed in the new screens, still wrong in the old bundle until cutover
+
+These are faults found while porting. Each one is fixed in the shell/new screens; the old bundle is
+left untouched (the parent's instruction: no edits to the minified bundle, fixes land at cutover).
+
+| # | Where | What was wrong | Fixed in | Lands on the old app at cutover |
+|---|-------|----------------|----------|--------------------------------|
+| 1 | سادسة worksheet (`KWS`, title ternary knows only p2/p3) | Printed «English Worksheet - Prep 3» on a سادسة sheet | shell `screenSheet` prints «Primary 6» | yes |
+| 2 | تالتة grade card | Printed 520 written exercises; the file it draws from has 604 | shell grade page reads the file at load (604) | yes |
+| 3 | سادسة grade card | Omitted the written-exercise count entirely (429) | shell grade page shows it | yes |
+| 4 | رابعة passages screen | Wired to `elmoasser-passages-prim4.json`, which is the ministry student book, not المعاصر | route not ported; replaced when the المعاصر passages file lands | yes, when the right file exists |
+| 5 | Shell grade pages (mine, not the bundle's) | A uniform section list linked every grade to routes that do not exist (grammar for سادسة, exam/sheet for رابعة وخامسة) | v1229: per-grade section lists built from the old app's real routes | n/a (shell only) |
