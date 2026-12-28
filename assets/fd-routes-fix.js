@@ -259,12 +259,40 @@
 
   /* ---------- word cards when the bundle renders header-only ---------- */
   function bundleCards() {
-    return document.querySelectorAll('#root .hub-word, #root .ws-row').length;
+    var mine=document.getElementById('fd-rf-words');
+    var n=0;
+    document.querySelectorAll('#root .hub-word, #root .ws-row').forEach(function(e){
+      if(mine && mine.contains(e)) return;
+      n++;
+    });
+    return n;
+  }
+  /* v1161: if the bundle's own list shows up after our fallback did, the fallback leaves. */
+  function watchBundleList(grade){
+    var iv=setInterval(function(){
+      var mine=document.getElementById('fd-rf-words');
+      if(!mine){clearInterval(iv);return}
+      if(bundleCards()>=3){
+        var r=route();
+        if(r[0]===grade && r[1]==='words') mine.remove();
+        clearInterval(iv);
+      }
+    },400);
+    setTimeout(function(){clearInterval(iv)},20000);
   }
   function wordsPage(grade) {
     var root = document.getElementById('root');
     if (!root || document.getElementById('fd-rf-words')) return;
     if (bundleCards() >= 3) return; /* bundle rendered its own cards: keep them */
+    /* v1161: give the bundle its own time to paint before standing in for it */
+    setTimeout(function(){
+      var r0=route();
+      if(r0[0]!==grade || r0[1]!=='words') return;
+      if(bundleCards()>=3 || document.getElementById('fd-rf-words')) return;
+      wordsPageNow(grade);
+    },2500);
+  }
+  function wordsPageNow(grade) {
     var u = query().u;
     fetchJSON('words-' + grade + '.json').then(function (rows) {
       var r = route();
@@ -314,6 +342,7 @@
       }
       more();
       root2.appendChild(box);
+      watchBundleList(grade);
     });
   }
 
