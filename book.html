@@ -97,6 +97,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return
 function arr(v){if(Array.isArray(v))return v;if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}}return v?[v]:[]}
 /* category: review / story sections get their own chip, exactly as the vocab tab already did */
 function catOf(r){
+  if(r&&r.pre) return 'PRE';   /* v1211: a pre-assessment item has no unit and never had one */
   var sec=String((r&&r.section)||'').trim();
   var m=/^(?:Unit\s*\d+\s*[-–—]\s*)?(Review\s*[12])\b/i.exec(sec);
   if(m) return 'R'+/[12]/.exec(m[1])[0];
@@ -127,6 +128,7 @@ function key(r){
   return c?c:unitKey(r)
 }
 function label(k){
+  if(k==='PRE') return 'تقييم قبلي';
   if(k==='u0') return u0label;
   if(k.charAt(0)==='u') return 'وحدة '+k.slice(1);
   if(k==='R1') return 'مراجعة 1';
@@ -138,6 +140,7 @@ function label(k){
   return k;
 }
 function rankOf(k){
+  if(k==='PRE') return 0;
   if(k.charAt(0)==='u'){var n=parseInt(k.slice(1),10);return isNaN(n)?900:n*10}
   if(k==='R1')return 400;if(k==='R2')return 600;if(k==='S1')return 700;if(k==='S2')return 710;if(k==='S0')return 700;if(k.indexOf('N:')===0)return 700;
   return 999;
@@ -275,7 +278,17 @@ function render(){
         var opts=(Array.isArray(r.o)&&r.o.length)?('<ul class="opts">'+r.o.map(function(o,j){return '<li><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi></li>'}).join('')+'</ul>'):'';
         var ansTxt=showAns?cleanAns(r.a):'';
         var ans=ansTxt?('<div class="ans"><bdi>'+esc(ansTxt)+'</bdi></div>'):'';
-        return '<div class="item">'+boxHtml+'<div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>'+opts+ans+
+        /* v1211: a word-ordering item is printed as jumbled words, so show the words as
+           tokens with the same Arabic instruction the multiple-choice tab already uses */
+        var isOrd=/order/i.test(String(r.tag||''))||/^\s*put in order/i.test(String(r.q||''));
+        var qHtml;
+        if(isOrd){
+          var toks=String(r.q||'').replace(/^\s*put in order\s*:?\s*/i,'').split(/\s+[-–—]\s+|\s*\/\s*/).map(function(w){return w.trim()}).filter(Boolean);
+          qHtml='<div class="q">رتّب الكلمات لتكوين جملة.</div>'+(toks.length?('<ul class="opts">'+toks.map(function(w){return '<li><bdi dir="ltr">'+esc(w)+'</bdi></li>'}).join('')+'</ul>'):('<div class="q"><bdi>'+esc(r.q)+'</bdi></div>'));
+        } else {
+          qHtml='<div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>';
+        }
+        return '<div class="item">'+boxHtml+qHtml+opts+ans+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
