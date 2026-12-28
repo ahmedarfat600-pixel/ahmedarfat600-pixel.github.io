@@ -10,3 +10,4 @@ left untouched (the parent's instruction: no edits to the minified bundle, fixes
 | 3 | سادسة grade card | Omitted the written-exercise count entirely (429) | shell grade page shows it | yes |
 | 4 | رابعة passages screen | Wired to `elmoasser-passages-prim4.json`, which is the ministry student book, not المعاصر | route not ported; replaced when the المعاصر passages file lands | yes, when the right file exists |
 | 5 | Shell grade pages (mine, not the bundle's) | A uniform section list linked every grade to routes that do not exist (grammar for سادسة, exam/sheet for رابعة وخامسة) | v1229: per-grade section lists built from the old app's real routes | n/a (shell only) |
+| 6 | أولى إعدادي read screen (`pn` → `Oe`) | «اسمع القطعة» reads the passage with the device voice, not a recording | six passages recorded in the Ava voice (Aug pipeline, `/words/<slug>.mp3`); the read screen is not ported yet | yes |
