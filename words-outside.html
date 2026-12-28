@@ -1,0 +1,60 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كلمات مش في وحدات · فصلنا</title>
+<style>
+:root{--bg:#fff;--fg:#171226;--mut:#6b6478;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4}
+html.dark{--bg:#140f20;--fg:#f2edff;--mut:#a79fc0;--card:#221a35;--line:#3a2f57;--acc:#8b6bff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:16px 14px 40px}
+h1{font-size:20px;margin:6px 0 4px}
+.sub{color:var(--mut);font-size:14px;margin-bottom:14px}
+.tot{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:800;margin-bottom:16px}
+section{margin-bottom:18px}
+h2{font-size:17px;margin:0 0 8px;display:flex;gap:8px;align-items:baseline}
+h2 .n{color:var(--acc);font-weight:800}
+ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:15px}
+li bdi{font-weight:700}
+a.back{display:inline-block;margin-top:10px;color:var(--acc);font-weight:700;text-decoration:none}
+</style></head><body>
+<h1>كلمات مش في وحدات</h1>
+<div class="sub" id="sub"></div>
+<div class="tot" id="tot"></div>
+<div id="out"></div>
+<a class="back" id="back" href="#">رجوع للخريطة</a>
+<script>
+try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
+var G=(function(){var m=/[?&]g=(prep1|prep2|prep3|prim1|prim2|prim3|prim4|prim5|prim6)/.exec(location.search);return m?m[1]:'prim6'})();
+var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
+document.getElementById('sub').textContent=NAMES[G]||G;
+document.getElementById('back').href='/index.html#/'+G;
+fetch('/words-'+G+'.json').then(function(r){return r.json()}).then(function(d){
+  var rows=Array.isArray(d)?d:(d.words||[]);
+  var groups={},order=[];
+  rows.forEach(function(r){
+    var g=r.grp; if(!g) return;
+    if(!groups[g]){groups[g]=[];order.push(g)}
+    groups[g].push(r);
+  });
+  var pref=['كلمات من تمارين الكتاب','كلمات مش في الكتاب','كلمات من صفحات الملحق','مسرد الكتاب'];
+  order.sort(function(a,b){var ia=pref.indexOf(a),ib=pref.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib)});
+  var out=document.getElementById('out'),tot=0;
+  order.forEach(function(g){
+    tot+=groups[g].length;
+    var s=document.createElement('section');
+    var h=document.createElement('h2');h.innerHTML='<span>'+g+'</span><span class="n">'+groups[g].length+'</span>';
+    s.appendChild(h);
+    var ul=document.createElement('ul');
+    groups[g].forEach(function(r){
+      var li=document.createElement('li');
+      var b=document.createElement('bdi');b.setAttribute('dir','ltr');b.textContent=r.en||r.word||'';
+      li.appendChild(b);
+      if(r.ar){li.appendChild(document.createTextNode(' · '+r.ar))}
+      if(r.page){li.appendChild(document.createTextNode(' · ص '+r.page))}
+      ul.appendChild(li);
+    });
+    s.appendChild(ul);out.appendChild(s);
+  });
+  document.getElementById('tot').textContent='الإجمالي: '+tot+' كلمة في '+order.length+' مجموعات';
+}).catch(function(e){document.getElementById('tot').textContent='تعذر تحميل الملف'});
+</script></body></html>
