@@ -95,14 +95,17 @@ sentence begins with a bare pronoun and would read as a fragment on its own: p. 
 («Designers are everyday problem-solvers. They (1) ...») and p. 240 row (1) («The new
 community center was designed ... From the main hall, visitors can enjoy a beautiful (1) ...»).
 
-### Open: p. 203, blanks (1) and (2) - answers look swapped, not changed
+### p. 203, blanks (1) and (2) - swapped, and why (v1207)
 
-Printed text: «they rarely use it to learn about Egypt's (1) .... I want to change that. My new
-goal is to help them use some of it to explore Egyptian history and (2) .... like this one.»
-The file answers them (1) museums, (2) culture. Read against the sentence, «culture like this
-one» does not parse - «this one» can only point back at the Grand Egyptian Museum - so the
-natural pairing is (1) culture, (2) museums. Checked across all 34 blocks: none of them has
-its answers sitting in printed box order, so this is not a mechanical box-order fill; the two
-were assigned by reading, and they look read one place off. **Left exactly as it was** - a
-wrong answer key is worse than a missing box, and the printed page prints no key (its
-«The Answers :» line is blank spaces for the pupil). Reported for a decision.
+Printed text: «they rarely use it to learn about Egypt's (1) .... I want to change that. My new goal
+is to help them use some of it to explore Egyptian history and (2) .... like this one.»
+The file answered them (1) museums, (2) culture. That was wrong: «culture like this one» has
+nothing to point at, while «museums like this one» points straight back at the Grand Egyptian
+Museum named in the first sentence. Corrected to **(1) culture, (2) museums**, confirmed by the
+owner against the printed page.
+
+Why this is not the p. 60 mistake: on p. 60 the file was already right and the reading was
+backwards; here the file was written one place off and the printed sentence settles which is
+which. Checked across all 34 blocks - none has its answers sitting in printed box order, so this
+was not a mechanical fill either. The page prints no key: its «The Answers :» line is blank spaces
+for the pupil, which is why the printed sentence, not a key, is what decides it.
