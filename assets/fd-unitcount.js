@@ -9,10 +9,20 @@
     if(typeof window.__fdmaphead!=='function'||window.__fdmaphead.__wrapped) return;
     var orig=window.__fdmaphead;
     window.__fdmaphead=function(tot,ucnt,units){
-      var real=(units||[]).filter(function(u){return u.n>=1&&u.n<=6});
-      var un=0;(units||[]).forEach(function(u){if(!(u.n>=1&&u.n<=6))un+=u.c||0});
-      var placed=tot-un;
-      return 'خريطة المنهج (ملف الكلمات): '+tot+' كلمة · '+placed+' في '+real.length+' وحدات'+(un?(' · '+un+' في المراجعات'):'');
+      /* v1184: the number must count the list under this heading, not a shared total.
+         Two maps on a grade used to print the same file total over different lists. */
+      var list=units||[];
+      var sum=list.reduce(function(a,u){return a+(u.c||0)},0);
+      var T=list.length?sum:tot;
+      var real=list.filter(function(u){return u.n>=1&&u.n<=6});
+      var un=0,zero=0;
+      list.forEach(function(u){
+        if(u.n===0)zero+=u.c||0;
+        else if(!(u.n>=1&&u.n<=6))un+=u.c||0;
+      });
+      var placed=T-un-zero;
+      return 'خريطة المنهج: '+T+' كلمة · '+placed+' في '+real.length+' وحدات'+
+        (un?(' · '+un+' في المراجعات'):'')+(zero?(' · '+zero+' بدون وحدة'):'');
     };
     window.__fdmaphead.__wrapped=1;
   }
