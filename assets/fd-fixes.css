@@ -17,3 +17,8 @@ html.dark .fd-fix-btn.alt{background:#3d3260;color:#d9ccff}
    hole on dark and worse on light. The photo was never supplied, so the ring is hidden and the
    card stands on its text. Display-only; nothing is removed from the document. */
 .hub-credit::before{content:none!important}
+/* v1173: the closing paragraph is the one that says what is ready and what is not. In the light
+   theme its warm grey sat too pale on the lavender page - a pupil in daylight could not read it.
+   Darker neutral for light theme only; dark theme untouched. */
+html:not(.dark) .fclosing,
+html:not(.dark) .fclosing *{color:#453c52!important}
