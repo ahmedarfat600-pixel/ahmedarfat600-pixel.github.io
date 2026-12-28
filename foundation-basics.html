@@ -1,0 +1,62 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أساسيات التأسيس · فصلنا</title>
+<style>
+:root{--bg:#fff;--fg:#171226;--mut:#6b6478;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4}
+html.dark{--bg:#140f20;--fg:#f2edff;--mut:#a79fc0;--card:#221a35;--line:#3a2f57;--acc:#8b6bff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Segoe UI",Tahoma,sans-serif;padding:14px 12px 40px}
+h1{font-size:20px;margin:4px 0 10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tabs a{text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-weight:700;font-size:14px}
+.tabs a.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+h2{font-size:18px;margin:14px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.cell{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.big{font-size:26px;font-weight:800;line-height:1.15;direction:ltr}
+.sm{font-size:12.5px;color:var(--mut);margin-top:2px}
+.en{font-weight:700;direction:ltr}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;display:flex;justify-content:space-between;gap:10px}
+li b{font-weight:800;direction:ltr}
+.sw{width:100%;height:34px;border-radius:8px;border:1px solid var(--line)}
+.back{display:inline-block;margin-top:16px;color:var(--acc);font-weight:700;text-decoration:none}
+</style></head><body>
+<h1>أساسيات التأسيس</h1>
+<div class="tabs" id="tabs"></div>
+<div id="out"></div>
+<a class="back" href="/index.html#/hub">رجوع لأقسام التأسيس</a>
+<script>
+try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
+var TABS=[['letters','الحروف'],['howread','إزاي تقرأ'],['numbers','الأرقام'],['colors','الألوان'],['greet','التحيات'],['sent','أول جمل']];
+var D=null;
+function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function cell(big,sm,sub){return '<div class="cell"><div class="big">'+big+'</div><div class="sm">'+(sm||'')+'</div>'+(sub?'<div class="sm">'+sub+'</div>':'')+'</div>'}
+function render(k){
+  var out=document.getElementById('out'),h='';
+  if(k==='letters'){h='<h2>الحروف الإنجليزية (26)</h2><div class="grid">'+D.FDL.map(function(x){
+    return cell(esc(x[0])+' '+esc(x[1]),esc(x[2])+' · '+esc(x[3]),'<span class="en">'+esc(x[4])+'</span> · '+esc(x[5]))}).join('')+'</div>'}
+  else if(k==='numbers'){h='<h2>الأرقام</h2><ul>'+D.FDN.map(function(s){var p=s.split('|');return '<li><b>'+esc(p[0])+'</b><span>'+esc(p[1])+'</span></li>'}).join('')+'</ul>'}
+  else if(k==='colors'){h='<h2>الألوان</h2><div class="grid">'+D.FDC.map(function(x){
+    return '<div class="cell"><div class="sw" style="background:'+esc(x[2])+'"></div><div class="en" style="margin-top:6px">'+esc(x[0])+'</div><div class="sm">'+esc(x[1])+'</div></div>'}).join('')+'</div>'}
+  else if(k==='greet'){h='<h2>التحيات والكلمات الأولى</h2><ul>'+D.FDW.map(function(x){return '<li><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></li>'}).join('')+'</ul>'}
+  else if(k==='sent'){h='<h2>أول جمل</h2><ul>'+D.FDS.map(function(x){return '<li><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></li>'}).join('')+'</ul>'}
+  else if(k==='howread'){
+    var R=D.FDRH,parts=[];
+    Object.keys(R).forEach(function(key){
+      var arr=R[key];if(!Array.isArray(arr))return;
+      parts.push('<h2>'+esc(key)+'</h2><ul>'+arr.map(function(r){
+        return '<li><b>'+esc(r[0])+'</b><span>'+esc(r.slice(1).filter(Boolean).join(' · '))+'</span></li>'}).join('')+'</ul>')
+    });
+    h='<h2>إزاي تقرأ</h2>'+parts.join('')
+  }
+  out.innerHTML=h;
+  [].forEach.call(document.querySelectorAll('.tabs a'),function(a){a.className=(a.getAttribute('data-k')===k?'on':'')});
+  if(location.hash!=='#'+k){try{history.replaceState(null,'','#'+k)}catch(e){}}
+}
+document.getElementById('tabs').innerHTML=TABS.map(function(t){return '<a href="#'+t[0]+'" data-k="'+t[0]+'">'+t[1]+'</a>'}).join('');
+document.getElementById('tabs').addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;e.preventDefault();render(a.getAttribute('data-k'))});
+fetch('/assets/foundation-basics.json').then(function(r){return r.json()}).then(function(d){D=d;
+  var k=(location.hash||'').replace('#','');if(!TABS.some(function(t){return t[0]===k}))k='letters';render(k);
+}).catch(function(){document.getElementById('out').innerHTML='<p>تعذر تحميل البيانات</p>'});
+</script></body></html>
