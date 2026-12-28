@@ -33,24 +33,30 @@
     (p&&p.then?p:Promise.resolve()).then(function(){waitForMap();watchCrumb()},function(){waitForMap();watchCrumb()});
   }
 
-  /* v1146: the crumb must name the grade you are actually on, never the one you came from. */
+  /* v1146/v1147: the crumb must name the grade you are actually on, never the one you came from. */
   var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
   function fixCrumb(){
     if(!grade||!NAMES[grade]) return;
-    var want=NAMES[grade], nodes=document.querySelectorAll('.fdm-crumb,.fd-crumb,.fd-breadcrumb');
+    var want=NAMES[grade];
+    var others=Object.keys(NAMES).map(function(k){return NAMES[k]}).filter(function(n){return n!==want});
+    var nodes=document.querySelectorAll('.fdm-crumb,.fd-crumb,.fd-breadcrumb');
     for(var i=0;i<nodes.length;i++){
-      var el=nodes[i], t=el.textContent||'', out=t;
-      Object.keys(NAMES).forEach(function(k){ if(k!==grade && NAMES[k]!==want) out=out.split(NAMES[k]).join(want) });
-      if(out!==t){
-        var hit=null;
-        (function walk(n){ for(var j=0;j<n.children.length;j++){ var c=n.children[j]; if(c.children.length) walk(c); else if((c.textContent||'').indexOf(want)<0 && /[ء-ي]/.test(c.textContent||'')) { if(!hit) hit=c } } })(el);
-        if(hit) hit.textContent=out.replace(/^[^ء-ي]*/,'').trim()||want; else el.textContent=out;
+      var el=nodes[i];
+      if(el.getAttribute('data-fd-crumb')===want) continue;
+      var w=document.createTreeWalker(el,4,null), n=null, changed=false;
+      while((n=w.nextNode())){
+        var v=n.nodeValue||'';
+        for(var j=0;j<others.length;j++){
+          if(v.indexOf(others[j])>=0){ v=v.split(others[j]).join(want); changed=true }
+        }
+        if(v!==n.nodeValue) n.nodeValue=v;
       }
+      if(changed) el.setAttribute('data-fd-crumb',want);
     }
   }
   function watchCrumb(){
     fixCrumb();
-    var n=0, t=setInterval(function(){ fixCrumb(); if(++n>20) clearInterval(t) },200);
+    var n=0, t=setInterval(function(){ fixCrumb(); if(++n>25) clearInterval(t) },200);
   }
   var g=pick();
   if(g) boot(g);
