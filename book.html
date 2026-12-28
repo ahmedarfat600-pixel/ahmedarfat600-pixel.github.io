@@ -77,7 +77,7 @@ var SRC={
   prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.json',p:'elmoasser-passages-prep1.json',w:'elmoasser-writing-prep1.json',v:'elmoasser-words-prep1.json'},
   prep2:{q:'elmoasser-questions-prep2.json',t:'elmoasser-typed-prep2.json',p:'elmoasser-passages-prep2.json',w:'elmoasser-writing-prep2.json',v:'elmoasser-vocab-prep2.json'},
   prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
-  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json'},
+  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',p:'elmoasser-passages-prim4.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4.json'},
   prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
   prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
 };
@@ -155,9 +155,24 @@ function cleanAns(a){
   t=t.replace(/\s{2,}/g,' ').replace(/^[\s.,;:·-]+|[\s.,;:·-]+$/g,'').trim();
   return t;
 }
+/* v1208: the primary grades' files were built with their own field names and some of them
+   wrap their rows in an object. Map the aliases onto the shape this screen reads; the files
+   themselves are not touched. */
+function normRow(r){
+  if(!r||typeof r!=='object') return r;
+  if(!r.x&&r.text) r.x=[r.text];
+  if(!r.t&&r.title) r.t=r.title;
+  if(r.u==null&&r.unit!=null) r.u=r.unit;
+  if(r.l==null&&r.lesson!=null) r.l=r.lesson;
+  if(!r.en&&r.word) r.en=r.word;
+  if(!r.ar&&r.arabic_proposed) r.ar=r.arabic_proposed;
+  if(r.sb==null&&r.book_page!=null) r.sb=String(r.book_page);
+  if(!r.pos&&r.category) r.pos=r.category;
+  return r;
+}
 function load(k){
   if(D[k]) return Promise.resolve(D[k]);
-  return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){D[k]=Array.isArray(d)?d:(d.items||[]);return D[k]});
+  return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){D[k]=(Array.isArray(d)?d:(d.items||d.rows||d.passages||d.words||[])).map(normRow);return D[k]});
 }
 function gradeList(){
   if(GRADE) return Promise.resolve(GRADE);
@@ -260,7 +275,8 @@ function render(){
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
-      h=list.map(function(r){
+      var trN=rows.filter(function(r){return arr(r.tr).length}).length;
+      h='<div class="sum" style="margin-bottom:10px;font-weight:600">'+rows.length+' قطعة، والترجمة العربية متاحة لـ '+trN+' منها.</div>'+list.map(function(r){
         var en=arr(r.x).map(function(s){return '<p class="en">'+esc(s)+'</p>'}).join('');
         var ar=arr(r.tr).map(function(s){return '<p class="ar">'+esc(s)+'</p>'}).join('');
         var note=r.note?('<div class="meta">'+esc(r.note)+'</div>'):'';
@@ -279,7 +295,9 @@ function render(){
       var matched=list.filter(function(r){return GRADE&&GRADE[norm(r.word)]}).length;
       var hasAr=list.filter(function(r){return r.ar}).length;
       var note='';
-      if(hasAr){ note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب ('+rows.length+' كلمة) بمعانيها العربية زي ما هي في الكتاب'+(list.filter(function(r){return r.pos}).length?'، ومعاها نوع الكلمة (اسم/فعل/صفة)':'' )+'.</div>' }
+      var proposed=list.filter(function(r){return r.arabic_status==='proposed'}).length;
+      if(hasAr&&proposed){ note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب ('+rows.length+' كلمة). المعاني العربية هنا ترجمة من عندنا، مش مطبوعة في الكتاب'+(list.filter(function(r){return r.pos}).length?'، ومعاها تصنيف الكلمة زي ما هو في الملف':'' )+'.</div>' }
+      else if(hasAr){ note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب ('+rows.length+' كلمة) بمعانيها العربية زي ما هي في الكتاب'+(list.filter(function(r){return r.pos}).length?'، ومعاها نوع الكلمة (اسم/فعل/صفة)':'' )+'.</div>' }
       else { note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب زي ما هي مطبوعة بالإنجليزي ('+rows.length+' كلمة). '+
         matched+' منها ليها معنى عربي في قائمة كلمات الصف ('+(GRADE&&GRADE.__count?GRADE.__count:'')+' كلمة) وبنعرضه جنبها؛ الباقي إنجليزي بس زي الكتاب.</div>' }
       h=note+'<div class="words">'+list.map(function(r){
