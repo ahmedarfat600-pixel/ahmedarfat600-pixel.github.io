@@ -139,6 +139,16 @@
   setTimeout(go,300);
 })();
 
+/* v1181: #/<grade>/book never existed as a hash route - send it to the real book page */
+(function(){
+  function go(){
+    var m=/^#\/(prep[123]|prim[456])\/book\b/.exec(location.hash||'');
+    if(m) location.replace('/book.html?g='+m[1]);
+  }
+  addEventListener('hashchange',go);
+  if(document.readyState!=='loading') setTimeout(go,0); else addEventListener('DOMContentLoaded',go);
+})();
+
 /* v1174/v1177: the Al-Moasser book screens. Prep 1, 2 and 3 each get a card on their grade
    page that opens the book built from that grade's own files. Additive. */
 (function(){
