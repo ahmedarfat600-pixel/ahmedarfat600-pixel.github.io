@@ -83,6 +83,8 @@
         if(curU!=='?' && lessonsOf[curU] && lessonsOf[curU].length){ ls=lessonsOf[curU].slice() }
         rows.forEach(function(r){if(inUnit(r)!==curU)return;var l=lessonOf(r);if(ls.indexOf(l)<0)ls.push(l)});
         ls.sort(function(a,b){return lkey(a)-lkey(b)});
+        ls=ls.map(function(l){return l==='none'?'':l});
+        ls=ls.filter(function(l,i){return ls.indexOf(l)===i});
         ls=ls.filter(function(l){return l}).concat(ls.indexOf('')>=0?['']:[]);
         var all=el('button','fdl-chip','كل دروس الوحدة');all.setAttribute('aria-pressed',curL==='all');
         all.onclick=function(){curL='all';drawLessons();drawList()};lessRow.appendChild(all);
