@@ -157,7 +157,7 @@ function screenPassages(g){
     var sum=NAMES[g]+': '+rows.length+' قطعة · '+order.map(function(k){return (k==='0'?'بدون وحدة':'وحدة '+k)+': '+per[k]}).join(' · ');
     var withAudio=rows.filter(function(r){return idx[slugOf((arr2(r.x)||[]).join(' '))]}).length;
     var cards=rows.map(function(r){
-      var en=arr2(r.x).map(function(x){return '<p style="margin:0 0 6px">'+esc(x)+'</p>'}).join('');
+      var en=arr2(r.x).map(function(x){return '<p dir="ltr" style="margin:0 0 6px;text-align:left">'+esc(x)+'</p>'}).join('');
       var ar=arr2(r.tr).map(function(x){return '<p style="margin:0 0 6px;color:var(--mut)">'+esc(x)+'</p>'}).join('');
       var sl=slugOf((arr2(r.x)||[]).join(' '));
       var has=!!idx[sl];
