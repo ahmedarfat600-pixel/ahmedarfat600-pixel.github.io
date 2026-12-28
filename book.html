@@ -280,7 +280,8 @@ function render(){
         var en=arr(r.x).map(function(s){return '<p class="en">'+esc(s)+'</p>'}).join('');
         var ar=arr(r.tr).map(function(s){return '<p class="ar">'+esc(s)+'</p>'}).join('');
         var note=r.note?('<div class="meta">'+esc(r.note)+'</div>'):'';
-        return '<div class="item pass">'+en+ar+note+'<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tr_source?' · '+esc(r.tr_source):'')+'</div></div>';
+        var mp=[];if(r.section)mp.push(esc(r.section));if(r.sb)mp.push('صفحة '+esc(r.sb));if(r.tr_source)mp.push(esc(r.tr_source));
+        return '<div class="item pass">'+en+ar+note+'<div class="meta">'+mp.join(' · ')+'</div></div>';
       }).join('');
     } else if(cur==='w'){
       h=list.map(function(r){
@@ -305,7 +306,8 @@ function render(){
         var g=GRADE?GRADE[norm(wv)]:null;
         var arw=(r.ar?r.ar:(g&&g.ar?g.ar:''));
         var pv=posLabel(r.pos||r.kind||'');
-        return '<div class="w"><b>'+esc(wv)+'</b>'+(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'')+'<small>'+esc(r.section||'')+(r.page?' · صفحة '+esc(r.page):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</small></div>';
+        var wp=[];if(r.section)wp.push(esc(r.section));if(r.page)wp.push('صفحة '+esc(r.page));if(r.sb)wp.push('صفحة '+esc(r.sb));
+        return '<div class="w"><b>'+esc(wv)+'</b>'+(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'')+'<small>'+wp.join(' · ')+'</small></div>';
       }).join('')+'</div>';
     }
     out.innerHTML=h;
