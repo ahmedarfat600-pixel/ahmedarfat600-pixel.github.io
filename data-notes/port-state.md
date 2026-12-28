@@ -35,3 +35,13 @@ Both lifted from the bundle as pure literals (no functions in the extracted text
 
 ## Waiting on Ahmed
 - The name gate. Home stays on the old bundle until he answers.
+
+## Read screen (v1233) and gem data
+- The two structures behind the read screen's المعاصر half were imported bindings, not locals: `ys`/`ws` are `I`/`J` re-exported from `assets/style-1e914d46.js` as `af`/`nf`. Both lifted cleanly as pure literals into `elmoasser-reading-prep1-moasser.json` (32 passages, every one with a recording in `/audio/<au>.mp3`) and `elmoasser-notes-prep1-moasser.json` (38 note rows).
+- `#/prep1/read` is live: unit chips, the curriculum passage with its Ava recording, the المعاصر passages with their recordings and an Arabic translation toggle, the book notes with the same toggle, then true/false, choose, answer, find-the-mistake, complete-the-dialogue and the writing task. Every listen button plays a recording; nothing falls back to the device voice.
+- gem's data set is `ff` in the same chunk, lifted to `curriculum-prep1-gem-units.json`: 6 units, each with `vocab` (word, pos, Arabic, definition), `col` (collocations), `syn`, `aff`, `irr` and `secs`. That is the whole content behind gem, so the remaining work on that route is a screen over this file, not new content.
+
+## Offline manifest — analysis, not shipped
+- CORE holds 915 entries. Against the repo, **302 served files are missing** from it, 29.0 MB in total, after excluding superseded bundle builds (only `main-b63737c1.js` and `style-1e914d46.js` are live now).
+- Largest: `/assets/word-illus/manifest.json` 4.96 MB, `/foundation/question-bank.json` 2.32 MB, `/foundation/wordbank.json` 1.76 MB, `/wordcard-dict.json` 0.98 MB, `/placement-pool.json` 0.83 MB, `/offline-manifest.json` 0.69 MB.
+- Not shipped unilaterally: adding all of it makes every pupil's first install download 29 MB more on mobile data. The tradeoff is the owner's to make — either precache the content JSONs only, or fetch-on-demand with a runtime cache for the big banks.
