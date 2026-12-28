@@ -291,6 +291,15 @@
       if(bundleCards()>=3 || document.getElementById('fd-rf-words')) return;
       wordsPageNow(grade);
     },2500);
+    /* v1162: the bundle's word list sometimes collapses to a handful of cards seconds after it
+       paints. Watch for that and stand the full list back up from the grade's own file. */
+    var iv=setInterval(function(){
+      var r0=route();
+      if(r0[0]!==grade || r0[1]!=='words'){clearInterval(iv);return}
+      if(document.getElementById('fd-rf-words')){clearInterval(iv);return}
+      if(bundleCards()<30){ wordsPageNow(grade); clearInterval(iv) }
+    },1000);
+    setTimeout(function(){clearInterval(iv)},25000);
   }
   function wordsPageNow(grade) {
     var u = query().u;
