@@ -26,7 +26,7 @@
   function open(){
     close();
     var p=el('div');p.id='fd-hub';p.dir='rtl';
-    var top=el('div','fdh-top');
+    var top=el('div','fdh-top');top.style.paddingTop='56px';
     top.appendChild(el('h2',null,'أقسام التأسيس'));
     var x=el('button','fdh-x','رجوع');x.onclick=function(){location.hash='#/'};top.appendChild(x);
     p.appendChild(top);
@@ -50,13 +50,11 @@
     var games=el('a','fdh-tile','الألعاب<span class="fdh-note">كل ألعاب المنصة</span>');games.href='#/games';g2.appendChild(games);
     var ex=el('a','fdh-tile','الامتحانات<span class="fdh-note">امتحان تجريبي لصفك</span>');
     ex.href='#';ex.onclick=function(ev){ev.preventDefault();pick(function(g){location.hash='#/'+g+'/mock'})};g2.appendChild(ex);
-    var les=el('a','fdh-tile','امتحان مؤقت<span class="fdh-note">أسئلة بوقت</span>');les.href='#';les.onclick=function(ev){ev.preventDefault();pick(function(g){location.hash='#/'+g+'/timed'})};g2.appendChild(les);
-    var ws=el('a','fdh-tile','ورقة الأسئلة<span class="fdh-note">شيت للطباعة</span>');ws.href='#';ws.onclick=function(ev){ev.preventDefault();pick(function(g){location.hash='#/'+g+'/sheet'})};g2.appendChild(ws);
     p.appendChild(g2);
 
     p.appendChild(el('h3',null,'قيد الإنشاء'));
     var g3=el('div','fdh-grid');
-    ['مهمة اليوم','مراجعة ذكية','خطة اليوم','شهادات الأساسيات','تكرار أخطاء الكورس','الكورس','Shadowing','حضانة Preschool','أغاني Songs','محادثات','ترجمة','حسّن خطك','النطق','قواعد الإملاء','ارسم واتعلم'].forEach(function(t){
+    ['مهمة اليوم','مراجعة ذكية','خطة اليوم','شهادات الأساسيات','تكرار أخطاء الكورس','الكورس','Shadowing','حضانة Preschool','أغاني Songs','محادثات','ترجمة','حسّن خطك','النطق','قواعد الإملاء','ارسم واتعلم','امتحان مؤقت','ورقة الأسئلة'].forEach(function(t){
       var d=el('div','fdh-tile fdh-wait',t+'<span class="fdh-note">قيد الإنشاء</span>');g3.appendChild(d);
     });
     /* v1168: four of these have a real screen behind them today, so they move up into the grid. */
