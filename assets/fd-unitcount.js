@@ -98,7 +98,21 @@
         var otherHome=c.home;
         if(c.grps){Object.keys(c.grps).forEach(function(k){otherHome-=c.grps[k]})}
         if(otherHome>0) extra+=' · '+otherHome+' '+wordless;
-        h.textContent='قائمة كلمات الصف (مش كلمات الكتاب): '+c.total+' كلمة · '+c.inUnits+' في 6 وحدات'+extra;
+        /* v1188: count THIS card's own chips. A grade can show two maps side by side -
+           the words file and the book's unit structure - and the words-file total used
+           to be stamped on both, so a heading claimed 209 over a list of 214. */
+        var mine=card?card.querySelectorAll('button.hub-chip'):[];
+        var nums=[];
+        [].forEach.call(mine,function(b){
+          var m=/·\s*([0-9]+)\s*$/.exec((b.textContent||'').trim());
+          if(m) nums.push(+m[1]);
+        });
+        var sum=nums.length?nums.reduce(function(a,b){return a+b},0):c.total;
+        if(sum===c.total){
+          h.textContent='قائمة كلمات الصف (مش كلمات الكتاب): '+c.total+' كلمة · '+c.inUnits+' في 6 وحدات'+extra;
+        } else {
+          h.textContent='قائمة الكلمات: '+sum+' كلمة · '+nums.length+' أقسام';
+        }
       });
     });
   }
