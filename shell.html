@@ -106,7 +106,7 @@ function renderWords(){
   var noAudio=rows.filter(function(r){return !W.audio[(r.en||r.word||'').trim()]});
   var noAudioNote=noAudio.length?('<div class="note" style="margin-bottom:10px;font-size:13px">'+noAudio.length+' كلمة من غير تسجيل صوتي (بتتنطق بصوت الجهاز): '+noAudio.map(function(r){return esc(r.en||r.word||'')}).join(' · ')+'</div>'):'';
   var cards=list.map(function(r,i){return '<button type="button" class="wcard" data-w="'+esc(r.en||r.word||'')+'" style="display:block;width:100%;text-align:right;font:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:7px;color:inherit;cursor:pointer"><b style="font-size:16px">'+esc(r.en||r.word||'')+'</b>'+(r.ar?'<span style="color:var(--mut);font-size:14px;margin-right:8px">'+esc(r.ar)+'</span>':'')+'</button>'}).join('');
-  document.getElementById('out').innerHTML='<h2>كلمات '+NAMES[W.grade]+'</h2><div class="note" style="margin-bottom:10px">'+sum+'</div>'+noAudioNote+'div id="wchips">'+chips+'</div><div id="wlist" style="margin-top:8px">'+cards+'</div>';
+  document.getElementById('out').innerHTML='<h2>كلمات '+NAMES[W.grade]+'</h2><div class="note" style="margin-bottom:10px">'+sum+'</div>'+noAudioNote+'<div id="wchips">'+chips+'</div><div id="wlist" style="margin-top:8px">'+cards+'</div>';
   document.getElementById('wchips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;W.unit=b.getAttribute('data-u');renderWords()});
   document.getElementById('wlist').addEventListener('click',function(e){var b=e.target.closest('.wcard');if(!b)return;speak(b.getAttribute('data-w'))});
 }
