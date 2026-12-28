@@ -283,7 +283,10 @@ function render(){
         var isOrd=/order/i.test(String(r.tag||''))||/^\s*put in order/i.test(String(r.q||''));
         var qHtml;
         if(isOrd){
-          var toks=String(r.q||'').replace(/^\s*put in order\s*:?\s*/i,'').split(/\s+[-–—]\s+|\s*\/\s*/).map(function(w){return w.trim()}).filter(Boolean);
+          var raw=String(r.q||'');
+          var rest=raw.replace(/^[^:]{0,48}order[^:]{0,48}:\s*/i,'');   /* drop the printed instruction, keep the words */
+          if(rest===raw) rest=raw;
+          var toks=rest.split(/\s+[-–—]\s+|\s*\/\s*/).map(function(w){return w.trim()}).filter(Boolean);
           qHtml='<div class="q">رتّب الكلمات لتكوين جملة.</div>'+(toks.length?('<ul class="opts">'+toks.map(function(w){return '<li><bdi dir="ltr">'+esc(w)+'</bdi></li>'}).join('')+'</ul>'):('<div class="q"><bdi>'+esc(r.q)+'</bdi></div>'));
         } else {
           qHtml='<div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>';
