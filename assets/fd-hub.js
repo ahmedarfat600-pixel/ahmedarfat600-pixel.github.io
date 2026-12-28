@@ -56,8 +56,12 @@
 
     p.appendChild(el('h3',null,'قيد الإنشاء'));
     var g3=el('div','fdh-grid');
-    ['مهمة اليوم','مراجعة ذكية','خطة اليوم','تقرير التقدم','شهادات الأساسيات','تكرار أخطاء الكورس','الكورس','Shadowing','قصص قصيرة','حضانة Preschool','أغاني Songs','محادثات','ترجمة','حسّن خطك','إزاي تقرأ','النطق','قواعد الإملاء','ارسم واتعلم','تدريب المستويات'].forEach(function(t){
+    ['مهمة اليوم','مراجعة ذكية','خطة اليوم','شهادات الأساسيات','تكرار أخطاء الكورس','الكورس','Shadowing','حضانة Preschool','أغاني Songs','محادثات','ترجمة','حسّن خطك','النطق','قواعد الإملاء','ارسم واتعلم'].forEach(function(t){
       var d=el('div','fdh-tile fdh-wait',t+'<span class="fdh-note">قيد الإنشاء</span>');g3.appendChild(d);
+    });
+    /* v1168: four of these have a real screen behind them today, so they move up into the grid. */
+    [['قصص قصيرة','/passages.html'],['إزاي تقرأ','/foundation-basics.html#howread'],['تدريب المستويات','/foundation'],['تقرير التقدم','/index.html#/me']].forEach(function(t){
+      var a=el('a','fdh-tile',t[0]+'<span class="fdh-note">افتح</span>');a.href=t[1];g2.appendChild(a);
     });
     p.appendChild(g3);
     document.body.appendChild(p);p.scrollTop=0;
