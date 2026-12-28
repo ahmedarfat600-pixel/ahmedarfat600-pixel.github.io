@@ -25,15 +25,17 @@ p.sub{color:var(--mut);font-size:14px;margin:4px 2px 10px}
 <script>
 try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
 var NAMES={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
-var FILES={prep2:'elmoasser-passages-prep2.json',prep3:'elmoasser-passages-prep3.json',prim4:'elmoasser-passages-prim4.json',prim5:'elmoasser-passages-prim5.json',prim6:'elmoasser-passages-prim6.json'};
+var FILES={prep2:'elmoasser-passages-prep2.json',prep3:'elmoasser-passages-prep3.json',prim4:'elmoasser-passages-prim4.json',prim5:'elmoasser-passages-prim5.json',prim6:'elmoasser-passages-p6.json'};
 var box=document.getElementById('g');
 Object.keys(NAMES).forEach(function(k){
   var a=document.createElement('a');a.className='g';a.href='/index.html#/'+k+'/passages';
   a.innerHTML=NAMES[k]+'<small>بيحسب…</small>';box.appendChild(a);
-  fetch('/'+FILES[k]).then(function(r){return r.json()}).then(function(d){
+  fetch('/'+FILES[k]).then(function(r){return r.text()}).then(function(t){
+    var d=null; try{d=JSON.parse(t)}catch(e){d=null}
+    if(!d){a.querySelector('small').textContent='افتح الشاشة';return}
     var n=Array.isArray(d)?d.length:(d.passages?d.passages.length:(d.items?d.items.length:0));
     a.querySelector('small').textContent=n?n+' قطعة':'الشاشة لسه فاضية';
-  }).catch(function(){a.querySelector('small').textContent='الشاشة لسه فاضية'});
+  }).catch(function(){a.querySelector('small').textContent='افتح الشاشة'});
 });
 </script>
 <script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
