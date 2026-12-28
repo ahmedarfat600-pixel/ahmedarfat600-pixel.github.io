@@ -92,6 +92,12 @@ var SRC={
 };
 var LABELS={q:'أسئلة الاختيار',t:'تمارين مكتوبة',p:'قطع',w:'كتابة',v:'كلمات'};
 var FILES={};(function(){var m=SRC[G]||{};Object.keys(LABELS).forEach(function(k){if(m[k])FILES[k]={file:'/'+m[k],label:LABELS[k]}})})();
+/* v1234 (dormant until the flag is used): one merged file for a grade, split by the screen itself.
+   Rows that carry options are the questions tab; rows without are the written tab. Reached only as
+   ?g=prim6&merged=elmoasser-merged-p6.json - the default path above is untouched, so nothing changes
+   on the live app until the file is signed off. */
+var MGFILE=(function(){var m=/[?&]merged=([a-z0-9\-\.]+\.json)/i.exec(location.search);return (m&&/^elmoasser-merged-p6/.test(m[1]))?('/'+m[1]):null})();
+if(MGFILE){FILES.q={file:MGFILE,label:LABELS.q};FILES.t={file:MGFILE,label:LABELS.t};}
 document.title='كتاب '+GRADES[G]+' — المعاصر · فصلنا';
 document.getElementById('ttl').textContent='كتاب '+GRADES[G]+' — المعاصر';
 document.getElementById('back').href='/index.html#/'+G;
@@ -184,7 +190,17 @@ function normRow(r){
 }
 function load(k){
   if(D[k]) return Promise.resolve(D[k]);
-  return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){D[k]=(Array.isArray(d)?d:(d.items||d.rows||d.passages||d.words||[])).map(normRow);return D[k]});
+  return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){
+    var rows=(Array.isArray(d)?d:(d.items||d.rows||d.passages||d.words||[])).map(normRow);
+    if(MGFILE){
+      /* one file, two tabs: options mean questions, no options mean written */
+      var opt=rows.filter(function(r){return arr(r.o).length>0});
+      var wr=rows.filter(function(r){return arr(r.o).length===0});
+      D.q=opt; D.t=wr; D.raw=rows;
+      return D[k]||[];
+    }
+    D[k]=rows;return D[k];
+  });
 }
 function gradeList(){
   if(GRADE) return Promise.resolve(GRADE);
