@@ -175,9 +175,10 @@ function render(k){
  if(k==='game'){
   sheetBody.appendChild(primary(app('#/games'),'كل الألعاب'));
   sheetBody.appendChild(rows([
-   [app('#/arena'),'الحلبة'],[app('#/daily'),'تحدي اليوم'],
-   [app('#/weekly'),'التحدي الأسبوعي'],[app('#/quiz'),'الكويز'],
    [app('#/mindmaps'),'الخرائط الذهنية']]));
+  var pend=el('div','fds-group');pend.textContent='قيد الإنشاء';
+  sheetBody.appendChild(pend);
+  sheetBody.appendChild(el('p','fds-note','الحلبة · تحدي اليوم · التحدي الأسبوعي · الكويز - لسه مش شغالة، ومش بنحط لينك بيفتح صفحة فاضية.'));
   sheetBody.appendChild(group('ألعاب صفك'));
   var d=el('div','fds-chips');
   GRADES.forEach(function(x){var a=el('a','fds-chip'+(x[0]===g?' fds-on':''),x[1]);

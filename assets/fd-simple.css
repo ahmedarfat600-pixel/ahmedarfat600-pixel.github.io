@@ -146,3 +146,4 @@ html:not(.dark) body.fds-found .btn:disabled{background:#e4dcfb;color:#9a8fc0}
 }
 @media print{.fds-bar,.fds-sheet,.fds-scrim{display:none!important}
   body{padding-bottom:0!important}}
+.fds-note{margin:6px 2px 10px;font-size:13.5px;line-height:1.7;opacity:.72}
