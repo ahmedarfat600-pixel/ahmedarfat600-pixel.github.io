@@ -27,6 +27,38 @@ try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classL
    anything else points at the old app rather than pretending to work. */
 var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
 var PORTED={'#/grades':1};
+/* grade routes: every number below is the row count of the file the book screen serves, read at
+   load time. The old grade card printed hardcoded numbers; one of them (تالتة, 520) had drifted
+   from its own file (604) and سادسة was missing its written count (429). */
+var GFILES={prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.json',p:'elmoasser-passages-prep1.json',w:'elmoasser-writing-prep1.json',v:'elmoasser-words-prep1.json'},
+ prep2:{q:'elmoasser-questions-prep2.json',t:'elmoasser-typed-prep2.json',p:'elmoasser-passages-prep2.json',w:'elmoasser-writing-prep2.json',v:'elmoasser-vocab-prep2.json'},
+ prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
+ prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json'},
+ prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
+ prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}};
+var GLABEL={q:'سؤال اختيار',t:'تمرين مكتوب',p:'قطعة',w:'كتابة',v:'كلمة'};
+var SECTIONS=[['words','الكلمات'],['passages','القطع والأسئلة'],['grammar','القواعد'],['games','الألعاب'],['exam','امتحان'],['timed','امتحان بوقت'],['sheet','ورقة عمل PDF'],['assess','التقييمات'],['book','كتاب المعاصر']];
+function countRows(f){return fetch('/'+f).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return 0;return (Array.isArray(d)?d:(d.rows||d.passages||d.words||[])).length}).catch(function(){return 0})}
+function screenGrade(g){
+  document.title=NAMES[g]+' · فصلنا';
+  document.getElementById('ttl').textContent=NAMES[g];
+  navBar('');
+  var out=document.getElementById('out');
+  out.innerHTML='<div class="note">بحسب ملفات الصف...</div>';
+  var mp=GFILES[g]||{},keys=Object.keys(mp);
+  Promise.all(keys.map(function(k){return countRows(mp[k])})).then(function(nums){
+    var parts=[];
+    keys.forEach(function(k,i){if(nums[i])parts.push(nums[i]+' '+GLABEL[k])});
+    var secs=SECTIONS.filter(function(s){return !(s[0]==='book'&&!mp.q)}).map(function(s){
+      var href=(s[0]==='book')?'/book.html?g='+g:'#/'+g+'/'+s[0];
+      return '<a class="t" href="'+href+'" style="font-size:14px;padding:11px 9px">'+s[1]+'</a>';
+    }).join('');
+    out.innerHTML='<h2>كتاب المعاصر — '+NAMES[g]+'</h2>'+
+      '<div class="note" style="margin-bottom:10px">'+parts.join(' · ')+'. كلها من كتاب الصف نفسه.</div>'+
+      '<a class="t" href="/book.html?g='+g+'" style="display:block;margin-bottom:14px">افتح كتاب '+NAMES[g]+'</a>'+
+      '<h2>الأقسام</h2><div class="grid">'+secs+'</div>';
+  });
+}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function navBar(on){
   var items=[['#/','الرئيسية','home'],['#/grades','منهجي','grades'],['#/games','ألعاب','games'],['#/foundations','تأسيس','foundations'],['#/me','أنا','me']];
@@ -48,7 +80,9 @@ function screenOld(route){
 }
 function route(){
   var h=location.hash||'#/';
-  if(PORTED[h]){ if(h==='#/grades') return screenGrades(); }
+  if(h==='#/grades') return screenGrades();
+  var m=/^#\/(prep[123]|prim[4-6])$/.exec(h);
+  if(m) return screenGrade(m[1]);
   screenOld(h);
 }
 window.addEventListener('hashchange',route);
