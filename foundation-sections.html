@@ -31,4 +31,5 @@ var live=SEC.filter(function(s){return s[2]}), wait=SEC.filter(function(s){retur
 document.getElementById('out').innerHTML=
   '<h2>شغال دلوقتي ('+live.length+')</h2><div class="grid">'+live.map(function(s){return '<a class="t" href="'+s[2]+'">'+s[1]+'</a>'}).join('')+'</div>'+
   '<h2>قيد الإنشاء ('+wait.length+')</h2><div class="quiet">'+wait.map(function(s){return '<div>'+s[1]+'</div>'}).join('')+'</div>';
-</script></body></html>
+</script><script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='found';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
+</body></html>
