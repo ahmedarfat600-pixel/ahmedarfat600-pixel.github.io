@@ -35,6 +35,9 @@
       else if(/^[0-9]{1,2}$/.test(lf)&&+lf>0) return String(+lf);
     }
     var ln=(r&&r.ln!==undefined&&r.ln!==null)?String(r.ln).trim():'';
+    /* some grades store a book PAGE in ln (values well above any lesson count);
+       never let a page number pose as a lesson. */
+    if(ln && /^[0-9]{1,3}$/.test(ln) && +ln>20) ln='';
     if(ln){
       var m2=ln.match(/^([0-9]{1,2})\s*(?:[-&و+]|and)\s*([0-9]{1,2})$/i);
       if(m2){var v=pair(m2[1],m2[2]);if(v)return v}
@@ -106,7 +109,8 @@
           var card=el('div','fdl-q');
           var head=el('div','fdl-qh');
           head.appendChild(el('span','fdl-n',ar(i+1)+'.'));
-          if(r.sb){var sv=ar(String(r.sb).replace(/\s+/g,''));head.appendChild(el('span','fdl-pg','صفحة '+(sv.indexOf('-')>=0?'<span dir="ltr">'+sv+'</span>':sv)))}
+          var pgv=r.sb||((/^[0-9]{1,3}$/.test(String(r.ln||''))&&+r.ln>20)?r.ln:'');
+          if(pgv){var sv=ar(String(pgv).replace(/\s+/g,''));head.appendChild(el('span','fdl-pg','صفحة '+(sv.indexOf('-')>=0?'<span dir="ltr">'+sv+'</span>':sv)))}
           card.appendChild(head);
           card.appendChild(el('p',null,String(r.q||'').replace(/</g,'&lt;')));
           var o=r.o||[];
