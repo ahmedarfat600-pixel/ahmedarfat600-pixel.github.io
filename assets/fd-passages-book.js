@@ -7,7 +7,8 @@
   var CFG={
     prim4:{file:'/elmoasser-passages-prim4.json',label:'رابعة ابتدائي',pick:function(d){return d.passages||[]}},
     prim5:{file:'/elmoasser-passages-prim5.json',label:'خامسة ابتدائي',pick:function(d){return d||[]}},
-    prim6:{file:'/elmoasser-passages-p6.json',label:'سنة ستة ابتدائي',pick:function(d){return d||[]}}
+    prim6:{file:'/elmoasser-passages-p6.json',label:'سنة ستة ابتدائي',pick:function(d){return d||[]}},
+    prep3:{file:'/elmoasser-passages-prep3.json',label:'تالتة إعدادي',pick:function(d){return d.passages||d||[]}}
   };
   var cache={}, busy={};
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -32,7 +33,7 @@
     return b;
   }
 
-  function route(){var m=/^#\/(prim[456])\/passages\/?$/.exec(location.hash||'');return m?m[1]:null}
+  function route(){var m=/^#\/(prim[456]|prep3)\/passages\/?$/.exec(location.hash||'');return m?m[1]:null}
   function text(v){return arr(v).map(function(s){return typeof s==='string'?s:''}).join('\n\n')}
   function render(){
     try{
