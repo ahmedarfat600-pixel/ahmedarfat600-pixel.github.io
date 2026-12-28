@@ -71,13 +71,17 @@ if(!GRADES[G]){
   document.getElementById('out').innerHTML='<div class="item">شاشة الكتاب دلوقتي بتعرض أولى وتانية وتالتة إعدادي بس. ارجع لصفحة الصف من اللينك فوق.</div>';
   throw new Error('unsupported grade: '+G);
 }
+/* v1210: رابعة's passages and vocabulary tabs were wired for a few minutes to
+   elmoasser-passages-prim4.json / elmoasser-vocabulary-prim4.json. Those two files are the
+   ministry student book with proposed Arabic, not المعاصر, so the wiring was taken out again.
+   Do not wire them: the المعاصر files for this grade are being built separately. */
 /* per-grade file names: the primary grades were imported under their own names
    (سادسة uses p6), and a couple of tabs have no file for some grades - those tabs are not shown */
 var SRC={
   prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.json',p:'elmoasser-passages-prep1.json',w:'elmoasser-writing-prep1.json',v:'elmoasser-words-prep1.json'},
   prep2:{q:'elmoasser-questions-prep2.json',t:'elmoasser-typed-prep2.json',p:'elmoasser-passages-prep2.json',w:'elmoasser-writing-prep2.json',v:'elmoasser-vocab-prep2.json'},
   prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
-  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',p:'elmoasser-passages-prim4.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4.json'},
+  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json'},
   prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
   prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
 };
