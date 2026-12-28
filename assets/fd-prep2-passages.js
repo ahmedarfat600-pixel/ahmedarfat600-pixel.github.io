@@ -27,11 +27,15 @@
     return b;
   }
 
-  function onRoute(){return /^#\/prep2\/passages\/?$/.test(location.hash||'')}
+  var NAMES={prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
+  function curGrade(){var m=/^#\/(prep2|prep3)\/passages\/?$/.exec(location.hash||'');return m?m[1]:''}
+  function onRoute(){return !!curGrade()}
+  var rowsFor={};
   function load(){
-    if(rows) return Promise.resolve(rows);
-    return fetch('/elmoasser-passages-prep2.json',{cache:'force-cache'}).then(function(r){return r.json()})
-      .then(function(d){rows=Array.isArray(d)?d:[];return rows});
+    var g=curGrade()||'prep2';
+    if(rowsFor[g]) return Promise.resolve(rowsFor[g]);
+    return fetch('/elmoasser-passages-'+g+'.json',{cache:'force-cache'}).then(function(r){return r.json()})
+      .then(function(d){rowsFor[g]=Array.isArray(d)?d:[];return rowsFor[g]});
   }
   function render(){
     try{
@@ -42,12 +46,13 @@
       busy=true;
       var box=document.createElement('section');
       box.className='fd-fix-card'; box.id='fd-p2-passages'; box.setAttribute('dir','rtl');
-      box.innerHTML='<h3>القطع — تانية إعدادي</h3><p>بنجهّز القطع من كتاب المعاصر…</p>';
+      var GN=NAMES[curGrade()]||'تانية إعدادي';
+      box.innerHTML='<h3>القطع — '+GN+'</h3><p>بنجهّز القطع من كتاب المعاصر…</p>';
       root.appendChild(box);
       load().then(function(list){
         if(!document.body.contains(box)){busy=false;return}
-        if(!list.length){box.innerHTML='<h3>القطع — تانية إعدادي</h3><p>القطع مش متاحة دلوقتي.</p>';busy=false;return}
-        var h='<h3>القطع — تانية إعدادي ('+list.length+' قطعة)</h3>';
+        if(!list.length){box.innerHTML='<h3>القطع — '+GN+'</h3><p>القطع مش متاحة دلوقتي.</p>';busy=false;return}
+        var h='<h3>القطع — '+GN+' ('+list.length+' قطعة)</h3>';
         h+=list.map(function(p,i){
           var xs=arr(p.x).join('\n\n'), trs=arr(p.tr).join('\n\n');
           return '<article class="fd-p2-p" data-u="'+esc(p.u)+'" data-slug="'+esc(slugOf(arr(p.x).join(' ')))+'" style="border-top:1px solid #e6e0f5;padding:10px 0">'+
