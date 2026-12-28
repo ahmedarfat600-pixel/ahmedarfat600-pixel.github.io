@@ -138,3 +138,23 @@
   if(document.readyState!=='loading') go(); else addEventListener('DOMContentLoaded',go);
   setTimeout(go,300);
 })();
+
+/* v1174: أولى إعدادي has its Al-Moasser data for the first time. The bundle has no book
+   section for this grade, so a card opens the screen built from those files. Additive. */
+(function(){
+  function go(){
+    if(!/^#\/prep1\/?(\?|$)/.test(location.hash||'')) return;
+    if(document.getElementById('fd-p1-book-card')) return;
+    var root=document.getElementById('root'); if(!root) return;
+    var box=document.createElement('section');
+    box.id='fd-p1-book-card'; box.dir='rtl';
+    box.style.cssText='margin:14px 0;padding:14px;border-radius:16px;background:var(--fdm-surface,#221a35);border:1.6px solid #5b36c4;color:inherit';
+    box.innerHTML='<div style="font-weight:800;font-size:16px;margin-bottom:6px">كتاب المعاصر — أولى إعدادي</div>'+
+      '<div style="font-size:13.5px;opacity:.85;line-height:1.7;margin-bottom:10px">539 سؤال اختيار · 819 تمرين مكتوب · 40 قطعة · 42 كتابة · 743 كلمة. كلها من كتاب الصف نفسه.</div>'+
+      '<a href="/prep1-book.html" style="display:block;text-align:center;text-decoration:none;background:#5b36c4;color:#fff;font-weight:800;padding:11px;border-radius:12px">افتح كتاب أولى إعدادي</a>';
+    root.appendChild(box);
+  }
+  addEventListener('hashchange',function(){setTimeout(go,400)});
+  if(document.readyState!=='loading') setTimeout(go,600); else addEventListener('DOMContentLoaded',function(){setTimeout(go,600)});
+  setInterval(go,2500);
+})();

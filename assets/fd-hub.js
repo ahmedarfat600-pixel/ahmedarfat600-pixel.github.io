@@ -40,6 +40,7 @@
       g1.appendChild(a);
     }
     link('خريطة التأسيس A1–C2','الخريطة كاملة بكل المستويات','','/foundation');
+    link('كتاب المعاصر — أولى إعدادي','539 سؤال · 819 تمرين · 40 قطعة · 743 كلمة','','/prep1-book.html');
     link('أسئلة الكتاب درس درس','اختار الصف بعدين الوحدة والدرس',function(){pick(function(g){location.hash='#/'+g+'/lessons'})});
     link('كلمات الصف','كلمات كل وحدة ومعانيها',function(){pick(function(g){location.hash='#/'+g+'/words'})});
     link('القطع','قطع القراءة بترجمتها',function(){pick(function(g){location.hash='#/'+g+'/passages'})});
