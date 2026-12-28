@@ -1,6 +1,6 @@
 # Word boxes in the gap-fill blocks (تالتة / Prep 3)
 
-Recorded 2026-12-28, build v1203.
+Recorded 2026-12-28, build v1203; p. 187 closed in v1205.
 
 ## The split was wrong
 
@@ -26,12 +26,12 @@ word for word on 21 of them. The one disagreement was p. 206, where the old labe
 «defect» and the printed box reads «affect» — the printed page wins and the label was
 corrected in this build.
 
-p. 187 is the one entry on the table below that is **unconfirmed**. The scan itself is
-clipped along the bottom of the word line - the pixels below the letters are not in the
-image, so no re-crop of it can recover them and the final letter of «develop» cannot be
-seen. It is recorded as «develop» because the other four words read cleanly and the
-answer to blank (3) is develop, but that is one reading plus our own label, not two
-sources. A fresh scan of p. 187 is needed to close it.
+p. 187 is **confirmed from the page** (v1205). The first scan of it was clipped along the
+bottom of the word line - the pixels below the letters were not in the image, so no re-crop
+could recover them. A full page of p. 187 was then supplied and the box reads
+«develop - smart - waste - pollution - control» with **develop fully visible**, the descender
+of the «p» included. So the reading no longer rests on our own typed label: the clipped crop
+was replaced by the full page and the entry is confirmed, not agreed.
 
 ## Changed after the first report (v1204)
 
@@ -81,3 +81,28 @@ sources. A fresh scan of p. 187 is needed to close it.
 Every block prints five words for four blanks, and in every one exactly one box word is
 unused by the answers. Blocks on pp. 44, 51 and 60 (Unit 1) also carry their boxes; they
 were done earlier and are not part of the 31.
+
+## Every gap-fill block now carries its printed sentences (v1205)
+
+All 40 rows that were bare markers - eight on pp. 206 and 246 (v1204) and 32 on pp. 194,
+200, 203, 221, 226, 233, 240, 243 (v1205) - now hold the sentence printed around the blank,
+read off the full page. Nothing is left as a bare «(n) ....». The answers were not touched
+in this build. Splitting rule: a sentence with two blanks becomes two rows that share the
+same sentence text, each with its own answer (as on pp. 206, 246, 221 and 233).
+
+Two blocks open their row with the passage's previous sentence, because the blank's own
+sentence begins with a bare pronoun and would read as a fragment on its own: p. 221 row (1)
+(«Designers are everyday problem-solvers. They (1) ...») and p. 240 row (1) («The new
+community center was designed ... From the main hall, visitors can enjoy a beautiful (1) ...»).
+
+### Open: p. 203, blanks (1) and (2) - answers look swapped, not changed
+
+Printed text: «they rarely use it to learn about Egypt's (1) .... I want to change that. My new
+goal is to help them use some of it to explore Egyptian history and (2) .... like this one.»
+The file answers them (1) museums, (2) culture. Read against the sentence, «culture like this
+one» does not parse - «this one» can only point back at the Grand Egyptian Museum - so the
+natural pairing is (1) culture, (2) museums. Checked across all 34 blocks: none of them has
+its answers sitting in printed box order, so this is not a mechanical box-order fill; the two
+were assigned by reading, and they look read one place off. **Left exactly as it was** - a
+wrong answer key is worse than a missing box, and the printed page prints no key (its
+«The Answers :» line is blank spaces for the pupil). Reported for a decision.
