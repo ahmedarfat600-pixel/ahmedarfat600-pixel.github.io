@@ -204,7 +204,22 @@ function render(){
     if(cur==='q'){
       h=list.map(function(r,i){
         var nk=(r.flag==='needs-key');
-        var opts=arr(r.o).map(function(o,j){
+        var optsArr=arr(r.o);
+        /* v1185: a written or ordering item that sits in the multiple-choice file must never
+           render as a bare sentence with nothing to tap. */
+        if(!optsArr.length){
+          var isOrder=/order/i.test(String(r.tag||''));
+          var words=isOrder?String(r.q||'').split('/').map(function(w){return w.trim()}).filter(function(w){return w}):[];
+          var aTxt=showAns?cleanAns(r.a):'';
+          var head=isOrder?'<div class="q">رتّب الكلمات لتكوين جملة.</div>'
+                          :'<div class="q"><bdi>'+esc(r.q)+'</bdi></div>';
+          var body=words.length?('<ul class="opts">'+words.map(function(w){return '<li><bdi dir="ltr">'+esc(w)+'</bdi></li>'}).join('')+'</ul>'):'';
+          var hint=isOrder?'':'<div class="meta">سؤال مكتوب، مش اختيار من متعدد.</div>';
+          return '<div class="item">'+head+(nk?'<span class="badge">مش متصحح</span>':'')+body+
+            (aTxt?('<div class="ans"><bdi>'+esc(aTxt)+'</bdi></div>'):'')+hint+
+            '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
+        }
+        var opts=optsArr.map(function(o,j){
           var ok=(showAns && !nk && typeof r.a==='number' && r.a===j);
           return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
         }).join('');
