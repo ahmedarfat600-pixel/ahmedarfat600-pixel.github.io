@@ -86,3 +86,28 @@
   }
   setInterval(tidyOnboarding,900);
 })();
+
+/* v1150: routes that render nothing but the site blurb must not be offered as doors. */
+(function(){
+  var DEAD={'#/arena':1,'#/daily':1,'#/weekly':1,'#/quiz':1};
+  function sweep(){
+    var as=document.querySelectorAll('a[href]');
+    for(var i=0;i<as.length;i++){
+      var a=as[i], h=(a.getAttribute('href')||'');
+      var tail=h.replace(/^.*?#/,'#');
+      if(!DEAD[tail]) continue;
+      if(a.getAttribute('data-fd-dead')) continue;
+      a.setAttribute('data-fd-dead','1');
+      a.removeAttribute('href');
+      a.setAttribute('aria-disabled','true');
+      a.style.opacity='.55';
+      a.style.pointerEvents='none';
+      var tag=document.createElement('span');
+      tag.textContent=' قيد الإنشاء';
+      tag.style.fontSize='11px';tag.style.opacity='.8';
+      a.appendChild(tag);
+    }
+  }
+  function start(){sweep();setInterval(sweep,1200)}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
