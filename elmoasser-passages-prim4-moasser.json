@@ -1,0 +1,3431 @@
+{
+ "meta": {
+  "grade": "4",
+  "term": 1,
+  "title": "El-Moasser Passages - Grade 4 (الصف الرابع الابتدائي), Term 1",
+  "edition": "El-Moasser Guide, based on English for Primary Schools, Grade 4, Term 1 - Cairo: GPS for Printing, Publishing and Distribution, 2026-2027 (cover: Almotamayzoon)",
+  "source_pdf": "Google Drive id 1UoEgp3IakFwEQf0yFzdgi8Kka98aNodY (281-page scan); every page read as an image by eye",
+  "note": "Transcribed by eye from the guide's own scans. Every row carries its printed page. x holds the book's own English, line by line as printed. tr holds the Arabic the page prints under the text, exactly as printed; where the page prints none, tr is empty and tr_source says so. A title in t that the page does not print is a description of the text; the page's own heading is kept in section.",
+  "method_limit": "The scan has no text layer: every page was opened as an image and read by eye, unit by unit, five pages per read. No OCR index was built over the book and no heading was inferred from a machine pass. A page too small or too light to read would be listed in pages_unreadable; the list is empty because every page of this book was legible at reading resolution.",
+  "shape": {
+   "passages[]": "{u (unit number; 0 for the back-of-book Master your skills texts), l (lesson or item tag), t (title), sb (printed page), section, source, x [the printed English, line by line], tr [the Arabic the page prints, if it prints one], tr_source, and where they apply: main_points, in_exercise, test, skill, script, end_of_book, word_list, continues_on, reprint_of, glosses, moral}"
+  },
+  "rules": [
+   "Every row carries its printed page in sb.",
+   "x is the book's own English, line by line as the page prints it.",
+   "tr is the Arabic the page prints under the text, as printed. Where the page prints its Arabic as one block at the bottom of the page, the block is kept whole in tr and is not split per sentence. Where the page prints no Arabic, tr is empty and tr_source says so.",
+   "A gapped or cloze text, a fill-in exercise and a writing model are questions or scaffolds, not reading passages, and are not rows.",
+   "A text printed inside an exercise carries in_exercise; a text inside a test carries test; a text on a Skills page carries skill; the guide's Main points tables carry main_points.",
+   "Listening scripts are rows too: script and end_of_book, English only, at the printed page at the back of the book, under the unit they belong to.",
+   "Where a text continues onto the next printed page, continues_on names that page.",
+   "Where the guide reprints an earlier text, reprint_of names the page it reprints.",
+   "Nothing is invented: every row is a text this book prints."
+  ],
+  "coverage": {
+   "units": "Every printed page of units 1-6 was opened by eye. The lists below are the pages the rows record as printing a text; pages_with_no_text is the rest of each unit range, which prints vocabulary lists, tables, gapped exercises, writing scaffolds, dictation, correction notes, unit openers or artwork.",
+   "per_unit": {
+    "unit_1": {
+     "printed_range": "22-65",
+     "pages_that_print_a_text": [
+      24,
+      25,
+      26,
+      27,
+      30,
+      31,
+      35,
+      39,
+      41,
+      45,
+      46,
+      47,
+      50,
+      53,
+      59,
+      60,
+      62,
+      64,
+      65
+     ],
+     "pages_with_no_text": [
+      22,
+      23,
+      28,
+      29,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      40,
+      42,
+      43,
+      44,
+      48,
+      49,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      61,
+      63
+     ],
+     "pages_with_no_text_compact": "22-23, 28-29, 32-34, 36-38, 40, 42-44, 48-49, 51-52, 54-58, 61, 63"
+    },
+    "unit_2": {
+     "printed_range": "66-110",
+     "pages_that_print_a_text": [
+      68,
+      69,
+      72,
+      73,
+      74,
+      78,
+      82,
+      83,
+      89,
+      90,
+      91,
+      92,
+      96,
+      98,
+      104,
+      105,
+      107,
+      109,
+      110
+     ],
+     "pages_with_no_text": [
+      66,
+      67,
+      70,
+      71,
+      75,
+      76,
+      77,
+      79,
+      80,
+      81,
+      84,
+      85,
+      86,
+      87,
+      88,
+      93,
+      94,
+      95,
+      97,
+      99,
+      100,
+      101,
+      102,
+      103,
+      106,
+      108
+     ],
+     "pages_with_no_text_compact": "66-67, 70-71, 75-77, 79-81, 84-88, 93-95, 97, 99-103, 106, 108"
+    },
+    "unit_3": {
+     "printed_range": "111-155",
+     "pages_that_print_a_text": [
+      113,
+      114,
+      117,
+      119,
+      121,
+      125,
+      128,
+      129,
+      132,
+      134,
+      136,
+      139,
+      141,
+      147,
+      148,
+      150,
+      152,
+      153
+     ],
+     "pages_with_no_text": [
+      111,
+      112,
+      115,
+      116,
+      118,
+      120,
+      122,
+      123,
+      124,
+      126,
+      127,
+      130,
+      131,
+      133,
+      135,
+      137,
+      138,
+      140,
+      142,
+      143,
+      144,
+      145,
+      146,
+      149,
+      151,
+      154,
+      155
+     ],
+     "pages_with_no_text_compact": "111-112, 115-116, 118, 120, 122-124, 126-127, 130-131, 133, 135, 137-138, 140, 142-146, 149, 151, 154-155"
+    },
+    "unit_4": {
+     "printed_range": "156-193",
+     "pages_that_print_a_text": [
+      158,
+      159,
+      160,
+      161,
+      163,
+      164,
+      165,
+      168,
+      169,
+      172,
+      174,
+      175,
+      176,
+      179,
+      181,
+      187,
+      188,
+      190,
+      192,
+      193
+     ],
+     "pages_with_no_text": [
+      156,
+      157,
+      162,
+      166,
+      167,
+      170,
+      171,
+      173,
+      177,
+      178,
+      180,
+      182,
+      183,
+      184,
+      185,
+      186,
+      189,
+      191
+     ],
+     "pages_with_no_text_compact": "156-157, 162, 166-167, 170-171, 173, 177-178, 180, 182-186, 189, 191"
+    },
+    "unit_5": {
+     "printed_range": "194-234",
+     "pages_that_print_a_text": [
+      196,
+      198,
+      200,
+      201,
+      202,
+      206,
+      207,
+      210,
+      211,
+      213,
+      214,
+      215,
+      217,
+      220,
+      222,
+      228,
+      229,
+      231,
+      233,
+      234
+     ],
+     "pages_with_no_text": [
+      194,
+      195,
+      197,
+      199,
+      203,
+      204,
+      205,
+      208,
+      209,
+      212,
+      216,
+      218,
+      219,
+      221,
+      223,
+      224,
+      225,
+      226,
+      227,
+      230,
+      232
+     ],
+     "pages_with_no_text_compact": "194-195, 197, 199, 203-205, 208-209, 212, 216, 218-219, 221, 223-227, 230, 232"
+    },
+    "unit_6": {
+     "printed_range": "235-243",
+     "pages_that_print_a_text": [
+      238,
+      239,
+      240,
+      241,
+      242,
+      243
+     ],
+     "pages_with_no_text": [
+      235,
+      236,
+      237
+     ],
+     "pages_with_no_text_compact": "235-237"
+    }
+   },
+   "unit_6_note": "Unit 6 prints no reading passage of its own: printed 235-243 hold the story of The Hundred Dresses in five parts (238-242), the General Exercises on the story (243), and the pages listed as having no text.",
+   "back_of_book": "Printed 244-245 open the Homework Notebook. Printed 246-258 are its Part 1: Daily Assessments (246-247), Weekly Assessments (248-250) and Monthly Assessments through the Exam for October (251-254) and November (255-258); those pages print multiple-choice items, gap-fill models, vocabulary and grammar tables, and no prose passage. Printed 259-268 are Part 2 Master your skills: Reading Skill (259-262) prints 21 short skill texts, all recorded here with u 0; Writing Skill (263) and Writing Practice (264-268) are writing scaffolds with no reading passage. Printed 269-272 are the Listening Texts. Printed 273-276 are the Answers of Topics, the guide's own model paragraphs for the unit writing topics: writing models, not reading passages. Printed 277-280 are Notes pages and the Certificate."
+  },
+  "main_points_tables": {
+   "pages": [
+    24,
+    30,
+    39,
+    46,
+    68,
+    73,
+    82,
+    90,
+    91,
+    113,
+    119,
+    128,
+    134,
+    158,
+    163,
+    174,
+    175,
+    196,
+    201,
+    210,
+    215
+   ],
+   "note": "The guide prints a Main points on listening and reading texts table on the vocabulary page of each lesson block. Each is a row with main_points, x = the guiding words and sentences the table prints, tr = its Arabic. Where a table spills onto the next page, continues_on names that page."
+  },
+  "listening_scripts": "Printed 269 opens a section headed Listening Texts, with the Arabic «نصوص الاستماع الخاصة بكتاب الشرح» under the heading, and the block runs 269-272. It prints 34 scripts, all rows here with script and end_of_book: Unit 1 - GE Lessons 1, 2, Lessons 4&5, Sample Tests 1, 2 and the two Al-Azhar sample tests (269); Unit 2 - GE Lessons 1, 2, Sample Tests 3, 4 and the two Al-Azhar sample tests (269-270); Unit 3 - GE Lessons 1, 2, Lessons 4&5, Sample Tests 5, 6, the two Al-Azhar sample tests and the Lesson 3 Pop Quiz on Pronunciation (270-271); Unit 4 - GE Lesson 1, Lessons 4&5, Sample Tests 7, 8, the two Al-Azhar sample tests and the Lesson 3 Pop Quiz on Pronunciation (271-272); Unit 5 - GE Lessons 1, 2, Sample Tests 9, 10 and the two Al-Azhar sample tests (272). Unit 6 prints no script. All 34 are English only; the pages print no Arabic under them. Two of the 34 are not prose: the two Pop Quiz on Pronunciation lists are the four words the teacher dictates, flagged word_list. A listening item on a unit page is therefore the question only, and its other half is here at the back, keyed by unit plus printed page.",
+  "end_of_book_structure": {
+   "printed_244_245": "the Homework Notebook opens: cover and contents.",
+   "printed_246_258": "Homework Notebook Part 1, the assessments: Daily Assessments (246-247), Weekly Assessments (248-250), Monthly Assessments through the Exam for October (251-254) and November (255-258). Multiple-choice items, gap-fill models, vocabulary and grammar tables; no prose passage.",
+   "printed_259_268": "Homework Notebook Part 2, Master your skills: Reading Skill (259-262) prints 21 short skill texts under six numbered skills, all recorded here with u 0; Writing Skill (263) is guidance in Arabic; Writing Practice (264-268) is the unit writing scaffolds, no reading passage.",
+   "printed_269_272": "Listening Texts, the 34 scripts above.",
+   "printed_273_276": "Answers of Topics: the guide's own model paragraphs for the unit writing topics, through Unit 5. Writing models, not reading passages.",
+   "printed_277_280": "Notes pages and the Certificate. The book ends here."
+  },
+  "pages_unreadable": [],
+  "counts_from_rows": {
+   "rows": 169,
+   "per_unit": {
+    "0": 21,
+    "1": 27,
+    "2": 26,
+    "3": 27,
+    "4": 30,
+    "5": 32,
+    "6": 6
+   },
+   "listening_script_rows": 35,
+   "listening_scripts_prose": 33,
+   "listening_script_word_lists": 2,
+   "master_your_skills_texts": 21,
+   "rows_with_printed_arabic": 49,
+   "rows_english_only": 120,
+   "sentences_in_x": 422,
+   "distinct_printed_pages": 110,
+   "main_points_rows": 21,
+   "exercise_embedded_rows": 41,
+   "test_rows": 42,
+   "skill_rows": 29
+  }
+ },
+ "passages": [
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Main points on listening and reading texts - Our amazing senses",
+   "sb": "24",
+   "section": "Unit One - Lesson 1, I Vocabulary page: the guide's Main points table for the lesson (reference, no exercise item)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 24",
+   "x": [
+    "Senses help us understand the world around us.",
+    "We use our sense of hearing to hear birds singing.",
+    "Senses help us stay safe.",
+    "If we smell smoke, we know there's a fire."
+   ],
+   "tr": [
+    "تساعدنا الحواس على فهم العالم من حولنا.",
+    "نستخدم حاسة السمع لسماع تغريد الطيور.",
+    "تساعدنا الحواس على البقاء آمنين.",
+    "إذا قمنا بشم رائحة الدخان نعرف أن هناك حريق."
+   ],
+   "tr_source": "printed under each sentence, as the page prints it",
+   "main_points": true,
+   "guiding_words": [
+    "senses - understand",
+    "hearing - singing",
+    "stay safe",
+    "smoke - fire"
+   ]
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Let's Talk About Our Senses - Ms. Mona and the students",
+   "sb": "25",
+   "section": "Unit One - Lesson 1, II Listening and Reading (English printed with the Arabic translation beneath; the dialogue continues on printed 26)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 25",
+   "x": [
+    "Good morning, children! What a beautiful day in the school garden.",
+    "Good morning, Ms. Mona! What will we learn today ?",
+    "Today, we'll learn about our amazing senses.",
+    "What are senses, Ms. Mona ?",
+    "Senses help us understand the world around us - like sight, hearing, and smell.",
+    "I can hear birds singing!",
+    "Yes! That's your sense of hearing. What else can we use ?",
+    "I can smell the flowers and see the colorful butterflies!",
+    "Excellent, Salma ! Those are your senses of smell and sight. Senses also help us stay safe.",
+    "Ms. Mona, how do our senses help us stay safe ?",
+    "That's a great question, Sami ! For example, if we smell smoke, we know there's a fire."
+   ],
+   "tr": [
+    "صباح الخير يا أطفال! يا له من يوم رائع في حديقة المدرسة.",
+    "صباح الخير يا أستاذة مونى! ماذا سنتعلم اليوم؟",
+    "اليوم، سنتعلم عن حواسنا الرائعة.",
+    "ما هي الحواس، يا أستاذة مونى؟",
+    "تساعدنا الحواس على فهم العالم من حولنا، مثل حاسة الإبصار وحاسة السمع والشم.",
+    "أستطيع أن أسمع تغريد الطيور!",
+    "حسنًا! هذه هي حاسة السمع. ماذا أيضًا يمكننا استخدامه؟",
+    "يمكنني شم الزهور ورؤية الفراشات الملونة!",
+    "رائع، يا سلمى! هذه هي حاسة الشم وحاسة الإبصار. تساعدنا الحواس أيضًا أن نبقى آمنين.",
+    "كيف تساعدنا الحواس أن نبقى آمنين، يا أستاذة مونى؟",
+    "هذا سؤال رائع، يا سامي! على سبيل المثال، إذا قمنا بشم رائحة الدخان نعرف أن هناك حريقًا."
+   ],
+   "tr_source": "printed line by line under the English, as the page prints it"
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Listening script - Lesson 1 (five sentences)",
+   "sb": "26",
+   "section": "Unit One - Lesson 1, III Listening script (English only; the page prints Arabic glosses for the numbered words, not a translation of the sentences)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 26",
+   "x": [
+    "I taste delicious food with my tongue.",
+    "I touch soft and hard things with my hands.",
+    "I smell flowers in the garden with my nose.",
+    "I hear music and voices with my ears.",
+    "I see colors and shapes with my eyes."
+   ],
+   "tr": [],
+   "tr_source": "the page prints no Arabic translation of these sentences; it prints glosses for the numbered words only",
+   "script": true,
+   "glosses": [
+    "[1] لذيذ الطعم",
+    "[2] زهور",
+    "[3] الحديقة",
+    "[4] الموسيقى",
+    "[5] أشكال"
+   ]
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "The five senses (General Exercises on Lesson 1 - Read the text and answer the questions)",
+   "sb": "27",
+   "section": "Unit One - General Exercises on Lesson 1, item 2 (English only; the page prints no Arabic translation)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 27",
+   "x": [
+    "The five senses help us understand the world around us. We see shapes, colors and people with our eyes. We use our nose to smell the beautiful flowers. With our hands, we can touch things. We hear the birds singing with our ears. Our tongue lets us taste delicious food. Our senses help us stay safe. If we smell smoke, we know there's a fire."
+   ],
+   "tr": [],
+   "tr_source": "the page prints no Arabic under this text",
+   "in_exercise": true
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "Main points on listening and reading texts - My healthy day",
+   "sb": "30",
+   "section": "Unit One - Lesson 2, I Vocabulary page: the guide's Main points table for the lesson (reference, no exercise item)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 30",
+   "x": [
+    "Sarah follows good habits to stay strong and healthy.",
+    "Sarah brushes her teeth and washes her face.",
+    "Sarah drinks plenty of water between classes.",
+    "Sarah eats lots of vegetables and fruits for dinner.",
+    "Sarah's healthy habits help her feel good and do well at school."
+   ],
+   "tr": [
+    "تتبع سارة عادات جيدة لتبقى قوية وبصحة جيدة.",
+    "تغسل سارة أسنانها ووجهها.",
+    "تشرب سارة الكثير من الماء بين الحصص.",
+    "تأكل سارة الكثير من الخضروات والفواكه على العشاء.",
+    "عادات سارة الصحية تساعدها على الشعور بالراحة والتفوق في المدرسة."
+   ],
+   "tr_source": "printed under each sentence, as the page prints it",
+   "main_points": true,
+   "guiding_words": [
+    "follow - strong",
+    "teeth - face",
+    "plenty of water",
+    "fruits - dinner",
+    "habits - well"
+   ]
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "My Healthy Day",
+   "sb": "31",
+   "section": "Unit One - Lesson 2, II Listening and Reading (the text runs over printed 31 and 32; the Arabic translation is printed as one block on 32, below the English)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 31",
+   "x": [
+    "Sarah is a healthy 10-year-old girl. She follows good habits every day to stay strong and healthy.",
+    "In the morning, Sarah wakes up early at 6:00 a.m. She brushes her teeth and washes her face. Next, she does some simple exercises in the garden.",
+    "For breakfast, Sarah eats healthy food. She drinks orange juice and eats eggs and brown bread. These foods give her energy for the day.",
+    "At school, Sarah drinks plenty of water between classes. She plays sports with her friends during break time.",
+    "In the afternoon, Sarah does her homework first. After that, she helps her mother in the garden. They grow fresh vegetables together.",
+    "For dinner, Sarah eats lots of vegetables and fruits. These give her important vitamins. She doesn't eat too many sweets.",
+    "In the evening, Sarah takes a shower and brushes her teeth again. She goes to bed early at 8:30 p.m. She sleeps for 9 hours every night. Getting enough sleep helps her body stay healthy and her mind stay sharp.",
+    "Sarah's healthy habits help her feel good and do well at school. She has lots of energy to learn, play, and enjoy her day!"
+   ],
+   "tr": [
+    "سارة فتاة تتمتع بصحة جيدة تبلغ من العمر ١٠ سنوات. إنها تتبع عادات جيدة كل يوم لتبقى قوية وصحية. في الصباح، تستيقظ سارة مبكرًا في الساعة السادسة صباحًا. تغسل أسنانها بالفرشاة وتغسل وجهها. ثم تقوم ببعض التمارين الرياضية البسيطة في الحديقة.",
+    "في وجبة الإفطار، تأكل سارة طعامًا صحيًا. تشرب عصير البرتقال، وتتناول البيض وخبز القمح الكامل [الخبز البني]. هذه الأطعمة تمنحها الطاقة طوال اليوم. في المدرسة، تشرب سارة الكثير من الماء بين الحصص الدراسية. وتلعب الرياضة مع أصدقائها أثناء فترة الاستراحة.",
+    "في فترة بعد الظهر، تقوم سارة بأداء واجباتها المدرسية أولًا. بعد ذلك، تساعد والدتها في الحديقة. يزرعون معًا الخضروات الطازجة.",
+    "وفي وجبة العشاء، تأكل سارة الكثير من الخضروات والفواكه والتي تمنحها فيتامينات هامة. لا تأكل سارة الكثير من الحلوى.",
+    "في المساء، تأخذ سارة دشًا وتغسل أسنانها مرة أخرى. تذهب إلى النوم مبكرًا في الساعة ٨:٣٠ مساءً، فهي تنام لمدة تسع ساعات كل ليلة. يساعد الحصول على قدر كافٍ من النوم جسمها على البقاء بصحة جيدة، ويساعد عقلها على أن يكون يقظًا.",
+    "عادات سارة الصحية تساعدها على الشعور بالراحة والنجاح في المدرسة. مما يجعلها تتمتع بالكثير من الطاقة لتتعلم وتلعب وتستمتع بيومها!"
+   ],
+   "tr_source": "printed as one Arabic block under the whole text on printed 32, kept whole here",
+   "continues_on": "32"
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "Sarah's healthy day (General Exercises on Lesson 2 - Read the text and answer the questions)",
+   "sb": "35",
+   "section": "Unit One - General Exercises on Lesson 2, item 3 (the first part of the Lesson 2 text reprinted in the exercise; English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 35",
+   "x": [
+    "Sarah is a healthy 10-year-old girl. She follows good habits every day to stay strong and healthy. In the morning, Sarah wakes up early at 6:00 a.m. She brushes her teeth and washes her face. After that, she does some simple exercises in the garden.",
+    "For breakfast, Sarah eats healthy food. She drinks orange juice and eats eggs and brown bread. These foods give her energy for the day."
+   ],
+   "tr": [],
+   "tr_source": "the page prints no Arabic under this text",
+   "in_exercise": true,
+   "reprint_of": "31"
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "Main points on listening and reading texts - Goha's Great Meal",
+   "sb": "39",
+   "section": "Unit One - Lesson 3, vocabulary page: the guide's Main points table for the story (reference, no exercise item)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 39",
+   "x": [
+    "Goha was hungry, but he didn't have enough money to buy food.",
+    "He smelled delicious soup from a restaurant.",
+    "He sat outside the restaurant, enjoying the smell of the soup.",
+    "The owner asked Goha to pay for the smell.",
+    "Goha offered to pay for the smell with the sound of his coins.",
+    "The owner laughed and invited Goha in the restaurant to share the soup."
+   ],
+   "tr": [
+    "كان جحا جائعًا، لكنه لم يكن يملك مالًا كافيًا لشراء الطعام.",
+    "شم جحا رائحة شورية لذيذة من أحد المطاعم.",
+    "جلس جحا خارج المطعم مستمتعًا برائحة الشورية.",
+    "طلب صاحب المطعم من جحا أن يدفع ثمن الرائحة.",
+    "عرض جحا أن يدفع ثمن الرائحة بصوت العملات المعدنية.",
+    "ضحك صاحب المطعم ودعا جحا إلى المطعم ليشارك الشورية."
+   ],
+   "tr_source": "printed under each sentence, as the page prints it",
+   "main_points": true,
+   "guiding_words": [
+    "hungry - money",
+    "smell - soup",
+    "sit outside",
+    "owner - pay",
+    "offer - coins",
+    "laugh - share"
+   ]
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "Goha's Great Meal",
+   "sb": "41",
+   "section": "Unit One - Lesson 3, the story (English printed in three parts, The Beginning / The Middle / The End, with the Arabic translation printed as one block under it and the moral lesson at the foot of the page)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 41",
+   "x": [
+    "The Beginning: One morning, Goha was walking through the market. He was very hungry, but didn't have enough money to buy food. Suddenly, he smelled something wonderful. The yummy smell was coming from a restaurant's window. Goha stopped and sat outside the restaurant. He closed his eyes and took a deep breath. \"Ah,\" he said. \"This wonderful smell makes me feel less hungry!\"",
+    "The Middle: The restaurant owner saw Goha and asked, \"What are you doing ?\" Goha said, \"I'm enjoying the smell of your delicious soup.\" The owner was greedy. He said, \"You can't smell the soup for free ! You must pay for it!\" Goha thought for a moment. Then, he took out a few coins from his pocket. He shook them in his hand, and they made a jingling sound. \"Here,\" said Goha. \"If you want money for the smell of your soup, then you can take the sound of my coins.\"",
+    "The End: The owner laughed at Goha's clever answer. \"Come inside,\" he said. \"Let's share this soup. Good food tastes better when shared with others !\"",
+    "The moral lesson of the story: It's good to share things with others."
+   ],
+   "tr": [
+    "في صباح أحد الأيام، كان جحا يسير في السوق. كان جائعًا جدًا لكنه لم يكن يملك مالًا كافيًا لشراء الطعام. فجأة، شم رائحة شيء رائع. الرائحة اللذيذة كانت تأتي من شباك مطعم. توقف جحا وجلس خارج المطعم. أغلق عينيه وأخذ نفسًا عميقًا وقال: «آه، هذه الرائحة الرائعة تجعلني أشعر بجوع أقل!»",
+    "رأى صاحب المطعم جحا وسأله: «ماذا تفعل؟» قال جحا: «أنا أستمتع برائحة الحساء اللذيذة.» صاحب المطعم كان طماعًا وقال: «لا يمكنك الاستمتاع بالرائحة مجانًا! يجب أن تدفع مقابل ذلك!» فكر جحا للحظة ثم أخرج بعض العملات المعدنية القليلة من جيبه. وهزها في يده لتصدر صوتًا رنانًا، وقال جحا: «ها هي، إذا أردت المال مقابل رائحة الحساء، يمكنك أن تأخذ صوت نقودي.»",
+    "ضحك صاحب المطعم من رد جحا الذكي وقال: «تفضل بالدخول لتشارك هذا الحساء معًا. الطعام الجيد يكون ألذ عند مشاركته مع الآخرين!»"
+   ],
+   "tr_source": "printed as one Arabic block at the foot of the page, kept whole here",
+   "moral": "It's good to share things with others."
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "Omar and the smell of soup (General Exercises on Lesson 3 - Read the text and answer the questions)",
+   "sb": "45",
+   "section": "Unit One - General Exercises on Lesson 3, item 2 (English only; the page prints no Arabic translation)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 45",
+   "x": [
+    "Omar was walking home when he smelled soup from a restaurant. He didn't go in, but he stood there smiling. The owner said, \"If you enjoy the smell, you must pay\". Omar laughed and shook his coins. \"This is the sound of my payment!\" he said. The owner laughed, too."
+   ],
+   "tr": [],
+   "tr_source": "the page prints no Arabic under this text",
+   "in_exercise": true
+  },
+  {
+   "u": 1,
+   "l": "4&5",
+   "t": "Main points on listening and reading texts - My healthy life",
+   "sb": "46",
+   "section": "Unit One - Lessons 4&5, I Vocabulary page: the guide's Main points table for the lessons (reference, no exercise item)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 46",
+   "x": [
+    "Having a daily routine is important.",
+    "I wash my face and get dressed for school.",
+    "During break time, I eat my healthy snack and drink water.",
+    "I do my homework and play sports for one hour.",
+    "I take a shower and have dinner in the evening."
+   ],
+   "tr": [
+    "من المهم أن يكون لديك روتين يومي.",
+    "اغسل وجهي وارتدي ملابسي للذهاب إلى المدرسة.",
+    "أثناء وقت الاستراحة، أتناول وجبتي الخفيفة الصحية وأشرب الماء.",
+    "أؤدي واجبي المنزلي وأمارس الرياضة لمدة ساعة واحدة.",
+    "أستحم وأتناول العشاء في المساء."
+   ],
+   "tr_source": "printed under each sentence, as the page prints it",
+   "main_points": true,
+   "guiding_words": [
+    "routine - important",
+    "get dressed",
+    "break time",
+    "play - sports",
+    "dinner - evening"
+   ]
+  },
+  {
+   "u": 1,
+   "l": "4&5",
+   "t": "My Healthy Life",
+   "sb": "47",
+   "section": "Unit One - Lessons 4&5, II Listening and Reading (the text runs over printed 47 and 48; the Arabic translation is printed as one block on 48, under the English)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 47",
+   "x": [
+    "Having a daily routine is important. Let me tell you about my healthy habits and how they help me stay strong.",
+    "Every day, I follow the same routine. First, I wake up early at 6:00 a.m. and brush my teeth. I wash my face and get dressed for school. Next, I have a healthy breakfast, including milk and fruit.",
+    "Then, I go to school, where I study and play with my friends. During break time, I eat a healthy snack and drink water. After school, I have lunch with my family. After that, I do my homework and then play sports for one hour. In the evening, I take a shower and have dinner. Finally, I go to bed at 9:00 p.m. because sleeping early keeps me healthy."
+   ],
+   "tr": [
+    "اتباع روتين يومي مهم. دعني أخبركم عن عاداتي الصحية وكيف تساعدني هذه العادات على البقاء قويًا. كل يوم، أتبع نفس الروتين. أولًا، أستيقظ مبكرًا في الساعة السادسة صباحًا وأغسل أسناني بالفرشاة. أغسل وجهي وأرتدي ملابسي للذهاب إلى المدرسة. بعد ذلك، أتناول فطورًا صحيًا يحتوي على الحليب والفواكه.",
+    "ثم أذهب إلى المدرسة حيث أدرس وألعب مع أصدقائي. في وقت الاستراحة، أتناول وجبة خفيفة صحية وأشرب الماء. بعد المدرسة، أتناول الغداء مع عائلتي، ثم أقوم بواجباتي المدرسية وبعدها ألعب الرياضة لمدة ساعة. في المساء، أستحم، وأتناول العشاء. وأخيرًا، أذهب إلى النوم في الساعة التاسعة مساءً لأن النوم مبكرًا يساعدني على البقاء بصحة جيدة."
+   ],
+   "tr_source": "printed as one Arabic block under the text on printed 48, kept whole here",
+   "continues_on": "48"
+  },
+  {
+   "u": 1,
+   "l": "4&5",
+   "t": "Lamees's daily routine (General Exercises on Lessons 4&5 - Read the text and answer the questions)",
+   "sb": "50",
+   "section": "Unit One - General Exercises on Lessons 4&5, item 1 (English only; the page prints no Arabic translation)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 50",
+   "x": [
+    "I am Lamees. Having a daily routine is important. I follow the same routine every day. First, I wake up at 7 a.m. I wash my face, brush my teeth and get dressed for school. Next, I have my healthy breakfast with my family. Then, I go to school. After school, I have lunch and do my homework. Finally, I go to bed early."
+   ],
+   "tr": [],
+   "tr_source": "the page prints no Arabic under this text",
+   "in_exercise": true
+  },
+  {
+   "u": 1,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: the senses text (Learn)",
+   "sb": "53",
+   "section": "Unit One - Skills 1, Reading Comprehension, the Learn text",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 53",
+   "x": [
+    "Senses are very important to us. Senses help us understand the world around us. We can taste delicious food with our tongue. We can touch soft and hard things with our hands. We can hear music and voices with our ears."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic"
+  },
+  {
+   "u": 1,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: My Healthy Life (Master, shortened reprint)",
+   "sb": "53",
+   "section": "Unit One - Skills 1, Reading Comprehension, the Master text (a shortened reprint of the Lesson 4&5 text on printed 47, printed here without the Arabic)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 53",
+   "x": [
+    "Every day, I follow the same routine. First, I wake up early at 6:00 a.m. and brush my teeth. I wash my face and get dressed for school. Next, I have a healthy breakfast, including milk and fruit. Then, I go to school, where I study and play with my friends. After school, I have lunch with my family. After that, I do my homework and then play sports for one hour. Finally, I go to bed at 9:00 p.m. because sleeping early keeps me healthy."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "reprint_of": 47
+  },
+  {
+   "u": 1,
+   "l": "review",
+   "t": "Our Senses (Review through the Exam on Unit 1 - Reading & Writing through the Exam, 1. Read and write)",
+   "sb": "59",
+   "section": "Unit One - Review through the Exam on Unit 1, Reading & Writing through the Exam, item 1 Read and write (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 59",
+   "x": [
+    "We have five senses. Senses help us stay safe. We taste with our tongue. We hear with our ears. We see with our eyes. We smell with our nose. We touch with our hands."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 1,
+   "l": "test1",
+   "t": "The kind monkey and the bird (Sample Test 1 on Unit 1 - Read the text and answer the questions)",
+   "sb": "60",
+   "section": "Unit One - Sample Test 1, item 4 Read the text and answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 60",
+   "x": [
+    "One day, a monkey saw a small bird with a broken wing. The bird could not fly. The monkey picked some leaves and made a soft bed for the bird. It gave the bird fruits to eat. The bird was happy and thanked the kind monkey. After a few days, the bird's wing got better and could fly away. The monkey was very happy that it could help."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true,
+   "test": "Sample Test 1"
+  },
+  {
+   "u": 1,
+   "l": "test2",
+   "t": "Healthy lunch (Sample Test 2 on Unit 1 - Read the text and answer the questions)",
+   "sb": "62",
+   "section": "Unit One - Sample Test 2, item 4 Read the text and answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 62",
+   "x": [
+    "Healthy lunch helps children feel strong and happy. A good lunch may have rice, chicken, vegetables, and fruits. Drinking water is also important. You shouldn't eat too many sweets or fried food. If you eat well, you will be able to run, play and study better. Some children bring lunch from home, while others eat at school. Try to choose healthy food every day to keep your body and mind strong."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true,
+   "test": "Sample Test 2"
+  },
+  {
+   "u": 1,
+   "l": "azhar1",
+   "t": "Our five senses (Sample Test 1 for Al-Azhar students on Unit 1 - Read the following passage)",
+   "sb": "64",
+   "section": "Unit One - Sample Test 1 for Al-Azhar students, item 5 Read the following passage, then answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 64",
+   "x": [
+    "Our five senses help us understand the world around us. We use our eyes to see colors, shapes, and people. Our ears help us hear sounds like music, voices, and birds. With our nose, we smell flowers, food, and fresh air. Our tongue lets us taste sweet and salty flavors. Lastly, our skin helps us feel touch. These senses work together, giving us important information every moment of the day."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true,
+   "test": "Sample Test 1 for Al-Azhar students"
+  },
+  {
+   "u": 1,
+   "l": "azhar2",
+   "t": "Goha and the smell of the soup (Sample Test 2 for Al-Azhar students on Unit 1 - Read the following passage)",
+   "sb": "65",
+   "section": "Unit One - Sample Test 2 for Al-Azhar students, item 5 Read the following passage, then answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 65",
+   "x": [
+    "One day, Goha was hungry, but didn't have enough money to buy food. He smelled delicious soup from a restaurant. He sat outside, enjoying the smell of it. The owner asked Goha to pay for the smell. Goha cleverly offered to pay with the sound of his coins. The owner laughed and invited him in to share the soup."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true,
+   "test": "Sample Test 2 for Al-Azhar students",
+   "reprint_of": 41
+  },
+  {
+   "u": 2,
+   "l": "1",
+   "t": "Main points on listening and reading texts - Helping the community",
+   "sb": "68",
+   "section": "Unit Two - Lesson 1, the guide's Main points table for the lesson (reference, no exercise item)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 68",
+   "x": [
+    "Amira and Adam are talking about how they help their community.",
+    "Adam cleans trash from the streets with his friends.",
+    "Adam plants trees in the park.",
+    "Adam feeds the dogs and cats.",
+    "Adam's sister helps her neighbors.",
+    "Adam's sister volunteers at the community park.",
+    "Amira collects clothes and gives them to people who need them."
+   ],
+   "tr": [
+    "أميرة وآدم يتحدثان عن كيف يساعدان مجتمعهم.",
+    "آدم ينظف القمامة من الشوارع مع أصدقائه.",
+    "آدم يزرع الأشجار في الحديقة.",
+    "آدم يطعم الكلاب والقطط.",
+    "أخت آدم تساعد جيرانها.",
+    "أخت آدم تتطوع في حديقة المجتمع.",
+    "أميرة تجمع الملابس وتعطيها للناس الذين يحتاجون إليها."
+   ],
+   "tr_source": "printed under each sentence, as the page prints it",
+   "main_points": true,
+   "guiding_words": [
+    "help - community",
+    "trash - streets",
+    "plant - park",
+    "feed - cats",
+    "help - neighbors",
+    "volunteer - community park",
+    "collect - clothes"
+   ]
+  },
+  {
+   "u": 2,
+   "l": "1",
+   "t": "Helping Hands",
+   "sb": "69",
+   "section": "Unit Two - Lesson 1, II Listening and Reading (the dialogue runs over printed 69 and 70; the Arabic of each line is printed under it)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 69",
+   "x": [
+    "Amira and Adam are talking about how they help their community.",
+    "Amira: Hello, Adam! What do you do to help our community?",
+    "Adam: Hello, Amira! I clean trash from the streets with my friends every Saturday.",
+    "Amira: That's cool! Do you plant trees?",
+    "Adam: Yes, I do. I plant trees in the park.",
+    "Amira: That's nice! Do you do other things to help?",
+    "Adam: Yes! Sometimes, I feed the dogs and cats. I feel so happy when I give them food!",
+    "Amira: Does your sister help too?",
+    "Adam: Yes, she does! She helps our neighbors, and she volunteers at the community park.",
+    "Amira: Wow! You both do a great job!",
+    "Adam: Thanks! What about you? How do you help?",
+    "Amira: I collect clothes and give them to people who need them.",
+    "Adam: That's great! When we all help, we make our community great."
+   ],
+   "tr": [
+    "أميرة وآدم يتحدثان عن كيفية مساعدة مجتمعهم.",
+    "مرحبا آدم! ماذا تفعل كي تساعد مجتمعنا؟",
+    "مرحبا أميرة! أنا أنظف القمامة من الشوارع مع أصدقائي كل يوم سبت.",
+    "هذا رائع! هل تزرع أشجارًا؟",
+    "نعم، أنا أزرع أشجار في الحديقة.",
+    "هذا لطيف! هل تصنع أشياء أخرى كي تساعد؟",
+    "نعم، أحيانًا أطعم الكلاب والقطط. أشعر بأنني سعيد للغاية عندما أعطيهم الطعام!",
+    "هل أختك تساعد أيضًا؟",
+    "نعم، هي تساعد جيرانا وتتطوع في الحديقة المجتمعية.",
+    "رائع! أنتما تقومان بعمل رائع!",
+    "شكرًا! وماذا عنك؟ كيف تساعدين؟",
+    "أنا أقوم بجمع الملابس وأعطيها للأشخاص الذين يحتاجون إليها.",
+    "هذا رائع! عندما نساعد جميعًا، نجعل مجتمعنا عظيمًا."
+   ],
+   "tr_source": "printed line by line under the English, as the page prints it",
+   "continues_on": "70"
+  },
+  {
+   "u": 2,
+   "l": "1",
+   "t": "Farida and her family help their community (General Exercises on Lesson 1 - SB, AB & Previous Exams, Read the text and answer the questions)",
+   "sb": "72",
+   "section": "Unit Two - General Exercises on Lesson 1, SB, AB & Previous Exams, item 2 Read the text and answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 72",
+   "x": [
+    "My name is Farida. My sister Habiba and I like to help our community. Every Friday we clean trash from our street and plant trees in the park. Also, we feed dogs and cats in the streets. Our brother Ali likes to collect clothes and give them to poor people and help elderly people. When we all help, we make our community great."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 2,
+   "l": "2",
+   "t": "Main points on listening and reading texts - Problems in the community and their solutions",
+   "sb": "73",
+   "section": "Unit Two - Lesson 2, the guide's Main points table for the lesson (reference, no exercise item)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 73",
+   "x": [
+    "Mona and Ali have good solutions to some problems in their community.",
+    "Ali suggests using cars less and taking the school bus instead.",
+    "Mona says that people don't put trash in bins and that is a problem.",
+    "Ali says they can put new bins everywhere for everyone to use."
+   ],
+   "tr": [
+    "منى وعلى لديهم حلول جيدة لبعض المشكلات في مجتمعهم.",
+    "على يقترح استخدام السيارات بشكل أقل وركوب حافلات المدرسة بدلًا منها.",
+    "منى تقول إن الناس لا يضعون القمامة في سلال المهملات وهذه مشكلة.",
+    "على يقول إنهم يستطيعون وضع سلال جديدة في كل مكان ليستخدمها الجميع."
+   ],
+   "tr_source": "printed under each sentence, as the page prints it",
+   "main_points": true,
+   "guiding_words": [
+    "solutions - community",
+    "cars - school bus",
+    "trash - bins",
+    "put - everywhere"
+   ]
+  },
+  {
+   "u": 2,
+   "l": "2",
+   "t": "Ali and Mona make a difference",
+   "sb": "74",
+   "section": "Unit Two - Lesson 2, II Listening and Reading (the dialogue runs over printed 74 and 75; the Arabic of each line is printed under it)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 74",
+   "x": [
+    "Ali: Our community has many problems, so let's talk about them.",
+    "Mona: OK ! Let's also discuss solutions to fix them.",
+    "Ali: The first problem is traffic. Cars don't move quickly in the morning, especially near schools.",
+    "Mona: Do you know how to solve this problem?",
+    "Ali: Yes, I think so. We don't need to use cars every day. We can take the school bus instead. There will be fewer cars on the road.",
+    "Mona: That's right! The second problem is trash. Some people don't put trash in bins, so the streets look dirty.",
+    "Mona: Does your street have this problem?",
+    "Ali: Not anymore. Our neighbors don't throw trash on the ground. We put new bins everywhere. Everyone uses them, and now our street is very clean!",
+    "Mona: That's great!"
+   ],
+   "tr": [
+    "يوجد بمجتمعنا العديد من المشاكل، لذلك هيا نتحدث عنهم.",
+    "بالطبع! دعنا نناقش أيضًا حلولًا لإصلاحهم.",
+    "المشكلة الأولى هي حركة المرور. لا تتحرك السيارات بسرعة في الصباح، خاصة بالقرب من المدارس.",
+    "هل تعلم كيف تُحل هذه المشكلة؟",
+    "نعم، أعتقد ذلك. نحن لا نحتاج لإستخدام سيارات كل يوم. يمكننا أن نستقل أتوبيس المدرسة بدلًا من ذلك، فبذلك سيكون هناك سيارات أقل على الطريق.",
+    "هذا صحيح! المشكلة الثانية هي القمامة. بعض الناس لا يضعون القمامة في سلة المهملات، لذلك تبدو الشوارع غير نظيفة.",
+    "هل توجد مثل هذه المشكلة في شارعك؟",
+    "لم تعد كذلك. جيراني لا يلقون القمامة على الأرض. نحن نضع سلات مهملات جديدة في كل مكان، ويستخدمها الجميع والآن شارعنا نظيف جدًا!!",
+    "هذا رائع!"
+   ],
+   "tr_source": "printed line by line under the English, as the page prints it",
+   "continues_on": "75"
+  },
+  {
+   "u": 2,
+   "l": "2",
+   "t": "Trash in my neighborhood (General Exercises on Lesson 2 - Read the text and answer the questions)",
+   "sb": "78",
+   "section": "Unit Two - General Exercises on Lesson 2, item 2 Read the text and answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 78",
+   "x": [
+    "Trash is one of the biggest problems in my neighborhood. It is a very dangerous problem because it can make many people ill. This problem happens because people don't put trash in bins. They throw the trash on the ground so the streets look dirty. Solving this problem isn't easy. So my parents get together with our neighbors and find a solution to this problem. We will put bins everywhere."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 2,
+   "l": "3",
+   "t": "Main points on listening and reading texts - Culture in Upper Egypt and the Delta",
+   "sb": "82",
+   "section": "Unit Two - Lesson 3, the Main points on listening and reading texts table printed above the Pop Quiz",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 82",
+   "x": [
+    "regions - the Delta: Egypt has two special regions: the Delta and Upper Egypt.",
+    "celebrate: In the Delta, they celebrate the Spring Festival.",
+    "factories - crafts: In the Delta, many people work in factories and make beautiful crafts.",
+    "sugar cane - festivals: In Upper Egypt, people celebrate the sugar cane harvest with big festivals.",
+    "pottery - carpets: In Upper Egypt, they make pottery and weave colorful carpets by hand.",
+    "paint - designs: In Nubia, houses are painted in bright colors and have special designs.",
+    "galabeyas - turbans: In Upper Egypt, men wear galabeyas and sometimes turbans.",
+    "pants - shirts: In the Delta, men wear modern clothes like pants and shirts.",
+    "share - traditions: Upper Egypt and the Delta share many of the same traditions."
+   ],
+   "tr": [
+    "مصر بها منطقتان مميزتان: الدلتا وصعيد مصر.",
+    "في الدلتا، يحتفل الناس بعيد الربيع.",
+    "في الدلتا، يعمل كثير من الناس في المصانع ويصنعون حرفًا جميلة.",
+    "في صعيد مصر، يحتفل الناس بحصاد قصب السكر بمهرجانات كبيرة.",
+    "في صعيد مصر، يصنعون الفخار وينسجون سجادًا ملونًا يدويًا.",
+    "في النوبة، تُطلى المنازل بألوان زاهية ولها تصاميم مميزة.",
+    "في صعيد مصر، يرتدي الرجال الجلابيب وأحيانًا العمائم.",
+    "في الدلتا، يرتدي الرجال ملابس عصرية مثل البناطيل والقمصان.",
+    "يشترك صعيد مصر والدلتا في كثير من نفس التقاليد."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it",
+   "main_points": true
+  },
+  {
+   "u": 2,
+   "l": "3",
+   "t": "Egypt - My culture",
+   "sb": "83",
+   "section": "Unit Two - Lesson 3, II Listening and Reading, Listen and read; the text begins on printed 83 and its Arabic block is printed on 84",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 83",
+   "x": [
+    "Egypt has two special regions: the Delta in the north and Upper Egypt in the south. Each region has its traditions and culture.",
+    "In the Delta region, they celebrate the Spring Festival with colorful decorations and special foods. Farmers grow rice and cotton. Many people work in factories and make beautiful crafts. Women are known for making clothes.",
+    "In Upper Egypt, life is different. People celebrate the sugar cane harvest with big festivals. They make pottery and weave colorful carpets by hand. Families sing traditional songs and tell old stories. In some places like Nubia, houses are painted in bright colors and have special designs.",
+    "In the Delta region, men wear galabeyas or modern clothes like pants and shirts. Women wear stylish dresses or traditional outfits for special events.",
+    "In Upper Egypt, men also wear galabeyas and sometimes turbans. Women wear colorful dresses.",
+    "Even though the two places have some differences, they share many of the same traditions. Egyptians are proud of their culture and love to celebrate it together!"
+   ],
+   "tr": [
+    "تمتلك مصر منطقتين متميزتين: دلتا النيل في الشمال والوجه القبلي في الجنوب. لكل منطقة تقاليدها وثقافتها الخاصة بها.",
+    "في منطقة الدلتا، يحتفل الناس بعيد الربيع بالزينة الملونة وأطعمة خاصة. يقوم المزارعون بزراعة الأرز والقطن. يعمل العديد من الناس في المصانع ويصنعون حرف يدوية جميلة. تشتهر النساء بصناعة الملابس.",
+    "في الوجه القبلي، تكون الحياة مختلفة. يحتفل الناس بحصاد قصب السكر من خلال مهرجانات كبيرة ويقومون بصناعة الفخار وينسجون السجاد البدوي الملون. تغني العائلات أغاني تراثية وتحكي القصص القديمة. ففي بعض الأماكن مثل النوبة، تدهن المنازل بألوان زاهية ولها تصاميم خاصة.",
+    "في منطقة الدلتا، يرتدي الرجال الجلابيب أو ملابس عصرية مثل البناطيل والقمصان وترتدي النساء فساتين أنيقة أو ملابس تقليدية في المناسبات الخاصة.",
+    "في الوجه القبلي، يرتدي الرجال الجلابيب أيضًا وأحيانًا العمائم. وترتدي النساء الفساتين الملونة.",
+    "على الرغم من وجود بعض الاختلافات بين المنطقتين إلا أنهما يشتركان في العديد من نفس التقاليد. فالمصريون فخورون بثقافتهم ويحبون الاحتفال بها معًا!"
+   ],
+   "tr_source": "the whole-text Arabic block printed on printed 84 under the text",
+   "continues_on": 84
+  },
+  {
+   "u": 2,
+   "l": "3",
+   "t": "Northern Egypt and Southern Upper Egypt (SB, AB & Previous Exams - Read the text and answer the questions)",
+   "sb": "89",
+   "section": "Unit Two - Lesson 3, SB, AB & Previous Exams, item 2 Read the text and answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 89",
+   "x": [
+    "Northern Egypt has the Delta with rice fields and factories. People wear modern clothes or traditional galabeyas. Southern Upper Egypt has sugar cane farms and hand-made carpets. Nubian villages have bright blue houses. Both regions share holidays and delicious food. Egyptians work hard, but always make time for family and celebrations. Their culture is old, but still strong today. Egyptians are always proud of their culture and traditions."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 2,
+   "l": "4-5",
+   "t": "Main points on listening and reading texts - Our community's history",
+   "sb": "90",
+   "section": "Unit Two - Lessons 4&5, the Main points on listening and reading texts table printed under the vocabulary",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 90",
+   "x": [
+    "stories - history: Grandpa told Hana amazing stories about their community's history.",
+    "neighborhood - stalls: Their neighborhood had an old market with wooden stalls.",
+    "vegetables: People sold fresh fruits and vegetables every morning.",
+    "gardens: In their neighborhood, there were small houses with beautiful gardens.",
+    "play - safely: Children played safely in the streets.",
+    "school - stand: People helped to build the school that still stands today."
+   ],
+   "tr": [
+    "حكى الجد لهنا قصصًا رائعة عن تاريخ مجتمعهم.",
+    "كان حيهم يحتوي على سوق قديم به أكشاك خشبية.",
+    "كان الناس يبيعون الفواكه والخضروات الطازجة كل صباح.",
+    "كان يوجد في حيهم بيوت صغيرة بها حدائق جميلة.",
+    "كان الأطفال يلعبون بأمان في الشوارع.",
+    "ساعد الناس في بناء المدرسة التي ما زالت قائمة حتى اليوم."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it",
+   "main_points": true
+  },
+  {
+   "u": 2,
+   "l": "4-5",
+   "t": "Main points on listening and reading texts - Let's stop air pollution (continuation of the table on printed 90)",
+   "sb": "91",
+   "section": "Unit Two - Lessons 4&5, the Main points on listening and reading texts table continued from printed 90 above the Pop Quiz",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 91",
+   "x": [
+    "ways - stop: There are many ways to stop air pollution.",
+    "cycle - plant: Walk or cycle to school and plant trees in your community.",
+    "plastic - clean: Use less plastic and keep your community clean."
+   ],
+   "tr": [
+    "يوجد العديد من الطرق للحد من تلوث الهواء.",
+    "أذهب إلى المدرسة سيرًا على الأقدام أو بالدراجة وازرع الأشجار في مجتمعك.",
+    "استخدم كمية أقل من البلاستيك وحافظ على نظافة مجتمعك."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it",
+   "main_points": true,
+   "continues_from": 90
+  },
+  {
+   "u": 2,
+   "l": "4-5",
+   "t": "A Diary Entry (Hana) - Our community's history",
+   "sb": "92",
+   "section": "Unit Two - Lessons 4&5, II Listening and Reading, Listen and read; the page prints the whole Arabic translation of the diary beside it",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 92",
+   "x": [
+    "March 15, 2025",
+    "Dear diary,",
+    "Today, Grandpa told me amazing stories about our community's history. Fifty years ago, our neighborhood was very different! Where our big supermarket stands now, there was a beautiful old market with wooden stalls. People sold fresh fruits and vegetables every morning.",
+    "The tall buildings weren't here then. Instead, there were small houses with beautiful gardens. Everyone knew their neighbors, and children played safely in the streets. There was even a small train station where our park is now!",
+    "Grandpa showed me old photos. I saw the old school that still stands today. He said people helped to build it together many years ago. It makes me proud to know our community has such a rich history.",
+    "Yours truly,",
+    "Hana"
+   ],
+   "tr": [
+    "١٥ مارس ٢٠٢٥",
+    "يومياتي العزيزة،",
+    "اليوم أخبرني جدي قصصًا رائعة عن تاريخ مجتمعنا. منذ خمسون عامًا كان الحي الخاص بنا مختلفًا جدًا! حيث يوجد المتجر الكبير الآن، كان هناك سوق جميل فيه أكشاك خشبية، كان الناس يبيعون فيه الفواكه والخضروات الطازجة كل صباح. لم يكن هناك مباني شاهقة في ذلك الوقت. بدلًا من ذلك، كانت هناك منازل صغيرة بها حدائق جميلة. كان الجميع يعرف جيرانهم، وكان الأطفال يلعبون بأمان في الشوارع. كان هناك أيضًا محطة قطار صغيرة، حيث يوجد المنتزه الخاص بنا الآن!",
+    "عرض لي جدي صورة قديمة. رأيت المدرسة القديمة التي لا تزال قائمة اليوم. وقال إن الناس ساعدوا في بنائها معًا منذ سنوات عديدة. فذلك يجعلني فخورة بتاريخ مجتمعنا الثري.",
+    "مع خالص تحياتي،",
+    "هنا"
+   ],
+   "tr_source": "the whole-text Arabic translation printed beside the diary on printed 92"
+  },
+  {
+   "u": 2,
+   "l": "4-5",
+   "t": "Hana's grandpa and their neighborhood's history (SB, AB & Previous Exams - Read the text and answer the questions)",
+   "sb": "96",
+   "section": "Unit Two - Lessons 4&5, SB, AB & Previous Exams, item 1 Read the text and answer the questions (English only; a shortened version of the diary on printed 92)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 96",
+   "x": [
+    "Hana's grandpa told her about their neighborhood's history. Fifty years ago, it was very quiet. There were small houses with beautiful gardens. Instead of the big supermarkets, there was an old market with wooden stalls. People sold fresh vegetables and fruits every morning. Everyone knew their neighbors and children played safely in the streets."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 2,
+   "l": "1-5",
+   "t": "Skills 1 - Learn: Two special regions in Egypt",
+   "sb": "98",
+   "section": "Unit Two - Skills 1 Reading Comprehension, Identify the general idea of the text, 1 Learn - Read the text and learn how to answer (English only; the same text as the lesson 3 reading on printed 83)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 98",
+   "x": [
+    "Egypt has two special regions: the Delta and Upper Egypt. In the Delta region, they celebrate the Spring Festival with colorful decorations and special foods. In Upper Egypt, life is different. People celebrate the sugar cane harvest with big festivals."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "skill": true
+  },
+  {
+   "u": 2,
+   "l": "1-5",
+   "t": "Skills 1 - Master: Our community's history",
+   "sb": "98",
+   "section": "Unit Two - Skills 1 Reading Comprehension, Identify the general idea of the text, 2 Master - Read the text and answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 98",
+   "x": [
+    "Today, grandpa told me amazing stories about our community's history. Fifty years ago, our neighborhood was very different! There was a beautiful old market with wooden stalls. People sold fresh fruits and vegetables every morning. The tall buildings weren't here then. Instead, there were small houses with beautiful gardens."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "skill": true
+  },
+  {
+   "u": 2,
+   "l": "all",
+   "t": "Helping the community (Reading & Writing through the Exam - Read and write)",
+   "sb": "104",
+   "section": "Unit Two - Review through the Exam on Unit 2, Reading & Writing through the Exam, item 1 Read and write (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 104",
+   "x": [
+    "We can do many things to help our community. I clean trash from the streets with my friends. I plant trees in the park. Sometimes, I feed the dogs and cats. I collect clothes and give them to people who need them. When we all help, we make our community great."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 2,
+   "l": "all",
+   "t": "A Diary Entry (Hana) - Sample Test 3 on Unit 2",
+   "sb": "105",
+   "section": "Unit Two - Sample Test 3, item 4 Read the text and answer the questions; the diary begins on printed 105 and the questions follow on 106 (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 105",
+   "x": [
+    "March 15, 2025",
+    "Dear diary,",
+    "Today, Grandpa told me amazing stories about our community's history. Fifty years ago, our neighborhood was very different! Where our big supermarket stands now, there was a beautiful old market with wooden stalls. People sold fresh fruits and vegetables every morning there.",
+    "The tall buildings weren't here then. Instead, there were small houses with beautiful gardens. Everyone knew their neighbors, and children played safely in the streets. There was even a small train station where our park is now! Grandpa showed me old photos.",
+    "Yours truly,",
+    "Hana"
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "test": "Sample Test 3 on Unit 2",
+   "continues_on": 106
+  },
+  {
+   "u": 2,
+   "l": "all",
+   "t": "Ahmed's problem with traffic in his community - Sample Test 4 on Unit 2",
+   "sb": "107",
+   "section": "Unit Two - Sample Test 4, item 4 Read the text and answer the questions; the questions follow on printed 108 (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 107",
+   "x": [
+    "My name is Ahmed. I live in Cairo. I have a lot of problems in my community. One of these problems is traffic. There are many cars and buses on the roads. This makes traffic very slow. We wait for a long time in traffic. I am always late for work. The traffic is a very dangerous problem. My neighbors and I decided to use buses or bicycles instead of our private cars."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "test": "Sample Test 4 on Unit 2",
+   "continues_on": 108
+  },
+  {
+   "u": 2,
+   "l": "all",
+   "t": "Egypt has two special regions - Al-Azhar Sample Test 1 on Unit 2",
+   "sb": "109",
+   "section": "Unit Two - Sample Test 1 for Al-Azhar students, item 3 Read the following passage, then answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 109",
+   "x": [
+    "Egypt has two special regions: the Delta in the north and Upper Egypt in the south. Each region has its traditions and culture. In the Delta region, they celebrate the Spring Festival with colorful decorations and special foods. Farmers grow rice and cotton. Many people work in factories and make beautiful crafts. Women are known for making clothes."
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "test": "Al-Azhar Sample Test 1 on Unit 2"
+  },
+  {
+   "u": 2,
+   "l": "all",
+   "t": "Omar and his neighbours in the park - Al-Azhar Sample Test 2 on Unit 2",
+   "sb": "110",
+   "section": "Unit Two - Sample Test 2 for Al-Azhar students, item 3 Read the following passage, then answer the questions (English only)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 110",
+   "x": [
+    "Omar loves spending time in the park near his house. Every Saturday, he and his friends clean trash from the swings. Sometimes, they plant small trees near the swings. Omar's sister also likes to help. She collects clothes at home and gives them to people who need them. Their neighbor, Mrs. Hoda, often feeds cats and dogs. Together, they all work hard to make their community better. Omar said, \"We can change our town if we all help.\""
+   ],
+   "tr": [],
+   "tr_source": "the page prints this text in English only, with no Arabic",
+   "test": "Al-Azhar Sample Test 2 on Unit 2"
+  },
+  {
+   "u": 3,
+   "l": "1",
+   "t": "Main points on listening and reading texts - A day at the forest park",
+   "sb": "113",
+   "section": "Unit Three - Lesson 1, the Main points on listening and reading texts table printed above the Pop Quiz",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 113",
+   "x": [
+    "guide - visitors: The forest guide shows the visitors the animals at the forest park.",
+    "monkeys - trees: The visitors see monkeys climbing trees.",
+    "lions - night: Lions often hunt at night.",
+    "giraffes - leaves: Giraffes eat leaves from tall trees."
+   ],
+   "tr": [
+    "مرشد الغابة يعرف الزوار على الحيوانات في حديقة الغابة.",
+    "يرى الزوار القرود تتسلق الأشجار.",
+    "غالبًا ما تصطاد الأسود ليلًا.",
+    "تأكل الزرافات الأوراق من الأشجار الطويلة."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it",
+   "main_points": true
+  },
+  {
+   "u": 3,
+   "l": "1",
+   "t": "A Day at the Forest Park (Omar and Nadia)",
+   "sb": "114",
+   "section": "Unit Three - Lesson 1, II Listening and Reading, Listen and read; the dialogue begins on printed 114 and continues on 115, with the Arabic of each line printed beside it",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 114",
+   "x": [
+    "Omar and Nadia are talking about animals at the forest park.",
+    "Omar: Hi, Nadia! What does your dad do at the forest park?",
+    "Nadia: He works as a forest guide. He shows visitors the animals.",
+    "Omar: Do you usually go with him?",
+    "Nadia: Sometimes.",
+    "Omar: What animals do visitors see?",
+    "Nadia: Lots of them! They see elephants drinking water and monkeys climbing trees.",
+    "Omar: That's interesting! Do they see lions, too?",
+    "Nadia: Yes, and giraffes as well.",
+    "Omar: Lions often hunt at night and sleep during the day. Giraffes eat leaves from tall trees.",
+    "Nadia: That's right! How do you know all of this?",
+    "Omar: I watch a TV program about animals.",
+    "Nadia: Would you like to visit the forest park?",
+    "Omar: Sure! It must be amazing to see all those animals up close."
+   ],
+   "tr": [
+    "يتحدث عمر ونادية عن الحيوانات في منتزه الغابة.",
+    "مرحبا نادية! ما هي وظيفة والدك في منتزه الغابة؟",
+    "يعمل والدي كمرشد بالغابة. فهو يساعد الزوار على التعرف على الحيوانات.",
+    "هل تذهبين مع والدك؟",
+    "أحيانًا.",
+    "ما الحيوانات التي يراها الزوار؟",
+    "يرى الزوار الكثير من الحيوانات! فهم يرون الأفيال تشرب المياه والقرود تتسلق الأشجار.",
+    "هذا ممتع! هل يرى الزوار الأسود أيضًا؟",
+    "نعم، بالإضافة إلى رؤيتهم للزرافات.",
+    "الأسود في الأغلب تصطاد ليلًا وتنام أثناء النهار. الزراف تأكل أوراق الشجر من الأشجار الطويلة.",
+    "هذا صحيح! كيف تعرف كل هذا؟",
+    "انا اشاهد برنامج تليفزيوني عن الحيوانات.",
+    "هل ترغب في زيارة منتزه الغابة؟",
+    "بالتأكيد! لابد أن رؤية كل هذه الحيوانات عن قرب أمر مدهش."
+   ],
+   "tr_source": "the Arabic of every line is printed beside the dialogue, line by line",
+   "continues_on": 115
+  },
+  {
+   "u": 3,
+   "l": "1",
+   "t": "Elephants (the text in General Exercises on Lesson 1)",
+   "sb": "117",
+   "section": "Unit Three - Lesson 1, General Exercises, item 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 117",
+   "x": [
+    "Elephants are the largest animals on land. They live in Africa and Asia. They have large ears and a long trunk. They use their trunks to drink, eat and spray water on their bodies. Elephants eat leaves and grass."
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 3,
+   "l": "2",
+   "t": "Main points on listening and reading texts - Helping animals",
+   "sb": "119",
+   "section": "Unit Three - Lesson 2, the Main points on listening and reading texts table; the table begins on printed 119 and its last three rows are printed at the top of 120",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 119",
+   "x": [
+    "stay - safe: Animals need our help to stay healthy and safe.",
+    "care - live: Each animal needs special care to live well.",
+    "homes - cities: Wild animals' homes are getting smaller because of new cities.",
+    "pets - owners: Pets need daily care from their owners.",
+    "animals - kindness: Everyone can help protect animals by showing kindness for them."
+   ],
+   "tr": [
+    "تحتاج الحيوانات إلى مساعدتنا للحفاظ على صحتها وسلامتها.",
+    "يحتاج كل حيوان إلى رعاية خاصة ليعيش بشكل جيد.",
+    "أصبحت مواطن الحيوانات البرية أصغر بسبب المدن الجديدة.",
+    "تحتاج الحيوانات الأليفة إلى رعاية يومية من أصحابها.",
+    "يمكن للجميع المساعدة في حماية الحيوانات عن طريق معاملتها بلطف."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it",
+   "main_points": true,
+   "continues_on": 120
+  },
+  {
+   "u": 3,
+   "l": "2",
+   "t": "Helping Animals",
+   "sb": "121",
+   "section": "Unit Three - Lesson 2, II Listening and Reading, Look and read (English printed with the Arabic translation of the whole text beneath)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 121",
+   "x": [
+    "Animals need our help to stay healthy and safe. Some animals live in the wild, while others live in zoos or homes. Each animal needs special care to live well.",
+    "Zoo animals need special attention. Elephants need bigger spaces than monkeys to move around. Lions eat a lot of food to stay stronger than other animals. Giraffes need taller trees to reach their food. Vets often check their health.",
+    "Wild animals face different challenges. Their homes are getting smaller because of new cities. They need clean water and safe places to live. Forest officers now work harder than before to protect these animals and their homes.",
+    "Pets need daily care from their owners. Dogs need exercise. Rabbits eat fresh vegetables, and they are healthier than other animals. Birds need cleaner cages than other animals.",
+    "Everyone can help protect animals in simple ways. Small acts of kindness make our world better. When we care for animals, we create a safer place for them. Being kind to animals teaches us to be better people. Together, we can make their lives happier and healthier."
+   ],
+   "tr": [
+    "تحتاج الحيوانات إلى مساعدتنا لتبقى بصحة جيدة وفي أمان. تعيش بعض الحيوانات في البرية، بينما تعيش حيوانات أخرى في حدائق الحيوان أو في المنازل. وكل حيوان بحاجة إلى رعاية خاصة ليعيش بشكل جيد.",
+    "تحتاج الحيوانات التي تعيش في حديقة الحيوان إلى اهتمام خاص. تحتاج الأفيال إلى مساحات أكبر من القرود لتتحرك فيها. تأكل الأسود كميات كبيرة من الطعام لتبقى أقوى من باقي الحيوانات. تحتاج الزرافات إلى أشجار طويلة لتصل إلى طعامها. يقوم الأطباء البيطريون بفحص صحة هذه الحيوانات.",
+    "تواجه الحيوانات البرية صعوبات مختلفة، فتتسبب بناء المدن الجديدة في قلة الموطن التي تعيش به. تحتاج هذه الحيوانات إلى مياه نظيفة وأماكن آمنة للمعيشة. يعمل حراس الغابات الآن بجهد أكبر من ذي قبل لحماية هذه الحيوانات وموطنها.",
+    "تحتاج الحيوانات الأليفة إلى رعاية يومية من أصحابها. فتحتاج الكلاب إلى التمارين. تأكل الأرانب الخضروات الطازجة، وهي بصحة أفضل من الحيوانات الأخرى. تحتاج الطيور إلى أقفاص أنظف مما تحتاج إليه الحيوانات الأخرى.",
+    "يمكن للجميع المساعدة في حماية الحيوانات بطرق بسيطة. فالأعمال الإنسانية البسيطة تجعل عالمنا أفضل. عندما نعتني بالحيوانات ننشئ مكانًا أكثر أمانًا لهم. ويعلمنا اللطف مع الحيوانات أن نكون أشخاصًا أفضل. معًا، يمكننا أن نتمتع بحياة أكثر سعادة وصحة."
+   ],
+   "tr_source": "the page prints the Arabic of the whole text as one block beneath it, paragraph for paragraph"
+  },
+  {
+   "u": 3,
+   "l": "2",
+   "t": "Zoo animals (the text in General Exercises on Lesson 2, SB, AB & Previous Exams)",
+   "sb": "125",
+   "section": "Unit Three - Lesson 2, General Exercises SB, AB & Previous Exams, item 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 125",
+   "x": [
+    "Zoo animals need special attention. Elephants need bigger spaces than monkeys to move around. Lions eat a lot of food to stay stronger than other animals. Giraffes need taller trees to reach their food."
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 3,
+   "l": "3",
+   "t": "Main points on listening and reading texts - The Old Lion and the Fox",
+   "sb": "128",
+   "section": "Unit Three - Lesson 3, the Main points on listening and reading texts table printed below the Study these definitions box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 128",
+   "x": [
+    "old lion - hunt: The old lion couldn't hunt anymore.",
+    "pretend - cave: The old lion pretended to be sick in his cave.",
+    "enter - return: Many animals entered the lion's cave and never returned.",
+    "wise - footprints: A wise fox noticed the one-way footprints.",
+    "cave - run away: The wise fox didn't go into the cave and it ran away safely."
+   ],
+   "tr": [
+    "لم يستطع الأسد العجوز الصيد بعد الآن.",
+    "تظاهر الأسد العجوز بأنه مريض داخل كهفه.",
+    "دخلت حيوانات كثيرة إلى كهف الأسد ولم تعد أبدًا.",
+    "لاحظ ثعلب حكيم آثار الأقدام التي تسير في اتجاه واحد.",
+    "لم يدخل الثعلب الحكيم إلى الكهف وهرب بأمان."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it",
+   "main_points": true
+  },
+  {
+   "u": 3,
+   "l": "3",
+   "t": "The Old Lion and The Fox",
+   "sb": "129",
+   "section": "Unit Three - Lesson 3, II Listening and Reading; the story runs The Beginning on printed 129 and The Middle and The End on printed 130, with the Arabic of the whole story printed as one block beneath it",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 129",
+   "x": [
+    "The Beginning",
+    "Once there was an old lion who couldn't hunt anymore. He was too weak to catch animals for food. So, he thought of a clever trick.",
+    "The lion went into his cave and pretended to be very sick. He lay down and called out, \"Oh! I am so sick! Please, come visit me before I die!\"",
+    "The Middle",
+    "Many animals heard about the sick lion. One by one, they went into his cave to visit him. But none of them came out! The lion was catching and eating each visitor.",
+    "A wise fox came near the cave. He saw many footprints going in, but none coming out. The fox stood at the cave entrance and said, \"Hello, dear lion! How are you feeling?\"",
+    "\"Oh, dear fox!\" said the lion. \"I am very sick. Please come in and visit me!\"",
+    "The End",
+    "The fox looked at the footprints again and replied, \"Thank you, but I can see that many animals went into your cave, but none came out. I learn from the mistakes of others!\"",
+    "And with that, the wise fox ran away safely, laughing at the lion's trick.",
+    "The moral lesson of the story: It's important to learn from the mistakes of others."
+   ],
+   "tr": [
+    "ذات مرة كان هناك أسد عجوز لم يعد يستطيع الصيد. كان ضعيفًا جدًا لدرجة أنه لا يستطيع صيد الحيوانات للحصول على طعامه. لذلك، فكر الأسد العجوز في حيلة ذكية.",
+    "دخل الأسد إلى كهفه وتظاهر بأنه مريض للغاية. استلقى الأسد العجوز وصاح: \"أوه! أنا مريض جدًا! من فضلكم تعالوا لزيارتي قبل أن أموت!\"",
+    "سمعت العديد من الحيوانات عن مرض الأسد. وبدأوا يأتون واحدًا تلو الآخر إلى كهفه لزيارته، لكن لم يخرج أي منهم! فقد كان الأسد يمسك بكل زائر ويأكله.",
+    "اقترب ثعلب حكيم من الكهف. فرأى آثار أقدام كثيرة تدخل إلى الكهف ولكن لا توجد آثار تخرج منه. وقف الثعلب عند مدخل الكهف وقال: \"مرحبًا، عزيزي الأسد! كيف حالك؟\"",
+    "قال الأسد: \"أوه عزيزي الثعلب! أنا مريض جدًا. من فضلك، ادخل لزيارتي!\"",
+    "نظر الثعلب إلى آثار الأقدام مرة أخرى وأجاب: \"شكرًا لك، لكني أرى أن العديد من الحيوانات دخلت كهفك، ولم يخرج أي منها. أنا أتعلم من أخطاء الآخرين!\"",
+    "وبهذه الطريقة ركض الثعلب الحكيم مبتعدًا بأمان، وهو يضحك على خدعة الأسد.",
+    "من المهم أن نتعلم من أخطاء الآخرين."
+   ],
+   "tr_source": "the page prints the Arabic of the whole story as one block at the end of the story, followed by the Arabic of the moral",
+   "continues_on": 130
+  },
+  {
+   "u": 3,
+   "l": "3",
+   "t": "The old tiger and the wise monkey (the text in General Exercises on Lesson 3)",
+   "sb": "132",
+   "section": "Unit Three - Lesson 3, General Exercises, item 1 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 132",
+   "x": [
+    "An old tiger was too weak to hunt, so he made a trick. He pretended to be sick and called animals to visit him in his cave. One by one, the animals went inside the cave, but they never came out. A wise monkey saw many footprints going into the cave, but no footprint came out. The tiger asked the monkey to come inside and visit him. The monkey refused because he learned from the animals' mistakes. He ran away safely from the tiger."
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 3,
+   "l": "4",
+   "t": "Main points on listening and reading texts - Endangered animals",
+   "sb": "134",
+   "section": "Unit Three - Lessons 4&5, the Main points on listening and reading texts table; the table begins on printed 134 and its last three rows are printed at the top of 135",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 134",
+   "x": [
+    "leopard - endangered: The Arabian Leopard is one of the most endangered animals in Egypt.",
+    "remain - wild: Less than 200 of these beautiful cats remain in the wild.",
+    "dugong - grass: The Red Sea Dugong eats sea grass.",
+    "in danger - nets: Dugongs are in danger because of pollution and fishing nets.",
+    "create - help: We need to create safe areas to help endangered animals."
+   ],
+   "tr": [
+    "الفهد العربي واحد من أكثر الحيوانات المهددة بالانقراض في مصر.",
+    "بقى أقل من ٢٠٠ من هذه القطط الجميلة في البرية.",
+    "يأكل أطوم البحر الأحمر الأعشاب البحرية.",
+    "تتعرض الأطوم للخطر بسبب التلوث وشباك الصيد.",
+    "نحتاج إلى إنشاء مناطق آمنة لمساعدة الحيوانات المهددة بالانقراض."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it",
+   "main_points": true,
+   "continues_on": 135
+  },
+  {
+   "u": 3,
+   "l": "4",
+   "t": "Endangered Animals",
+   "sb": "136",
+   "section": "Unit Three - Lessons 4&5, II Listening and Reading, Listen and read (English printed with the Arabic translation of the whole text beneath)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 136",
+   "x": [
+    "Many animals around the world are in danger of disappearing forever. These animals are called endangered species. Here are some important facts about endangered animals.",
+    "The Arabian Leopard is one of the most endangered animals in Egypt and the Middle East. Less than 200 of these beautiful cats remain in the wild. One reason is that these animals are in danger because people build houses in their habitats.",
+    "The Red Sea Dugong is another endangered animal in Egypt. These gentle sea animals eat sea grass. They are in danger because of pollution and fishing nets.",
+    "To help these animals, we need to:",
+    "protect their homes - create safe areas - stop pollution - teach people about them",
+    "If we don't act now, these amazing animals could disappear forever."
+   ],
+   "tr": [
+    "يوجد العديد من الحيوانات حول العالم مهددة بالاختفاء إلى الأبد. وتُسمى هذه الحيوانات بالفصائل المهددة بالانقراض. إليك بعض الحقائق الهامة عن الحيوانات المهددة بالانقراض.",
+    "الفهد العربي هو واحد من أكثر الحيوانات المهددة بالانقراض في مصر والشرق الأوسط. يتبقى أقل من ٢٠٠ من هذه القطط الجميلة في البرية. أحد أسباب أن هذه الحيوانات في خطر لأن الناس يقومون ببناء منازل في مواطنهم.",
+    "أطوم البحر في البحر الأحمر هو حيوان آخر مهدد بالانقراض في مصر. هذه الحيوانات البحرية اللطيفة تأكل أعشاب البحر وهي في خطر بسبب التلوث وشباك الصيد.",
+    "لمساعدة هذه الحيوانات، نحتاج إلى:",
+    "حماية أماكن معيشتهم. - إنشاء مناطق آمنة - إيقاف التلوث. - مساعدة الناس أن تعرف عن هذه الحيوانات",
+    "إذا لم تتصرف الآن، فربما تختفي هذه الحيوانات المذهلة إلى الأبد."
+   ],
+   "tr_source": "the page prints the Arabic of the whole text as one block beneath it, paragraph for paragraph; the four 'to help these animals' bullets are printed in two columns and are recorded here in one line",
+   "continues_on": null
+  },
+  {
+   "u": 3,
+   "l": "4",
+   "t": "Endangered animals (the text in General Exercises on Lessons 4&5, SB, AB & Previous Exams)",
+   "sb": "139",
+   "section": "Unit Three - Lessons 4&5, General Exercises SB, AB & Previous Exams, item 1 AB Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 139",
+   "x": [
+    "Many animals around the world are endangered. This means they are in danger of disappearing forever. Some animals are in danger because of cutting down trees, pollution and hunting animals. Examples of endangered animals are the Arabian Leopard, the Red Sea Dugong and giant panda. We can protect endangered animals by protecting their homes, planting trees, keeping environment clean and not hunting animals ."
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 3,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension, Learn: endangered species",
+   "sb": "141",
+   "section": "Unit Three - Skills 1 Reading Comprehension, 1 Learn, Read and learn how to answer (the text is the same endangered species text as printed 136, reprinted here for comprehension practice)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 141",
+   "x": [
+    "Many animals around the world are in danger of disappearing forever. These animals are called endangered species. The Arabian Leopard is one of the most endangered animals in Egypt and the Middle East. Less than 200 of these beautiful cats remain in the wild. One reason is that these animals are in danger because people build houses in their habitats."
+   ],
+   "tr": [],
+   "tr_source": "this skill page prints the text in English only, with no Arabic",
+   "skill": true,
+   "reprint_of": 136
+  },
+  {
+   "u": 3,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension, Master: the Red Sea Dugong",
+   "sb": "141",
+   "section": "Unit Three - Skills 1 Reading Comprehension, 2 Master, Read and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 141",
+   "x": [
+    "Yesterday, I did some research about my favorite sea animal. It is the Red Sea Dugong. It is an endangered animal in Egypt. This gentle sea animal eats sea grass. It is in danger because of pollution and fishing nets."
+   ],
+   "tr": [],
+   "tr_source": "this skill page prints the text in English only, with no Arabic",
+   "skill": true
+  },
+  {
+   "u": 3,
+   "l": "review",
+   "t": "Animals at the forest park (Review through the Exam, Reading & Writing through the Exam)",
+   "sb": "147",
+   "section": "Unit Three - Review through the Exam, Reading & Writing through the Exam, item 1 Read and write",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 147",
+   "x": [
+    "Animals at the forest park",
+    "There are many animals at the forest park. The elephant is big and gray. The monkey has a long tail. The zebra has a striped coat. The giraffe eats leaves from tall trees. All animals are amazing."
+   ],
+   "tr": [],
+   "tr_source": "this review text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 3,
+   "l": "review",
+   "t": "Helping animals (Sample Test 5 on Unit 3, item 4)",
+   "sb": "148",
+   "section": "Unit Three - Sample Test 5 on Unit 3, item 4 Read the text and answer the questions; the text is on printed 148 and its questions are on printed 149",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 148",
+   "x": [
+    "Animals need our help to stay healthy and safe. Some animals live in the wild, while others live in zoos or homes. Zoo animals, like elephants and lions, need space, food, and vet checks. Wild animals face challenges, like their homes getting smaller. They also need clean water and safe places to live in. Pets, like dogs and rabbits, need daily care, exercise, and fresh food. Birds need clean cages, and all pets need vet visits. We can help by being kind and caring for animals."
+   ],
+   "tr": [],
+   "tr_source": "this test text is printed in English only, with no Arabic",
+   "test": "Sample Test 5 on Unit 3",
+   "continues_on": 149
+  },
+  {
+   "u": 3,
+   "l": "review",
+   "t": "Soha's visit to the zoo (Sample Test 6 on Unit 3, item 4)",
+   "sb": "150",
+   "section": "Unit Three - Sample Test 6 on Unit 3, item 4 Read the text and answer the questions; the text is on printed 150 and its questions are on printed 151",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 150",
+   "x": [
+    "I'm Soha. My family and I visited the zoo yesterday. We saw a lot of animals. We liked the giraffes the most. They have long necks to eat leaves from tall trees. I didn't like the lions because they were scary. We saw a big elephant. The elephant used its trunk to spray water on its body. My brother Khaled enjoyed watching the monkeys as they climbed the trees. We had a great time there."
+   ],
+   "tr": [],
+   "tr_source": "this test text is printed in English only, with no Arabic",
+   "test": "Sample Test 6 on Unit 3",
+   "continues_on": 151
+  },
+  {
+   "u": 3,
+   "l": "review",
+   "t": "Animal care (Sample Test 1 for Al-Azhar students on Unit 3, item 5)",
+   "sb": "152",
+   "section": "Unit Three - Sample Test 1 for Al-Azhar students, On Unit 3, item 5 Read the following passage, then answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 152",
+   "x": [
+    "Animals need care to live well. Some animals live in zoos, others live in the wild or at home. Each one needs special care. Zoo animals need clean places and clean water. Wild animals need safe forests and clean water. Pets like dogs and cats need love and care from their owners. Vets check animals' health to keep them safe."
+   ],
+   "tr": [],
+   "tr_source": "this test text is printed in English only, with no Arabic",
+   "test": "Sample Test 1 for Al-Azhar students on Unit 3"
+  },
+  {
+   "u": 3,
+   "l": "review",
+   "t": "The old lion and the fox, short retelling (Sample Test 2 for Al-Azhar students on Unit 3, item 3)",
+   "sb": "153",
+   "section": "Unit Three - Sample Test 2 for Al-Azhar students, On Unit 3, item 3 Read the following passage, then answer the questions. This is a shorter retelling of the fable printed in full on printed 129.",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 153",
+   "x": [
+    "There was an old lion. He was weak and couldn't hunt. He tricked animals and pretended to be sick in his cave. He called the animals and asked them to visit him before he died. Many animals entered and never returned. A wise fox noticed the one-way footprints. He didn't go into the cave. He learned from the mistakes of others."
+   ],
+   "tr": [],
+   "tr_source": "this test text is printed in English only, with no Arabic",
+   "test": "Sample Test 2 for Al-Azhar students on Unit 3",
+   "reprint_of": 129
+  },
+  {
+   "u": 4,
+   "l": "1A",
+   "t": "Main points on listening and reading texts - Amazing places in Egypt",
+   "sb": "158",
+   "section": "Unit Four - Lesson 1A Places in Egypt, Main points on Listening and Reading texts",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 158",
+   "x": [
+    "talk - places: Ali and John are talking about Egypt's amazing places.",
+    "work - guide: Ali works as a tour guide in Egypt.",
+    "pictures - Pyramids: Tourists take many pictures at the Pyramids.",
+    "ride camels: Many people ride camels near the Pyramids.",
+    "museum - treasures: The Egyptian Museum has many treasures to see."
+   ],
+   "tr": [
+    "على وجون يتحدثان عن الأماكن المذهلة في مصر.",
+    "يعمل على كمرشد سياحي في مصر.",
+    "يلتقط السياح العديد من الصور عند الأهرامات.",
+    "يركب الكثير من الناس الجمال بالقرب من الأهرامات.",
+    "يضم المتحف المصري العديد من الكنوز التي تستحق المشاهدة."
+   ],
+   "tr_source": "the book prints this Main points table with the Arabic under each sentence; kept sentence by sentence, guiding words before the sentence",
+   "main_points": true
+  },
+  {
+   "u": 4,
+   "l": "1A",
+   "t": "Exploring Egypt with Ali!",
+   "sb": "159",
+   "section": "Unit Four - Lesson 1A, Listening and Reading, Listen and read",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 159",
+   "x": [
+    "Ali and John are at the Pyramids talking about Egypt's amazing places.",
+    "Ali: Hi, I'm Ali! I work as a tour guide in Egypt. Welcome to Egypt!",
+    "John: Nice to meet you, Ali! I'm John. This is my first time in Egypt.",
+    "Ali: You will like it here! The Pyramids are very nice. Tourists take many pictures here.",
+    "John: Great! Can I ride a camel, too?",
+    "Ali: Yes! Many people ride camels near the Pyramids. It's fun!",
+    "John: What can we visit after the Pyramids?",
+    "Ali: Next, we can visit the Egyptian Museum. It has many treasures to see, and history too!",
+    "John: I love history! Are there more places to visit?",
+    "Ali: Yes! We can go to Khan Al-Khalili to buy some gifts.",
+    "John: That sounds fun!"
+   ],
+   "tr": [
+    "على و جون فى الإهرامات يتحدثون عن الأماكن الرائعة فى مصر.",
+    "مرحبا، أنا علي! أنا أعمل كمرشد سياحي في مصر. مرحبا بك في مصر!",
+    "سعدت بلقائك يا علي! أنا جون. هذه الزيارة الأولى لي في مصر.",
+    "ستستمتع بزيارتك لمصر! فالاهرامات رائعة للغاية. يلتقط السياح صورا كثيرة هنا.",
+    "رائع! هل يمكنني ايضا ركوب جمل؟",
+    "نعم! فال كثير من الناس يركبون الجمال بالقرب من الأهرامات. هذا أمر ممتع!",
+    "ماذا يمكننا أن نزور بعد الأهرامات؟",
+    "بعد زيارة الاهرامات، يمكننا زيارة المتحف المصري. فبوجد به الكثير من الكنوز التي يمكننا رؤيتها والتاريخ أيضًا!",
+    "احب التاريخ! هل توجد اماكن اكثر نستطيع زيارتها؟",
+    "بالطبع! فيمكننا زيارة خان الخليلي لشراء بعض الهدايا.",
+    "يبدو هذا أمر ممتع!"
+   ],
+   "tr_source": "the book prints the Arabic under each English line; kept line by line, one Arabic line per English line"
+  },
+  {
+   "u": 4,
+   "l": "1A",
+   "t": "Amazing places in Egypt (General Exercises on Lesson 1, item 3)",
+   "sb": "160",
+   "section": "Unit Four - Lesson 1A, General Exercises on Lesson 1, item 3 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 160",
+   "x": [
+    "There are a lot of amazing places in Egypt. So many [1] ............ like visiting Egypt every year. Tourists enjoy visiting the Pyramids. They take many [2] ............ there. They [3] ............ camels near the Pyramids. They also like visiting the Egyptian Museum. The Egyptian Museum has many [4] ............ to see.",
+    "words in the box: treasures - ride - tourists - top - pictures"
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "1A",
+   "t": "A tour guide in Egypt (General Exercises on Lesson 1, SB, AB & Previous Exams, item 1)",
+   "sb": "161",
+   "section": "Unit Four - Lesson 1A, General Exercises on Lesson 1, SB, AB & Previous Exams, item 1 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 161",
+   "x": [
+    "Ali is a tour [1] ............ in Egypt. He takes tourists to see the [2] ............ . They stop to take [3] ............ with their cameras. Many visitors want to ride a [4] ............ near the Pyramids.",
+    "words in the box: pictures - guide - Pyramids - food - camel"
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "1A",
+   "t": "Sami at the Cairo Tower (General Exercises on Lesson 1, SB, AB & Previous Exams, item 2)",
+   "sb": "161",
+   "section": "Unit Four - Lesson 1A, General Exercises on Lesson 1, SB, AB & Previous Exams, item 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 161",
+   "x": [
+    "Sami went to the Cairo Tower on Friday. He went with his brother. They saw the whole city from the top. It is a very tall and famous place. There were many tourists and visitors. They took many pictures. They ate lunch at a very nice restaurant. They had a great time together."
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "2",
+   "t": "Main points on listening and reading texts - The places we go in our city",
+   "sb": "163",
+   "section": "Unit Four - Lesson 2 My city, Main points on Listening and Reading texts",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 163",
+   "x": [
+    "city - places: Our city has many important places.",
+    "school - learn: Students go to school to learn and meet friends.",
+    "library - read: The library has many books to read or borrow.",
+    "doctors - better: Doctors and nurses help sick people feel better.",
+    "post office: People send letters and packages in the post office.",
+    "buy - shopping mall: People buy things and eat in the shopping mall."
+   ],
+   "tr": [
+    "يوجد العديد من الأماكن الهامة فى مدينتنا.",
+    "يذهب الطلاب إلى المدرسة للتعلم ومقابلة الأصدقاء.",
+    "داخل المكتبة يوجد العديد من الكتب للقراءة والاستعارة.",
+    "يساعد الأطباء والممرضات المرضى على الشعور بالتحسن.",
+    "يرسل الناس الخطابات والطرود فى مكتب البريد.",
+    "يشترى الناس أشياء ويتناولوا الطعام داخل مركز التسوق."
+   ],
+   "tr_source": "the book prints this Main points table with the Arabic under each sentence; kept sentence by sentence, guiding words before the sentence",
+   "main_points": true
+  },
+  {
+   "u": 4,
+   "l": "2",
+   "t": "The Places We Go in Our City",
+   "sb": "164",
+   "section": "Unit Four - Lesson 2, Listening and Reading, Listen and read",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 164",
+   "x": [
+    "Our city has many important places that help people every day. One important place is the school. Students go there to learn and meet friends. Teachers help them, and the library has many books to read or borrow.",
+    "Another important place is the hospital. Doctors and nurses help sick people feel better.",
+    "Next to the hospital is the post office, where people send letters and packages to stay connected.",
+    "The shopping mall has many stores and restaurants. People buy things and eat there. Behind it is a museum with treasures that teach us about our history. These places make our city a great place to live."
+   ],
+   "tr": [
+    "يوجد بمدينتنا العديد من الأماكن الهامة التى تساعد الناس كل يوم. المدرسة هى احدى هذه الاماكن الهامة. يذهب الطلاب إلى المدرسة ليتعلموا ويلتقون بأصدقائهم. يساعد المعلمون الطلاب وتحتوى المكتبة المدرسية على العديد من الكتب للقراءة والاستعارة.",
+    "المستشفى هو مكان آخر مهم فى مدينتنا. يساعد الأطباء والممرضات المرضى على الشعور بالتحسن. بجانب المستشفى يوجد مكتب بريد حيث يقوم الناس بإرسال الخطابات والطرود البريدية الخاصة بهم. لكى يبقوا على تواصل.",
+    "المركز التجارى فى مدينتنا به العديد من المتاجر والمطاعم. يقوم الناس بشراء الأشياء وتناول الطعام. خلف المركز التجارى، يوجد متحف يحتوى على كنوز تعلمنا عن تاريخنا. كل هذه الأماكن تجعل مدينتنا مكان رائع للمعيشة فيه."
+   ],
+   "tr_source": "the book prints one Arabic block under the whole passage; kept whole, one block per paragraph"
+  },
+  {
+   "u": 4,
+   "l": "2",
+   "t": "Read and identify: places in our city",
+   "sb": "165",
+   "section": "Unit Four - Lesson 2, Read and identify",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 165",
+   "x": [
+    "1 The library: is a place where we can read or borrow books.",
+    "2 The post office: is a place where we send letters and packages.",
+    "3 The school: is a place where students learn and meet friends.",
+    "4 The museum: is a place where we can see treasures that teach us about our history.",
+    "5 The shopping mall: is a place where people buy things and eat there.",
+    "6 The hospital: is a place where doctors and nurses help sick people feel better."
+   ],
+   "tr": [
+    "المكتبة هى المكان الذى نستطيع فيه قراءة أو استعارة الكتب منها.",
+    "مكتب البريد هو المكان الذى ترسل عبره الخطابات والطرود البريدية.",
+    "المدرسة هى المكان الذى يتعلم فيه الطلاب ويقابلون أصدقائهم.",
+    "المتحف هو المكان الذى نستطيع فيه رؤية الكنوز التى تعلمنا عن تاريخنا.",
+    "مركز التسوق هو المكان الذى يشترى منه الناس الأشياء ويأكلون هناك.",
+    "المستشفى هو المكان الذى يساعد فيه الأطباء والممرضات الأشخاص المرضى فى التحسن."
+   ],
+   "tr_source": "the book prints the Arabic under each definition; kept one Arabic line per English line"
+  },
+  {
+   "u": 4,
+   "l": "2",
+   "t": "Our city has many important places (General Exercises on Lesson 2, item 2)",
+   "sb": "168",
+   "section": "Unit Four - Lesson 2, General Exercises on Lesson 2, item 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 168",
+   "x": [
+    "Our city has many important places. These places help people every day. One important place is the school. Students go to school to learn. They also meet friends there. Teachers help students learn new things. There is a library in the school. The library has many books. Students can read books there. You can borrow books from the library."
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "2",
+   "t": "Different places in my town (General Exercises on Lesson 2, SB, AB & Previous Exams, item 1)",
+   "sb": "169",
+   "section": "Unit Four - Lesson 2, General Exercises on Lesson 2, SB, AB & Previous Exams, item 1 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 169",
+   "x": [
+    "There are different places in my town. Young children go to [1] ............ every morning to learn. They can [2] ............ books from the library. When people feel [3] ............ , they go to the hospital. People enjoy going to the [4] ............ where many shops sell different things.",
+    "words in the box: shopping mall - borrow - sick - school - office"
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "3",
+   "t": "China's population and big numbers (Read and learn)",
+   "sb": "172",
+   "section": "Unit Four - Lesson 3 The World of Big Numbers, Math, Read and learn",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 172",
+   "x": [
+    "If we need to say 8,199,590,341: 8 eight billion; 199 one hundred ninety-nine million; 590 five hundred ninety thousand; 341 three hundred and forty-one.",
+    "China has one of the world's largest populations. In 1980, the population of China reached about 1.000.000.000 which means 1 billion people."
+   ],
+   "tr": [
+    "تعتبر الصين من أكثر دول العالم تعدادا للسكان. ففى عام ١٩٨٠ وصل عدد سكانها إلى حوالى ١،٠٠٠،٠٠٠،٠٠٠، أى ما يعادل مليار نسمة."
+   ],
+   "tr_source": "the book prints one Arabic block under the China text only; the number-reading lines above it have no Arabic"
+  },
+  {
+   "u": 4,
+   "l": "45",
+   "t": "Main points on listening and reading texts - A visit to St. Catherine Mountain",
+   "sb": "174",
+   "section": "Unit Four - Lessons 4 & 5, Main points on Listening and Reading texts (table starts here and continues on printed 175)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 174",
+   "x": [
+    "tourists - mountain: Many tourists visit St. Catherine Mountain in South Sinai.",
+    "colorful - plants: Along the way, tourists see colorful rocks and small plants.",
+    "monastery - history: Tourists visit the old monastery and learn about its history."
+   ],
+   "tr": [
+    "يزور العديد من السياح جبل سانت كاترين فى جنوب سيناء.",
+    "على طول الطريق، يرى السياح صخورا ملونة ونباتات صغيرة.",
+    "يزور السياح الدير القديم ويتعرفون على تاريخه."
+   ],
+   "tr_source": "the book prints this Main points table with the Arabic under each sentence; kept sentence by sentence, guiding words before the sentence",
+   "main_points": true,
+   "continues_on": 175
+  },
+  {
+   "u": 4,
+   "l": "45",
+   "t": "Main points on listening and reading texts - A visit to St. Catherine Mountain (continued)",
+   "sb": "175",
+   "section": "Unit Four - Lessons 4 & 5, Main points on Listening and Reading texts (last row of the table begun on printed 174)",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 175",
+   "x": [
+    "popular - adventure: St. Catherine is a popular place for nature, adventure, and fun with friends and family."
+   ],
+   "tr": [
+    "سانت كاترين مكان مشهور بالطبيعة والمغامرة وقضاء وقت ممتع مع الأصدقاء والعائلة."
+   ],
+   "tr_source": "the book prints this Main points table with the Arabic under each sentence; kept sentence by sentence, guiding words before the sentence",
+   "main_points": true,
+   "continues_from": 174
+  },
+  {
+   "u": 4,
+   "l": "45",
+   "t": "Tarek's blog post about St. Catherine Mountain",
+   "sb": "176",
+   "section": "Unit Four - Lessons 4 & 5, Listening and Reading, Look and read",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 176",
+   "x": [
+    "A visit to St. Catherine Mountain",
+    "By Tarek",
+    "March 15, 2024",
+    "Many tourists visit St. Catherine Mountain in South Sinai, Egypt. They wake up early to climb, and wear warm clothes because it's cold. Along the way, they see colorful rocks and small plants, and some take pictures. At the top, they visit the old monastery and learn about its history.",
+    "St. Catherine is a popular place for nature, adventure, and fun with friends and family. People can learn about history and enjoy the natural world."
+   ],
+   "tr": [
+    "زيارة الى جبل سانت كاترين",
+    "بقلم طارق",
+    "١٥ مارس ٢٠٢٤",
+    "يزور العديد من السياح جبل سانت كاترين فى جنوب سيناء، مصر. يستيقظ السياح مبكرًا للتسلق ويرتدوا ملابس دافئة لأن الجو يكون باردًا. على امتداد الطريق، يرى السياح صخورًا ملونة ونباتات صغيرة وبعضهم يلتقطون صورًا. وعند القمة، يزورون الدير القديم ويتعلمون عن تاريخه. سانت كاترين مكان مشهور للطبيعة والمغامرة والاستمتاع مع الأصدقاء والعائلة. يمكن للناس التعلم عن التاريخ والاستمتاع بالعالم الطبيعي."
+   ],
+   "tr_source": "the book prints the Arabic under the blog post (title, byline and date, then one block for the post body); kept in the same order"
+  },
+  {
+   "u": 4,
+   "l": "45",
+   "t": "Siwa Oasis (General Exercises on Lessons 4 & 5, item 2)",
+   "sb": "179",
+   "section": "Unit Four - Lessons 4 & 5, General Exercises on Lessons 4 & 5, item 2 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 179",
+   "x": [
+    "Siwa Oasis is an amazing place in Egypt. Many people [1] ............ it every year to enjoy the nature. You can do many activities there. You can swim in the Salt [2] ............ . Siwa [3] ............ is famous for the sweet dates. They are fresh from palm trees. It's also famous for its good [4] ............ oil.",
+    "words in the box: visitors - olive - visit - Lake - Oasis"
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "45",
+   "t": "St. Catherine Mountain (General Exercises on Lessons 4 & 5, item 3)",
+   "sb": "179",
+   "section": "Unit Four - Lessons 4 & 5, General Exercises on Lessons 4 & 5, item 3 Read the text and answer the questions. This is the blog post of printed 176 reprinted as running text.",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 179",
+   "x": [
+    "Many tourists visit St. Catherine Mountain in South Sinai, Egypt. They wake up early to climb, and wear warm clothes because it's cold. Along the way, they see colorful rocks and small plants, and some take pictures. At the top, they visit the old monastery and learn about its history. St. Catherine is a popular place for nature, adventure, and fun with friends and family. People visit it to learn about history and enjoy the natural world."
+   ],
+   "tr": [],
+   "tr_source": "this exercise text is printed in English only, with no Arabic",
+   "in_exercise": true,
+   "reprint_of": 176
+  },
+  {
+   "u": 4,
+   "l": "skills",
+   "t": "Our city has many important places (Skills 1 Reading Comprehension, Learn)",
+   "sb": "181",
+   "section": "Unit Four - Skills 1 Reading Comprehension, 1 Learn, Read and learn how to answer",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 181",
+   "x": [
+    "Our city has many important places that help people every day. One important place is the school. Students go there to learn and meet friends. Teachers help them, and the library has many books to read or borrow. Another important place is the hospital. Doctors and nurses help sick people feel better.",
+    "1. Where can people read books? - In the library.",
+    "2. Why is the hospital an important place? - Because doctors and nurses help sick people feel better."
+   ],
+   "tr": [],
+   "tr_source": "this skills page is printed in English only, with no Arabic",
+   "skill": true,
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "skills",
+   "t": "St. Catherine Mountain (Skills 1 Reading Comprehension, Master)",
+   "sb": "181",
+   "section": "Unit Four - Skills 1 Reading Comprehension, 2 Master, Read and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 181",
+   "x": [
+    "Many tourists visit St. Catherine Mountain in South Sinai, Egypt. They wake up early to climb, and wear warm clothes because it's cold. Along the way, they see colorful rocks and small plants, and some take pictures. At the top, they visit the old monastery and learn about its history.",
+    "St. Catherine is a popular place for nature, adventure, and fun with friends and family. People can learn about history and enjoy the natural world."
+   ],
+   "tr": [],
+   "tr_source": "this skills page is printed in English only, with no Arabic",
+   "skill": true,
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "review",
+   "t": "St. Catherine Mountain (Review through the Exam on Unit 4, Reading & Writing, item 1 Read and write)",
+   "sb": "187",
+   "section": "Unit Four - Review through the Exam on Unit 4, Reading & Writing through the Exam, 1 Read and write",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 187",
+   "x": [
+    "St. Catherine Mountain is in South Sinai. Many tourists visit it every year. They wear warm clothes because it's cold. They see colorful rocks and small plants. They visit the old monastery at the top."
+   ],
+   "tr": [],
+   "tr_source": "this review page prints the text in English only; the Arabic on the page is the vocabulary-extraction instruction and the word list",
+   "in_exercise": true
+  },
+  {
+   "u": 4,
+   "l": "sample test",
+   "t": "Our city has many important places (Sample Test 7 on Unit 4, item 4)",
+   "sb": "188",
+   "section": "Unit Four - Sample Test 7 on Unit 4, 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 188",
+   "x": [
+    "Our city has many important places. These places help people every day. One of these places is the post office. It is in a quiet street. It is next to a big hospital. It is always crowded in the morning. At the post office, people send letters and packages. They send them to family and friends. The post office helps people stay connected."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the text in English only",
+   "test": "Sample Test 7 on Unit 4"
+  },
+  {
+   "u": 4,
+   "l": "sample test",
+   "t": "The library is a quiet place in the city (Sample Test 8 on Unit 4, item 4)",
+   "sb": "190",
+   "section": "Unit Four - Sample Test 8 on Unit 4, 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 190",
+   "x": [
+    "The library is a quiet place in the city. We go there to read or borrow books. It has books about animals, science, and history. Some people go to study or do their homework. There are chairs and tables for reading. The library helps people learn more. It is usually open during the day. You must be quiet inside the library and keep it clean."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the text in English only",
+   "test": "Sample Test 8 on Unit 4"
+  },
+  {
+   "u": 4,
+   "l": "sample test",
+   "t": "The Pyramids are one of the most famous places in Egypt (Sample Test 1 for Al-Azhar students on Unit 4, item 5)",
+   "sb": "192",
+   "section": "Unit Four - Sample Test 1 for Al-Azhar students on Unit 4, 5 Read the following passage, then answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 192",
+   "x": [
+    "The Pyramids are one of the most famous places in Egypt. Many tourists visit them every year. They take pictures and enjoy camel rides near the Pyramids. People love learning about how the Pyramids were built using big stones. After seeing the Pyramids, visitors often go to the Egyptian Museum to see old treasures."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the passage in English only",
+   "test": "Sample Test 1 for Al-Azhar students on Unit 4"
+  },
+  {
+   "u": 4,
+   "l": "sample test",
+   "t": "Omar works as a tour guide in Egypt (Sample Test 2 for Al-Azhar students on Unit 4, item 5)",
+   "sb": "193",
+   "section": "Unit Four - Sample Test 2 for Al-Azhar students on Unit 4, 5 Read the following passage, then answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 193",
+   "x": [
+    "Omar works as a tour guide in Egypt. He shows tourists amazing places like the Pyramids and the Egyptian Museum. At the Pyramids, tourists can ride camels and take many pictures. At the museum, they can see treasures and learn about history. Omar loves his job because he gets to share Egypt's culture."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the passage in English only",
+   "test": "Sample Test 2 for Al-Azhar students on Unit 4"
+  },
+  {
+   "u": 5,
+   "l": "lesson 1",
+   "t": "Main points on listening and reading texts: Different jobs",
+   "sb": "196",
+   "section": "Unit Five - Lesson 1, Main points on listening and reading texts",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 196",
+   "x": [
+    "Different jobs",
+    "doctors - sick: Doctors wear white coats and help sick people.",
+    "engineers - design: Engineers wear yellow helmets and design new buildings.",
+    "nurses - patients: Nurses help the doctors and care for the patients.",
+    "firefighters - fires: Firefighters save people from fires."
+   ],
+   "tr": [
+    "وظائف مختلفة",
+    "الأطباء - المرضى: يرتدي الأطباء المعاطف البيضاء ويساعدون المرضى.",
+    "المهندسون - التصميم: يرتدي المهندسون خوذات صفراء ويصممون مباني جديدة.",
+    "الممرضات - المرضى: تساعد الممرضات الأطباء ويعتنون بالمرضى.",
+    "رجال الإطفاء - الحرائق: رجال الإطفاء ينقذون الناس من الحريق."
+   ],
+   "tr_source": "Arabic printed under each row of the table",
+   "main_points": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 1",
+   "t": "Jobs & Uniforms: Look, read and identify",
+   "sb": "196",
+   "section": "Unit Five - Lesson 1, Jobs & Uniforms, Look, read and identify",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 196",
+   "x": [
+    "1. A doctor helps sick people. He wears a white coat.",
+    "2. A police officer protects the people. He wears a white uniform and a cap.",
+    "3. An engineer designs new buildings. He wears a yellow helmet and a vest.",
+    "4. A firefighter saves people from fires. He wears a blue uniform and a red helmet.",
+    "5. A nurse helps the doctors and patients. She wears a blue uniform and a cap."
+   ],
+   "tr": [
+    "١. يساعد الطبيب المرضى. يرتدي معطف ابيض.",
+    "٢. يحمي ضابط الشرطة الناس. يرتدي زي ابيض وقبعة.",
+    "٣. يصمم المهندس مبانى جديدة. يرتدي خوذة صفراء اللون وقميص بدون أكمام.",
+    "٤. يقوم رجل المطافئ بإنقاذ الناس من الحريق. يرتدي زي موحد أزرق وقبعة حمراء.",
+    "٥. تساعد الممرضة الأطباء والمرضى. ترتدي زي أزرق وقبعة."
+   ],
+   "tr_source": "Arabic printed under each item, line by line"
+  },
+  {
+   "u": 5,
+   "l": "lesson 1",
+   "t": "When I grow up... (Listen and read)",
+   "sb": "198",
+   "section": "Unit Five - Lesson 1, Listening and Reading, Listen and read",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 198",
+   "x": [
+    "Ms. Hala is talking to her students about what they want to be when they grow up.",
+    "Ms. Hala: Good morning, dear students! Let's talk about your costumes.",
+    "Sara: I'm a doctor. I wear a white coat.",
+    "Ms. Hala: What do you do at your job?",
+    "Sara: I help sick people and check their health.",
+    "Ali: I'm an engineer. I wear a yellow helmet.",
+    "Ms. Hala: What do you do at your job?",
+    "Ali: I design new buildings.",
+    "Talia: I'm a nurse. I wear a blue uniform.",
+    "Ms. Hala: What do you do at your job?",
+    "Talia: I help the doctors and care for the patients.",
+    "Omar: I'm a firefighter. I wear a blue uniform.",
+    "Ms. Hala: What do you do at your job?",
+    "Omar: I stop fires and save people.",
+    "Ms. Hala: All your jobs are really important. Well done!"
+   ],
+   "tr": [
+    "الأستاذة هالة تتحدث مع طلابها عن ماذا يريدون أن يكونوا عندما يكبروا.",
+    "الأستاذة هالة: صباح الخير طلابي الأعزاء! هيا نتحدث عن زيكم الخاص.",
+    "سارة: أنا طبيبة. أرتدى معطف أبيض.",
+    "الأستاذة هالة: ماذا تفعلين في مهنتك؟",
+    "سارة: أساعد المرضى وأفحص صحتهم.",
+    "على: أنا مهندس. أرتدى خوذة صفراء اللون.",
+    "الأستاذة هالة: ماذا تفعل في مهنتك؟",
+    "على: أصمم مبانى جديدة.",
+    "تاليا: أنا ممرضة. أرتدى زى أزرق اللون.",
+    "الأستاذة هالة: ماذا تفعلين في مهنتك؟",
+    "تاليا: أساعد الأطباء واعتنى بالمرضى.",
+    "عمر: أنا رجل إطفاء. أرتدى زى أزرق اللون.",
+    "الأستاذة هالة: ماذا تفعل في مهنتك؟",
+    "عمر: اخمد النيران وأنقذ الناس.",
+    "الأستاذة هالة: كل وظائفكم مهمة حقا. أحسنتم!"
+   ],
+   "tr_source": "Arabic printed under each line of the dialogue, line by line"
+  },
+  {
+   "u": 5,
+   "l": "lesson 1",
+   "t": "Amr works in a hospital (General Exercises on Lesson 1, SB/AB item 1)",
+   "sb": "200",
+   "section": "Unit Five - General Exercises on Lesson 1, SB, AB & Previous Exams, 1 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 200",
+   "x": [
+    "Amr works in a hospital. He is a doctor who wears a [1] ............... coat. Every day he gives [2] ............... to many sick children. He checks on the [3] ............... to make sure they feel better. He loves his job at the [4] ............... ."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only; the word box is hospital - helmet - patients - white - care",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 1",
+   "t": "Nurses are kind people who work in hospitals (General Exercises on Lesson 1, SB/AB item 2)",
+   "sb": "200",
+   "section": "Unit Five - General Exercises on Lesson 1, SB, AB & Previous Exams, 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 200",
+   "x": [
+    "Nurses are kind people who work in hospitals. They take care of patients and help doctors. Nurses give medicine, check patients' temperatures, and make sure patients feel comfortable. Being a nurse is not an easy job. They often work long hours, but they always smile and stay calm. Nurses wear blue uniforms and are always ready to help anyone in need. Their work is full of responsibility."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 2",
+   "t": "Main points on listening and reading texts: Four amazing jobs",
+   "sb": "201",
+   "section": "Unit Five - Lesson 2, Main points on listening and reading texts",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 201",
+   "x": [
+    "Four amazing jobs",
+    "mentor - grow: A mentor helps young students learn and grow.",
+    "wildlife photographer: A wildlife photographer takes pictures of wild animals in faraway places.",
+    "puppets - stories: Salma uses puppets to tell stories and do many shows for children.",
+    "voice-over actor: A voice-over actor makes voices for cartoons."
+   ],
+   "tr": [
+    "أربع وظائف رائعة",
+    "المرشد التعليمي - ينمو: يساعد المرشد التعليمي الطلاب الصغار ليتعلموا وينموا.",
+    "مصور الحياة البرية: يلتقط مصور الحياة البرية صورا للحيوانات البرية في أماكن بعيدة.",
+    "الدمى - القصص: تستخدم سلمى الدمى لسرد القصص وتقديم العديد من العروض للأطفال.",
+    "مؤدي الأصوات: يقوم المؤدي الصوتي بأداء أصوات الرسوم المتحركة."
+   ],
+   "tr_source": "Arabic printed under each row of the table",
+   "main_points": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 2",
+   "t": "Four Amazing Jobs (Listening and Reading)",
+   "sb": "202",
+   "section": "Unit Five - Lesson 2, Listening and Reading, Four Amazing Jobs",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 202",
+   "x": [
+    "Noha is a mentor. She does very kind and helpful work! She helps young students learn and grow. \"I help shy students become brave,\" she says. \"When they get good marks, it feels so nice. It makes me happy when they do well!\"",
+    "Amr is a wildlife photographer. He has an interesting job! He takes pictures of wild animals. \"I find the biggest lions and the smallest birds,\" he says. \"I take great photos in faraway places. Sometimes, I wait a long time to get the best picture!\"",
+    "Salma works with puppets. She has a great job! She uses puppets to tell stories. \"I do many shows for children,\" she says. \"I love seeing their big smiles and hearing their loud laughs. It's fun when children enjoy the show!\"",
+    "Adel is a voice-over actor. He has an exciting job! He makes voices for cartoons. \"I can make high voices and low voices,\" he says. \"I talk very fast or very slow. I make little voices for small characters and loud voices for large ones!\""
+   ],
+   "tr": [
+    "تعمل نهى كمرشد تعليمى، فهى تقوم بعمل لطيف ومفيد للغاية! إنها تساعد الطلاب الصغار فى التعلم والنمو. تقول نهى: «أنا أساعد الطلاب الذين يشعرون بالخجل ليصبحوا شجعانًا. فعندما يحصلون على درجات جيدة، أشعر بسعادة غامرة، هذا مما يجعلنى سعيدة للغاية عندما يحققون النجاح!».",
+    "عمرو يعمل كمصور للحياة البرية. فلديها وظيفة ممتعة! فهو يلتقط صورا للحيوانات البرية. يقول: «أنا أجد أكبر الأسود وأصغر الطيور. النقط صورا رائعة فى أماكن بعيدة ، أحيانا انتظر وقتا طويلا للحصول على أفضل صورة!».",
+    "سلمى تعمل مع الدمى. لديها وظيفة رائعة! فهى تستخدم الدمى لسرد قصصا. تقول سلمى: «أقدم العديد من العروض للأطفال. أحب أن أرى ابتسامتهم العريضة على وجوههم وأن أسمع صوت ضحكاتهم العالية. إنه أمر ممتع عندما يستمتع الأطفال بالعرض!».",
+    "عادل يعمل كمؤدى صوتى. فلديها وظيفة شفيقة! فهو يقوم بأداء أصوات الرسوم المتحركة. يقول: «أستطيع إصدار أصوات عالية ومنخفضة!» «أتحدث بسرعة كبيرة أو بطيء شديد. أؤدى أصواتا خافتة للشخصيات الصغيرة وأصواتا عالية للشخصيات الكبيرة!»."
+   ],
+   "tr_source": "the whole Arabic block is printed at the bottom of printed 203, one block for each of the four paragraphs; the English text runs across printed 202-203",
+   "continues_on": 203
+  },
+  {
+   "u": 5,
+   "l": "lesson 2",
+   "t": "This is my uncle, Amr (General Exercises on Lesson 2, El-Moasser item 2)",
+   "sb": "206",
+   "section": "Unit Five - General Exercises on Lesson 2, El-Moasser Exercises, 2 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 206",
+   "x": [
+    "This is my uncle, Amr. He takes pictures of wild [1] ............... in nature. He finds the biggest lions and the smallest birds. He takes great photos in [2] ............... places. Sometimes, he waits for a very [3] ............... time to get the best picture. He [4] ............... wild animals and being in nature."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only; the word box is long - likes - job - faraway - animals",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 2",
+   "t": "Dalia is a mentor who helps children learn (General Exercises on Lesson 2, SB/AB item 2)",
+   "sb": "207",
+   "section": "Unit Five - General Exercises on Lesson 2, SB, AB & Previous Exams, 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 207",
+   "x": [
+    "Dalia is a mentor who helps children learn. She works in a school with many students. Dalia listens to their problems and gives good advice. She also helps with reading and writing. Children trust her because she is kind and calm. Dalia feels proud when her students do well. She says teaching is a job that needs care and love."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 3",
+   "t": "Main points on listening and reading texts: The last house",
+   "sb": "210",
+   "section": "Unit Five - Lesson 3, Main points on listening and reading texts",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 210",
+   "x": [
+    "The last house",
+    "skilled: Sami was a skilled carpenter.",
+    "strong - furniture: Sami built strong houses and beautiful furniture.",
+    "hard - stop: After a lifetime of hard work, Sami decided to stop building.",
+    "build - house: The king asked Sami to build one last house.",
+    "weak - doors: Sami used weak wood to build the house and he didn't check the windows or the doors.",
+    "shock - house: Sami stood in shock when he knew the house was for him.",
+    "regret - promise: Sami felt regret and promised to always do his best."
+   ],
+   "tr": [
+    "البيت الأخير",
+    "ماهر: كان سامى نجارًا ماهرًا.",
+    "قوية - أثاث: بنى سامى بيوتًا قوية وأثاث جميل.",
+    "شاق - توقف: بعد سنوات من العمل الشاق، قرر سامى أن يتوقف عن البناء.",
+    "بناء - بيت: طلب الملك من سامى أن يبنى منزلًا أخيرًا.",
+    "ضعيف - أبواب: استخدم سامى خشب ضعيف فى بناء المنزل ولم يفحص النوافذ أو الأبواب جيدًا.",
+    "صدمة - بيت: شعر سامى بصدمة كبيرة عندما علم أن المنزل كان هدية له.",
+    "ندم - وعد: شعر سامى بالندم، ووعد أن يبذل دائمًا أفضل ما لديه."
+   ],
+   "tr_source": "Arabic printed under each row of the table",
+   "main_points": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 3",
+   "t": "The Last House (Listen, look and read)",
+   "sb": "211",
+   "section": "Unit Five - Lesson 3, Listening and Reading, The Last House",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 211",
+   "x": [
+    "The Beginning",
+    "Sami was a skilled carpenter who lived in a quiet village. For many years, he built strong houses and beautiful furniture. People admired his work, and some traveled from far away just to see his wooden chairs and tables.",
+    "The Middle",
+    "After a lifetime of hard work, Sami grew tired. He decided it was time to rest and stop building. But before he could retire, the village king came to him with a request. \"Please build one last house,\" the king said. \"It will be your final gift to the village.\"",
+    "Sami agreed, but his heart was not in it. He used weak wood. He didn't check the windows or the doors. The windows didn't fit. The doors were crooked. The house looked nothing like his usual careful work.",
+    "The End",
+    "When the house was finished, Sami gave the keys to the king. The king smiled kindly and said, \"This house is for you, Sami. It's a gift for all your wonderful work over the years.\"",
+    "Sami stood in shock. His own poor work was now his home. His face turned red with regret. He had built this house carelessly - and now he had to live in it.",
+    "From that day on, Sami promised to always give his best, no matter how tired or busy he felt. He slowly repaired the house, board by board, and made it strong and beautiful again.",
+    "And with each nail he hammered, Sami remembered who he truly was."
+   ],
+   "tr": [
+    "سامى نجارًا ماهرًا حيث كان يعيش فى قرية هادئة. وكان للعديد من السنوات يبنى منازل قوية ويصنع أثاثًا جميلًا. أعجب الناس بعمله وكان البعض يسافر من أماكن بعيدة فقط لرؤية الكراسى والطاولات الخشبية التى يقوم بصنعها.",
+    "بعد حياة مليئة بالعمل الشاق، شعر سامى بالتعب، فقرر أنه قد حان الوقت للراحة والتوقف عن البناء. وقبل أن يتمكن من التقاعد جاء إليه ملك القرية بطلب فقال: «من فضلك ابن بيتًا أخيرًا»، «سيكون هديتك الأخيرة للقرية».",
+    "وافق سامى، لكن لم يكن متحمسًا لهذا العمل، فقام باستخدام خشبًا ضعيفًا. ولم يفحص النوافذ والأبواب. فلم تكن النوافذ مناسبة وكانت الأبواب مائلة، لم يشبه المنزل عمله المتقن المعتاد.",
+    "عندما انتهى سامى من بناء البيت، سلم المفاتيح إلى الملك ابتسم الملك بلطف وقال: «هذا البيت لك يا سامى، إنه هدية لك تقديرًا لكل عملك الرائع على مر السنين».",
+    "وقف سامى مصدومًا. لقد أصبح عمله الردئ الآن منزله. واحمر وجهه خجلًا وندمًا. لقد بنى هذا البيت بإهمال - وأنه سيضطر أن يعيش فيه.",
+    "منذ ذلك اليوم، قطع سامى على نفسه عهدًا بأن يبذل أفضل ما لديه دائمًا مهما شعر بالتعب أو الانشغال. أخذ يصلح البيت ببطء، لوحًا بعد لوح، حتى جعله قويًا وجميلًا مرة أخرى.",
+    "ومع كل مسمارًا كان يدقه، تذكر سامى من يكون حقًا."
+   ],
+   "tr_source": "the whole Arabic block is printed at the bottom of printed 211 and continues at the top of printed 212; the moral lesson sentence is translated separately there",
+   "continues_on": 212
+  },
+  {
+   "u": 5,
+   "l": "lesson 3",
+   "t": "Sami was a skilled carpenter (General Exercises on Lesson 3, El-Moasser item 2)",
+   "sb": "213",
+   "section": "Unit Five - General Exercises on Lesson 3, El-Moasser Exercises, 2 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 213",
+   "x": [
+    "Sami was a skilled carpenter who lived in a quiet village. When the king asked him to build one last house, Sami did poor work and used weak [1] ............... . Later, he knew the house was a [2] ............... for him. Sami felt sorry. He promised to always do his [3] ............... , no matter how tired or busy he felt. He slowly [4] ............... the house."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only; the word box is gift - wood - carpenter - best - repaired",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "lesson 3",
+   "t": "Seleem was famous for building strong, beautiful houses (General Exercises on Lesson 3, SB/AB item 1)",
+   "sb": "214",
+   "section": "Unit Five - General Exercises on Lesson 3, SB, AB & Previous Exams, 1 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 214",
+   "x": [
+    "Seleem was famous for building strong, beautiful houses. After many years, he wanted to rest. But the village king had one last request: \"Please build one more house\". Seleem agreed, but he didn't do his best. He used weak wood and didn't check the doors or windows. When it was finished, the king smiled and gave him the house as a gift. Seleem was surprised. He had built it without care-and now he had to live in it."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "lessons 4&5",
+   "t": "Main points on listening and reading texts: Heroes who fight fires",
+   "sb": "215",
+   "section": "Unit Five - Lessons 4&5, Main points on listening and reading texts",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 215",
+   "x": [
+    "Heroes who fight fires",
+    "work - fire station: Omar works at a local fire station.",
+    "thick - uniform: Omar wears a thick protective uniform.",
+    "equipment - truck: He checks his equipment and keeps the big red fire truck ready.",
+    "tools - ladders: Omar uses special tools like water hoses, ladders, and oxygen tanks.",
+    "make a difference: Omar likes helping others and making a difference."
+   ],
+   "tr": [
+    "أبطال يكافحون الحرائق",
+    "العمل - محطة الإطفاء: يعمل عمر في محطة إطفاء محلية.",
+    "سميك - زي موحد: يرتدي عمر زي واقي سميك.",
+    "المعدات - الشاحنة: يفحص معداته ويبقى شاحنة الإطفاء الحمراء الكبيرة جاهزة.",
+    "أدوات - سلالم: يستخدم عمر أدوات خاصة مثل خراطيم المياه والسلالم وأسطوانات الأكسجين.",
+    "يحدث فرقًا: يحب عمر مساعدة الآخرين وإحداث فرق."
+   ],
+   "tr_source": "Arabic printed under each row of the table; the table starts on printed 215 and its last three rows are printed on 216",
+   "main_points": true,
+   "continues_on": 216
+  },
+  {
+   "u": 5,
+   "l": "lessons 4&5",
+   "t": "Heroes Who Fight Fires (Look, read and learn)",
+   "sb": "217",
+   "section": "Unit Five - Lessons 4&5, Listening and Reading, Non-fiction (real-life) story, Heroes Who Fight Fires",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 217",
+   "x": [
+    "My neighbor, Omar, is a firefighter at our local fire station. He wears a thick protective uniform with bright yellow stripes and a heavy helmet to keep him safe.",
+    "Every day at the station, he checks his equipment and keeps the big red fire truck ready. He also makes sure everything is clean and in the right place. When the alarm rings, he quickly puts on his equipment and rides the truck with his team to help people in danger. He uses special tools like water hoses, ladders, and oxygen tanks to fight fires and save people.",
+    "Omar says the part he likes most about his job is saving lives and protecting our community. The work is dangerous, but he's proud to be a firefighter because he likes helping others and making a difference."
+   ],
+   "tr": [
+    "يعمل جارى عمر كرجل إطفاء في محطة الإطفاء المحلية. فهو يرتدى زياً واقياً سميكاً بخطوط صفراء زاهية اللون وخوذة ثقيلة لحمايته.",
+    "فكل يوم في محطة الإطفاء، يقوم بفحص معداته ويجهز شاحنة الإطفاء الكبيرة ذات اللون الأحمر بأكملها. كما يتأكد من أن كل شيء نظيف وفي مكانه الصحيح. عندما يرن جرس الإنذار، يرتدى عمر معداته بسرعة ويركب الشاحنة مع فريقه لمساعدة الناس المعرضين للخطر. فهو يستخدم أدوات خاصة مثل خراطيم المياه، والسلالم، وأسطوانات الأكسجين لمكافحة الحرائق وإنقاذ الناس.",
+    "يقول عمر إن الجزء الأكثر تفضيلاً لديه في عمله هو إنقاذ الأرواح وحماية مجتمعنا. فهذا العمل يعتبر خطيراً جداً، لكنه فخور أن يكون رجل إطفاء لأنه يحب مساعدة الآخرين وإحداث فارق."
+   ],
+   "tr_source": "the whole Arabic block is printed at the bottom of printed 217, one block for each of the three paragraphs"
+  },
+  {
+   "u": 5,
+   "l": "lessons 4&5",
+   "t": "Omar works at a fire station (General Exercises on Lessons 4&5, SB/AB item 1)",
+   "sb": "220",
+   "section": "Unit Five - General Exercises on Lessons 4&5, SB, AB & Previous Exams, 1 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 220",
+   "x": [
+    "Omar works at a fire station. Every morning, he checks the fire [1] ............... and his equipment. He wears a [2] ............... and a thick [3] ............... uniform. When the [4] ............... rings, he moves quickly to help people in danger."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only; the word box is protective - alarm - truck - danger - helmet",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "lessons 4&5",
+   "t": "Omar is a firefighter (General Exercises on Lessons 4&5, SB/AB item 2)",
+   "sb": "220",
+   "section": "Unit Five - General Exercises on Lessons 4&5, SB, AB & Previous Exams, 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 220",
+   "x": [
+    "Omar is a firefighter. He wears a blue uniform and a helmet to stay safe. Every day, he checks his equipment and keeps the fire truck ready. When people need help, Omar and his team quickly drive to help them. He uses a long water hose to stop fires. He also has a special ladder for tall buildings. He saves people and pets from fire. He loves his job because he likes saving people and animals."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "skills 1",
+   "t": "Amr the wildlife photographer (Skills 1 Reading Comprehension, Learn)",
+   "sb": "222",
+   "section": "Unit Five - Skills 1 Reading Comprehension, 1 Learn, Read and learn how to answer",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 222",
+   "x": [
+    "Amr is a wildlife photographer. He has an interesting job! He takes pictures of wild animals. \"I find the biggest lions and the smallest birds,\" he says. \"I take great photos in faraway places. Sometimes, I wait a long time to get the best picture!\""
+   ],
+   "tr": [
+    "عمرو مصور فوتوغرافي للحياة البرية. لديه وظيفة ممتعة! فهو يلتقط صوراً للحيوانات البرية. يقول: \"أجد أكبر الأسود وأصغر الطيور. ألتقط صوراً رائعة في أماكن بعيدة. أحياناً أنتظر وقتاً طويلاً لأحصل على أفضل صورة!\""
+   ],
+   "tr_source": "the page prints the Arabic meaning of the two target words only (interesting = ممتع, faraway = بعيد / ناء); the passage itself is printed in English only, so the Arabic here is a translation of the passage, not printed text",
+   "skill": true,
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "skills 1",
+   "t": "Sami the skilled carpenter (Skills 1 Reading Comprehension, Master)",
+   "sb": "222",
+   "section": "Unit Five - Skills 1 Reading Comprehension, 2 Master, Read and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 222",
+   "x": [
+    "Sami was a skilled carpenter who lived in a quiet village. When the king asked him to make one more house, Sami did poor work and used weak wood. Later, he knew the house was a gift for him. Sami felt regret. He promised to always give his best in his job, no matter how tired or busy he felt."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the passage in English only",
+   "skill": true,
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "review",
+   "t": "Firefighters (Review through the Exam on Unit 5, Reading & Writing, item 1 Read and write)",
+   "sb": "228",
+   "section": "Unit Five - Review through the Exam on Unit 5, Reading & Writing through the Exam, 1 Read and write",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 228",
+   "x": [
+    "Firefighters work at fire stations. They wear a thick protective uniform. They help people in danger. They fight fires and save people."
+   ],
+   "tr": [],
+   "tr_source": "this review page prints the text in English only; the Arabic on the page is the vocabulary-extraction instruction and the word list",
+   "in_exercise": true
+  },
+  {
+   "u": 5,
+   "l": "sample test",
+   "t": "I am a police officer (Sample Test 9 on Unit 5, item 3)",
+   "sb": "229",
+   "section": "Unit Five - Sample Test 9 on Unit 5, 3 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 229",
+   "x": [
+    "I am a police officer. I work in a police [1] ............... I wear a white [2] ............... and a cap. I work hard to [3] ............... the people in the community. I like my job. It's a dangerous job, but I love helping people. A police officer needs to be [4] ............... and helpful."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the text in English only; the word box is brave - wild - station - protect - uniform",
+   "test": "Sample Test 9 on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "sample test",
+   "t": "A carpenter is a skilled worker (Sample Test 9 on Unit 5, item 4)",
+   "sb": "229",
+   "section": "Unit Five - Sample Test 9 on Unit 5, 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 229",
+   "x": [
+    "A carpenter is a skilled worker. He works in a workshop. He has a lot of tools to use. He uses wood to make furniture and houses. He knows how to choose good wood to make strong things. A carpenter's job is very useful in the community."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the text in English only",
+   "test": "Sample Test 9 on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "sample test",
+   "t": "My name is Hany, a wildlife photographer (Sample Test 10 on Unit 5, item 3)",
+   "sb": "231",
+   "section": "Unit Five - Sample Test 10 on Unit 5, 3 Read and complete the text with the words in the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 231",
+   "x": [
+    "My name is Hany. I'm a [1] ............... photographer. I [2] ............... pictures of [3] ..............., birds and plants in nature. I have lots of pictures. My favorite animals are [4] ............... . They climb trees and they are funny."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the text in English only; the word box is animals - monkeys - wildlife - market - take",
+   "test": "Sample Test 10 on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "sample test",
+   "t": "Sara is a voice-over actor (Sample Test 10 on Unit 5, item 4)",
+   "sb": "231",
+   "section": "Unit Five - Sample Test 10 on Unit 5, 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 231",
+   "x": [
+    "Sara is a voice-over actor. She likes her job very much. She makes voices for cartoons. She can make high and low voices. Also she can talk very fast or very slow. She can make little voices for small characters and loud voices for large ones. I want to be like Sara in the future."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the text in English only",
+   "test": "Sample Test 10 on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "sample test",
+   "t": "Marim works as a mentor (Sample Test 1 for Al-Azhar students on Unit 5, item 5)",
+   "sb": "233",
+   "section": "Unit Five - Sample Test 1 for Al-Azhar students on Unit 5, 5 Read the following passage, then answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 233",
+   "x": [
+    "Marim is 25 years old. She works as a mentor. She does very kind and helpful work! She helps young students learn and grow. She helps shy students become brave. Marim feels very happy when her students get good marks. She spends a lot of time searching for new ideas to help students do well."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the passage in English only",
+   "test": "Sample Test 1 for Al-Azhar students on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "sample test",
+   "t": "I'm Mazen, and yesterday was a strange day (Sample Test 2 for Al-Azhar students on Unit 5, item 5)",
+   "sb": "234",
+   "section": "Unit Five - Sample Test 2 for Al-Azhar students on Unit 5, 5 Read the following passage, then answer the questions",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 234",
+   "x": [
+    "I'm Mazen. Yesterday was a strange day in my neighborhood. There was a fire in my neighbor's house. My dad called the fire station. The firefighters arrived quickly in their big red fire truck. They took ten minutes to stop the fire. They saved our lives. They are heroes."
+   ],
+   "tr": [],
+   "tr_source": "this test page prints the passage in English only",
+   "test": "Sample Test 2 for Al-Azhar students on Unit 5"
+  },
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Hundred Dresses, part 1: The beginning - Wanda talked about her dresses",
+   "sb": "238",
+   "section": "Unit Six - the story, part 1 (The beginning), Wanda talked about her dresses",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 238",
+   "x": [
+    "In a small school, there was a girl named Wanda. She was a quiet girl who sat in the back of the classroom. Wanda always wore the same faded blue dress every day. Despite this, Wanda told everyone she had a hundred beautiful dresses at home, all lined up in her closet."
+   ],
+   "tr": [
+    "فى مدرسة صغيرة، كانت هناك فتاة تدعى [Wanda]. كانت فتاة هادئة تجلس فى آخر الفصل. كانت [Wanda] ترتدى دائماً نفس الفستان الأزرق الباهت كل يوم. ومع ذلك، كانت [Wanda] تخبر الجميع أن لديها مائة من الفساتين الجميلة فى المنزل، جميعها مصفوفة فى خزانتها."
+   ],
+   "tr_source": "the Arabic translation is printed as one block directly beneath the English on the same page"
+  },
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Hundred Dresses, part 2: Annoying Wanda in the playground",
+   "sb": "239",
+   "section": "Unit Six - the story, part 2, Annoying Wanda in the playground",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 239",
+   "x": [
+    "The popular girls at school, especially Peggy and Maddie, annoyed Wanda every morning. One day, while they were in the playground, Peggy said, \"Hey, Wanda, tell us about your hundred dresses!\" The other girls laughed. Maddie didn't like how they were annoying Wanda, but she stayed quiet. Maddie was afraid of losing Peggy's friendship. Soon, most of the girls were annoying Wanda and laughing about her hundred dresses."
+   ],
+   "tr": [
+    "كانت الفتيات المحبوبات فى المدرسة، وخاصةً [Peggy] و [Maddie] يزعجن [Wanda] كل صباح. فى أحد الأيام، بينما كنَّ فى الملعب، قالت [Peggy]: \"يا [Wanda]، أخبرينا عن فساتينك المائة!\" ضحكت الفتيات الأخريات. لم تعجب [Maddie] يزعاجهن لـ [Wanda]، لكنها التزمت الصمت. كانت [Maddie] تخشى فقدان صداقة [Peggy]. وسرعان ما أصبحت معظم الفتيات يزعجن [Wanda] ويضحكن على فساتينها المائة."
+   ],
+   "tr_source": "the Arabic translation is printed as one block directly beneath the English on the same page"
+  },
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Hundred Dresses, part 3: The Middle - A drawing competition",
+   "sb": "240",
+   "section": "Unit Six - the story, part 3 (The Middle), A drawing competition",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 240",
+   "x": [
+    "One day, Miss Mason, the teacher, announced that it was time for the annual drawing competition. Miss Mason said, \"I will choose one boy and one girl as winners.\" When it was time to announce the winners, to everyone's surprise, the walls were covered with a hundred beautiful drawings of dresses of all colors and designs. Wanda drew and signed all the drawings. She won the competition, but she wasn't there to receive her medal."
+   ],
+   "tr": [
+    "فى أحد الأيام، أعلنت المعلمة \"Mason\" عن موعد مسابقة الرسم السنوية قائلة: \"سأختار ولدًا واحدًا وفتاة ليكونا الفائزين\". وعندما حان وقت إعلان الفائزين، ولدهشة الجميع، غُطيت الجدران بمائة رسمة جميلة لفساتين من جميع الألوان والتصاميم. رسمت \"Wanda\" جميع الرسومات ووقعت عليها. فازت بالمسابقة، لكنها لم تحضر لتسلم ميداليتها."
+   ],
+   "tr_source": "the Arabic translation is printed as one block directly beneath the English on the same page"
+  },
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Hundred Dresses, part 4: Peggy and Maddie wrote to Wanda to apologize",
+   "sb": "241",
+   "section": "Unit Six - the story, part 4, Peggy and Maddie wrote to Wanda to apologize",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 241",
+   "x": [
+    "Wanda was absent for several days, but no one noticed. Miss Mason read a letter from Wanda's dad, saying that Wanda's family moved to the big city, where they wouldn't face unkindness.",
+    "Peggy and Maddie felt terrible. They realized that when Wanda talked about her hundred dresses, she meant those drawings, her dreams on paper. Maddie said to Peggy, \"We need to write to Wanda and apologize.\"",
+    "They wrote her a letter, saying, \"Wanda, your drawings are beautiful and amazing. It's very sad that you aren't here to receive your medal. We are sorry for our behavior and hope that you're happy at your new school.\""
+   ],
+   "tr": [
+    "غابت \"Wanda\" لعدة أيام، لكن لم يلاحظ أحد. قرأت الأستاذة \"Mason\" خطاب من والد \"Wanda\"، تفيد بأن عائلة \"Wanda\" انتقلت إلى المدينة الكبيرة، حيث لن يواجهوا أي قسوة.",
+    "شعرت \"Peggy\" و \"Maddie\" بالحزن. أدركنا أن \"Wanda\" عندما تحدثت عن فساتينها المائة، كانت تعني تلك الرسومات - أحلامها المكتوبة على الورق. قالت \"Maddie\" لـ \"Peggy\": \"علينا أن نكتب إلى \"Wanda\" ونعتذر.",
+    "كتبنا لها خطاب قائلين: يا \"Wanda\"، رسوماتك جميلة ورائعة. من المحزن جدًا أنك لست هنا لاستلام ميداليتك. نأسف لسلوكنا ونأمل أن تكون سعيدة في مدرستك الجديدة."
+   ],
+   "tr_source": "the Arabic translation is printed as one block directly beneath the English on the same page"
+  },
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Hundred Dresses, part 5: The End - The experience changed Peggy and Maddie forever",
+   "sb": "242",
+   "section": "Unit Six - the story, part 5 (The End), The experience changed Peggy and Maddie forever",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 242",
+   "x": [
+    "Wanda received the letter at her new school. She was happy when she learned that the letter was from Maddie and Peggy. Then, Wanda wrote back to them, saying, \"Thank you for your letter. I'm happy at my new school, and I want you to keep my drawings\".",
+    "This experience changed Peggy and Maddie forever. They learned that kindness matters more than expensive clothes. They promised to always speak up if there was bullying."
+   ],
+   "tr": [
+    "استلمت «Wanda» الخطاب في مدرستها الجديدة. فكانت سعيدة عندما علمت أن الخطاب من «Maddie» و«Peggy». ثم كتبت «Wanda» خطابًا ردًا عليهم قائلة: «شكرًا لكم على خطابكم». أنا سعيدة في مدرستي الجديدة وأريدكم أن تحتفظوا برسوماتي.",
+    "هذه التجربة غيرت «Peggy» و«Maddie» للأبد. لقد تعلموا أن الأشياء الطيبة تبدو أكثر قيمة من الملابس غالية الثمن. لقد وعدوا بالتدخل في الحديث دائمًا عندما يكون هناك أي تنمر."
+   ],
+   "tr_source": "the Arabic translation is printed as one block directly beneath the English on the same page"
+  },
+  {
+   "u": 6,
+   "l": "general exercises",
+   "t": "Miss Mason announced the drawing competition (General Exercises on the story, item 2)",
+   "sb": "243",
+   "section": "Unit Six - General Exercises on the story, 2 Read and complete with words from the box",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 243",
+   "x": [
+    "Miss Mason announced that it was time for the annual drawing competition. When it was time to [1] ............... the winner, the walls were covered with a hundred beautiful [2] ............... of dresses of all colors and designs. Wanda won the [3] ..............., but she wasn't there to receive her medal."
+   ],
+   "tr": [],
+   "tr_source": "this exercise page prints the text in English only; the word box is playground - competition - announce - drawings",
+   "in_exercise": true
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "269",
+   "section": "Unit One - Listening Texts, General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Ms. Mona is our science teacher. We will learn about amazing senses today. Senses help us understand the world around us. Our senses are like sight, hearing and smell."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2",
+   "sb": "269",
+   "section": "Unit One - Listening Texts, General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Mazen is a 10-year-old boy. He lives in Cairo. He is a healthy boy. He follows healthy habits. He gets enough sleep at night. He also eats healthy food every day. At the park, he does some exercises every morning."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 1,
+   "l": "4-5",
+   "t": "Listening script - General Exercises on Lessons 4 & 5",
+   "sb": "269",
+   "section": "Unit One - Listening Texts, General Exercises on Lessons 4 & 5",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Noha is fit and healthy. She has many healthy habits which help her stay strong. She wakes up very early and washes her face. She has a healthy breakfast with her family."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 1,
+   "l": "test",
+   "t": "Listening script - Sample Test 1 on Unit 1",
+   "sb": "269",
+   "section": "Unit One - Listening Texts, Sample Test 1 on Unit 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "One day, Goha was hungry, but he didn't have enough money to buy food. He smelled delicious soup from a restaurant. The owner asked Goha to pay for the smell. Goha cleverly offered to pay with the sound of his coins. The owner laughed and invited him in to share the soup."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 1 on Unit 1"
+  },
+  {
+   "u": 1,
+   "l": "test",
+   "t": "Listening script - Sample Test 2 on Unit 1 (printed 269 and 270)",
+   "sb": "269",
+   "section": "Unit One - Listening Texts, Sample Test 2 on Unit 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Sarah is a healthy girl. She wakes up early every day. She eats eggs and brown bread for breakfast. At school, she drinks plenty of water. In the evening, she goes to bed at 9:30 p.m. Sarah's healthy habits help her feel good and do well at school."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 2 on Unit 1",
+   "continues_on": "270"
+  },
+  {
+   "u": 1,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 1 for Al-Azhar students on Unit 1",
+   "sb": "269",
+   "section": "Unit One - Listening Texts, Sample Test 1 for Al-Azhar students on Unit 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Goha was a funny man. One day, he was walking through the market. He was hungry, but he didn't have enough money. Suddenly, he smelled something delicious from the restaurant. He stopped and sat outside the restaurant to enjoy the smell of the soup."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 1 for Al-Azhar students on Unit 1"
+  },
+  {
+   "u": 1,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 2 for Al-Azhar students on Unit 1",
+   "sb": "269",
+   "section": "Unit One - Listening Texts, Sample Test 2 for Al-Azhar students on Unit 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "It's important to have a healthy day. Having healthy habits helps us live a better life. When we eat healthy food, we stay strong and fit. Getting enough sleep every night keeps our mind sharp. Doing exercises is also important for us."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 2 for Al-Azhar students on Unit 1"
+  },
+  {
+   "u": 2,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "269",
+   "section": "Unit Two - Listening Texts, General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "We go to the park to help on weekends. We plant flowers and trees there. We collect trash from the park to keep it clean. We feed the birds. It's really fun to volunteer and make the park nice for everyone."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 2,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2",
+   "sb": "270",
+   "section": "Unit Two - Listening Texts, General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Trash is a big problem in my community. The streets look dirty. Our neighbors think we can solve this problem if we work together. We can put new bins everywhere to put trash in them."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 2,
+   "l": "test",
+   "t": "Listening script - Sample Test 3 on Unit 2",
+   "sb": "270",
+   "section": "Unit Two - Listening Texts, Sample Test 3 on Unit 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Egypt has two special regions: the Delta in the north and Upper Egypt in the south. Each region has its traditions and culture. Even though the two places have some differences, they share many of the same traditions. Egyptians are proud of their culture."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 3 on Unit 2"
+  },
+  {
+   "u": 2,
+   "l": "test",
+   "t": "Listening script - Sample Test 4 on Unit 2",
+   "sb": "270",
+   "section": "Unit Two - Listening Texts, Sample Test 4 on Unit 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "It's good to help our community. We can clean trash from the streets. We can also plant trees in the parks. We can feed the dogs and cats. We can volunteer at the community park. We can collect clothes and give them to people who need them."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 4 on Unit 2"
+  },
+  {
+   "u": 2,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 1 for Al-Azhar students on Unit 2",
+   "sb": "270",
+   "section": "Unit Two - Listening Texts, Sample Test 1 for Al-Azhar students on Unit 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Egypt has two special regions: the Delta in the north and Upper Egypt in the south. In the Delta, people make crafts and wear modern clothes. In Upper Egypt, men often wear turbans and people weave carpets. All Egyptians are proud of their culture and celebrate festivals together."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 1 for Al-Azhar students on Unit 2"
+  },
+  {
+   "u": 2,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 2 for Al-Azhar students on Unit 2",
+   "sb": "270",
+   "section": "Unit Two - Listening Texts, Sample Test 2 for Al-Azhar students on Unit 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Air pollution is a very serious problem. There are many ways to stop air pollution. We should plant trees in our community. We should keep our community clean. We should use less plastic and walk or cycle to school."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 2 for Al-Azhar students on Unit 2"
+  },
+  {
+   "u": 3,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "270",
+   "section": "Unit Three - Listening Texts, General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Bears are wild animals. They are big and strong animals. They have thick fur and sharp claws, so they are dangerous. Bears can catch fish. A baby bear is called a cub."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 3,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2",
+   "sb": "270",
+   "section": "Unit Three - Listening Texts, General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Animals need our help to stay healthy and safe. Everyone can help protect animals in simple ways. Small acts of kindness make our world better. When we care for animals, we create a safer place for them. Being kind to animals teaches us to be better people."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 3,
+   "l": "3",
+   "t": "Listening script - Pop Quiz on Pronunciation (Lesson 3): the four words to dictate",
+   "sb": "270",
+   "section": "Unit Three - Listening Texts, Lesson 3, Pop Quiz on Pronunciation",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "[1] fruit",
+    "[2] draw",
+    "[3] plant",
+    "[4] frown"
+   ],
+   "tr": [],
+   "tr_source": "English only. The item on the lesson page is 'Listen and write the missing letters'; the page prints the four words here at the back and no Arabic. Not a prose script.",
+   "script": true,
+   "end_of_book": true,
+   "word_list": true
+  },
+  {
+   "u": 3,
+   "l": "4-5",
+   "t": "Listening script - General Exercises on Lessons 4 & 5",
+   "sb": "270",
+   "section": "Unit Three - Listening Texts, General Exercises on Lessons 4 & 5",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Many animals around the world are in danger of disappearing forever. These animals are called endangered species. The Arabian Leopard is one of the most endangered animals in Egypt and the Middle East. Less than 200 of these beautiful cats remain in the wild. One reason is that these animals are in danger because people build houses in their habitats."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 3,
+   "l": "test",
+   "t": "Listening script - Sample Test 5 on Unit 3 (printed 270 and 271)",
+   "sb": "270",
+   "section": "Unit Three - Listening Texts, Sample Test 5 on Unit 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Animals need our help to stay healthy and safe. Some animals live in the wild, while others live in zoos or homes. Each animal needs special care to live well. Zoo animals need special attention, too."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 5 on Unit 3",
+   "continues_on": "271"
+  },
+  {
+   "u": 3,
+   "l": "test",
+   "t": "Listening script - Sample Test 6 on Unit 3",
+   "sb": "271",
+   "section": "Unit Three - Listening Texts, Sample Test 6 on Unit 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Pets need daily care from their owners. Dogs need exercise. Rabbits eat fresh vegetables, and they are healthier than other animals. Birds need cleaner cages than other animals."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 6 on Unit 3"
+  },
+  {
+   "u": 3,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 1 for Al-Azhar students on Unit 3",
+   "sb": "271",
+   "section": "Unit Three - Listening Texts, Sample Test 1 for Al-Azhar students on Unit 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Wild animals face different challenges. Their homes are getting smaller because of new cities. Wild animals need clean water and safe places to live. Forest officers work hard to protect these animals and their homes."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 1 for Al-Azhar students on Unit 3"
+  },
+  {
+   "u": 3,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 2 for Al-Azhar students on Unit 3",
+   "sb": "271",
+   "section": "Unit Three - Listening Texts, Sample Test 2 for Al-Azhar students on Unit 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Many animals are in danger of disappearing forever. The Red Sea Dugong is one of the most endangered animals in Egypt. These gentle sea animals eat sea grass. They are in danger because of pollution and fishing nets. To help these animals, we need to create safe areas for them."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 2 for Al-Azhar students on Unit 3"
+  },
+  {
+   "u": 4,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "271",
+   "section": "Unit Four - Listening Texts, General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Egypt has a lot of interesting places to visit, for example, the Egyptian Museum. The Egyptian Museum is an amazing place. Many tourists like to visit the Egyptian Museum. It has many treasures to see."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 4,
+   "l": "3",
+   "t": "Listening script - Pop Quiz on Pronunciation (Lesson 3): the four words to dictate",
+   "sb": "271",
+   "section": "Unit Four - Listening Texts, Lesson 3, Pop Quiz on Pronunciation",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "[1] pond",
+    "[2] bear",
+    "[3] bin",
+    "[4] peak"
+   ],
+   "tr": [],
+   "tr_source": "English only. The item on the lesson page is 'Listen and write the missing letters'; the page prints the four words here at the back and no Arabic. Not a prose script.",
+   "script": true,
+   "end_of_book": true,
+   "word_list": true
+  },
+  {
+   "u": 4,
+   "l": "4-5",
+   "t": "Listening script - General Exercises on Lessons 4 & 5",
+   "sb": "271",
+   "section": "Unit Four - Listening Texts, General Exercises on Lessons 4 & 5",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Siwa Oasis is famous for its natural beauty. Many tourists visit it to relax and enjoy nature. There are many places to visit in Siwa Oasis. At the Salt Lake, we can swim and take photos. In the desert, we can see sunset. People can eat sweet dates and buy olive oil at a good price in Siwa Oasis. We wear summer clothes at daytime and a jacket at night time."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 4,
+   "l": "test",
+   "t": "Listening script - Sample Test 7 on Unit 4",
+   "sb": "271",
+   "section": "Unit Four - Listening Texts, Sample Test 7 on Unit 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "I'm Fareeda. I like shopping. The shopping mall is my favorite place in my city. It has many stores and restaurants where people buy things and eat. Behind the shopping mall, there is a museum with treasures that teach us about history."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 7 on Unit 4"
+  },
+  {
+   "u": 4,
+   "l": "test",
+   "t": "Listening script - Sample Test 8 on Unit 4",
+   "sb": "271",
+   "section": "Unit Four - Listening Texts, Sample Test 8 on Unit 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Siwa Oasis is an amazing place in Egypt. There are many interesting places to see there. You can swim in the Salt Lake. You can see the sunset in the desert. Siwa Oasis has sweet dates and olive oil. When you visit Siwa Oasis, you should wear a jacket during the night."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 8 on Unit 4"
+  },
+  {
+   "u": 4,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 1 for Al-Azhar students on Unit 4",
+   "sb": "271",
+   "section": "Unit Four - Listening Texts, Sample Test 1 for Al-Azhar students on Unit 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Many tourists visit St. Catherine Mountain in South Sinai. They wake up early to climb the mountain. They wear warm clothes because it is cold. Along the way, they see colorful rocks."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 1 for Al-Azhar students on Unit 4"
+  },
+  {
+   "u": 4,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 2 for Al-Azhar students on Unit 4",
+   "sb": "272",
+   "section": "Unit Four - Listening Texts, Sample Test 2 for Al-Azhar students on Unit 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 272",
+   "x": [
+    "Ali enjoys visiting the school library every week. The library is quiet and full of interesting books. Ali likes reading stories about animals. Reading helps Ali learn new words."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 2 for Al-Azhar students on Unit 4"
+  },
+  {
+   "u": 5,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "272",
+   "section": "Unit Five - Listening Texts, General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 272",
+   "x": [
+    "My cousin Nabila is a nurse. She works in a big hospital in Alexandria. She wears a blue uniform. She helps doctors and cares for the patients at the hospital. She is very kind and helpful."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2",
+   "sb": "272",
+   "section": "Unit Five - Listening Texts, General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 272",
+   "x": [
+    "Salma works with puppets. She has a great job! She uses puppets to tell stories. She does many shows for children. She loves seeing children smile and laugh."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "test",
+   "t": "Listening script - Sample Test 9 on Unit 5",
+   "sb": "272",
+   "section": "Unit Five - Listening Texts, Sample Test 9 on Unit 5",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 272",
+   "x": [
+    "I'm Ali. I want to be a wildlife photographer. It is an interesting job. Wildlife photographers take pictures of wild animals. They can take great photos in faraway places. They wait a long time to get the best picture."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 9 on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "test",
+   "t": "Listening script - Sample Test 10 on Unit 5",
+   "sb": "272",
+   "section": "Unit Five - Listening Texts, Sample Test 10 on Unit 5",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 272",
+   "x": [
+    "There are many special jobs around us. A mentor does very kind and helpful work. A mentor helps shy students become brave. A mentor feels so nice when students do well. A voice-over actor makes voices for cartoons. A voice-over actor can make high voices and low voices."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 10 on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 1 for Al-Azhar students on Unit 5",
+   "sb": "272",
+   "section": "Unit Five - Listening Texts, Sample Test 1 for Al-Azhar students on Unit 5",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 272",
+   "x": [
+    "A carpenter is a skilled worker. He works in a workshop. He has a lot of tools to use. He uses wood to make furniture and houses. He knows how to choose good wood to make strong things. A carpenter's job is very useful in the community."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 1 for Al-Azhar students on Unit 5"
+  },
+  {
+   "u": 5,
+   "l": "azhar",
+   "t": "Listening script - Sample Test 2 for Al-Azhar students on Unit 5",
+   "sb": "272",
+   "section": "Unit Five - Listening Texts, Sample Test 2 for Al-Azhar students on Unit 5",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 272",
+   "x": [
+    "All jobs are important. Doctors are very important for all of us. They help sick people and check their health. Engineers design new buildings. Firefighters stop fires and save people."
+   ],
+   "tr": [],
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus printed page at the back of the book.",
+   "script": true,
+   "end_of_book": true,
+   "test": "Sample Test 2 for Al-Azhar students on Unit 5"
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "Omar lives in a small village (identify the general idea, item 1)",
+   "sb": "259",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 1 Identify the general idea, item 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 259",
+   "x": [
+    "Omar lives in a small village. The village is famous for making delicious cheese. In his village, farmers grow rice, potatoes and tomatoes. Life is good in the village."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "A teacher can change their students' lives (identify the general idea, item 2)",
+   "sb": "259",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 1 Identify the general idea, item 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 259",
+   "x": [
+    "A teacher can change their students' lives. They work for many hours every day. It's hard work, but it's exciting. A good teacher is always ready to learn."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I live in a city called Hurghada (identify the general idea, item 3)",
+   "sb": "259",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 1 Identify the general idea, item 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 259",
+   "x": [
+    "I live in a city called Hurghada. It's in the east of Egypt. There are lots of interesting things to do. It has some beautiful houses and interesting bazaars."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "Animals are all important (identify the general idea, item 4)",
+   "sb": "259",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 1 Identify the general idea, item 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 259",
+   "x": [
+    "Animals are all important. Spiders are very helpful. They eat insects. Snakes and crocodiles eat small animals."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I work in a school library (specific details, item 1)",
+   "sb": "260",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 2 Demonstrate understanding of specific details, item 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "I work in a school library. It's my job to look after all the books. I buy lots of new books and I help students find the information they need."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "Talia lives in a big house (specific details, item 2)",
+   "sb": "260",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 2 Demonstrate understanding of specific details, item 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "Talia lives in a big house. She can relax and do her homework in her bedroom. Talia's mom likes the living room with the balcony where she can see the whole street."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I'm Dina. I'm healthy (specific details, item 3)",
+   "sb": "260",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 2 Demonstrate understanding of specific details, item 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "I'm Dina. I'm healthy. I do a lot of exercise at the club. I practice tennis four times a week. I don't like cola. It is unhealthy. I don't eat candy, but I like fruits."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "Camels are amazing (specific details, item 4)",
+   "sb": "260",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 2 Demonstrate understanding of specific details, item 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "Camels are amazing. They are beautiful and strong. Their milk is delicious. They are perfect for the desert."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "My parents work on tourist boats (meaning of words and phrases, item 1)",
+   "sb": "260",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 3 Determine the meaning of words and phrases, item 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "My parents work on tourist boats so I go with them. They travel a lot. I see many interesting places. I meet people from all over the world."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "The fox lives in the desert (meaning of words and phrases, item 2)",
+   "sb": "261",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 3 Determine the meaning of words and phrases, item 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "The fox lives in the desert. It loses heat from its ears during the day. The fox's thick fur keeps it warm at night."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I'm Mona. I'm healthy (meaning of words and phrases, item 3)",
+   "sb": "261",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 3 Determine the meaning of words and phrases, item 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "I'm Mona. I'm healthy. I like fruits. My favorite fruits are grapes and bananas. My mom makes an awesome banana milkshake."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I'm a farmer. I look after the trees (meaning of words and phrases, item 4)",
+   "sb": "261",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 3 Determine the meaning of words and phrases, item 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "I'm a farmer. I look after the trees and I give them water. I send a lot of the fruit to the factory to make orange juice. I also sell some of my oranges to the supermarket."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I want to be a bus driver (relationship between ideas, item 1)",
+   "sb": "261",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 4 Describe the relationship between two people, events or ideas, item 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "I want to be a bus driver. For me, it's the best job in the world. A bus driver helps us every day. He takes us to school."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "Mona works at the supermarket (relationship between ideas, item 2)",
+   "sb": "261",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 4 Describe the relationship between two people, events or ideas, item 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "Mona works at the supermarket near my house. We see her every week when we buy food. She helps us when we can't find something."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "A bird and a bear are in the river (relationship between ideas, item 3)",
+   "sb": "261",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 4 Describe the relationship between two people, events or ideas, item 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "A bird and a bear are in the river. They are very hungry. They are both looking at a big fish. The bear has claws. The bird has a beak. The bear is stronger than the bird."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "For a teacher, every day is different (make logical inferences, item 1)",
+   "sb": "262",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 5 Make logical inferences from the text, item 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "For a teacher, every day is different. Students always ask surprising questions. Teachers need to think quickly. A teacher can change their students' lives so teachers need to be very patient. A good teacher is always ready to learn."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "Camels have large, flat feet (make logical inferences, item 2)",
+   "sb": "262",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 5 Make logical inferences from the text, item 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "Camels have large, flat feet so they don't sink in sand. They can live without water for a long time. They have special ways to close their noses and eyes to stop sand from coming in."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I'm a tour guide (summarize, item 1)",
+   "sb": "262",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 6 Summarize the key supporting details and ideas, item 1",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "I'm a tour guide. People come to my country and it's my job to explain the history and tell the tourists lots of interesting information about the places they visit."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "There are a lot of places in my city (summarize, item 2)",
+   "sb": "262",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 6 Summarize the key supporting details and ideas, item 2",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "There are a lot of places in my city. I go to the supermarket to buy food. I go to school to learn. When we are sick, we go to the hospital."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "Horses have large, beautiful eyes (summarize, item 3)",
+   "sb": "262",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 6 Summarize the key supporting details and ideas, item 3",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "Horses have large, beautiful eyes. They eat grass and drink fresh water. They can live in the desert, but they need people to look after them."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "skills",
+   "t": "I'm Adam, I'm healthy (summarize, item 4)",
+   "sb": "262",
+   "section": "Part Two - Master your skills, 1 Reading Skill, 6 Summarize the key supporting details and ideas, item 4",
+   "source": "El-Moasser Grade 4, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "I'm Adam, I'm healthy. I like sports. My favorite sport is basketball. I don't drink cola because it's unhealthy. I drink milk. It's healthy."
+   ],
+   "tr": [],
+   "tr_source": "English only: the short text is printed with no Arabic; the Arabic on these pages is only the skill heading.",
+   "skill": true,
+   "end_of_book": true
+  }
+ ]
+}

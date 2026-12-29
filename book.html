@@ -79,14 +79,17 @@ if(!GRADES[G]){
    694 rows, 30 printed pages, and its front matter names the book: "El-Moasser Guide, based on
    English for Primary Schools, Grade 4, Term 1, Cairo: GPS for Printing, Publishing and
    Distribution, 2026-2027 (cover: Almotamayzoon)". That is the file wired below, not the ministry one.
-   The passages tab stays unwired until the المعاصر passages file exists. */
+   The passages tab stays unwired until the المعاصر passages file exists.
+   v1255: that file now exists - elmoasser-passages-prim4-moasser.json (169 rows, the guide's
+   own listening scripts and reading texts) - and رابعة's passages tab is wired to it. The
+   ministry file elmoasser-passages-prim4.json stays UNWIRED; the v1210 note above still holds. */
 /* per-grade file names: the primary grades were imported under their own names
    (سادسة uses p6), and a couple of tabs have no file for some grades - those tabs are not shown */
 var SRC={
   prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.json',p:'elmoasser-passages-prep1.json',w:'elmoasser-writing-prep1.json',v:'elmoasser-words-prep1.json'},
   prep2:{q:'elmoasser-questions-prep2.json',t:'elmoasser-typed-prep2.json',p:'elmoasser-passages-prep2.json',w:'elmoasser-writing-prep2.json',v:'elmoasser-vocab-prep2.json'},
   prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
-  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4-moasser.json'},
+  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',p:'elmoasser-passages-prim4-moasser.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4-moasser.json'},
   prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
   prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6-moasser.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
 };
@@ -278,7 +281,12 @@ function promptTopic(x){
 function loadJoins(){
   if(JOINREADY) return Promise.resolve();
   JOINREADY=true;
-  var pf=fetch('/elmoasser-passages-p6-moasser.json').then(function(r){return r.json()}).catch(function(){return []});
+  /* v1255: the script index comes from THIS grade's passages file. It used to be hard-wired to
+     سادسة's, which was invisible while سادسة was the only grade with one - رابعة's listening
+     questions would have joined سادسة's scripts. Fall back to سادسة's file only for a grade
+     whose SRC has no passages entry at all. */
+  var PFILE=(SRC[G]&&SRC[G].p)?('/'+SRC[G].p):'/elmoasser-passages-p6-moasser.json';
+  var pf=fetch(PFILE).then(function(r){return r.json()}).catch(function(){return []});
   var qf=(MGFILE?fetch(MGFILE).then(function(r){return r.json()}).catch(function(){return []}):Promise.resolve([]));
   var mf=fetch('/elmoasser-writing-models-p6.json').then(function(r){return r.json()}).catch(function(){return {models:[]}});
   return Promise.all([pf,mf,qf]).then(function(res){
@@ -509,8 +517,12 @@ function render(){
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
-      var trN=rows.filter(function(r){return arr(r.tr).length}).length;
-      h='<div class="sum" style="margin-bottom:10px;font-weight:600">'+rows.length+' قطعة، والترجمة العربية متاحة لـ '+trN+' منها.</div>'+list.map(function(r){
+      /* v1255: two rows in رابعة's file are the Pop Quiz on Pronunciation dictation lists (four
+         words, not prose). They stay in the file because the listening join needs them, but they
+         are not passages, so they are not listed here. Hidden, not removed. */
+      var plist=list.filter(function(r){return !r.word_list});
+      var trN=plist.filter(function(r){return arr(r.tr).length}).length;
+      h='<div class="sum" style="margin-bottom:10px;font-weight:600">'+plist.length+' قطعة، والترجمة العربية متاحة لـ '+trN+' منها.</div>'+plist.map(function(r){
         var en=arr(r.x).map(function(s){return '<p class="en">'+esc(s)+'</p>'}).join('');
         var ar=arr(r.tr).map(function(s){return '<p class="ar">'+esc(s)+'</p>'}).join('');
         var note=r.note?('<div class="meta">'+esc(r.note)+'</div>'):'';
@@ -577,7 +589,12 @@ document.getElementById('out').addEventListener('click',function(e){
 });
 function box_hidden(box){var x=box.querySelector('.scriptbox');return x?x.hidden:true}
 document.querySelector('.tabs button').className='on';
-if(MGFILE){loadJoins().then(function(){render()})}else{render()}
+/* v1255: the joins used to load only for a grade with a merged file, so رابعة's listening rows
+   could never reach a script even once its passages file was wired. They load for any grade
+   that has a script-bearing passages file: سادسة (merged + its own file) and رابعة (its own
+   file). The other grades are left exactly as they were - this is not a general switch. */
+var JOIN_GRADES={prim6:1,prim4:1};
+if(MGFILE||JOIN_GRADES[G]){loadJoins().then(function(){render()})}else{render()}
 </script>
 <script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
 </body></html>
