@@ -340,7 +340,11 @@ function render(){
            سادسة file does, 264 of them). Show it in the file's own words under the item, so a pupil
            reading it does not think the app lost the answer. */
         var noteHtml=r.note?('<div class="meta" style="opacity:.85">ملاحظة: <span dir="ltr" style="display:inline-block;text-align:left">'+esc(r.note)+'</span></div>'):'';
-        return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+
+        /* v1239: where the book prints a model answer for this task, say which page it is on -
+           the model text itself lives on that page, not in the data file, so pointing at it is the
+           honest thing to show a pupil. */
+        var modelHtml=r.model_sb?('<div class="meta" style="opacity:.9">نموذج الإجابة في الكتاب: صفحة '+esc(r.model_sb)+(r.model_title?' · <span dir="ltr">'+esc(r.model_title)+'</span>':'')+'</div>'):'';
+        return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
