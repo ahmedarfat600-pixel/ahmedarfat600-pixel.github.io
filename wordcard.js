@@ -87,15 +87,58 @@
     card = null; hl = null; openWord = '';
   }
 
+  /* Pronunciation is a recorded clip only. The phone's own voice is never used:
+     it is silent on the owner's phone and he asked for it gone. A word with no
+     recording gets no sound button, rather than a button that does nothing. */
+  var CLIPS = {}, clipsLoading = null, player = null;
+  var GRADES = ['prep1', 'prep2', 'prep3', 'prim4', 'prim5', 'prim6'];
+  function loadClips() {
+    if (!clipsLoading) {
+      clipsLoading = Promise.all(GRADES.map(function (g) {
+        return fetch('/words-audio-' + g + '.json', { cache: 'force-cache' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (j) {
+            if (!j) return;
+            for (var k in j) if (!CLIPS[k] && j[k]) CLIPS[k] = j[k];
+          })
+          .catch(function () {});
+      })).then(function () { return CLIPS; });
+    }
+    return clipsLoading;
+  }
+  function clipFor(word) {
+    var w = String(word || '').toLowerCase();
+    if (!w) return null;
+    if (CLIPS[w]) return CLIPS[w];
+    if (IRREG[w] && CLIPS[IRREG[w]]) return CLIPS[IRREG[w]];
+    for (var i = 0; i < SUFFIX.length; i++) {
+      var suf = SUFFIX[i];
+      if (!suf) continue;
+      if (w.length > suf.length + 2 && w.slice(-suf.length) === suf) {
+        var base = w.slice(0, -suf.length);
+        if (CLIPS[base]) return CLIPS[base];
+        if (CLIPS[base + 'e']) return CLIPS[base + 'e'];
+        if (CLIPS[base + 'y']) return CLIPS[base + 'y'];
+      }
+    }
+    if (/ies$/.test(w) && CLIPS[w.slice(0, -3) + 'y']) return CLIPS[w.slice(0, -3) + 'y'];
+    return null;
+  }
   function speak(w) {
     try {
-      if (window.__spk && window.__spk(w)) return;
+      if (window.__spk && window.__spk(w)) return true;
     } catch (e) {}
+    var src = clipFor(w);
+    if (!src) return false;
     try {
-      var u = new SpeechSynthesisUtterance(w);
-      u.lang = 'en-US'; u.rate = .85;
-      speechSynthesis.cancel(); speechSynthesis.speak(u);
-    } catch (e) {}
+      if (!player) player = new Audio();
+      player.pause();
+      player.src = src;
+      player.currentTime = 0;
+      var pr = player.play();
+      if (pr && pr.catch) pr.catch(function () {});
+      return true;
+    } catch (e) { return false; }
   }
 
   var NAMES = ('salma tarek ayman ahmed joury talia maged luxor alexandria giza cairo fayoum aswan ' +
@@ -175,12 +218,19 @@
     var m = document.createElement('div');
     if (ar) { m.className = 'fdwc-ar'; m.textContent = ar; }
     else { m.className = 'fdwc-ar na'; m.textContent = isName(word) ? 'اسم علم' : 'المعنى مش متاح لسه'; }
-    var b = document.createElement('button'); b.className = 'fdwc-play'; b.type = 'button';
-    b.textContent = '🔊 اسمع';
-    card.appendChild(top); card.appendChild(m); card.appendChild(b);
+    card.appendChild(top); card.appendChild(m);
     document.body.appendChild(card);
     x.addEventListener('click', function (ev) { ev.stopPropagation(); close(); });
-    b.addEventListener('click', function (ev) { ev.stopPropagation(); speak(word); });
+    function soundBtn() {
+      if (!card || card.querySelector('.fdwc-play')) return;
+      if (!clipFor(word)) return;
+      var b = document.createElement('button'); b.className = 'fdwc-play'; b.type = 'button';
+      b.textContent = '🔊 اسمع';
+      b.addEventListener('click', function (ev) { ev.stopPropagation(); speak(word); });
+      card.appendChild(b);
+    }
+    soundBtn();
+    loadClips().then(function () { if (card && openWord === word) soundBtn(); });
     card.addEventListener('click', function (ev) { ev.stopPropagation(); });
     loadDict().then(function () {
       if (!card || openWord !== word) return;
@@ -200,9 +250,9 @@
   }, true);
 
   /* load the dictionary up front so the first tap already knows the meaning */
-  if (document.readyState === 'complete') loadDict();
-  else window.addEventListener('load', loadDict);
-  setTimeout(loadDict, 1200);
+  if (document.readyState === 'complete') { loadDict(); loadClips(); }
+  else window.addEventListener('load', function () { loadDict(); loadClips(); });
+  setTimeout(function () { loadDict(); loadClips(); }, 1200);
 
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && card) close(); });
   window.addEventListener('scroll', function () { if (card) close(); }, { passive: true });
