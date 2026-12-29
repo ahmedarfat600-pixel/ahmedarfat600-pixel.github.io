@@ -264,7 +264,7 @@ var renderSeq=0;
      General Exercises, where that resolves to unit plus lesson, and for sample tests, whose section
      is the test's own name).
    - a writing prompt with model_sb reaches the book's model by u plus model_sb plus topic. */
-var SCRIPTIDX=null, MODELIDX=null, JOINREADY=false;
+var SCRIPTIDX=null, TEXTIDX=null, MODELIDX=null, JOINREADY=false;
 function normSec(x){return String(x||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()}
 function loadJoins(){
   if(JOINREADY) return Promise.resolve();
@@ -275,6 +275,7 @@ function loadJoins(){
     var ps=Array.isArray(res[0])?res[0]:((res[0]&&res[0].passages)||[]);
     var ms=(res[1]&&res[1].models)||[];
     SCRIPTIDX=ps.filter(function(p){return /listen/i.test(String(p.section||'')+String(p.t||''))||/script/i.test(String(p.t||''))});
+    TEXTIDX=ps.filter(function(p){return SCRIPTIDX.indexOf(p)<0});
     MODELIDX=ms;
   });
 }
@@ -290,6 +291,15 @@ function scriptsFor(r){
     if(!ps) return false;
     return sec.indexOf(ps)===0||ps.indexOf(sec)===0;
   });
+}
+/* v1247: a comprehension item on a lesson's reading text gets that text when no listening script
+   matches - same rule as the scripts: exactly one candidate or nothing. Two candidates on a page
+   (unit 5 Skills) means no button rather than the wrong text. */
+function textFor(r){
+  if(!TEXTIDX) return null;
+  if(!/reading|listen/i.test(String(r.section||''))) return null;
+  var c=TEXTIDX.filter(function(p){return String(p.u)===String(r.u)&&String(p.l)===String(r.l)});
+  return c.length===1?c[0]:null;
 }
 function modelFor(r){
   if(!MODELIDX||!r.model_sb) return null;
@@ -402,6 +412,11 @@ function render(){
         var noteHtml=pupil?('<div class="meta" style="opacity:.85">'+esc(pupil)+'</div>'):'';
         /* the script the question listens to, opened from where the pupil meets the question */
         var sc=scriptsFor(r);
+        var tx=sc.length?null:textFor(r);
+        var txHtml=tx?('<div style="margin-top:8px"><button type="button" class="scriptbtn" style="font:inherit;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit">اقرأ نص الدرس</button>'+
+          '<div class="scriptbox" hidden style="margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:9px 11px"><div class="meta">'+esc(tx.t||'')+(tx.sb?' · صفحة '+esc(tx.sb):'')+'</div>'+
+          arr(tx.x).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
+          arr(tx.tr).map(function(x){return '<p class="ar" style="margin:4px 0 0;color:var(--mut)">'+esc(x)+'</p>'}).join('')+'</div></div>'):'';
         var scHtml=sc.length?('<div style="margin-top:8px"><button type="button" class="scriptbtn" style="font:inherit;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit">اقرأ نص الاستماع</button>'+
           sc.map(function(p){return '<div class="scriptbox" hidden style="margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:9px 11px"><div class="meta">'+esc(p.t||'')+(p.sb?' · صفحة '+esc(p.sb):'')+'</div>'+
             arr(p.x).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
@@ -410,7 +425,7 @@ function render(){
         var modelHtml=mm?('<div style="margin-top:8px;border:1px solid var(--acc);border-radius:10px;padding:9px 11px"><div class="meta" style="font-weight:700">نموذج الإجابة من الكتاب'+(mm.sb?' · صفحة '+esc(mm.sb):'')+'</div>'+
           arr(mm.model).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
           (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
-        return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+
+        return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+txHtml+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
