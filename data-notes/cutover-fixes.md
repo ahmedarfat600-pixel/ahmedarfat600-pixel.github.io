@@ -21,3 +21,11 @@ left untouched (the parent's instruction: no edits to the minified bundle, fixes
 ## Cutover list — added 2026-12-29
 - The grade constant in assets/style-6c3a3b76.js (dt) feeds the sign-up chips, the «إنت في سنة كام؟» step, the teacher student editor, the leaderboard filter and homework targeting. It is NOT the only place grade names live: the navigation grade strip is a separate list and still shows four grades. When رابعة/خامسة screens exist, adding those grades is TWO edits in his bundle, not one.
 - Chips for a grade must only ship in the same pass as that grade's screens: a chip that opens an empty shell was proved live (2026-12-29, #/prim4, page height 844, no content) and reverted.
+
+## prim4 screen pass — state 2026-12-29 11:00
+Built and tested locally only (never shipped past a wrong-content version that was reverted within minutes):
+- Cloned his prim6 family inside main-5d22f673.js: K6M→K4M, KPP→K4PP, K6W→K4W, K6X→K4X, K6H→K4H, K6→K4 with P6W/P6X/P6PP replaced by P4W/P4X/P4PP, and routes /prim4, /prim4/words, /prim4/passages, /prim4/exam.
+- Data: P4W from words-prim4.json (209 cards, 7 units: 1-6 plus «ملحق (بدون وحدة)»), P4X from elmoasser-questions-prim4.json (1,141 MCQs with options), P4PP from elmoasser-passages-prim4.json (37 passages).
+- Work-in-progress bundle saved here as prim4-bundle-wip.txt (rename to assets/main-<hash>.js to use).
+- What still fails: the passages page renders a سادسة passage body («Last summer my family visited Luxor») although P4PP contains no such text, and the unit strip on the words page labels the 7th unit «القصة». Something in that path still reads the p6 constants - trace it before the next attempt. The games route throws (K6G needs more than P6W) and timed/sheet engines have no p4 map, so this pass carried hub + words + passages + exam only.
+- Grades prep1/prep2/prep3/prim6 stayed byte-identical throughout (md5 dadfacb7 / 83afb9a7 / 558bb126 / 60ee7125 before and after).
