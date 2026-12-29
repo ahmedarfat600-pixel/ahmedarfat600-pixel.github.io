@@ -3,7 +3,7 @@ function fix(n){var v=n.nodeValue;if(!v)return;var o=v.replace(RE,function(m){re
 function walk(r){if(r.nodeType===3){fix(r);return}var t=document.createTreeWalker(r,4,null),a=[],q;while(q=t.nextNode())a.push(q);a.forEach(fix)}
 function go(){walk(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="characterData")fix(m.target);else m.addedNodes.forEach(function(a){if(a.nodeType===1||a.nodeType===3)walk(a)})})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
 if(document.body)go();else document.addEventListener("DOMContentLoaded",go)}catch(e){}})();</script>
-<script defer src="/assets/fd-wordpic.js?v=3"></script>
+<script defer src="/assets/fd-wordpic.js?v=4"></script>
 <script defer src="/wordcard.js?v=2"></script><script type="module" crossorigin src="/assets/main-d2eebb9c.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/style-6c3a3b76.js">
   <link rel="stylesheet" crossorigin href="/assets/style-f6b0d81d.css">
