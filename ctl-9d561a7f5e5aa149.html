@@ -1,31 +1,4 @@
-<!doctype html><html lang="ar" dir="rtl"><head><script>if(location.hostname==='faslna-eg-2027.web.app'){location.replace('https://faslna-eg-2027.firebaseapp.com'+location.pathname+location.search+location.hash)}</script><meta charset="utf-8"><script>try{var d=localStorage.getItem("faslna-dark");if(d===null)d=matchMedia("(prefers-color-scheme: dark)").matches?"1":"0";if(d==="1")document.documentElement.classList.add("dark")}catch(e){}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7c5cd6"><meta name="robots" content="noindex,nofollow"><title>لوحة التحكم</title><script>
-/* firestore read/write batching: site docs cached a day, progress writes debounced */
-(function(){
-var DAY=864e5;
-function key(p){return 'fc:'+p}
-window.__fcSub=function(Y,path,cb){
-  var v=null,has=false,t=0;
-  try{var j=JSON.parse(localStorage.getItem(key(path))||'null');if(j&&j.has){v=j.v;has=true;t=j.t||0}}catch(e){}
-  if(has&&Date.now()-t<DAY){try{cb(v)}catch(e){}return function(){}}
-  try{return Y.sub(path,function(x){try{localStorage.setItem(key(path),JSON.stringify({v:x,has:true,t:Date.now()}))}catch(e){};cb(x)},function(){if(has){try{cb(v)}catch(e){}}})}catch(e){return function(){}}
-};
-window.__fcSubAdmin=function(Y,path,cb){
-  try{var s=JSON.parse(localStorage.getItem('loc:session')||'null');if(s&&String(s.uid||'').indexOf('local-')===0)return function(){}}catch(e){}
-  return window.__fcSub(Y,path,cb);
-};
-var Q={},T=null,lastY=null;
-function flush(){if(!lastY)return;var ks=Object.keys(Q);for(var i=0;i<ks.length;i++){var p=ks[i],val=Q[p];delete Q[p];try{lastY.set(p,val)}catch(e){}}}
-window.__fcSet=function(Y,path,val){lastY=Y;Q[path]=val;if(T)clearTimeout(T);T=setTimeout(flush,4000);return Promise.resolve()};
-window.addEventListener('pagehide',flush);
-document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')flush()});
-})();
-</script>
-  <!-- ctl-BcxCPmxk.js imports ./style-cb564a76.js, which no longer exists in assets/.
-       The current shared chunk is style-1e914d46.js (same export names c,j,C,u,F,A that
-       ctl imports, and the chunk main-b63737c1.js uses), so map the old name onto it.
-       Stylesheet likewise points at the current style-90398f2f.css used by index.html. -->
-  <script type="importmap">{"imports":{"/assets/style-cb564a76.js":"/assets/style-1e914d46.js"}}</script>
-  <script type="module" crossorigin src="/assets/ctl-BcxCPmxk.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/style-1e914d46.js">
-  <link rel="stylesheet" crossorigin href="/assets/style-90398f2f.css">
+<!doctype html><html lang="ar" dir="rtl"><head><script>if(location.hostname==='faslna-eg-2027.web.app'){location.replace('https://faslna-eg-2027.firebaseapp.com'+location.pathname+location.search+location.hash)}</script><meta charset="utf-8"><script>try{var d=localStorage.getItem("faslna-dark");if(d===null)d=matchMedia("(prefers-color-scheme: dark)").matches?"1":"0";if(d==="1")document.documentElement.classList.add("dark")}catch(e){}</script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7c5cd6"><meta name="robots" content="noindex,nofollow"><title>لوحة التحكم</title>  <script type="module" crossorigin src="/assets/ctl-BcxCPmxk.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/style-cb564a76.js">
+  <link rel="stylesheet" crossorigin href="/assets/style-c20fd60d.css">
 </head><body><div id="root"></div></body></html>
