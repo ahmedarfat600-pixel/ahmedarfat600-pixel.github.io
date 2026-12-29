@@ -264,19 +264,22 @@ var renderSeq=0;
      General Exercises, where that resolves to unit plus lesson, and for sample tests, whose section
      is the test's own name).
    - a writing prompt with model_sb reaches the book's model by u plus model_sb plus topic. */
-var SCRIPTIDX=null, TEXTIDX=null, MODELIDX=null, JOINREADY=false;
+var SCRIPTIDX=null, TEXTIDX=null, MODELIDX=null, MROWS=null, JOINREADY=false;
 function normSec(x){return String(x||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()}
 function loadJoins(){
   if(JOINREADY) return Promise.resolve();
   JOINREADY=true;
   var pf=fetch('/elmoasser-passages-p6-moasser.json').then(function(r){return r.json()}).catch(function(){return []});
+  var qf=(MGFILE?fetch(MGFILE).then(function(r){return r.json()}).catch(function(){return []}):Promise.resolve([]));
   var mf=fetch('/elmoasser-writing-models-p6.json').then(function(r){return r.json()}).catch(function(){return {models:[]}});
-  return Promise.all([pf,mf]).then(function(res){
+  return Promise.all([pf,mf,qf]).then(function(res){
     var ps=Array.isArray(res[0])?res[0]:((res[0]&&res[0].passages)||[]);
     var ms=(res[1]&&res[1].models)||[];
     SCRIPTIDX=ps.filter(function(p){return /listen/i.test(String(p.section||'')+String(p.t||''))||/script/i.test(String(p.t||''))});
     TEXTIDX=ps.filter(function(p){return SCRIPTIDX.indexOf(p)<0});
     MODELIDX=ms;
+    var mr=Array.isArray(res[2])?res[2]:((res[2]&&res[2].rows)||[]);
+    MROWS=mr.map(function(r){try{return typeof normRow==='function'?normRow(r):r}catch(e){return r}});
   });
 }
 function scriptsFor(r){
@@ -294,6 +297,22 @@ function scriptsFor(r){
   var sec=normSec(r.section);
   function pref(p){var ps=normSec(p.section);return !!ps&&(sec.indexOf(ps)===0||ps.indexOf(sec)===0)}
   if(byPage.length>1){var t=byPage.filter(pref);return t.length===1?t:[]}
+  /* v1252: the question row's own page rarely carries the script - the lesson's TEXT row does.
+     So cross to it: the text rows of the same unit and section give their printed pages, and the
+     script must be exactly one across those pages. Unit 3 page 129 and unit 4 page 159 have no
+     script in the file and still get none. */
+  if(MROWS){
+    var pages={};
+    MROWS.forEach(function(p){
+      if((p.kind||p.t)!=='text') return;
+      if(String(p.u)!==String(r.u)) return;
+      if(!pref(p)) return;
+      if(p.sb) pages[String(p.sb)]=1;
+    });
+    var cross=SCRIPTIDX.filter(function(p){return String(p.u)===String(r.u)&&pages[String(p.sb)]});
+    if(cross.length===1) return cross;
+    if(cross.length>1) return [];
+  }
   var f=SCRIPTIDX.filter(function(p){return String(p.u)===String(r.u)&&pref(p)});
   return f.length===1?f:[];
 }
@@ -316,6 +335,23 @@ function modelFor(r){
      topic matches none of them used to get cands[0] - a real model, from the right page, for a
      different task. A prompt with the wrong model is worse than a prompt with none. */
   return hit.length?hit[0]:null;
+}
+/* v1252: a writing prompt on the كتابة tab reaches the book's model the same way the questions
+   tab does - through the merged prompt for its unit and printed page (exactly one, or nothing),
+   then unit + the model's page + topic. Nothing here replaces the tab's own 49 rows: a row that
+   already carries the book's model keeps it, a row that resolves gets the model added, and a row
+   that resolves to nothing keeps the honest «الكتاب مش حاطط نموذج للإجابة دي» line. */
+function modelForWriting(r){
+  if(!MODELIDX||!MROWS) return null;
+  var cands=MROWS.filter(function(p){return (p.kind||p.t)==='writing_prompt'&&String(p.u)===String(r.u)&&String(p.sb)===String(r.sb)});
+  if(cands.length!==1) return null;
+  var p=cands[0];
+  if(!p.model_sb) return null;
+  var t=normSec(p.model_title||'');
+  var ms=MODELIDX.filter(function(m){return String(m.u)===String(p.u)&&String(m.sb)===String(p.model_sb)});
+  if(ms.length===1) return ms[0];
+  var hit=ms.filter(function(m){return normSec(m.topic)&&t&&(t.indexOf(normSec(m.topic))>=0||normSec(m.topic).indexOf(t)>=0)});
+  return hit.length===1?hit[0]:null;
 }
 function render(){
   var mine=++renderSeq;
@@ -449,9 +485,13 @@ function render(){
       h=list.map(function(r){
         var m=arr(r.model).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
         var el2=arr(r.elements).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
+        var jm=modelForWriting(r);
+        var jmHtml=(!m&&jm)?('<div class="model"><div class="meta" style="font-weight:700">نموذج الإجابة من الكتاب'+(jm.sb?' · صفحة '+esc(jm.sb):'')+'</div>'+
+          arr(jm.model).map(function(s){return '<p dir="ltr" style="text-align:left">'+esc(s)+'</p>'}).join('')+
+          (jm.guided?'<div class="meta">'+esc(jm.guided)+'</div>':'')+'</div>'):'';
         return '<div class="item"><div class="q">'+esc(r.prompt)+(r.words?' <span class="meta">('+esc(r.words)+' كلمة)</span>':'')+'</div>'+
           (el2?('<div class="model"><b>العناصر:</b>'+el2+'</div>'):'')+
-          (m?('<div class="model">'+m+'</div>'):'<div class="meta">الكتاب مش حاطط نموذج للإجابة دي</div>')+
+          (m?('<div class="model">'+m+'</div>'):(jmHtml||'<div class="meta">الكتاب مش حاطط نموذج للإجابة دي</div>'))+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else {
