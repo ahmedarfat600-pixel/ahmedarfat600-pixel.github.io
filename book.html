@@ -402,6 +402,10 @@ function render(){
   var pre=(cur==='v')?gradeList():Promise.resolve(null);
   pre.then(function(){return load(cur)}).then(function(rows){
     if(mine!==renderSeq) return;
+    /* v1255: on the passages tab the two Pop Quiz dictation word lists are not passages, so they
+       are dropped here - which keeps the header count and the list showing the same number. They
+       stay in the file and in the script index, which is fetched separately. */
+    if(cur==='p') rows=rows.filter(function(r){return !r.word_list});
     var z=rows.filter(function(r){return key0(r)==='u0'});
     u0label=(z.length&&z.every(function(r){return /^MA/i.test(String(r.sb||''))}))?'تدريبات كتاب الوزارة':'بدون وحدة';
     var nm={}; rows.forEach(function(r){var n=storyName(r);if(n)nm[n]=1});
