@@ -75,3 +75,12 @@ Conclusion for the morning report: MCQ coverage is broad; the written-answer dim
 - The header counted every distinct `u` as a unit, so reviews/stories (7, 8, 10) and no-unit rows inflated it: تانية showed 10 units, تالتة 9, سادسة 7. Now only units 1-6 count; rows with a review/story number go to «مراجعات وقصص» and rows with no unit to «ملحق (بدون وحدة)». Both stay on the screen and in the total; neither counts as a unit.
 - Live counts (guest, 390, both themes): أولى إعدادي 6 units / 1,347 words / no extras / card 743 · تانية 6 / 599 / مراجعات 109 + ملحق 14 / card 689 · تالتة 6 / 615 / 100 + 33 / card 604 · أولى ابتدائي 6 / 173 / – / no card · تانية ابتدائي 6 / 102 / – / no card · تالتة ابتدائي 6 / 96 / – / no card · رابعة 6 / 209 / ملحق 56 / card 694 · خامسة 6 / 619 / – / card 866 · سادسة 6 / 824 / ملحق 94 / card 574.
 - The two numbers are two different lists and each screen now says which: the grade card counts the المعاصر vocabulary file («كلمة في كتاب المعاصر»), the words page counts the grade's word list («قائمة كلمات الصف»). أولى وتانية وتالتة ابتدائي have no card figure (their grade route is the words screen).
+
+## Reachability: تانية وتالتة إعدادي's book screen (v1242)
+- Both grade pages now carry the same «كتاب المعاصر» link رابعة has. Verified cold, both themes, 390: /book?g=prep2 opens populated (أسئلة الاختيار 641 items, 9 sections) and /book?g=prep3 opens populated (834 items, 8 sections). All six grades with a book screen can now reach it from their grade page.
+
+## Decision for the morning report: رابعة's drill list vs the book's vocabulary
+- رابعة's drill list (`words-prim4.json`) holds 209 words; the المعاصر vocabulary file behind the book screen's كلمات tab holds 694. Two screens, two sizes, and neither says so.
+- The right shape is to build the drill list from the book's 694 rows, but it is **not a data swap**: the drill screen is what the word cards and the recorded audio were built on, so the 485 words without a recording would arrive as silent cards, and «كل الصوت شغال» is one of his conditions.
+- Size of the audio job: 485 clips at the existing average (6,013 bytes per clip on رابعة's current set) ≈ **2.9 MB**, plus generation and the same Ava pipeline check.
+- For him, in one line: the drill list covers 209 of the book's 694 words; extending it means recording the rest, about 2.9 MB of audio, not just adding rows.
