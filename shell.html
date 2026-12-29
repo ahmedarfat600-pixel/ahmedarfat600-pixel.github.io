@@ -89,7 +89,7 @@ var GFILES={prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.j
  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4-moasser.json'},
  prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
  prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}};
-var GLABEL={q:'سؤال اختيار',t:'تمرين مكتوب',p:'قطعة',w:'كتابة',v:'كلمة'};
+var GLABEL={q:'سؤال اختيار',t:'تمرين مكتوب',p:'قطعة',w:'كتابة',v:'كلمة في كتاب المعاصر'};
 /* the sections each grade actually has. This is not one list for everybody: the old app only has
    a grammar screen for prep1, and has no sub-routes at all for prim4/prim5, so a uniform list
    linked pupils to routes that do not exist. Only real routes are listed here. */
@@ -166,14 +166,35 @@ function speak(w){
 }
 function renderWords(){
   var rows=W.rows, unit=W.unit;
+  /* v1241: the book has six units. Rows that carry a review or a story number (7, 8, 10 ...) are
+     the book's vocabulary too, but they are not units, and a word with no unit is not a unit either.
+     So the header counts real units only, and the extras sit in their own named groups - nothing is
+     dropped and nothing inflates the unit count. */
+  function grp(r){
+    var u=r.u;
+    if(u===null||u===undefined||u===''||+u===0) return 'extra';
+    if(+u>=1&&+u<=6) return 'u'+u;
+    return 'rev';
+  }
   var per={},order=[];
-  rows.forEach(function(r){var k=String(r.u==null?'0':r.u);if(!per[k]){per[k]=0;order.push(k)}per[k]++});
-  order.sort(function(a,b){return (+a)-(+b)});
-  var list=rows.filter(function(r){return unit==='all'||String(r.u==null?'0':r.u)===unit});
-  var ulab=function(k){return k==='0'?'بدون وحدة':'وحدة '+k};
-  var sum=NAMES[W.grade]+': '+rows.length+' كلمة · '+order.length+' وحدات · '+order.map(function(k){return ulab(k)+': '+per[k]}).join(' · ');
-  var chips='<button type="button" data-u="all" class="'+(unit==='all'?'on':'')+'" style="font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;margin:0 0 6px 6px">كل الوحدات</button>'+
-    order.map(function(k){return '<button type="button" data-u="'+k+'" style="font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;margin:0 0 6px 6px">'+ulab(k)+' · '+per[k]+'</button>'}).join('');
+  rows.forEach(function(r){var k=grp(r);if(!per[k]){per[k]=0;order.push(k)}per[k]++});
+  var units=order.filter(function(k){return /^u\d/.test(k)}).sort(function(a,b){return (+a.slice(1))-(+b.slice(1))});
+  var extras=order.filter(function(k){return k!=='extra'&&!/^u\d/.test(k)});
+  var list=rows.filter(function(r){return unit==='all'||grp(r)===unit});
+  var lab=function(k){
+    if(/^u\d/.test(k)) return 'وحدة '+k.slice(1);
+    if(k==='rev') return 'مراجعات وقصص';
+    return 'ملحق (بدون وحدة)';
+  };
+  var parts=units.map(function(k){return lab(k)+': '+per[k]});
+  extras.forEach(function(k){parts.push(lab(k)+': '+per[k])});
+  if(per['extra']) parts.push(lab('extra')+': '+per['extra']);
+  var sum='قائمة كلمات الصف: '+rows.length+' كلمة · '+units.length+' وحدات · '+parts.join(' · ');
+  var chip=function(k,on,txt){return '<button type="button" data-u="'+k+'" class="'+(on?'on':'')+'" style="font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;margin:0 0 6px 6px">'+txt+'</button>'};
+  var chips=chip('all',unit==='all','كل الكلمات · '+rows.length)+
+    units.map(function(k){return chip(k,unit===k,lab(k)+' · '+per[k])}).join('')+
+    extras.map(function(k){return chip(k,unit===k,lab(k)+' · '+per[k])}).join('')+
+    (per['extra']?chip('extra',unit==='extra',lab('extra')+' · '+per['extra']):'');
   var noAudio=rows.filter(function(r){return !W.audio[(r.en||r.word||'').trim()]});
   var noAudioNote=noAudio.length?('<div class="note" style="margin-bottom:10px;font-size:13px">'+noAudio.length+' كلمة من غير تسجيل صوتي (بتتنطق بصوت الجهاز): '+noAudio.map(function(r){return esc(r.en||r.word||'')}).join(' · ')+'</div>'):'';
   var cards=list.map(function(r,i){return '<button type="button" class="wcard" data-w="'+esc(r.en||r.word||'')+'" style="display:block;width:100%;text-align:right;font:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:7px;color:inherit;cursor:pointer"><b style="font-size:16px">'+esc(r.en||r.word||'')+'</b>'+(r.ar?'<span style="color:var(--mut);font-size:14px;margin-right:8px">'+esc(r.ar)+'</span>':'')+'</button>'}).join('');
