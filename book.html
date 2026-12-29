@@ -186,6 +186,22 @@ function cleanAns(a){
 /* v1208: the primary grades' files were built with their own field names and some of them
    wrap their rows in an object. Map the aliases onto the shape this screen reads; the files
    themselves are not touched. */
+/* v1240: what a pupil reads where the book prints no answer, said in Arabic and said as a fact
+   about the book. Derived from the file's own note, never invented: each branch below is a claim the
+   note itself makes. */
+function pupilNote(r){
+  if(!r) return '';
+  if(r.model_sb) return 'النموذج مطبوع في الكتاب، صفحة '+r.model_sb+(r.model_title?' · '+r.model_title:'')+'.';
+  var n=String(r.note||'').toLowerCase();
+  if(!n.trim()) return '';
+  if(/^ab$/.test(n.trim())||/^sb[;:]/.test(n.trim())) return '';
+  if(/listening/.test(n)) return 'سؤال استماع: نص الاستماع مطبوع في آخر الكتاب، ومفيش مفتاح مطبوع للسؤال.';
+  if(/worked example/.test(n)) return 'الإجابة دي مثال محلول في الكتاب.';
+  if(/reading text/.test(n)) return 'ده نص القراءة اللي في الصفحة، والأسئلة اللي تحته.';
+  if(/ours|teacher-side|recorded here|not the book/.test(n)) return 'الإجابة دي اجتهاد من المدرس، مش مطبوعة في الكتاب.';
+  if(/no key|no answer|empty/.test(n)) return 'الكتاب مش مطبوع فيه مفتاح للسؤال ده.';
+  return '';
+}
 function normRow(r){
   if(!r||typeof r!=='object') return r;
   if(!r.x&&r.text) r.x=[r.text];
@@ -336,14 +352,13 @@ function render(){
         } else {
           qHtml='<div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>';
         }
-        /* v1236: a written row may carry a note saying why its answer line is blank (the merged
-           سادسة file does, 264 of them). Show it in the file's own words under the item, so a pupil
-           reading it does not think the app lost the answer. */
-        var noteHtml=r.note?('<div class="meta" style="opacity:.85">ملاحظة: <span dir="ltr" style="display:inline-block;text-align:left">'+esc(r.note)+'</span></div>'):'';
-        /* v1239: where the book prints a model answer for this task, say which page it is on -
-           the model text itself lives on that page, not in the data file, so pointing at it is the
-           honest thing to show a pupil. */
-        var modelHtml=r.model_sb?('<div class="meta" style="opacity:.9">نموذج الإجابة في الكتاب: صفحة '+esc(r.model_sb)+(r.model_title?' · <span dir="ltr">'+esc(r.model_title)+'</span>':'')+'</div>'):'';
+        /* v1240: a note on this screen is read by a pupil, not by us. The file's notes are provenance
+           written for the build - they talk about files, scripts and what is "ours" - so the screen
+           says the same fact in Arabic and says nothing about where it came from. Anything it cannot
+           state as a plain fact about the book shows nothing rather than a guess. */
+        var pupil=pupilNote(r);
+        var noteHtml=pupil?('<div class="meta" style="opacity:.85">'+esc(pupil)+'</div>'):'';
+        var modelHtml='';
         return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
