@@ -280,6 +280,9 @@ function loadJoins(){
     MODELIDX=ms;
     var mr=Array.isArray(res[2])?res[2]:((res[2]&&res[2].rows)||[]);
     MROWS=mr.map(function(r){try{return typeof normRow==='function'?normRow(r):r}catch(e){return r}});
+    /* v1252: the list is drawn before these fetches land, so redraw once they are in. Without this
+       the joins are loaded but never shown - which is exactly what the screen was doing. */
+    try{if(typeof render==='function')render()}catch(e){}
   });
 }
 function scriptsFor(r){
