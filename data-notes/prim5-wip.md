@@ -41,3 +41,18 @@ Subtitle lists only what exists. No games until the games screen ships.
 ## Gate
 Leak test with prim4 AND prim6 forbidden strings on every prim5 route (two neighbours now), plus
 the existing five grades byte-identical before/after at 390 light and dark.
+
+## Decisions from main (2026-12-29 15:27)
+- Colour: **hub-yellow**, not pink. Pink on a grade tile reads as a girls' grade in this context.
+  If yellow collides with something already on the home, pick the next neutral from his palette and
+  say which and why in the report.
+- No games route and no games word for خامسة, confirmed; recorded in the cutover list so the games
+  commit adds رابعة and خامسة in one pass.
+
+## Before cloning: find the third closed-over constant
+Both of رابعة's leaks came from a prim6 component reading something we had not cloned:
+1. the passages ternary falling through to prep3's data, and
+2. `P6TR` carrying the passage bodies separately from `P6PP`, so the bodies stayed سادسة's.
+So, before copying anything: for each of K6M, K6PP, K6W, K6X, K6H, K6 and the exam/words engines they
+call, list every constant and helper it closes over, and check each one has a K5/P5 counterpart.
+Do this by reading the components, not by finding out on the live site.
