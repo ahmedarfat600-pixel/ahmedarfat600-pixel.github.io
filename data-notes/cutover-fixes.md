@@ -29,3 +29,6 @@ Built and tested locally only (never shipped past a wrong-content version that w
 - Work-in-progress bundle saved here as prim4-bundle-wip.txt (rename to assets/main-<hash>.js to use).
 - What still fails: the passages page renders a سادسة passage body («Last summer my family visited Luxor») although P4PP contains no such text, and the unit strip on the words page labels the 7th unit «القصة». Something in that path still reads the p6 constants - trace it before the next attempt. The games route throws (K6G needs more than P6W) and timed/sheet engines have no p4 map, so this pass carried hub + words + passages + exam only.
 - Grades prep1/prep2/prep3/prim6 stayed byte-identical throughout (md5 dadfacb7 / 83afb9a7 / 558bb126 / 60ee7125 before and after).
+
+## Copy that must change with the screens — added 2026-12-29 (afternoon)
+- **Games on رابعة.** رابعة has no games screen (the cloned games component throws). Its home tile subtitle and its own screen line therefore say only what exists: كلمات، قطع قراءة، كروت الكلمات، امتحان تجريبي. When رابعة's games screen ships, «ألعاب» goes back into BOTH lines in the same commit — same rule as the chip and the nav strip. Checked the other grades at the same time: تانية/تالتة/سنة ستة all have ألعاب الوحدة, so their wording is true, and سنة ستة's screen uses the same sentence رابعة used to use, correctly.
