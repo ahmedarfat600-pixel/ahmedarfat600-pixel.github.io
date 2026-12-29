@@ -56,3 +56,33 @@ Both of رابعة's leaks came from a prim6 component reading something we had 
 So, before copying anything: for each of K6M, K6PP, K6W, K6X, K6H, K6 and the exam/words engines they
 call, list every constant and helper it closes over, and check each one has a K5/P5 counterpart.
 Do this by reading the components, not by finding out on the live site.
+
+## Enumeration done (2026-12-29 15:52) — what each prim6 component closes over
+Read out of the bundle, not guessed:
+
+| component | what it is | grade-specific things it closes over |
+|---|---|---|
+| `K6` | subnav + route switch (`{v}`) | none itself; it *mounts* the others and ends with `<js grade="prim6"/>` |
+| `K6M` | unit chips | `P6W` |
+| `K6P` | one unit card | `P6W` row passed as prop |
+| `K6W` | words screen | `P6W`, `K6M`, `K6P`, `Oe` |
+| `K6X` | exam screen | `P6X`, `P6W`, `KLQ`, `V` |
+| `K6H` | hub screen | `P6W`, `K6P` |
+| `K6G` | games | `P6W` — throws on another grade's data, so no games route for خامسة |
+| `KPP` | passages screen (shared) | `P6PP`/`P2PP`/`P3PP` chosen by its `g` prop |
+
+رابعة's clone solved the passages problem by making `K4PP` ignore its `g` prop entirely and use
+`const L=P4PP`. خامسة does the same with `P5PP`. (Note: `K4` still passes `g:"p6"` to `K4PP` — vestigial
+and harmless, but do not copy that prop into `K5`.)
+
+Shared helpers every one of these uses, and which must NOT be cloned: `D`, `$`, `E`, `L`, `h`, `V`,
+`KLQ`, `Oe`, `js`.
+
+## Data shapes to generate (same transforms رابعة used)
+- `P5W` = `words-prim5.json` (619 rows, `{en,ar,u,l}`) grouped by `u` into
+  `[{n, color, title:"Unit N", titleAr:"الوحدة …", words:[{en,ar}]}]`.
+- `P5X` = `elmoasser-questions-prim5.json` (1,431 rows) → `[{u:Number, q, o:[…], a:Number}]`.
+  Careful: in the JSON, `o` is a *string* holding a Python list and `a` is a string. Both need parsing.
+- `P5PP` = `elmoasser-passages-prim5.json` (111 rows, with `tr`) → `[{u, l, t, sb, k:"Reading", x:[…], g:[[word,ar],…]}]`.
+Unit spread to check after generating: words 1:119 2:130 3:135 4:70 5:120 6:45; questions
+1:238 2:246 3:308 4:233 5:303 6:95 (+8 with u 0); passages 1:21 2:20 3:21 4:20 5:25 6:4.
