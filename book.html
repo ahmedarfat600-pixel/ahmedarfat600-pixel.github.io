@@ -189,9 +189,10 @@ function cleanAns(a){
 /* v1240: what a pupil reads where the book prints no answer, said in Arabic and said as a fact
    about the book. Derived from the file's own note, never invented: each branch below is a claim the
    note itself makes. */
-function pupilNote(r){
+function pupilNote(r,hasModel){
   if(!r) return '';
-  if(r.model_sb) return 'النموذج مطبوع في الكتاب، صفحة '+r.model_sb+(r.model_title?' · '+r.model_title:'')+'.';
+  if(r.model_sb&&!hasModel) return 'النموذج مطبوع في الكتاب، صفحة '+r.model_sb+(r.model_title?' · '+r.model_title:'')+'.';
+  if(r.model_sb&&hasModel) return '';
   var n=String(r.note||'').toLowerCase();
   if(!n.trim()) return '';
   if(/^ab$/.test(n.trim())||/^sb[;:]/.test(n.trim())) return '';
@@ -396,7 +397,8 @@ function render(){
            written for the build - they talk about files, scripts and what is "ours" - so the screen
            says the same fact in Arabic and says nothing about where it came from. Anything it cannot
            state as a plain fact about the book shows nothing rather than a guess. */
-        var pupil=pupilNote(r);
+        var mmEarly=modelFor(r);
+        var pupil=pupilNote(r,!!mmEarly);
         var noteHtml=pupil?('<div class="meta" style="opacity:.85">'+esc(pupil)+'</div>'):'';
         /* the script the question listens to, opened from where the pupil meets the question */
         var sc=scriptsFor(r);
@@ -404,7 +406,7 @@ function render(){
           sc.map(function(p){return '<div class="scriptbox" hidden style="margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:9px 11px"><div class="meta">'+esc(p.t||'')+(p.sb?' · صفحة '+esc(p.sb):'')+'</div>'+
             arr(p.x).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
             arr(p.tr).map(function(x){return '<p class="ar" style="margin:4px 0 0;color:var(--mut)">'+esc(x)+'</p>'}).join('')+'</div>'}).join('')+'</div>'):'';
-        var mm=modelFor(r);
+        var mm=mmEarly;
         var modelHtml=mm?('<div style="margin-top:8px;border:1px solid var(--acc);border-radius:10px;padding:9px 11px"><div class="meta" style="font-weight:700">نموذج الإجابة من الكتاب'+(mm.sb?' · صفحة '+esc(mm.sb):'')+'</div>'+
           arr(mm.model).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
           (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
