@@ -284,13 +284,18 @@ function scriptsFor(r){
   /* only a listening item gets a script: a vocabulary MCQ sitting in the same section must not
      sprout a «اقرأ نص الاستماع» button */
   if(!/listen/i.test(String(r.q||'')+' '+String(r.tag||'')+' '+String(r.section||''))) return [];
+  /* v1251: the key is unit plus PRINTED PAGE. Measured on the merged set: 27 of 28 listening
+     groups resolve to exactly one script by unit+page, while the section prefix resolves almost
+     nothing (the book's sections say «Lesson 1 - Listening and Reading - …», the passage file's
+     sections say the unit or story heading). Section prefix stays as a tiebreak only, and the
+     rule stays exactly-one-or-nothing: unit 3 page 129 has no script in the file and gets none. */
+  var byPage=SCRIPTIDX.filter(function(p){return String(p.u)===String(r.u)&&String(p.sb)===String(r.sb)});
+  if(byPage.length===1) return byPage;
   var sec=normSec(r.section);
-  return SCRIPTIDX.filter(function(p){
-    if(String(p.u)!==String(r.u)) return false;
-    var ps=normSec(p.section);
-    if(!ps) return false;
-    return sec.indexOf(ps)===0||ps.indexOf(sec)===0;
-  });
+  function pref(p){var ps=normSec(p.section);return !!ps&&(sec.indexOf(ps)===0||ps.indexOf(sec)===0)}
+  if(byPage.length>1){var t=byPage.filter(pref);return t.length===1?t:[]}
+  var f=SCRIPTIDX.filter(function(p){return String(p.u)===String(r.u)&&pref(p)});
+  return f.length===1?f:[];
 }
 /* v1247: a comprehension item on a lesson's reading text gets that text when no listening script
    matches - same rule as the scripts: exactly one candidate or nothing. Two candidates on a page
@@ -307,7 +312,10 @@ function modelFor(r){
   var cands=MODELIDX.filter(function(m){return String(m.u)===String(r.u)&&String(m.sb)===String(r.model_sb)});
   if(cands.length<=1) return cands[0]||null;
   var hit=cands.filter(function(m){return normSec(m.topic)&&t&&(t.indexOf(normSec(m.topic))>=0||normSec(m.topic).indexOf(t)>=0)});
-  return hit[0]||cands[0];
+  /* v1251: no near-match fallback. Pages 272-274 carry four or five models each, so a prompt whose
+     topic matches none of them used to get cands[0] - a real model, from the right page, for a
+     different task. A prompt with the wrong model is worse than a prompt with none. */
+  return hit.length?hit[0]:null;
 }
 function render(){
   var mine=++renderSeq;
