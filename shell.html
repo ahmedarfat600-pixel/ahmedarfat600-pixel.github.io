@@ -70,6 +70,16 @@ html.dark .gr-why.no{color:#f87171}
 .rd-listen{padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-weight:700;font-size:13.5px}
 .rd-ar{background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:9px 11px;margin-top:8px;font-size:14px}
 .rd-h{font-size:14.5px;margin:16px 0 8px;color:var(--mut);font-weight:800}
+/* v1249: the clay tiles are the old app's own design values, lifted from assets/style-1c6942ea.css -
+   tile radius 20px, padding 18px, min-height 120px, gap 4px, emoji 32px, strong 18px, two columns at
+   12px, and the clay shadow exactly as the old sheet wrote it. The tints are the old palette. */
+.clay-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.clay-tile{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:20px;min-height:120px;text-decoration:none;color:#251f21;background:var(--tint);box-shadow:inset 2px 3px 4px rgba(255,255,255,.5),inset -2px -3px 5px rgba(0,0,0,.28),0 3px 6px rgba(0,0,0,.2)}
+.clay-tile .clay-emoji{font-size:32px;line-height:1.1}
+.clay-tile strong{font-size:18px;font-weight:800}
+.clay-tile span.clay-sub{font-size:13.5px;font-weight:600;opacity:.78}
+html.dark .clay-tile{background:var(--card);color:var(--fg);border-top:4px solid var(--tint);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 18px rgba(0,0,0,.45)}
+html.dark .clay-tile span.clay-sub{color:var(--mut);opacity:1}
 </style></head><body>
 <header><h1 id="ttl">فصلنا</h1><a href="/">الرئيسية</a></header>
 <div id="out"></div>
@@ -127,13 +137,22 @@ function navBar(on){
   var items=[['#/','الرئيسية','home'],['#/grades','منهجي','grades'],['#/games','ألعاب','games'],['#/foundations','تأسيس','foundations'],['#/me','أنا','me']];
   document.getElementById('nav').innerHTML=items.map(function(i){return '<a href="'+i[0]+'"'+(i[2]===on?' class="on"':'')+'>'+i[1]+'</a>'}).join('');
 }
+/* v1249: the grades screen carries the old app's clay look: a tinted clay card per grade, its own
+   colour, an emoji at the old 32px, the grade name at 18px and a line saying what is inside. The
+   old grades tiles had no icon of their own - only colour, name and description - so the emoji here
+   is the one new thing on this screen and it is easy to change if he wants different ones. */
+var CLAY={prep1:['#e9defc','📱'],prep2:['#d3f0e8','🎭'],prep3:['#ffe1c4','🧪'],prim4:['#fbd9e6','🎒'],prim5:['#fff0b8','🌍'],prim6:['#d7e8fb','🐟'],prim1:['#e9defc','🖍️'],prim2:['#d3f0e8','🎨'],prim3:['#ffe1c4','📚']};
+var CLAYSUB={prep1:'أولى إعدادي · كتاب المعاصر',prep2:'تانية إعدادي · كتاب المعاصر',prep3:'تالتة إعدادي · كتاب المعاصر',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي'};
 function screenGrades(){
   document.title='منهجي · فصلنا';
   document.getElementById('ttl').textContent='منهجي';
   navBar('grades');
   var order=['prep1','prep2','prep3','prim4','prim5','prim6','prim1','prim2','prim3'];
-  document.getElementById('out').innerHTML='<h2>اختار صفك</h2><div class="grid">'+
-    order.map(function(g){return '<a class="t" href="#/'+g+'">'+NAMES[g]+'</a>'}).join('')+'</div>';
+  document.getElementById('out').innerHTML='<h2>اختار صفك</h2><div class="clay-grid">'+
+    order.map(function(g){
+      var c=CLAY[g]||['#e9defc','📘'];
+      return '<a class="clay-tile" href="#/'+g+'" style="--tint:'+c[0]+'"><span class="clay-emoji" aria-hidden="true">'+c[1]+'</span><strong>'+NAMES[g]+'</strong><span class="clay-sub">'+CLAYSUB[g]+'</span></a>';
+    }).join('')+'</div>';
 }
 function screenOld(route){
   document.getElementById('ttl').textContent='فصلنا';
