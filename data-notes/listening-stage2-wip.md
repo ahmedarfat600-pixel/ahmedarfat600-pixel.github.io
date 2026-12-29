@@ -27,3 +27,16 @@ no dead buttons, and never the device voice).
 ## Current state
 - Stage 1 is live (commit c067a3c6): the draw skips items that name themselves listening-dependent.
 - /book already resolves the scripts as TEXT (the «اقرأ نص الاستماع» button); that path stays.
+
+## Known gap, recorded 2026-12-29 18:20 (main's instruction: note it, do not guess)
+The audio key is `<grade>:<unit>:<printed page>`. Coverage when the wiring was proved:
+- رابعة 138 of 1,128 drawable rows resolve to a script.
+- خامسة 19 of 1,245.
+- سادسة **0**. Its exam bank (P6X, 2,503 rows) was assembled from a different source and its rows
+  carry no printed page, so the unit+page join has nothing to key on. Do NOT invent a page for
+  those rows. When the audio is in and working, main decides with the owner whether a different
+  key for سادسة is worth building - that is a bigger change than a join.
+
+## Voice
+The recordings are a single consistent voice produced by main, and it is not Ava. Nothing in the
+code, the index or the copy may call it Ava.
