@@ -356,6 +356,15 @@ function modelForWriting(r){
   var hit=ms.filter(function(m){return normSec(m.topic)&&t&&(t.indexOf(normSec(m.topic))>=0||normSec(m.topic).indexOf(t)>=0)});
   return hit.length===1?hit[0]:null;
 }
+/* v1253: the multiple-choice tab has its own item template, separate from the written one, so the
+   script button has to be built here too - the join existed but only the written tab could show it. */
+function scBox(sc){
+  if(!sc||!sc.length) return '';
+  return '<div style="margin-top:8px"><button type="button" class="scriptbtn" style="font:inherit;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit">اقرأ نص الاستماع</button>'+
+    sc.map(function(p){return '<div class="scriptbox" hidden style="margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:9px 11px"><div class="meta">'+esc(p.t||'')+(p.sb?' · صفحة '+esc(p.sb):'')+'</div>'+
+      arr(p.x).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
+      arr(p.tr).map(function(x){return '<p class="ar" style="margin:4px 0 0;color:var(--mut)">'+esc(x)+'</p>'}).join('')+'</div>'}).join('')+'</div>';
+}
 function render(){
   var mine=++renderSeq;
   var pre=(cur==='v')?gradeList():Promise.resolve(null);
@@ -410,7 +419,7 @@ function render(){
                           :'<div class="q"><bdi>'+esc(r.q)+'</bdi></div>';
           var body=words.length?('<ul class="opts">'+words.map(function(w){return '<li><bdi dir="ltr">'+esc(w)+'</bdi></li>'}).join('')+'</ul>'):'';
           var hint=isOrder?'':'<div class="meta">سؤال مكتوب، مش اختيار من متعدد.</div>';
-          return '<div class="item">'+head+(nk?'<span class="badge">مش متصحح</span>':'')+body+
+          return '<div class="item">'+head+(nk?'<span class="badge">مش متصحح</span>':'')+body+scBox(scriptsFor(r))+
             (aTxt?('<div class="ans"><bdi>'+esc(aTxt)+'</bdi></div>'):'')+hint+
             '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
         }
@@ -419,7 +428,7 @@ function render(){
           return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
         }).join('');
         var badge=nk?'<span class="badge">مش متصحح</span>':'';
-        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='t'){
