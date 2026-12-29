@@ -24571,7 +24571,8 @@
   "note": "The page marks this item «مجاب عنه في نهاية الكتاب». The model is printed on 273, \"Sample Test 1 for Al-Azhar students on unit 1\", titled \"Khan El Khalili\", five sentences. The model text is in the writing-models file.",
   "options": null,
   "model_sb": "273",
-  "model_title": "Sample Test 1 for Al-Azhar students on unit 1 - Khan El Khalili"
+  "model_title": "Sample Test 1 for Al-Azhar students on unit 1 - Khan El Khalili",
+  "kind": "writing_prompt"
  },
  {
   "u": 1,
@@ -24586,7 +24587,8 @@
   "note": "The page marks this item «مجاب عنه في نهاية الكتاب». The model is printed on 273, \"Sample Test 2 for Al-Azhar students on unit 1\", titled \"Daily life in Beni Suef\". The model text is in the writing-models file.",
   "options": null,
   "model_sb": "273",
-  "model_title": "Sample Test 2 for Al-Azhar students on unit 1 - Daily life in Beni Suef"
+  "model_title": "Sample Test 2 for Al-Azhar students on unit 1 - Daily life in Beni Suef",
+  "kind": "writing_prompt"
  },
  {
   "u": 1,
@@ -25227,5 +25229,20 @@
   "kind": "writing_prompt",
   "model_sb": null,
   "model_title": null
+ },
+ {
+  "u": 2,
+  "l": "3",
+  "t": "short",
+  "q": "Write about: Herbs.",
+  "sb": "103",
+  "section": "Review through the Exam on Unit 2 - Reading & Writing through the Exam - 3. Write about",
+  "ln": 104,
+  "a": "",
+  "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 103",
+  "note": "the page prints this task with empty writing lines and no model of its own; the book prints one model for Herbs, in the Answers of Topics on printed 274 under Sample Test 4 on Unit 2",
+  "kind": "writing_prompt",
+  "model_sb": "274",
+  "model_title": "Herbs"
  }
 ]

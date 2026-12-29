@@ -266,6 +266,15 @@ var renderSeq=0;
    - a writing prompt with model_sb reaches the book's model by u plus model_sb plus topic. */
 var SCRIPTIDX=null, TEXTIDX=null, MODELIDX=null, MROWS=null, JOINREADY=false;
 function normSec(x){return String(x||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()}
+/* v1254: the book writes its task as an instruction («Write a paragraph about X»); the tab names
+   the same task by its topic («X»). Only this fixed list of lead-ins is dropped, and only from the
+   start, so the two sides become comparable without any fuzzy matching. */
+var PROMPT_LEADS=['write a paragraph about','write a paragraph on','write a paragraph','write about','write an email about','write an email'];
+function promptTopic(x){
+  var t=normSec(x);
+  for(var i=0;i<PROMPT_LEADS.length;i++){ if(t.indexOf(PROMPT_LEADS[i]+' ')===0) return t.slice(PROMPT_LEADS[i].length+1); }
+  return t;
+}
 function loadJoins(){
   if(JOINREADY) return Promise.resolve();
   JOINREADY=true;
@@ -347,8 +356,23 @@ function modelFor(r){
 function modelForWriting(r){
   if(!MODELIDX||!MROWS) return null;
   var cands=MROWS.filter(function(p){return (p.kind||p.t)==='writing_prompt'&&String(p.u)===String(r.u)&&String(p.sb)===String(r.sb)});
-  if(cands.length!==1) return null;
+  if(!cands.length) return null;
   var p=cands[0];
+  /* v1254: unit plus printed page is not always a key. Printed 143 prints two writing tasks side
+     by side, so the page yields two prompts and both rows used to reach nothing. When the page
+     yields more than one candidate, the row's own text decides: the tab row's prompt against the
+     merged prompt's q, both through promptTopic (normSec plus the book's own instruction lead-in),
+     and the match must be EXACT and UNIQUE.
+     RULE: nothing here is allowed to loosen. No substring, no contains, no scoring, no first-of-two.
+     Zero matches or two matches both mean blank. A blank row is better than a plausible wrong
+     model, and a row that will not resolve is a data question for the book side, not a reason to
+     relax this comparison. */
+  if(cands.length>1){
+    var want=promptTopic(r.prompt);
+    var pick=cands.filter(function(c){return promptTopic(c.q)===want});
+    if(pick.length!==1) return null;
+    p=pick[0];
+  }
   if(!p.model_sb) return null;
   var t=normSec(p.model_title||'');
   var ms=MODELIDX.filter(function(m){return String(m.u)===String(p.u)&&String(m.sb)===String(p.model_sb)});
