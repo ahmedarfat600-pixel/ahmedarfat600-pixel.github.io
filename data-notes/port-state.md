@@ -60,8 +60,9 @@ The book screen reads files, never the bundle:
 Conclusion for the morning report: MCQ coverage is broad; the written-answer dimension is 429 rows over units 2-6 with nothing for unit 1. Incomplete in one dimension, not an empty unit.
 
 ## سادسة merged book file (v1235-v1237, behind a flag)
-- File: `elmoasser-merged-p6.json`, md5 f2e84635b2f417b1bcd85665ec5c01a9, 1,867 rows. Reached only as `/book?g=prim6&merged=elmoasser-merged-p6.json`; the default path still loads the old two files, so nothing changed on the live app.
-- Split rule: **presence of options and nothing else.** Questions tab 496 (101/105/113/93/80/4 by unit), written tab 1,371 (179/281/350/244/306/11). 496 + 1,371 = 1,867.
+- File: `elmoasser-merged-p6.json`, **v2 live at v1239**, md5 d5215df782aaab3cf3eba9a3225bfd00, **1,909 rows** (the first version, 1,867, had dropped the 42 writing tasks). Reached only as `/book?g=prim6&merged=elmoasser-merged-p6.json`; the default path still loads the old two files, so nothing changed on the live app.
+- Split rule: **presence of options and nothing else.** Questions tab 496 (101/105/113/93/80/4 by unit), written tab **1,413** (289/395/473/343/394/15). 496 + 1,413 = 1,909.
+- Writing tasks: 42 rows, 20 with `model_sb`/`model_title` (the item now says which printed page holds the model) and 22 with a note saying the book promises a model and does not print it, or prints the task with empty lines only.
 - Shape difference that would have broken the screen: MCQ rows keep options in `options` with the printed letters inside them ("a. bracelet") and the answer in `a` as text ("c. necklace"), while the screen expects `o` plus an answer index. The merged path strips the letters, matches the answer text back to its option (496/496 matched, 0 unresolved, printed letter as fallback), and the page then marks exactly one ✓ per question (unit 4: 93 items, 372 options, 93 marks).
 - Written rows: 264 have a blank answer and all 264 carry a note. The written tab did not render notes before; it now shows them under the item in the file's own words (unit 4 shows 214).
 - Timing at 390: unit 4's 244 written items paint in ~1.6 s; the full 1,371-item tab is about the same. No hang.
