@@ -70,3 +70,8 @@ Conclusion for the morning report: MCQ coverage is broad; the written-answer dim
 - Timing at 390: unit 4's 244 written items paint in ~1.6 s; the full 1,371-item tab is about the same. No hang.
 - Pages in this file are the book's own (159/160 in unit 4), fixing the old file's 165/185 shift.
 - `elmoasser-merged-p6-dryrun.json` is the local merge built to prove the mechanism before the real file arrived; it goes at cutover.
+
+## Words pages: units and the two word counts (v1241)
+- The header counted every distinct `u` as a unit, so reviews/stories (7, 8, 10) and no-unit rows inflated it: تانية showed 10 units, تالتة 9, سادسة 7. Now only units 1-6 count; rows with a review/story number go to «مراجعات وقصص» and rows with no unit to «ملحق (بدون وحدة)». Both stay on the screen and in the total; neither counts as a unit.
+- Live counts (guest, 390, both themes): أولى إعدادي 6 units / 1,347 words / no extras / card 743 · تانية 6 / 599 / مراجعات 109 + ملحق 14 / card 689 · تالتة 6 / 615 / 100 + 33 / card 604 · أولى ابتدائي 6 / 173 / – / no card · تانية ابتدائي 6 / 102 / – / no card · تالتة ابتدائي 6 / 96 / – / no card · رابعة 6 / 209 / ملحق 56 / card 694 · خامسة 6 / 619 / – / card 866 · سادسة 6 / 824 / ملحق 94 / card 574.
+- The two numbers are two different lists and each screen now says which: the grade card counts the المعاصر vocabulary file («كلمة في كتاب المعاصر»), the words page counts the grade's word list («قائمة كلمات الصف»). أولى وتانية وتالتة ابتدائي have no card figure (their grade route is the words screen).
