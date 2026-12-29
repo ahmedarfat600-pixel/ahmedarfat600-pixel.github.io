@@ -1,0 +1,20 @@
+/* Faslna games, dark theme (additive). The game pages keep their own palette in :root;
+   when the app's theme key says dark, these variables carry the same colours the app uses. */
+html.dark{
+  --bg:#07030F; --card:#1D1533; --ink:#F3EEFF; --mut:#B7A9DE; --line:#3A2C5E;
+  --purple:#8B6CF0; --purple-d:#6C4BD8; --purple-l:#A98CF5;
+}
+html.dark,html.dark body{background:#07030F;color:#F3EEFF}
+html.dark .card,html.dark .pick,html.dark .lcard,html.dark .wcard,html.dark .sheet,
+html.dark .modal,html.dark .panel{background:#1D1533!important;border-color:#3A2C5E!important;color:#F3EEFF!important}
+html.dark .chip,html.dark .ghost,html.dark .iconbtn,html.dark button.ghost{background:#241A3F!important;border-color:#4B3A72!important;color:#F3EEFF!important}
+html.dark .sub,html.dark .tiny,html.dark .lbl{color:#B7A9DE!important}
+/* dark: every text the games paint in violet or grey must still be readable on the dark page */
+html.dark .title,html.dark .flight-title,html.dark h1,html.dark h2,html.dark h3,
+html.dark .who,html.dark .note,html.dark .intro,html.dark .sub,html.dark .tiny,html.dark .lbl,
+html.dark .linkbtn,html.dark .quit,html.dark .foot,html.dark .rung .n,html.dark .life span,
+html.dark .score,html.dark .best,html.dark .lbl,html.dark .pick .lbl{color:#EDE6FF!important}
+html.dark .note,html.dark .intro,html.dark .sub,html.dark .tiny,html.dark .foot,html.dark .life span{color:#CFC4EE!important}
+/* the gold highlight needs dark text; the purple buttons keep white text */
+html.dark .rung.now,html.dark .rung.now .n{color:#1B1233!important}
+html.dark .big,html.dark .big *,html.dark .chip.on,html.dark .chip.on *{color:#FFFFFF!important}

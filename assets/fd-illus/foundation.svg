@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="رسم تعبيري لدرجات صاعدة من A1 إلى C1 ونجمة"><title>رسم تعبيري لدرجات صاعدة من A1 إلى C1 ونجمة</title><defs>
+<linearGradient id="bgF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+<radialGradient id="glowF" cx=".5" cy=".38" r=".65"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="goldF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe29a"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#f0a832"/></linearGradient>
+</defs>
+<rect width="640" height="360" rx="28" fill="url(#bgF)"/>
+<rect width="640" height="360" rx="28" fill="url(#glowF)"/>
+<circle cx="566" cy="34" r="128" fill="#fff" opacity=".13"/><circle cx="566" cy="34" r="84" fill="#fff" opacity=".10"/>
+<circle cx="44" cy="332" r="96" fill="#fff" opacity=".11"/>
+<g fill="#fff" opacity=".5"><circle cx="70" cy="62" r="4"/><circle cx="104" cy="44" r="3"/><circle cx="540" cy="150" r="4"/><circle cx="584" cy="196" r="3"/><circle cx="96" cy="150" r="3"/><circle cx="500" cy="70" r="3"/></g>
+<path d="M0 306 Q120 262 240 298 T480 300 T640 288 V360 H0Z" fill="#fff" opacity=".15"/>
+<path d="M0 330 Q160 296 320 326 T640 322 V360 H0Z" fill="#1b1035" opacity=".16"/>
+<ellipse cx="320" cy="318" rx="248" ry="22" fill="#052e22" opacity=".30"/>
+<g><polygon points="86,252 108,234 204,234 182,252" fill="#5eead4"/>
+<polygon points="182,252 204,234 204,290 182,308" fill="#0f766e"/>
+<rect x="86" y="252" width="96" height="56" fill="#14b8a6"/>
+<rect x="86" y="252" width="96" height="10" fill="#fff" opacity=".28"/>
+<text x="134" y="294" text-anchor="middle" font-family="Cairo,Arial,sans-serif" font-size="27" font-weight="800" fill="#fff">A1</text></g><g><polygon points="198,206 220,188 316,188 294,206" fill="#6ee7b7"/>
+<polygon points="294,206 316,188 316,290 294,308" fill="#15803d"/>
+<rect x="198" y="206" width="96" height="102" fill="#22c55e"/>
+<rect x="198" y="206" width="96" height="10" fill="#fff" opacity=".28"/>
+<text x="246" y="248" text-anchor="middle" font-family="Cairo,Arial,sans-serif" font-size="27" font-weight="800" fill="#fff">A2</text></g><g><polygon points="310,160 332,142 428,142 406,160" fill="#fde68a"/>
+<polygon points="406,160 428,142 428,290 406,308" fill="#b45309"/>
+<rect x="310" y="160" width="96" height="148" fill="#f59e0b"/>
+<rect x="310" y="160" width="96" height="10" fill="#fff" opacity=".28"/>
+<text x="358" y="202" text-anchor="middle" font-family="Cairo,Arial,sans-serif" font-size="27" font-weight="800" fill="#fff">B1</text></g><g><polygon points="422,114 444,96 540,96 518,114" fill="#fda4af"/>
+<polygon points="518,114 540,96 540,290 518,308" fill="#be123c"/>
+<rect x="422" y="114" width="96" height="194" fill="#f43f5e"/>
+<rect x="422" y="114" width="96" height="10" fill="#fff" opacity=".28"/>
+<text x="470" y="156" text-anchor="middle" font-family="Cairo,Arial,sans-serif" font-size="27" font-weight="800" fill="#fff">C1</text></g>
+<g><rect x="520" y="44" width="7" height="86" rx="3.5" fill="#fff"/>
+<path d="M527 46 h58 l-15 17 15 17 h-58Z" fill="#ffd166"/><path d="M527 46 h58 l-15 17 h-43Z" fill="#ffe29a"/></g>
+<circle cx="150" cy="92" r="34" fill="#fff" opacity=".16"/><circle cx="150" cy="92" r="25" fill="#fff" opacity=".18"/>
+<polygon points="150.0,73.0 155.1,84.9 168.1,86.1 158.3,94.7 161.2,107.4 150.0,100.7 138.8,107.4 141.7,94.7 131.9,86.1 144.9,84.9" fill="url(#goldF)"/><path d="M272 59 Q274.7 71.3 287 74 Q274.7 76.7 272 89 Q269.3 76.7 257 74 Q269.3 71.3 272 59Z" fill="#fff" opacity=".9"/><path d="M420 108 Q422.16 117.84 432 120 Q422.16 122.16 420 132 Q417.84 122.16 408 120 Q417.84 117.84 420 108Z" fill="#ffd166" opacity=".9"/><path d="M96 169 Q97.98 178.02 107 180 Q97.98 181.98 96 191 Q94.02 181.98 85 180 Q94.02 178.02 96 169Z" fill="#fff" opacity=".9"/></svg>

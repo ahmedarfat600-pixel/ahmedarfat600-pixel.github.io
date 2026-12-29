@@ -1,0 +1,15 @@
+/* fd-games-guest.css — the games list for a visitor with no profile.
+   The games route renders its tiles only once a profile exists, so a new
+   visitor sees an empty page. These are the twelve games that already ship
+   as their own pages; this lists them, nothing else changes.
+   Colours are !important in both themes because the app's own dark rules
+   otherwise win on h2/p/a and the text disappears into the card. */
+#fd-guest-games{margin:12px 0 18px;padding:12px;border-radius:18px;background:#fff!important;border:2px solid #e7e0f7!important;box-shadow:0 2px 0 rgba(124,92,214,.10);direction:rtl;position:relative;z-index:2}
+#fd-guest-games h2{margin:0 0 4px;font-size:17px;color:#251f21!important;-webkit-text-fill-color:currentColor}
+#fd-guest-games p{margin:0 0 10px;font-size:13px;color:#6b5b8f!important;-webkit-text-fill-color:currentColor}
+#fd-guest-games .fd-gg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#fd-guest-games a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 10px;border-radius:14px;border:2px solid #d9cdf5!important;background:#f7f4ff!important;color:#4b2e8f!important;-webkit-text-fill-color:currentColor;font-weight:800;font-size:14.5px;text-decoration:none;text-align:center;line-height:1.25}
+body.fd-dark #fd-guest-games{background:#201d28!important;border-color:#3a3350!important}
+body.fd-dark #fd-guest-games h2{color:#f2eefb!important}
+body.fd-dark #fd-guest-games p{color:#b9aede!important}
+body.fd-dark #fd-guest-games a{background:#2a2438!important;border-color:#463c63!important;color:#e6dcff!important}

@@ -1,0 +1,2142 @@
+{
+ "meta": {
+  "book": "English for Primary 4, Term 1 (Egyptian Ministry of Education, 2026/2027)",
+  "note": "Word and English definition are the book's own printed wording; where the book prints no definition the field is null rather than invented. Every Arabic meaning is proposed by us, not from the book (the ministry books print no Arabic).",
+  "coverage": "Units 1-6 complete (student book). Assessments booklet pending."
+ },
+ "rows": [
+  {
+   "unit": 1,
+   "lesson": 1,
+   "book_page": 8,
+   "word": "hear",
+   "book_definition": null,
+   "arabic_proposed": "يسمع",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 1,
+   "book_page": 8,
+   "word": "taste",
+   "book_definition": null,
+   "arabic_proposed": "يتذوق / طَعْم",
+   "arabic_status": "proposed",
+   "arabic_note": "gloss 'يَطعم' meant 'to eat', wrong for taste"
+  },
+  {
+   "unit": 1,
+   "lesson": 1,
+   "book_page": 8,
+   "word": "see",
+   "book_definition": null,
+   "arabic_proposed": "يرى",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 1,
+   "book_page": 8,
+   "word": "touch",
+   "book_definition": null,
+   "arabic_proposed": "يلمس",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 1,
+   "book_page": 8,
+   "word": "smell",
+   "book_definition": null,
+   "arabic_proposed": "يشم (الرائحة)",
+   "arabic_status": "proposed",
+   "arabic_note": "cleaned redundant diacritics"
+  },
+  {
+   "unit": 1,
+   "lesson": 1,
+   "book_page": 9,
+   "word": "senses",
+   "book_definition": null,
+   "arabic_proposed": "الحواس",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "book_page": 11,
+   "word": "energy",
+   "book_definition": null,
+   "arabic_proposed": "طاقة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "book_page": 11,
+   "word": "habits",
+   "book_definition": null,
+   "arabic_proposed": "عادات",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 2,
+   "book_page": 11,
+   "word": "sharp mind",
+   "book_definition": null,
+   "arabic_proposed": "ذهن حاد / عقل صافٍ",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "book_page": 15,
+   "word": "owner",
+   "book_definition": "someone who has something",
+   "arabic_proposed": "صاحب / مالك",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "book_page": 15,
+   "word": "jingling",
+   "book_definition": "a light, ringing sound",
+   "arabic_proposed": "رنين (صوت خفيف)",
+   "arabic_status": "proposed",
+   "arabic_note": "book defines it as a sound, a noun"
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "book_page": 15,
+   "word": "share",
+   "book_definition": "to give some of what you have to others",
+   "arabic_proposed": "يشارك",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "book_page": 15,
+   "word": "hungry",
+   "book_definition": "wanting to eat",
+   "arabic_proposed": "جائع",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "book_page": 15,
+   "word": "greedy",
+   "book_definition": "always wanting more than what is needed",
+   "arabic_proposed": "طمّاع",
+   "arabic_status": "proposed",
+   "note": "Printed on page 15 in the match exercise; OCR read it as 'creedy'."
+  },
+  {
+   "unit": 1,
+   "lesson": 4,
+   "book_page": 14,
+   "word": "coins",
+   "book_definition": null,
+   "arabic_proposed": "عملات معدنية",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "book_page": 24,
+   "word": "volunteer",
+   "book_definition": null,
+   "arabic_proposed": "يتطوّع",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "book_page": 24,
+   "word": "collect",
+   "book_definition": null,
+   "arabic_proposed": "يجمع",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "book_page": 24,
+   "word": "feed",
+   "book_definition": null,
+   "arabic_proposed": "يُطعِم",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "book_page": 24,
+   "word": "clean",
+   "book_definition": null,
+   "arabic_proposed": "ينظّف",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "book_page": 24,
+   "word": "plant",
+   "book_definition": null,
+   "arabic_proposed": "يزرع",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "book_page": 25,
+   "word": "community",
+   "book_definition": null,
+   "arabic_proposed": "مجتمع",
+   "arabic_status": "proposed",
+   "arabic_note": "'حي' is neighborhood; avoids two words sharing one gloss"
+  },
+  {
+   "unit": 2,
+   "lesson": 1,
+   "book_page": 25,
+   "word": "neighbors",
+   "book_definition": null,
+   "arabic_proposed": "الجيران",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "book_page": 27,
+   "word": "solution",
+   "book_definition": null,
+   "arabic_proposed": "حل",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "book_page": 27,
+   "word": "traffic",
+   "book_definition": null,
+   "arabic_proposed": "حركة المرور / الزحام",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "book_page": 28,
+   "word": "bins",
+   "book_definition": null,
+   "arabic_proposed": "سلال / صناديق القمامة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "book_page": 30,
+   "word": "culture",
+   "book_definition": null,
+   "arabic_proposed": "ثقافة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "book_page": 30,
+   "word": "festival",
+   "book_definition": null,
+   "arabic_proposed": "مهرجان / عيد",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "book_page": 30,
+   "word": "harvest",
+   "book_definition": null,
+   "arabic_proposed": "حصاد",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "book_page": 30,
+   "word": "sugar cane",
+   "book_definition": null,
+   "arabic_proposed": "قصب السكر",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "book_page": 30,
+   "word": "turban",
+   "book_definition": null,
+   "arabic_proposed": "عمامة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 4,
+   "book_page": 30,
+   "word": "Nubia",
+   "book_definition": null,
+   "arabic_proposed": "النوبة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 6,
+   "book_page": 34,
+   "word": "neighborhood",
+   "book_definition": null,
+   "arabic_proposed": "حي (سكني)",
+   "arabic_status": "proposed",
+   "arabic_note": "'جيرة' is not standard for neighbourhood"
+  },
+  {
+   "unit": 2,
+   "lesson": 6,
+   "book_page": 34,
+   "word": "train station",
+   "book_definition": null,
+   "arabic_proposed": "محطة قطار",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 6,
+   "book_page": 34,
+   "word": "history",
+   "book_definition": null,
+   "arabic_proposed": "تاريخ",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 2,
+   "lesson": 2,
+   "book_page": 27,
+   "word": "trash",
+   "book_definition": null,
+   "arabic_proposed": "قمامة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 2,
+   "book_page": 41,
+   "word": "forest",
+   "book_definition": null,
+   "arabic_proposed": "غابة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 2,
+   "book_page": 41,
+   "word": "guide",
+   "book_definition": null,
+   "arabic_proposed": "مرشد",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "book_page": 40,
+   "word": "elephant",
+   "book_definition": null,
+   "arabic_proposed": "فيل",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "book_page": 40,
+   "word": "monkey",
+   "book_definition": null,
+   "arabic_proposed": "قرد",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "book_page": 40,
+   "word": "giraffe",
+   "book_definition": null,
+   "arabic_proposed": "زرافة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "book_page": 40,
+   "word": "zebra",
+   "book_definition": null,
+   "arabic_proposed": "حمار وحشي",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 1,
+   "book_page": 40,
+   "word": "bear",
+   "book_definition": null,
+   "arabic_proposed": "دب",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "book_page": 43,
+   "word": "vet",
+   "book_definition": "طبيب بيطري",
+   "arabic_proposed": "طبيب بيطري",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "book_page": 43,
+   "word": "owner",
+   "book_definition": "صاحب / مالك",
+   "arabic_proposed": "صاحب / مالك",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "book_page": 43,
+   "word": "safe",
+   "book_definition": null,
+   "arabic_proposed": "آمن",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 3,
+   "book_page": 43,
+   "word": "challenge",
+   "book_definition": null,
+   "arabic_proposed": "تحدٍّ",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 47,
+   "word": "hunt",
+   "book_definition": "look for and catch animals for food",
+   "arabic_proposed": "يصطاد",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 46,
+   "word": "weak",
+   "book_definition": null,
+   "arabic_proposed": "ضعيف",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 46,
+   "word": "catch",
+   "book_definition": null,
+   "arabic_proposed": "يمسك / يقبض على",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 46,
+   "word": "trick",
+   "book_definition": null,
+   "arabic_proposed": "حيلة / خدعة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 47,
+   "word": "pretended",
+   "book_definition": "acted like something was true when it wasn't",
+   "arabic_proposed": "تظاهر",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 47,
+   "word": "cave",
+   "book_definition": "a large hole in a mountain where animals can live",
+   "arabic_proposed": "كهف",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 47,
+   "word": "lay down",
+   "book_definition": "put yourself on a surface, like the ground or a bed",
+   "arabic_proposed": "استلقى",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 47,
+   "word": "footprints",
+   "book_definition": "marks left by feet",
+   "arabic_proposed": "آثار أقدام",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 5,
+   "book_page": 47,
+   "word": "fox",
+   "book_definition": "a small, quick animal with a fluffy tail and red-brown fur",
+   "arabic_proposed": "ثعلب",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 7,
+   "book_page": 50,
+   "word": "endangered",
+   "book_definition": null,
+   "arabic_proposed": "مهدَّد بالانقراض",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 7,
+   "book_page": 50,
+   "word": "Arabian Leopard",
+   "book_definition": null,
+   "arabic_proposed": "الفهد العربي",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 3,
+   "lesson": 7,
+   "book_page": 50,
+   "word": "dugong",
+   "book_definition": null,
+   "arabic_proposed": "الأطوم (حيوان بحري)",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 62,
+   "word": "Pyramids",
+   "book_definition": null,
+   "arabic_proposed": "الأهرامات",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 62,
+   "word": "Nile River",
+   "book_definition": null,
+   "arabic_proposed": "نهر النيل",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 62,
+   "word": "Cairo Tower",
+   "book_definition": null,
+   "arabic_proposed": "برج القاهرة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 62,
+   "word": "Siwa Oasis",
+   "book_definition": null,
+   "arabic_proposed": "واحة سيوة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 62,
+   "word": "Bazaar",
+   "book_definition": null,
+   "arabic_proposed": "بازار / سوق",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 63,
+   "word": "treasures",
+   "book_definition": null,
+   "arabic_proposed": "كنوز",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 63,
+   "word": "tour guide",
+   "book_definition": null,
+   "arabic_proposed": "مرشد سياحي",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 63,
+   "word": "tourists",
+   "book_definition": null,
+   "arabic_proposed": "سائحون",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 1,
+   "book_page": 63,
+   "word": "gifts",
+   "book_definition": null,
+   "arabic_proposed": "هدايا",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "borrow",
+   "book_definition": null,
+   "arabic_proposed": "يستعير",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "post office",
+   "book_definition": null,
+   "arabic_proposed": "مكتب البريد",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "shopping mall",
+   "book_definition": null,
+   "arabic_proposed": "مركز تجاري",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "hospital",
+   "book_definition": null,
+   "arabic_proposed": "مستشفى",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "library",
+   "book_definition": null,
+   "arabic_proposed": "مكتبة (عامة)",
+   "arabic_status": "proposed",
+   "arabic_note": "plain مكتبة can read as a bookshop"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "museum",
+   "book_definition": null,
+   "arabic_proposed": "متحف",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "restaurant",
+   "book_definition": null,
+   "arabic_proposed": "مطعم",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 2,
+   "book_page": 65,
+   "word": "store",
+   "book_definition": null,
+   "arabic_proposed": "متجر",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 3,
+   "book_page": 68,
+   "word": "billion",
+   "book_definition": null,
+   "arabic_proposed": "مليار",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 5,
+   "book_page": 70,
+   "word": "mountain",
+   "book_definition": null,
+   "arabic_proposed": "جبل",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 5,
+   "book_page": 70,
+   "word": "monastery",
+   "book_definition": null,
+   "arabic_proposed": "دير",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 5,
+   "book_page": 70,
+   "word": "adventure",
+   "book_definition": null,
+   "arabic_proposed": "مغامرة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 4,
+   "lesson": 6,
+   "book_page": "4",
+   "word": "tent",
+   "book_definition": null,
+   "arabic_proposed": "خيمة",
+   "arabic_status": "proposed",
+   "note": "Printed on the scope-and-sequence page (page 4), not on the Siwa leaflet lesson page; kept with the Unit 4 leaflet lesson as its theme."
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "book_page": 80,
+   "word": "doctor",
+   "book_definition": null,
+   "arabic_proposed": "طبيب",
+   "arabic_status": "proposed",
+   "note": "Printed as a picture label on page 80 and in the dialog on page 81."
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "book_page": 80,
+   "word": "nurse",
+   "book_definition": null,
+   "arabic_proposed": "ممرض/ممرضة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "book_page": 80,
+   "word": "teacher",
+   "book_definition": null,
+   "arabic_proposed": "مدرس",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "book_page": 80,
+   "word": "engineer",
+   "book_definition": null,
+   "arabic_proposed": "مهندس",
+   "arabic_status": "proposed",
+   "note": "Printed as a picture label on page 80 and in the dialog on page 81."
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "book_page": 80,
+   "word": "firefighter",
+   "book_definition": null,
+   "arabic_proposed": "رجل إطفاء",
+   "arabic_status": "proposed",
+   "note": "Printed as a picture label on page 80 and in the dialog on page 81."
+  },
+  {
+   "unit": 5,
+   "lesson": 1,
+   "book_page": 80,
+   "word": "police officer",
+   "book_definition": null,
+   "arabic_proposed": "ضابط شرطة",
+   "arabic_status": "proposed",
+   "note": "Printed as a picture label on page 80; the page's labels came through OCR only partly."
+  },
+  {
+   "unit": 5,
+   "lesson": 2,
+   "book_page": 81,
+   "word": "design",
+   "book_definition": null,
+   "arabic_proposed": "يصمم",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 2,
+   "book_page": 81,
+   "word": "stop fires",
+   "book_definition": null,
+   "arabic_proposed": "يُطفئ الحرائق",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 2,
+   "book_page": 81,
+   "word": "save",
+   "book_definition": null,
+   "arabic_proposed": "ينقذ",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 3,
+   "book_page": 83,
+   "word": "wildlife photographer",
+   "book_definition": null,
+   "arabic_proposed": "مصوّر حياة برية",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 3,
+   "book_page": 83,
+   "word": "puppets",
+   "book_definition": null,
+   "arabic_proposed": "عرائس (دمى)",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 3,
+   "book_page": 83,
+   "word": "voice-over actor",
+   "book_definition": null,
+   "arabic_proposed": "ممثل أداء صوتي",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 3,
+   "book_page": 83,
+   "word": "mentor",
+   "book_definition": null,
+   "arabic_proposed": "معلّم مساعد (مُرشد طلابي)",
+   "arabic_status": "proposed",
+   "arabic_note": "was too close to guide and tour guide"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "carpenter",
+   "book_definition": null,
+   "arabic_proposed": "نجّار",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "build",
+   "book_definition": null,
+   "arabic_proposed": "يبني",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "regret",
+   "book_definition": null,
+   "arabic_proposed": "ندم",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "carelessly",
+   "book_definition": null,
+   "arabic_proposed": "بإهمال",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "repair",
+   "book_definition": null,
+   "arabic_proposed": "يُصلح",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "board",
+   "book_definition": null,
+   "arabic_proposed": "لوح خشب",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "nail",
+   "book_definition": null,
+   "arabic_proposed": "مسمار",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 86,
+   "word": "hammer",
+   "book_definition": null,
+   "arabic_proposed": "مطرقة / يدقّ",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 87,
+   "word": "skilled",
+   "book_definition": "very good at doing something",
+   "arabic_proposed": "ماهر",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 87,
+   "word": "wooden",
+   "book_definition": "made of wood",
+   "arabic_proposed": "خشبي",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 87,
+   "word": "fit",
+   "book_definition": "to be the right size",
+   "arabic_proposed": "يناسب (المقاس)",
+   "arabic_status": "proposed",
+   "arabic_note": "book defines it as 'to be the right size', a verb, not an adjective"
+  },
+  {
+   "unit": 5,
+   "lesson": 5,
+   "book_page": 87,
+   "word": "promise",
+   "book_definition": "to do something, it means that you will definitely do it",
+   "arabic_proposed": "يَعِد",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "dress",
+   "book_definition": null,
+   "arabic_proposed": "فستان",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "closet",
+   "book_definition": null,
+   "arabic_proposed": "خزانة الملابس",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "playground",
+   "book_definition": null,
+   "arabic_proposed": "فناء المدرسة / ملعب",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "competition",
+   "book_definition": null,
+   "arabic_proposed": "مسابقة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "drawings",
+   "book_definition": null,
+   "arabic_proposed": "رسومات",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "medal",
+   "book_definition": null,
+   "arabic_proposed": "ميدالية",
+   "arabic_status": "proposed",
+   "note": "Printed in the Unit 6 vocabulary box on page 96; OCR garbled that part of the box."
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "sign",
+   "book_definition": null,
+   "arabic_proposed": "يوقّع / يضع اسمه",
+   "arabic_status": "proposed",
+   "note": "Printed in the Unit 6 vocabulary box on page 96; OCR garbled that part of the box."
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "letter",
+   "book_definition": null,
+   "arabic_proposed": "خطاب / رسالة",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "announce",
+   "book_definition": null,
+   "arabic_proposed": "يعلن",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 96,
+   "word": "winner",
+   "book_definition": null,
+   "arabic_proposed": "فائز",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "popular",
+   "book_definition": "known by many people",
+   "arabic_proposed": "مشهور / محبوب",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "absent",
+   "book_definition": "not in a place",
+   "arabic_proposed": "غائب",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "notice",
+   "book_definition": "to see or hear something",
+   "arabic_proposed": "يلاحظ",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "apologize",
+   "book_definition": "to say \"I'm sorry\" when you do something wrong",
+   "arabic_proposed": "يعتذر",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "behavior",
+   "book_definition": "the way someone acts",
+   "arabic_proposed": "سلوك",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "bullying",
+   "book_definition": "hurting or scaring other people",
+   "arabic_proposed": "تنمّر",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "faded",
+   "book_definition": "light in color because it is old or used",
+   "arabic_proposed": "باهت اللون",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "annoying",
+   "book_definition": "making you feel unhappy or a little angry",
+   "arabic_proposed": "مزعج",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 6,
+   "lesson": 1,
+   "book_page": 97,
+   "word": "expensive",
+   "book_definition": "costs a lot of money",
+   "arabic_proposed": "غالي الثمن",
+   "arabic_status": "proposed"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Run",
+   "book_definition": "Move quickly",
+   "arabic_proposed": "يجري",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Action Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Draw",
+   "book_definition": "To make a picture with a pencil or pen",
+   "arabic_proposed": "يرسم",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Action Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Plant",
+   "book_definition": "To place seeds in the soil to grow",
+   "arabic_proposed": "يزرع",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Action Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Exercise",
+   "book_definition": "To move your body to stay healthy",
+   "arabic_proposed": "يتمرن",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Action Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Clean",
+   "book_definition": "To remove dirt or mess",
+   "arabic_proposed": "ينظّف",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Action Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Announce",
+   "book_definition": "To say something officially",
+   "arabic_proposed": "يعلن",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Action Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Giraffe",
+   "book_definition": "A tall African animal with a long neck",
+   "arabic_proposed": "زرافة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Elephant",
+   "book_definition": "A large animal with a trunk",
+   "arabic_proposed": "فيل",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Monkey",
+   "book_definition": "A playful animal that swings on trees",
+   "arabic_proposed": "قرد",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Zebra",
+   "book_definition": "A striped animal from Africa",
+   "arabic_proposed": "حمار وحشي",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Fox",
+   "book_definition": "A small wild animal with red fur",
+   "arabic_proposed": "ثعلب",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Lion",
+   "book_definition": "A large wild cat",
+   "arabic_proposed": "أسد",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Endangered",
+   "book_definition": "Animal species at risk of disappearing",
+   "arabic_proposed": "مهدَّد بالانقراض",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Hunt",
+   "book_definition": "To chase or capture for food",
+   "arabic_proposed": "يصطاد",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Animal Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Look at the",
+   "book_definition": "Asking to observe something",
+   "arabic_proposed": "انظر إلى",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Classroom Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Neighbor",
+   "book_definition": "A person who lives near you",
+   "arabic_proposed": "جار",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Community Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Trash",
+   "book_definition": "Waste or garbage",
+   "arabic_proposed": "قمامة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Community Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Trees",
+   "book_definition": "Plants with trunks and leaves",
+   "arabic_proposed": "أشجار",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Community Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Street",
+   "book_definition": "A road in a city or town",
+   "arabic_proposed": "شارع",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Community Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Factory",
+   "book_definition": "A place where products are made",
+   "arabic_proposed": "مصنع",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Community Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Flag",
+   "book_definition": "A symbol of a country",
+   "arabic_proposed": "علم",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Community Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Tradition",
+   "book_definition": "A custom passed down through generations",
+   "arabic_proposed": "تقليد",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Culture Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Festival",
+   "book_definition": "A celebration with food, music, or dancing",
+   "arabic_proposed": "مهرجان / عيد",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Culture Words"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "It is big",
+   "book_definition": "Used to describe a large object",
+   "arabic_proposed": "إنه كبير",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Descriptive Phrases"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Medal",
+   "book_definition": "A prize given to a winner",
+   "arabic_proposed": "ميدالية",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Events"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Competition",
+   "book_definition": "A contest between people or teams",
+   "arabic_proposed": "مسابقة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Events"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Winner",
+   "book_definition": "The person who finishes first",
+   "arabic_proposed": "فائز",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Events"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 114,
+   "word": "Hello",
+   "book_definition": "A polite way to greet someone",
+   "arabic_proposed": "مرحبًا",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Greetings"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Water",
+   "book_definition": "A drink that keeps the body hydrated",
+   "arabic_proposed": "ماء",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Healthy Habits"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Fruit",
+   "book_definition": "A healthy food like apples or bananas",
+   "arabic_proposed": "فاكهة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Healthy Habits"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Vegetable",
+   "book_definition": "A healthy food like carrots or spinach",
+   "arabic_proposed": "خضروات",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Healthy Habits"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Exercise",
+   "book_definition": "Activity that keeps the body fit",
+   "arabic_proposed": "يتمرن",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Healthy Habits"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Sleep",
+   "book_definition": "Resting at night to stay healthy",
+   "arabic_proposed": "نوم",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Healthy Habits"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Doctor",
+   "book_definition": "A person who treats illnesses",
+   "arabic_proposed": "طبيب",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Engineer",
+   "book_definition": "A person who designs and builds things",
+   "arabic_proposed": "مهندس",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Nurse",
+   "book_definition": "A person who cares for sick people",
+   "arabic_proposed": "ممرض/ممرضة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Teacher",
+   "book_definition": "A person who helps others learn",
+   "arabic_proposed": "مدرس",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Firefighter",
+   "book_definition": "A person who puts out fires",
+   "arabic_proposed": "رجل إطفاء",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Police officer",
+   "book_definition": "A person who protects the public",
+   "arabic_proposed": "ضابط شرطة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Carpenter",
+   "book_definition": "A person who builds with wood",
+   "arabic_proposed": "نجّار",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Wildlife photographer",
+   "book_definition": "A person who photographs animals in nature",
+   "arabic_proposed": "مصوّر حياة برية",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Voice-over actor",
+   "book_definition": "A person who records voices for TV/radio",
+   "arabic_proposed": "ممثل أداء صوتي",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Jobs"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Hundred",
+   "book_definition": "The number 100",
+   "arabic_proposed": "مئة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Numbers"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Billion",
+   "book_definition": "One thousand million (1,000,000,000)",
+   "arabic_proposed": "مليار",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Numbers"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Gift",
+   "book_definition": "A present given to someone",
+   "arabic_proposed": "هدية",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Objects"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Uniform",
+   "book_definition": "Special clothes for work or school",
+   "arabic_proposed": "زي رسمي",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Objects"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Furniture",
+   "book_definition": "Tables, chairs, and other home items",
+   "arabic_proposed": "أثاث",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Objects"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Plane",
+   "book_definition": "A flying vehicle",
+   "arabic_proposed": "طائرة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Long Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Plate",
+   "book_definition": "A flat dish for food",
+   "arabic_proposed": "طبق",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Long Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Feed",
+   "book_definition": "To give food",
+   "arabic_proposed": "يُطعِم",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Long Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Home",
+   "book_definition": "Where you live",
+   "arabic_proposed": "منزل",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Long Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Rope",
+   "book_definition": "A strong string",
+   "arabic_proposed": "حبل",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Long Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Hat",
+   "book_definition": "A piece of clothing for the head",
+   "arabic_proposed": "قبعة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Short Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Pen",
+   "book_definition": "A tool for writing",
+   "arabic_proposed": "قلم",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Short Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Pot",
+   "book_definition": "A round container for cooking",
+   "arabic_proposed": "وعاء",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Short Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Bat",
+   "book_definition": "An animal OR a tool used in sports",
+   "arabic_proposed": "خفاش / مضرب",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Short Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Pan",
+   "book_definition": "A flat container used for frying",
+   "arabic_proposed": "مقلاة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Phonics - Short Vowels"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "School",
+   "book_definition": "A place for learning",
+   "arabic_proposed": "مدرسة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Library",
+   "book_definition": "A place with books and resources",
+   "arabic_proposed": "مكتبة (عامة)",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 115,
+   "word": "Post office",
+   "book_definition": "A place to send and receive mail",
+   "arabic_proposed": "مكتب البريد",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Hospital",
+   "book_definition": "A place where doctors and nurses help people",
+   "arabic_proposed": "مستشفى",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Bazaar",
+   "book_definition": "A market where goods are sold",
+   "arabic_proposed": "بازار / سوق",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Siwa Oasis",
+   "book_definition": "A famous desert oasis in Egypt",
+   "arabic_proposed": "واحة سيوة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Cairo Tower",
+   "book_definition": "A tall landmark in Cairo",
+   "arabic_proposed": "برج القاهرة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Pyramids",
+   "book_definition": "Ancient triangular Egyptian structures",
+   "arabic_proposed": "الأهرامات",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Places"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "In",
+   "book_definition": "Inside something",
+   "arabic_proposed": "في",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Prepositions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "On",
+   "book_definition": "Resting on the surface",
+   "arabic_proposed": "على",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Prepositions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Behind",
+   "book_definition": "At the back of",
+   "arabic_proposed": "خلف",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Prepositions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "In front of",
+   "book_definition": "Ahead of or before",
+   "arabic_proposed": "أمام",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Prepositions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Next to",
+   "book_definition": "Beside or near",
+   "arabic_proposed": "بجوار",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Prepositions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "between",
+   "book_definition": "In the middle of two things",
+   "arabic_proposed": "بين",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Prepositions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Setting",
+   "book_definition": "Where and when a story takes place",
+   "arabic_proposed": "المكان والزمان",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Story Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Characters",
+   "book_definition": "People or animals in a story",
+   "arabic_proposed": "الشخصيات",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Story Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Plot",
+   "book_definition": "The main events of a story",
+   "arabic_proposed": "الأحداث الرئيسية",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Story Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "First",
+   "book_definition": "Happening before anything else",
+   "arabic_proposed": "أولاً",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Time Expressions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Then",
+   "book_definition": "Used to show what happens next",
+   "arabic_proposed": "ثم",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Time Expressions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "After that",
+   "book_definition": "Used to describe the next step",
+   "arabic_proposed": "بعد ذلك",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Time Expressions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Finally",
+   "book_definition": "Used to describe the last step",
+   "arabic_proposed": "أخيرًا",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Time Expressions"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Ladder",
+   "book_definition": "A device for climbing",
+   "arabic_proposed": "سلم",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Tools & Equipment"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Water hose",
+   "book_definition": "A long tube for spraying water",
+   "arabic_proposed": "خرطوم مياه",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Tools & Equipment"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Tools",
+   "book_definition": "Things used to fix or build things",
+   "arabic_proposed": "أدوات",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Tools & Equipment"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Blog",
+   "book_definition": "A short online article or post",
+   "arabic_proposed": "مدونة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Visual Literacy"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Sign",
+   "book_definition": "When someone writes their name",
+   "arabic_proposed": "يوقّع / يضع اسمه",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Title",
+   "book_definition": "The name of a story or article",
+   "arabic_proposed": "عنوان",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Date",
+   "book_definition": "The day something is written or happens",
+   "arabic_proposed": "تاريخ",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Writer's name",
+   "book_definition": "The person who wrote the piece",
+   "arabic_proposed": "اسم الكاتب",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Heading",
+   "book_definition": "A main title of a section",
+   "arabic_proposed": "عنوان رئيسي",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Sub-heading",
+   "book_definition": "A smaller title under a heading",
+   "arabic_proposed": "عنوان فرعي",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Call to action",
+   "book_definition": "A phrase that encourages action (e.g., \"Join us!\")",
+   "arabic_proposed": "دعوة لاتخاذ إجراء",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Descriptive words",
+   "book_definition": "Words that tell more about a person or object",
+   "arabic_proposed": "كلمات وصفية",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  },
+  {
+   "unit": 0,
+   "lesson": "glossary",
+   "book_page": 116,
+   "word": "Image",
+   "book_definition": "A picture to show something visually",
+   "arabic_proposed": "صورة",
+   "arabic_status": "proposed",
+   "source": "glossary",
+   "category": "Writing Elements"
+  }
+ ]
+}

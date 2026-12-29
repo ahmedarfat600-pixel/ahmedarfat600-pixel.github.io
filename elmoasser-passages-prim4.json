@@ -1,0 +1,2718 @@
+{
+ "grade": 4,
+ "passages": [
+  {
+   "u": "1",
+   "l": "2",
+   "t": "Healthy Habits (text: My Healthy ...)",
+   "sb": "11",
+   "k": "Reading",
+   "x": [
+    "Sarah is a healthy 10-year-old girl.",
+    "She follows good habits every day to stay strong and healthy.",
+    "In the morning, Sarah wakes up early at 6:00 a.m.",
+    "She brushes her teeth and washes her face.",
+    "Next, she does some simple exercises in the garden.",
+    "For breakfast, Sarah eats healthy food.",
+    "She drinks orange juice and eats eggs and brown bread.",
+    "These foods give her energy for the day.",
+    "At school, Sarah drinks plenty of water between classes.",
+    "She plays sports with her friends during break time.",
+    "In the afternoon, Sarah does her homework first.",
+    "After that, she helps her mother in the garden.",
+    "They grow fresh vegetables together.",
+    "For dinner, Sarah eats lots of vegetables and fruits.",
+    "These give her important vitamins.",
+    "She doesn't eat too many sweets.",
+    "In the evening, Sarah takes a shower and brushes her teeth again.",
+    "She goes to bed early at 8:30 p.m.",
+    "She sleeps for 9 hours every night.",
+    "Getting enough sleep helps her body stay healthy and her mind stay sharp.",
+    "Sarah's healthy habits help her feel good and do well at school.",
+    "She has lots of energy to learn, play, and enjoy her day!"
+   ],
+   "g": [
+    {
+     "en": "energy",
+     "ar": "طاقة"
+    },
+    {
+     "en": "habits",
+     "ar": "عادات"
+    }
+   ],
+   "tr": [
+    [
+     "Sarah is a healthy 10-year-old girl.",
+     "سارة فتاة سليمة الجسم عمرها عشر سنوات."
+    ],
+    [
+     "She follows good habits every day to stay strong and healthy.",
+     "تتبع عادات جيدة كل يوم لتبقى قوية وصحية."
+    ],
+    [
+     "In the morning, Sarah wakes up early at 6:00 a.m.",
+     "في الصباح، تستيقظ سارة مبكرًا في السادسة."
+    ],
+    [
+     "She brushes her teeth and washes her face.",
+     "تنظف أسنانها وتغسل وجهها."
+    ],
+    [
+     "Next, she does some simple exercises in the garden.",
+     "بعد ذلك، تقوم ببعض التمارين البسيطة في الحديقة."
+    ],
+    [
+     "For breakfast, Sarah eats healthy food.",
+     "في الفطور، تأكل سارة طعامًا صحيًا."
+    ],
+    [
+     "She drinks orange juice and eats eggs and brown bread.",
+     "تشرب عصير البرتقال وتأكل البيض والخبز الأسمر."
+    ],
+    [
+     "These foods give her energy for the day.",
+     "هذه الأطعمة تعطيها طاقة ليومها."
+    ],
+    [
+     "At school, Sarah drinks plenty of water between classes.",
+     "في المدرسة، تشرب سارة كثيرًا من الماء بين الحصص."
+    ],
+    [
+     "She plays sports with her friends during break time.",
+     "تلعب الرياضة مع صديقاتها في وقت الراحة."
+    ],
+    [
+     "In the afternoon, Sarah does her homework first.",
+     "في فترة الظهر، تعمل سارة واجبها المدرسي أولًا."
+    ],
+    [
+     "After that, she helps her mother in the garden.",
+     "بعد ذلك، تساعد أمها في الحديقة."
+    ],
+    [
+     "They grow fresh vegetables together.",
+     "يزرعان الخضروات الطازجة معًا."
+    ],
+    [
+     "For dinner, Sarah eats lots of vegetables and fruits.",
+     "في العشاء، تأكل سارة الكثير من الخضروات والفواكه."
+    ],
+    [
+     "These give her important vitamins.",
+     "هذه تعطيها فيتامينات مهمة."
+    ],
+    [
+     "She doesn't eat too many sweets.",
+     "لا تأكل الكثير من الحلويات."
+    ],
+    [
+     "In the evening, Sarah takes a shower and brushes her teeth again.",
+     "في المساء، تستحم سارة وتنظف أسنانها مرة أخرى."
+    ],
+    [
+     "She goes to bed early at 8:30 p.m.",
+     "تذهب إلى الفراش مبكرًا في الثامنة والنصف مساءً."
+    ],
+    [
+     "She sleeps for 9 hours every night.",
+     "تنام تسع ساعات كل ليلة."
+    ],
+    [
+     "Getting enough sleep helps her body stay healthy and her mind stay sharp.",
+     "النوم الكافي يساعد جسمها على البقاء صحيًا وعقلها على البقاء صافيًا."
+    ],
+    [
+     "Sarah's healthy habits help her feel good and do well at school.",
+     "عادات سارة الصحية تساعدها على الشعور بالراحة والنجاح في المدرسة."
+    ],
+    [
+     "She has lots of energy to learn, play, and enjoy her day!",
+     "لديها الكثير من الطاقة لتتعلم وتلعب وتستمتع بيومها!"
+    ]
+   ]
+  },
+  {
+   "u": "1",
+   "l": "4",
+   "t": "Goha and the restaurant owner",
+   "sb": "14",
+   "k": "Reading",
+   "x": [
+    "One morning, Goha was walking through the market.",
+    "He was very hungry, but didn't have enough money to buy food.",
+    "Suddenly, he smelled something wonderful.",
+    "The yummy smell was coming from a restaurant's window.",
+    "Goha stopped and sat outside the restaurant.",
+    "He closed his eyes and took a deep breath.",
+    "\"Ah,\" he said.",
+    "\"This wonderful smell makes me feel less hungry!\"",
+    "The restaurant owner saw Goha and asked, \"What are you doing?\"",
+    "Goha said, \"I'm enjoying the smell of your delicious soup.\"",
+    "The owner was greedy.",
+    "He said, \"You can't smell the soup for free!",
+    "You must pay for it!\"",
+    "Goha thought for a moment.",
+    "Then, he took out a few coins from his pocket.",
+    "He shook them in his hand, and they made a jingling sound.",
+    "\"Here,\" said Goha.",
+    "\"If you want money for the smell of your soup, then you can take the sound of my coins.\"",
+    "The owner laughed at Goha's clever answer.",
+    "\"Come inside,\" he said.",
+    "\"Let's share this soup.",
+    "Good food tastes better when shared with others!\""
+   ],
+   "g": [
+    {
+     "en": "taste",
+     "ar": "يتذوق / طَعْم"
+    },
+    {
+     "en": "smell",
+     "ar": "يشم (الرائحة)"
+    },
+    {
+     "en": "owner",
+     "ar": "صاحب / مالك"
+    },
+    {
+     "en": "jingling",
+     "ar": "رنين (صوت خفيف)"
+    },
+    {
+     "en": "share",
+     "ar": "يشارك"
+    },
+    {
+     "en": "hungry",
+     "ar": "جائع"
+    },
+    {
+     "en": "greedy",
+     "ar": "طمّاع"
+    },
+    {
+     "en": "coins",
+     "ar": "عملات معدنية"
+    }
+   ],
+   "tr": [
+    [
+     "One morning, Goha was walking through the market.",
+     "في صباح أحد الأيام، كان جحا يمشي في السوق."
+    ],
+    [
+     "He was very hungry, but didn't have enough money to buy food.",
+     "كان جائعًا جدًا، لكنه لم يملك مالًا كافيًا لشراء الطعام."
+    ],
+    [
+     "Suddenly, he smelled something wonderful.",
+     "فجأة، شم شيئًا رائعًا."
+    ],
+    [
+     "The yummy smell was coming from a restaurant's window.",
+     "كانت الرائحة اللذيذة تأتي من نافذة مطعم."
+    ],
+    [
+     "Goha stopped and sat outside the restaurant.",
+     "توقف جحا وجلس خارج المطعم."
+    ],
+    [
+     "He closed his eyes and took a deep breath.",
+     "أغلق عينيه وأخذ نفسًا عميقًا."
+    ],
+    [
+     "\"Ah,\" he said.",
+     "قال: \"آه\"."
+    ],
+    [
+     "\"This wonderful smell makes me feel less hungry!\"",
+     "\"هذه الرائحة الرائعة تجعلني أشعر بجوع أقل!\""
+    ],
+    [
+     "The restaurant owner saw Goha and asked, \"What are you doing?\"",
+     "رأى صاحب المطعم جحا وسأله: \"ماذا تفعل؟\""
+    ],
+    [
+     "Goha said, \"I'm enjoying the smell of your delicious soup.\"",
+     "قال جحا: \"أنا أستمتع برائحة شوربتك اللذيذة.\""
+    ],
+    [
+     "The owner was greedy.",
+     "كان صاحب المطعم طماعًا."
+    ],
+    [
+     "He said, \"You can't smell the soup for free!",
+     "قال: \"لا يمكنك أن تشم الشوربة مجانًا!"
+    ],
+    [
+     "You must pay for it!\"",
+     "عليك أن تدفع ثمنها!\""
+    ],
+    [
+     "Goha thought for a moment.",
+     "فكر جحا لحظة."
+    ],
+    [
+     "Then, he took out a few coins from his pocket.",
+     "ثم أخرج بعض العملات المعدنية من جيبه."
+    ],
+    [
+     "He shook them in his hand, and they made a jingling sound.",
+     "رجها في يده، فصدرت منها خشخشة."
+    ],
+    [
+     "\"Here,\" said Goha.",
+     "قال جحا: \"تفضل\"."
+    ],
+    [
+     "\"If you want money for the smell of your soup, then you can take the sound of my coins.\"",
+     "\"إن كنت تريد مالًا مقابل رائحة شوربتك، فخذ رنين عملاتي.\""
+    ],
+    [
+     "The owner laughed at Goha's clever answer.",
+     "ضحك صاحب المطعم على رد جحا الذكي."
+    ],
+    [
+     "\"Come inside,\" he said.",
+     "قال: \"ادخل\"."
+    ],
+    [
+     "\"Let's share this soup.",
+     "\"لنتشارك هذه الشوربة."
+    ],
+    [
+     "Good food tastes better when shared with others!\"",
+     "الطعام الجيد طعمه أفضل عندما يشارك مع الآخرين!\""
+    ]
+   ]
+  },
+  {
+   "u": "1",
+   "l": "6",
+   "t": "My Healthy Routine",
+   "sb": "18",
+   "k": "Reading",
+   "x": [
+    "Having a daily routine is important.",
+    "Let me tell you about my healthy habits and how they help me stay strong.",
+    "Every day, I follow the same routine.",
+    "First, I wake up early at 6:00 a.m.",
+    "and brush my teeth.",
+    "I wash my face and get dressed for school.",
+    "Next, I have a healthy breakfast, including milk and fruit.",
+    "Then, I go to school, where I study and play with my friends.",
+    "During break time, I eat a healthy snack and drink water.",
+    "After school, I have lunch with my family.",
+    "After that, I do my homework and then play sports for one hour.",
+    "In the evening, I take a shower and have dinner.",
+    "Finally, I go to bed at 9:00 p.m.",
+    "because sleeping early keeps me healthy."
+   ],
+   "g": [
+    {
+     "en": "habits",
+     "ar": "عادات"
+    }
+   ],
+   "tr": [
+    [
+     "Having a daily routine is important.",
+     "من المهم أن يكون لديك روتين يومي."
+    ],
+    [
+     "Let me tell you about my healthy habits and how they help me stay strong.",
+     "دعني أخبرك عن عاداتي الصحية وكيف تساعدني على البقاء قويًا."
+    ],
+    [
+     "Every day, I follow the same routine.",
+     "كل يوم، أتبع الروتين نفسه."
+    ],
+    [
+     "First, I wake up early at 6:00 a.m.",
+     "أولًا، أستيقظ مبكرًا في السادسة صباحًا."
+    ],
+    [
+     "and brush my teeth.",
+     "وأنظف أسناني."
+    ],
+    [
+     "I wash my face and get dressed for school.",
+     "أغسل وجهي وأرتدي ملابسي للمدرسة."
+    ],
+    [
+     "Next, I have a healthy breakfast, including milk and fruit.",
+     "بعد ذلك، أتناول فطورًا صحيًا فيه الحليب والفواكه."
+    ],
+    [
+     "Then, I go to school, where I study and play with my friends.",
+     "ثم أذهب إلى المدرسة، حيث أدرس وألعب مع أصدقائي."
+    ],
+    [
+     "During break time, I eat a healthy snack and drink water.",
+     "في وقت الراحة، آكل وجبة خفيفة صحية وأشرب الماء."
+    ],
+    [
+     "After school, I have lunch with my family.",
+     "بعد المدرسة، أتناول الغداء مع عائلتي."
+    ],
+    [
+     "After that, I do my homework and then play sports for one hour.",
+     "بعد ذلك، أعمل واجبي ثم ألعب الرياضة لمدة ساعة."
+    ],
+    [
+     "In the evening, I take a shower and have dinner.",
+     "في المساء، أستحم وأتناول العشاء."
+    ],
+    [
+     "Finally, I go to bed at 9:00 p.m.",
+     "أخيرًا، أذهب إلى الفراش في التاسعة مساءً."
+    ],
+    [
+     "because sleeping early keeps me healthy.",
+     "لأن النوم المبكر يحافظ على صحتي."
+    ]
+   ]
+  },
+  {
+   "u": "2",
+   "l": "2",
+   "t": "Ali and Mona Make a Difference",
+   "sb": "27",
+   "k": "Reading",
+   "x": [
+    "Ali: Our community has many problems, so let's talk about them.",
+    "Mona: OK!",
+    "Let's also discuss solutions to fix them.",
+    "Ali: The first problem is traffic.",
+    "Cars don't move quickly in the morning, especially near schools.",
+    "Mona: Do you know how to solve this problem?",
+    "Ali: Yes, I think so.",
+    "We don't need to use cars every day.",
+    "We can take the school bus instead.",
+    "There will be fewer cars on the road.",
+    "Mona: That's right!",
+    "The second problem is trash.",
+    "Some people don't put trash in bins, so the streets look dirty.",
+    "Mona: Does your street have this problem?",
+    "Ali: Not anymore.",
+    "Our neighbors don't throw trash on the ground.",
+    "We put new bins everywhere.",
+    "Everyone uses them, and now our street is very clean!",
+    "Mona: That's great!"
+   ],
+   "g": [
+    {
+     "en": "clean",
+     "ar": "ينظّف"
+    },
+    {
+     "en": "community",
+     "ar": "مجتمع"
+    },
+    {
+     "en": "neighbors",
+     "ar": "الجيران"
+    },
+    {
+     "en": "solution",
+     "ar": "حل"
+    },
+    {
+     "en": "traffic",
+     "ar": "حركة المرور / الزحام"
+    },
+    {
+     "en": "bins",
+     "ar": "سلال / صناديق القمامة"
+    },
+    {
+     "en": "trash",
+     "ar": "قمامة"
+    }
+   ],
+   "tr": [
+    [
+     "Ali: Our community has many problems, so let's talk about them.",
+     "علي: مجتمعنا فيه مشاكل كثيرة، فلنتحدث عنها."
+    ],
+    [
+     "Mona: OK!",
+     "منى: حسنًا!"
+    ],
+    [
+     "Let's also discuss solutions to fix them.",
+     "لنناقش أيضًا حلولًا لإصلاحها."
+    ],
+    [
+     "Ali: The first problem is traffic.",
+     "علي: المشكلة الأولى هي حركة المرور."
+    ],
+    [
+     "Cars don't move quickly in the morning, especially near schools.",
+     "السيارات لا تتحرك بسرعة في الصباح، خاصة قرب المدارس."
+    ],
+    [
+     "Mona: Do you know how to solve this problem?",
+     "منى: هل تعرف كيف نحل هذه المشكلة؟"
+    ],
+    [
+     "Ali: Yes, I think so.",
+     "علي: نعم، أعتقد ذلك."
+    ],
+    [
+     "We don't need to use cars every day.",
+     "لا نحتاج إلى استخدام السيارات كل يوم."
+    ],
+    [
+     "We can take the school bus instead.",
+     "يمكننا أن نستخدم أتوبيس المدرسة بدلًا منها."
+    ],
+    [
+     "There will be fewer cars on the road.",
+     "سيكون عدد السيارات على الطريق أقل."
+    ],
+    [
+     "Mona: That's right!",
+     "منى: هذا صحيح!"
+    ],
+    [
+     "The second problem is trash.",
+     "المشكلة الثانية هي القمامة."
+    ],
+    [
+     "Some people don't put trash in bins, so the streets look dirty.",
+     "بعض الناس لا يضعون القمامة في السلال، فتبدو الشوارع متسخة."
+    ],
+    [
+     "Mona: Does your street have this problem?",
+     "منى: هل شارعك يعاني من هذه المشكلة؟"
+    ],
+    [
+     "Ali: Not anymore.",
+     "علي: لا، ليس بعد الآن."
+    ],
+    [
+     "Our neighbors don't throw trash on the ground.",
+     "جيراننا لا يلقون القمامة على الأرض."
+    ],
+    [
+     "We put new bins everywhere.",
+     "وضعنا سلالًا جديدة في كل مكان."
+    ],
+    [
+     "Everyone uses them, and now our street is very clean!",
+     "الجميع يستخدمها، والآن شارعنا نظيف جدًا!"
+    ],
+    [
+     "Mona: That's great!",
+     "منى: هذا رائع!"
+    ]
+   ]
+  },
+  {
+   "u": "2",
+   "l": "4",
+   "t": "My Culture",
+   "sb": "30",
+   "k": "Reading",
+   "x": [
+    "Egypt has two special regions: the Delta in the north and Upper Egypt in the south.",
+    "Each region has its traditions and culture.",
+    "In the Delta region, they celebrate the Spring Festival with colorful decorations and special foods.",
+    "Farmers grow rice and cotton.",
+    "Many people work in factories and make beautiful crafts.",
+    "Women are known for making clothes.",
+    "In Upper Egypt, life is different.",
+    "People celebrate the sugar cane harvest with big festivals.",
+    "They make pottery and weave colorful carpets by hand.",
+    "Families sing traditional songs and tell old stories.",
+    "In some places like Nubia, houses are painted in bright colors and have special designs.",
+    "In the Delta region, men wear galabeyas or modern clothes like pants and shirts.",
+    "Women wear stylish dresses or traditional outfits for special events.",
+    "In Upper Egypt, men also wear galabeyas and sometimes turbans.",
+    "Women wear colorful dresses.",
+    "Even though the two places have some differences, they share many of the same traditions.",
+    "Egyptians are proud of their culture and love to celebrate it together!"
+   ],
+   "g": [
+    {
+     "en": "culture",
+     "ar": "ثقافة"
+    },
+    {
+     "en": "festival",
+     "ar": "مهرجان / عيد"
+    },
+    {
+     "en": "harvest",
+     "ar": "حصاد"
+    },
+    {
+     "en": "sugar cane",
+     "ar": "قصب السكر"
+    },
+    {
+     "en": "turban",
+     "ar": "عمامة"
+    },
+    {
+     "en": "Nubia",
+     "ar": "النوبة"
+    }
+   ],
+   "tr": [
+    [
+     "Egypt has two special regions: the Delta in the north and Upper Egypt in the south.",
+     "لمصر منطقتان خاصتان: الدلتا في الشمال والصعيد في الجنوب."
+    ],
+    [
+     "Each region has its traditions and culture.",
+     "لكل منطقة تقاليدها وثقافتها."
+    ],
+    [
+     "In the Delta region, they celebrate the Spring Festival with colorful decorations and special foods.",
+     "في منطقة الدلتا، يحتفلون بمهرجان الربيع بزينة ملونة وأطعمة خاصة."
+    ],
+    [
+     "Farmers grow rice and cotton.",
+     "يزرع الفلاحون الأرز والقطن."
+    ],
+    [
+     "Many people work in factories and make beautiful crafts.",
+     "كثير من الناس يعملون في المصانع ويصنعون حرفًا جميلة."
+    ],
+    [
+     "Women are known for making clothes.",
+     "النساء معروفات بصناعة الملابس."
+    ],
+    [
+     "In Upper Egypt, life is different.",
+     "في الصعيد، الحياة مختلفة."
+    ],
+    [
+     "People celebrate the sugar cane harvest with big festivals.",
+     "يحتفل الناس بحصاد قصب السكر بمهرجانات كبيرة."
+    ],
+    [
+     "They make pottery and weave colorful carpets by hand.",
+     "يصنعون الفخار وينسجون السجاد الملون بأيديهم."
+    ],
+    [
+     "Families sing traditional songs and tell old stories.",
+     "تغني العائلات أغاني تقليدية وتحكي قصصًا قديمة."
+    ],
+    [
+     "In some places like Nubia, houses are painted in bright colors and have special designs.",
+     "في بعض الأماكن مثل النوبة، تطلى البيوت بألوان زاهية ولها تصميمات خاصة."
+    ],
+    [
+     "In the Delta region, men wear galabeyas or modern clothes like pants and shirts.",
+     "في الدلتا، يلبس الرجال الجلابية أو ملابس عصرية مثل البنطلون والقميص."
+    ],
+    [
+     "Women wear stylish dresses or traditional outfits for special events.",
+     "تلبس النساء فساتين أنيقة أو ملابس تقليدية في المناسبات الخاصة."
+    ],
+    [
+     "In Upper Egypt, men also wear galabeyas and sometimes turbans.",
+     "في الصعيد، يلبس الرجال أيضًا الجلابية وأحيانًا العمامة."
+    ],
+    [
+     "Women wear colorful dresses.",
+     "تلبس النساء فساتين ملونة."
+    ],
+    [
+     "Even though the two places have some differences, they share many of the same traditions.",
+     "رغم أن المكانين بينهما بعض الاختلافات، فإنهما يتشاركان كثيرًا من التقاليد نفسها."
+    ],
+    [
+     "Egyptians are proud of their culture and love to celebrate it together!",
+     "المصريون فخورون بثقافتهم ويحبون الاحتفال بها معًا!"
+    ]
+   ]
+  },
+  {
+   "u": "2",
+   "l": "6",
+   "t": "Diary entry: Hana, March 15, 2025",
+   "sb": "34",
+   "k": "Reading",
+   "x": [
+    "March 15, 2025",
+    "Dear diary,",
+    "Today, Grandpa told me amazing stories about our community's history.",
+    "Fifty years ago, our neighborhood was very different!",
+    "Where our big supermarket stands now, there was a beautiful old market with wooden stalls.",
+    "People sold fresh fruits and vegetables every morning.",
+    "The tall buildings weren't here then.",
+    "Instead, there were small houses with beautiful gardens.",
+    "Everyone knew their neighbors, and children played safely in the streets.",
+    "There was even a small train station where our park is now!",
+    "Grandpa showed me old photos.",
+    "I saw the old school that still stands today.",
+    "He said people helped to build it together many years ago.",
+    "It makes me proud to know our community has such a rich history.",
+    "Yours truly,",
+    "Hana"
+   ],
+   "g": [
+    {
+     "en": "community",
+     "ar": "مجتمع"
+    },
+    {
+     "en": "neighbors",
+     "ar": "الجيران"
+    },
+    {
+     "en": "neighborhood",
+     "ar": "حي (سكني)"
+    },
+    {
+     "en": "train station",
+     "ar": "محطة قطار"
+    },
+    {
+     "en": "history",
+     "ar": "تاريخ"
+    }
+   ],
+   "tr": [
+    [
+     "March 15, 2025",
+     "15 مارس 2025"
+    ],
+    [
+     "Dear diary,",
+     "عزيزي الدفتر،"
+    ],
+    [
+     "Today, Grandpa told me amazing stories about our community's history.",
+     "اليوم حكى لي جدي قصصًا مدهشة عن تاريخ مجتمعنا."
+    ],
+    [
+     "Fifty years ago, our neighborhood was very different!",
+     "منذ خمسين عامًا، كان حينا مختلفًا جدًا!"
+    ],
+    [
+     "Where our big supermarket stands now, there was a beautiful old market with wooden stalls.",
+     "حيث يقف السوبر ماركت الكبير الآن، كان هناك سوق قديم جميل بأكشاك خشبية."
+    ],
+    [
+     "People sold fresh fruits and vegetables every morning.",
+     "كان الناس يبيعون الفواكه والخضروات الطازجة كل صباح."
+    ],
+    [
+     "The tall buildings weren't here then.",
+     "لم تكن المباني العالية موجودة حينها."
+    ],
+    [
+     "Instead, there were small houses with beautiful gardens.",
+     "بدلًا من ذلك، كانت هناك بيوت صغيرة بحدائق جميلة."
+    ],
+    [
+     "Everyone knew their neighbors, and children played safely in the streets.",
+     "كان الجميع يعرف جيرانه، وكان الأطفال يلعبون بأمان في الشوارع."
+    ],
+    [
+     "There was even a small train station where our park is now!",
+     "حتى محطة قطار صغيرة كانت حيث الحديقة الآن!"
+    ],
+    [
+     "Grandpa showed me old photos.",
+     "أراني جدي صورًا قديمة."
+    ],
+    [
+     "I saw the old school that still stands today.",
+     "رأيت المدرسة القديمة التي ما زالت قائمة اليوم."
+    ],
+    [
+     "He said people helped to build it together many years ago.",
+     "قال إن الناس ساعدوا في بنائها معًا منذ سنوات كثيرة."
+    ],
+    [
+     "It makes me proud to know our community has such a rich history.",
+     "يجعلني ذلك فخورًا بمعرفة أن لمجتمعنا تاريخًا غنيًا كهذا."
+    ],
+    [
+     "Yours truly,",
+     "المخلص لك،"
+    ],
+    [
+     "Hana",
+     "هانا"
+    ]
+   ]
+  },
+  {
+   "u": "3",
+   "l": "2",
+   "t": "A Day at the Forest Park",
+   "sb": "41",
+   "k": "Reading",
+   "x": [
+    "Omar and Nadia are talking about animals at the forest park.",
+    "Omar: Hi, Nadia!",
+    "What does your dad do at the forest park?",
+    "Nadia: He works as a forest guide.",
+    "He shows visitors the animals.",
+    "Omar: Do you usually go with him?",
+    "Nadia: Sometimes.",
+    "Omar: What animals do visitors see?",
+    "Nadia: Lots of them!",
+    "They see elephants drinking water and monkeys climbing trees.",
+    "Omar: That's interesting!",
+    "Do they see lions, too?",
+    "Nadia: Yes, and giraffes as well.",
+    "Omar: Lions often hunt at night and sleep during the day.",
+    "Giraffes eat leaves from tall trees.",
+    "Nadia: That's right!",
+    "How do you know all of this?",
+    "Omar: I watch a TV program about animals.",
+    "Nadia: Would you like to visit the forest park?",
+    "Omar: Sure!",
+    "It must be amazing to see all those animals up close."
+   ],
+   "g": [
+    {
+     "en": "forest",
+     "ar": "غابة"
+    },
+    {
+     "en": "guide",
+     "ar": "مرشد"
+    },
+    {
+     "en": "elephant",
+     "ar": "فيل"
+    },
+    {
+     "en": "monkey",
+     "ar": "قرد"
+    },
+    {
+     "en": "giraffe",
+     "ar": "زرافة"
+    },
+    {
+     "en": "hunt",
+     "ar": "يصطاد"
+    }
+   ],
+   "tr": [
+    [
+     "Omar and Nadia are talking about animals at the forest park.",
+     "عمر ونادية يتحدثان عن الحيوانات في حديقة الغابة."
+    ],
+    [
+     "Omar: Hi, Nadia!",
+     "عمر: مرحبًا نادية!"
+    ],
+    [
+     "What does your dad do at the forest park?",
+     "ماذا يعمل أبوك في حديقة الغابة؟"
+    ],
+    [
+     "Nadia: He works as a forest guide.",
+     "نادية: يعمل مرشدًا في الغابة."
+    ],
+    [
+     "He shows visitors the animals.",
+     "يُري الزوار الحيوانات."
+    ],
+    [
+     "Omar: Do you usually go with him?",
+     "عمر: هل تذهبين معه عادة؟"
+    ],
+    [
+     "Nadia: Sometimes.",
+     "نادية: أحيانًا."
+    ],
+    [
+     "Omar: What animals do visitors see?",
+     "عمر: ما الحيوانات التي يراها الزوار؟"
+    ],
+    [
+     "Nadia: Lots of them!",
+     "نادية: الكثير منها!"
+    ],
+    [
+     "They see elephants drinking water and monkeys climbing trees.",
+     "يرون الفيلة تشرب الماء والقرود تتسلق الأشجار."
+    ],
+    [
+     "Omar: That's interesting!",
+     "عمر: هذا مثير للاهتمام!"
+    ],
+    [
+     "Do they see lions, too?",
+     "هل يرون الأسود أيضًا؟"
+    ],
+    [
+     "Nadia: Yes, and giraffes as well.",
+     "نادية: نعم، والزرافات كذلك."
+    ],
+    [
+     "Omar: Lions often hunt at night and sleep during the day.",
+     "عمر: الأسود تصطاد عادة في الليل وتنام في النهار."
+    ],
+    [
+     "Giraffes eat leaves from tall trees.",
+     "الزرافات تأكل الأوراق من الأشجار العالية."
+    ],
+    [
+     "Nadia: That's right!",
+     "نادية: هذا صحيح!"
+    ],
+    [
+     "How do you know all of this?",
+     "كيف تعرف كل هذا؟"
+    ],
+    [
+     "Omar: I watch a TV program about animals.",
+     "عمر: أشاهد برنامجًا تلفزيونيًا عن الحيوانات."
+    ],
+    [
+     "Nadia: Would you like to visit the forest park?",
+     "نادية: هل تحب أن تزور حديقة الغابة؟"
+    ],
+    [
+     "Omar: Sure!",
+     "عمر: بالتأكيد!"
+    ],
+    [
+     "It must be amazing to see all those animals up close.",
+     "لا بد أنه مذهل أن ترى كل هذه الحيوانات عن قرب."
+    ]
+   ]
+  },
+  {
+   "u": "3",
+   "l": "3",
+   "t": "Helping Animals",
+   "sb": "43",
+   "k": "Reading",
+   "x": [
+    "Animals need our help to stay healthy and safe.",
+    "Some animals live in the wild, while others live in zoos or homes.",
+    "Each animal needs special care to live well.",
+    "Zoo animals need special attention.",
+    "Elephants need bigger spaces than monkeys to move around.",
+    "Lions eat a lot of food to stay stronger than other animals.",
+    "Giraffes need taller trees to reach their food.",
+    "Vets often check their health.",
+    "Wild animals face different challenges.",
+    "Their homes are getting smaller because of new cities.",
+    "They need clean water and safe places to live.",
+    "Forest officers now work harder than before to protect these animals and their homes.",
+    "Pets need daily care from their owners.",
+    "Dogs need exercise.",
+    "Rabbits eat fresh vegetables, and they are healthier than other animals.",
+    "Birds need cleaner cages than other animals.",
+    "Everyone can help protect animals in simple ways.",
+    "Small acts of kindness make our world better.",
+    "When we care for animals, we create a safer place for them.",
+    "Being kind to animals teaches us to be better people.",
+    "Together, we can make their lives happier and healthier."
+   ],
+   "g": [
+    {
+     "en": "forest",
+     "ar": "غابة"
+    },
+    {
+     "en": "elephant",
+     "ar": "فيل"
+    },
+    {
+     "en": "monkey",
+     "ar": "قرد"
+    },
+    {
+     "en": "giraffe",
+     "ar": "زرافة"
+    },
+    {
+     "en": "vet",
+     "ar": "طبيب بيطري"
+    },
+    {
+     "en": "owner",
+     "ar": "صاحب / مالك"
+    },
+    {
+     "en": "safe",
+     "ar": "آمن"
+    },
+    {
+     "en": "challenge",
+     "ar": "تحدٍّ"
+    }
+   ],
+   "tr": [
+    [
+     "Animals need our help to stay healthy and safe.",
+     "الحيوانات تحتاج مساعدتنا لتبقى صحية وآمنة."
+    ],
+    [
+     "Some animals live in the wild, while others live in zoos or homes.",
+     "بعض الحيوانات تعيش في البرية، وبعضها يعيش في حدائق الحيوان أو في البيوت."
+    ],
+    [
+     "Each animal needs special care to live well.",
+     "كل حيوان يحتاج رعاية خاصة ليعيش جيدًا."
+    ],
+    [
+     "Zoo animals need special attention.",
+     "حيوانات حديقة الحيوان تحتاج اهتمامًا خاصًا."
+    ],
+    [
+     "Elephants need bigger spaces than monkeys to move around.",
+     "الفيلة تحتاج مساحات أكبر من القرود لتتحرك."
+    ],
+    [
+     "Lions eat a lot of food to stay stronger than other animals.",
+     "الأسود تأكل طعامًا كثيرًا لتبقى أقوى من الحيوانات الأخرى."
+    ],
+    [
+     "Giraffes need taller trees to reach their food.",
+     "الزرافات تحتاج أشجارًا أطول لتصل إلى طعامها."
+    ],
+    [
+     "Vets often check their health.",
+     "الأطباء البيطريون يفحصون صحتها غالبًا."
+    ],
+    [
+     "Wild animals face different challenges.",
+     "الحيوانات البرية تواجه تحديات مختلفة."
+    ],
+    [
+     "Their homes are getting smaller because of new cities.",
+     "بيوتها تصبح أصغر بسبب المدن الجديدة."
+    ],
+    [
+     "They need clean water and safe places to live.",
+     "تحتاج ماءً نظيفًا وأماكن آمنة لتعيش."
+    ],
+    [
+     "Forest officers now work harder than before to protect these animals and their homes.",
+     "حراس الغابات يعملون الآن بجهد أكبر من قبل لحماية هذه الحيوانات وبيوتها."
+    ],
+    [
+     "Pets need daily care from their owners.",
+     "الحيوانات الأليفة تحتاج رعاية يومية من أصحابها."
+    ],
+    [
+     "Dogs need exercise.",
+     "الكلاب تحتاج تمرينًا."
+    ],
+    [
+     "Rabbits eat fresh vegetables, and they are healthier than other animals.",
+     "الأرانب تأكل خضروات طازجة، وهي أكثر صحة من الحيوانات الأخرى."
+    ],
+    [
+     "Birds need cleaner cages than other animals.",
+     "الطيور تحتاج أقفاصًا أنظف من الحيوانات الأخرى."
+    ],
+    [
+     "Everyone can help protect animals in simple ways.",
+     "الجميع يستطيع حماية الحيوانات بطرق بسيطة."
+    ],
+    [
+     "Small acts of kindness make our world better.",
+     "أعمال اللطف الصغيرة تجعل عالمنا أفضل."
+    ],
+    [
+     "When we care for animals, we create a safer place for them.",
+     "عندما نعتني بالحيوانات، نصنع لها مكانًا أكثر أمانًا."
+    ],
+    [
+     "Being kind to animals teaches us to be better people.",
+     "اللطف مع الحيوانات يعلمنا أن نكون أشخاصًا أفضل."
+    ],
+    [
+     "Together, we can make their lives happier and healthier.",
+     "معًا، نستطيع أن نجعل حياتها أكثر سعادة وصحة."
+    ]
+   ]
+  },
+  {
+   "u": "3",
+   "l": "5",
+   "t": "The Old Lion and The Fox",
+   "sb": "46",
+   "k": "Reading",
+   "x": [
+    "Once there was an old lion who couldn't hunt anymore.",
+    "He was too weak to catch animals for food.",
+    "So, he thought of a clever trick.",
+    "The lion went into his cave and pretended to be very sick.",
+    "He lay down and called out, \"Oh!",
+    "I am so sick!",
+    "Please, come visit me before I die!\"",
+    "Many animals heard about the sick lion.",
+    "One by one, they went into his cave to visit him.",
+    "But none of them came out!",
+    "The lion was catching and eating each visitor.",
+    "A wise fox came near the cave.",
+    "He saw many footprints going in, but none coming out.",
+    "The fox stood at the cave entrance and said, \"Hello, dear lion!",
+    "How are you feeling?\"",
+    "\"Oh, dear fox!\" said the lion.",
+    "\"I am very sick.",
+    "Please come in and visit me!\"",
+    "The fox looked at the footprints again and replied, \"Thank you, but I can see that many animals went into your cave, but none came out.",
+    "I learn from the mistakes of others!\"",
+    "And with that, the wise fox ran away safely, laughing at the lion's trick."
+   ],
+   "g": [
+    {
+     "en": "hunt",
+     "ar": "يصطاد"
+    },
+    {
+     "en": "weak",
+     "ar": "ضعيف"
+    },
+    {
+     "en": "catch",
+     "ar": "يمسك / يقبض على"
+    },
+    {
+     "en": "trick",
+     "ar": "حيلة / خدعة"
+    },
+    {
+     "en": "pretended",
+     "ar": "تظاهر"
+    },
+    {
+     "en": "cave",
+     "ar": "كهف"
+    },
+    {
+     "en": "lay down",
+     "ar": "استلقى"
+    },
+    {
+     "en": "footprints",
+     "ar": "آثار أقدام"
+    },
+    {
+     "en": "fox",
+     "ar": "ثعلب"
+    }
+   ],
+   "tr": [
+    [
+     "Once there was an old lion who couldn't hunt anymore.",
+     "كان هناك في يوم من الأيام أسد عجوز لم يستطع الصيد بعد الآن."
+    ],
+    [
+     "He was too weak to catch animals for food.",
+     "كان ضعيفًا جدًا عن الإمساك بالحيوانات طعامًا."
+    ],
+    [
+     "So, he thought of a clever trick.",
+     "لذلك فكر في حيلة ذكية."
+    ],
+    [
+     "The lion went into his cave and pretended to be very sick.",
+     "دخل الأسد كهفه وتظاهر بأنه مريض جدًا."
+    ],
+    [
+     "He lay down and called out, \"Oh!",
+     "استلقى ونادى: \"آه!"
+    ],
+    [
+     "I am so sick!",
+     "أنا مريض جدًا!"
+    ],
+    [
+     "Please, come visit me before I die!\"",
+     "أرجوكم، تعالوا لزيارتي قبل أن أموت!\""
+    ],
+    [
+     "Many animals heard about the sick lion.",
+     "سمعت حيوانات كثيرة عن الأسد المريض."
+    ],
+    [
+     "One by one, they went into his cave to visit him.",
+     "واحدًا بعد الآخر، دخلوا كهفه لزيارته."
+    ],
+    [
+     "But none of them came out!",
+     "لكن لم يخرج أي منهم!"
+    ],
+    [
+     "The lion was catching and eating each visitor.",
+     "كان الأسد يمسك كل زائر ويأكله."
+    ],
+    [
+     "A wise fox came near the cave.",
+     "جاء ثعلب حكيم قرب الكهف."
+    ],
+    [
+     "He saw many footprints going in, but none coming out.",
+     "رأى آثار أقدام كثيرة تدخل، ولا شيء يخرج."
+    ],
+    [
+     "The fox stood at the cave entrance and said, \"Hello, dear lion!",
+     "وقف الثعلب عند مدخل الكهف وقال: \"مرحبًا أيها الأسد العزيز!"
+    ],
+    [
+     "How are you feeling?\"",
+     "كيف تشعر؟\""
+    ],
+    [
+     "\"Oh, dear fox!\" said the lion.",
+     "قال الأسد: \"آه، أيها الثعلب العزيز!\""
+    ],
+    [
+     "\"I am very sick.",
+     "\"أنا مريض جدًا."
+    ],
+    [
+     "Please come in and visit me!\"",
+     "أرجوك ادخل وزارني!\""
+    ],
+    [
+     "The fox looked at the footprints again and replied, \"Thank you, but I can see that many animals went into your cave, but none came out.",
+     "نظر الثعلب إلى آثار الأقدام مرة أخرى وأجاب: \"شكرًا، لكني أرى أن حيوانات كثيرة دخلت كهفك، ولم يخرج أي منها."
+    ],
+    [
+     "I learn from the mistakes of others!\"",
+     "أنا أتعلم من أخطاء الآخرين!\""
+    ],
+    [
+     "And with that, the wise fox ran away safely, laughing at the lion's trick.",
+     "وبهذا هرب الثعلب الحكيم بأمان، ضاحكًا على حيلة الأسد."
+    ]
+   ]
+  },
+  {
+   "u": "3",
+   "l": "7",
+   "t": "A Research Report: Endangered Animals",
+   "sb": "50",
+   "k": "Reading",
+   "x": [
+    "Many animals around the world are in danger of disappearing forever.",
+    "These animals are called endangered species.",
+    "Here are some important facts about endangered animals.",
+    "The Arabian Leopard is one of the most endangered animals in Egypt and the Middle East.",
+    "Less than 200 of these beautiful cats remain in the wild.",
+    "One reason is that these animals are in danger because people build houses in their habitats.",
+    "The Red Sea Dugong is another endangered animal in Egypt.",
+    "These gentle sea animals eat sea grass.",
+    "They are in danger because of pollution and fishing nets.",
+    "To help these animals, we need to: protect their homes.",
+    "stop pollution.",
+    "create safe areas.",
+    "teach people about them.",
+    "If we don't act now, these amazing animals could disappear forever."
+   ],
+   "g": [
+    {
+     "en": "safe",
+     "ar": "آمن"
+    },
+    {
+     "en": "endangered",
+     "ar": "مهدَّد بالانقراض"
+    },
+    {
+     "en": "Arabian Leopard",
+     "ar": "الفهد العربي"
+    },
+    {
+     "en": "dugong",
+     "ar": "الأطوم (حيوان بحري)"
+    }
+   ],
+   "tr": [
+    [
+     "Many animals around the world are in danger of disappearing forever.",
+     "حيوانات كثيرة حول العالم في خطر الانقراض إلى الأبد."
+    ],
+    [
+     "These animals are called endangered species.",
+     "هذه الحيوانات تسمى أنواعًا مهددة بالانقراض."
+    ],
+    [
+     "Here are some important facts about endangered animals.",
+     "إليك بعض الحقائق المهمة عن الحيوانات المهددة بالانقراض."
+    ],
+    [
+     "The Arabian Leopard is one of the most endangered animals in Egypt and the Middle East.",
+     "الفهد العربي من أكثر الحيوانات المهددة بالانقراض في مصر والشرق الأوسط."
+    ],
+    [
+     "Less than 200 of these beautiful cats remain in the wild.",
+     "أقل من 200 من هذه القطط الجميلة باقية في البرية."
+    ],
+    [
+     "One reason is that these animals are in danger because people build houses in their habitats.",
+     "أحد الأسباب أن هذه الحيوانات في خطر لأن الناس يبنون بيوتًا في مواطنها."
+    ],
+    [
+     "The Red Sea Dugong is another endangered animal in Egypt.",
+     "الأطوم في البحر الأحمر حيوان آخر مهدد بالانقراض في مصر."
+    ],
+    [
+     "These gentle sea animals eat sea grass.",
+     "هذه الحيوانات البحرية اللطيفة تأكل عشب البحر."
+    ],
+    [
+     "They are in danger because of pollution and fishing nets.",
+     "إنها في خطر بسبب التلوث وشباك الصيد."
+    ],
+    [
+     "To help these animals, we need to: protect their homes.",
+     "لمساعدة هذه الحيوانات، نحتاج إلى: حماية بيوتها."
+    ],
+    [
+     "stop pollution.",
+     "وقف التلوث."
+    ],
+    [
+     "create safe areas.",
+     "إنشاء مناطق آمنة."
+    ],
+    [
+     "teach people about them.",
+     "تعليم الناس عنها."
+    ],
+    [
+     "If we don't act now, these amazing animals could disappear forever.",
+     "إن لم نتحرك الآن، فقد تختفي هذه الحيوانات الرائعة إلى الأبد."
+    ]
+   ]
+  },
+  {
+   "u": "4",
+   "l": "1",
+   "t": "Exploring Egypt with Ali!",
+   "sb": "63",
+   "k": "Reading",
+   "x": [
+    "Ali and John are at the Pyramids talking about Egypt's amazing places.",
+    "Ali: Hi, I'm Ali!",
+    "I work as a tour guide in Egypt.",
+    "Welcome to Egypt!",
+    "John: Nice to meet you, Ali!",
+    "I'm John.",
+    "This is my first time in Egypt.",
+    "Ali: You will like it here!",
+    "The Pyramids are very nice.",
+    "Tourists take many pictures here.",
+    "John: Great!",
+    "Can I ride a camel, too?",
+    "Ali: Yes!",
+    "Many people ride camels near the Pyramids.",
+    "It's fun!",
+    "John: What can we visit after the Pyramids?",
+    "Ali: Next, we can visit the Egyptian Museum.",
+    "It has many treasures to see, and history too!",
+    "John: I love history!",
+    "Are there more places to visit?",
+    "Ali: Yes!",
+    "We can go to Khan Al-Khalili to buy some gifts.",
+    "John: That sounds fun!"
+   ],
+   "g": [
+    {
+     "en": "Pyramids",
+     "ar": "الأهرامات"
+    },
+    {
+     "en": "treasures",
+     "ar": "كنوز"
+    },
+    {
+     "en": "tour guide",
+     "ar": "مرشد سياحي"
+    },
+    {
+     "en": "tourists",
+     "ar": "سائحون"
+    },
+    {
+     "en": "gifts",
+     "ar": "هدايا"
+    },
+    {
+     "en": "museum",
+     "ar": "متحف"
+    }
+   ],
+   "tr": [
+    [
+     "Ali and John are at the Pyramids talking about Egypt's amazing places.",
+     "علي وجون عند الأهرامات يتحدثان عن أماكن مصر الرائعة."
+    ],
+    [
+     "Ali: Hi, I'm Ali!",
+     "علي: مرحبًا، أنا علي!"
+    ],
+    [
+     "I work as a tour guide in Egypt.",
+     "أعمل مرشدًا سياحيًا في مصر."
+    ],
+    [
+     "Welcome to Egypt!",
+     "أهلًا بك في مصر!"
+    ],
+    [
+     "John: Nice to meet you, Ali!",
+     "جون: تشرفت بلقائك يا علي!"
+    ],
+    [
+     "I'm John.",
+     "أنا جون."
+    ],
+    [
+     "This is my first time in Egypt.",
+     "هذه أول مرة لي في مصر."
+    ],
+    [
+     "Ali: You will like it here!",
+     "علي: ستحب المكان هنا!"
+    ],
+    [
+     "The Pyramids are very nice.",
+     "الأهرامات جميلة جدًا."
+    ],
+    [
+     "Tourists take many pictures here.",
+     "السائحون يأخذون صورًا كثيرة هنا."
+    ],
+    [
+     "John: Great!",
+     "جون: رائع!"
+    ],
+    [
+     "Can I ride a camel, too?",
+     "هل أستطيع ركوب جمل أيضًا؟"
+    ],
+    [
+     "Ali: Yes!",
+     "علي: نعم!"
+    ],
+    [
+     "Many people ride camels near the Pyramids.",
+     "كثير من الناس يركبون الجمال قرب الأهرامات."
+    ],
+    [
+     "It's fun!",
+     "إنه ممتع!"
+    ],
+    [
+     "John: What can we visit after the Pyramids?",
+     "جون: ماذا نزور بعد الأهرامات؟"
+    ],
+    [
+     "Ali: Next, we can visit the Egyptian Museum.",
+     "علي: بعدها، يمكننا زيارة المتحف المصري."
+    ],
+    [
+     "It has many treasures to see, and history too!",
+     "فيه كنوز كثيرة لرؤيتها، وتاريخ أيضًا!"
+    ],
+    [
+     "John: I love history!",
+     "جون: أنا أحب التاريخ!"
+    ],
+    [
+     "Are there more places to visit?",
+     "هل هناك أماكن أخرى للزيارة؟"
+    ],
+    [
+     "Ali: Yes!",
+     "علي: نعم!"
+    ],
+    [
+     "We can go to Khan Al-Khalili to buy some gifts.",
+     "يمكننا الذهاب إلى خان الخليلي لشراء بعض الهدايا."
+    ],
+    [
+     "John: That sounds fun!",
+     "جون: هذا يبدو ممتعًا!"
+    ]
+   ]
+  },
+  {
+   "u": "4",
+   "l": "2",
+   "t": "The Places We Go in Our City",
+   "sb": "65",
+   "k": "Reading",
+   "x": [
+    "Our city has many important places that help people every day.",
+    "One important place is the school.",
+    "Students go there to learn and meet friends.",
+    "Teachers help them, and the library has many books to read or borrow.",
+    "Another important place is the hospital.",
+    "Doctors and nurses help sick people feel better.",
+    "Next to the hospital is the post office, where people send letters and packages to stay connected.",
+    "The shopping mall has many stores and restaurants.",
+    "People buy things and eat there.",
+    "Behind it is a museum with treasures that teach us about our history.",
+    "These places make our city a great place to live."
+   ],
+   "g": [
+    {
+     "en": "treasures",
+     "ar": "كنوز"
+    },
+    {
+     "en": "borrow",
+     "ar": "يستعير"
+    },
+    {
+     "en": "post office",
+     "ar": "مكتب البريد"
+    },
+    {
+     "en": "shopping mall",
+     "ar": "مركز تجاري"
+    },
+    {
+     "en": "hospital",
+     "ar": "مستشفى"
+    },
+    {
+     "en": "library",
+     "ar": "مكتبة (عامة)"
+    },
+    {
+     "en": "museum",
+     "ar": "متحف"
+    },
+    {
+     "en": "restaurant",
+     "ar": "مطعم"
+    },
+    {
+     "en": "store",
+     "ar": "متجر"
+    }
+   ],
+   "tr": [
+    [
+     "Our city has many important places that help people every day.",
+     "مدينتنا فيها أماكن مهمة كثيرة تساعد الناس كل يوم."
+    ],
+    [
+     "One important place is the school.",
+     "أحد الأماكن المهمة هو المدرسة."
+    ],
+    [
+     "Students go there to learn and meet friends.",
+     "يذهب الطلاب إليها ليتعلموا ويلتقوا بأصدقائهم."
+    ],
+    [
+     "Teachers help them, and the library has many books to read or borrow.",
+     "المدرسون يساعدونهم، والمكتبة فيها كتب كثيرة للقراءة أو الاستعارة."
+    ],
+    [
+     "Another important place is the hospital.",
+     "مكان مهم آخر هو المستشفى."
+    ],
+    [
+     "Doctors and nurses help sick people feel better.",
+     "الأطباء والممرضون يساعدون المرضى على الشعور بالتحسن."
+    ],
+    [
+     "Next to the hospital is the post office, where people send letters and packages to stay connected.",
+     "بجانب المستشفى مكتب البريد، حيث يرسل الناس الرسائل والطرود ليبقوا على تواصل."
+    ],
+    [
+     "The shopping mall has many stores and restaurants.",
+     "المركز التجاري فيه متاجر ومطاعم كثيرة."
+    ],
+    [
+     "People buy things and eat there.",
+     "يشتري الناس أشياء ويأكلون هناك."
+    ],
+    [
+     "Behind it is a museum with treasures that teach us about our history.",
+     "خلفه متحف فيه كنوز تعلمنا عن تاريخنا."
+    ],
+    [
+     "These places make our city a great place to live.",
+     "هذه الأماكن تجعل مدينتنا مكانًا رائعًا للعيش."
+    ]
+   ]
+  },
+  {
+   "u": "4",
+   "l": "5",
+   "t": "A Visit to St. Catherine Mountain",
+   "sb": "70",
+   "k": "Reading",
+   "x": [
+    "By Tarek",
+    "March 15, 2024",
+    "Many tourists visit St. Catherine Mountain in South Sinai, Egypt.",
+    "They wake up early to climb, and wear warm clothes because it's cold.",
+    "Along the way, they see colorful rocks and small plants, and some take pictures.",
+    "At the top, they visit the old monastery and learn about its history.",
+    "St. Catherine is a popular place for nature, adventure, and fun with friends and family.",
+    "People can learn about history and enjoy the natural world."
+   ],
+   "g": [
+    {
+     "en": "tourists",
+     "ar": "سائحون"
+    },
+    {
+     "en": "mountain",
+     "ar": "جبل"
+    },
+    {
+     "en": "monastery",
+     "ar": "دير"
+    },
+    {
+     "en": "adventure",
+     "ar": "مغامرة"
+    }
+   ],
+   "tr": [
+    [
+     "By Tarek",
+     "بقلم طارق"
+    ],
+    [
+     "March 15, 2024",
+     "15 مارس 2024"
+    ],
+    [
+     "Many tourists visit St. Catherine Mountain in South Sinai, Egypt.",
+     "كثير من السائحين يزورون جبل سانت كاترين في جنوب سيناء بمصر."
+    ],
+    [
+     "They wake up early to climb, and wear warm clothes because it's cold.",
+     "يستيقظون مبكرًا للتسلق، ويلبسون ملابس دافئة لأن الجو بارد."
+    ],
+    [
+     "Along the way, they see colorful rocks and small plants, and some take pictures.",
+     "على الطريق، يرون صخورًا ملونة ونباتات صغيرة، وبعضهم يأخذ صورًا."
+    ],
+    [
+     "At the top, they visit the old monastery and learn about its history.",
+     "في القمة، يزورون الدير القديم ويتعلمون عن تاريخه."
+    ],
+    [
+     "St. Catherine is a popular place for nature, adventure, and fun with friends and family.",
+     "سانت كاترين مكان محبوب للطبيعة والمغامرة والمرح مع الأصدقاء والعائلة."
+    ],
+    [
+     "People can learn about history and enjoy the natural world.",
+     "يمكن للناس أن يتعلموا عن التاريخ ويستمتعوا بالعالم الطبيعي."
+    ]
+   ]
+  },
+  {
+   "u": "4",
+   "l": "6",
+   "t": "Welcome to the Siwa Oasis! (leaflet)",
+   "sb": "74",
+   "k": "Reading",
+   "x": [
+    "Welcome to the Siwa Oasis!",
+    "PLACES TO SEE: Salt Lake - swim and take photos.",
+    "Desert - see sunset.",
+    "LOCAL FOOD: Sweet dates - fresh from palm trees.",
+    "Good olive oil - excellent price.",
+    "WHAT TO WEAR: Daytime - summer clothes.",
+    "Night time - bring a jacket.",
+    "Book now: +2010XXXXXXX  siwa@trip.com"
+   ],
+   "g": [
+    {
+     "en": "Siwa Oasis",
+     "ar": "واحة سيوة"
+    }
+   ],
+   "tr": [
+    [
+     "Welcome to the Siwa Oasis!",
+     "مرحبًا بكم في واحة سيوة!"
+    ],
+    [
+     "PLACES TO SEE: Salt Lake - swim and take photos.",
+     "أماكن للزيارة: بحيرة الملح - السباحة وأخذ الصور."
+    ],
+    [
+     "Desert - see sunset.",
+     "الصحراء - مشاهدة غروب الشمس."
+    ],
+    [
+     "LOCAL FOOD: Sweet dates - fresh from palm trees.",
+     "الطعام المحلي: التمر الحلو - طازج من النخيل."
+    ],
+    [
+     "Good olive oil - excellent price.",
+     "زيت زيتون جيد - بسعر ممتاز."
+    ],
+    [
+     "WHAT TO WEAR: Daytime - summer clothes.",
+     "ماذا تلبس: في النهار - ملابس صيفية."
+    ],
+    [
+     "Night time - bring a jacket.",
+     "في الليل - أحضر سترة."
+    ],
+    [
+     "Book now: +2010XXXXXXX  siwa@trip.com",
+     "احجز الآن: +2010XXXXXXX  siwa@trip.com"
+    ]
+   ]
+  },
+  {
+   "u": "5",
+   "l": "2",
+   "t": "When I grow up...",
+   "sb": "81",
+   "k": "Reading",
+   "x": [
+    "Ms. Hala is talking to her students about what they want to be when they grow up.",
+    "Ms. Hala: Good morning, dear students!",
+    "Let's talk about your costumes.",
+    "Sara: I'm a doctor.",
+    "I wear a white coat.",
+    "Ms. Hala: What do you do at your job?",
+    "Sara: I help sick people and check their health.",
+    "Ali: I'm an engineer.",
+    "I wear a yellow helmet.",
+    "Ms. Hala: What do you do at your job?",
+    "Ali: I design new buildings.",
+    "Talia: I'm a nurse.",
+    "I wear a blue uniform.",
+    "Ms. Hala: What do you do at your job?",
+    "Talia: I help the doctors and care for the patients.",
+    "Omar: I'm a firefighter.",
+    "I wear a blue uniform.",
+    "Ms. Hala: What do you do at your job?",
+    "Omar: I stop fires and save people.",
+    "Ms. Hala: All your jobs are really important.",
+    "Well done!"
+   ],
+   "g": [
+    {
+     "en": "doctor",
+     "ar": "طبيب"
+    },
+    {
+     "en": "nurse",
+     "ar": "ممرض/ممرضة"
+    },
+    {
+     "en": "engineer",
+     "ar": "مهندس"
+    },
+    {
+     "en": "firefighter",
+     "ar": "رجل إطفاء"
+    },
+    {
+     "en": "design",
+     "ar": "يصمم"
+    },
+    {
+     "en": "stop fires",
+     "ar": "يُطفئ الحرائق"
+    },
+    {
+     "en": "save",
+     "ar": "ينقذ"
+    }
+   ],
+   "tr": [
+    [
+     "Ms. Hala is talking to her students about what they want to be when they grow up.",
+     "السيدة هالة تتحدث إلى طلابها عن ما يريدون أن يكونوا عندما يكبرون."
+    ],
+    [
+     "Ms. Hala: Good morning, dear students!",
+     "السيدة هالة: صباح الخير، أعزائي الطلاب!"
+    ],
+    [
+     "Let's talk about your costumes.",
+     "لنتحدث عن أزيائكم."
+    ],
+    [
+     "Sara: I'm a doctor.",
+     "سارة: أنا طبيبة."
+    ],
+    [
+     "I wear a white coat.",
+     "ألبس معطفًا أبيض."
+    ],
+    [
+     "Ms. Hala: What do you do at your job?",
+     "السيدة هالة: ماذا تفعلين في عملك؟"
+    ],
+    [
+     "Sara: I help sick people and check their health.",
+     "سارة: أساعد المرضى وأفحص صحتهم."
+    ],
+    [
+     "Ali: I'm an engineer.",
+     "علي: أنا مهندس."
+    ],
+    [
+     "I wear a yellow helmet.",
+     "ألبس خوذة صفراء."
+    ],
+    [
+     "Ms. Hala: What do you do at your job?",
+     "السيدة هالة: ماذا تفعل في عملك؟"
+    ],
+    [
+     "Ali: I design new buildings.",
+     "علي: أصمم مباني جديدة."
+    ],
+    [
+     "Talia: I'm a nurse.",
+     "تاليا: أنا ممرضة."
+    ],
+    [
+     "I wear a blue uniform.",
+     "ألبس زيًا أزرق."
+    ],
+    [
+     "Ms. Hala: What do you do at your job?",
+     "السيدة هالة: ماذا تفعلين في عملك؟"
+    ],
+    [
+     "Talia: I help the doctors and care for the patients.",
+     "تاليا: أساعد الأطباء وأعتني بالمرضى."
+    ],
+    [
+     "Omar: I'm a firefighter.",
+     "عمر: أنا رجل إطفاء."
+    ],
+    [
+     "I wear a blue uniform.",
+     "ألبس زيًا أزرق."
+    ],
+    [
+     "Ms. Hala: What do you do at your job?",
+     "السيدة هالة: ماذا تفعل في عملك؟"
+    ],
+    [
+     "Omar: I stop fires and save people.",
+     "عمر: أطفئ الحرائق وأنقذ الناس."
+    ],
+    [
+     "Ms. Hala: All your jobs are really important.",
+     "السيدة هالة: كل أعمالكم مهمة حقًا."
+    ],
+    [
+     "Well done!",
+     "أحسنتم!"
+    ]
+   ]
+  },
+  {
+   "u": "5",
+   "l": "3",
+   "t": "Four Amazing Jobs",
+   "sb": "83",
+   "k": "Reading",
+   "x": [
+    "Noha is a mentor.",
+    "She does very kind and helpful work!",
+    "She helps young students learn and grow.",
+    "\"I help shy students become brave,\" she says.",
+    "\"When they get good marks, it feels so nice.",
+    "It makes me happy when they do well!\"",
+    "Amr is a wildlife photographer.",
+    "He has an interesting job!",
+    "He takes pictures of wild animals.",
+    "\"I find the biggest lions and the smallest birds,\" he says.",
+    "\"I take great photos in faraway places.",
+    "Sometimes, I wait a long time to get the best picture!\"",
+    "Salma works with puppets.",
+    "She has a great job!",
+    "She uses puppets to tell stories.",
+    "\"I do many shows for children,\" she says.",
+    "\"I love seeing their big smiles and hearing their loud laughs.",
+    "It's fun when children enjoy the show!\"",
+    "Adel is a voice-over actor.",
+    "He has an exciting job!",
+    "He makes voices for cartoons.",
+    "\"I can make high voices and low voices,\" he says.",
+    "\"I talk very fast or very slow.",
+    "I make little voices for small characters and loud voices for large ones!\""
+   ],
+   "g": [
+    {
+     "en": "wildlife photographer",
+     "ar": "مصوّر حياة برية"
+    },
+    {
+     "en": "puppets",
+     "ar": "عرائس (دمى)"
+    },
+    {
+     "en": "voice-over actor",
+     "ar": "ممثل أداء صوتي"
+    },
+    {
+     "en": "mentor",
+     "ar": "معلّم مساعد (مُرشد طلابي)"
+    }
+   ],
+   "tr": [
+    [
+     "Noha is a mentor.",
+     "نهى مُرشدة."
+    ],
+    [
+     "She does very kind and helpful work!",
+     "تقوم بعمل لطيف ومفيد جدًا!"
+    ],
+    [
+     "She helps young students learn and grow.",
+     "تساعد الطلاب الصغار على التعلم والنمو."
+    ],
+    [
+     "\"I help shy students become brave,\" she says.",
+     "تقول: \"أساعد الطلاب الخجولين على أن يصبحوا شجعانًا.\""
+    ],
+    [
+     "\"When they get good marks, it feels so nice.",
+     "\"عندما يحصلون على درجات جيدة، أشعر بشعور جميل."
+    ],
+    [
+     "It makes me happy when they do well!\"",
+     "يسعدني عندما ينجحون!\""
+    ],
+    [
+     "Amr is a wildlife photographer.",
+     "عمرو مصور حياة برية."
+    ],
+    [
+     "He has an interesting job!",
+     "لديه عمل مثير للاهتمام!"
+    ],
+    [
+     "He takes pictures of wild animals.",
+     "يأخذ صورًا لحيوانات برية."
+    ],
+    [
+     "\"I find the biggest lions and the smallest birds,\" he says.",
+     "يقول: \"أجد أكبر الأسود وأصغر الطيور.\""
+    ],
+    [
+     "\"I take great photos in faraway places.",
+     "\"آخذ صورًا رائعة في أماكن بعيدة."
+    ],
+    [
+     "Sometimes, I wait a long time to get the best picture!\"",
+     "أحيانًا أنتظر وقتًا طويلًا لأحصل على أفضل صورة!\""
+    ],
+    [
+     "Salma works with puppets.",
+     "سلمى تعمل بالعرائس."
+    ],
+    [
+     "She has a great job!",
+     "لديها عمل رائع!"
+    ],
+    [
+     "She uses puppets to tell stories.",
+     "تستخدم العرائس لتحكي القصص."
+    ],
+    [
+     "\"I do many shows for children,\" she says.",
+     "تقول: \"أقدم عروضًا كثيرة للأطفال.\""
+    ],
+    [
+     "\"I love seeing their big smiles and hearing their loud laughs.",
+     "\"أحب رؤية ابتساماتهم الكبيرة وسماع ضحكاتهم العالية."
+    ],
+    [
+     "It's fun when children enjoy the show!\"",
+     "إنه ممتع عندما يستمتع الأطفال بالعرض!\""
+    ],
+    [
+     "Adel is a voice-over actor.",
+     "عادل ممثل أداء صوتي."
+    ],
+    [
+     "He has an exciting job!",
+     "لديه عمل شيق!"
+    ],
+    [
+     "He makes voices for cartoons.",
+     "يصنع أصواتًا للرسوم المتحركة."
+    ],
+    [
+     "\"I can make high voices and low voices,\" he says.",
+     "يقول: \"أستطيع أن أصنع أصواتًا عالية وأصواتًا منخفضة.\""
+    ],
+    [
+     "\"I talk very fast or very slow.",
+     "\"أتحدث بسرعة كبيرة أو ببطء شديد."
+    ],
+    [
+     "I make little voices for small characters and loud voices for large ones!\"",
+     "أصنع أصواتًا صغيرة للشخصيات الصغيرة وأصواتًا عالية للكبيرة!\""
+    ]
+   ]
+  },
+  {
+   "u": "5",
+   "l": "5",
+   "t": "The Last House",
+   "sb": "86",
+   "k": "Reading",
+   "x": [
+    "Sami was a skilled carpenter who lived in a quiet village.",
+    "For many years, he built strong houses and beautiful furniture.",
+    "People admired his work, and some traveled from far away just to see his wooden chairs and tables.",
+    "After a lifetime of hard work, Sami grew tired.",
+    "He decided it was time to rest and stop building.",
+    "But before he could retire, the village king came to him with a request.",
+    "\"Please build one last house,\" the king said.",
+    "\"It will be your final gift to the village.\"",
+    "Sami agreed, but his heart was not in it.",
+    "He used weak wood.",
+    "He didn't check the windows or the doors.",
+    "The windows didn't fit.",
+    "The doors were crooked.",
+    "The house looked nothing like his usual careful work.",
+    "When the house was finished, Sami gave the keys to the king.",
+    "The king smiled kindly and said, \"This house is for you, Sami.",
+    "It's a gift for all your wonderful work over the years.\"",
+    "Sami stood in shock.",
+    "His own poor work was now his home.",
+    "His face turned red with regret.",
+    "He had built this house carelessly - and now he had to live in it.",
+    "From that day on, Sami promised to always give his best, no matter how tired or busy he felt.",
+    "He slowly repaired the house, board by board, and made it strong and beautiful again.",
+    "And with each nail he hammered, Sami remembered who he truly was."
+   ],
+   "g": [
+    {
+     "en": "carpenter",
+     "ar": "نجّار"
+    },
+    {
+     "en": "build",
+     "ar": "يبني"
+    },
+    {
+     "en": "regret",
+     "ar": "ندم"
+    },
+    {
+     "en": "carelessly",
+     "ar": "بإهمال"
+    },
+    {
+     "en": "board",
+     "ar": "لوح خشب"
+    },
+    {
+     "en": "nail",
+     "ar": "مسمار"
+    },
+    {
+     "en": "skilled",
+     "ar": "ماهر"
+    },
+    {
+     "en": "wooden",
+     "ar": "خشبي"
+    },
+    {
+     "en": "fit",
+     "ar": "يناسب (المقاس)"
+    }
+   ],
+   "tr": [
+    [
+     "Sami was a skilled carpenter who lived in a quiet village.",
+     "كان سامي نجارًا ماهرًا يعيش في قرية هادئة."
+    ],
+    [
+     "For many years, he built strong houses and beautiful furniture.",
+     "لسنوات كثيرة، بنى بيوتًا قوية وأثاثًا جميلًا."
+    ],
+    [
+     "People admired his work, and some traveled from far away just to see his wooden chairs and tables.",
+     "أعجب الناس بعمله، وسافر بعضهم من أماكن بعيدة فقط ليروا كراسيه وطاولاته الخشبية."
+    ],
+    [
+     "After a lifetime of hard work, Sami grew tired.",
+     "بعد عمر من العمل الشاق، تعب سامي."
+    ],
+    [
+     "He decided it was time to rest and stop building.",
+     "قرر أن الوقت حان ليرتاح ويتوقف عن البناء."
+    ],
+    [
+     "But before he could retire, the village king came to him with a request.",
+     "لكن قبل أن يتقاعد، جاءه ملك القرية بطلب."
+    ],
+    [
+     "\"Please build one last house,\" the king said.",
+     "قال الملك: \"من فضلك ابنِ بيتًا أخيرًا.\""
+    ],
+    [
+     "\"It will be your final gift to the village.\"",
+     "\"سيكون هديتك الأخيرة للقرية.\""
+    ],
+    [
+     "Sami agreed, but his heart was not in it.",
+     "وافق سامي، لكن قلبه لم يكن في العمل."
+    ],
+    [
+     "He used weak wood.",
+     "استخدم خشبًا ضعيفًا."
+    ],
+    [
+     "He didn't check the windows or the doors.",
+     "لم يفحص النوافذ ولا الأبواب."
+    ],
+    [
+     "The windows didn't fit.",
+     "النوافذ لم تكن مناسبة المقاس."
+    ],
+    [
+     "The doors were crooked.",
+     "الأبواب كانت ملتوية."
+    ],
+    [
+     "The house looked nothing like his usual careful work.",
+     "لم يكن البيت مثل عمله المعتاد المتقن."
+    ],
+    [
+     "When the house was finished, Sami gave the keys to the king.",
+     "عندما انتهى البيت، أعطى سامي المفاتيح للملك."
+    ],
+    [
+     "The king smiled kindly and said, \"This house is for you, Sami.",
+     "ابتسم الملك بلطف وقال: \"هذا البيت لك يا سامي."
+    ],
+    [
+     "It's a gift for all your wonderful work over the years.\"",
+     "إنه هدية لكل عملك الرائع عبر السنين.\""
+    ],
+    [
+     "Sami stood in shock.",
+     "وقف سامي في صدمة."
+    ],
+    [
+     "His own poor work was now his home.",
+     "عمله السيئ أصبح الآن بيته."
+    ],
+    [
+     "His face turned red with regret.",
+     "احمر وجهه ندمًا."
+    ],
+    [
+     "He had built this house carelessly - and now he had to live in it.",
+     "كان قد بنى هذا البيت بإهمال، والآن عليه أن يعيش فيه."
+    ],
+    [
+     "From that day on, Sami promised to always give his best, no matter how tired or busy he felt.",
+     "من ذلك اليوم، وعد سامي أن يقدم أفضل ما لديه دائمًا، مهما شعر بالتعب أو الانشغال."
+    ],
+    [
+     "He slowly repaired the house, board by board, and made it strong and beautiful again.",
+     "أصلح البيت ببطء، لوحًا بعد لوح، وأعاده قويًا وجميلًا."
+    ],
+    [
+     "And with each nail he hammered, Sami remembered who he truly was.",
+     "ومع كل مسمار كان يدقه، تذكر سامي من هو حقًا."
+    ]
+   ]
+  },
+  {
+   "u": "5",
+   "l": "7",
+   "t": "Heroes Who Fight Fires",
+   "sb": "90",
+   "k": "Reading",
+   "x": [
+    "My neighbor, Omar, is a firefighter at our local fire station.",
+    "He wears a thick protective uniform with bright yellow stripes and a heavy helmet to keep him safe.",
+    "Every day at the station, he checks his equipment and keeps the big red fire truck ready.",
+    "He also makes sure everything is clean and in the right place.",
+    "When the alarm rings, he quickly puts on his equipment and rides the truck with his team to help people in danger.",
+    "He uses special tools like water hoses, ladders, and oxygen tanks to fight fires and save people.",
+    "Omar says the part he likes most about his job is saving lives and protecting our community.",
+    "The work is dangerous, but he's proud to be a firefighter because he likes helping others and making a difference."
+   ],
+   "g": [
+    {
+     "en": "firefighter",
+     "ar": "رجل إطفاء"
+    },
+    {
+     "en": "save",
+     "ar": "ينقذ"
+    }
+   ],
+   "tr": [
+    [
+     "My neighbor, Omar, is a firefighter at our local fire station.",
+     "جاري عمر رجل إطفاء في محطة الإطفاء المحلية عندنا."
+    ],
+    [
+     "He wears a thick protective uniform with bright yellow stripes and a heavy helmet to keep him safe.",
+     "يلبس زيًا واقيًا سميكًا بخطوط صفراء زاهية وخوذة ثقيلة لتبقيه آمنًا."
+    ],
+    [
+     "Every day at the station, he checks his equipment and keeps the big red fire truck ready.",
+     "كل يوم في المحطة، يفحص عتاده ويحافظ على سيارة الإطفاء الحمراء الكبيرة جاهزة."
+    ],
+    [
+     "He also makes sure everything is clean and in the right place.",
+     "ويتأكد أيضًا من أن كل شيء نظيف وفي مكانه الصحيح."
+    ],
+    [
+     "When the alarm rings, he quickly puts on his equipment and rides the truck with his team to help people in danger.",
+     "عندما يرن الإنذار، يرتدي عتاده بسرعة ويركب السيارة مع فريقه لمساعدة الناس في الخطر."
+    ],
+    [
+     "He uses special tools like water hoses, ladders, and oxygen tanks to fight fires and save people.",
+     "يستخدم أدوات خاصة مثل خراطيم الماء والسلالم وأنابيب الأكسجين لمكافحة الحرائق وإنقاذ الناس."
+    ],
+    [
+     "Omar says the part he likes most about his job is saving lives and protecting our community.",
+     "يقول عمر إن أكثر ما يحبه في عمله هو إنقاذ الأرواح وحماية مجتمعنا."
+    ],
+    [
+     "The work is dangerous, but he's proud to be a firefighter because he likes helping others and making a difference.",
+     "العمل خطير، لكنه فخور بأنه رجل إطفاء لأنه يحب مساعدة الآخرين وإحداث فرق."
+    ]
+   ]
+  },
+  {
+   "u": "6",
+   "l": "2",
+   "t": "The Hundred Dresses",
+   "sb": "98-102",
+   "k": "Reading",
+   "x": [
+    "In a small school, there was a girl named Wanda.",
+    "She was a quiet girl who sat in the back of the classroom.",
+    "Wanda always wore the same faded blue dress every day.",
+    "Despite this, Wanda told everyone she had a hundred beautiful dresses at home, all lined up in her closet.",
+    "The popular girls at school, especially Peggy and Maddie, annoyed Wanda every morning.",
+    "One day, while they were in the playground, Peggy said, \"Hey, Wanda, tell us about your hundred dresses!\" The other girls laughed.",
+    "Maddie didn't like how they were annoying Wanda, but she stayed quiet.",
+    "Maddie was afraid of losing Peggy's friendship.",
+    "Soon, most of the girls were annoying Wanda and laughing about her hundred dresses.",
+    "One day, Miss Mason, the teacher, announced that it was time for the annual drawing competition.",
+    "Miss Mason said, \"I will choose one boy and one girl as winners.\" When it was time to announce the winners, to everyone's surprise, the walls were covered with a hundred beautiful drawings of dresses of all colors and designs.",
+    "Wanda drew and signed all the drawings.",
+    "She won the competition, but she wasn't there to receive her medal.",
+    "Wanda was absent for several days, but no one noticed.",
+    "Miss Mason read a letter from Wanda's dad, saying that Wanda's family moved to the big city, where they wouldn't face unkindness.",
+    "Peggy and Maddie felt terrible.",
+    "They realized that when Wanda talked about her hundred dresses, she meant those drawings, her dreams on paper.",
+    "Maddie said to Peggy, \"We need to write to Wanda and apologize.\" They wrote her a letter, saying, \"Wanda, your drawings are beautiful and amazing.",
+    "It's very sad that you aren't here to receive your medal.",
+    "We are sorry for our behavior and hope that you're happy at your new school.\"",
+    "Wanda received the letter at her new school.",
+    "She was happy when she learned that the letter was from Maddie and Peggy.",
+    "Then, Wanda wrote back to them, saying, \"Thank you for your letter.",
+    "I'm happy at my new school, and I want you to keep my drawings.\"",
+    "This experience changed Peggy and Maddie forever.",
+    "They learned that kindness matters more than expensive clothes.",
+    "They promised to always speak up if there was bullying."
+   ],
+   "g": [
+    {
+     "en": "dress",
+     "ar": "فستان"
+    },
+    {
+     "en": "closet",
+     "ar": "خزانة الملابس"
+    },
+    {
+     "en": "playground",
+     "ar": "فناء المدرسة / ملعب"
+    },
+    {
+     "en": "competition",
+     "ar": "مسابقة"
+    },
+    {
+     "en": "drawings",
+     "ar": "رسومات"
+    },
+    {
+     "en": "medal",
+     "ar": "ميدالية"
+    },
+    {
+     "en": "letter",
+     "ar": "خطاب / رسالة"
+    },
+    {
+     "en": "announce",
+     "ar": "يعلن"
+    },
+    {
+     "en": "winner",
+     "ar": "فائز"
+    },
+    {
+     "en": "popular",
+     "ar": "مشهور / محبوب"
+    },
+    {
+     "en": "absent",
+     "ar": "غائب"
+    },
+    {
+     "en": "apologize",
+     "ar": "يعتذر"
+    },
+    {
+     "en": "behavior",
+     "ar": "سلوك"
+    },
+    {
+     "en": "bullying",
+     "ar": "تنمّر"
+    },
+    {
+     "en": "faded",
+     "ar": "باهت اللون"
+    },
+    {
+     "en": "annoying",
+     "ar": "مزعج"
+    },
+    {
+     "en": "expensive",
+     "ar": "غالي الثمن"
+    }
+   ],
+   "tr": [
+    [
+     "In a small school, there was a girl named Wanda.",
+     "في مدرسة صغيرة، كانت هناك فتاة اسمها وندا."
+    ],
+    [
+     "She was a quiet girl who sat in the back of the classroom.",
+     "كانت فتاة هادئة تجلس في آخر الفصل."
+    ],
+    [
+     "Wanda always wore the same faded blue dress every day.",
+     "كانت وندا تلبس الفستان الأزرق الباهت نفسه كل يوم."
+    ],
+    [
+     "Despite this, Wanda told everyone she had a hundred beautiful dresses at home, all lined up in her closet.",
+     "رغم ذلك، أخبرت وندا الجميع أن لديها مئة فستان جميل في بيتها، مصفوفة كلها في خزانتها."
+    ],
+    [
+     "The popular girls at school, especially Peggy and Maddie, annoyed Wanda every morning.",
+     "كانت الفتيات المشهورات في المدرسة، خاصة بيجي ومادي، يضايقن وندا كل صباح."
+    ],
+    [
+     "One day, while they were in the playground, Peggy said, \"Hey, Wanda, tell us about your hundred dresses!\" The other girls laughed.",
+     "في يوم من الأيام، وهن في فناء المدرسة، قالت بيجي: \"مرحبًا وندا، أخبرينا عن فساتينك المئة!\" وضحكت بقية الفتيات."
+    ],
+    [
+     "Maddie didn't like how they were annoying Wanda, but she stayed quiet.",
+     "لم تعجب مادي طريقة مضايقتهم لوندا، لكنها بقيت صامتة."
+    ],
+    [
+     "Maddie was afraid of losing Peggy's friendship.",
+     "كانت مادي تخاف أن تفقد صداقة بيجي."
+    ],
+    [
+     "Soon, most of the girls were annoying Wanda and laughing about her hundred dresses.",
+     "سرعان ما كانت معظم الفتيات يضايقن وندا ويضحكن على فساتينها المئة."
+    ],
+    [
+     "One day, Miss Mason, the teacher, announced that it was time for the annual drawing competition.",
+     "في يوم من الأيام، أعلنت المعلمة الآنسة ماسون أن وقت مسابقة الرسم السنوية قد جاء."
+    ],
+    [
+     "Miss Mason said, \"I will choose one boy and one girl as winners.\" When it was time to announce the winners, to everyone's surprise, the walls were covered with a hundred beautiful drawings of dresses of all colors and designs.",
+     "قالت الآنسة ماسون: \"سأختار ولدًا واحدًا وبنتًا واحدة كفائزين.\" وعندما حان وقت إعلان الفائزين، ولدهشة الجميع، كانت الجدران مغطاة بمئة رسم جميل لفساتين بكل الألوان والتصميمات."
+    ],
+    [
+     "Wanda drew and signed all the drawings.",
+     "رسمت وندا كل الرسومات ووقعت عليها."
+    ],
+    [
+     "She won the competition, but she wasn't there to receive her medal.",
+     "فازت بالمسابقة، لكنها لم تكن هناك لتستلم ميداليتها."
+    ],
+    [
+     "Wanda was absent for several days, but no one noticed.",
+     "غابت وندا عدة أيام، لكن أحدًا لم يلاحظ."
+    ],
+    [
+     "Miss Mason read a letter from Wanda's dad, saying that Wanda's family moved to the big city, where they wouldn't face unkindness.",
+     "قرأت الآنسة ماسون خطابًا من والد وندا، يقول إن عائلة وندا انتقلت إلى المدينة الكبيرة، حيث لن يواجهوا قسوة."
+    ],
+    [
+     "Peggy and Maddie felt terrible.",
+     "شعرت بيجي ومادي بشعور سيئ جدًا."
+    ],
+    [
+     "They realized that when Wanda talked about her hundred dresses, she meant those drawings, her dreams on paper.",
+     "أدركتا أن وندا حين تحدثت عن فساتينها المئة، كانت تعني تلك الرسومات، أحلامها على الورق."
+    ],
+    [
+     "Maddie said to Peggy, \"We need to write to Wanda and apologize.\" They wrote her a letter, saying, \"Wanda, your drawings are beautiful and amazing.",
+     "قالت مادي لبيجي: \"علينا أن نكتب إلى وندا ونعتذر.\" وكتبتا لها خطابًا يقول: \"وندا، رسوماتك جميلة ورائعة."
+    ],
+    [
+     "It's very sad that you aren't here to receive your medal.",
+     "من المحزن جدًا أنك لست هنا لتستلمي ميداليتك."
+    ],
+    [
+     "We are sorry for our behavior and hope that you're happy at your new school.\"",
+     "نحن آسفتان على سلوكنا ونتمنى أن تكوني سعيدة في مدرستك الجديدة.\""
+    ],
+    [
+     "Wanda received the letter at her new school.",
+     "استلمت وندا الخطاب في مدرستها الجديدة."
+    ],
+    [
+     "She was happy when she learned that the letter was from Maddie and Peggy.",
+     "فرحت عندما عرفت أن الخطاب من مادي وبيجي."
+    ],
+    [
+     "Then, Wanda wrote back to them, saying, \"Thank you for your letter.",
+     "ثم كتبت وندا إليهما ردًا تقول فيه: \"شكرًا على خطابكما."
+    ],
+    [
+     "I'm happy at my new school, and I want you to keep my drawings.\"",
+     "أنا سعيدة في مدرستي الجديدة، وأريدكما أن تحتفظا برسوماتي.\""
+    ],
+    [
+     "This experience changed Peggy and Maddie forever.",
+     "غيرت هذه التجربة بيجي ومادي إلى الأبد."
+    ],
+    [
+     "They learned that kindness matters more than expensive clothes.",
+     "تعلمتا أن اللطف أهم من الملابس الغالية."
+    ],
+    [
+     "They promised to always speak up if there was bullying.",
+     "وعدتا بأن تتحدثا دائمًا إذا وجدتا تنمرًا."
+    ]
+   ]
+  },
+  {
+   "u": "3",
+   "l": "Review",
+   "t": "Animals need our help (Review 1 reading text)",
+   "sb": "59",
+   "k": "Reading",
+   "x": [
+    "Animals need our help to stay healthy and safe.",
+    "Some live in the wild, while others live in zoos or homes.",
+    "Zoo animals, like elephants and lions, need space, food, and vet checks.",
+    "Wild animals face challenges, like their homes getting smaller.",
+    "They also need clean water and safe places to live in.",
+    "Pets, like dogs and rabbits, need daily care, exercise, and fresh food.",
+    "Birds need clean cages, and all pets need vet visits.",
+    "We can help by being kind and caring for animals."
+   ],
+   "g": "prim4",
+   "tr": []
+  },
+  {
+   "u": "6",
+   "l": "Review",
+   "t": "Omar the firefighter (Review 2 reading text)",
+   "sb": "111",
+   "k": "Reading",
+   "x": [
+    "Omar is a firefighter.",
+    "He wears a blue uniform and a helmet to stay safe.",
+    "Every day, he checks his equipment and keeps the fire truck ready.",
+    "When people need help, Omar and his team quickly drive to help them.",
+    "He uses a long water hose to stop fires.",
+    "He also has a special ladder for tall buildings.",
+    "He saves people and pets from fire.",
+    "He loves his job because he likes saving people and animals."
+   ],
+   "g": "prim4",
+   "tr": []
+  },
+  {
+   "u": "1",
+   "l": "1",
+   "t": "\"Let's Talk About Our Senses\" (listen and read)",
+   "sb": "9",
+   "k": "Reading",
+   "g": "prim4",
+   "tr": [],
+   "x": [
+    "Ms. Mona: Good morning, children! What a beautiful day in the school garden.",
+    "Sami: Good morning, Ms. Mona! What will we learn today?",
+    "Ms. Mona: Today, we'll learn about our amazing senses.",
+    "Salma: What are senses, Ms. Mona?",
+    "Ms. Mona: Senses help us understand the world around us - like sight, hearing, and smell.",
+    "Sami: I can hear birds singing!",
+    "Ms. Mona: Yes! That's your sense of hearing. What else can we use?",
+    "Salma: I can smell the flowers and see the colorful butterflies!",
+    "Ms. Mona: Excellent, Salma! Those are your senses of smell and sight. Senses also help us stay safe.",
+    "Sami: Ms. Mona, how do our senses help us stay safe?",
+    "Ms. Mona: That's a great question, Sami! For example, if we smell smoke, we know there's a fire."
+   ]
+  },
+  {
+   "u": "2",
+   "l": "1",
+   "t": "\"Helping Hands\" (listen and read)",
+   "sb": "25",
+   "k": "Reading",
+   "g": "prim4",
+   "tr": [],
+   "x": [
+    "Amira: Hello, Adam! What do you do to help our community?",
+    "Adam: Hello, Amira! I clean trash from the streets with my friends every Saturday.",
+    "Amira: That's cool! Do you plant trees?",
+    "Adam: Yes, I do. I plant trees in the park.",
+    "Amira: That's nice! Do you do other things to help?",
+    "Adam: Yes! Sometimes, I feed the dogs and cats. I feel so happy when I give them food!",
+    "Amira: Does your sister help too?",
+    "Adam: Yes, she does! She helps our neighbors, and she volunteers at the community park.",
+    "Amira: Wow! You both do a great job!",
+    "Adam: Thanks! What about you? How do you help?",
+    "Amira: I collect clothes and give them to people who need them.",
+    "Adam: That's great! When we all help, we make our community great."
+   ]
+  },
+  {
+   "sb": 77,
+   "unit": 4,
+   "lesson": "Review",
+   "title": "St. Catherine Mountain",
+   "text": "Many tourists visit St. Catherine Mountain in South Sinai, Egypt. They wake up early to climb, and wear warm clothes because it's cold. Along the way, they see colorful rocks and small plants, and some take pictures. At the top, they visit the old monastery and learn about its history. St. Catherine is a popular place for nature, adventure, and fun with friends and family. People visit it to learn about history and enjoy the natural world.",
+   "note": "reading text for the page-77 questions"
+  },
+  {
+   "sb": 81,
+   "unit": 5,
+   "lesson": 1,
+   "title": "\"When I grow up...\" (listening script)",
+   "text": "Ms. Hala: Good morning, dear students! Let's talk about your costumes.\nSara: I'm a doctor. I wear a white coat.\nMs. Hala: What do you do at your job?\nSara: I help sick people and check their health.\nAli: I'm an engineer. I wear a yellow helmet.\nMs. Hala: What do you do at your job?\nAli: I design new buildings.\nTalia: I'm a nurse. I wear a blue uniform.\nMs. Hala: What do you do at your job?\nTalia: I help the doctors and care for the patients.\nOmar: I'm a firefighter. I wear a blue uniform.\nMs. Hala: What do you do at your job?\nOmar: I stop fires and save people.\nMs. Hala: All your jobs are really important. Well done!",
+   "note": "listening script printed in the student book"
+  },
+  {
+   "u": "2",
+   "l": "1",
+   "t": "Helping the community",
+   "sb": "13",
+   "k": "Assessments",
+   "x": [
+    "My name is Farida.",
+    "My sister Habiba and I like to help our community.",
+    "Every Friday we clean trash from our street and plant trees in the park.",
+    "Also, we feed dogs and cats in the streets.",
+    "Our brother Ali likes to collect clothes and give them to poor people and help elderly people.",
+    "When we all help, we make our community great."
+   ],
+   "src": "assessments booklet, printed page 13"
+  },
+  {
+   "u": "3",
+   "l": "2",
+   "t": "Taking Care Of Animals",
+   "sb": "25",
+   "k": "Assessments",
+   "x": [
+    "Zoo animals need special attention.",
+    "Elephants need bigger spaces than monkeys to move around.",
+    "Lions eat a lot of food to stay stronger than other animals.",
+    "Giraffes need taller trees to reach their food."
+   ],
+   "src": "assessments booklet, printed page 25"
+  },
+  {
+   "u": "3",
+   "l": "0",
+   "t": "Traffic in my community",
+   "sb": "28",
+   "k": "Assessments",
+   "x": [
+    "My name is Ahmed.",
+    "I live in Cairo.",
+    "I have a lot of problems in my community.",
+    "One of these problems is traffic.",
+    "There are many cars and buses on the roads.",
+    "This makes traffic very slow.",
+    "We wait for a long time in traffic.",
+    "I am always late for work.",
+    "The traffic is a very dangerous.",
+    "My neighbor and I decided to use buses or bicycles instead of our private cars."
+   ],
+   "src": "assessments booklet, printed page 28"
+  },
+  {
+   "u": "3",
+   "l": "4-5",
+   "t": "Endangered animals",
+   "sb": "29",
+   "k": "Assessments",
+   "x": [
+    "Many animals around the world are in danger.",
+    "This means they are in danger of disappearing forever.",
+    "Some animals are in danger because of cutting down trees, pollution and hunting animals.",
+    "Examples of endangered animals are the Arabian Leopard, the Red Sea Dugong and giant panda.",
+    "We can protect endangered animals by protecting their homes, planting trees, keeping the environment clean and not hunting animals."
+   ],
+   "src": "assessments booklet, printed page 29"
+  },
+  {
+   "u": "4",
+   "l": "Weekly Quiz Group A",
+   "t": "The Pyramids",
+   "sb": "36",
+   "k": "Assessments",
+   "x": [
+    "The Pyramids are one of the most famous places in Egypt.",
+    "Many tourists visit them every year.",
+    "They take pictures and enjoy camel rides near the Pyramids.",
+    "People love learning about how the Pyramids were built using big stones.",
+    "After seeing the Pyramids, visitors often go to the Egyptian Museum to see old treasures."
+   ],
+   "src": "assessments booklet, printed page 36"
+  },
+  {
+   "u": "4",
+   "l": "Weekly Quiz Group B",
+   "t": "The library",
+   "sb": "36",
+   "k": "Assessments",
+   "x": [
+    "The library is a quiet place in the city.",
+    "We go there to read or borrow books.",
+    "It has books about animals, science, and history.",
+    "Some people go to study or do their homework.",
+    "There are chairs and tables for reading.",
+    "The library helps people learn more.",
+    "It is usually open during the day.",
+    "You must be quiet inside the library and keep it clean."
+   ],
+   "src": "assessments booklet, printed page 36"
+  },
+  {
+   "u": "4",
+   "l": "Weekly Quiz Group C",
+   "t": "The Cairo Tower",
+   "sb": "37",
+   "k": "Assessments",
+   "x": [
+    "Sami went to the Cairo Tower on Friday.",
+    "He went with his brother.",
+    "They saw the whole city from the top.",
+    "It is a very tall and famous place.",
+    "There were many tourists and visitors.",
+    "They took many pictures.",
+    "They ate lunch at a very nice restaurant.",
+    "They had a great time together."
+   ],
+   "src": "assessments booklet, printed page 37"
+  },
+  {
+   "u": "4",
+   "l": "Monthly Review",
+   "t": "Khan Al-Khalili",
+   "sb": "41",
+   "k": "Assessments",
+   "x": [
+    "Yesterday, I went to Khan Al-Khalili Bazaar.",
+    "I went there with my family.",
+    "It was a very busy and colorful market.",
+    "There were many shops selling gifts and clothes.",
+    "Many tourists go there to buy gifts.",
+    "I bought a nice ring for my sister.",
+    "We took photos.",
+    "It was a very nice day."
+   ],
+   "src": "assessments booklet, printed page 41"
+  },
+  {
+   "u": "5",
+   "l": "3",
+   "t": "The Last House",
+   "sb": "45",
+   "k": "Assessments",
+   "x": [
+    "Seleem was famous for building strong, beautiful houses.",
+    "After many years, he wanted to rest.",
+    "But the village king had one last request: \"Please build one more house.\" Seleem agreed, but he didn't do his best.",
+    "He used weak wood and didn't check the doors or windows.",
+    "When it was finished, the king smiled and gave him the house as a gift.",
+    "Seleem was surprised.",
+    "He had built it without care, and now he had to live in it."
+   ],
+   "src": "assessments booklet, printed page 45"
+  },
+  {
+   "u": "5",
+   "l": "Review on Unit 5",
+   "t": "Dalia the mentor",
+   "sb": "50",
+   "k": "Assessments",
+   "x": [
+    "Dalia is a mentor who helps children learn.",
+    "She works in a school with many students.",
+    "Dalia listens to their problems and gives good advice.",
+    "She also helps with reading and writing.",
+    "Children trust her because she is kind and calm.",
+    "Dalia feels proud when her students do well.",
+    "She says teaching is a job that needs care and love."
+   ],
+   "src": "assessments booklet, printed page 50"
+  },
+  {
+   "u": "0",
+   "l": "Final Revision 2",
+   "t": "Our clean air project",
+   "sb": "61",
+   "k": "Assessments",
+   "x": [
+    "Our class worked on a project about clean air.",
+    "We made posters, wrote facts, and spoke to other classes.",
+    "Habiba drew a factory with smoke.",
+    "Aya wrote about trees and how they give us oxygen.",
+    "We put our work on the wall.",
+    "Our teacher liked the project very much.",
+    "It was fun and helpful."
+   ],
+   "src": "assessments booklet, printed page 61"
+  },
+  {
+   "u": "0",
+   "l": "Final Revision 3",
+   "t": "A visit to the Egyptian Museum",
+   "sb": "63",
+   "k": "Assessments",
+   "x": [
+    "My name is Heba.",
+    "I went to the Egyptian Museum last Friday with my family.",
+    "We went by bus.",
+    "The Egyptian Museum has many treasures and statues.",
+    "It is one of the world's most important museums of history.",
+    "We enjoyed there and took lots of photos.",
+    "We were very happy."
+   ],
+   "src": "assessments booklet, printed page 63"
+  }
+ ]
+}

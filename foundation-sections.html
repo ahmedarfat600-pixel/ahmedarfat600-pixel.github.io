@@ -1,0 +1,50 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أقسام التأسيس · فصلنا</title>
+<style>
+:root{--bg:#fff;--fg:#171226;--mut:#6b6478;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4}
+html.dark{--bg:#140f20;--fg:#f2edff;--mut:#a79fc0;--card:#221a35;--line:#3a2f57;--acc:#8b6bff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 112px}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin:0 -12px 12px;padding:11px 14px;display:flex;align-items:center;gap:10px;justify-content:space-between}
+header h1{font-size:16px;margin:0;font-weight:800}
+header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);white-space:nowrap}
+h2{font-size:15px;margin:16px 0 9px;color:var(--mut);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+a.t{display:block;text-decoration:none;color:inherit;background:var(--card);border:1.6px solid var(--acc);border-radius:14px;padding:14px 13px;font-weight:800;font-size:16px}
+.quiet{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:6px}
+.quiet div{font-size:12.5px;color:var(--mut);background:transparent;border:1px dashed var(--line);border-radius:9px;padding:7px 9px}
+
+</style><link rel="stylesheet" href="/assets/fd-modern.css">
+<script src="/assets/fd-modern.js" defer></script>
+</head><body>
+<header><h1>أقسام التأسيس</h1><a href="/foundation">خريطة التأسيس</a></header>
+<p style="color:var(--mut);font-size:14px;margin:0 2px 6px">الشاشات اللي شغالة دلوقتي تحت، ووراها باقي الأقسام اللي لسه بتتحضر.</p>
+<div id="prog" style="display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:700;font-size:14px;margin:0 0 10px"></div>
+<div id="out"></div>
+
+<script>
+try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
+var SEC=[["lvlmap", "🗺️ خريطة A1–C2", "/foundation"], ["map", "خريطة التعلم", null], ["mission", "🎯 مهمة اليوم", null], ["srs", "🧠 مراجعة ذكية", null], ["exam", "📝 اختبارات", null], ["vis", "🧠 خرائط ورسومات", null], ["letters", "الحروف", "/foundation-basics.html#letters"], ["howread", "إزاي تقرأ", "/foundation-basics.html#howread"], ["sounds", "الأصوات والكلمات", "/foundation-basics.html#sounds"], ["speak", "🎤 تكلم", null], ["grammar", "📚 القواعد", null], ["games", "🎮 ألعاب", "/index.html#/games"], ["vocab", "كلمات بالموضوع والأفعال", "/index.html#/hub"], ["stories", "قصص قصيرة", "/index.html#/hub"], ["listen", "استماع", null], ["shadow", "Shadowing", null], ["write", "كتابة", null], ["hand", "✍️ حسّن خطك", null], ["spl", "🔤 إملاء وتهجئة", null], ["trans", "ترجمة", null], ["numbers", "الأرقام", "/foundation-basics.html#numbers"], ["colors", "الألوان", "/foundation-basics.html#colors"], ["greet", "التحيات", "/foundation-basics.html#greet"], ["sent", "أول جمل", "/foundation-basics.html#sent"], ["quiz", "اختبر نفسك", null], ["dlg", "💬 محادثات", null], ["parw", "📝 اكتب فقرة", null], ["pre", "🧸 حضانة Preschool", null], ["songs", "🎵 أغاني Songs", null], ["spr", "✏️ قواعد الإملاء", null], ["pron", "🔊 النطق", null], ["pk", "🎧 تدريب المستويات", null], ["pvu", "🧩 Phrasal verbs", null], ["idu", "💬 Idioms", null], ["vou", "📚 Vocabulary in Use", null], ["phn", "🔤 الأصوات والنطق", null], ["gru", "📐 Grammar in Use", null], ["cou", "🔗 Collocations in Use", null], ["draw", "🎨 ارسم واتعلم", null], ["fng3", "🎯 تحديات", "/index.html#/games"], ["fng2", "🎮 ألعاب ٢", "/index.html#/games"], ["fng", "🎲 ألعاب جديدة", "/index.html#/games"], ["plan", "🗓️ خطة اليوم", null], ["mb", "🔁 تكرار أخطاء الكورس", null], ["course", "🎓 الكورس", null], ["cert", "🏅 شهادات الأساسيات", null], ["parent", "👨‍🏫 تقرير التقدم", null], ["offline", "📴 بدون إنترنت", null]];
+function clean(t){return String(t).replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\uFE0F\u200D]/gu,'').replace(/\s+/g,' ').trim()}
+SEC=SEC.map(function(s){return [s[0],clean(s[1]),s[2]]});
+/* v1213: how much of the foundation actually exists, counted from the map itself.
+   A unit counts as ready only when every lesson in it is marked ready there. */
+fetch('/foundation-map.json').then(function(r){return r.json()}).then(function(m){
+  var tu=0,ru=0,tl=0,rl=0;
+  (m.levels||[]).forEach(function(lv){(lv.units||[]).forEach(function(u){
+    var ls=u.lessons||[];tu++;tl+=ls.length;
+    var rr=ls.filter(function(x){return x&&x.ready}).length;rl+=rr;
+    if(ls.length&&rr===ls.length)ru++;
+  })});
+  if(!tu)return;
+  var d=document.getElementById('prog');
+  d.textContent='الجاهز: '+ru+' من '+tu+' وحدة · '+rl+' من '+tl+' درس';
+  d.style.display='';
+}).catch(function(){});
+var live=SEC.filter(function(s){return s[2]}), wait=SEC.filter(function(s){return !s[2]});
+document.getElementById('out').innerHTML=
+  '<h2>شغال دلوقتي ('+live.length+')</h2><div class="grid">'+live.map(function(s){return '<a class="t" href="'+s[2]+'">'+s[1]+'</a>'}).join('')+'</div>'+
+  '<h2>قيد الإنشاء ('+wait.length+')</h2><div class="quiet">'+wait.map(function(s){return '<div>'+s[1]+'</div>'}).join('')+'</div>';
+</script><script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='found';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
+</body></html>

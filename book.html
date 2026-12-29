@@ -1,0 +1,499 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كتاب المعاصر · فصلنا</title>
+<style>
+:root{--bg:#fff;--fg:#171226;--mut:#5b5468;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4;--ok:#1a7f4b;--warn:#a05a00}
+html.dark{--bg:#140f20;--fg:#f2edff;--mut:#b3aac9;--card:#221a35;--line:#3a2f57;--acc:#8b6bff;--ok:#4ade80;--warn:#f0b45a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 112px;overflow-x:hidden}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin:0 -12px 12px;padding:11px 14px;display:flex;align-items:center;gap:10px;justify-content:space-between}
+header h1{font-size:16px;margin:0;font-weight:800}
+header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);white-space:nowrap}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.tabs button{font:inherit;font-size:14px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:inherit;cursor:pointer}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-weight:700;margin-bottom:10px;line-height:1.7;font-size:14.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl button,.ctl select{font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:inherit;cursor:pointer;max-width:100%}
+.ctl button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.chips button{font:inherit;font-size:13.5px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:inherit;cursor:pointer}
+.chips button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:9px;overflow-wrap:anywhere;max-width:100%}
+.q,.opts li,.ans,.model{overflow-wrap:anywhere}
+.q{font-weight:700;margin-bottom:7px}
+.q bdi{font-weight:700}
+.opts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.opts li{border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-size:14.5px}
+.opts li.ok{border-color:var(--ok);color:var(--ok);font-weight:800}
+.meta{color:var(--mut);font-size:12.5px;margin-top:7px}
+.boxline{direction:rtl;text-align:right;background:var(--bg);border:1px dashed var(--acc);border-radius:10px;padding:7px 11px;margin:0 0 8px;font-size:14.5px;line-height:1.9}
+.boxline .bl{color:var(--mut);font-size:12.5px;font-weight:700;margin-inline-end:6px}
+.boxline .bwlist{direction:ltr;unicode-bidi:isolate;display:inline-block;text-align:left;max-width:100%}
+.boxline .bw{font-weight:800}
+.badge{display:block;width:fit-content;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;margin-top:8px;background:var(--warn);color:#fff}
+.words .arw{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.ans{margin-top:7px;font-size:14.5px;border-inline-start:3px solid var(--ok);padding-inline-start:9px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.words .w{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.words .w b{display:block;direction:ltr;font-weight:800}
+.words .w small{color:var(--mut);font-size:11.5px}
+.pass p{margin:0 0 8px}
+.pass .en{direction:ltr;text-align:left}
+.pass .ar{color:var(--mut);font-size:14.5px}
+.model{margin-top:7px;font-size:14.5px;color:var(--mut)}
+</style>
+<link rel="stylesheet" href="/assets/fd-modern.css">
+<script src="/assets/fd-modern.js" defer></script>
+</head><body>
+<header><h1 id="ttl">كتاب المعاصر</h1><a id="back" href="/index.html#/prep1">رجوع للصف</a></header>
+<div class="tabs" id="tabs"></div>
+<div class="ctl" id="ctl">
+  <button type="button" id="ansbtn">إظهار الإجابات</button>
+  <select id="pgsel" aria-label="صفحة الكتاب"><option value="all">كل الصفحات</option></select>
+</div>
+<div class="sum" id="sum">بيحمّل…</div>
+<div class="chips" id="chips"></div>
+<div id="out"></div>
+<script>
+try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
+var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
+var G=(function(){var m=/[?&]g=([a-z0-9]+)/i.exec(location.search);return m?m[1].toLowerCase():'prep1'})();
+/* v1180: an unsupported grade must never silently show another grade's book */
+if(!GRADES[G]){
+  document.title='كتاب المعاصر · فصلنا';
+  document.getElementById('ttl').textContent='كتاب المعاصر';
+  document.getElementById('back').href='/index.html#/'+G;
+  document.getElementById('ctl').style.display='none';
+  document.getElementById('tabs').style.display='none';
+  document.getElementById('chips').style.display='none';
+  document.getElementById('sum').textContent='كتاب الصف ده لسه مش مربوط على الشاشة دي.';
+  document.getElementById('out').innerHTML='<div class="item">شاشة الكتاب دلوقتي بتعرض أولى وتانية وتالتة إعدادي بس. ارجع لصفحة الصف من اللينك فوق.</div>';
+  throw new Error('unsupported grade: '+G);
+}
+/* v1210: رابعة's passages and vocabulary tabs were wired for a few minutes to
+   elmoasser-passages-prim4.json / elmoasser-vocabulary-prim4.json. Those two files are the
+   ministry student book with proposed Arabic, not المعاصر, so the wiring was taken out again.
+   Do not wire those two files.
+   v1232: the المعاصر vocabulary for رابعة landed as elmoasser-vocabulary-prim4-moasser.json -
+   694 rows, 30 printed pages, and its front matter names the book: "El-Moasser Guide, based on
+   English for Primary Schools, Grade 4, Term 1, Cairo: GPS for Printing, Publishing and
+   Distribution, 2026-2027 (cover: Almotamayzoon)". That is the file wired below, not the ministry one.
+   The passages tab stays unwired until the المعاصر passages file exists. */
+/* per-grade file names: the primary grades were imported under their own names
+   (سادسة uses p6), and a couple of tabs have no file for some grades - those tabs are not shown */
+var SRC={
+  prep1:{q:'elmoasser-questions-prep1.json',t:'elmoasser-typed-prep1.json',p:'elmoasser-passages-prep1.json',w:'elmoasser-writing-prep1.json',v:'elmoasser-words-prep1.json'},
+  prep2:{q:'elmoasser-questions-prep2.json',t:'elmoasser-typed-prep2.json',p:'elmoasser-passages-prep2.json',w:'elmoasser-writing-prep2.json',v:'elmoasser-vocab-prep2.json'},
+  prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
+  prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4-moasser.json'},
+  prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
+  prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6-moasser.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
+};
+var LABELS={q:'أسئلة الاختيار',t:'تمارين مكتوبة',p:'قطع',w:'كتابة',v:'كلمات'};
+var FILES={};(function(){var m=SRC[G]||{};Object.keys(LABELS).forEach(function(k){if(m[k])FILES[k]={file:'/'+m[k],label:LABELS[k]}})})();
+/* v1234 (dormant until the flag is used): one merged file for a grade, split by the screen itself.
+   Rows that carry options are the questions tab; rows without are the written tab. Reached only as
+   ?g=prim6&merged=elmoasser-merged-p6.json - the default path above is untouched, so nothing changes
+   on the live app until the file is signed off. */
+/* v1238: the merged file is now the DEFAULT for سادسة - the file it replaces had unit 1 empty and
+   unit 4 at 34 rows where the book prints 337. Revert is one line: drop the `if(G==='prim6')` return
+   below, or reach the old pair live with ?g=prim6&data=old without any rebuild. Both old files stay
+   in the repo untouched. */
+var MGFILE=(function(){
+  var m=/[?&]merged=([a-z0-9\-\.]+\.json)/i.exec(location.search);
+  if(m&&/^elmoasser-merged-p6/.test(m[1])) return '/'+m[1];
+  if(/[?&]data=old/.test(location.search)) return null;
+  if(G==='prim6') return '/elmoasser-merged-p6.json';
+  return null;
+})();
+if(MGFILE){FILES.q={file:MGFILE,label:LABELS.q};FILES.t={file:MGFILE,label:LABELS.t};}
+document.title='كتاب '+GRADES[G]+' — المعاصر · فصلنا';
+document.getElementById('ttl').textContent='كتاب '+GRADES[G]+' — المعاصر';
+document.getElementById('back').href='/index.html#/'+G;
+document.getElementById('back').textContent='رجوع للصف';
+var D={},GRADE=null,cur='q',unit='all',page='all',showAns=false;
+function norm(x){return String(x||'').toLowerCase().replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim()}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function arr(v){if(Array.isArray(v))return v;if(typeof v==='string'&&v.trim().charAt(0)==='['){try{var a=JSON.parse(v);if(Array.isArray(a))return a}catch(e){}}return v?[v]:[]}
+/* category: review / story sections get their own chip, exactly as the vocab tab already did */
+function catOf(r){
+  if(r&&r.pre) return 'PRE';   /* v1211: a pre-assessment item has no unit and never had one */
+  var sec=String((r&&r.section)||'').trim();
+  var m=/^(?:Unit\s*\d+\s*[-–—]\s*)?(Review\s*[12])\b/i.exec(sec);
+  if(m) return 'R'+/[12]/.exec(m[1])[0];
+  m=/^(?:Unit\s*\d+\s*[-–—]\s*)?(Story\s*[12])\b/i.exec(sec);
+  if(m) return 'S'+/[12]/.exec(m[1])[0];
+  if(/^(?:The\s+)?Story\b/i.test(sec)) return 'S0';
+  var u=String((r&&r.unit)||'').trim();
+  if(/^Review\s*[12]$/i.test(u)) return 'R'+u.slice(-1);
+  return '';
+}
+function unitKey(r){
+  if(cur==='v'){ if(r.unit) return 'u'+String(r.unit).replace(/^Unit\s*/i,'').trim(); return 'u'+r.u }
+  return 'u'+r.u;
+}
+function storyName(r){
+  var sec=String((r&&r.section)||'').trim();
+  var m=/^(?:The\s+)?Story\s*(?:[12])?\s*[-:–—]?\s*(.*)$/i.exec(sec);
+  if(!m) return '';
+  var rest=m[1].trim();
+  if(/^chapter\b/i.test(rest)) return '';
+  return rest.split(/\s+[-–—]\s+/)[0].split(/\s*\(/)[0].trim();
+}
+var storyMulti=false, u0label='بدون وحدة';
+function key0(r){ var c=catOf(r); return c?c:unitKey(r) }
+function key(r){
+  var c=catOf(r);
+  if(c==='S0'&&storyMulti){var n=storyName(r);if(n)return 'N:'+n}
+  return c?c:unitKey(r)
+}
+function label(k){
+  if(k==='PRE') return 'تقييم قبلي';
+  if(k==='u0') return u0label;
+  if(k.charAt(0)==='u') return 'وحدة '+k.slice(1);
+  if(k==='R1') return 'مراجعة 1';
+  if(k==='R2') return 'مراجعة 2';
+  if(k==='S1') return 'قصة 1';
+  if(k==='S2') return 'قصة 2';
+  if(k==='S0') return 'القصة';
+  if(k.indexOf('N:')===0) return 'قصة: '+k.slice(2);
+  return k;
+}
+function rankOf(k){
+  if(k==='PRE') return 0;
+  if(k.charAt(0)==='u'){var n=parseInt(k.slice(1),10);return isNaN(n)?900:n*10}
+  if(k==='R1')return 400;if(k==='R2')return 600;if(k==='S1')return 700;if(k==='S2')return 710;if(k==='S0')return 700;if(k.indexOf('N:')===0)return 700;
+  return 999;
+}
+function pageOf(r){var v=r.sb||r.page||'';return String(v).replace(/\s+/g,'').trim()}
+var POSAR={'n':'اسم','noun':'اسم','v':'فعل','verb':'فعل','adj':'صفة','adjective':'صفة','adv':'ظرف','adverb':'ظرف',
+  'collocation':'تعبير','expression':'تعبير','phr':'تعبير','phrase':'تعبير','prep':'حرف جر','preposition':'حرف جر',
+  'syn/ant':'مرادف/مضاد','affix':'سابقة/لاحقة','suffix':'لاحقة','prefix':'سابقة','irregular verb':'فعل شاذ',
+  'key':'','extra':'','review':'','revision':'','vocabulary':''};   /* category labels, not parts of speech: show nothing */
+function posLabel(v){
+  var t=String(v==null?'':v).trim();
+  if(!t) return '';
+  var k=t.replace(/[()\[\].]/g,'').trim().toLowerCase();
+  return Object.prototype.hasOwnProperty.call(POSAR,k)?POSAR[k]:t;   /* unknown keys keep the book's own word */
+}
+function cleanAns(a){
+  var t=String(a==null?'':a);
+  t=t.replace(/\s*\[needs key\]\s*/gi,' ');
+  t=t.replace(/\s{2,}/g,' ').replace(/^[\s.,;:·-]+|[\s.,;:·-]+$/g,'').trim();
+  return t;
+}
+/* v1208: the primary grades' files were built with their own field names and some of them
+   wrap their rows in an object. Map the aliases onto the shape this screen reads; the files
+   themselves are not touched. */
+/* v1240: what a pupil reads where the book prints no answer, said in Arabic and said as a fact
+   about the book. Derived from the file's own note, never invented: each branch below is a claim the
+   note itself makes. */
+function pupilNote(r,hasModel){
+  if(!r) return '';
+  if(r.model_sb&&!hasModel) return 'النموذج مطبوع في الكتاب، صفحة '+r.model_sb+(r.model_title?' · '+r.model_title:'')+'.';
+  if(r.model_sb&&hasModel) return '';
+  var n=String(r.note||'').toLowerCase();
+  if(!n.trim()) return '';
+  if(/^ab$/.test(n.trim())||/^sb[;:]/.test(n.trim())) return '';
+  if(/listening/.test(n)) return 'سؤال استماع: نص الاستماع مطبوع في آخر الكتاب، ومفيش مفتاح مطبوع للسؤال.';
+  if(/worked example/.test(n)) return 'الإجابة دي مثال محلول في الكتاب.';
+  if(/reading text/.test(n)) return 'ده نص القراءة اللي في الصفحة، والأسئلة اللي تحته.';
+  if(/ours|teacher-side|recorded here|not the book/.test(n)) return 'الإجابة دي اجتهاد من المدرس، مش مطبوعة في الكتاب.';
+  if(/no key|no answer|empty/.test(n)) return 'الكتاب مش مطبوع فيه مفتاح للسؤال ده.';
+  return '';
+}
+function normRow(r){
+  if(!r||typeof r!=='object') return r;
+  if(!r.x&&r.text) r.x=[r.text];
+  if(!r.t&&r.title) r.t=r.title;
+  if(r.u==null&&r.unit!=null) r.u=r.unit;
+  if(r.l==null&&r.lesson!=null) r.l=r.lesson;
+  if(!r.en&&r.word) r.en=r.word;
+  if(!r.ar&&r.arabic_proposed) r.ar=r.arabic_proposed;
+  if(r.sb==null&&r.book_page!=null) r.sb=String(r.book_page);
+  if(!r.pos&&r.category) r.pos=r.category;
+  return r;
+}
+function load(k){
+  if(D[k]) return Promise.resolve(D[k]);
+  return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){
+    var rows=(Array.isArray(d)?d:(d.items||d.rows||d.passages||d.words||[])).map(normRow);
+    if(MGFILE&&FILES[k]&&FILES[k].file===MGFILE){
+      /* one file, two tabs. The split rule is the presence of options and nothing else - not the
+         type field, which the file uses loosely ("short", "text"). In this file the MCQ rows keep
+         their options in `options` with the letters printed inside them ("a. bracelet"), and the
+         answer in `a` as "c. necklace"; so the letters are stripped here and the answer is turned
+         back into an index by matching the text, with the printed letter as the fallback. */
+      rows.forEach(function(r){
+        if(Array.isArray(r.options)&&r.options.length&&!arr(r.o).length){
+          r.o=r.options.map(function(o){return String(o).replace(/^\s*[a-dA-D]\s*[\.\)]\s*/,'').trim()});
+          var at=String(r.a==null?'':r.a).replace(/^\s*[a-dA-D]\s*[\.\)]\s*/,'').trim().toLowerCase();
+          var idx=-1;
+          for(var i=0;i<r.o.length;i++){ if(r.o[i].toLowerCase()===at){idx=i;break} }
+          if(idx<0){var m=/^\s*([a-dA-D])/.exec(String(r.a==null?'':r.a)); if(m) idx='abcd'.indexOf(m[1].toLowerCase());}
+          if(idx>=0){ r.a_text=String(r.a); r.a=idx; }
+        }
+      });
+      var opt=rows.filter(function(r){return arr(r.o).length>0});
+      var wr=rows.filter(function(r){return arr(r.o).length===0});
+      D.q=opt; D.t=wr; D.raw=rows;
+      return D[k]||[];
+    }
+    D[k]=rows;return D[k];
+  });
+}
+function gradeList(){
+  if(GRADE) return Promise.resolve(GRADE);
+  if(G!=='prep1'){GRADE={__count:0};return Promise.resolve(GRADE)}
+  return fetch('/words-prep1.json').then(function(r){return r.json()}).then(function(d){
+    var rows=Array.isArray(d)?d:(d.words||[]); GRADE={};
+    rows.forEach(function(r){var k=norm(r.en);if(k&&!GRADE[k])GRADE[k]=r});
+    GRADE.__count=rows.length; return GRADE;
+  }).catch(function(){GRADE={__count:0};return GRADE});
+}
+function counts(rows){
+  var per={},order=[];
+  rows.forEach(function(r){var k=key(r);if(!per[k]){per[k]=0;order.push(k)}per[k]++});
+  order.sort(function(a,b){ return rankOf(a)-rankOf(b)||a.localeCompare(b) });
+  return {per:per,order:order};
+}
+var renderSeq=0;
+/* v1243: two joins the book side specified, done once on the merged file.
+   - a listening question reaches its script by u plus the question row's section prefix (works for
+     General Exercises, where that resolves to unit plus lesson, and for sample tests, whose section
+     is the test's own name).
+   - a writing prompt with model_sb reaches the book's model by u plus model_sb plus topic. */
+var SCRIPTIDX=null, TEXTIDX=null, MODELIDX=null, JOINREADY=false;
+function normSec(x){return String(x||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()}
+function loadJoins(){
+  if(JOINREADY) return Promise.resolve();
+  JOINREADY=true;
+  var pf=fetch('/elmoasser-passages-p6-moasser.json').then(function(r){return r.json()}).catch(function(){return []});
+  var mf=fetch('/elmoasser-writing-models-p6.json').then(function(r){return r.json()}).catch(function(){return {models:[]}});
+  return Promise.all([pf,mf]).then(function(res){
+    var ps=Array.isArray(res[0])?res[0]:((res[0]&&res[0].passages)||[]);
+    var ms=(res[1]&&res[1].models)||[];
+    SCRIPTIDX=ps.filter(function(p){return /listen/i.test(String(p.section||'')+String(p.t||''))||/script/i.test(String(p.t||''))});
+    TEXTIDX=ps.filter(function(p){return SCRIPTIDX.indexOf(p)<0});
+    MODELIDX=ms;
+  });
+}
+function scriptsFor(r){
+  if(!SCRIPTIDX) return [];
+  /* only a listening item gets a script: a vocabulary MCQ sitting in the same section must not
+     sprout a «اقرأ نص الاستماع» button */
+  if(!/listen/i.test(String(r.q||'')+' '+String(r.tag||'')+' '+String(r.section||''))) return [];
+  var sec=normSec(r.section);
+  return SCRIPTIDX.filter(function(p){
+    if(String(p.u)!==String(r.u)) return false;
+    var ps=normSec(p.section);
+    if(!ps) return false;
+    return sec.indexOf(ps)===0||ps.indexOf(sec)===0;
+  });
+}
+/* v1247: a comprehension item on a lesson's reading text gets that text when no listening script
+   matches - same rule as the scripts: exactly one candidate or nothing. Two candidates on a page
+   (unit 5 Skills) means no button rather than the wrong text. */
+function textFor(r){
+  if(!TEXTIDX) return null;
+  if(!/reading|listen/i.test(String(r.section||''))) return null;
+  var c=TEXTIDX.filter(function(p){return String(p.u)===String(r.u)&&String(p.l)===String(r.l)});
+  return c.length===1?c[0]:null;
+}
+function modelFor(r){
+  if(!MODELIDX||!r.model_sb) return null;
+  var t=normSec(r.model_title||'');
+  var cands=MODELIDX.filter(function(m){return String(m.u)===String(r.u)&&String(m.sb)===String(r.model_sb)});
+  if(cands.length<=1) return cands[0]||null;
+  var hit=cands.filter(function(m){return normSec(m.topic)&&t&&(t.indexOf(normSec(m.topic))>=0||normSec(m.topic).indexOf(t)>=0)});
+  return hit[0]||cands[0];
+}
+function render(){
+  var mine=++renderSeq;
+  var pre=(cur==='v')?gradeList():Promise.resolve(null);
+  pre.then(function(){return load(cur)}).then(function(rows){
+    if(mine!==renderSeq) return;
+    var z=rows.filter(function(r){return key0(r)==='u0'});
+    u0label=(z.length&&z.every(function(r){return /^MA/i.test(String(r.sb||''))}))?'تدريبات كتاب الوزارة':'بدون وحدة';
+    var nm={}; rows.forEach(function(r){var n=storyName(r);if(n)nm[n]=1});
+    storyMulti=Object.keys(nm).length>1;
+    var c=counts(rows), chips=document.getElementById('chips'), out=document.getElementById('out');
+    chips.innerHTML='';
+    var all=document.createElement('button');all.type='button';all.textContent='الكل · '+rows.length;
+    if(unit==='all')all.className='on';
+    all.onclick=function(){unit='all';render()};chips.appendChild(all);
+    c.order.forEach(function(k){
+      var b=document.createElement('button');b.type='button';b.textContent=label(k)+' · '+c.per[k];
+      if(unit===k)b.className='on';
+      b.onclick=function(){unit=k;render()};chips.appendChild(b);
+    });
+    /* printed-page filter, built from the pages this tab actually carries */
+    var pgs=[],seen={};
+    rows.forEach(function(r){var p=pageOf(r);if(p&&!seen[p]){seen[p]=1;pgs.push(p)}});
+    pgs.sort(function(a,b){var na=parseInt(a,10),nb=parseInt(b,10);if(isNaN(na))na=9999;if(isNaN(nb))nb=9999;return na-nb||a.localeCompare(b)});
+    var sel=document.getElementById('pgsel');
+    if(page!=='all'&&pgs.indexOf(page)<0)page='all';
+    sel.innerHTML='<option value="all">كل الصفحات</option>'+pgs.map(function(x){return '<option value="'+esc(x)+'">صفحة '+esc(x)+'</option>'}).join('');
+    sel.value=page;sel.style.display=pgs.length?'':'none';
+    sel.onchange=function(){page=this.value;render()};
+    var ab=document.getElementById('ansbtn');
+    ab.className=showAns?'on':'';ab.textContent=showAns?'إخفاء الإجابات':'إظهار الإجابات';
+    ab.onclick=function(){showAns=!showAns;render()};
+    var list=rows.filter(function(r){
+      if(unit!=='all'&&key(r)!==unit)return false;
+      if(page!=='all'&&pageOf(r)!==page)return false;
+      return true;
+    });
+    var parts=c.order.map(function(k){return label(k)+': '+c.per[k]}).join(' · ');
+    document.getElementById('sum').textContent=FILES[cur].label+': '+rows.length+' عنصر · '+c.order.length+' أقسام — '+parts+
+      (page!=='all'?' · صفحة '+page+': '+list.length+' عنصر':'');
+    var h='';
+    if(cur==='q'){
+      h=list.map(function(r,i){
+        var nk=(r.flag==='needs-key');
+        var optsArr=arr(r.o);
+        /* v1185: a written or ordering item that sits in the multiple-choice file must never
+           render as a bare sentence with nothing to tap. */
+        if(!optsArr.length){
+          var isOrder=/order/i.test(String(r.tag||''));
+          var words=isOrder?String(r.q||'').split('/').map(function(w){return w.trim()}).filter(function(w){return w}):[];
+          var aTxt=showAns?cleanAns(r.a):'';
+          var head=isOrder?'<div class="q">رتّب الكلمات لتكوين جملة.</div>'
+                          :'<div class="q"><bdi>'+esc(r.q)+'</bdi></div>';
+          var body=words.length?('<ul class="opts">'+words.map(function(w){return '<li><bdi dir="ltr">'+esc(w)+'</bdi></li>'}).join('')+'</ul>'):'';
+          var hint=isOrder?'':'<div class="meta">سؤال مكتوب، مش اختيار من متعدد.</div>';
+          return '<div class="item">'+head+(nk?'<span class="badge">مش متصحح</span>':'')+body+
+            (aTxt?('<div class="ans"><bdi>'+esc(aTxt)+'</bdi></div>'):'')+hint+
+            '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
+        }
+        var opts=optsArr.map(function(o,j){
+          var ok=(showAns && !nk && typeof r.a==='number' && r.a===j);
+          return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
+        }).join('');
+        var badge=nk?'<span class="badge">مش متصحح</span>':'';
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+
+          '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
+      }).join('');
+    } else if(cur==='t'){
+      var lastBlk=null;
+      h=list.map(function(r){
+        var badge=(r.flag==='needs-key')?'<span class="badge">مش متصحح</span>':'';
+        /* v1196: a gap-fill block prints the book's own word box above its blanks,
+           once per block. Only blocks whose printed page we hold carry a box. */
+        var boxHtml='';
+        var blkKey=String(r.block||'')+'|'+String(r.sb||'');
+        if(Array.isArray(r.box)&&r.box.length&&blkKey!==lastBlk){
+          boxHtml='<div class="boxline"><span class="bl">الكلمات:</span><span class="bwlist" dir="ltr">'+r.box.map(function(w){return '<span class="bw">'+esc(w)+'</span>'}).join(' – ')+'</span></div>';
+        }
+        if(r.block)lastBlk=blkKey;
+        var opts=(Array.isArray(r.o)&&r.o.length)?('<ul class="opts">'+r.o.map(function(o,j){return '<li><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi></li>'}).join('')+'</ul>'):'';
+        var ansTxt=showAns?cleanAns(r.a):'';
+        var ans=ansTxt?('<div class="ans"><bdi>'+esc(ansTxt)+'</bdi></div>'):'';
+        /* v1211: a word-ordering item is printed as jumbled words, so show the words as
+           tokens with the same Arabic instruction the multiple-choice tab already uses */
+        var isOrd=/order/i.test(String(r.tag||''))||/^\s*put in order/i.test(String(r.q||''));
+        var qHtml;
+        if(isOrd){
+          var raw=String(r.q||'');
+          var rest=raw.replace(/^[^:]{0,48}order[^:]{0,48}:\s*/i,'');   /* drop the printed instruction, keep the words */
+          if(rest===raw) rest=raw;
+          var toks=rest.split(/\s+[-–—]\s+|\s*\/\s*/).map(function(w){return w.trim()}).filter(Boolean);
+          qHtml='<div class="q">رتّب الكلمات لتكوين جملة.</div>'+(toks.length?('<ul class="opts">'+toks.map(function(w){return '<li><bdi dir="ltr">'+esc(w)+'</bdi></li>'}).join('')+'</ul>'):('<div class="q"><bdi>'+esc(r.q)+'</bdi></div>'));
+        } else {
+          qHtml='<div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div>';
+        }
+        /* v1240: a note on this screen is read by a pupil, not by us. The file's notes are provenance
+           written for the build - they talk about files, scripts and what is "ours" - so the screen
+           says the same fact in Arabic and says nothing about where it came from. Anything it cannot
+           state as a plain fact about the book shows nothing rather than a guess. */
+        var mmEarly=modelFor(r);
+        var pupil=pupilNote(r,!!mmEarly);
+        var noteHtml=pupil?('<div class="meta" style="opacity:.85">'+esc(pupil)+'</div>'):'';
+        /* the script the question listens to, opened from where the pupil meets the question */
+        var sc=scriptsFor(r);
+        var tx=sc.length?null:textFor(r);
+        var txHtml=tx?('<div style="margin-top:8px"><button type="button" class="scriptbtn" style="font:inherit;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit">اقرأ نص الدرس</button>'+
+          '<div class="scriptbox" hidden style="margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:9px 11px"><div class="meta">'+esc(tx.t||'')+(tx.sb?' · صفحة '+esc(tx.sb):'')+'</div>'+
+          arr(tx.x).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
+          arr(tx.tr).map(function(x){return '<p class="ar" style="margin:4px 0 0;color:var(--mut)">'+esc(x)+'</p>'}).join('')+'</div></div>'):'';
+        var scHtml=sc.length?('<div style="margin-top:8px"><button type="button" class="scriptbtn" style="font:inherit;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit">اقرأ نص الاستماع</button>'+
+          sc.map(function(p){return '<div class="scriptbox" hidden style="margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:9px 11px"><div class="meta">'+esc(p.t||'')+(p.sb?' · صفحة '+esc(p.sb):'')+'</div>'+
+            arr(p.x).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
+            arr(p.tr).map(function(x){return '<p class="ar" style="margin:4px 0 0;color:var(--mut)">'+esc(x)+'</p>'}).join('')+'</div>'}).join('')+'</div>'):'';
+        var mm=mmEarly;
+        var modelHtml=mm?('<div style="margin-top:8px;border:1px solid var(--acc);border-radius:10px;padding:9px 11px"><div class="meta" style="font-weight:700">نموذج الإجابة من الكتاب'+(mm.sb?' · صفحة '+esc(mm.sb):'')+'</div>'+
+          arr(mm.model).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
+          (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
+        return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+txHtml+
+          '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
+      }).join('');
+    } else if(cur==='p'){
+      var trN=rows.filter(function(r){return arr(r.tr).length}).length;
+      h='<div class="sum" style="margin-bottom:10px;font-weight:600">'+rows.length+' قطعة، والترجمة العربية متاحة لـ '+trN+' منها.</div>'+list.map(function(r){
+        var en=arr(r.x).map(function(s){return '<p class="en">'+esc(s)+'</p>'}).join('');
+        var ar=arr(r.tr).map(function(s){return '<p class="ar">'+esc(s)+'</p>'}).join('');
+        var note=r.note?('<div class="meta">'+esc(r.note)+'</div>'):'';
+        var mp=[];if(r.section)mp.push(esc(r.section));if(r.sb)mp.push('صفحة '+esc(r.sb));if(r.tr_source)mp.push(esc(r.tr_source));
+        return '<div class="item pass">'+en+ar+note+'<div class="meta">'+mp.join(' · ')+'</div></div>';
+      }).join('');
+    } else if(cur==='w'){
+      h=list.map(function(r){
+        var m=arr(r.model).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
+        var el2=arr(r.elements).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
+        return '<div class="item"><div class="q">'+esc(r.prompt)+(r.words?' <span class="meta">('+esc(r.words)+' كلمة)</span>':'')+'</div>'+
+          (el2?('<div class="model"><b>العناصر:</b>'+el2+'</div>'):'')+
+          (m?('<div class="model">'+m+'</div>'):'<div class="meta">الكتاب مش حاطط نموذج للإجابة دي</div>')+
+          '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
+      }).join('');
+    } else {
+      var matched=list.filter(function(r){return GRADE&&GRADE[norm(r.word)]}).length;
+      var hasAr=list.filter(function(r){return r.ar}).length;
+      var note='';
+      var proposed=list.filter(function(r){return r.arabic_status==='proposed'}).length;
+      if(hasAr&&proposed){ note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب ('+rows.length+' كلمة). المعاني العربية هنا ترجمة من عندنا، مش مطبوعة في الكتاب'+(list.filter(function(r){return r.pos}).length?'، ومعاها تصنيف الكلمة زي ما هو في الملف':'' )+'.</div>' }
+      else if(hasAr){ note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب ('+rows.length+' كلمة) بمعانيها العربية زي ما هي في الكتاب'+(list.filter(function(r){return r.pos}).length?'، ومعاها نوع الكلمة (اسم/فعل/صفة)':'' )+'.</div>' }
+      else { note='<div class="sum" style="margin-bottom:10px;font-weight:600">كلمات الكتاب زي ما هي مطبوعة بالإنجليزي ('+rows.length+' كلمة). '+
+        matched+' منها ليها معنى عربي في قائمة كلمات الصف ('+(GRADE&&GRADE.__count?GRADE.__count:'')+' كلمة) وبنعرضه جنبها؛ الباقي إنجليزي بس زي الكتاب.</div>' }
+      h=note+'<div class="words">'+list.map(function(r){
+        var wv=r.word||r.en||'';
+        var g=GRADE?GRADE[norm(wv)]:null;
+        /* v1232: a row whose own file has no Arabic is shown with no meaning at all, and never
+           borrows one from the grade word list - that would put a meaning on the page the book
+           does not print there. Three rows in رابعة's المعاصر vocabulary are like this because the
+           page was not clean at reading resolution; the note says so in a line, not a paragraph. */
+        var noAr=(r.ar===undefined||r.ar===null||String(r.ar).trim()==='');
+        var arw=noAr?'':(r.ar?r.ar:(g&&g.ar?g.ar:''));
+        var pv=posLabel(r.pos||r.kind||'');
+        var wp=[];if(r.section)wp.push(esc(r.section));if(r.page)wp.push('صفحة '+esc(r.page));if(r.sb)wp.push('صفحة '+esc(r.sb));
+        var arHtml=noAr?'<span class="arw" style="opacity:.65">المعنى العربي مش مقروء في صورة الصفحة</span>':(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'');
+        return '<div class="w"><b>'+esc(wv)+'</b>'+arHtml+'<small>'+wp.join(' · ')+'</small></div>';
+      }).join('')+'</div>';
+    }
+    out.innerHTML=h;
+  }).catch(function(){if(mine!==renderSeq)return;document.getElementById('sum').textContent='تعذر تحميل البيانات';document.getElementById('out').innerHTML=''});
+}
+var TABS=Object.keys(FILES).map(function(k){return '<button type="button" data-k="'+k+'">'+FILES[k].label+'</button>'}).join('');
+document.getElementById('tabs').innerHTML=TABS;
+document.getElementById('tabs').addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  cur=b.getAttribute('data-k');unit='all';
+  [].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.className=(x.getAttribute('data-k')===cur?'on':'')});
+  render();
+});
+document.getElementById('out').addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.scriptbtn'):null; if(!b) return;
+  var box=b.parentNode; [].forEach.call(box.querySelectorAll('.scriptbox'),function(x){x.hidden=!x.hidden});
+  /* v1248: the label says what the thing is - a listening script or the lesson's reading text */
+  var open=!box_hidden(box);
+  var isText=/نص الدرس/.test(b.getAttribute('data-label')||'')||/نص الدرس/.test(b.textContent);
+  b.setAttribute('data-label',b.getAttribute('data-label')||b.textContent.trim());
+  b.textContent=(isText?'نص الدرس':'نص الاستماع');
+  b.textContent=open?('اخفي '+b.textContent):('اقرأ '+b.textContent);
+});
+function box_hidden(box){var x=box.querySelector('.scriptbox');return x?x.hidden:true}
+document.querySelector('.tabs button').className='on';
+if(MGFILE){loadJoins().then(function(){render()})}else{render()}
+</script>
+<script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
+</body></html>

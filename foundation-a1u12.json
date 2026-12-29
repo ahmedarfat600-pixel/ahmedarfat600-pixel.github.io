@@ -1,0 +1,1464 @@
+{
+ "code": "A1-U12",
+ "level": "A1",
+ "unit": 12,
+ "title": "الهوايات",
+ "titleEn": "Hobbies",
+ "goal": "في آخر الوحدة تكون عرفت تقول هوايتك إيه، وتقول بتحب إيه ومش بتحب إيه، وتقول تقدر تعمل إيه بـ can.",
+ "letters": [
+  {
+   "l": "f",
+   "name": "إف",
+   "sound": "ف",
+   "ex": "football",
+   "exAr": "كرة قدم",
+   "i": "26bd",
+   "tip": "ف، زي أول football وfishing وfavourite."
+  },
+  {
+   "l": "s",
+   "name": "إس",
+   "sound": "س",
+   "ex": "swimming",
+   "exAr": "سباحة",
+   "i": "1f3ca",
+   "tip": "س، زي أول swimming وsinging."
+  },
+  {
+   "l": "r",
+   "name": "آر",
+   "sound": "ر",
+   "ex": "running",
+   "exAr": "جري",
+   "i": "1f3c3",
+   "tip": "ر خفيفة، زي أول running وreading."
+  },
+  {
+   "l": "d",
+   "name": "دي",
+   "sound": "د",
+   "ex": "drawing",
+   "exAr": "رسم",
+   "i": "1f3a8",
+   "tip": "د، زي أول drawing وdancing."
+  },
+  {
+   "l": "m",
+   "name": "إم",
+   "sound": "م",
+   "ex": "music",
+   "exAr": "موسيقى",
+   "i": "1f3b5",
+   "tip": "م، زي أول music."
+  },
+  {
+   "l": "c",
+   "name": "سي",
+   "sound": "ك",
+   "ex": "cycling",
+   "exAr": "ركوب عجل",
+   "i": "1f6b4",
+   "tip": "هنا c بتتقال ك، زي cycling وcooking."
+  }
+ ],
+ "pairs": [
+  {
+   "a": "no",
+   "b": "know",
+   "ar": "نو / نو",
+   "note": "no (لأ) وknow (يعرف) بيتنطقوا زي بعض، وحرف k في know ما بيتنطقش."
+  },
+  {
+   "a": "for",
+   "b": "four",
+   "ar": "فور / فور",
+   "note": "for (لـ / عشان) وfour (أربعة) بيتنطقوا زي بعض تقريبًا."
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "type": "كلمات 1",
+   "name": "هواياتنا",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "أسماء الهوايات اللي بنعملها في وقت فراغنا. دوس على أي كلمة تسمعها، وبعدين جاوب التمرين."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "hobby",
+       "ar": "هواية",
+       "i": "2b50"
+      },
+      {
+       "en": "football",
+       "ar": "كرة قدم",
+       "i": "26bd"
+      },
+      {
+       "en": "basketball",
+       "ar": "كرة سلة",
+       "i": "1f3c0"
+      },
+      {
+       "en": "tennis",
+       "ar": "تنس",
+       "i": "1f3be"
+      },
+      {
+       "en": "swimming",
+       "ar": "سباحة",
+       "i": "1f3ca"
+      },
+      {
+       "en": "running",
+       "ar": "جري",
+       "i": "1f3c3"
+      },
+      {
+       "en": "cycling",
+       "ar": "ركوب عجل",
+       "i": "1f6b4"
+      },
+      {
+       "en": "drawing",
+       "ar": "رسم",
+       "i": "1f3a8"
+      },
+      {
+       "en": "painting",
+       "ar": "رسم بالألوان / تلوين",
+       "i": "1f58c"
+      },
+      {
+       "en": "music",
+       "ar": "موسيقى",
+       "i": "1f3b5"
+      },
+      {
+       "en": "reading",
+       "ar": "قراءة",
+       "i": "1f4d6"
+      },
+      {
+       "en": "singing",
+       "ar": "غنا",
+       "i": "1f3a4"
+      },
+      {
+       "en": "dancing",
+       "ar": "رقص",
+       "i": "1f483"
+      },
+      {
+       "en": "fishing",
+       "ar": "صيد سمك",
+       "i": "1f3a3"
+      },
+      {
+       "en": "cooking",
+       "ar": "طبخ",
+       "i": "1f373"
+      },
+      {
+       "en": "photography",
+       "ar": "تصوير",
+       "i": "1f4f7"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "بنعمل إيه في المية؟",
+       "o": [
+        "swimming",
+        "running",
+        "drawing"
+       ],
+       "a": 0,
+       "why": "السباحة = swimming."
+      },
+      {
+       "q": "«رسم» بالإنجليزي:",
+       "o": [
+        "singing",
+        "drawing",
+        "fishing"
+       ],
+       "a": 1,
+       "why": "رسم = drawing."
+      },
+      {
+       "q": "أي واحدة رياضة بالكورة؟",
+       "o": [
+        "basketball",
+        "cooking",
+        "reading"
+       ],
+       "a": 0,
+       "why": "كرة السلة = basketball."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «هواية».",
+       "a": "hobby",
+       "why": "Hobby = هواية."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «موسيقى».",
+       "a": "music",
+       "why": "Music = موسيقى."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "كلمات 2",
+   "name": "وقت الفراغ",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "أفعال وكلمات بنستخدمها لما نتكلم عن هواياتنا ووقت فراغنا."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "play",
+       "ar": "يلعب",
+       "i": "26bd"
+      },
+      {
+       "en": "swim",
+       "ar": "يعوم",
+       "i": "1f3ca"
+      },
+      {
+       "en": "run",
+       "ar": "يجري",
+       "i": "1f3c3"
+      },
+      {
+       "en": "draw",
+       "ar": "يرسم",
+       "i": "270f"
+      },
+      {
+       "en": "paint",
+       "ar": "يلوّن / يرسم بالألوان",
+       "i": "1f58c"
+      },
+      {
+       "en": "sing",
+       "ar": "يغني",
+       "i": "1f3a4"
+      },
+      {
+       "en": "dance",
+       "ar": "يرقص",
+       "i": "1f483"
+      },
+      {
+       "en": "read",
+       "ar": "يقرا",
+       "i": "1f4d6"
+      },
+      {
+       "en": "cook",
+       "ar": "يطبخ",
+       "i": "1f373"
+      },
+      {
+       "en": "ride a bike",
+       "ar": "يركب عجلة",
+       "i": "1f6b2"
+      },
+      {
+       "en": "listen to music",
+       "ar": "يسمع موسيقى",
+       "i": "1f3a7"
+      },
+      {
+       "en": "watch films",
+       "ar": "يتفرج على أفلام",
+       "i": "1f3ac"
+      },
+      {
+       "en": "free time",
+       "ar": "وقت فراغ",
+       "i": "23f0"
+      },
+      {
+       "en": "weekend",
+       "ar": "آخر الأسبوع / الويك إند",
+       "i": "1f4c5"
+      },
+      {
+       "en": "favourite",
+       "ar": "المفضل",
+       "i": "2764"
+      },
+      {
+       "en": "fun",
+       "ar": "ممتع / متعة",
+       "i": "1f60a"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«يغني» بالإنجليزي:",
+       "o": [
+        "sing",
+        "dance",
+        "draw"
+       ],
+       "a": 0,
+       "why": "يغني = sing."
+      },
+      {
+       "q": "بنعمل إيه بالعجلة؟",
+       "o": [
+        "ride a bike",
+        "swim",
+        "cook"
+       ],
+       "a": 0,
+       "why": "يركب عجلة = ride a bike."
+      },
+      {
+       "q": "«وقت فراغ» بالإنجليزي:",
+       "o": [
+        "weekend",
+        "free time",
+        "favourite"
+       ],
+       "a": 1,
+       "why": "وقت فراغ = free time."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «يلعب».",
+       "a": "play",
+       "why": "Play = يلعب."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «يقرا».",
+       "a": "read",
+       "why": "Read = يقرا."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "type": "صوتيات",
+   "name": "أصوات الهوايات",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اسمع الحروف والأصوات، ولاحظ الكلمات اللي بتتنطق زي بعض."
+    },
+    {
+     "k": "abc"
+    },
+    {
+     "k": "pairs"
+    },
+    {
+     "k": "record",
+     "items": [
+      {
+       "en": "football",
+       "ar": "كرة قدم",
+       "i": "26bd"
+      },
+      {
+       "en": "swimming",
+       "ar": "سباحة",
+       "i": "1f3ca"
+      },
+      {
+       "en": "music",
+       "ar": "موسيقى",
+       "i": "1f3b5"
+      },
+      {
+       "en": "drawing",
+       "ar": "رسم",
+       "i": "1f3a8"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "كلمة cycling بتبدأ بصوت:",
+       "o": [
+        "س",
+        "ك",
+        "ش"
+       ],
+       "a": 0,
+       "why": "cycling بتتقال «سايكلينج»، أولها س."
+      },
+      {
+       "q": "حرف k في كلمة know:",
+       "o": [
+        "بيتنطق",
+        "ما بيتنطقش",
+        "بيتقال خ"
+       ],
+       "a": 1,
+       "why": "know بتتقال «نو»، الـk ساكتة."
+      },
+      {
+       "q": "أي كلمة بتتنطق زي four؟",
+       "o": [
+        "for",
+        "fun",
+        "free"
+       ],
+       "a": 0,
+       "why": "for وfour بيتنطقوا زي بعض."
+      },
+      {
+       "q": "كلمة favourite بتبدأ بصوت:",
+       "o": [
+        "ف",
+        "ڤ",
+        "ب"
+       ],
+       "a": 0,
+       "why": "favourite أولها ف."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «جري».",
+       "a": "running",
+       "why": "Running = جري."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «طبخ».",
+       "a": "cooking",
+       "why": "Cooking = طبخ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "type": "جرامر 1",
+   "name": "I like / I don't like",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "لما تقول بتحب حاجة: I like، ولما مش بتحبها: I don't like. وبعدها اسم أو فعل آخره ing."
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "I like football.",
+       "ar": "أنا بحب كرة القدم."
+      },
+      {
+       "en": "I like swimming.",
+       "ar": "أنا بحب السباحة."
+      },
+      {
+       "en": "I don't like running.",
+       "ar": "أنا مش بحب الجري."
+      },
+      {
+       "en": "Do you like music?",
+       "ar": "إنت بتحب الموسيقى؟"
+      },
+      {
+       "en": "Yes, I do. Music is my favourite hobby.",
+       "ar": "أيوه. الموسيقى هي هوايتي المفضلة."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "I ___ drawing.",
+       "o": [
+        "like",
+        "likes",
+        "am like"
+       ],
+       "a": 0,
+       "why": "مع I بنقول like."
+      },
+      {
+       "q": "I ___ like fishing.",
+       "o": [
+        "doesn't",
+        "don't",
+        "not"
+       ],
+       "a": 1,
+       "why": "مع I النفي don't like."
+      },
+      {
+       "q": "___ you like tennis?",
+       "o": [
+        "Do",
+        "Does",
+        "Are"
+       ],
+       "a": 0,
+       "why": "سؤال مع you بيبدأ بـ Do."
+      },
+      {
+       "q": "«أنا بحب القراءة» بالإنجليزي:",
+       "o": [
+        "I like reading.",
+        "I likes reading.",
+        "I am reading like."
+       ],
+       "a": 0,
+       "why": "I like reading."
+      },
+      {
+       "q": "Do you like dancing? — No, I ___.",
+       "o": [
+        "do",
+        "don't",
+        "doesn't"
+       ],
+       "a": 1,
+       "why": "No, I don't."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «أنا بحب كرة القدم».",
+       "a": "I like football",
+       "why": "I like football."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا مش بحب الجري».",
+       "a": "I don't like running",
+       "why": "I don't like running."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «إنت بتحب الموسيقى؟»",
+       "a": "Do you like music",
+       "why": "Do you like music?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "type": "جرامر 2",
+   "name": "I can / He likes",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "can يعني «يقدر»: I can swim = أنا أقدر أعوم. ومع he وshe بنزود s: He likes."
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "I can swim very well.",
+       "ar": "أنا أقدر أعوم كويس جدًا."
+      },
+      {
+       "en": "She can draw beautiful pictures.",
+       "ar": "هي تقدر ترسم صور جميلة."
+      },
+      {
+       "en": "I can't play tennis.",
+       "ar": "أنا ما أقدرش ألعب تنس."
+      },
+      {
+       "en": "He likes football, but he doesn't like basketball.",
+       "ar": "هو بيحب كرة القدم، بس مش بيحب كرة السلة."
+      },
+      {
+       "en": "Can you ride a bike?",
+       "ar": "إنت تقدر تركب عجلة؟"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "I ___ sing.",
+       "o": [
+        "can",
+        "cans",
+        "am can"
+       ],
+       "a": 0,
+       "why": "بعد I بنقول can على طول."
+      },
+      {
+       "q": "She ___ swimming.",
+       "o": [
+        "like",
+        "likes",
+        "liking"
+       ],
+       "a": 1,
+       "why": "مع she بنزود s: likes."
+      },
+      {
+       "q": "He ___ like running.",
+       "o": [
+        "don't",
+        "doesn't",
+        "not"
+       ],
+       "a": 1,
+       "why": "مع he النفي doesn't like."
+      },
+      {
+       "q": "«أنا ما أقدرش أعوم» بالإنجليزي:",
+       "o": [
+        "I can't swim.",
+        "I don't can swim.",
+        "I not swim."
+       ],
+       "a": 0,
+       "why": "can't = ما أقدرش."
+      },
+      {
+       "q": "___ you play football? — Yes, I can.",
+       "o": [
+        "Do",
+        "Can",
+        "Are"
+       ],
+       "a": 1,
+       "why": "السؤال عن القدرة بيبدأ بـ Can."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «أنا أقدر أعوم».",
+       "a": "I can swim",
+       "why": "I can swim."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «هي بتحب الرسم».",
+       "a": "She likes drawing",
+       "why": "She likes drawing."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا ما أقدرش أغني».",
+       "a": "I can't sing",
+       "why": "I can't sing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "type": "استماع",
+   "name": "اسمع واختار",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اسمع الجملة واختار اللي سمعته بالظبط."
+    },
+    {
+     "k": "listen",
+     "items": [
+      {
+       "en": "i like playing football",
+       "o": [
+        "I like playing football.",
+        "I don't like playing football.",
+        "He likes playing football."
+       ],
+       "a": 0,
+       "why": "سمعت I like playing football."
+      },
+      {
+       "en": "she can swim very well",
+       "o": [
+        "She can sing very well.",
+        "She can swim very well.",
+        "He can swim very well."
+       ],
+       "a": 1,
+       "why": "سمعت She can swim."
+      },
+      {
+       "en": "do you like reading",
+       "o": [
+        "Do you like reading?",
+        "Do you like drawing?",
+        "Does he like reading?"
+       ],
+       "a": 0,
+       "why": "سمعت Do you like reading."
+      },
+      {
+       "en": "my favourite hobby is drawing",
+       "o": [
+        "My favourite hobby is dancing.",
+        "My favourite hobby is drawing.",
+        "My hobby is drawing."
+       ],
+       "a": 1,
+       "why": "سمعت favourite hobby is drawing."
+      },
+      {
+       "en": "i can't ride a bike",
+       "o": [
+        "I can ride a bike.",
+        "I can't ride a bike.",
+        "I don't ride a bike."
+       ],
+       "a": 1,
+       "why": "سمعت can't."
+      },
+      {
+       "en": "we play tennis at the weekend",
+       "o": [
+        "We play tennis at the weekend.",
+        "We play football at the weekend.",
+        "They play tennis at the weekend."
+       ],
+       "a": 0,
+       "why": "سمعت We play tennis."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«مفضل» بالإنجليزي:",
+       "o": [
+        "favourite",
+        "free",
+        "fun"
+       ],
+       "a": 0,
+       "why": "المفضل = favourite."
+      },
+      {
+       "q": "بنصطاد إيه في fishing؟",
+       "o": [
+        "birds",
+        "fish",
+        "balls"
+       ],
+       "a": 1,
+       "why": "صيد السمك = fishing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "type": "قراءة",
+   "name": "هواية عمر",
+   "blocks": [
+    {
+     "k": "read",
+     "title": "هواية عمر",
+     "lines": [
+      {
+       "en": "Omar is twelve years old.",
+       "ar": "عمر عنده اتناشر سنة."
+      },
+      {
+       "en": "His favourite hobby is football.",
+       "ar": "هوايته المفضلة هي كرة القدم."
+      },
+      {
+       "en": "He plays football at the weekend.",
+       "ar": "هو بيلعب كورة في آخر الأسبوع."
+      },
+      {
+       "en": "He can run very fast.",
+       "ar": "هو يقدر يجري بسرعة جدًا."
+      },
+      {
+       "en": "He doesn't like swimming.",
+       "ar": "هو مش بيحب السباحة."
+      },
+      {
+       "en": "His sister likes drawing.",
+       "ar": "أخته بتحب الرسم."
+      },
+      {
+       "en": "She can draw beautiful pictures.",
+       "ar": "هي تقدر ترسم صور جميلة."
+      },
+      {
+       "en": "They have fun in their free time.",
+       "ar": "هم بيستمتعوا في وقت فراغهم."
+      }
+     ],
+     "qs": [
+      {
+       "q": "هواية عمر المفضلة إيه؟",
+       "o": [
+        "Swimming",
+        "Football",
+        "Drawing"
+       ],
+       "a": 1,
+       "why": "هوايته المفضلة كرة القدم."
+      },
+      {
+       "q": "عمر مش بيحب إيه؟",
+       "o": [
+        "Running",
+        "Football",
+        "Swimming"
+       ],
+       "a": 2,
+       "why": "عمر مش بيحب السباحة."
+      },
+      {
+       "q": "أخته بتحب إيه؟",
+       "o": [
+        "Drawing",
+        "Singing",
+        "Cooking"
+       ],
+       "a": 0,
+       "why": "أخته بتحب الرسم."
+      }
+     ]
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "sister",
+       "ar": "أخت",
+       "i": "1f467"
+      },
+      {
+       "en": "fast",
+       "ar": "سريع / بسرعة",
+       "i": "1f3c3"
+      },
+      {
+       "en": "beautiful",
+       "ar": "جميل",
+       "i": "2b50"
+      },
+      {
+       "en": "picture",
+       "ar": "صورة",
+       "i": "1f5bc"
+      },
+      {
+       "en": "old",
+       "ar": "عمره / كبير في السن",
+       "i": "1f382"
+      },
+      {
+       "en": "year",
+       "ar": "سنة",
+       "i": "1f4c5"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «سباحة».",
+       "a": "swimming",
+       "why": "Swimming = سباحة."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «رقص».",
+       "a": "dancing",
+       "why": "Dancing = رقص."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "type": "محادثة",
+   "name": "هوايتك إيه؟",
+   "blocks": [
+    {
+     "k": "dlg",
+     "title": "هوايتك إيه؟",
+     "lines": [
+      {
+       "who": "A",
+       "en": "What is your hobby?",
+       "ar": "هوايتك إيه؟"
+      },
+      {
+       "who": "B",
+       "en": "I like drawing. And you?",
+       "ar": "أنا بحب الرسم. وإنت؟"
+      },
+      {
+       "who": "A",
+       "en": "I like football. I play at the weekend.",
+       "ar": "أنا بحب كرة القدم. بلعب في آخر الأسبوع."
+      },
+      {
+       "who": "B",
+       "en": "Can you swim?",
+       "ar": "إنت تقدر تعوم؟"
+      },
+      {
+       "who": "A",
+       "en": "No, I can't. But I can run very fast.",
+       "ar": "لأ، ما أقدرش. بس أقدر أجري بسرعة جدًا."
+      },
+      {
+       "who": "B",
+       "en": "I can swim, but I don't like running.",
+       "ar": "أنا أقدر أعوم، بس مش بحب الجري."
+      },
+      {
+       "who": "A",
+       "en": "Drawing is fun!",
+       "ar": "الرسم ممتع!"
+      },
+      {
+       "who": "B",
+       "en": "Yes! It is my favourite hobby.",
+       "ar": "أيوه! دي هوايتي المفضلة."
+      },
+      {
+       "who": "A",
+       "en": "Great. See you at the weekend!",
+       "ar": "تمام. أشوفك في آخر الأسبوع!"
+      }
+     ],
+     "qs": [
+      {
+       "q": "B بيحب إيه؟",
+       "o": [
+        "Football",
+        "Drawing",
+        "Running"
+       ],
+       "a": 1,
+       "why": "B بيحب الرسم."
+      },
+      {
+       "q": "A يقدر يعمل إيه؟",
+       "o": [
+        "Swim",
+        "Run fast",
+        "Draw"
+       ],
+       "a": 1,
+       "why": "A يقدر يجري بسرعة."
+      }
+     ]
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "What is your hobby?",
+       "ar": "هوايتك إيه؟"
+      },
+      {
+       "en": "I like drawing.",
+       "ar": "أنا بحب الرسم."
+      },
+      {
+       "en": "Can you swim?",
+       "ar": "إنت تقدر تعوم؟"
+      },
+      {
+       "en": "It is my favourite hobby.",
+       "ar": "دي هوايتي المفضلة."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «ممتع».",
+       "a": "fun",
+       "why": "Fun = ممتع."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «آخر الأسبوع».",
+       "a": "weekend",
+       "why": "Weekend = آخر الأسبوع."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "type": "كتابة",
+   "name": "اكتب عن هوايتك",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "رتّب الجمل، وبعدين اكتب عن هوايتك بنفسك."
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "I",
+        "like",
+        "playing",
+        "football."
+       ],
+       "why": "الترتيب: I like playing football.",
+       "ar": "أنا بحب ألعب كورة."
+      },
+      {
+       "words": [
+        "She",
+        "can",
+        "draw",
+        "beautiful",
+        "pictures."
+       ],
+       "why": "الترتيب: She can draw beautiful pictures.",
+       "ar": "هي تقدر ترسم صور جميلة."
+      },
+      {
+       "words": [
+        "Do",
+        "you",
+        "like",
+        "music?"
+       ],
+       "why": "الترتيب: Do you like music?",
+       "ar": "إنت بتحب الموسيقى؟"
+      },
+      {
+       "words": [
+        "My",
+        "favourite",
+        "hobby",
+        "is",
+        "reading."
+       ],
+       "why": "الترتيب: My favourite hobby is reading.",
+       "ar": "هوايتي المفضلة هي القراءة."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «تنس».",
+       "a": "tennis",
+       "why": "Tennis = تنس."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «تصوير».",
+       "a": "photography",
+       "why": "Photography = تصوير."
+      }
+     ]
+    },
+    {
+     "k": "write",
+     "items": [
+      {
+       "q": "اكتب جملتين عن هوايتك: بتحب إيه وبتعمله إمتى.",
+       "model": "I like football. I play at the weekend.",
+       "hint": "I like … I play …"
+      },
+      {
+       "q": "اكتب جملتين: تقدر تعمل إيه وما تقدرش تعمل إيه.",
+       "model": "I can swim. I can't play tennis.",
+       "hint": "I can … I can't …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "type": "لعبة ومشروع",
+   "name": "لعبة أول حرف",
+   "blocks": [
+    {
+     "k": "game",
+     "rounds": [
+      {
+       "en": "football",
+       "o": [
+        "f",
+        "v",
+        "p"
+       ],
+       "ans": "f"
+      },
+      {
+       "en": "swimming",
+       "o": [
+        "s",
+        "c",
+        "z"
+       ],
+       "ans": "s"
+      },
+      {
+       "en": "running",
+       "o": [
+        "r",
+        "l",
+        "w"
+       ],
+       "ans": "r"
+      },
+      {
+       "en": "drawing",
+       "o": [
+        "d",
+        "b",
+        "g"
+       ],
+       "ans": "d"
+      },
+      {
+       "en": "music",
+       "o": [
+        "m",
+        "n",
+        "w"
+       ],
+       "ans": "m"
+      },
+      {
+       "en": "cycling",
+       "o": [
+        "c",
+        "s",
+        "k"
+       ],
+       "ans": "c"
+      },
+      {
+       "en": "tennis",
+       "o": [
+        "t",
+        "d",
+        "p"
+       ],
+       "ans": "t"
+      },
+      {
+       "en": "hobby",
+       "o": [
+        "h",
+        "n",
+        "b"
+       ],
+       "ans": "h"
+      }
+     ]
+    },
+    {
+     "k": "project",
+     "items": [
+      "قول هوايتك بالإنجليزي، وقول بتعملها إمتى.",
+      "اسأل حد في البيت: What is your hobby؟ واكتب إجابته بالإنجليزي.",
+      "ارسم هوايتك واكتب اسمها بالإنجليزي تحتها.",
+      "علّم حد في البيت ٣ كلمات هوايات من الوحدة."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "type": "مراجعة",
+   "name": "مراجعة الوحدة",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "مراجعة سريعة على كل اللي أخدناه في الوحدة."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«سباحة» بالإنجليزي:",
+       "o": [
+        "swimming",
+        "singing",
+        "running"
+       ],
+       "a": 0,
+       "why": "سباحة = swimming."
+      },
+      {
+       "q": "I ___ like dancing.",
+       "o": [
+        "doesn't",
+        "don't",
+        "not"
+       ],
+       "a": 1,
+       "why": "مع I النفي don't."
+      },
+      {
+       "q": "He ___ football.",
+       "o": [
+        "like",
+        "likes",
+        "liking"
+       ],
+       "a": 1,
+       "why": "مع he بنزود s: likes."
+      },
+      {
+       "q": "«أنا أقدر أرسم» بالإنجليزي:",
+       "o": [
+        "I can draw.",
+        "I cans draw.",
+        "I am draw can."
+       ],
+       "a": 0,
+       "why": "I can draw."
+      },
+      {
+       "q": "«غنا» بالإنجليزي:",
+       "o": [
+        "dancing",
+        "singing",
+        "cooking"
+       ],
+       "a": 1,
+       "why": "غنا = singing."
+      },
+      {
+       "q": "___ you like reading? — Yes, I do.",
+       "o": [
+        "Does",
+        "Do",
+        "Can"
+       ],
+       "a": 1,
+       "why": "سؤال مع you بيبدأ بـ Do."
+      },
+      {
+       "q": "«عجلة» في ride a ___:",
+       "o": [
+        "bike",
+        "ball",
+        "book"
+       ],
+       "a": 0,
+       "why": "ride a bike = يركب عجلة."
+      },
+      {
+       "q": "She ___ like tennis.",
+       "o": [
+        "don't",
+        "doesn't",
+        "not"
+       ],
+       "a": 1,
+       "why": "مع she النفي doesn't."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «كرة سلة».",
+       "a": "basketball",
+       "why": "Basketball = كرة سلة."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «صيد سمك».",
+       "a": "fishing",
+       "why": "Fishing = صيد سمك."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «وقت فراغ».",
+       "a": "free time",
+       "why": "Free time = وقت فراغ."
+      }
+     ]
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "I",
+        "can",
+        "ride",
+        "a",
+        "bike."
+       ],
+       "why": "الترتيب: I can ride a bike.",
+       "ar": "أنا أقدر أركب عجلة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "type": "اختبار إتقان",
+   "name": "اختبار إتقان",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اختبار الوحدة كلها. جاوب على مهلك، وبعدين شوف نتيجتك."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«هواية» بالإنجليزي:",
+       "o": [
+        "hobby",
+        "happy",
+        "holiday"
+       ],
+       "a": 0,
+       "why": "هواية = hobby."
+      },
+      {
+       "q": "I ___ cooking.",
+       "o": [
+        "like",
+        "likes",
+        "am like"
+       ],
+       "a": 0,
+       "why": "مع I بنقول like."
+      },
+      {
+       "q": "«أنا ما أقدرش أعوم» بالإنجليزي:",
+       "o": [
+        "I can't swim.",
+        "I don't can swim.",
+        "I not swim can."
+       ],
+       "a": 0,
+       "why": "can't = ما أقدرش."
+      },
+      {
+       "q": "He ___ like running.",
+       "o": [
+        "don't",
+        "doesn't",
+        "not"
+       ],
+       "a": 1,
+       "why": "مع he النفي doesn't."
+      },
+      {
+       "q": "«رسم بالألوان» بالإنجليزي:",
+       "o": [
+        "painting",
+        "drawing",
+        "singing"
+       ],
+       "a": 0,
+       "why": "رسم بالألوان = painting."
+      },
+      {
+       "q": "What is your hobby? — ___.",
+       "o": [
+        "I like football.",
+        "I am football.",
+        "Football is me."
+       ],
+       "a": 0,
+       "why": "I like football."
+      },
+      {
+       "q": "«المفضل» بالإنجليزي:",
+       "o": [
+        "favourite",
+        "free time",
+        "fun"
+       ],
+       "a": 0,
+       "why": "المفضل = favourite."
+      },
+      {
+       "q": "___ you ride a bike? — Yes, I can.",
+       "o": [
+        "Do",
+        "Can",
+        "Are"
+       ],
+       "a": 1,
+       "why": "السؤال عن القدرة: Can you…؟"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «ركوب عجل».",
+       "a": "cycling",
+       "why": "Cycling = ركوب عجل."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «يتفرج على أفلام».",
+       "a": "watch films",
+       "why": "Watch films = يتفرج على أفلام."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

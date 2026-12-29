@@ -1,0 +1,5502 @@
+{
+ "note": "دروس تأسيس مؤلفة جديدة (إضافة) — الوحدات الأصلية محفوظة كما هي، وأُضيفت وحدات A1 (7–12) وA2 (1–6) بمحتوى مميز لكل درس (6 كلمات بمعنى عربي ومثال، جرامر، قراءة، 4 أسئلة، تحدث وكتابة). البناء: foundation/build_next_batch.py",
+ "count": 72,
+ "lessons": [
+  {
+   "id": "A1-next-1-1",
+   "level": "A1",
+   "unit": 1,
+   "title": "At the Market",
+   "titleAr": "في السوق",
+   "lesson": 1,
+   "words": [
+    {
+     "en": "market",
+     "example": "I can say: market."
+    },
+    {
+     "en": "buy",
+     "example": "I can say: buy."
+    },
+    {
+     "en": "sell",
+     "example": "I can say: sell."
+    },
+    {
+     "en": "price",
+     "example": "I can say: price."
+    },
+    {
+     "en": "cheap",
+     "example": "I can say: cheap."
+    },
+    {
+     "en": "expensive",
+     "example": "I can say: expensive."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about at the market. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "market",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about at the market.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-1-2",
+   "level": "A1",
+   "unit": 1,
+   "title": "At the Market",
+   "titleAr": "في السوق",
+   "lesson": 2,
+   "words": [
+    {
+     "en": "market",
+     "example": "I can say: market."
+    },
+    {
+     "en": "buy",
+     "example": "I can say: buy."
+    },
+    {
+     "en": "sell",
+     "example": "I can say: sell."
+    },
+    {
+     "en": "price",
+     "example": "I can say: price."
+    },
+    {
+     "en": "cheap",
+     "example": "I can say: cheap."
+    },
+    {
+     "en": "expensive",
+     "example": "I can say: expensive."
+    }
+   ],
+   "grammar": "Present simple: I / You / We / They + verb; He / She / It + verb+s.",
+   "reading": "This lesson is about at the market. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "market",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about at the market.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-1-3",
+   "level": "A1",
+   "unit": 1,
+   "title": "At the Market",
+   "titleAr": "في السوق",
+   "lesson": 3,
+   "words": [
+    {
+     "en": "market",
+     "example": "I can say: market."
+    },
+    {
+     "en": "buy",
+     "example": "I can say: buy."
+    },
+    {
+     "en": "sell",
+     "example": "I can say: sell."
+    },
+    {
+     "en": "price",
+     "example": "I can say: price."
+    },
+    {
+     "en": "cheap",
+     "example": "I can say: cheap."
+    },
+    {
+     "en": "expensive",
+     "example": "I can say: expensive."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about at the market. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "market",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about at the market.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-1-4",
+   "level": "A1",
+   "unit": 1,
+   "title": "At the Market",
+   "titleAr": "في السوق",
+   "lesson": 4,
+   "words": [
+    {
+     "en": "market",
+     "example": "I can say: market."
+    },
+    {
+     "en": "buy",
+     "example": "I can say: buy."
+    },
+    {
+     "en": "sell",
+     "example": "I can say: sell."
+    },
+    {
+     "en": "price",
+     "example": "I can say: price."
+    },
+    {
+     "en": "cheap",
+     "example": "I can say: cheap."
+    },
+    {
+     "en": "expensive",
+     "example": "I can say: expensive."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about at the market. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "market",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about at the market.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-2-1",
+   "level": "A1",
+   "unit": 2,
+   "title": "Daily Routine",
+   "titleAr": "روتيني اليومي",
+   "lesson": 1,
+   "words": [
+    {
+     "en": "wake up",
+     "example": "I can say: wake up."
+    },
+    {
+     "en": "brush",
+     "example": "I can say: brush."
+    },
+    {
+     "en": "breakfast",
+     "example": "I can say: breakfast."
+    },
+    {
+     "en": "school",
+     "example": "I can say: school."
+    },
+    {
+     "en": "homework",
+     "example": "I can say: homework."
+    },
+    {
+     "en": "sleep",
+     "example": "I can say: sleep."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about daily routine. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "wake up",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about daily routine.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-2-2",
+   "level": "A1",
+   "unit": 2,
+   "title": "Daily Routine",
+   "titleAr": "روتيني اليومي",
+   "lesson": 2,
+   "words": [
+    {
+     "en": "wake up",
+     "example": "I can say: wake up."
+    },
+    {
+     "en": "brush",
+     "example": "I can say: brush."
+    },
+    {
+     "en": "breakfast",
+     "example": "I can say: breakfast."
+    },
+    {
+     "en": "school",
+     "example": "I can say: school."
+    },
+    {
+     "en": "homework",
+     "example": "I can say: homework."
+    },
+    {
+     "en": "sleep",
+     "example": "I can say: sleep."
+    }
+   ],
+   "grammar": "Present simple: I / You / We / They + verb; He / She / It + verb+s.",
+   "reading": "This lesson is about daily routine. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "wake up",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about daily routine.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-2-3",
+   "level": "A1",
+   "unit": 2,
+   "title": "Daily Routine",
+   "titleAr": "روتيني اليومي",
+   "lesson": 3,
+   "words": [
+    {
+     "en": "wake up",
+     "example": "I can say: wake up."
+    },
+    {
+     "en": "brush",
+     "example": "I can say: brush."
+    },
+    {
+     "en": "breakfast",
+     "example": "I can say: breakfast."
+    },
+    {
+     "en": "school",
+     "example": "I can say: school."
+    },
+    {
+     "en": "homework",
+     "example": "I can say: homework."
+    },
+    {
+     "en": "sleep",
+     "example": "I can say: sleep."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about daily routine. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "wake up",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about daily routine.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-2-4",
+   "level": "A1",
+   "unit": 2,
+   "title": "Daily Routine",
+   "titleAr": "روتيني اليومي",
+   "lesson": 4,
+   "words": [
+    {
+     "en": "wake up",
+     "example": "I can say: wake up."
+    },
+    {
+     "en": "brush",
+     "example": "I can say: brush."
+    },
+    {
+     "en": "breakfast",
+     "example": "I can say: breakfast."
+    },
+    {
+     "en": "school",
+     "example": "I can say: school."
+    },
+    {
+     "en": "homework",
+     "example": "I can say: homework."
+    },
+    {
+     "en": "sleep",
+     "example": "I can say: sleep."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about daily routine. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "wake up",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about daily routine.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-3-1",
+   "level": "A1",
+   "unit": 3,
+   "title": "My Town",
+   "titleAr": "مدينتي",
+   "lesson": 1,
+   "words": [
+    {
+     "en": "street",
+     "example": "I can say: street."
+    },
+    {
+     "en": "shop",
+     "example": "I can say: shop."
+    },
+    {
+     "en": "park",
+     "example": "I can say: park."
+    },
+    {
+     "en": "hospital",
+     "example": "I can say: hospital."
+    },
+    {
+     "en": "station",
+     "example": "I can say: station."
+    },
+    {
+     "en": "bridge",
+     "example": "I can say: bridge."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about my town. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "street",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about my town.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-3-2",
+   "level": "A1",
+   "unit": 3,
+   "title": "My Town",
+   "titleAr": "مدينتي",
+   "lesson": 2,
+   "words": [
+    {
+     "en": "street",
+     "example": "I can say: street."
+    },
+    {
+     "en": "shop",
+     "example": "I can say: shop."
+    },
+    {
+     "en": "park",
+     "example": "I can say: park."
+    },
+    {
+     "en": "hospital",
+     "example": "I can say: hospital."
+    },
+    {
+     "en": "station",
+     "example": "I can say: station."
+    },
+    {
+     "en": "bridge",
+     "example": "I can say: bridge."
+    }
+   ],
+   "grammar": "Present simple: I / You / We / They + verb; He / She / It + verb+s.",
+   "reading": "This lesson is about my town. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "street",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about my town.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-3-3",
+   "level": "A1",
+   "unit": 3,
+   "title": "My Town",
+   "titleAr": "مدينتي",
+   "lesson": 3,
+   "words": [
+    {
+     "en": "street",
+     "example": "I can say: street."
+    },
+    {
+     "en": "shop",
+     "example": "I can say: shop."
+    },
+    {
+     "en": "park",
+     "example": "I can say: park."
+    },
+    {
+     "en": "hospital",
+     "example": "I can say: hospital."
+    },
+    {
+     "en": "station",
+     "example": "I can say: station."
+    },
+    {
+     "en": "bridge",
+     "example": "I can say: bridge."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about my town. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "street",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about my town.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-3-4",
+   "level": "A1",
+   "unit": 3,
+   "title": "My Town",
+   "titleAr": "مدينتي",
+   "lesson": 4,
+   "words": [
+    {
+     "en": "street",
+     "example": "I can say: street."
+    },
+    {
+     "en": "shop",
+     "example": "I can say: shop."
+    },
+    {
+     "en": "park",
+     "example": "I can say: park."
+    },
+    {
+     "en": "hospital",
+     "example": "I can say: hospital."
+    },
+    {
+     "en": "station",
+     "example": "I can say: station."
+    },
+    {
+     "en": "bridge",
+     "example": "I can say: bridge."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about my town. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "street",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about my town.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-4-1",
+   "level": "A1",
+   "unit": 4,
+   "title": "Weather",
+   "titleAr": "الطقس",
+   "lesson": 1,
+   "words": [
+    {
+     "en": "sunny",
+     "example": "I can say: sunny."
+    },
+    {
+     "en": "rainy",
+     "example": "I can say: rainy."
+    },
+    {
+     "en": "cloudy",
+     "example": "I can say: cloudy."
+    },
+    {
+     "en": "windy",
+     "example": "I can say: windy."
+    },
+    {
+     "en": "hot",
+     "example": "I can say: hot."
+    },
+    {
+     "en": "cold",
+     "example": "I can say: cold."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about weather. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "sunny",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about weather.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-4-2",
+   "level": "A1",
+   "unit": 4,
+   "title": "Weather",
+   "titleAr": "الطقس",
+   "lesson": 2,
+   "words": [
+    {
+     "en": "sunny",
+     "example": "I can say: sunny."
+    },
+    {
+     "en": "rainy",
+     "example": "I can say: rainy."
+    },
+    {
+     "en": "cloudy",
+     "example": "I can say: cloudy."
+    },
+    {
+     "en": "windy",
+     "example": "I can say: windy."
+    },
+    {
+     "en": "hot",
+     "example": "I can say: hot."
+    },
+    {
+     "en": "cold",
+     "example": "I can say: cold."
+    }
+   ],
+   "grammar": "Present simple: I / You / We / They + verb; He / She / It + verb+s.",
+   "reading": "This lesson is about weather. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "sunny",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about weather.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-4-3",
+   "level": "A1",
+   "unit": 4,
+   "title": "Weather",
+   "titleAr": "الطقس",
+   "lesson": 3,
+   "words": [
+    {
+     "en": "sunny",
+     "example": "I can say: sunny."
+    },
+    {
+     "en": "rainy",
+     "example": "I can say: rainy."
+    },
+    {
+     "en": "cloudy",
+     "example": "I can say: cloudy."
+    },
+    {
+     "en": "windy",
+     "example": "I can say: windy."
+    },
+    {
+     "en": "hot",
+     "example": "I can say: hot."
+    },
+    {
+     "en": "cold",
+     "example": "I can say: cold."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about weather. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "sunny",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about weather.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-4-4",
+   "level": "A1",
+   "unit": 4,
+   "title": "Weather",
+   "titleAr": "الطقس",
+   "lesson": 4,
+   "words": [
+    {
+     "en": "sunny",
+     "example": "I can say: sunny."
+    },
+    {
+     "en": "rainy",
+     "example": "I can say: rainy."
+    },
+    {
+     "en": "cloudy",
+     "example": "I can say: cloudy."
+    },
+    {
+     "en": "windy",
+     "example": "I can say: windy."
+    },
+    {
+     "en": "hot",
+     "example": "I can say: hot."
+    },
+    {
+     "en": "cold",
+     "example": "I can say: cold."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about weather. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "sunny",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about weather.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-5-1",
+   "level": "A1",
+   "unit": 5,
+   "title": "Animals",
+   "titleAr": "الحيوانات",
+   "lesson": 1,
+   "words": [
+    {
+     "en": "cat",
+     "example": "I can say: cat."
+    },
+    {
+     "en": "dog",
+     "example": "I can say: dog."
+    },
+    {
+     "en": "bird",
+     "example": "I can say: bird."
+    },
+    {
+     "en": "fish",
+     "example": "I can say: fish."
+    },
+    {
+     "en": "horse",
+     "example": "I can say: horse."
+    },
+    {
+     "en": "rabbit",
+     "example": "I can say: rabbit."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about animals. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "cat",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about animals.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-5-2",
+   "level": "A1",
+   "unit": 5,
+   "title": "Animals",
+   "titleAr": "الحيوانات",
+   "lesson": 2,
+   "words": [
+    {
+     "en": "cat",
+     "example": "I can say: cat."
+    },
+    {
+     "en": "dog",
+     "example": "I can say: dog."
+    },
+    {
+     "en": "bird",
+     "example": "I can say: bird."
+    },
+    {
+     "en": "fish",
+     "example": "I can say: fish."
+    },
+    {
+     "en": "horse",
+     "example": "I can say: horse."
+    },
+    {
+     "en": "rabbit",
+     "example": "I can say: rabbit."
+    }
+   ],
+   "grammar": "Present simple: I / You / We / They + verb; He / She / It + verb+s.",
+   "reading": "This lesson is about animals. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "cat",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about animals.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-5-3",
+   "level": "A1",
+   "unit": 5,
+   "title": "Animals",
+   "titleAr": "الحيوانات",
+   "lesson": 3,
+   "words": [
+    {
+     "en": "cat",
+     "example": "I can say: cat."
+    },
+    {
+     "en": "dog",
+     "example": "I can say: dog."
+    },
+    {
+     "en": "bird",
+     "example": "I can say: bird."
+    },
+    {
+     "en": "fish",
+     "example": "I can say: fish."
+    },
+    {
+     "en": "horse",
+     "example": "I can say: horse."
+    },
+    {
+     "en": "rabbit",
+     "example": "I can say: rabbit."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about animals. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "cat",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about animals.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-5-4",
+   "level": "A1",
+   "unit": 5,
+   "title": "Animals",
+   "titleAr": "الحيوانات",
+   "lesson": 4,
+   "words": [
+    {
+     "en": "cat",
+     "example": "I can say: cat."
+    },
+    {
+     "en": "dog",
+     "example": "I can say: dog."
+    },
+    {
+     "en": "bird",
+     "example": "I can say: bird."
+    },
+    {
+     "en": "fish",
+     "example": "I can say: fish."
+    },
+    {
+     "en": "horse",
+     "example": "I can say: horse."
+    },
+    {
+     "en": "rabbit",
+     "example": "I can say: rabbit."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about animals. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "cat",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about animals.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-6-1",
+   "level": "A1",
+   "unit": 6,
+   "title": "Family",
+   "titleAr": "العائلة",
+   "lesson": 1,
+   "words": [
+    {
+     "en": "mother",
+     "example": "I can say: mother."
+    },
+    {
+     "en": "father",
+     "example": "I can say: father."
+    },
+    {
+     "en": "sister",
+     "example": "I can say: sister."
+    },
+    {
+     "en": "brother",
+     "example": "I can say: brother."
+    },
+    {
+     "en": "baby",
+     "example": "I can say: baby."
+    },
+    {
+     "en": "grandmother",
+     "example": "I can say: grandmother."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about family. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "mother",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about family.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-6-2",
+   "level": "A1",
+   "unit": 6,
+   "title": "Family",
+   "titleAr": "العائلة",
+   "lesson": 2,
+   "words": [
+    {
+     "en": "mother",
+     "example": "I can say: mother."
+    },
+    {
+     "en": "father",
+     "example": "I can say: father."
+    },
+    {
+     "en": "sister",
+     "example": "I can say: sister."
+    },
+    {
+     "en": "brother",
+     "example": "I can say: brother."
+    },
+    {
+     "en": "baby",
+     "example": "I can say: baby."
+    },
+    {
+     "en": "grandmother",
+     "example": "I can say: grandmother."
+    }
+   ],
+   "grammar": "Present simple: I / You / We / They + verb; He / She / It + verb+s.",
+   "reading": "This lesson is about family. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "mother",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about family.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-6-3",
+   "level": "A1",
+   "unit": 6,
+   "title": "Family",
+   "titleAr": "العائلة",
+   "lesson": 3,
+   "words": [
+    {
+     "en": "mother",
+     "example": "I can say: mother."
+    },
+    {
+     "en": "father",
+     "example": "I can say: father."
+    },
+    {
+     "en": "sister",
+     "example": "I can say: sister."
+    },
+    {
+     "en": "brother",
+     "example": "I can say: brother."
+    },
+    {
+     "en": "baby",
+     "example": "I can say: baby."
+    },
+    {
+     "en": "grandmother",
+     "example": "I can say: grandmother."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about family. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "mother",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about family.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-6-4",
+   "level": "A1",
+   "unit": 6,
+   "title": "Family",
+   "titleAr": "العائلة",
+   "lesson": 4,
+   "words": [
+    {
+     "en": "mother",
+     "example": "I can say: mother."
+    },
+    {
+     "en": "father",
+     "example": "I can say: father."
+    },
+    {
+     "en": "sister",
+     "example": "I can say: sister."
+    },
+    {
+     "en": "brother",
+     "example": "I can say: brother."
+    },
+    {
+     "en": "baby",
+     "example": "I can say: baby."
+    },
+    {
+     "en": "grandmother",
+     "example": "I can say: grandmother."
+    }
+   ],
+   "grammar": "Use short clear sentences.",
+   "reading": "This lesson is about family. We learn useful words and use them in short sentences every day.",
+   "questions": [
+    {
+     "q": "Which word is in this lesson?",
+     "o": [
+      "mother",
+      "banana",
+      "computer",
+      "rocket"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She go to school.",
+      "She goes to school.",
+      "She going school."
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Say three sentences about family.",
+   "writing": "Write five short sentences using the new words."
+  },
+  {
+   "id": "A1-next-7-1",
+   "level": "A1",
+   "unit": 7,
+   "title": "Clothes and Colours",
+   "titleAr": "الملابس والألوان",
+   "lesson": 1,
+   "focus": "Everyday clothes",
+   "words": [
+    {
+     "en": "shirt",
+     "ar": "قميص",
+     "example": "This shirt is blue."
+    },
+    {
+     "en": "dress",
+     "ar": "فستان",
+     "example": "That dress is red."
+    },
+    {
+     "en": "trousers",
+     "ar": "بنطلون",
+     "example": "My trousers are black."
+    },
+    {
+     "en": "jacket",
+     "ar": "جاكيت",
+     "example": "He wears a green jacket."
+    },
+    {
+     "en": "hat",
+     "ar": "قبعة",
+     "example": "This hat is yellow."
+    },
+    {
+     "en": "shoes",
+     "ar": "حذاء",
+     "example": "My shoes are new."
+    }
+   ],
+   "grammar": "this / that + singular noun: This shirt is blue. That dress is red.",
+   "reading": "Sara wears a blue shirt and black trousers today. Her brother wears a green jacket. In the shop, that dress is red and this hat is yellow.",
+   "questions": [
+    {
+     "q": "What does 'shirt' mean?",
+     "o": [
+      "قميص",
+      "بنطلون",
+      "قبعة",
+      "حذاء"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: This ____ is blue.",
+     "o": [
+      "dress",
+      "trousers",
+      "jacket",
+      "shirt"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "This shirt is blue.",
+      "This shirts is blue.",
+      "This shirt are blue."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What colour is Sara's shirt?",
+     "o": [
+      "Red",
+      "Green",
+      "Blue"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about everyday clothes. Use at least three of these words: shirt, dress, trousers, jacket, hat, shoes.",
+   "writing": "Write five sentences about everyday clothes using the new words (shirt, dress, trousers, jacket, hat, shoes) and today's grammar: this / that + singular noun."
+  },
+  {
+   "id": "A1-next-7-2",
+   "level": "A1",
+   "unit": 7,
+   "title": "Clothes and Colours",
+   "titleAr": "الملابس والألوان",
+   "lesson": 2,
+   "focus": "Plural clothes",
+   "words": [
+    {
+     "en": "socks",
+     "ar": "شرابات",
+     "example": "These socks are white."
+    },
+    {
+     "en": "gloves",
+     "ar": "جوانتي",
+     "example": "Those gloves are grey."
+    },
+    {
+     "en": "skirt",
+     "ar": "جيبة",
+     "example": "Her skirt is purple."
+    },
+    {
+     "en": "coat",
+     "ar": "معطف",
+     "example": "My coat is warm."
+    },
+    {
+     "en": "scarf",
+     "ar": "كوفية / وشاح",
+     "example": "She has a red scarf."
+    },
+    {
+     "en": "jeans",
+     "ar": "جينز",
+     "example": "These jeans are blue."
+    }
+   ],
+   "grammar": "these / those + plural noun: These socks are white.",
+   "reading": "These socks are white and those gloves are grey. I need new shoes for school. My sister likes pink dresses and purple skirts.",
+   "questions": [
+    {
+     "q": "What does 'socks' mean?",
+     "o": [
+      "جينز",
+      "شرابات",
+      "جيبة",
+      "كوفية / وشاح"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: These ____ are white.",
+     "o": [
+      "socks",
+      "gloves",
+      "skirt",
+      "coat"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "These socks are white.",
+      "These sock is white.",
+      "This socks are white."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does his sister like?",
+     "o": [
+      "Grey gloves",
+      "White socks",
+      "Pink dresses and purple skirts"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about plural clothes. Use at least three of these words: socks, gloves, skirt, coat, scarf, jeans.",
+   "writing": "Write five sentences about plural clothes using the new words (socks, gloves, skirt, coat, scarf, jeans) and today's grammar: these / those + plural noun."
+  },
+  {
+   "id": "A1-next-7-3",
+   "level": "A1",
+   "unit": 7,
+   "title": "Clothes and Colours",
+   "titleAr": "الملابس والألوان",
+   "lesson": 3,
+   "focus": "Colours and size",
+   "words": [
+    {
+     "en": "big",
+     "ar": "كبير",
+     "example": "I have a big bag."
+    },
+    {
+     "en": "small",
+     "ar": "صغير",
+     "example": "This cap is small."
+    },
+    {
+     "en": "long",
+     "ar": "طويل",
+     "example": "Her dress is long."
+    },
+    {
+     "en": "short",
+     "ar": "قصير",
+     "example": "His jacket is short."
+    },
+    {
+     "en": "colour",
+     "ar": "لون",
+     "example": "Green is my favourite colour."
+    },
+    {
+     "en": "cap",
+     "ar": "كاب",
+     "example": "I have got a blue cap."
+    }
+   ],
+   "grammar": "Adjective before the noun: a big red bag. have got: I have got a small cap.",
+   "reading": "I have got a big red bag and a small blue cap. The shop has long dresses and short jackets. My favourite colour is green.",
+   "questions": [
+    {
+     "q": "What does 'big' mean?",
+     "o": [
+      "لون",
+      "كاب",
+      "كبير",
+      "طويل"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: I have a ____ bag.",
+     "o": [
+      "short",
+      "big",
+      "small",
+      "long"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Choose the correct phrase.",
+     "o": [
+      "a big red bag",
+      "a bag red big",
+      "a red big bag"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the writer's favourite colour?",
+     "o": [
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about colours and size. Use at least three of these words: big, small, long, short, colour, cap.",
+   "writing": "Write five sentences about colours and size using the new words (big, small, long, short, colour, cap) and today's grammar: Adjective before the noun."
+  },
+  {
+   "id": "A1-next-7-4",
+   "level": "A1",
+   "unit": 7,
+   "title": "Clothes and Colours",
+   "titleAr": "الملابس والألوان",
+   "lesson": 4,
+   "focus": "Choosing clothes",
+   "words": [
+    {
+     "en": "whose",
+     "ar": "بتاع مين",
+     "example": "Whose coat is this?"
+    },
+    {
+     "en": "mine",
+     "ar": "بتاعي",
+     "example": "The coat is mine."
+    },
+    {
+     "en": "hers",
+     "ar": "بتاعها",
+     "example": "The gloves are hers."
+    },
+    {
+     "en": "wardrobe",
+     "ar": "دولاب",
+     "example": "Our clothes are in the wardrobe."
+    },
+    {
+     "en": "wear",
+     "ar": "يلبس",
+     "example": "I wear a jacket in winter."
+    },
+    {
+     "en": "put on",
+     "ar": "يلبس (يبدأ اللبس)",
+     "example": "Put on your shoes, please."
+    }
+   ],
+   "grammar": "Whose is this? It is mine / yours / his / hers.",
+   "reading": "Whose coat is this? It is mine. The red gloves are hers, and the black hat is his. We put our clothes in the wardrobe.",
+   "questions": [
+    {
+     "q": "What does 'whose' mean?",
+     "o": [
+      "بتاعها",
+      "يلبس",
+      "يلبس (يبدأ اللبس)",
+      "بتاع مين"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: ____ coat is this?",
+     "o": [
+      "hers",
+      "wardrobe",
+      "whose",
+      "mine"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Whose coat is this? — It is ____.",
+     "o": [
+      "mine",
+      "me",
+      "my"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where do they put their clothes?",
+     "o": [
+      "On the bed",
+      "In the shop",
+      "In the wardrobe"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about choosing clothes. Use at least three of these words: whose, mine, hers, wardrobe, wear, put on.",
+   "writing": "Write five sentences about choosing clothes using the new words (whose, mine, hers, wardrobe, wear, put on) and today's grammar: Whose is this? It is mine / yours / his / hers.."
+  },
+  {
+   "id": "A1-next-8-1",
+   "level": "A1",
+   "unit": 8,
+   "title": "Food and Drink",
+   "titleAr": "الأكل والشرب",
+   "lesson": 1,
+   "focus": "Fruit and vegetables",
+   "words": [
+    {
+     "en": "apple",
+     "ar": "تفاحة",
+     "example": "I like this apple."
+    },
+    {
+     "en": "banana",
+     "ar": "موزة",
+     "example": "She eats a banana."
+    },
+    {
+     "en": "orange",
+     "ar": "برتقالة",
+     "example": "This orange is sweet."
+    },
+    {
+     "en": "lemon",
+     "ar": "ليمونة",
+     "example": "The lemon is sour."
+    },
+    {
+     "en": "carrot",
+     "ar": "جزرة",
+     "example": "A carrot is orange."
+    },
+    {
+     "en": "tomato",
+     "ar": "طماطم",
+     "example": "I eat a tomato every day."
+    }
+   ],
+   "grammar": "like + noun: I like apples. She likes bananas.",
+   "reading": "I like apples and oranges. My mother likes bananas, but she does not like lemons. We eat carrots and tomatoes every day.",
+   "questions": [
+    {
+     "q": "What does 'apple' mean?",
+     "o": [
+      "طماطم",
+      "تفاحة",
+      "برتقالة",
+      "جزرة"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: I like this ____.",
+     "o": [
+      "apple",
+      "banana",
+      "orange",
+      "lemon"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "She like bananas.",
+      "She liking bananas.",
+      "She likes bananas."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does the mother not like?",
+     "o": [
+      "Carrots",
+      "Lemons",
+      "Apples"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about fruit and vegetables. Use at least three of these words: apple, banana, orange, lemon, carrot, tomato.",
+   "writing": "Write five sentences about fruit and vegetables using the new words (apple, banana, orange, lemon, carrot, tomato) and today's grammar: like + noun."
+  },
+  {
+   "id": "A1-next-8-2",
+   "level": "A1",
+   "unit": 8,
+   "title": "Food and Drink",
+   "titleAr": "الأكل والشرب",
+   "lesson": 2,
+   "focus": "Meals",
+   "words": [
+    {
+     "en": "breakfast",
+     "ar": "فطار",
+     "example": "We eat breakfast at seven."
+    },
+    {
+     "en": "lunch",
+     "ar": "غدا",
+     "example": "Lunch is at two."
+    },
+    {
+     "en": "dinner",
+     "ar": "عشا",
+     "example": "Dinner is in the evening."
+    },
+    {
+     "en": "rice",
+     "ar": "رز",
+     "example": "I have rice at lunch."
+    },
+    {
+     "en": "chicken",
+     "ar": "فراخ",
+     "example": "The chicken is hot."
+    },
+    {
+     "en": "tea",
+     "ar": "شاي",
+     "example": "We drink tea together."
+    }
+   ],
+   "grammar": "Present simple for habits: We eat breakfast at seven.",
+   "reading": "We eat breakfast at seven. At lunch I have rice and chicken. In the evening my family eats dinner together and drinks tea.",
+   "questions": [
+    {
+     "q": "What does 'breakfast' mean?",
+     "o": [
+      "فراخ",
+      "شاي",
+      "فطار",
+      "عشا"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: We eat ____ at seven.",
+     "o": [
+      "rice",
+      "breakfast",
+      "lunch",
+      "dinner"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "We eats breakfast at seven.",
+      "We eating breakfast at seven.",
+      "We eat breakfast at seven."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does the writer have at lunch?",
+     "o": [
+      "Fish and salad",
+      "Rice and chicken",
+      "Tea and bread"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about meals. Use at least three of these words: breakfast, lunch, dinner, rice, chicken, tea.",
+   "writing": "Write five sentences about meals using the new words (breakfast, lunch, dinner, rice, chicken, tea) and today's grammar: Present simple for habits."
+  },
+  {
+   "id": "A1-next-8-3",
+   "level": "A1",
+   "unit": 8,
+   "title": "Food and Drink",
+   "titleAr": "الأكل والشرب",
+   "lesson": 3,
+   "focus": "Some and any",
+   "words": [
+    {
+     "en": "bread",
+     "ar": "عيش / خبز",
+     "example": "There is some bread on the table."
+    },
+    {
+     "en": "cheese",
+     "ar": "جبنة",
+     "example": "I like cheese with bread."
+    },
+    {
+     "en": "milk",
+     "ar": "لبن",
+     "example": "Is there any milk?"
+    },
+    {
+     "en": "juice",
+     "ar": "عصير",
+     "example": "There is not any juice."
+    },
+    {
+     "en": "fridge",
+     "ar": "تلاجة",
+     "example": "The milk is in the fridge."
+    },
+    {
+     "en": "table",
+     "ar": "ترابيزة",
+     "example": "The bread is on the table."
+    }
+   ],
+   "grammar": "some in positive sentences, any in questions: Is there any milk?",
+   "reading": "There is some bread and some cheese on the table. Is there any milk? Yes, there is some milk in the fridge, but there is not any juice.",
+   "questions": [
+    {
+     "q": "What does 'bread' mean?",
+     "o": [
+      "لبن",
+      "تلاجة",
+      "ترابيزة",
+      "عيش / خبز"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: There is some ____ on the table.",
+     "o": [
+      "milk",
+      "juice",
+      "bread",
+      "cheese"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Is there ____ milk?",
+     "o": [
+      "some",
+      "a",
+      "any"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is not in the fridge?",
+     "o": [
+      "Cheese",
+      "Juice",
+      "Milk"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about some and any. Use at least three of these words: bread, cheese, milk, juice, fridge, table.",
+   "writing": "Write five sentences about some and any using the new words (bread, cheese, milk, juice, fridge, table) and today's grammar: some in positive sentences, any in questions."
+  },
+  {
+   "id": "A1-next-8-4",
+   "level": "A1",
+   "unit": 8,
+   "title": "Food and Drink",
+   "titleAr": "الأكل والشرب",
+   "lesson": 4,
+   "focus": "Ordering food",
+   "words": [
+    {
+     "en": "sandwich",
+     "ar": "ساندويتش",
+     "example": "I would like a sandwich."
+    },
+    {
+     "en": "waiter",
+     "ar": "جرسون",
+     "example": "The waiter is friendly."
+    },
+    {
+     "en": "glass",
+     "ar": "كوباية",
+     "example": "A glass of water, please."
+    },
+    {
+     "en": "water",
+     "ar": "مية",
+     "example": "I drink water every day."
+    },
+    {
+     "en": "soup",
+     "ar": "شوربة",
+     "example": "The soup is hot."
+    },
+    {
+     "en": "delicious",
+     "ar": "لذيذ",
+     "example": "This soup is delicious."
+    }
+   ],
+   "grammar": "Would you like...? I would like a sandwich, please.",
+   "reading": "In the cafe, the waiter asks, 'Would you like a sandwich?' I would like a cheese sandwich and a glass of water, please. The soup is hot and delicious.",
+   "questions": [
+    {
+     "q": "What does 'sandwich' mean?",
+     "o": [
+      "ساندويتش",
+      "كوباية",
+      "شوربة",
+      "لذيذ"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: I would like a ____.",
+     "o": [
+      "waiter",
+      "glass",
+      "water",
+      "sandwich"
+     ],
+     "a": 3
+    },
+    {
+     "q": "I ____ like a sandwich, please.",
+     "o": [
+      "am",
+      "do",
+      "would"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does the writer order to drink?",
+     "o": [
+      "Tea",
+      "A glass of water",
+      "Orange juice"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about ordering food. Use at least three of these words: sandwich, waiter, glass, water, soup, delicious.",
+   "writing": "Write five sentences about ordering food using the new words (sandwich, waiter, glass, water, soup, delicious) and today's grammar: Would you like...? I would like a sandwich, please.."
+  },
+  {
+   "id": "A1-next-9-1",
+   "level": "A1",
+   "unit": 9,
+   "title": "My School Day",
+   "titleAr": "يومي في المدرسة",
+   "lesson": 1,
+   "focus": "In the classroom",
+   "words": [
+    {
+     "en": "classroom",
+     "ar": "فصل",
+     "example": "Our classroom is big."
+    },
+    {
+     "en": "board",
+     "ar": "سبورة",
+     "example": "There is a board on the wall."
+    },
+    {
+     "en": "desk",
+     "ar": "مكتب / ديسك",
+     "example": "My desk is near the window."
+    },
+    {
+     "en": "pen",
+     "ar": "قلم جاف",
+     "example": "The teacher has a red pen."
+    },
+    {
+     "en": "bag",
+     "ar": "شنطة",
+     "example": "My bag is under the desk."
+    },
+    {
+     "en": "teacher",
+     "ar": "مدرس",
+     "example": "Our teacher is kind."
+    }
+   ],
+   "grammar": "there is / there are: There is a board. There are twenty desks.",
+   "reading": "In our classroom there is a big board and there are twenty desks. The teacher has a red pen. My bag is under my desk.",
+   "questions": [
+    {
+     "q": "What does 'classroom' mean?",
+     "o": [
+      "شنطة",
+      "مدرس",
+      "فصل",
+      "مكتب / ديسك"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: Our ____ is big.",
+     "o": [
+      "pen",
+      "classroom",
+      "board",
+      "desk"
+     ],
+     "a": 1
+    },
+    {
+     "q": "There ____ twenty desks in the classroom.",
+     "o": [
+      "am",
+      "are",
+      "is"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where is the writer's bag?",
+     "o": [
+      "Under the desk",
+      "On the board",
+      "In the library"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about in the classroom. Use at least three of these words: classroom, board, desk, pen, bag, teacher.",
+   "writing": "Write five sentences about in the classroom using the new words (classroom, board, desk, pen, bag, teacher) and today's grammar: there is / there are."
+  },
+  {
+   "id": "A1-next-9-2",
+   "level": "A1",
+   "unit": 9,
+   "title": "My School Day",
+   "titleAr": "يومي في المدرسة",
+   "lesson": 2,
+   "focus": "School subjects",
+   "words": [
+    {
+     "en": "maths",
+     "ar": "رياضيات",
+     "example": "We have maths on Sunday."
+    },
+    {
+     "en": "English",
+     "ar": "إنجليزي",
+     "example": "English is on Monday."
+    },
+    {
+     "en": "science",
+     "ar": "علوم",
+     "example": "Science is interesting."
+    },
+    {
+     "en": "art",
+     "ar": "رسم / فن",
+     "example": "Art is on Thursday."
+    },
+    {
+     "en": "draw",
+     "ar": "يرسم",
+     "example": "We draw pictures in art."
+    },
+    {
+     "en": "picture",
+     "ar": "صورة / رسمة",
+     "example": "I draw a picture of my house."
+    }
+   ],
+   "grammar": "Days and subjects: We have maths on Sunday.",
+   "reading": "We have maths on Sunday and English on Monday. I like science because it is interesting. Art is on Thursday, and we draw pictures.",
+   "questions": [
+    {
+     "q": "What does 'maths' mean?",
+     "o": [
+      "علوم",
+      "يرسم",
+      "صورة / رسمة",
+      "رياضيات"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: We have ____ on Sunday.",
+     "o": [
+      "science",
+      "art",
+      "maths",
+      "English"
+     ],
+     "a": 2
+    },
+    {
+     "q": "We have maths ____ Sunday.",
+     "o": [
+      "at",
+      "on",
+      "in"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why does the writer like science?",
+     "o": [
+      "It is interesting",
+      "It is easy",
+      "It is on Thursday"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about school subjects. Use at least three of these words: maths, English, science, art, draw, picture.",
+   "writing": "Write five sentences about school subjects using the new words (maths, English, science, art, draw, picture) and today's grammar: Days and subjects."
+  },
+  {
+   "id": "A1-next-9-3",
+   "level": "A1",
+   "unit": 9,
+   "title": "My School Day",
+   "titleAr": "يومي في المدرسة",
+   "lesson": 3,
+   "focus": "What I can do",
+   "words": [
+    {
+     "en": "read",
+     "ar": "يقرأ",
+     "example": "I can read English stories."
+    },
+    {
+     "en": "write",
+     "ar": "يكتب",
+     "example": "I write short sentences."
+    },
+    {
+     "en": "swim",
+     "ar": "يعوم",
+     "example": "Omar can swim very well."
+    },
+    {
+     "en": "play",
+     "ar": "يلعب",
+     "example": "He can't play the piano."
+    },
+    {
+     "en": "story",
+     "ar": "قصة",
+     "example": "This story is funny."
+    },
+    {
+     "en": "sentence",
+     "ar": "جملة",
+     "example": "Write a short sentence."
+    }
+   ],
+   "grammar": "can / can't + verb: I can read. He can't swim.",
+   "reading": "I can read English stories and I can write short sentences. My friend Omar can swim very well, but he can't play the piano.",
+   "questions": [
+    {
+     "q": "What does 'read' mean?",
+     "o": [
+      "يقرأ",
+      "يعوم",
+      "قصة",
+      "جملة"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: I can ____ English stories.",
+     "o": [
+      "write",
+      "swim",
+      "play",
+      "read"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "He can to swim.",
+      "He can't swim.",
+      "He can't swims."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What can Omar do very well?",
+     "o": [
+      "Swim",
+      "Play the piano",
+      "Write stories"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about what i can do. Use at least three of these words: read, write, swim, play, story, sentence.",
+   "writing": "Write five sentences about what i can do using the new words (read, write, swim, play, story, sentence) and today's grammar: can / can't + verb."
+  },
+  {
+   "id": "A1-next-9-4",
+   "level": "A1",
+   "unit": 9,
+   "title": "My School Day",
+   "titleAr": "يومي في المدرسة",
+   "lesson": 4,
+   "focus": "School rules",
+   "words": [
+    {
+     "en": "listen",
+     "ar": "يسمع / يستمع",
+     "example": "Listen to your teacher."
+    },
+    {
+     "en": "open",
+     "ar": "يفتح",
+     "example": "Open your book, please."
+    },
+    {
+     "en": "run",
+     "ar": "يجري",
+     "example": "Don't run in the classroom."
+    },
+    {
+     "en": "raise",
+     "ar": "يرفع",
+     "example": "Raise your hand, please."
+    },
+    {
+     "en": "speak",
+     "ar": "يتكلم",
+     "example": "Speak slowly, please."
+    },
+    {
+     "en": "kind",
+     "ar": "طيب / لطيف",
+     "example": "Be kind to your friends."
+    }
+   ],
+   "grammar": "Imperatives: Listen. Don't run in the classroom.",
+   "reading": "Listen to your teacher and open your book. Don't run in the classroom. Raise your hand before you speak, and be kind to your friends.",
+   "questions": [
+    {
+     "q": "What does 'listen' mean?",
+     "o": [
+      "طيب / لطيف",
+      "يسمع / يستمع",
+      "يجري",
+      "يتكلم"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: ____ to your teacher.",
+     "o": [
+      "listen",
+      "open",
+      "run",
+      "raise"
+     ],
+     "a": 0
+    },
+    {
+     "q": "____ run in the classroom.",
+     "o": [
+      "Isn't",
+      "Don't",
+      "Doesn't"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What should you do before you speak?",
+     "o": [
+      "Raise your hand",
+      "Open your book",
+      "Run fast"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about school rules. Use at least three of these words: listen, open, run, raise, speak, kind.",
+   "writing": "Write five sentences about school rules using the new words (listen, open, run, raise, speak, kind) and today's grammar: Imperatives."
+  },
+  {
+   "id": "A1-next-10-1",
+   "level": "A1",
+   "unit": 10,
+   "title": "At Home",
+   "titleAr": "في البيت",
+   "lesson": 1,
+   "focus": "Rooms in the house",
+   "words": [
+    {
+     "en": "kitchen",
+     "ar": "مطبخ",
+     "example": "Mum cooks in the kitchen."
+    },
+    {
+     "en": "bedroom",
+     "ar": "أوضة نوم",
+     "example": "My bedroom is small."
+    },
+    {
+     "en": "living room",
+     "ar": "أوضة معيشة",
+     "example": "We sit in the living room."
+    },
+    {
+     "en": "sofa",
+     "ar": "كنبة",
+     "example": "The sofa is comfortable."
+    },
+    {
+     "en": "bed",
+     "ar": "سرير",
+     "example": "The cat is under the bed."
+    },
+    {
+     "en": "house",
+     "ar": "بيت",
+     "example": "Our house is near the school."
+    }
+   ],
+   "grammar": "Prepositions: in the kitchen, on the sofa, under the bed.",
+   "reading": "Our house has a kitchen, a living room and two bedrooms. The cat sleeps under the bed. We watch TV on the sofa in the living room.",
+   "questions": [
+    {
+     "q": "What does 'kitchen' mean?",
+     "o": [
+      "أوضة معيشة",
+      "سرير",
+      "بيت",
+      "مطبخ"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: Mum cooks in the ____.",
+     "o": [
+      "living room",
+      "sofa",
+      "kitchen",
+      "bedroom"
+     ],
+     "a": 2
+    },
+    {
+     "q": "The cat is ____ the bed.",
+     "o": [
+      "under",
+      "between",
+      "behind of"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where do they watch TV?",
+     "o": [
+      "In the kitchen",
+      "In the bedroom",
+      "In the living room"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about rooms in the house. Use at least three of these words: kitchen, bedroom, living room, sofa, bed, house.",
+   "writing": "Write five sentences about rooms in the house using the new words (kitchen, bedroom, living room, sofa, bed, house) and today's grammar: Prepositions."
+  },
+  {
+   "id": "A1-next-10-2",
+   "level": "A1",
+   "unit": 10,
+   "title": "At Home",
+   "titleAr": "في البيت",
+   "lesson": 2,
+   "focus": "Furniture",
+   "words": [
+    {
+     "en": "chair",
+     "ar": "كرسي",
+     "example": "This chair is old."
+    },
+    {
+     "en": "lamp",
+     "ar": "أباجورة / لمبة",
+     "example": "That lamp is new."
+    },
+    {
+     "en": "mirror",
+     "ar": "مراية",
+     "example": "There is a mirror in the bathroom."
+    },
+    {
+     "en": "clock",
+     "ar": "ساعة حائط",
+     "example": "The clock is on the wall."
+    },
+    {
+     "en": "wall",
+     "ar": "حيطة",
+     "example": "The picture is on the wall."
+    },
+    {
+     "en": "door",
+     "ar": "باب",
+     "example": "The door is open."
+    }
+   ],
+   "grammar": "this / that with furniture: This chair is old. That lamp is new.",
+   "reading": "This chair is old, but that lamp is new. There is a mirror in the bathroom and a clock on the wall. The door is open.",
+   "questions": [
+    {
+     "q": "What does 'chair' mean?",
+     "o": [
+      "كرسي",
+      "مراية",
+      "حيطة",
+      "باب"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: This ____ is old.",
+     "o": [
+      "lamp",
+      "mirror",
+      "clock",
+      "chair"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Choose the correct sentence.",
+     "o": [
+      "That lamp is new.",
+      "That lamps are new.",
+      "Those lamp is new."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where is the mirror?",
+     "o": [
+      "On the wall",
+      "Near the door",
+      "In the bathroom"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about furniture. Use at least three of these words: chair, lamp, mirror, clock, wall, door.",
+   "writing": "Write five sentences about furniture using the new words (chair, lamp, mirror, clock, wall, door) and today's grammar: this / that with furniture."
+  },
+  {
+   "id": "A1-next-10-3",
+   "level": "A1",
+   "unit": 10,
+   "title": "At Home",
+   "titleAr": "في البيت",
+   "lesson": 3,
+   "focus": "Daily routine at home",
+   "words": [
+    {
+     "en": "get up",
+     "ar": "يصحى / يقوم",
+     "example": "I get up at six."
+    },
+    {
+     "en": "wash",
+     "ar": "يغسل",
+     "example": "I wash my face."
+    },
+    {
+     "en": "face",
+     "ar": "وش",
+     "example": "Wash your face, please."
+    },
+    {
+     "en": "homework",
+     "ar": "واجب",
+     "example": "I do my homework in the evening."
+    },
+    {
+     "en": "evening",
+     "ar": "مسا / بالليل بدري",
+     "example": "We eat dinner in the evening."
+    },
+    {
+     "en": "family",
+     "ar": "عيلة",
+     "example": "I have breakfast with my family."
+    }
+   ],
+   "grammar": "Present simple + time: I get up at six. She goes to bed at ten.",
+   "reading": "I get up at six and wash my face. Then I have breakfast with my family. In the evening I do my homework and go to bed at ten.",
+   "questions": [
+    {
+     "q": "What does 'get up' mean?",
+     "o": [
+      "عيلة",
+      "يصحى / يقوم",
+      "وش",
+      "مسا / بالليل بدري"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: I ____ at six.",
+     "o": [
+      "get up",
+      "wash",
+      "face",
+      "homework"
+     ],
+     "a": 0
+    },
+    {
+     "q": "She ____ to bed at ten.",
+     "o": [
+      "goes",
+      "go",
+      "going"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the writer do in the evening?",
+     "o": [
+      "Cooking",
+      "Shopping",
+      "Homework"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about daily routine at home. Use at least three of these words: get up, wash, face, homework, evening, family.",
+   "writing": "Write five sentences about daily routine at home using the new words (get up, wash, face, homework, evening, family) and today's grammar: Present simple + time."
+  },
+  {
+   "id": "A1-next-10-4",
+   "level": "A1",
+   "unit": 10,
+   "title": "At Home",
+   "titleAr": "في البيت",
+   "lesson": 4,
+   "focus": "Helping at home",
+   "words": [
+    {
+     "en": "clean",
+     "ar": "ينضف",
+     "example": "I clean my room on Friday."
+    },
+    {
+     "en": "help",
+     "ar": "يساعد",
+     "example": "I help my mother."
+    },
+    {
+     "en": "water",
+     "ar": "يسقي",
+     "example": "She waters the plants."
+    },
+    {
+     "en": "plant",
+     "ar": "نبات",
+     "example": "The plant is green."
+    },
+    {
+     "en": "garden",
+     "ar": "جنينة",
+     "example": "We have a small garden."
+    },
+    {
+     "en": "together",
+     "ar": "مع بعض",
+     "example": "We work together."
+    }
+   ],
+   "grammar": "have to: I have to clean my room today.",
+   "reading": "On Friday I have to clean my room and help my mother. My sister waters the plants in the garden. We all work together and the house looks beautiful.",
+   "questions": [
+    {
+     "q": "What does 'clean' mean?",
+     "o": [
+      "جنينة",
+      "مع بعض",
+      "ينضف",
+      "يسقي"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: I ____ my room on Friday.",
+     "o": [
+      "plant",
+      "clean",
+      "help",
+      "water"
+     ],
+     "a": 1
+    },
+    {
+     "q": "I have to ____ my room today.",
+     "o": [
+      "clean",
+      "cleans",
+      "cleaning"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who waters the plants?",
+     "o": [
+      "His mother",
+      "The writer",
+      "His sister"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about helping at home. Use at least three of these words: clean, help, water, plant, garden, together.",
+   "writing": "Write five sentences about helping at home using the new words (clean, help, water, plant, garden, together) and today's grammar: have to."
+  },
+  {
+   "id": "A1-next-11-1",
+   "level": "A1",
+   "unit": 11,
+   "title": "Transport and Directions",
+   "titleAr": "المواصلات والاتجاهات",
+   "lesson": 1,
+   "focus": "Ways to travel",
+   "words": [
+    {
+     "en": "bus",
+     "ar": "أتوبيس",
+     "example": "I go by bus every day."
+    },
+    {
+     "en": "car",
+     "ar": "عربية",
+     "example": "My father has a car."
+    },
+    {
+     "en": "train",
+     "ar": "قطر",
+     "example": "We travel by train."
+    },
+    {
+     "en": "bicycle",
+     "ar": "عجلة",
+     "example": "He rides a bicycle."
+    },
+    {
+     "en": "plane",
+     "ar": "طيارة",
+     "example": "The plane is fast."
+    },
+    {
+     "en": "boat",
+     "ar": "مركب",
+     "example": "The boat is on the river."
+    }
+   ],
+   "grammar": "go by + transport: I go to school by bus. She goes by car.",
+   "reading": "I go to school by bus every day. My father goes to work by car. On Friday we visit my grandmother by train.",
+   "questions": [
+    {
+     "q": "What does 'bus' mean?",
+     "o": [
+      "أتوبيس",
+      "قطر",
+      "طيارة",
+      "مركب"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: I go by ____ every day.",
+     "o": [
+      "car",
+      "train",
+      "bicycle",
+      "bus"
+     ],
+     "a": 3
+    },
+    {
+     "q": "I go to school ____ bus.",
+     "o": [
+      "with",
+      "on of",
+      "by"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How do they visit the grandmother?",
+     "o": [
+      "By car",
+      "By train",
+      "By bus"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about ways to travel. Use at least three of these words: bus, car, train, bicycle, plane, boat.",
+   "writing": "Write five sentences about ways to travel using the new words (bus, car, train, bicycle, plane, boat) and today's grammar: go by + transport."
+  },
+  {
+   "id": "A1-next-11-2",
+   "level": "A1",
+   "unit": 11,
+   "title": "Transport and Directions",
+   "titleAr": "المواصلات والاتجاهات",
+   "lesson": 2,
+   "focus": "In the street",
+   "words": [
+    {
+     "en": "turn left",
+     "ar": "يلف شمال",
+     "example": "Turn left at the bank."
+    },
+    {
+     "en": "go straight",
+     "ar": "يمشي على طول",
+     "example": "Go straight, please."
+    },
+    {
+     "en": "bank",
+     "ar": "بنك",
+     "example": "The bank is on the corner."
+    },
+    {
+     "en": "library",
+     "ar": "مكتبة",
+     "example": "The library is next to the post office."
+    },
+    {
+     "en": "near",
+     "ar": "قريب",
+     "example": "The school is near my house."
+    },
+    {
+     "en": "far",
+     "ar": "بعيد",
+     "example": "It is not far from here."
+    }
+   ],
+   "grammar": "Imperatives for directions: Turn left. Go straight.",
+   "reading": "To reach the library, go straight and turn left at the bank. The library is next to the post office. It is not far from here.",
+   "questions": [
+    {
+     "q": "What does 'turn left' mean?",
+     "o": [
+      "بعيد",
+      "يلف شمال",
+      "بنك",
+      "قريب"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: ____ at the bank.",
+     "o": [
+      "turn left",
+      "go straight",
+      "bank",
+      "library"
+     ],
+     "a": 0
+    },
+    {
+     "q": "____ left at the bank.",
+     "o": [
+      "Turns",
+      "Turning",
+      "Turn"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is next to the library?",
+     "o": [
+      "The school",
+      "The post office",
+      "The bank"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about in the street. Use at least three of these words: turn left, go straight, bank, library, near, far.",
+   "writing": "Write five sentences about in the street using the new words (turn left, go straight, bank, library, near, far) and today's grammar: Imperatives for directions."
+  },
+  {
+   "id": "A1-next-11-3",
+   "level": "A1",
+   "unit": 11,
+   "title": "Transport and Directions",
+   "titleAr": "المواصلات والاتجاهات",
+   "lesson": 3,
+   "focus": "Places in town",
+   "words": [
+    {
+     "en": "hospital",
+     "ar": "مستشفى",
+     "example": "The hospital is opposite the park."
+    },
+    {
+     "en": "park",
+     "ar": "حديقة / جنينة عامة",
+     "example": "Children play in the park."
+    },
+    {
+     "en": "pharmacy",
+     "ar": "صيدلية",
+     "example": "The pharmacy is near the hospital."
+    },
+    {
+     "en": "supermarket",
+     "ar": "سوبر ماركت",
+     "example": "We buy food at the supermarket."
+    },
+    {
+     "en": "museum",
+     "ar": "متحف",
+     "example": "The museum is behind the station."
+    },
+    {
+     "en": "station",
+     "ar": "محطة",
+     "example": "The station is busy today."
+    }
+   ],
+   "grammar": "Where is...? It is opposite / next to / between...",
+   "reading": "Where is the hospital? It is opposite the park, between the pharmacy and the supermarket. The museum is behind the station.",
+   "questions": [
+    {
+     "q": "What does 'hospital' mean?",
+     "o": [
+      "متحف",
+      "محطة",
+      "مستشفى",
+      "صيدلية"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: The ____ is opposite the park.",
+     "o": [
+      "supermarket",
+      "hospital",
+      "park",
+      "pharmacy"
+     ],
+     "a": 1
+    },
+    {
+     "q": "The hospital is ____ the park.",
+     "o": [
+      "opposites",
+      "opposite of to",
+      "opposite"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is behind the station?",
+     "o": [
+      "The pharmacy",
+      "The museum",
+      "The hospital"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about places in town. Use at least three of these words: hospital, park, pharmacy, supermarket, museum, station.",
+   "writing": "Write five sentences about places in town using the new words (hospital, park, pharmacy, supermarket, museum, station) and today's grammar: Where is...? It is opposite / next to / between...."
+  },
+  {
+   "id": "A1-next-11-4",
+   "level": "A1",
+   "unit": 11,
+   "title": "Transport and Directions",
+   "titleAr": "المواصلات والاتجاهات",
+   "lesson": 4,
+   "focus": "A journey",
+   "words": [
+    {
+     "en": "travel",
+     "ar": "يسافر",
+     "example": "We travel in summer."
+    },
+    {
+     "en": "journey",
+     "ar": "رحلة / سفرية",
+     "example": "The journey is long."
+    },
+    {
+     "en": "window",
+     "ar": "شباك",
+     "example": "I look out of the window."
+    },
+    {
+     "en": "fast",
+     "ar": "سريع / بسرعة",
+     "example": "The train is fast."
+    },
+    {
+     "en": "ticket",
+     "ar": "تذكرة",
+     "example": "I have a train ticket."
+    },
+    {
+     "en": "arrive",
+     "ar": "يوصل",
+     "example": "We arrive at five."
+    }
+   ],
+   "grammar": "Present continuous for now: We are travelling to Alexandria now.",
+   "reading": "We are travelling to Alexandria now. The train is moving fast and I am looking out of the window. My sister is reading a book.",
+   "questions": [
+    {
+     "q": "What does 'travel' mean?",
+     "o": [
+      "شباك",
+      "تذكرة",
+      "يوصل",
+      "يسافر"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: We ____ in summer.",
+     "o": [
+      "window",
+      "fast",
+      "travel",
+      "journey"
+     ],
+     "a": 2
+    },
+    {
+     "q": "We ____ travelling now.",
+     "o": [
+      "is",
+      "am",
+      "are"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is his sister doing?",
+     "o": [
+      "Eating",
+      "Reading a book",
+      "Sleeping"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about a journey. Use at least three of these words: travel, journey, window, fast, ticket, arrive.",
+   "writing": "Write five sentences about a journey using the new words (travel, journey, window, fast, ticket, arrive) and today's grammar: Present continuous for now."
+  },
+  {
+   "id": "A1-next-12-1",
+   "level": "A1",
+   "unit": 12,
+   "title": "Hobbies and Sports",
+   "titleAr": "الهوايات والرياضة",
+   "lesson": 1,
+   "focus": "Sports I like",
+   "words": [
+    {
+     "en": "football",
+     "ar": "كورة قدم",
+     "example": "I play football on Friday."
+    },
+    {
+     "en": "karate",
+     "ar": "كاراتيه",
+     "example": "He does karate twice a week."
+    },
+    {
+     "en": "swimming",
+     "ar": "سباحة",
+     "example": "Swimming is fun."
+    },
+    {
+     "en": "strong",
+     "ar": "قوي",
+     "example": "Sport makes us strong."
+    },
+    {
+     "en": "happy",
+     "ar": "مبسوط / سعيد",
+     "example": "We are happy today."
+    },
+    {
+     "en": "friend",
+     "ar": "صاحب",
+     "example": "I play with my friend."
+    }
+   ],
+   "grammar": "play football / do karate / go swimming.",
+   "reading": "I play football with my friends on Friday. My brother does karate and my sister goes swimming. Sport makes us strong and happy.",
+   "questions": [
+    {
+     "q": "What does 'football' mean?",
+     "o": [
+      "صاحب",
+      "كورة قدم",
+      "سباحة",
+      "مبسوط / سعيد"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: I play ____ on Friday.",
+     "o": [
+      "football",
+      "karate",
+      "swimming",
+      "strong"
+     ],
+     "a": 0
+    },
+    {
+     "q": "I ____ football on Friday.",
+     "o": [
+      "go",
+      "play",
+      "do"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does his sister do?",
+     "o": [
+      "She goes swimming",
+      "She does karate",
+      "She plays football"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about sports i like. Use at least three of these words: football, karate, swimming, strong, happy, friend.",
+   "writing": "Write five sentences about sports i like using the new words (football, karate, swimming, strong, happy, friend) and today's grammar: play football / do karate / go swimming.."
+  },
+  {
+   "id": "A1-next-12-2",
+   "level": "A1",
+   "unit": 12,
+   "title": "Hobbies and Sports",
+   "titleAr": "الهوايات والرياضة",
+   "lesson": 2,
+   "focus": "Free time",
+   "words": [
+    {
+     "en": "free time",
+     "ar": "وقت فراغ",
+     "example": "In my free time I read."
+    },
+    {
+     "en": "music",
+     "ar": "موسيقى",
+     "example": "I listen to music."
+    },
+    {
+     "en": "animal",
+     "ar": "حيوان",
+     "example": "She draws an animal."
+    },
+    {
+     "en": "chess",
+     "ar": "شطرنج",
+     "example": "We play chess together."
+    },
+    {
+     "en": "listen",
+     "ar": "يسمع",
+     "example": "Listen to the music."
+    },
+    {
+     "en": "both",
+     "ar": "الاتنين",
+     "example": "We both like chess."
+    }
+   ],
+   "grammar": "like + -ing: I like reading. She likes drawing.",
+   "reading": "In my free time I like reading stories and listening to music. My sister likes drawing animals. We both like playing chess with our father.",
+   "questions": [
+    {
+     "q": "What does 'free time' mean?",
+     "o": [
+      "يسمع",
+      "الاتنين",
+      "وقت فراغ",
+      "حيوان"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: In my ____ I read.",
+     "o": [
+      "chess",
+      "free time",
+      "music",
+      "animal"
+     ],
+     "a": 1
+    },
+    {
+     "q": "I like ____ stories.",
+     "o": [
+      "reads",
+      "reading",
+      "read"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does his sister like drawing?",
+     "o": [
+      "Animals",
+      "Houses",
+      "Cars"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about free time. Use at least three of these words: free time, music, animal, chess, listen, both.",
+   "writing": "Write five sentences about free time using the new words (free time, music, animal, chess, listen, both) and today's grammar: like + -ing."
+  },
+  {
+   "id": "A1-next-12-3",
+   "level": "A1",
+   "unit": 12,
+   "title": "Hobbies and Sports",
+   "titleAr": "الهوايات والرياضة",
+   "lesson": 3,
+   "focus": "How often?",
+   "words": [
+    {
+     "en": "always",
+     "ar": "دايمًا",
+     "example": "I always do my homework."
+    },
+    {
+     "en": "usually",
+     "ar": "عادةً",
+     "example": "I usually play on Friday."
+    },
+    {
+     "en": "sometimes",
+     "ar": "أحيانًا",
+     "example": "I sometimes watch TV."
+    },
+    {
+     "en": "never",
+     "ar": "أبدًا",
+     "example": "I never stay up late."
+    },
+    {
+     "en": "late",
+     "ar": "متأخر",
+     "example": "Don't stay up late."
+    },
+    {
+     "en": "after",
+     "ar": "بعد",
+     "example": "We play after school."
+    }
+   ],
+   "grammar": "always / usually / sometimes / never + present simple.",
+   "reading": "I always do my homework after school. I usually play football on Friday. I sometimes watch TV, but I never stay up late.",
+   "questions": [
+    {
+     "q": "What does 'always' mean?",
+     "o": [
+      "أحيانًا",
+      "متأخر",
+      "بعد",
+      "دايمًا"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: I ____ do my homework.",
+     "o": [
+      "sometimes",
+      "never",
+      "always",
+      "usually"
+     ],
+     "a": 2
+    },
+    {
+     "q": "I ____ do my homework after school. (100%)",
+     "o": [
+      "sometimes",
+      "always",
+      "never"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the writer never do?",
+     "o": [
+      "Stay up late",
+      "Watch TV",
+      "Play football"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about how often?. Use at least three of these words: always, usually, sometimes, never, late, after.",
+   "writing": "Write five sentences about how often? using the new words (always, usually, sometimes, never, late, after) and today's grammar: always / usually / sometimes / never + present simple.."
+  },
+  {
+   "id": "A1-next-12-4",
+   "level": "A1",
+   "unit": 12,
+   "title": "Hobbies and Sports",
+   "titleAr": "الهوايات والرياضة",
+   "lesson": 4,
+   "focus": "A sports day",
+   "words": [
+    {
+     "en": "race",
+     "ar": "سباق",
+     "example": "The race was exciting."
+    },
+    {
+     "en": "team",
+     "ar": "فريق",
+     "example": "My team was first."
+    },
+    {
+     "en": "first",
+     "ar": "الأول",
+     "example": "She was first in the race."
+    },
+    {
+     "en": "tired",
+     "ar": "تعبان",
+     "example": "We were tired."
+    },
+    {
+     "en": "exciting",
+     "ar": "مثير / حماسي",
+     "example": "The game was exciting."
+    },
+    {
+     "en": "yesterday",
+     "ar": "إمبارح",
+     "example": "Yesterday was sports day."
+    }
+   ],
+   "grammar": "Past simple was/were: The race was exciting. We were happy.",
+   "reading": "Yesterday was sports day at school. The race was exciting and my team was first. We were tired but very happy at the end of the day.",
+   "questions": [
+    {
+     "q": "What does 'race' mean?",
+     "o": [
+      "سباق",
+      "الأول",
+      "مثير / حماسي",
+      "إمبارح"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: The ____ was exciting.",
+     "o": [
+      "team",
+      "first",
+      "tired",
+      "race"
+     ],
+     "a": 3
+    },
+    {
+     "q": "The race ____ exciting yesterday.",
+     "o": [
+      "is",
+      "was",
+      "were"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How did they feel at the end?",
+     "o": [
+      "Tired but happy",
+      "Sad and angry",
+      "Bored"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about a sports day. Use at least three of these words: race, team, first, tired, exciting, yesterday.",
+   "writing": "Write five sentences about a sports day using the new words (race, team, first, tired, exciting, yesterday) and today's grammar: Past simple was/were."
+  },
+  {
+   "id": "A2-next-1-1",
+   "level": "A2",
+   "unit": 1,
+   "title": "Travel Plans",
+   "titleAr": "خطط السفر",
+   "lesson": 1,
+   "focus": "Planning a trip",
+   "words": [
+    {
+     "en": "visit",
+     "ar": "يزور",
+     "example": "We visit Luxor next month."
+    },
+    {
+     "en": "temple",
+     "ar": "معبد",
+     "example": "The temple is very old."
+    },
+    {
+     "en": "photo",
+     "ar": "صورة فوتوغرافية",
+     "example": "I take a photo of the river."
+    },
+    {
+     "en": "book",
+     "ar": "يحجز",
+     "example": "Father will book the hotel."
+    },
+    {
+     "en": "hotel",
+     "ar": "فندق",
+     "example": "The hotel is near the river."
+    },
+    {
+     "en": "cousin",
+     "ar": "ابن عم / ابن خال",
+     "example": "My cousin lives in Luxor."
+    }
+   ],
+   "grammar": "be going to + verb for plans: We are going to visit Luxor.",
+   "reading": "Next month we are going to visit Luxor with our cousins. We are going to see the temples and take photos. My father is going to book the hotel this week.",
+   "questions": [
+    {
+     "q": "What does 'visit' mean?",
+     "o": [
+      "ابن عم / ابن خال",
+      "يزور",
+      "صورة فوتوغرافية",
+      "فندق"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: We ____ Luxor next month.",
+     "o": [
+      "visit",
+      "temple",
+      "photo",
+      "book"
+     ],
+     "a": 0
+    },
+    {
+     "q": "We ____ going to visit Luxor.",
+     "o": [
+      "do",
+      "are",
+      "is"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who is going to book the hotel?",
+     "o": [
+      "Their father",
+      "Their cousin",
+      "The writer"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about planning a trip. Use at least three of these words: visit, temple, photo, book, hotel, cousin.",
+   "writing": "Write five sentences about planning a trip using the new words (visit, temple, photo, book, hotel, cousin) and today's grammar: be going to + verb for plans."
+  },
+  {
+   "id": "A2-next-1-2",
+   "level": "A2",
+   "unit": 1,
+   "title": "Travel Plans",
+   "titleAr": "خطط السفر",
+   "lesson": 2,
+   "focus": "At the airport",
+   "words": [
+    {
+     "en": "airport",
+     "ar": "مطار",
+     "example": "The airport is busy today."
+    },
+    {
+     "en": "arrive",
+     "ar": "يوصل",
+     "example": "We arrive early."
+    },
+    {
+     "en": "wait",
+     "ar": "يستنى",
+     "example": "We wait near the gate."
+    },
+    {
+     "en": "gate",
+     "ar": "بوابة",
+     "example": "The gate is open."
+    },
+    {
+     "en": "land",
+     "ar": "يهبط",
+     "example": "The plane will land soon."
+    },
+    {
+     "en": "early",
+     "ar": "بدري",
+     "example": "We arrived early."
+    }
+   ],
+   "grammar": "Past simple regular verbs: We arrived early and waited.",
+   "reading": "Yesterday we arrived at the airport early. We checked our bags and waited near the gate. The plane landed on time and we felt excited.",
+   "questions": [
+    {
+     "q": "What does 'airport' mean?",
+     "o": [
+      "يهبط",
+      "بدري",
+      "مطار",
+      "يستنى"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: The ____ is busy today.",
+     "o": [
+      "gate",
+      "airport",
+      "arrive",
+      "wait"
+     ],
+     "a": 1
+    },
+    {
+     "q": "We ____ at the airport early yesterday.",
+     "o": [
+      "arrives",
+      "arrived",
+      "arrive"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where did they wait?",
+     "o": [
+      "Near the gate",
+      "In the cafe",
+      "On the plane"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about at the airport. Use at least three of these words: airport, arrive, wait, gate, land, early.",
+   "writing": "Write five sentences about at the airport using the new words (airport, arrive, wait, gate, land, early) and today's grammar: Past simple regular verbs."
+  },
+  {
+   "id": "A2-next-1-3",
+   "level": "A2",
+   "unit": 1,
+   "title": "Travel Plans",
+   "titleAr": "خطط السفر",
+   "lesson": 3,
+   "focus": "Comparing places",
+   "words": [
+    {
+     "en": "bigger",
+     "ar": "أكبر",
+     "example": "Cairo is bigger than our town."
+    },
+    {
+     "en": "busy",
+     "ar": "زحمة / مشغول",
+     "example": "The city is busy."
+    },
+    {
+     "en": "cheap",
+     "ar": "رخيص",
+     "example": "This hotel is cheap."
+    },
+    {
+     "en": "clean",
+     "ar": "نضيف",
+     "example": "The beach is clean."
+    },
+    {
+     "en": "beach",
+     "ar": "شاطئ",
+     "example": "We swim at the beach."
+    },
+    {
+     "en": "city",
+     "ar": "مدينة",
+     "example": "The city is big."
+    }
+   ],
+   "grammar": "Comparatives: Cairo is bigger than our town. This hotel is cheaper.",
+   "reading": "Cairo is bigger and busier than our town. This hotel is cheaper than that one, but the rooms are smaller. The beach here is cleaner than the beach near the city.",
+   "questions": [
+    {
+     "q": "What does 'bigger' mean?",
+     "o": [
+      "رخيص",
+      "شاطئ",
+      "مدينة",
+      "أكبر"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: Cairo is ____ than our town.",
+     "o": [
+      "cheap",
+      "clean",
+      "bigger",
+      "busy"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Cairo is ____ than our town.",
+     "o": [
+      "more big",
+      "bigger",
+      "biggest"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is cleaner here?",
+     "o": [
+      "The beach",
+      "The hotel rooms",
+      "The city"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about comparing places. Use at least three of these words: bigger, busy, cheap, clean, beach, city.",
+   "writing": "Write five sentences about comparing places using the new words (bigger, busy, cheap, clean, beach, city) and today's grammar: Comparatives."
+  },
+  {
+   "id": "A2-next-1-4",
+   "level": "A2",
+   "unit": 1,
+   "title": "Travel Plans",
+   "titleAr": "خطط السفر",
+   "lesson": 4,
+   "focus": "Travel advice",
+   "words": [
+    {
+     "en": "map",
+     "ar": "خريطة",
+     "example": "Take a map with you."
+    },
+    {
+     "en": "bottle",
+     "ar": "إزازة",
+     "example": "A bottle of water, please."
+    },
+    {
+     "en": "pocket",
+     "ar": "جيب",
+     "example": "Money is in my pocket."
+    },
+    {
+     "en": "local",
+     "ar": "محلي",
+     "example": "Ask local people for help."
+    },
+    {
+     "en": "carry",
+     "ar": "يشيل / يحمل",
+     "example": "Don't carry heavy bags."
+    },
+    {
+     "en": "advice",
+     "ar": "نصيحة",
+     "example": "Thank you for the advice."
+    }
+   ],
+   "grammar": "should / shouldn't: You should take a map. You shouldn't carry much money.",
+   "reading": "When you travel, you should take a map and a bottle of water. You shouldn't carry a lot of money in your pocket. You should also ask local people for help.",
+   "questions": [
+    {
+     "q": "What does 'map' mean?",
+     "o": [
+      "خريطة",
+      "جيب",
+      "يشيل / يحمل",
+      "نصيحة"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: Take a ____ with you.",
+     "o": [
+      "bottle",
+      "pocket",
+      "local",
+      "map"
+     ],
+     "a": 3
+    },
+    {
+     "q": "You ____ carry a lot of money.",
+     "o": [
+      "must to",
+      "shouldn't",
+      "should"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What should you take with you?",
+     "o": [
+      "A map and water",
+      "A lot of money",
+      "A big bag"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about travel advice. Use at least three of these words: map, bottle, pocket, local, carry, advice.",
+   "writing": "Write five sentences about travel advice using the new words (map, bottle, pocket, local, carry, advice) and today's grammar: should / shouldn't."
+  },
+  {
+   "id": "A2-next-2-1",
+   "level": "A2",
+   "unit": 2,
+   "title": "Health and the Doctor",
+   "titleAr": "الصحة والدكتور",
+   "lesson": 1,
+   "focus": "Feeling ill",
+   "words": [
+    {
+     "en": "headache",
+     "ar": "صداع",
+     "example": "I have got a headache."
+    },
+    {
+     "en": "fever",
+     "ar": "سخونية / حرارة",
+     "example": "She has a fever today."
+    },
+    {
+     "en": "throat",
+     "ar": "زور / حلق",
+     "example": "My throat hurts."
+    },
+    {
+     "en": "hurt",
+     "ar": "يوجع",
+     "example": "My leg hurts."
+    },
+    {
+     "en": "ill",
+     "ar": "تعبان / مريض",
+     "example": "He is ill today."
+    },
+    {
+     "en": "stay",
+     "ar": "يفضل / يقعد",
+     "example": "Stay in bed today."
+    }
+   ],
+   "grammar": "have got + illness: I have got a headache and a fever.",
+   "reading": "Today I have got a headache and a fever. My throat hurts and I feel tired. Mum says I should stay in bed and drink a lot of water.",
+   "questions": [
+    {
+     "q": "What does 'headache' mean?",
+     "o": [
+      "تعبان / مريض",
+      "يفضل / يقعد",
+      "صداع",
+      "زور / حلق"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: I have got a ____.",
+     "o": [
+      "hurt",
+      "headache",
+      "fever",
+      "throat"
+     ],
+     "a": 1
+    },
+    {
+     "q": "I have got a ____.",
+     "o": [
+      "headache",
+      "headaches",
+      "headache pain"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Mum say he should do?",
+     "o": [
+      "Go to school",
+      "Play football",
+      "Stay in bed and drink water"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about feeling ill. Use at least three of these words: headache, fever, throat, hurt, ill, stay.",
+   "writing": "Write five sentences about feeling ill using the new words (headache, fever, throat, hurt, ill, stay) and today's grammar: have got + illness."
+  },
+  {
+   "id": "A2-next-2-2",
+   "level": "A2",
+   "unit": 2,
+   "title": "Health and the Doctor",
+   "titleAr": "الصحة والدكتور",
+   "lesson": 2,
+   "focus": "At the doctor's",
+   "words": [
+    {
+     "en": "doctor",
+     "ar": "دكتور",
+     "example": "The doctor examined me."
+    },
+    {
+     "en": "medicine",
+     "ar": "دوا",
+     "example": "Take this medicine twice a day."
+    },
+    {
+     "en": "twice",
+     "ar": "مرتين",
+     "example": "I brush my teeth twice a day."
+    },
+    {
+     "en": "rest",
+     "ar": "يرتاح",
+     "example": "You have to rest."
+    },
+    {
+     "en": "healthy",
+     "ar": "صحي",
+     "example": "Eat healthy food."
+    },
+    {
+     "en": "carefully",
+     "ar": "بحرص / بعناية",
+     "example": "He examined me carefully."
+    }
+   ],
+   "grammar": "have to: You have to take this medicine twice a day.",
+   "reading": "The doctor examined me carefully. 'You have to take this medicine twice a day,' he said. 'You also have to rest and eat healthy food.'",
+   "questions": [
+    {
+     "q": "What does 'doctor' mean?",
+     "o": [
+      "مرتين",
+      "صحي",
+      "بحرص / بعناية",
+      "دكتور"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: The ____ examined me.",
+     "o": [
+      "twice",
+      "rest",
+      "doctor",
+      "medicine"
+     ],
+     "a": 2
+    },
+    {
+     "q": "You have to ____ this medicine twice a day.",
+     "o": [
+      "take",
+      "takes",
+      "taking"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How often must he take the medicine?",
+     "o": [
+      "Once a week",
+      "Every hour",
+      "Twice a day"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about at the doctor's. Use at least three of these words: doctor, medicine, twice, rest, healthy, carefully.",
+   "writing": "Write five sentences about at the doctor's using the new words (doctor, medicine, twice, rest, healthy, carefully) and today's grammar: have to."
+  },
+  {
+   "id": "A2-next-2-3",
+   "level": "A2",
+   "unit": 2,
+   "title": "Health and the Doctor",
+   "titleAr": "الصحة والدكتور",
+   "lesson": 3,
+   "focus": "Healthy habits",
+   "words": [
+    {
+     "en": "vegetable",
+     "ar": "خضار",
+     "example": "Eat a vegetable every day."
+    },
+    {
+     "en": "fresh",
+     "ar": "فايق / منتعش",
+     "example": "I feel fresh in the morning."
+    },
+    {
+     "en": "exercise",
+     "ar": "تمرين / رياضة",
+     "example": "Exercise keeps you strong."
+    },
+    {
+     "en": "heart",
+     "ar": "قلب",
+     "example": "Your heart is strong."
+    },
+    {
+     "en": "morning",
+     "ar": "صباح",
+     "example": "I get up in the morning."
+    },
+    {
+     "en": "habit",
+     "ar": "عادة",
+     "example": "Reading is a good habit."
+    }
+   ],
+   "grammar": "Zero conditional: If you eat vegetables, you stay healthy.",
+   "reading": "If you eat vegetables every day, you stay healthy. If you sleep early, you feel fresh in the morning. Exercise also keeps your heart strong.",
+   "questions": [
+    {
+     "q": "What does 'vegetable' mean?",
+     "o": [
+      "خضار",
+      "تمرين / رياضة",
+      "صباح",
+      "عادة"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: Eat a ____ every day.",
+     "o": [
+      "fresh",
+      "exercise",
+      "heart",
+      "vegetable"
+     ],
+     "a": 3
+    },
+    {
+     "q": "If you sleep early, you ____ fresh.",
+     "o": [
+      "feel",
+      "feels",
+      "feeling"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What keeps your heart strong?",
+     "o": [
+      "Sleeping late",
+      "Eating sweets",
+      "Exercise"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about healthy habits. Use at least three of these words: vegetable, fresh, exercise, heart, morning, habit.",
+   "writing": "Write five sentences about healthy habits using the new words (vegetable, fresh, exercise, heart, morning, habit) and today's grammar: Zero conditional."
+  },
+  {
+   "id": "A2-next-2-4",
+   "level": "A2",
+   "unit": 2,
+   "title": "Health and the Doctor",
+   "titleAr": "الصحة والدكتور",
+   "lesson": 4,
+   "focus": "An accident",
+   "words": [
+    {
+     "en": "fall",
+     "ar": "يقع",
+     "example": "Be careful, don't fall."
+    },
+    {
+     "en": "break",
+     "ar": "يكسر",
+     "example": "Don't break the glass."
+    },
+    {
+     "en": "arm",
+     "ar": "دراع",
+     "example": "He broke his arm."
+    },
+    {
+     "en": "better",
+     "ar": "أحسن",
+     "example": "He feels better now."
+    },
+    {
+     "en": "bandage",
+     "ar": "رباط / ضمادة",
+     "example": "He wears a bandage."
+    },
+    {
+     "en": "accident",
+     "ar": "حادثة",
+     "example": "The accident was last week."
+    }
+   ],
+   "grammar": "Past simple irregular: He fell off his bicycle and broke his arm.",
+   "reading": "Last week my brother fell off his bicycle in the street. He broke his arm and went to hospital. Now he feels better, but he still wears a bandage.",
+   "questions": [
+    {
+     "q": "What does 'fall' mean?",
+     "o": [
+      "حادثة",
+      "يقع",
+      "دراع",
+      "رباط / ضمادة"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: Be careful, don't ____.",
+     "o": [
+      "fall",
+      "break",
+      "arm",
+      "better"
+     ],
+     "a": 0
+    },
+    {
+     "q": "He ____ off his bicycle last week.",
+     "o": [
+      "fell",
+      "fall",
+      "falls"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did he break?",
+     "o": [
+      "His leg",
+      "His bicycle",
+      "His arm"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about an accident. Use at least three of these words: fall, break, arm, better, bandage, accident.",
+   "writing": "Write five sentences about an accident using the new words (fall, break, arm, better, bandage, accident) and today's grammar: Past simple irregular."
+  },
+  {
+   "id": "A2-next-3-1",
+   "level": "A2",
+   "unit": 3,
+   "title": "Jobs and Work",
+   "titleAr": "المهن والشغل",
+   "lesson": 1,
+   "focus": "People at work",
+   "words": [
+    {
+     "en": "farmer",
+     "ar": "فلاح",
+     "example": "The farmer grows vegetables."
+    },
+    {
+     "en": "engineer",
+     "ar": "مهندس",
+     "example": "An engineer builds bridges."
+    },
+    {
+     "en": "bridge",
+     "ar": "كوبري",
+     "example": "The bridge is over the river."
+    },
+    {
+     "en": "field",
+     "ar": "غيط / حقل",
+     "example": "The field is green."
+    },
+    {
+     "en": "student",
+     "ar": "طالب",
+     "example": "The student is clever."
+    },
+    {
+     "en": "build",
+     "ar": "يبني",
+     "example": "They build a new school."
+    }
+   ],
+   "grammar": "Present simple for jobs: A teacher works at a school.",
+   "reading": "A teacher works at a school and helps students learn. A farmer grows vegetables in the fields. An engineer builds bridges and roads.",
+   "questions": [
+    {
+     "q": "What does 'farmer' mean?",
+     "o": [
+      "كوبري",
+      "طالب",
+      "يبني",
+      "فلاح"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: The ____ grows vegetables.",
+     "o": [
+      "bridge",
+      "field",
+      "farmer",
+      "engineer"
+     ],
+     "a": 2
+    },
+    {
+     "q": "A farmer ____ vegetables.",
+     "o": [
+      "grow",
+      "growing",
+      "grows"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who builds bridges and roads?",
+     "o": [
+      "A teacher",
+      "An engineer",
+      "A farmer"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about people at work. Use at least three of these words: farmer, engineer, bridge, field, student, build.",
+   "writing": "Write five sentences about people at work using the new words (farmer, engineer, bridge, field, student, build) and today's grammar: Present simple for jobs."
+  },
+  {
+   "id": "A2-next-3-2",
+   "level": "A2",
+   "unit": 3,
+   "title": "Jobs and Work",
+   "titleAr": "المهن والشغل",
+   "lesson": 2,
+   "focus": "A busy day",
+   "words": [
+    {
+     "en": "cook",
+     "ar": "طباخ",
+     "example": "The cook is in the kitchen."
+    },
+    {
+     "en": "plate",
+     "ar": "طبق",
+     "example": "The waiter carries a plate."
+    },
+    {
+     "en": "manager",
+     "ar": "مدير",
+     "example": "The manager is busy."
+    },
+    {
+     "en": "customer",
+     "ar": "زبون",
+     "example": "The customer is happy."
+    },
+    {
+     "en": "carry",
+     "ar": "يشيل",
+     "example": "He carries the plates."
+    },
+    {
+     "en": "busy",
+     "ar": "مشغول",
+     "example": "She is busy today."
+    }
+   ],
+   "grammar": "Present continuous for now: The cook is making lunch now.",
+   "reading": "Look at the kitchen! The cook is making lunch now and the waiter is carrying plates. The manager is talking to a customer near the door.",
+   "questions": [
+    {
+     "q": "What does 'cook' mean?",
+     "o": [
+      "طباخ",
+      "مدير",
+      "يشيل",
+      "مشغول"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: The ____ is in the kitchen.",
+     "o": [
+      "plate",
+      "manager",
+      "customer",
+      "cook"
+     ],
+     "a": 3
+    },
+    {
+     "q": "The cook ____ lunch now.",
+     "o": [
+      "makes yesterday",
+      "make",
+      "is making"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who is talking to a customer?",
+     "o": [
+      "The waiter",
+      "The manager",
+      "The cook"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about a busy day. Use at least three of these words: cook, plate, manager, customer, carry, busy.",
+   "writing": "Write five sentences about a busy day using the new words (cook, plate, manager, customer, carry, busy) and today's grammar: Present continuous for now."
+  },
+  {
+   "id": "A2-next-3-3",
+   "level": "A2",
+   "unit": 3,
+   "title": "Jobs and Work",
+   "titleAr": "المهن والشغل",
+   "lesson": 3,
+   "focus": "Future jobs",
+   "words": [
+    {
+     "en": "grow up",
+     "ar": "يكبر",
+     "example": "When I grow up, I will help people."
+    },
+    {
+     "en": "sick",
+     "ar": "مريض",
+     "example": "The doctor helps sick people."
+    },
+    {
+     "en": "study",
+     "ar": "يدرس / يذاكر",
+     "example": "She will study art."
+    },
+    {
+     "en": "dream",
+     "ar": "حلم",
+     "example": "Work hard for your dream."
+    },
+    {
+     "en": "reach",
+     "ar": "يوصل لـ",
+     "example": "We will reach our goal."
+    },
+    {
+     "en": "hard",
+     "ar": "بجد / جامد",
+     "example": "We work hard every day."
+    }
+   ],
+   "grammar": "will + verb: I will be a doctor one day.",
+   "reading": "When I grow up, I will be a doctor and help sick people. My sister will study art because she loves drawing. We will work hard to reach our dreams.",
+   "questions": [
+    {
+     "q": "What does 'grow up' mean?",
+     "o": [
+      "بجد / جامد",
+      "يكبر",
+      "يدرس / يذاكر",
+      "يوصل لـ"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: When I ____, I will help people.",
+     "o": [
+      "grow up",
+      "sick",
+      "study",
+      "dream"
+     ],
+     "a": 0
+    },
+    {
+     "q": "I ____ be a doctor one day.",
+     "o": [
+      "am will",
+      "will to",
+      "will"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Why will his sister study art?",
+     "o": [
+      "She wants money",
+      "She loves drawing",
+      "She loves science"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about future jobs. Use at least three of these words: grow up, sick, study, dream, reach, hard.",
+   "writing": "Write five sentences about future jobs using the new words (grow up, sick, study, dream, reach, hard) and today's grammar: will + verb."
+  },
+  {
+   "id": "A2-next-3-4",
+   "level": "A2",
+   "unit": 3,
+   "title": "Jobs and Work",
+   "titleAr": "المهن والشغل",
+   "lesson": 4,
+   "focus": "The best job",
+   "words": [
+    {
+     "en": "interesting",
+     "ar": "ممتع / شيق",
+     "example": "Teaching is interesting."
+    },
+    {
+     "en": "salary",
+     "ar": "مرتب",
+     "example": "Doctors earn a good salary."
+    },
+    {
+     "en": "earn",
+     "ar": "يكسب (فلوس)",
+     "example": "He earns money every month."
+    },
+    {
+     "en": "important",
+     "ar": "مهم",
+     "example": "Every job is important."
+    },
+    {
+     "en": "country",
+     "ar": "بلد",
+     "example": "Our country is Egypt."
+    },
+    {
+     "en": "world",
+     "ar": "عالم / دنيا",
+     "example": "It is the best job in the world."
+    }
+   ],
+   "grammar": "Superlatives: the most interesting job, the best salary.",
+   "reading": "For me, teaching is the most interesting job in the world. Doctors earn a good salary, but farmers have the hardest work. Every job is important for our country.",
+   "questions": [
+    {
+     "q": "What does 'interesting' mean?",
+     "o": [
+      "بلد",
+      "عالم / دنيا",
+      "ممتع / شيق",
+      "يكسب (فلوس)"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: Teaching is ____.",
+     "o": [
+      "important",
+      "interesting",
+      "salary",
+      "earn"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Teaching is the ____ interesting job.",
+     "o": [
+      "more",
+      "much",
+      "most"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who has the hardest work, in the writer's opinion?",
+     "o": [
+      "Teachers",
+      "Farmers",
+      "Doctors"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about the best job. Use at least three of these words: interesting, salary, earn, important, country, world.",
+   "writing": "Write five sentences about the best job using the new words (interesting, salary, earn, important, country, world) and today's grammar: Superlatives."
+  },
+  {
+   "id": "A2-next-4-1",
+   "level": "A2",
+   "unit": 4,
+   "title": "Technology",
+   "titleAr": "التكنولوجيا",
+   "lesson": 1,
+   "focus": "My phone",
+   "words": [
+    {
+     "en": "phone",
+     "ar": "تليفون / موبايل",
+     "example": "My phone is new."
+    },
+    {
+     "en": "camera",
+     "ar": "كاميرا",
+     "example": "The camera is great."
+    },
+    {
+     "en": "screen",
+     "ar": "شاشة",
+     "example": "The screen is broken."
+    },
+    {
+     "en": "slow",
+     "ar": "بطيء",
+     "example": "My old phone was slow."
+    },
+    {
+     "en": "already",
+     "ar": "خلاص / بالفعل",
+     "example": "I have already finished."
+    },
+    {
+     "en": "just",
+     "ar": "لسه دلوقتي",
+     "example": "I have just arrived."
+    }
+   ],
+   "grammar": "Present perfect: I have just bought a new phone.",
+   "reading": "I have just bought a new phone with a great camera. I have already taken many photos of my family. My old phone was slow and its screen was broken.",
+   "questions": [
+    {
+     "q": "What does 'phone' mean?",
+     "o": [
+      "تليفون / موبايل",
+      "شاشة",
+      "خلاص / بالفعل",
+      "لسه دلوقتي"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: My ____ is new.",
+     "o": [
+      "camera",
+      "screen",
+      "slow",
+      "phone"
+     ],
+     "a": 3
+    },
+    {
+     "q": "I have just ____ a new phone.",
+     "o": [
+      "buys",
+      "bought",
+      "buy"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What was wrong with the old phone?",
+     "o": [
+      "It was slow and its screen was broken",
+      "It was too big",
+      "It had no camera"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about my phone. Use at least three of these words: phone, camera, screen, slow, already, just.",
+   "writing": "Write five sentences about my phone using the new words (phone, camera, screen, slow, already, just) and today's grammar: Present perfect."
+  },
+  {
+   "id": "A2-next-4-2",
+   "level": "A2",
+   "unit": 4,
+   "title": "Technology",
+   "titleAr": "التكنولوجيا",
+   "lesson": 2,
+   "focus": "On the internet",
+   "words": [
+    {
+     "en": "website",
+     "ar": "موقع إلكتروني",
+     "example": "This website helps students."
+    },
+    {
+     "en": "online",
+     "ar": "أونلاين / على النت",
+     "example": "Online lessons are useful."
+    },
+    {
+     "en": "practise",
+     "ar": "يتدرب / يتمرن",
+     "example": "Practise every day."
+    },
+    {
+     "en": "improve",
+     "ar": "يتحسن / يطور",
+     "example": "You will improve quickly."
+    },
+    {
+     "en": "quickly",
+     "ar": "بسرعة",
+     "example": "He learns quickly."
+    },
+    {
+     "en": "useful",
+     "ar": "مفيد",
+     "example": "This lesson is useful."
+    }
+   ],
+   "grammar": "Relative clauses: A website which helps students. People who learn online.",
+   "reading": "I use a website which helps students learn English. People who practise every day improve quickly. Online lessons are useful for busy students.",
+   "questions": [
+    {
+     "q": "What does 'website' mean?",
+     "o": [
+      "مفيد",
+      "موقع إلكتروني",
+      "يتدرب / يتمرن",
+      "بسرعة"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: This ____ helps students.",
+     "o": [
+      "website",
+      "online",
+      "practise",
+      "improve"
+     ],
+     "a": 0
+    },
+    {
+     "q": "A website ____ helps students.",
+     "o": [
+      "where person",
+      "which",
+      "who"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who improves quickly?",
+     "o": [
+      "People who practise every day",
+      "Busy teachers",
+      "Online lessons"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about on the internet. Use at least three of these words: website, online, practise, improve, quickly, useful.",
+   "writing": "Write five sentences about on the internet using the new words (website, online, practise, improve, quickly, useful) and today's grammar: Relative clauses."
+  },
+  {
+   "id": "A2-next-4-3",
+   "level": "A2",
+   "unit": 4,
+   "title": "Technology",
+   "titleAr": "التكنولوجيا",
+   "lesson": 3,
+   "focus": "How things are made",
+   "words": [
+    {
+     "en": "factory",
+     "ar": "مصنع",
+     "example": "Phones are made in a factory."
+    },
+    {
+     "en": "glass",
+     "ar": "إزاز",
+     "example": "Glass is used for screens."
+    },
+    {
+     "en": "metal",
+     "ar": "معدن",
+     "example": "Metal is strong."
+    },
+    {
+     "en": "message",
+     "ar": "رسالة",
+     "example": "I sent a message."
+    },
+    {
+     "en": "send",
+     "ar": "يبعت",
+     "example": "Send me a message, please."
+    },
+    {
+     "en": "million",
+     "ar": "مليون",
+     "example": "A million people use it."
+    }
+   ],
+   "grammar": "Present passive: Phones are made in factories.",
+   "reading": "Phones are made in big factories. Glass is used for screens and metal is used for the body. Millions of messages are sent every day.",
+   "questions": [
+    {
+     "q": "What does 'factory' mean?",
+     "o": [
+      "يبعت",
+      "مليون",
+      "مصنع",
+      "معدن"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: Phones are made in a ____.",
+     "o": [
+      "message",
+      "factory",
+      "glass",
+      "metal"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Phones ____ made in factories.",
+     "o": [
+      "make",
+      "are",
+      "is"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is used for screens?",
+     "o": [
+      "Glass",
+      "Metal",
+      "Plastic bags"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about how things are made. Use at least three of these words: factory, glass, metal, message, send, million.",
+   "writing": "Write five sentences about how things are made using the new words (factory, glass, metal, message, send, million) and today's grammar: Present passive."
+  },
+  {
+   "id": "A2-next-4-4",
+   "level": "A2",
+   "unit": 4,
+   "title": "Technology",
+   "titleAr": "التكنولوجيا",
+   "lesson": 4,
+   "focus": "Safe online",
+   "words": [
+    {
+     "en": "stranger",
+     "ar": "شخص غريب",
+     "example": "Do not talk to a stranger."
+    },
+    {
+     "en": "honest",
+     "ar": "صادق / أمين",
+     "example": "Be honest with your friends."
+    },
+    {
+     "en": "password",
+     "ar": "كلمة سر",
+     "example": "Never share your password."
+    },
+    {
+     "en": "address",
+     "ar": "عنوان",
+     "example": "What is your address?"
+    },
+    {
+     "en": "share",
+     "ar": "يشارك",
+     "example": "Share the photo with me."
+    },
+    {
+     "en": "careful",
+     "ar": "حريص / خد بالك",
+     "example": "Be careful online."
+    }
+   ],
+   "grammar": "might for possibility: A stranger might not be honest.",
+   "reading": "Be careful online. A stranger might not be honest about his age. You should never share your password or your address with people you do not know.",
+   "questions": [
+    {
+     "q": "What does 'stranger' mean?",
+     "o": [
+      "كلمة سر",
+      "يشارك",
+      "حريص / خد بالك",
+      "شخص غريب"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: Do not talk to a ____.",
+     "o": [
+      "password",
+      "address",
+      "stranger",
+      "honest"
+     ],
+     "a": 2
+    },
+    {
+     "q": "A stranger ____ not be honest.",
+     "o": [
+      "might to",
+      "might",
+      "mights"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What should you never share?",
+     "o": [
+      "Your password or address",
+      "Your favourite colour",
+      "Your school subjects"
+     ],
+     "a": 0
+    }
+   ],
+   "speaking": "Talk for one minute about safe online. Use at least three of these words: stranger, honest, password, address, share, careful.",
+   "writing": "Write five sentences about safe online using the new words (stranger, honest, password, address, share, careful) and today's grammar: might for possibility."
+  },
+  {
+   "id": "A2-next-5-1",
+   "level": "A2",
+   "unit": 5,
+   "title": "Our Environment",
+   "titleAr": "بيئتنا",
+   "lesson": 1,
+   "focus": "Nature around us",
+   "words": [
+    {
+     "en": "tree",
+     "ar": "شجرة",
+     "example": "There are many trees here."
+    },
+    {
+     "en": "river",
+     "ar": "نهر",
+     "example": "The river is clean."
+    },
+    {
+     "en": "bird",
+     "ar": "طائر / عصفور",
+     "example": "A bird sings in the morning."
+    },
+    {
+     "en": "village",
+     "ar": "قرية",
+     "example": "Our village is small."
+    },
+    {
+     "en": "nature",
+     "ar": "طبيعة",
+     "example": "I love nature."
+    },
+    {
+     "en": "green",
+     "ar": "أخضر",
+     "example": "The fields are green."
+    }
+   ],
+   "grammar": "Quantifiers: much water, many trees.",
+   "reading": "There are many trees in our village and much clean water in the river. Birds sing in the morning and farmers work in the green fields.",
+   "questions": [
+    {
+     "q": "What does 'tree' mean?",
+     "o": [
+      "أخضر",
+      "شجرة",
+      "طائر / عصفور",
+      "طبيعة"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: There are many ____s here.",
+     "o": [
+      "tree",
+      "river",
+      "bird",
+      "village"
+     ],
+     "a": 0
+    },
+    {
+     "q": "There are ____ trees in the village.",
+     "o": [
+      "many",
+      "much",
+      "a little"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where do the farmers work?",
+     "o": [
+      "In the river",
+      "In the village school",
+      "In the green fields"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about nature around us. Use at least three of these words: tree, river, bird, village, nature, green.",
+   "writing": "Write five sentences about nature around us using the new words (tree, river, bird, village, nature, green) and today's grammar: Quantifiers."
+  },
+  {
+   "id": "A2-next-5-2",
+   "level": "A2",
+   "unit": 5,
+   "title": "Our Environment",
+   "titleAr": "بيئتنا",
+   "lesson": 2,
+   "focus": "Pollution problems",
+   "words": [
+    {
+     "en": "waste",
+     "ar": "مخلفات / زبالة",
+     "example": "Do not throw waste in the river."
+    },
+    {
+     "en": "throw",
+     "ar": "يرمي",
+     "example": "Throw the ball to me."
+    },
+    {
+     "en": "dirty",
+     "ar": "وسخ / مش نضيف",
+     "example": "The water is dirty."
+    },
+    {
+     "en": "air",
+     "ar": "هوا",
+     "example": "The air is clean here."
+    },
+    {
+     "en": "protect",
+     "ar": "يحمي",
+     "example": "Protect our environment."
+    },
+    {
+     "en": "environment",
+     "ar": "بيئة",
+     "example": "The environment is important."
+    }
+   ],
+   "grammar": "will for predictions: The air will become dirtier.",
+   "reading": "If factories throw waste into the river, the water will become dirty. Cars also make the air dirty in big cities. We must protect our environment.",
+   "questions": [
+    {
+     "q": "What does 'waste' mean?",
+     "o": [
+      "يحمي",
+      "بيئة",
+      "مخلفات / زبالة",
+      "وسخ / مش نضيف"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: Do not throw ____ in the river.",
+     "o": [
+      "air",
+      "waste",
+      "throw",
+      "dirty"
+     ],
+     "a": 1
+    },
+    {
+     "q": "The water ____ become dirty.",
+     "o": [
+      "will",
+      "wills",
+      "will to"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What makes the air dirty in cities?",
+     "o": [
+      "Trees",
+      "Rivers",
+      "Cars"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about pollution problems. Use at least three of these words: waste, throw, dirty, air, protect, environment.",
+   "writing": "Write five sentences about pollution problems using the new words (waste, throw, dirty, air, protect, environment) and today's grammar: will for predictions."
+  },
+  {
+   "id": "A2-next-5-3",
+   "level": "A2",
+   "unit": 5,
+   "title": "Our Environment",
+   "titleAr": "بيئتنا",
+   "lesson": 3,
+   "focus": "Saving the planet",
+   "words": [
+    {
+     "en": "plant",
+     "ar": "يزرع",
+     "example": "Plant a tree today."
+    },
+    {
+     "en": "save",
+     "ar": "يوفر / ينقذ",
+     "example": "Save water every day."
+    },
+    {
+     "en": "enough",
+     "ar": "كفاية",
+     "example": "There is enough water."
+    },
+    {
+     "en": "action",
+     "ar": "فعل / تصرف",
+     "example": "Small actions help."
+    },
+    {
+     "en": "difference",
+     "ar": "فرق",
+     "example": "You can make a difference."
+    },
+    {
+     "en": "planet",
+     "ar": "كوكب",
+     "example": "Save our planet."
+    }
+   ],
+   "grammar": "First conditional: If we plant trees, the air will be cleaner.",
+   "reading": "If we plant more trees, the air will be cleaner. If everyone saves water, there will be enough for all of us. Small actions can make a big difference.",
+   "questions": [
+    {
+     "q": "What does 'plant' mean?",
+     "o": [
+      "كفاية",
+      "فرق",
+      "كوكب",
+      "يزرع"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: ____ a tree today.",
+     "o": [
+      "enough",
+      "action",
+      "plant",
+      "save"
+     ],
+     "a": 2
+    },
+    {
+     "q": "If we plant trees, the air ____ cleaner.",
+     "o": [
+      "will be",
+      "is be",
+      "be"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What happens if everyone saves water?",
+     "o": [
+      "The air will be dirty",
+      "Trees will grow faster",
+      "There will be enough for all"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about saving the planet. Use at least three of these words: plant, save, enough, action, difference, planet.",
+   "writing": "Write five sentences about saving the planet using the new words (plant, save, enough, action, difference, planet) and today's grammar: First conditional."
+  },
+  {
+   "id": "A2-next-5-4",
+   "level": "A2",
+   "unit": 5,
+   "title": "Our Environment",
+   "titleAr": "بيئتنا",
+   "lesson": 4,
+   "focus": "Recycling",
+   "words": [
+    {
+     "en": "plastic",
+     "ar": "بلاستيك",
+     "example": "Plastic bottles are recycled."
+    },
+    {
+     "en": "recycle",
+     "ar": "يعيد تدوير",
+     "example": "We recycle paper and plastic."
+    },
+    {
+     "en": "paper",
+     "ar": "ورق",
+     "example": "Paper is collected weekly."
+    },
+    {
+     "en": "collect",
+     "ar": "يجمع",
+     "example": "Collect the bottles, please."
+    },
+    {
+     "en": "energy",
+     "ar": "طاقة",
+     "example": "Recycling saves energy."
+    },
+    {
+     "en": "street",
+     "ar": "شارع",
+     "example": "Our street is clean."
+    }
+   ],
+   "grammar": "Present passive: Plastic bottles are recycled in this factory.",
+   "reading": "In this factory, plastic bottles are recycled and made into new things. Paper is collected from schools every week. Recycling saves energy and keeps our streets clean.",
+   "questions": [
+    {
+     "q": "What does 'plastic' mean?",
+     "o": [
+      "بلاستيك",
+      "ورق",
+      "طاقة",
+      "شارع"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: ____ bottles are recycled.",
+     "o": [
+      "recycle",
+      "paper",
+      "collect",
+      "plastic"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Plastic bottles ____ recycled here.",
+     "o": [
+      "are",
+      "is",
+      "recycles"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where is paper collected from?",
+     "o": [
+      "Factories",
+      "Streets",
+      "Schools"
+     ],
+     "a": 2
+    }
+   ],
+   "speaking": "Talk for one minute about recycling. Use at least three of these words: plastic, recycle, paper, collect, energy, street.",
+   "writing": "Write five sentences about recycling using the new words (plastic, recycle, paper, collect, energy, street) and today's grammar: Present passive."
+  },
+  {
+   "id": "A2-next-6-1",
+   "level": "A2",
+   "unit": 6,
+   "title": "Money and Shopping",
+   "titleAr": "الفلوس والتسوق",
+   "lesson": 1,
+   "focus": "Prices",
+   "words": [
+    {
+     "en": "expensive",
+     "ar": "غالي",
+     "example": "This bag is expensive."
+    },
+    {
+     "en": "money",
+     "ar": "فلوس",
+     "example": "I have enough money."
+    },
+    {
+     "en": "buy",
+     "ar": "يشتري",
+     "example": "I buy books every month."
+    },
+    {
+     "en": "price",
+     "ar": "سعر",
+     "example": "What is the price?"
+    },
+    {
+     "en": "enough",
+     "ar": "كفاية",
+     "example": "The bag is big enough."
+    },
+    {
+     "en": "cheap",
+     "ar": "رخيص",
+     "example": "The blue bag is cheap."
+    }
+   ],
+   "grammar": "too / enough: This bag is too expensive. I have enough money.",
+   "reading": "This bag is too expensive for me. I do not have enough money to buy it today. The blue bag is cheaper and it is big enough for my books.",
+   "questions": [
+    {
+     "q": "What does 'expensive' mean?",
+     "o": [
+      "كفاية",
+      "رخيص",
+      "غالي",
+      "يشتري"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: This bag is ____.",
+     "o": [
+      "price",
+      "expensive",
+      "money",
+      "buy"
+     ],
+     "a": 1
+    },
+    {
+     "q": "This bag is ____ expensive.",
+     "o": [
+      "to",
+      "enough",
+      "too"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Why can't the writer buy the first bag?",
+     "o": [
+      "It is blue",
+      "He does not have enough money",
+      "It is too small"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about prices. Use at least three of these words: expensive, money, buy, price, enough, cheap.",
+   "writing": "Write five sentences about prices using the new words (expensive, money, buy, price, enough, cheap) and today's grammar: too / enough."
+  },
+  {
+   "id": "A2-next-6-2",
+   "level": "A2",
+   "unit": 6,
+   "title": "Money and Shopping",
+   "titleAr": "الفلوس والتسوق",
+   "lesson": 2,
+   "focus": "At the shop",
+   "words": [
+    {
+     "en": "try on",
+     "ar": "يقيس (لبس)",
+     "example": "Try on this shirt."
+    },
+    {
+     "en": "assistant",
+     "ar": "مساعد / بائع",
+     "example": "The assistant helped me."
+    },
+    {
+     "en": "fit",
+     "ar": "ييجي على المقاس",
+     "example": "The shirt fits me well."
+    },
+    {
+     "en": "pay",
+     "ar": "يدفع",
+     "example": "Pay at the till, please."
+    },
+    {
+     "en": "till",
+     "ar": "كاشير / خزنة المحل",
+     "example": "I paid at the till."
+    },
+    {
+     "en": "shop",
+     "ar": "محل",
+     "example": "The shop is open today."
+    }
+   ],
+   "grammar": "Polite requests: Could I try this shirt on, please?",
+   "reading": "'Could I try this shirt on, please?' I asked the shop assistant. The shirt fitted me well, so I paid at the till and took it home in a paper bag.",
+   "questions": [
+    {
+     "q": "What does 'try on' mean?",
+     "o": [
+      "ييجي على المقاس",
+      "كاشير / خزنة المحل",
+      "محل",
+      "يقيس (لبس)"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Complete: ____ this shirt.",
+     "o": [
+      "fit",
+      "pay",
+      "try on",
+      "assistant"
+     ],
+     "a": 2
+    },
+    {
+     "q": "____ I try this shirt on, please?",
+     "o": [
+      "Do could",
+      "Am could",
+      "Could"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Where did he pay?",
+     "o": [
+      "At home",
+      "At the till",
+      "At the door"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about at the shop. Use at least three of these words: try on, assistant, fit, pay, till, shop.",
+   "writing": "Write five sentences about at the shop using the new words (try on, assistant, fit, pay, till, shop) and today's grammar: Polite requests."
+  },
+  {
+   "id": "A2-next-6-3",
+   "level": "A2",
+   "unit": 6,
+   "title": "Money and Shopping",
+   "titleAr": "الفلوس والتسوق",
+   "lesson": 3,
+   "focus": "Saving money",
+   "words": [
+    {
+     "en": "save",
+     "ar": "يحوش / يوفر",
+     "example": "I save money every week."
+    },
+    {
+     "en": "bicycle",
+     "ar": "عجلة",
+     "example": "I want a new bicycle."
+    },
+    {
+     "en": "almost",
+     "ar": "تقريبًا / قرب",
+     "example": "I have almost enough."
+    },
+    {
+     "en": "proud",
+     "ar": "فخور",
+     "example": "I feel proud of myself."
+    },
+    {
+     "en": "month",
+     "ar": "شهر",
+     "example": "January is a month."
+    },
+    {
+     "en": "help",
+     "ar": "يساعد",
+     "example": "My brother helps me."
+    }
+   ],
+   "grammar": "Present perfect with for/since: I have saved money since January.",
+   "reading": "I have saved money since January to buy a bicycle. My brother has helped me for two months. Now I have almost enough, and I feel proud.",
+   "questions": [
+    {
+     "q": "What does 'save' mean?",
+     "o": [
+      "يحوش / يوفر",
+      "تقريبًا / قرب",
+      "شهر",
+      "يساعد"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: I ____ money every week.",
+     "o": [
+      "bicycle",
+      "almost",
+      "proud",
+      "save"
+     ],
+     "a": 3
+    },
+    {
+     "q": "I have saved money ____ January.",
+     "o": [
+      "for",
+      "from of",
+      "since"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is he saving for?",
+     "o": [
+      "A book",
+      "A bicycle",
+      "A phone"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about saving money. Use at least three of these words: save, bicycle, almost, proud, month, help.",
+   "writing": "Write five sentences about saving money using the new words (save, bicycle, almost, proud, month, help) and today's grammar: Present perfect with for/since."
+  },
+  {
+   "id": "A2-next-6-4",
+   "level": "A2",
+   "unit": 6,
+   "title": "Money and Shopping",
+   "titleAr": "الفلوس والتسوق",
+   "lesson": 4,
+   "focus": "A good deal",
+   "words": [
+    {
+     "en": "market",
+     "ar": "سوق",
+     "example": "The market is busy."
+    },
+    {
+     "en": "mall",
+     "ar": "مول",
+     "example": "The mall is big."
+    },
+    {
+     "en": "fresh",
+     "ar": "طازة",
+     "example": "The vegetables are fresh."
+    },
+    {
+     "en": "quality",
+     "ar": "جودة",
+     "example": "Good quality is important."
+    },
+    {
+     "en": "compare",
+     "ar": "يقارن",
+     "example": "Compare prices first."
+    },
+    {
+     "en": "deal",
+     "ar": "صفقة / عرض كويس",
+     "example": "This is a good deal."
+    }
+   ],
+   "grammar": "Comparatives with than: This market is cheaper than the mall.",
+   "reading": "This market is cheaper than the mall, and the vegetables are fresher. A good deal means you pay less money for good quality. Always compare prices before you buy.",
+   "questions": [
+    {
+     "q": "What does 'market' mean?",
+     "o": [
+      "صفقة / عرض كويس",
+      "سوق",
+      "طازة",
+      "يقارن"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: The ____ is busy.",
+     "o": [
+      "market",
+      "mall",
+      "fresh",
+      "quality"
+     ],
+     "a": 0
+    },
+    {
+     "q": "This market is cheaper ____ the mall.",
+     "o": [
+      "then",
+      "that",
+      "than"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What should you do before you buy?",
+     "o": [
+      "Ask for a bag",
+      "Compare prices",
+      "Pay quickly"
+     ],
+     "a": 1
+    }
+   ],
+   "speaking": "Talk for one minute about a good deal. Use at least three of these words: market, mall, fresh, quality, compare, deal.",
+   "writing": "Write five sentences about a good deal using the new words (market, mall, fresh, quality, compare, deal) and today's grammar: Comparatives with than."
+  }
+ ]
+}

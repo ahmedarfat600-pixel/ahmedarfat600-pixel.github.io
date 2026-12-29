@@ -1,0 +1,505 @@
+[
+ {
+  "u": 1,
+  "l": "3",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"Digital tools you use daily\"",
+  "words": 90,
+  "model": [
+   "I use many digital devices every day to achieve my tasks. First, I always do my homework on the computer. I use the keyboard to write my assignments. It is used for writing and typing. I also use the mouse to move around the screen and click on things. When I watch videos or listen to music, I use my headphones or speakers. Sometimes, I use the microphone to record a presentation for class. At the end of the day, I print my homework using the printer. It's super helpful !"
+  ],
+  "sb": "56",
+  "section": "General Exercises on Lesson 3",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 1,
+  "l": "5-6",
+  "prompt": "Write an email of (80 - 100) words to your friend Alaa about technology. Your name is Ayat and your email address is ayat@gmail.com. Your friend's email address is alaa@gmail.com.",
+  "words": "80-100",
+  "model": [],
+  "sb": "63",
+  "section": "Practice",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 1,
+  "l": "5-6",
+  "prompt": "Write an email of NINETY (90) words. To your friend Adam about your favorite devices when using technology. Your name is Ahmed and your email address is ahmedsamy@gmail.com. Your friend's email address adam20@gmail.com.",
+  "words": 90,
+  "model": [
+   "To : adam20@gmail.com",
+   "From : ahmedsamy@gmail.com",
+   "About : Your favorite devices",
+   "Dear Adam,",
+   "I'm so happy to write this email to you. How are you ?",
+   "I want to tell you about my favorite devices. The mobile is my favorite device. I can use it to communicate with my friends. Also, I search for information and look up new words. During my free time, I can play some games or send messages to my friends. Can you tell me about your favorite device? See you soon.",
+   "yours,",
+   "Ahmed"
+  ],
+  "sb": "64",
+  "section": "General Exercises on Lessons 5&6",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 1,
+  "l": "R",
+  "prompt": "Write an email of NINETY (90) words: To your friend Ehab about digital devices. Your name is Samy and your email address is samysaleh@yahoo.com. Your friend's email address is ehabpop@yahoo.com.",
+  "words": 90,
+  "model": [
+   "To : ehabpop@yahoo.com",
+   "From : samysaleh@yahoo.com",
+   "Subject : Digital devices",
+   "Dear Ehab,",
+   "I'm so happy to write this email to you. How are you?",
+   "I want to tell you about digital devices I use during my day. I always use my computer to do my homework using the keyboard. I also listen to music using my headphones or speakers. I enjoy my lessons when my teachers use the smartboards in class. Tell me about your digital devices. See you soon.",
+   "yours,",
+   "Samy"
+  ],
+  "sb": "73",
+  "section": "Sample Test 1 - On Unit 1",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 1,
+  "l": "R",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"Life in a digital world\"",
+  "words": 90,
+  "model": [],
+  "sb": "76",
+  "section": "Sample Test 2 - On Unit 1",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 1,
+  "l": "R",
+  "prompt": "Write a short paragraph of FOUR (4) sentences on: \"My daily routine\"",
+  "words": 0,
+  "model": [],
+  "sb": "77",
+  "section": "Sample Test for Al-Azhar students - On Unit 1",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 2,
+  "l": "1-2",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"Your favorite learning style\"",
+  "words": 90,
+  "model": [
+   "There are different learning styles. There are three famous styles. They are visual, auditory and kinesthetic. Visual learners like learning by seeing things such as reading and looking at pictures. Auditory learners prefer learning by hearing information. My favorite style is kinesthetic. Kinesthetic learners learn best by moving and touching. You should understand your learning style to study better. You can choose the right method that makes learning easier and more enjoyable."
+  ],
+  "sb": "97",
+  "section": "Unit 2 - General Exercises on Lessons 1 & 2",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 2,
+  "l": "5-6",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"Learning plans\"",
+  "words": 90,
+  "model": [
+   "It's important to have a clear plan for learning. It helps you to save time and benefit from your time. You should choose the right place and right time for learning. You can start by writing a to-do-list to know what to focus on. You can use colorful folders to keep your subjects organized. You can try to study at the same place. It helps you to focus a lot."
+  ],
+  "sb": "112",
+  "section": "Unit 2 - General Exercises on Lessons 5 & 6 (SB, AB & Previous Exams)",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 2,
+  "l": "R",
+  "prompt": "Write an email of NINETY (90) words: To your friend Nada about your study plan. Your name is Yara and your email address is yara@yahoo.com. Your friend's email address is nada20@yahoo.com.",
+  "words": 90,
+  "model": [
+   "To : nada20@yahoo.com",
+   "From : yara@yahoo.com",
+   "subject : Your study plan",
+   "Dear Nada,",
+   "I'm pleased to write this email to you. How are you ?",
+   "I always try to follow a good study plan. I study every day after school. First, I do my homework. Then, I read my lessons. I spend time on difficult subjects like maths and science. I also take short breaks to rest. On weekends, I revise everything I learned all week. Write to me soon.",
+   "yours,",
+   "Yara"
+  ],
+  "sb": "120",
+  "section": "Sample Test 3 - On Unit 2",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 2,
+  "l": "R",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"How teamwork develops your skills\"",
+  "words": 90,
+  "model": [],
+  "sb": "123",
+  "section": "Sample Test 4 - On Unit 2",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 2,
+  "l": "R",
+  "prompt": "Write a short paragraph of FOUR (4) sentences on: \"Your favorite learning style\"",
+  "words": 0,
+  "model": [],
+  "sb": "124",
+  "section": "Al-Azhar Sample Test - On Unit 2",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"A famous Egyptian person you admire\"",
+  "words": 90,
+  "model": [
+   "There are many Egyptian heroes. Dr. Samira Moussa is a true heroine. She inspired a lot of people. She was born in 1917 with a great love for science. She studied physics and became one of the first Egyptian women to get a PhD in Atomic Radiation. Dr. Samira wanted to help her community and use science for peace and improve people's lives. She taught in Cairo University and traveled to the USA to complete her research. Sadly, she died in a car accident in 1952."
+  ],
+  "sb": "143",
+  "section": "General Exercises on Lessons 1&2 - SB, AB & Previous Exams",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"Your role model\"",
+  "words": 90,
+  "model": [
+   "My favorite role model is Dr. Gamal Hemdan. He was a famous Egyptian geographer and writer. He was born in 1928 in Qalyubia in Egypt. He studied geography at Cairo University. He got his PhD from a university in England. He wasn't only a scientist but also a deep thinker. Dr. Gamal wrote many books. His famous book is \"The personality of Egypt\". Dr. Gamal won many awards. He was known for his strong ideas."
+  ],
+  "sb": "150",
+  "section": "General Exercises on Lesson 3 - EL-MOASSER Exercises",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "prompt": "Write a biography of NINETY (90) words on: \"Dr. Mohamed Ghoniem\"",
+  "words": 90,
+  "model": [
+   "Dr. Mohamed Ghoniem is a very famous Egyptian doctor. He is a determined and kind doctor. He worked hard to help people with kidney diseases. He had a lot of achievements as he developed new methods for kidney transplants. He was brave as he worked in difficult situations. Dr. Ghoniem showed us that one person can make a big difference when they care about and love their work. He teaches us that true heroes are those who help people and their communities."
+  ],
+  "sb": "160",
+  "section": "General Exercises on Lessons 5&6 - SB, AB & Previous Exams",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "prompt": "Write an email of NINETY (90) words:\nTo your friend Abdelrahman about a famous scientist. Your name is Akef and your email address is akef@gmail.com. Your friend's email address is abdelrahman@gmail.com.",
+  "words": 90,
+  "model": [
+   "To : abdelrahman@gmail.com",
+   "From : akef@gmail.com",
+   "Subject : A famous scientist",
+   "Dear Abdelrahman,",
+   "I'm pleased to send this email to you. How are you ?",
+   "I'm going to talk about a famous Egyptian scientist. He is Dr. Ahmed Zewail. He was born in 1946 and died in 2016. He studied science and became very successful. He won the Nobel Prize in chemistry in 1999. He discovered important things about atoms. He is a great role model for young people."
+  ],
+  "sb": "168",
+  "section": "Sample Test 5 - On Unit 3",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "prompt": "Write a paragraph of NINETY (90) words on: \"Your role model in life\"",
+  "words": 90,
+  "model": [],
+  "sb": "171",
+  "section": "Sample Test 6 - On Unit 3",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "3",
+  "prompt": "Write a short paragraph of FOUR (4) sentences on: \"A famous Egyptian person you admire\"",
+  "words": 4,
+  "model": [],
+  "sb": "172",
+  "section": "Sample Test for Al-Azhar students - On Unit 3",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "R",
+  "prompt": "Writing an email:\nImagine you are having some trouble understanding a topic in your class. Write an email to your teacher of (80-100) words, explaining your difficulty and asking for help.\nTo write an email: Add a clear subject line - Add a polite greeting - Mention the topic you find it difficult - Explain why you are finding it difficult - Ask for suggestions or resources that might help - Add a polite closing",
+  "words": 90,
+  "model": [],
+  "sb": "174",
+  "section": "Review 1 - General Exercises on Review 1 - Lesson 1 - 4. Writing an email",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 3,
+  "l": "R",
+  "prompt": "Writing a Short Biography:\nChoose someone you admire who shows great courage or determination. In your notebook, write a short biography of (80-100) words. You can use the following ideas: their names and what they are known for - why you consider them a role model and how they inspire you",
+  "words": 90,
+  "model": [],
+  "sb": "176",
+  "section": "Review 1 - General Exercises on Review 1 - Lesson 2 - 6. Writing a Short Biography",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 4,
+  "l": "1-2",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"A problem you made\"",
+  "words": 90,
+  "model": [],
+  "sb": "192",
+  "section": "Unit 4 - General Exercises on Lessons 1&2 - 3. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 4,
+  "l": "3",
+  "prompt": "Write a paragraph of NINETY(90) words on:\n\"A difficult situation you faced\"",
+  "words": 90,
+  "model": [],
+  "sb": "199",
+  "section": "Unit 4 - General Exercises on Lesson 3 - EL-MOASSER Exercises - 4. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 4,
+  "l": "5-6",
+  "prompt": "Write a blog post of (80 - 100) words about a problem you faced including some advice.",
+  "words": 90,
+  "model": [],
+  "sb": "205",
+  "section": "Unit 4 - Lessons 5&6 - Writing Skill - B Punctuation Marks - A blog post - 2. Practice",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 4,
+  "l": "5-6",
+  "prompt": "Write a blog post of NINETY (90) words on:\n\"A smart choice you made\"",
+  "words": 90,
+  "model": [
+   "Last year, I made a smart choice to study a little every day. Before that, I used to study only before exams. I was always tired and worried. But when I started studying daily, I understood my lessons better. I also had more time to ask my teacher questions. In the exams, I got high marks and felt proud. It was a smart choice that helped me a lot."
+  ],
+  "sb": "206",
+  "section": "Unit 4 - General Exercises on Lessons 5&6 - EL-MOASSER Exercises - 3. Write a blog post",
+  "src": "El-Moasser Prep 1 - 2027 T1",
+  "msrc": "Answers of Topics p363"
+ },
+ {
+  "u": 4,
+  "l": "5-6",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"A bad choice you made\"",
+  "words": 90,
+  "model": [
+   "Last month, I made a bad choice. I stayed up very late playing video games and didn't study for my English exam. The next day, I was very tired and I didn't do well in the test. I felt sad and my teacher wasn't happy. I learned that playing too much and not studying is a bad idea. Now, I try to sleep early and study first. This helps me do better at school."
+  ],
+  "sb": "215",
+  "section": "Sample Test 7 - On Unit 4 - 8. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1",
+  "msrc": "Answers of Topics p364"
+ },
+ {
+  "u": 4,
+  "l": "5-6",
+  "prompt": "Write a paragraph of NINETY(90) words on:\n\"A difficult situation you faced\"",
+  "words": 90,
+  "model": [],
+  "sb": "218",
+  "section": "Sample Test 8 - On Unit 4 - 8. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 4,
+  "l": "5-6",
+  "prompt": "Write a short paragraph of FOUR (4) sentences on:\n\"My daily routine\"",
+  "words": 40,
+  "model": [],
+  "sb": "219",
+  "section": "Sample Test for Al-Azhar students - On Unit 4 - 6. Write a short paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 5,
+  "l": "1-2",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"Your dream goal\"",
+  "words": 90,
+  "model": [
+   "I want to have a special future. I dream of becoming a graphic designer. I enjoy drawing using technology. I joined a free art program in my city. I set a new goal to design my own business. Every step brings me closer to my future. To achieve your goal in the future, you should work hard and improve your skills."
+  ],
+  "sb": "236",
+  "section": "Unit 5 - General Exercises on Lessons 1&2 - 3. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1",
+  "msrc": "Answers of Topics - printed 364 (Unit 5, Lessons 1&2 \"Your dream goal\")"
+ },
+ {
+  "u": 5,
+  "l": "3",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"Your plans for the future\"",
+  "words": 90,
+  "model": [
+   "I always think about my future career. I wish to find a profession that matches my talent and makes me happy. I want to become a doctor one day. I know that I need a good education to reach my dream. After school, I will go to university to study medicine. I will also need training in hospitals to learn how to look after patients. I will work hard to achieve my goals. I believe that if I study well and practise a lot, I will make my dreams come true."
+  ],
+  "msrc": "Answers of Topics - printed 364 (Unit 5, Lesson 3 \"Your plans for the future\")",
+  "sb": "242",
+  "section": "Unit 5 - Lesson 3 - General Exercises - Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 5,
+  "l": "5-6",
+  "prompt": "Write a review of NINETY (90) words on:\n\"Your dream job\"",
+  "words": 90,
+  "model": [
+   "My dream job is to be an engineer. I want to build bridges and tall buildings. I love math and science and I enjoy solving problems. Engineers help make the world better. I'll study hard to become a good engineer in the future. My father encourages me to study engineering. To achieve my dream I should study hard."
+  ],
+  "msrc": "Answers of Topics - printed 364 (Unit 5, Lessons 5&6 \"Your dream job\")",
+  "sb": "251",
+  "section": "Unit 5 - Lessons 5 & 6 - General Exercises - 3. Write a review",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 5,
+  "l": "R",
+  "prompt": "Write a biography of NINETY (90) words on:\n\"A famous person who inspires you\"",
+  "words": 90,
+  "model": [
+   "Mohammed Salah is a famous person that inspires me. I admire him so much. He is a talented player. He is kind and helpful to others. He does his best to achieve his goals. He doesn't waste time and practices well. He scored many goals and won many prizes. I hope to be like him one day."
+  ],
+  "msrc": "Answers of Topics - printed 364 (Sample Test 9 on Unit 5 \"A famous person who inspires you\")",
+  "sb": "259",
+  "section": "Sample Test 9 - On Unit 5 - 8. Write a biography",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 5,
+  "l": "R",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"Your Dream Holiday\"",
+  "words": 90,
+  "model": [],
+  "sb": "262",
+  "section": "Sample Test 10 - On Unit 5 - 8. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 5,
+  "l": "R",
+  "prompt": "Write a short paragraph of FOUR (4) sentences on:\n\"Your dream profession\"",
+  "words": 40,
+  "model": [],
+  "sb": "263",
+  "section": "Sample Test for Al-Azhar students - On Unit 5 - 6. Write a short paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 5,
+  "l": "5-6",
+  "prompt": "Write a review of (80 - 100) words about your dream job.",
+  "words": 90,
+  "model": [
+   "My dream job is to become a doctor. I like to help sick people get better. Doctors save lives and give hope to sick people.",
+   "There are many good sides of being a doctor. Doctors help a lot of patients every day and make them healthy. It's a very important job.",
+   "However, being a doctor is not easy. It takes many years of studying and hard work. Doctors often work all the time even at night or during holidays.",
+   "I believe that the good sides of the job are stronger than the hard sides."
+  ],
+  "msrc": "Book's own model review printed on page 248 (Writing Skill)",
+  "sb": "249",
+  "section": "Unit 5 - Lessons 5 & 6 - Writing Skill - Practice - Write a review",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "1-2",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"The qualities of a good citizen\"",
+  "words": 90,
+  "model": [
+   "Everyone is part of a community and a citizen of the world. A global citizen must follow the rules that keep us safe. He keeps his environment clean and saves electricity to protect his planet.",
+   "Being a global citizen means showing respect to everyone and working together in peace. It's also important to be fair and respect different cultures. A global citizen should have the ability to solve problems and improve his community."
+  ],
+  "msrc": "Answers of Topics - printed 364 (Unit 6, Lessons 1&2 \"The qualities of a good citizen\")",
+  "sb": "280",
+  "section": "Unit 6 - Lessons 1 & 2 - General Exercises - 3. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "3",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"How to save the environment\"",
+  "words": 90,
+  "model": [
+   "We have a global responsibility to protect our environment. We mustn't throw rubbish into the seas or leave plastic on the beaches to help sea animals. Water pollution has a terrible impact on sea life and water quality. We should encourage people to plant more trees. Also, we should encourage students to keep their schools clean and save electricity."
+  ],
+  "msrc": "Answers of Topics - printed 364 (Unit 6, Lesson 3 \"How to save the environment\")",
+  "sb": "287",
+  "section": "Unit 6 - Lesson 3 - General Exercises - 3. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "5-6",
+  "prompt": "Write a social media post of (80 - 100) words about being a global citizen.",
+  "words": 90,
+  "model": [],
+  "sb": "292",
+  "section": "Unit 6 - Lessons 5 & 6 - Pop Quiz on Writing Skill",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "5-6",
+  "prompt": "Write a social media post of NINETY (90) words on:\n\"The importance of following rules\"",
+  "words": 90,
+  "model": [
+   "Rules are important in our life. They help us stay safe and organized. At school, we follow rules to learn well and respect our teacher and friends. On the road, traffic rules protect us from accidents. At home, rules help us live happily with our family. When we follow rules, people trust us and we become good citizens. So, we must always follow rules to make our world a better place."
+  ],
+  "msrc": "Answers of Topics - printed 364 (Unit 6, Lessons 5&6 \"The importance of following rules\")",
+  "sb": "293",
+  "section": "Unit 6 - Lessons 5 & 6 - General Exercises - 4. Write a social media post",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "R",
+  "prompt": "Write a social media post of NINETY (90) words on:\n\"Teamwork\"",
+  "words": 90,
+  "model": [
+   "Teamwork is when people work together to reach a goal. It is important because it helps us do things faster and better. In a team, everyone has a role and each person helps the others. We learn to listen, share ideas, and solve problems together. Teamwork is used in schools, sports, and jobs. When we work as a team, we feel happy and proud. Teamwork makes us stronger."
+  ],
+  "msrc": "Answers of Topics - printed 364 (Sample Test 11 on Unit 6 \"Teamwork\")",
+  "sb": "301",
+  "section": "Sample Test 11 - On Unit 6 - 8. Write a social media post",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "R",
+  "prompt": "Write a paragraph of NINETY (90) words on:\n\"Protecting oceans\"",
+  "words": 90,
+  "model": [],
+  "sb": "304",
+  "section": "Sample Test 12 - On Unit 6 - 8. Write a paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "R",
+  "prompt": "Write a short paragraph of FOUR (4) sentences on:\n\"A global citizen\"",
+  "words": 40,
+  "model": [],
+  "sb": "305",
+  "section": "Sample Test for Al-Azhar students - On Unit 6 - 6. Write a short paragraph",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "R",
+  "prompt": "Write an email of (80 - 100) words to a friend about your dream job.",
+  "words": 90,
+  "model": [],
+  "sb": "308",
+  "section": "Review 2 - Lesson 1 - Reading - Writing an Email",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ },
+ {
+  "u": 6,
+  "l": "R",
+  "prompt": "Choose a person who has made a significant positive impact on your life. Write a biography of (80 - 100) words.",
+  "words": 90,
+  "model": [],
+  "sb": "309",
+  "section": "Review 2 - Lesson 2 - Writing a Short Biography",
+  "src": "El-Moasser Prep 1 - 2027 T1"
+ }
+]
