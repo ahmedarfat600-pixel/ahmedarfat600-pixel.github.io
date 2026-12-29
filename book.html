@@ -88,7 +88,7 @@ var SRC={
   prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
   prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4-moasser.json'},
   prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
-  prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
+  prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6-moasser.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
 };
 var LABELS={q:'أسئلة الاختيار',t:'تمارين مكتوبة',p:'قطع',w:'كتابة',v:'كلمات'};
 var FILES={};(function(){var m=SRC[G]||{};Object.keys(LABELS).forEach(function(k){if(m[k])FILES[k]={file:'/'+m[k],label:LABELS[k]}})})();
@@ -258,6 +258,46 @@ function counts(rows){
   return {per:per,order:order};
 }
 var renderSeq=0;
+/* v1243: two joins the book side specified, done once on the merged file.
+   - a listening question reaches its script by u plus the question row's section prefix (works for
+     General Exercises, where that resolves to unit plus lesson, and for sample tests, whose section
+     is the test's own name).
+   - a writing prompt with model_sb reaches the book's model by u plus model_sb plus topic. */
+var SCRIPTIDX=null, MODELIDX=null, JOINREADY=false;
+function normSec(x){return String(x||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()}
+function loadJoins(){
+  if(JOINREADY) return Promise.resolve();
+  JOINREADY=true;
+  var pf=fetch('/elmoasser-passages-p6-moasser.json').then(function(r){return r.json()}).catch(function(){return []});
+  var mf=fetch('/elmoasser-writing-models-p6.json').then(function(r){return r.json()}).catch(function(){return {models:[]}});
+  return Promise.all([pf,mf]).then(function(res){
+    var ps=Array.isArray(res[0])?res[0]:((res[0]&&res[0].passages)||[]);
+    var ms=(res[1]&&res[1].models)||[];
+    SCRIPTIDX=ps.filter(function(p){return /listen/i.test(String(p.section||'')+String(p.t||''))||/script/i.test(String(p.t||''))});
+    MODELIDX=ms;
+  });
+}
+function scriptsFor(r){
+  if(!SCRIPTIDX) return [];
+  /* only a listening item gets a script: a vocabulary MCQ sitting in the same section must not
+     sprout a «اقرأ نص الاستماع» button */
+  if(!/listen/i.test(String(r.q||'')+' '+String(r.tag||'')+' '+String(r.section||''))) return [];
+  var sec=normSec(r.section);
+  return SCRIPTIDX.filter(function(p){
+    if(String(p.u)!==String(r.u)) return false;
+    var ps=normSec(p.section);
+    if(!ps) return false;
+    return sec.indexOf(ps)===0||ps.indexOf(sec)===0;
+  });
+}
+function modelFor(r){
+  if(!MODELIDX||!r.model_sb) return null;
+  var t=normSec(r.model_title||'');
+  var cands=MODELIDX.filter(function(m){return String(m.u)===String(r.u)&&String(m.sb)===String(r.model_sb)});
+  if(cands.length<=1) return cands[0]||null;
+  var hit=cands.filter(function(m){return normSec(m.topic)&&t&&(t.indexOf(normSec(m.topic))>=0||normSec(m.topic).indexOf(t)>=0)});
+  return hit[0]||cands[0];
+}
 function render(){
   var mine=++renderSeq;
   var pre=(cur==='v')?gradeList():Promise.resolve(null);
@@ -358,8 +398,17 @@ function render(){
            state as a plain fact about the book shows nothing rather than a guess. */
         var pupil=pupilNote(r);
         var noteHtml=pupil?('<div class="meta" style="opacity:.85">'+esc(pupil)+'</div>'):'';
-        var modelHtml='';
-        return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+
+        /* the script the question listens to, opened from where the pupil meets the question */
+        var sc=scriptsFor(r);
+        var scHtml=sc.length?('<div style="margin-top:8px"><button type="button" class="scriptbtn" style="font:inherit;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit">اقرأ نص الاستماع</button>'+
+          sc.map(function(p){return '<div class="scriptbox" hidden style="margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:9px 11px"><div class="meta">'+esc(p.t||'')+(p.sb?' · صفحة '+esc(p.sb):'')+'</div>'+
+            arr(p.x).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
+            arr(p.tr).map(function(x){return '<p class="ar" style="margin:4px 0 0;color:var(--mut)">'+esc(x)+'</p>'}).join('')+'</div>'}).join('')+'</div>'):'';
+        var mm=modelFor(r);
+        var modelHtml=mm?('<div style="margin-top:8px;border:1px solid var(--acc);border-radius:10px;padding:9px 11px"><div class="meta" style="font-weight:700">نموذج الإجابة من الكتاب'+(mm.sb?' · صفحة '+esc(mm.sb):'')+'</div>'+
+          arr(mm.model).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
+          (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
+        return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
@@ -415,8 +464,14 @@ document.getElementById('tabs').addEventListener('click',function(e){
   [].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.className=(x.getAttribute('data-k')===cur?'on':'')});
   render();
 });
+document.getElementById('out').addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.scriptbtn'):null; if(!b) return;
+  var box=b.parentNode; [].forEach.call(box.querySelectorAll('.scriptbox'),function(x){x.hidden=!x.hidden});
+  b.textContent=box_hidden(box)?'اقرأ نص الاستماع':'اخفي نص الاستماع';
+});
+function box_hidden(box){var x=box.querySelector('.scriptbox');return x?x.hidden:true}
 document.querySelector('.tabs button').className='on';
-render();
+if(MGFILE){loadJoins().then(function(){render()})}else{render()}
 </script>
 <script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
 </body></html>
