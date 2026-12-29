@@ -484,7 +484,12 @@ document.getElementById('tabs').addEventListener('click',function(e){
 document.getElementById('out').addEventListener('click',function(e){
   var b=e.target.closest?e.target.closest('.scriptbtn'):null; if(!b) return;
   var box=b.parentNode; [].forEach.call(box.querySelectorAll('.scriptbox'),function(x){x.hidden=!x.hidden});
-  b.textContent=box_hidden(box)?'اقرأ نص الاستماع':'اخفي نص الاستماع';
+  /* v1248: the label says what the thing is - a listening script or the lesson's reading text */
+  var open=!box_hidden(box);
+  var isText=/نص الدرس/.test(b.getAttribute('data-label')||'')||/نص الدرس/.test(b.textContent);
+  b.setAttribute('data-label',b.getAttribute('data-label')||b.textContent.trim());
+  b.textContent=(isText?'نص الدرس':'نص الاستماع');
+  b.textContent=open?('اخفي '+b.textContent):('اقرأ '+b.textContent);
 });
 function box_hidden(box){var x=box.querySelector('.scriptbox');return x?x.hidden:true}
 document.querySelector('.tabs button').className='on';
