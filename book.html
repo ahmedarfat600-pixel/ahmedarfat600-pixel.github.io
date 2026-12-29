@@ -218,7 +218,7 @@ function load(k){
   if(D[k]) return Promise.resolve(D[k]);
   return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){
     var rows=(Array.isArray(d)?d:(d.items||d.rows||d.passages||d.words||[])).map(normRow);
-    if(MGFILE){
+    if(MGFILE&&FILES[k]&&FILES[k].file===MGFILE){
       /* one file, two tabs. The split rule is the presence of options and nothing else - not the
          type field, which the file uses loosely ("short", "text"). In this file the MCQ rows keep
          their options in `options` with the letters printed inside them ("a. bracelet"), and the
