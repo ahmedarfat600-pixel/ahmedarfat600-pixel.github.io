@@ -534,7 +534,9 @@ function render(){
         return '<div class="item pass">'+en+ar+note+'<div class="meta">'+mp.join(' · ')+'</div></div>';
       }).join('');
     } else if(cur==='w'){
-      h=list.map(function(r){
+      var wBook=list.filter(function(r){return arr(r.model).length||r.answer_printed||modelForWriting(r)}).length;
+      var wGuide=list.filter(function(r){return r.kind==='guidance'}).length;
+      h='<div class="sum" style="margin-bottom:10px;font-weight:600">'+list.length+' مهمة كتابة · الكتاب مطبوع فيه نموذج إجابة لـ '+wBook+' منها. قسم «إجابات الموضوعات» في الكتاب بيقف جوه الوحدة التالتة (آخر صفحة فيه ٢٧٤)، فالمهام اللي بعد كده مفيش لها إجابة مطبوعة في الكتاب'+(wGuide?'، وفي '+wGuide+' صفوف إرشادات كتابة مش موضوعات':'')+'.</div>'+list.map(function(r){
         var m=arr(r.model).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
         var el2=arr(r.elements).map(function(s){return '<p>'+esc(s)+'</p>'}).join('');
         var jm=modelForWriting(r);
@@ -543,7 +545,7 @@ function render(){
           (jm.guided?'<div class="meta">'+esc(jm.guided)+'</div>':'')+'</div>'):'';
         return '<div class="item"><div class="q">'+esc(r.prompt)+(r.words?' <span class="meta">('+esc(r.words)+' كلمة)</span>':'')+'</div>'+
           (el2?('<div class="model"><b>العناصر:</b>'+el2+'</div>'):'')+
-          (m?('<div class="model">'+m+'</div>'):(jmHtml||'<div class="meta">الكتاب مش حاطط نموذج للإجابة دي</div>'))+
+          (m?('<div class="model">'+m+'</div>'):(jmHtml||(r.label?('<div class="meta" style="font-weight:700">'+esc(r.label)+'</div>'):'<div class="meta">الكتاب مش حاطط نموذج للإجابة دي</div>')))+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else {
