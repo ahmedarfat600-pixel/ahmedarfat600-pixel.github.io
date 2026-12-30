@@ -116,6 +116,9 @@
       passageManifest();
     }
     b.disabled = true;
+    /* the index may already be in memory by the time a card is drawn (the second visit to a
+       unit, or any redraw), in which case nothing would ever fire the refresh for this button */
+    setTimeout(refreshListen, 0);
     var au = null;
     b.addEventListener('click', function () {
       if (b.disabled) return;
