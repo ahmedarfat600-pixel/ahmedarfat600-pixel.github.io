@@ -286,8 +286,8 @@ function screenPassages(g){
    same exam as today. Ten questions, shuffled, from the units he picks; units 1-3 are on to start
    with, exactly as the old screen starts them. Listening items are left out, as the old screen
    leaves them out - there is no audio attached to them on this screen. */
-var EXAM={prep2:{f:'exam-bank-prep2.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد من أسئلة كتاب المعاصر (الإجابات من مفتاح دليل المعلم).'},
- prep3:{f:'exam-bank-prep3.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد من أسئلة كتاب المعاصر (الإجابات من مفتاح دليل المعلم).'},
+var EXAM={prep2:{f:'exam-bank-prep2.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد.'},
+ prep3:{f:'exam-bank-prep3.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد.'},
  prim6:{f:'exam-bank-prim6.json',note:'اختار الوحدات، وهيطلعلك ١٠ أسئلة اختيار من متعدد من أسئلة الكتاب بصياغتنا.'}};
 var EXCACHE={};
 function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -347,8 +347,8 @@ function screenExam(g){
 /* sheet: the printable worksheet, ported from the old screen. Same bank as the exam, same
    options (units, 10/20/30 questions, optional answer-key page). The printed page is white with
    black text and nothing else from the app - the screen around it is not printed. */
-var SHEETNOTE={prep2:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF من أسئلة كتاب المعاصر (اختيار من متعدد، والإجابات من مفتاح دليل المعلم). اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.',
- prep3:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF من أسئلة كتاب المعاصر (اختيار من متعدد، والإجابات من مفتاح دليل المعلم). اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.',
+var SHEETNOTE={prep2:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF. اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.',
+ prep3:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF. اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.',
  prim6:'اعمل ورقة أسئلة جاهزة للطباعة أو الحفظ PDF من أسئلة أصلية على كلمات الوحدات (اختيار من متعدد). اختار الوحدات وعدد الأسئلة، وكل مرة بتطلع ورقة مختلفة. تقدر تطبع الورقة من غير إجابات، ومعاها صفحة مفتاح الإجابة.'};
 var SHEETTITLE={prep2:'English Worksheet - Prep 2',prep3:'English Worksheet - Prep 3',prim6:'English Worksheet - Primary 6'};
 function screenSheet(g){
