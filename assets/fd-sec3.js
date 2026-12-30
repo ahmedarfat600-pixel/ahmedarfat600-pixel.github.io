@@ -207,7 +207,7 @@
         var audAns = all.filter(function (i) {
           return i.audio_required === true && i.answer != null && i.answer !== '' && i.answer !== 'none' && i.answer_source !== 'none';
         }).length;
-        h2.textContent = 'كتاب الوزارة — ثالثة ثانوي عام · Term ' + ar(term);
+        h2.textContent = 'كتاب الوزارة — ثالثة ثانوي عام';
         state.counts = ar(all.length) + ' سؤالًا · ' + ar(withOpts) + ' اختيار من متعدد' +
           (noAudio ? ' · ' + ar(noAudio) + ' محتاجة التسجيل الصوتي' +
             (audAns ? ' (منهم ' + ar(audAns) + ' معاهم إجابة)' : '') : '');
