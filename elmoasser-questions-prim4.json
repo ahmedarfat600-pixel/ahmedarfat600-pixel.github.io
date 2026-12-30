@@ -12331,40 +12331,6 @@
 "l": "2",
 "ln": 2,
 "section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
-"q": "My grandpa is the ............ person I know.",
-"o": [
-"wiser",
-"wiser than",
-"wisest",
-"wise"
-],
-"a": 2,
-"sb": 207,
-"mark": "book",
-"note": "SB item. Previous exam item. Printed exam tag: المنوفية - تلا ٢٠٢٦"
-},
-{
-"u": 5,
-"l": "2",
-"ln": 2,
-"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
-"q": "Ahmed told us the ............ story at the party.",
-"o": [
-"funniest",
-"funny",
-"funnier",
-"fun"
-],
-"a": 0,
-"sb": 207,
-"mark": "book",
-"note": "SB item. Previous exam item. Printed exam tag: الإسكندرية - العمرية ٢٠٢٦"
-},
-{
-"u": 5,
-"l": "2",
-"ln": 2,
-"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
 "q": "Cheetahs are the ............ animals.",
 "o": [
 "fast",
@@ -13143,40 +13109,6 @@
 },
 {
 "u": 5,
-"l": "4-5",
-"ln": 4,
-"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams",
-"q": "The main idea of the text is about a ............ .",
-"o": [
-"nurse",
-"doctor",
-"firefighter",
-"teacher"
-],
-"a": 2,
-"sb": 220,
-"mark": "passage",
-"note": "SB item; reading passage item A"
-},
-{
-"u": 5,
-"l": "4-5",
-"ln": 4,
-"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams",
-"q": "Omar uses a long water ............ to stop fires.",
-"o": [
-"truck",
-"ladder",
-"helmet",
-"hose"
-],
-"a": 3,
-"sb": 220,
-"mark": "passage",
-"note": "SB item; reading passage item A"
-},
-{
-"u": 5,
 "l": "0",
 "ln": null,
 "section": "Accumulative Dictation",
@@ -13516,22 +13448,6 @@
 "sb": 231,
 "mark": "book",
 "note": "Printed 231 Sample Test 10, exercise 2, item 2; the printed source tag beside it is AB."
-},
-{
-"u": 5,
-"l": "review",
-"section": "Sample Test 10 on Unit 5 - Choose the correct answer",
-"q": "A/An ............ works in a school and teaches lessons.",
-"o": [
-"engineer",
-"nurse",
-"teacher",
-"firefighter"
-],
-"a": 2,
-"sb": 231,
-"mark": "book",
-"note": "Printed 231 Sample Test 10, exercise 2, item 3; the printed source tag beside it is SB."
 },
 {
 "u": 5,
@@ -14116,70 +14032,6 @@
 "sb": 234,
 "mark": "passage",
 "note": "Printed 234 exercise 5 B, item 5, on the Mazen text."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Wanda always wore the same faded blue ............ every day.",
-"o": [
-"dress",
-"closet",
-"letter",
-"drawing"
-],
-"a": 0,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 1."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Miss Mason will choose one boy and one girl as ............ in the competition.",
-"o": [
-"walls",
-"medals",
-"winners",
-"playgrounds"
-],
-"a": 2,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 2."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Wanda drew and ............ all the drawings in the competition.",
-"o": [
-"moved",
-"sang",
-"spoke",
-"signed"
-],
-"a": 3,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 3."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Peggy and Maddie wrote a ............ to Wanda to apologize.",
-"o": [
-"behavior",
-"letter",
-"dream",
-"closet"
-],
-"a": 1,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 4."
 },
 {
 "u": 6,
@@ -15310,25 +15162,6 @@
 "note": "Homework Notebook, printed 248, block WEEKS 5&6, printed heading WEEK 6. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
 },
 {
-"u": 2,
-"l": "0",
-"q": "I ............ trash from the garden.",
-"o": [
-"help",
-"collect",
-"play",
-"plant"
-],
-"a": 1,
-"sb": "249",
-"section": "Weekly Assessments - Week 7",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 249",
-"note": "Homework Notebook, printed 249, block WEEKS 7&8, printed heading WEEK 7. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
 "u": 3,
 "l": "0",
 "q": "The ............ is black and white. It has a striped coat.",
@@ -15502,44 +15335,6 @@
 {
 "u": 6,
 "l": "0",
-"q": "Peggy and Maddie wrote a ............ to Wanda to apologize.",
-"o": [
-"behavior",
-"letter",
-"dream",
-"closet"
-],
-"a": 1,
-"sb": "249",
-"section": "Weekly Assessments - Week 12",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 249",
-"note": "Homework Notebook, printed 249, block WEEKS 11&12, printed heading WEEK 12. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 6,
-"l": "0",
-"q": "Wanda always wore the same faded blue ............ every day.",
-"o": [
-"dress",
-"closet",
-"letter",
-"drawing"
-],
-"a": 0,
-"sb": "249",
-"section": "Weekly Assessments - Week 12",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 249",
-"note": "Homework Notebook, printed 249, block WEEKS 11&12, printed heading WEEK 12. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 6,
-"l": "0",
 "q": "Miss Mason will choose one boy and one girl as ............ in the competition.",
 "o": [
 "trees",
@@ -15548,25 +15343,6 @@
 "leaves"
 ],
 "a": 1,
-"sb": "250",
-"section": "Weekly Assessments - Week 13",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 250",
-"note": "Homework Notebook, printed 250, block WEEKS 13&14, printed heading WEEK 13. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 6,
-"l": "0",
-"q": "Wanda drew and ............ all the drawings in the competition.",
-"o": [
-"moved",
-"sang",
-"spoke",
-"signed"
-],
-"a": 3,
 "sb": "250",
 "section": "Weekly Assessments - Week 13",
 "ln": null,
@@ -15612,25 +15388,6 @@
 "mark": "determinate",
 "source": "printed 250",
 "note": "Homework Notebook, printed 250, block WEEKS 13&14, printed heading WEEK 14. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 5,
-"l": "0",
-"q": "A/An ............ works in a school and teaches lessons.",
-"o": [
-"engineer",
-"nurse",
-"teacher",
-"firefighter"
-],
-"a": 2,
-"sb": "250",
-"section": "Weekly Assessments - Week 15",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 250",
-"note": "Homework Notebook, printed 250, block WEEKS 15&16, printed heading WEEK 15. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
 },
 {
 "u": 4,
@@ -16338,25 +16095,6 @@
 {
 "u": 4,
 "l": "0",
-"q": "The dog was ............ the chair.",
-"o": [
-"in",
-"next",
-"front",
-"behind"
-],
-"a": 3,
-"sb": "257",
-"section": "November Monthly Assessments - General Exercises - Model 3",
-"ln": null,
-"tag": "Homework Notebook - Monthly Assessments",
-"mark": "determinate",
-"source": "printed 257",
-"note": "Homework Notebook, printed 257, November Month, Model 3, item 3. u set from the unit the sentence revises. The notebook prints no answer key; the answer is the one the sentence or text fixes."
-},
-{
-"u": 4,
-"l": "0",
 "q": "We went to Khan Al-Khalili ............ to buy gifts.",
 "o": [
 "Museum",
@@ -17042,28 +16780,6 @@
 {
 "u": 2,
 "l": "0",
-"q": "They .......",
-"o": [
-"volunteer",
-"plant",
-"trash",
-"collect"
-],
-"a": 1,
-"sb": "254",
-"section": "October Monthly Assessments - General Exercises - Model 6",
-"ln": null,
-"tag": "Homework Notebook - Monthly Assessments",
-"mark": "determinate",
-"source": "printed 254",
-"block": "Read and complete the text with the words in the box (collect - feed - volunteer - trash - plant)",
-"g": 2,
-"of": 4,
-"note": "Homework Notebook, printed 254, Model 6, gap [2] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
-},
-{
-"u": 2,
-"l": "0",
 "q": "They clean .......",
 "o": [
 "volunteer",
@@ -17082,28 +16798,6 @@
 "g": 3,
 "of": 4,
 "note": "Homework Notebook, printed 254, Model 6, gap [3] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
-},
-{
-"u": 2,
-"l": "0",
-"q": "They .......",
-"o": [
-"volunteer",
-"plant",
-"trash",
-"collect"
-],
-"a": 3,
-"sb": "254",
-"section": "October Monthly Assessments - General Exercises - Model 6",
-"ln": null,
-"tag": "Homework Notebook - Monthly Assessments",
-"mark": "determinate",
-"source": "printed 254",
-"block": "Read and complete the text with the words in the box (collect - feed - volunteer - trash - plant)",
-"g": 4,
-"of": 4,
-"note": "Homework Notebook, printed 254, Model 6, gap [4] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
 },
 {
 "u": 1,
@@ -23864,45 +23558,6 @@
 "note": "open-ended writing task; the book prints lines only The book prints no answer for this item.",
 "tag": "Write a non-fiction text about a family member's job. · MB111",
 "src": "w:MB111"
-},
-{
-"u": 6,
-"l": "Review 2",
-"sb": 112,
-"section": "General Exercises on the story - Answer the following questions",
-"type": "short",
-"q": "Story elements: Setting",
-"o": [],
-"a": "The school",
-"note": "answer from the printed classroom picture and the story in this unit",
-"tag": "Look and complete the mind map. · MB112",
-"src": "w:MB112"
-},
-{
-"u": 6,
-"l": "Review 2",
-"sb": 112,
-"section": "General Exercises on the story - Answer the following questions",
-"type": "short",
-"q": "Story elements: Characters",
-"o": [],
-"a": "Wanda, Peggy, Maddie, Miss Mason",
-"note": "answer from the printed classroom picture and the story in this unit",
-"tag": "Look and complete the mind map. · MB112",
-"src": "w:MB112"
-},
-{
-"u": 6,
-"l": "Review 2",
-"sb": 112,
-"section": "General Exercises on the story - Answer the following questions",
-"type": "short",
-"q": "Story elements: Moral",
-"o": [],
-"a": "We shouldn't judge others by their appearance.",
-"note": "answer from the printed classroom picture and the story in this unit",
-"tag": "Look and complete the mind map. · MB112",
-"src": "w:MB112"
 },
 {
 "u": 6,
