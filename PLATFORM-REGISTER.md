@@ -70,7 +70,7 @@ Rendered names, in order: ألعاب جديدة · ألعاب لكل الصفو�
 | foundation units / lessons | 86 / 1,032 | foundation-map.json |
 | Al-Moasser Prep 1 questions (in bundle) | 3,225 | style bundle, Pa |
 | Gem Prep 1 questions (in bundle) | 1,937 | style bundle, ff |
-| Al-Moasser prim4 / prim5 / prim6 questions | 1,600+590 / 1,431+1,006 / 595 | elmoasser-questions-*.json, typed |
+| Al-Moasser prim4 / prim5 / prim6 questions | 1,565+590 / 1,431+1,006 / 595 | elmoasser-questions-*.json, typed |
 
 ## 6. Loss check against the eleven older bundles in the repo
 
