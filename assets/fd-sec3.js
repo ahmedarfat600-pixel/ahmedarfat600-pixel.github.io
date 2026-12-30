@@ -583,10 +583,15 @@
       if (gone && gone.parentNode) gone.parentNode.removeChild(gone);
       return;
     }
-    syncSubnav(document.querySelector('.fcard'));
+    var card = document.querySelector('.fcard');
+    syncSubnav(card);
     build();
-    syncSubnav(document.querySelector('.fcard'));
-    hideExtras(document.querySelector('.fcard'), document.getElementById('fd-sec3'));
+    syncSubnav(card);
+    hideExtras(card, document.getElementById('fd-sec3'));
+    /* the app draws its credit line wherever the route left room for it; on a grade page it
+       belongs at the foot, under the content, the way the prep grades show it. */
+    var credit = card && card.querySelector('.hub-credit');
+    if (credit && card.lastElementChild !== credit) card.appendChild(credit);
   }
   window.addEventListener('hashchange', function () { soon(250); setTimeout(run, 900); });
   var root = document.getElementById('root');
