@@ -1,0 +1,18 @@
+/* v254: image shape and the grade cards.
+   The pictures were being drawn at their width/height attributes as a fixed height, so a
+   1280x720 drawing came out 720px tall on a 362px-wide phone: stretched, and tall enough
+   to push everything else off the screen. An image keeps its own proportions now. */
+img[width][height]{height:auto}
+.hub-hero{width:100%;max-height:34vh;object-fit:contain;margin:10px 0 14px}
+@media (max-width:640px){
+  .hub-story img{max-height:200px;object-fit:cover}
+  .hub-passage img,.hub-pic img,.hub-illus img{max-height:240px;object-fit:contain}
+}
+/* the grade cards: the old tall shape, with the current wording given room to wrap */
+@media (max-width:639px){
+  html.on-home .hub-tiles{grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+  html.on-home .hub-tile{min-height:156px;padding:16px 15px 18px;gap:8px;justify-content:flex-start;border-radius:22px}
+  html.on-home .hub-tile strong{font-size:20px;line-height:1.25}
+  html.on-home .hub-tile span{font-size:14px;line-height:1.55}
+  html.on-home .hub-tile:last-child:nth-child(odd){grid-column:1/-1;min-height:120px}
+}

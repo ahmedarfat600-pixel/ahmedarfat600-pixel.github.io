@@ -1,13 +1,16 @@
-/* v252: the celebration layer. Nothing here is clickable. */
+/* v254: the celebration layer. Nothing here is clickable.
+   The face and hands sit in the middle of the screen, clear of the unit chips at the top
+   and the bottom bar, so nothing he can tap is ever under them. */
 .fd-party{pointer-events:none!important}
 .fd-party *{pointer-events:none!important}
 .fd-party-face{animation:fd-party-pop .5s cubic-bezier(.2,1.5,.5,1) both}
 .fd-party-wrong .fd-party-face{animation:fd-party-sag .6s ease-out both}
 .fd-party-hands{display:flex;justify-content:center}
-.fd-party-hands svg .fd-p-hl{animation:fd-party-clap .28s ease-in-out 0s 5 alternate;transform-origin:36px 34px}
-.fd-party-hands svg .fd-p-hr{animation:fd-party-clap2 .28s ease-in-out 0s 5 alternate;transform-origin:44px 34px}
+.fd-party-hands svg{width:160px;height:80px}
+.fd-party-hands svg .fd-p-hl{animation:fd-party-clap .26s ease-in-out 0s 6 alternate;transform-origin:52px 56px}
+.fd-party-hands svg .fd-p-hr{animation:fd-party-clap2 .26s ease-in-out 0s 6 alternate;transform-origin:108px 56px}
 @keyframes fd-party-pop{0%{transform:translateX(-50%) scale(.2) rotate(-12deg);opacity:0}55%{transform:translateX(-50%) scale(1.14) rotate(4deg);opacity:1}100%{transform:translateX(-50%) scale(1) rotate(0)}}
 @keyframes fd-party-sag{0%{transform:translateX(-50%) scale(.7);opacity:0}60%{transform:translateX(-50%) scale(1) translateY(6px);opacity:1}100%{transform:translateX(-50%) scale(1)}}
-@keyframes fd-party-clap{from{transform:rotate(-16deg)}to{transform:rotate(4deg)}}
-@keyframes fd-party-clap2{from{transform:rotate(16deg)}to{transform:rotate(-4deg)}}
+@keyframes fd-party-clap{from{transform:rotate(-14deg) translateX(-6px)}to{transform:rotate(3deg) translateX(4px)}}
+@keyframes fd-party-clap2{from{transform:rotate(14deg) translateX(6px)}to{transform:rotate(-3deg) translateX(-4px)}}
 @media (prefers-reduced-motion:reduce){.fd-party-face,.fd-party-hands svg g{animation:none!important}}

@@ -28,10 +28,22 @@
       'border:3px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.3)">';
   }
   function handsSvg() {
-    return '<svg viewBox="0 0 80 40" width="80" height="40" aria-hidden="true">' +
-      '<g class="fd-p-hl"><path d="M36 34q-6-10-10-16-3-5 1-8 4-2 7 3l5 8" fill="#ffd9b3" stroke="#e0a878" stroke-width="2" stroke-linejoin="round"/></g>' +
-      '<g class="fd-p-hr"><path d="M44 34q6-10 10-16 3-5-1-8-4-2-7 3l-5 8" fill="#ffd9b3" stroke="#e0a878" stroke-width="2" stroke-linejoin="round"/></g>' +
-      '</svg>';
+    var finger = function (x, y, h, rot) {
+      return '<rect x="' + x + '" y="' + y + '" width="11" height="' + h + '" rx="5.5" fill="#ffd9b3" stroke="#e0a878" stroke-width="2.6" transform="rotate(' + rot + ' ' + (x + 5.5) + ' ' + (y + h) + ')"/>';
+    };
+    var hand = function (side) {
+      var f = '';
+      f += finger(34, 20, 30, -16);
+      f += finger(46, 14, 36, -6);
+      f += finger(58, 14, 36, 4);
+      f += finger(70, 20, 30, 14);
+      f += '<path d="M34 46q0-12 20-12t20 12q2 16-20 16T34 46Z" fill="#ffd9b3" stroke="#e0a878" stroke-width="2.6"/>';
+      f += '<path d="M40 62h28" stroke="#e0a878" stroke-width="2.6" stroke-linecap="round"/>';
+      return '<g class="fd-p-h' + side + '">' + f + '</g>';
+    };
+    return '<svg viewBox="0 0 160 80" width="160" height="80" aria-hidden="true">' +
+      '<g transform="translate(0,0)">' + hand('l') + '</g>' +
+      '<g transform="translate(160,0) scale(-1,1)">' + hand('r') + '</g></svg>';
   }
 
   function build() {
@@ -39,9 +51,9 @@
     overlay = node('div', 'fd-party', 'position:fixed;inset:0;z-index:2147482000;pointer-events:none;overflow:hidden');
     canvas = node('canvas', null, 'position:absolute;inset:0;width:100%;height:100%;display:block');
     overlay.appendChild(canvas);
-    face = node('div', 'fd-party-face', 'position:absolute;left:50%;top:14%;transform:translateX(-50%);filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))');
+    face = node('div', 'fd-party-face', 'position:absolute;left:50%;top:33%;transform:translateX(-50%);filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))');
     overlay.appendChild(face);
-    hands = node('div', 'fd-party-hands', 'position:absolute;left:50%;top:calc(14% + 84px);transform:translateX(-50%)');
+    hands = node('div', 'fd-party-hands', 'position:absolute;left:50%;top:calc(33% + 104px);transform:translateX(-50%)');
     overlay.appendChild(hands);
     document.body.appendChild(overlay);
     dpr = Math.min(2, window.devicePixelRatio || 1);
