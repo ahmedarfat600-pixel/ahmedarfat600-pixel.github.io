@@ -9342,9 +9342,10 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الصح «prevent» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "الفعل (prevent) يعني «يمنع/يقي من»، وهو المعنى المطلوب لغسل اليدين قبل المرض؛ (process) يعالج و(import) يستورد و(lay) يضع، ولا تناسب المعنى.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p93-de6e31"
+"id": "u2-p93-de6e31",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -9577,9 +9578,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «laying» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(lay) تعني يمدّ أو يفرش شيئًا على الأرض، وماضيها laid، فتكون (laying the new cables) هي الصحيحة؛ (import/process/prevent) لا تعني مد الكابلات.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p93-b21979"
+"id": "u2-p93-b21979",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -9758,9 +9760,10 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الصح «initiative» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(initiative) تعني «مبادرة»، أي خطوة أولى أو خطة مهمة لتحقيق هدف، وهذا نص التعريف؛ (version) نسخة و(dynasty) سلالة و(cable) كابل.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p95-86a558"
+"id": "u2-p95-86a558",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12615,9 +12618,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «be invested» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "بعد (insist that) يأتي الفعل في صيغة (should + مصدر) أو المصدر، ولأن المال يُستثمر (مبني للمجهول) تصبح (be invested)، وليس (to be invested) ولا (has invested).",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p114-0b0ba2"
+"id": "u2-p114-0b0ba2",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12706,9 +12710,10 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الصح «Ali told me to divide my goals into smaller steps.» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "الأمر المثبت في الكلام غير المباشر يصبح (told + مفعول به + to + مصدر)، فالإجابة (Ali told me to divide ...)؛ و(a) ترتيبها خطأ، و(b) بعد to يأتي مصدر لا ing، و(d) بلا مفعول.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p114-93c77f"
+"id": "u2-p114-93c77f",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12725,9 +12730,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «not to shout at her.» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "الأمر المنفي في الكلام غير المباشر يصبح (asked + مفعول + not to + مصدر)، فالإجابة (not to shout at her)؛ و(b) بلا not فتحوّل النهي إلى طلب، و(c) صيغة سؤال بـ if لا تصلح لطلب.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p114-6f6268"
+"id": "u2-p114-6f6268",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12762,9 +12768,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «go there at five the following day.» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "الفعل (Come) يتحول في الكلام غير المباشر إلى (go) لأن المتكلم صار ناقلًا للكلام لا مخاطَبًا، و(here) تصبح (there)، و(tomorrow) تصبح (the following day).",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p114-4bcc3f"
+"id": "u2-p114-4bcc3f",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12799,9 +12806,10 @@
 ],
 "a": 0,
 "asrc": "ours",
-"why": "الصح «to help me.» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "(Do you mind helping me?) طلب مؤدب، والطلب في الكلام غير المباشر يصبح (asked + مفعول + to + مصدر)، فالإجابة (to help me)؛ و(b) سؤال بـ if و(c) جملة بـ that لا تعبّران عن طلب.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p114-db00f4"
+"id": "u2-p114-db00f4",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12818,9 +12826,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «b & c» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "بعد (suggest) يأتي (v-ing) أو (that + فاعل + مصدر)، ولا يأتي بعدها (to + مصدر)، فالإجابتان (b) و(c) صحيحتان معًا و(a) خطأ.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p114-6383a0"
+"id": "u2-p114-6383a0",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -13745,9 +13754,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «Automated» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(Automated) تعني «آلي»، أي يقوم به الجهاز بمساعدة بشرية قليلة، وهذا نص التعريف؛ (sophisticated) متطور و(offline) غير متصل و(beneficial) مفيد.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p119-d04231"
+"id": "u2-p119-d04231",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -13764,9 +13774,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «household appliance» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(household appliance) تعني «جهاز منزلي» للمهام اليومية كالتنظيف والطهي والغسيل، وهذا نص التعريف؛ (driver/cable/cotton gin) لا تنطبق.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p119-59542b"
+"id": "u2-p119-59542b",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -13783,9 +13794,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «Standstill» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(Standstill) تعني «توقف تام»، أي توقف كل حركة أو نشاط، وهذا نص التعريف؛ (initiative) مبادرة و(chore) عمل روتيني و(version) نسخة.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p119-a892e7"
+"id": "u2-p119-a892e7",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -13802,9 +13814,10 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الصح «chore» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(chore) تعني عملًا صغيرًا روتينيًا مملًّا، وهذا نص التعريف؛ (version) نسخة و(dynasty) سلالة و(initiative) مبادرة.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p119-f7c766"
+"id": "u2-p119-f7c766",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17564,7 +17577,8 @@
 "id": "u2-p151-b2ba8b",
 "n": 1,
 "asrc": "ours",
-"why": "الصح «innovative» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(innovative) تعني «مبتكر»، وهي الصفة المناسبة لنظام إداري جديد أتى به الخلفاء الراشدون؛ (inactive) غير نشط و(introductory) تمهيدي و(initial) أولي.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17583,7 +17597,8 @@
 "id": "u2-p151-2eff10",
 "n": 2,
 "asrc": "ours",
-"why": "الصح «apostate» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(apostate) هو من ارتد عن دينه أو معتقداته السياسية، وهذا نص التعريف؛ (ideal) مثالي و(companion) صحابي و(successor) خليفة/خَلَف.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17602,7 +17617,8 @@
 "id": "u2-p151-3e009a",
 "n": 3,
 "asrc": "ours",
-"why": "الصح «malfunction» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(malfunction) تعني «خلل في الوظيفة»، وهو ما يحدث في المخ بسبب عقار؛ (worship) عبادة و(belief) معتقد و(branch) فرع.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17621,7 +17637,8 @@
 "id": "u2-p151-8547e1",
 "n": 4,
 "asrc": "ours",
-"why": "الصح «injury» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(injury) تعني «أذى/إصابة» تصيب النفس أو الآخرين، وهي المناسبة بعد (cause) في سياق تجاوز الحدود؛ (benefit) نفع و(award) جائزة و(justice) عدالة.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17640,7 +17657,8 @@
 "id": "u2-p151-d0204e",
 "n": 5,
 "asrc": "ours",
-"why": "الصح «adhere A. Translate into Arabic» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(adhere to) تعني «يلتزم بـ»، وهي الفعل الذي يأخذ (to) ويعطي معنى الالتزام بمبادئ الدين؛ (divide/delay/swap) لا تعطي هذا المعنى.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -17916,7 +17934,7 @@
 "equity",
 "drought",
 "emission",
-"communityound Nouns"
+"community"
 ],
 "a": 3,
 "section": "Exercise On Vocabulary",
@@ -17925,7 +17943,8 @@
 "n": 15,
 "id": "u3-p155-66d94c",
 "asrc": "ours",
-"why": "الصح «community» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(community) تعني «المجتمع المحلي»، وهو المكان الذي يتطوع فيه الناس لمساعدة الآخرين؛ (equity) إنصاف و(drought) جفاف و(emission) انبعاث.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself ; option d repaired from OCR spill (\"community\" + heading \"ound Nouns\")"
 },
 {
 "u": 3,
@@ -19198,7 +19217,8 @@
 "n": 5,
 "id": "u3-p163-45e524",
 "asrc": "ours",
-"why": "الصح «run» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(run a campaign) تعني «ينظّم أو يدير حملة»، وهي الصحيحة مع (campaigns)؛ (save/shoulder/take) لا تصاحب هذا الاسم بهذا المعنى.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19217,7 +19237,8 @@
 "n": 6,
 "id": "u3-p163-b724c1",
 "asrc": "ours",
-"why": "الصح «take B» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(take action) تعني «يتخذ إجراءً»، وهي التعبير الثابت؛ (give/run/shoulder) لا تصاحب (action) بهذا المعنى.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19255,7 +19276,8 @@
 "n": 8,
 "id": "u3-p163-58fdee",
 "asrc": "ours",
-"why": "الصح «in danger 3» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(at risk) تعني «في خطر»، والسياق يوضح ذلك: فقدان الموائل يجعل الحيوانات مهددة، فالإجابة (in danger)؛ (completely safe) عكس المعنى.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19293,7 +19315,8 @@
 "n": 10,
 "id": "u3-p163-59b86b",
 "asrc": "ours",
-"why": "الصح «up» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(show up) تعني «يحضر أو يظهر»، وهي المناسبة: لم يحضر فبدأنا بدونه؛ (show in/for/off) لا تعطي معنى الحضور.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19312,7 +19335,8 @@
 "n": 11,
 "id": "u3-p163-35cb30",
 "asrc": "ours",
-"why": "الصح «in» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه."
+"why": "(invest in) تعني «يستثمر في»، وهي التي تأخذ (in) قبل مجال الاستثمار؛ (invest off/on/for) لا تصح.",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19500,9 +19524,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «weather» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "وصف اليوم بأنه غائم مع فرصة مطر هو (weather) أي حالة الجو اليوم؛ (climate) المناخ العام، و(drought) الجفاف و(mist) الشبورة لا يصفان الحالة المذكورة.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p164-d53bf4"
+"id": "u3-p164-d53bf4",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19519,9 +19544,10 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الصح «drought» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(drought) تعني «جفافًا» طويلًا يقضي على المحاصيل، وهذا ما يفسر الخسارة؛ (draught) تيار هواء و(storm) عاصفة و(breeze) نسيم.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p164-96bac2"
+"id": "u3-p164-96bac2",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19538,9 +19564,10 @@
 ],
 "a": 0,
 "asrc": "ours",
-"why": "الصح «draught» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(draught) تعني «تيار هواء بارد» يدخل من النافذة؛ (drought) جفاف و(dryness) جفاف و(wave) موجة.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p164-53abe7"
+"id": "u3-p164-53abe7",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19557,9 +19584,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «equity» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(equity) تعني «الإنصاف»: أن يأخذ كل واحد ما يحتاجه لا ما يأخذه الآخرون، وهذا نص الجملة؛ (equality) المساواة الحرفية و(justice/fairness) العدل بمعناه العام.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p164-7f320d"
+"id": "u3-p164-7f320d",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19576,9 +19604,10 @@
 ],
 "a": 0,
 "asrc": "ours",
-"why": "الصح «justice» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(justice) هي «العدالة» التي يطالب بها الجمهور بعد محاكمة ظالمة؛ (fairness) صفة عامة و(equality) مساواة و(reason) سبب، ولا تناسب الموقف.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p164-dbdf98"
+"id": "u3-p164-dbdf98",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19595,9 +19624,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «humid» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(humid) تعني «رطبًا»، وهي المناسبة مع التعرق الشديد قرب البحر في الصيف؛ (chilly/overcast/freezing cold) تصف البرودة أو الغيوم لا الرطوبة.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p164-247655"
+"id": "u3-p164-247655",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -19614,9 +19644,10 @@
 ],
 "a": 0,
 "asrc": "ours",
-"why": "الصح «overcast» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "(overcast) تعني «ملبدًا بالغيوم»، وهذا سبب عدم رؤية الشمس؛ (scorching/boiling) شديد الحرارة و(chilly) بارد.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p164-83ca50"
+"id": "u3-p164-83ca50",
+"note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
 },
 {
 "u": 3,
