@@ -610,6 +610,7 @@ var JOIN_GRADES={prim6:1,prim4:1};
 var PENDING={sec3:1};
 function say(msg,sub){
   document.getElementById('sum').textContent=msg;
+  document.getElementById('ctl').style.display='none';
   document.getElementById('chips').style.display='none';
   document.getElementById('tabs').style.display='none';
   document.getElementById('out').innerHTML='<div class="item">'+esc(sub)+'</div>';
