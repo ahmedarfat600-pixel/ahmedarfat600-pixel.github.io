@@ -15,8 +15,9 @@ h2{font-size:15px;margin:16px 0 9px;color:var(--mut);font-weight:700;font-family
 a.t{display:block;text-decoration:none;color:inherit;background:var(--card);border:1.6px solid var(--acc);border-radius:14px;padding:15px 13px;font-weight:800;font-size:16px;text-align:center}
 a.t small{display:block;font-weight:600;font-size:12.5px;color:var(--mut);margin-top:4px}
 .note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;font-size:14px;color:var(--mut)}
-nav{position:fixed;inset:auto 0 0 0;display:flex;justify-content:space-around;background:var(--card);border-top:1px solid var(--line);padding:8px 4px 10px}
-nav a{text-decoration:none;color:var(--mut);font-size:12.5px;font-weight:700;text-align:center;flex:1}
+nav{position:fixed;inset:auto 0 0 0;display:flex;justify-content:space-around;align-items:flex-start;background:var(--card);border-top:1px solid var(--line);padding:8px 4px calc(8px + env(safe-area-inset-bottom,0px))}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:var(--mut);font-size:11.5px;font-weight:700;line-height:1;text-align:center;flex:1}
+nav a svg{width:24px;height:24px;display:block;flex:0 0 auto}
 nav a.on{color:var(--acc)}
 .ex-chips{display:flex;flex-wrap:wrap;gap:8px}
 .ex-chip{padding:9px 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;font:inherit;font-weight:700;font-size:13.5px}
@@ -138,9 +139,21 @@ function screenGrade(g){
   }).catch(function(){});
 }
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+/* v1252: the bar carries the same five icons the app's own bar does, drawn in one family:
+   24px box, no fill, stroke 2, round caps and joins, same optical padding. House, cap and book are
+   the app's own glyphs copied path for path; the gamepad and the pupil are drawn to match them, and
+   the pupil's shoulders are the app's own path. Colour comes from the link, so the active item tints
+   the icon with it. */
+function ico(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>'}
+var NAVICO={
+ home:'<path d="M3 11l9-8 9 8M5 10v10h14V10"/>',
+ grades:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5"/><path d="M22 9v6"/>',
+ games:'<path d="M7 9h10a4 4 0 0 1 0 8h-2l-2-2h-2l-2 2H7a4 4 0 0 1 0-8z"/><path d="M8 12v3M6.5 13.5h3"/><path d="M16 12h.01M18 14h.01"/>',
+ foundations:'<path d="M13 4v16M17 4v16M13 4H9a4 4 0 0 0 0 8h4"/>',
+ me:'<path d="M12 12a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/>'};
 function navBar(on){
   var items=[['#/','الرئيسية','home'],['#/grades','منهجي','grades'],['#/games','ألعاب','games'],['#/foundations','تأسيس','foundations'],['#/me','أنا','me']];
-  document.getElementById('nav').innerHTML=items.map(function(i){return '<a href="'+i[0]+'"'+(i[2]===on?' class="on"':'')+'>'+i[1]+'</a>'}).join('');
+  document.getElementById('nav').innerHTML=items.map(function(i){return '<a href="'+i[0]+'"'+(i[2]===on?' class="on"':'')+'>'+ico(NAVICO[i[2]])+'<span>'+i[1]+'</span></a>'}).join('');
 }
 /* v1249: the grades screen carries the old app's clay look: a tinted clay card per grade, its own
    colour, an emoji at the old 32px, the grade name at 18px and a line saying what is inside. The
