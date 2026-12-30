@@ -354,4 +354,4 @@ addEventListener('pagehide',()=>{if(G){G.live=false;cancelAnimationFrame(G.frame
 addEventListener('visibilitychange',()=>{if(document.hidden&&G?.live&&!G.paused)togglePause();});
 cachePage();loadWords().then(d=>{DATA=d;indexData();pickInitial();if(!SEL)throw Error('empty');renderStart();}).catch(()=>app.replaceChildren(el('p','note','مش قادرين نحمّل الكلمات دلوقتي. جرّب تاني لما الإنترنت يرجع.')));
 })();
-</script><script src="/assets/fd-grade.js?v=1" defer></script></body></html>
+</script></body></html>
