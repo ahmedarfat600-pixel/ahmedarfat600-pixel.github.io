@@ -19,7 +19,8 @@
     var seg = r.split('/').filter(Boolean);
     if (!seg.length) { set(document.querySelector('section.fd-title-hero > h1'), 'home'); return; }
     if (seg[0] === 'foundations') { set(document.querySelector('.fcard h2, main h2, h2'), 'found'); return; }
-    if (seg[0] === 'games' || seg[0] === 'arena') { set(document.querySelector('.fgroup > h2, h2'), 'games'); return; }
+    var isGames = seg.indexOf('games') >= 0 || seg.indexOf('arena') >= 0;
+    if (isGames) { set(document.querySelector('.fgroup > h2') || document.querySelector('h2'), 'games'); return; }
     var exam = /^(exam|timed|assess|sheet)$/.test(seg[1] || '');
     set(document.querySelector('.fgroup > h2'), exam ? 'exam' : 'grade');
   }
