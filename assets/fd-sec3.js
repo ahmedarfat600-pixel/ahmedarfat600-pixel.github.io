@@ -218,7 +218,7 @@
     function note(txt) { return el('p', 'fpara', txt); }
 
     /* the feedback the platform gives every marked question: the mascot and one line */
-    function feedback(ok, right) {
+    function feedback(ok, right, idx) {
       var fb = el('div', 'hub-fb ' + (ok ? 'ok' : 'no'));
       var img = document.createElement('img');
       img.src = '/assets/mascot-BJlTcW0x.jpg';
@@ -226,8 +226,10 @@
       img.width = 52; img.height = 52; img.className = 'hub-mascot';
       fb.appendChild(img);
       var d = el('div');
-      d.appendChild(el('strong', null, ok ? 'برافو عليك!' : 'مش دقيق'));
-      var x = el('div', 'hub-fbx', ok ? 'إجابة صح.' : ('الإجابة الصح: ' + iso(right)));
+      d.appendChild(el('strong', null, ok ? 'برافو عليك!' : 'قريب! حاول تاني في السؤال الجاي'));
+      /* the right option is named with its own letter, exactly as the prep cards name it */
+      var label = idx > -1 ? String.fromCharCode(97 + idx) + '. ' + right : right;
+      var x = el('div', 'hub-fbx', ok ? 'إجابة صح.' : ('الإجابة الصح: ' + iso(label)));
       x.dir = 'auto';
       d.appendChild(x);
       fb.appendChild(d);
@@ -269,7 +271,7 @@
               if (k === right) x.classList.add('is-right');
               else if (k === j) x.classList.add('is-wrong');
             });
-            box.appendChild(feedback(j === right, right > -1 ? opts[right] : it.answer));
+            box.appendChild(feedback(j === right, right > -1 ? opts[right] : it.answer, right));
           });
           list.appendChild(b);
         });
