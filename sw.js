@@ -20,3 +20,33 @@ if(u.pathname.startsWith('/peer-audio/')||u.pathname.startsWith('/peer/')){e.res
 if(u.pathname.startsWith('/audio/')||u.pathname.startsWith('/words/')||u.pathname.startsWith('/assets/')||u.pathname.startsWith('/videos/')){e.respondWith(caches.match(u.pathname).then(m=>m||fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(u.pathname,c2))}return res})));return}
 e.respondWith(fetch(r).then(res=>{if(res.status===200){const c2=res.clone();caches.open(C).then(x=>x.put(r,c2))}return res}).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('/index.html'))))});
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{for(const c of l){if('focus' in c)return c.focus()}return self.clients.openWindow('/')}))});
+/* ---- fd-push: Web Push handling (notifications patch) ---- */
+self.addEventListener('push', function (e) {
+  var d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (err) { try { d = { body: e.data ? e.data.text() : '' }; } catch (e2) { d = {}; } }
+  var opts = {
+    body: d.body || '', icon: '/icon-192.png', badge: '/icon-192.png',
+    dir: 'rtl', lang: 'ar', tag: d.tag || 'faslna', renotify: false,
+    data: { url: d.url || '/' }, vibrate: [90, 50, 90]
+  };
+  e.waitUntil(self.registration.showNotification(d.title || 'فصلنا', opts));
+});
+self.addEventListener('pushsubscriptionchange', function (e) {
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+    for (var i = 0; i < list.length; i++) { try { list[i].postMessage({ type: 'fdp-resubscribe' }); } catch (err) {} }
+  }));
+});
+self.addEventListener('notificationclick', function (e) {
+  var url = (e.notification && e.notification.data && e.notification.data.url) || '/';
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+    for (var i = 0; i < list.length; i++) {
+      var c = list[i];
+      if ('focus' in c) {
+        try { if ('navigate' in c) return c.navigate(url).then(function (x) { return x && x.focus ? x.focus() : x; }).catch(function () { return c.focus(); }); } catch (err) {}
+        return c.focus();
+      }
+    }
+    if (self.clients.openWindow) return self.clients.openWindow(url);
+  }));
+});
