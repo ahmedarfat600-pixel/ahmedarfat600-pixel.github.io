@@ -24996,15 +24996,15 @@
 "He must have trained well",
 "a & b"
 ],
-"a": 1,
+"a": 3,
 "section": "Sample Test 5 on Unit 3",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "sb": "203",
 "n": 29,
 "id": "u3-p203-a1a4c5",
-"asrc": "ours",
-"why": "(can't have + p.p.) تفيد استنتاجًا قويًا بأنه لم يتدرب جيدًا، وهو ما يفسر فشله في الامتحان، فالإجابة (He can't have trained well)؛ و(a) لوم على ما لم يفعله، و(c) يناقض الفشل، و(d) لا تصح لأن (a) و(b) متعارضتان.",
-"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself ; booklet key for this stem is \"d. a & b\" (booklet p22, item 29); the row records only option b - answer not changed, flag for review"
+"asrc": "book",
+"why": "الكتاب يطبع الاختيار (d. a & b) كإجابة واحدة يختارها الطالب، ومعناها أن الجملتين صحيحتان: (He should have trained well) لوم على ما كان يجب أن يفعله قبل الامتحان، (He can't have trained well) استنتاج قوي بأنه لم يتدرب جيدًا لأن النتيجة فشل. أما (He must have trained well) فيناقض الفشل، فلا يصح.",
+"note": "key: booklet p22 item 29 prints \"d. a & b (He should have trained well / He can't have trained well)\"; the printed options on p203 include that same option d"
 },
 {
 "u": 3,
@@ -25794,12 +25794,12 @@
 {
 "u": 3,
 "l": "4-5",
-"q": "He failed the driving test. ............ .",
+"q": "She failed the test. She ......... studied harder for it.",
 "o": [
-"He should have trained well",
-"He can't have trained well",
-"He must have trained well",
-"a & b"
+"should have",
+"must have",
+"can't have",
+"a & c"
 ],
 "a": 0,
 "section": "Sample Test 6 on Unit 3",
@@ -25808,8 +25808,8 @@
 "n": 29,
 "id": "u3-p207-5a75d5",
 "asrc": "ours",
-"why": "(should have + p.p.) تفيد اللوم على ما كان يجب أن يفعله قبل الامتحان، فالإجابة (He should have trained well)؛ و(b) استنتاج بالنفي و(c) يناقض الفشل، و(d) لا تصح لأن (a) و(b) متعارضتان.",
-"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself ; booklet key for this stem is \"d. a & b\" (booklet p22, item 29); the row records only option a - answer not changed, flag for review"
+"why": "(should have + p.p.) تفيد اللوم على ما كان يجب أن يفعله قبل الامتحان، وهي الوحيدة التي تصح: She should have studied harder. أما (must have studied) فتفيد استنتاجًا بأنه فعل، وهو يناقض الرسوب، و(can't have studied) تفيد استنتاجًا بأنه لم يفعل، وهي دعوى لا يسندها نص الجملة.",
+"note": "repaired: this row was filed with p203's item 29 by mistake; it now carries the item printed on p207 as item 29 (stem \"She failed the test. She ......... studied harder for it.\", options should have / must have / can't have / a & c). The id was kept so the merge sees the same key."
 },
 {
 "u": 3,
