@@ -301,7 +301,14 @@ function setUnit(n,u){CURU=n;UNIT=u;loadProg(n)}
 function unitErr(){document.getElementById('app').innerHTML='<p class="note">الوحدة دي لسه مش متاحة.</p>'}
 window.addEventListener('hashchange',route);
 function route(){
-  var h=location.hash.replace(/^#/,'');
+  /* v1254: the hash is matched case-insensitively. A link written «#words/a1» used to fall through
+     every rule and leave the map on screen, which reads as a blank screen to anyone who taps it.
+     The section is lowercased and the level uppercased, numbers and slugs are left alone. */
+  var h=location.hash.replace(/^#/,'').split('/').map(function(seg,i){
+    if(i===0)return String(seg||'').toLowerCase();
+    if(/^(a1|a2|b1|b2|c1|c2)$/i.test(seg))return seg.toUpperCase();
+    return seg;
+  }).join('/');
   var m=h.match(/^lesson\/(?:(\d+)\/)?(\d+)$/);
   if(m){var u=m[1]?+m[1]:1,ln=+m[2];
     loadUnit(u).then(function(x){setUnit(u,x);renderLesson(ln)}).catch(unitErr);return}

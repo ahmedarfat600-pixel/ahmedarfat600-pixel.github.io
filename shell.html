@@ -655,7 +655,9 @@ function screenRead(g){
   load();
 }
 function route(){
+  /* v1254: hash segments are matched case-insensitively, same reason as foundation.html. */
   var h=location.hash||'#/';
+  h=h.split('?')[0].split('/').map(function(seg,i){return i?seg.toLowerCase():seg}).join('/');
   if(h==='#/grades') return screenGrades();
   var m=/^#\/(prep[123]|prim[4-6])$/.exec(h);
   if(m) return screenGrade(m[1]);
