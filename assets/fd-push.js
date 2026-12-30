@@ -250,6 +250,132 @@
     document.body.appendChild(bar);
   }
 
+
+  /* ---------- admin panel: exam dates, announcements, subscriber counts ---------- */
+  var FB = { apiKey: 'AIzaSyCOemsWtmbZeQnXSFZXRuLqDrqKUiwDBH8', authDomain: 'faslna-eg-2027.firebaseapp.com', projectId: 'faslna-eg-2027', appId: '1:1015518138842:web:4bfb501e6eabdb744570e3' };
+  var GRADES = [['prim1','أولى ابتدائي'],['prim2','تانية ابتدائي'],['prim3','تالتة ابتدائي'],['prim4','رابعة ابتدائي'],['prim5','خامسة ابتدائي'],['prim6','سادسة ابتدائي'],['prep1','أولى إعدادي'],['prep2','تانية إعدادي'],['prep3','تالتة إعدادي']];
+  var fbAuth = null, idToken = null;
+
+  function authApi(path, body) {
+    return fetch(W + path, {
+      method: body ? 'POST' : 'GET',
+      headers: body ? { 'content-type': 'application/json', authorization: 'Bearer ' + idToken } : { authorization: 'Bearer ' + idToken },
+      body: body ? JSON.stringify(body) : undefined,
+      cache: 'no-store',
+    }).then(function (r) { return r.json(); });
+  }
+
+  function ensureAuth() {
+    if (fbAuth) return Promise.resolve(fbAuth);
+    return import('https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js').then(function (appMod) {
+      return import('https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js').then(function (authMod) {
+        var app = appMod.initializeApp(FB);
+        fbAuth = { auth: authMod.getAuth(app), mod: authMod };
+        return fbAuth;
+      });
+    });
+  }
+
+  function signIn() {
+    return ensureAuth().then(function (f) {
+      var provider = new f.mod.GoogleAuthProvider();
+      provider.setCustomParameters({ prompt: 'select_account' });
+      return f.mod.signInWithPopup(f.auth, provider);
+    }).then(function (cred) { return cred.user.getIdToken(); }).then(function (t) { idToken = t; return t; });
+  }
+
+  function adminBlock() {
+    var box = el('section', 'fdp-card');
+    box.id = 'fdp-admin-host';
+    var head = el('div', 'fdp-head');
+    head.appendChild(el('strong', null, 'لوحة الإشعارات'));
+    box.appendChild(head);
+    var status = el('p', 'fdp-note', '');
+    var stats = el('p', 'fdp-note', '');
+
+    function setStatus(t, bad) { status.textContent = t || ''; status.style.color = bad ? '#c0392b' : ''; }
+
+    function refreshStats() {
+      if (!idToken) return;
+      authApi('/api/stats').then(function (r) {
+        if (!r || !r.ok) { setStatus('الحساب ده مش حساب المعلم.', true); return; }
+        var blocked = 0;
+        (r.by_perm || []).forEach(function (x) { if (x.perm !== 'granted') blocked += x.n; });
+        stats.textContent = 'مشتركين: ' + r.subscribed + ' · إشعارات مقفولة: ' + blocked;
+      }).catch(function () {});
+    }
+
+    if (!idToken) {
+      box.appendChild(el('p', 'fdp-note', 'دخول بحساب المعلم عشان تنشر إعلان أو تحدد موعد امتحان.'));
+      var b = el('button', 'fdp-btn', 'دخول بحساب Google');
+      b.addEventListener('click', function () {
+        b.disabled = true; b.textContent = 'بندخل...';
+        signIn().then(function () { setStatus('اتأكدنا من الحساب.'); render(); })
+          .catch(function (e) { b.disabled = false; b.textContent = 'دخول بحساب Google'; setStatus('الدخول ما كملش. جرّب تاني.', true); });
+      });
+      box.appendChild(b);
+      box.appendChild(status);
+      return box;
+    }
+
+    box.appendChild(stats);
+    authApi('/api/whoami').then(function (r) {
+      if (r && r.admin) { refreshStats(); }
+      else setStatus('الحساب ده مش حساب المعلم.', true);
+    }).catch(function () {});
+
+    // exam date
+    var row = el('div', 'fdp-row');
+    var sel = document.createElement('select');
+    sel.className = 'fdp-input';
+    GRADES.forEach(function (g) { var o = document.createElement('option'); o.value = g[0]; o.textContent = g[1]; sel.appendChild(o); });
+    var dt = document.createElement('input');
+    dt.type = 'datetime-local'; dt.className = 'fdp-input';
+    var addEx = el('button', 'fdp-btn', 'أضف موعد الامتحان');
+    addEx.addEventListener('click', function () {
+      if (!dt.value) { setStatus('اختار التاريخ والوقت الأول.', true); return; }
+      addEx.disabled = true;
+      authApi('/api/exam', { grade: sel.value, at: new Date(dt.value).getTime(), title: 'امتحان' }).then(function (r) {
+        addEx.disabled = false;
+        setStatus(r && r.ok ? 'الموعد اتسجل. هيتنبّه الطلاب قبلها بـ٢٠ ساعة.' : 'ما قدرناش نسجّل الموعد.', !(r && r.ok));
+      }).catch(function () { addEx.disabled = false; setStatus('ما قدرناش نسجّل الموعد.', true); });
+    });
+    row.appendChild(sel); row.appendChild(dt); row.appendChild(addEx);
+    box.appendChild(el('p', 'fdp-note', 'موعد امتحان:'));
+    box.appendChild(row);
+
+    // announcement
+    var ta = document.createElement('textarea');
+    ta.className = 'fdp-input'; ta.rows = 2; ta.placeholder = 'اكتب الإعلان';
+    var send = el('button', 'fdp-btn', 'انشر الإعلان');
+    send.addEventListener('click', function () {
+      if (!ta.value.trim()) { setStatus('اكتب حاجة الأول.', true); return; }
+      send.disabled = true;
+      authApi('/api/ann', { text: ta.value.trim() }).then(function (r) {
+        send.disabled = false;
+        if (r && r.ok) { ta.value = ''; setStatus('الإعلان اتنشر ووصل للطلاب.'); }
+        else setStatus('ما قدرناش ننشر الإعلان.', true);
+      }).catch(function () { send.disabled = false; setStatus('ما قدرناش ننشر الإعلان.', true); });
+    });
+    box.appendChild(el('p', 'fdp-note', 'إعلان لكل الطلاب:'));
+    box.appendChild(ta);
+    box.appendChild(send);
+    box.appendChild(status);
+    return box;
+  }
+
+  function renderAdmin() {
+    var host = document.querySelector('.fcard');
+    if (!host) return;
+    var old = document.getElementById('fdp-admin-host');
+    if (old) old.remove();
+    if (ls('fdp-owner', 0) !== 1 && !idToken) return;
+    var box = adminBlock();
+    var anchor = host.querySelector('nav.hub-nav');
+    if (anchor && anchor.nextSibling) host.insertBefore(box, anchor.nextSibling);
+    else host.insertBefore(box, host.firstChild);
+  }
+
   /* ---------- routing ---------- */
 
   function route() {
@@ -273,8 +399,13 @@
         else host.insertBefore(box, host.firstChild);
       }
     }
-    if (r.indexOf('/news') === 0) renderNews();
-    else { var n = document.getElementById('fdp-news-host'); if (n) n.remove(); }
+    if (r.indexOf('/news') === 0) {
+      renderNews();
+      // the app shows its add box only to the owner; use that as the signal
+      setTimeout(function () { if (document.querySelector('.hub-add')) lset('fdp-owner', 1); }, 900);
+    } else { var n = document.getElementById('fdp-news-host'); if (n) n.remove(); }
+    if (r.indexOf('/me') === 0) { try { renderAdmin(); } catch (e) {} }
+    else { var a = document.getElementById('fdp-admin-host'); if (a) a.remove(); }
   }
 
   var pending = null;
