@@ -31,7 +31,7 @@
   window.fdClean = function (text) {
     var t = String(text == null ? '' : text);
     if (!t) return '';
-    t = t.replace(/\bP\.?\s?E\.?\b/g, 'P E');
+    t = t.replace(/\bP\.?\s?E\.?\b\.?/g, 'P E');
     t = t.replace(/\bICT\b/g, 'I C T').replace(/\bAI\b/g, 'A I').replace(/\bGEM\b/g, 'G E M');
     t = t.replace(/\s*\/\s*/g, ' or ');
     t = t.replace(/\s*=\s*/g, ', ');
