@@ -35,15 +35,14 @@
   function paint(nav) {
     var max = nav.scrollWidth - nav.clientWidth;
     if (max < 4) { nav.classList.remove('fd-more-left', 'fd-more-right'); return; }
-    var rtl = getComputedStyle(nav).direction === 'rtl';
-    var sl = nav.scrollLeft, fromStart;
-    if (rtl) fromStart = sl <= 0 ? -sl : Math.max(0, max - sl);
-    else fromStart = sl;
-    var moreStart = fromStart > 4, moreEnd = fromStart < max - 4;
-    var left, right;
-    if (rtl) { right = moreStart; left = moreEnd; } else { left = moreStart; right = moreEnd; }
-    nav.classList.toggle('fd-more-left', left);
-    nav.classList.toggle('fd-more-right', right);
+    /* Geometry, not scrollLeft: an RTL scroller reports 0..-max in Chrome and 0..+max in
+       Firefox, and a snap can leave a 1px value that flips the sign test. Where the first and
+       last chips sit against the window says the same thing in both conventions. */
+    var first = nav.firstElementChild, last = nav.lastElementChild;
+    if (!first || !last) return;
+    var nb = nav.getBoundingClientRect(), fb = first.getBoundingClientRect(), lb = last.getBoundingClientRect();
+    nav.classList.toggle('fd-more-left', lb.left < nb.left - 4);
+    nav.classList.toggle('fd-more-right', fb.right > nb.right + 4);
   }
   function paintAll() {
     var all = document.querySelectorAll('.hub-nav');
