@@ -19,6 +19,8 @@
 
   function route() { return (location.hash || '#/').replace(/^#\/?/, '').split('?')[0].split('/').filter(Boolean); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  /* module scope, not inside run(): a redraw that returns early must never leave this unset */
+  var KINDAR = { reading: 'قراءة', listening: 'استماع', writing: 'كتابة', 'reading & listening': 'قراءة' };
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function uniq(a) { return a.filter(function (v, i) { return a.indexOf(v) === i; }); }
   /* answers can carry "3ث" inside an English sentence; without an isolate the Arabic run and
@@ -336,7 +338,6 @@
        «إخفاء الترجمة» control and one .pp-seg per paragraph holding the English and, under it,
        the Arabic. The listen button is drawn only where a clip exists - none do on this grade -
        so it is absent rather than dead. */
-    var KINDAR = { reading: 'قراءة', listening: 'استماع', writing: 'كتابة', 'reading & listening': 'قراءة' };
     function passCard(r) {
       var card = el('div', 'pp-card');
       var head = el('strong', 'lv-h');
