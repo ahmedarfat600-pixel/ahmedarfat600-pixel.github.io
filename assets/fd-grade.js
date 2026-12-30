@@ -45,20 +45,32 @@
       g.click();
       step = 2; return false;
     }
-    if (step === 2) {                       // a unit, if the grade needs one
-      var all = chipByText('كل الصف');
-      if (all) { all.click(); step = 4; return false; }
+    if (step === 2) {                       // the unit: «كل الصف» where the picker offers it
+      var alls = [].slice.call(document.querySelectorAll('.chip,button')).filter(function (b) {
+        return (b.textContent || '').replace(/\s+/g, ' ').trim() === 'كل الصف';
+      });
+      if (alls.length) { alls[0].click(); step = 3; return false; }
       var unit = chipByText('وحدة ١') || chipByText('وحدة 1');
       if (!unit) return false;
       unit.click();
       step = 3; return false;
     }
-    if (step === 3) {                       // the first lesson
+    if (step === 3) {                       // the lesson: the picker's own «كل الصف» if present
+      var all2 = [].slice.call(document.querySelectorAll('.chip,button')).filter(function (b) {
+        return (b.textContent || '').replace(/\s+/g, ' ').trim() === 'كل الصف';
+      });
+      if (all2.length > 1) { all2[all2.length - 1].click(); step = 4; return false; }
       var btns = document.querySelectorAll('button');
       for (var i = 0; i < btns.length; i++) {
         var t = (btns[i].textContent || '').replace(/\s+/g, ' ').trim();
         if (/^درس\s/.test(t)) { btns[i].click(); step = 4; return false; }
       }
+      return false;
+    }
+    if (step === 4) {                       // close the panel behind us
+      var cancel = chipByText('إلغاء');
+      if (cancel) { cancel.click(); }
+      step = 5;
       return false;
     }
     return true;                            // done
