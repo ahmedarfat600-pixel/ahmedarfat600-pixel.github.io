@@ -1,0 +1,60 @@
+/* v292: the five section headings, Clay Sticker treatment.
+   Free OFL fonts, self-hosted here (no CDN): Kufam (games), IBM Plex Sans Arabic (curricula),
+   Alexandria (exams). Baloo Bhaijaan 2 (home) and Playpen Sans Arabic (foundations) were already
+   in the build. Only the light colours are written: the app inverts the whole page in dark mode
+   with html.dark{filter:invert(...) hue-rotate(180deg)}, so the dark values in the spec would be
+   inverted twice. Everything here is decoration - ::before and ::after are absolute, and no
+   padding, margin, font-size or line-height is changed, so nothing on the page moves. */
+@font-face{font-family:'Kufam';src:url('/assets/fonts/kufam-ar.woff2') format('woff2');font-weight:600 800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Kufam';src:url('/assets/fonts/kufam-lat.woff2') format('woff2');font-weight:600 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2074,U+20AC,U+2122}
+@font-face{font-family:'IBM Plex Sans Arabic';src:url('/assets/fonts/plex-ar.woff2') format('woff2');font-weight:600 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'IBM Plex Sans Arabic';src:url('/assets/fonts/plex-lat.woff2') format('woff2');font-weight:600 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2074,U+20AC,U+2122}
+@font-face{font-family:'Alexandria';src:url('/assets/fonts/alex-ar.woff2') format('woff2');font-weight:600 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Alexandria';src:url('/assets/fonts/alex-lat.woff2') format('woff2');font-weight:600 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2074,U+20AC,U+2122}
+
+/* the shared clay sticker: plate behind the text, thick paper outline on the letters,
+   a small clay face at the end, and a 1.2 degree tilt on the text only */
+.fd-clay{position:relative;isolation:isolate;width:fit-content;margin-inline:auto;transform:rotate(-1.2deg)}
+.fd-clay::before{
+  content:"";position:absolute;inset:-2px -18px -10px;border-radius:20px;z-index:-1;
+  background:var(--clay-paper,#FCF6EB);
+  box-shadow:inset 0 2px 0 #ffffffcc,inset 0 -6px 0 #00000014,0 6px 0 #00000012,0 12px 22px #0000001f;
+}
+.fd-clay::after{
+  content:"";position:absolute;inset-inline-end:-22px;bottom:-24px;width:38px;height:38px;z-index:3;
+  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Ccircle cx='19' cy='19' r='17' fill='%23F3C9A6'/%3E%3Ccircle cx='19' cy='19' r='17' fill='none' stroke='%23D79E77' stroke-width='2'/%3E%3Ccircle cx='13' cy='16' r='2.4' fill='%23402C22'/%3E%3Ccircle cx='25' cy='16' r='2.4' fill='%23402C22'/%3E%3Cpath d='M12 24c3 3.4 11 3.4 14 0' fill='none' stroke='%23402C22' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  filter:drop-shadow(0 2px 2px #00000026);
+}
+/* home: Baloo Bhaijaan 2, 40px, purple clay */
+body:not(.fd-grade):not(.fd-games) section.fd-title-hero>h1.fd-clay{
+  --clay-paper:#FCF6EB;
+  font-family:"Baloo Bhaijaan 2","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
+  color:#4A2A9E;
+  text-shadow:1.6px 0 0 #FCF6EB,-1.6px 0 0 #FCF6EB,0 1.6px 0 #FCF6EB,0 -1.6px 0 #FCF6EB,1.2px 1.2px 0 #FCF6EB,-1.2px 1.2px 0 #FCF6EB,1.2px -1.2px 0 #FCF6EB,-1.2px -1.2px 0 #FCF6EB;
+}
+/* curricula and exams: IBM Plex Sans Arabic / Alexandria, blue and amber clay */
+body.fd-grade .fgroup>h2.fd-clay{
+  --clay-paper:#E7EEFD;
+  font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
+  font-weight:700;color:#17368A;
+  text-shadow:1.5px 0 0 #E7EEFD,-1.5px 0 0 #E7EEFD,0 1.5px 0 #E7EEFD,0 -1.5px 0 #E7EEFD,1.1px 1.1px 0 #E7EEFD,-1.1px 1.1px 0 #E7EEFD,1.1px -1.1px 0 #E7EEFD,-1.1px -1.1px 0 #E7EEFD;
+}
+body.fd-exam .fgroup>h2.fd-clay{
+  --clay-paper:#F6EBD7;
+  font-family:"Alexandria","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
+  color:#5E3800;
+}
+/* games: Kufam, pink clay */
+body.fd-games .fgroup>h2.fd-clay{
+  --clay-paper:#FFE0EC;
+  font-family:"Kufam","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
+  font-weight:800;color:#8E0F44;
+}
+/* foundations: Playpen Sans Arabic, the strongest plate of the five */
+body.fds-found .fdhero-a>h2.fd-clay{
+  --clay-paper:#DFF5EE;
+  font-family:"Playpen Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
+  color:#06544C;
+  text-shadow:1.5px 0 0 #DFF5EE,-1.5px 0 0 #DFF5EE,0 1.5px 0 #DFF5EE,0 -1.5px 0 #DFF5EE,1.1px 1.1px 0 #DFF5EE,-1.1px 1.1px 0 #DFF5EE,1.1px -1.1px 0 #DFF5EE,-1.1px -1.1px 0 #DFF5EE;
+}
+body.fds-found .fdhero-a>h2.fd-clay::before{inset:-4px -22px -12px;border-radius:24px;box-shadow:inset 0 3px 0 #ffffffd9,inset 0 -8px 0 #0000001a,0 8px 0 #00000016,0 16px 28px #00000024}
