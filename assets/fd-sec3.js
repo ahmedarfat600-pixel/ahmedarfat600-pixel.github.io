@@ -167,7 +167,6 @@
       var nm = unitName(u);
       para.textContent = (nm ? nm + ' — ' : '') + (state.counts || '');
       lessonsOf(u).forEach(function (n, k) { body.appendChild(sheet(u, n, k)); });
-      body.scrollIntoView({ block: 'start', behavior: 'smooth' });
     }
 
     /* one accordion per lesson, the same .hub-sheet the prep grades open onto their questions */
