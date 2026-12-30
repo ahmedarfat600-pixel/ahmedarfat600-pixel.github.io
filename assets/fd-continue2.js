@@ -13,7 +13,7 @@
   function route() { return (location.hash || '#/').replace(/^#\/?/, '').split('?')[0].split('/').filter(Boolean); }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
-  function speak(t) { try { var u = new SpeechSynthesisUtterance(String(t || '')); u.lang = 'en-US'; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
+  function speak(t) { if (window.fdSay && window.fdSay(t)) return; try { var u = new SpeechSynthesisUtterance(String(t || '')); u.lang = 'en-US'; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 
   /* ---------- bottom sheet (max 55dvh, scrollable) ---------- */
   var sheet, sheetBody, sheetTitle, backBtn, backFn = null;

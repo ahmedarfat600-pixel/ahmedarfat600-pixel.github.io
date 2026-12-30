@@ -33,7 +33,7 @@
     var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function fetchJSON(url) { return fetch('/' + url, { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
-  function speak(t) { try { var u = new SpeechSynthesisUtterance(String(t || ''));
+  function speak(t) { if (window.fdSay && window.fdSay(t)) return; try { var u = new SpeechSynthesisUtterance(String(t || ''));
     u.lang = 'en-US'; u.rate = 0.9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 
   /* ---------- منهجي -> student's own grade, never forced prim4 ---------- */

@@ -86,7 +86,7 @@ html.dark .clay-tile span.clay-sub{color:var(--mut);opacity:1}
 <header><h1 id="ttl">فصلنا</h1><a href="/">الرئيسية</a></header>
 <div id="out"></div>
 <nav id="nav"></nav>
-<script>
+<script src="/assets/fd-tts.js?v=1"></script><script>
 try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
 /* fd2 shell: renders a route without the old bundle. Only routes listed in PORTED render here;
    anything else points at the old app rather than pretending to work. */
@@ -188,7 +188,7 @@ var W={rows:[],unit:'all',grade:'',audio:{}};
 var AU=null;
 /* v1220: the recorded mp3 is the voice; the device voice is only a fallback for a word with no
    recording, and words that fall back are listed on the screen instead of passing silently. */
-function tts(w){try{var u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);window.__voice='tts'}catch(e){window.__voice='none'}}
+function tts(w){if(window.fdSay&&window.fdSay(w)){window.__voice='fdSay';return}try{var u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);window.__voice='tts'}catch(e){window.__voice='none'}}
 function speak(w){
   var path=W.audio[w];
   if(path){

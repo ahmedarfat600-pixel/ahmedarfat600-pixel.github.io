@@ -133,7 +133,7 @@ function wireAudio(p){p.querySelectorAll('[data-say]').forEach(function(b){b.onc
   var say=b.dataset.say,txt=b.dataset.txt||say;
   /* same chain as window.__spk: the recording, then the audio map, then the base form,
      then the device voice. The button dims only when no path at all is left. */
-  function tts(){try{if(!window.speechSynthesis){b.style.opacity='.4';return}var u=new SpeechSynthesisUtterance(String(txt));u.lang='en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){b.style.opacity='.4'}}
+  function tts(){if(window.fdSay&&window.fdSay(txt))return;try{if(!window.speechSynthesis){b.style.opacity='.4';return}var u=new SpeechSynthesisUtterance(String(txt));u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){b.style.opacity='.4'}}
   if(window.__spk&&window.__spk(txt))return;
   var C=[say];
   try{var mp=window.__AUDIOMAP&&window.__AUDIOMAP[say];if(mp){C=[mp]}}catch(e){}
