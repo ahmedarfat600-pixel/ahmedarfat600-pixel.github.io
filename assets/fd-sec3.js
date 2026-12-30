@@ -57,7 +57,9 @@
     var kind = b.getAttribute('data-kind');
     if (kind === 'word') {
       var w = wordManifest();
-      var k = normWord(b.getAttribute('data-word') || '');
+      var raw = String(b.getAttribute('data-word') || '').replace(/\s+/g, ' ').trim().toLowerCase();
+      if (raw && w.forms && w.forms[raw]) return w.forms[raw];
+      var k = normWord(raw);
       if (k && w.forms && w.forms[k]) return w.forms[k];
     }
     var cands = String(b.getAttribute('data-slug') || '').split('|');
