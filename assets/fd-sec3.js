@@ -168,9 +168,11 @@
       var items = u.items || [];
       var mcq = items.filter(function (i) { return i.options && i.options.length; }).length;
       var aud = items.filter(function (i) { return i.audio_required === true; }).length;
-      para.textContent = (nm ? nm + ' — ' : '') + ar(items.length) + ' سؤالًا' +
+      var line = (nm ? nm + ' — ' : '') + ar(items.length) + ' سؤالًا' +
         (mcq ? ' · ' + ar(mcq) + ' اختيار من متعدد' : '') +
         (aud ? ' · ' + ar(aud) + ' محتاجة التسجيل الصوتي' : '');
+      /* the term's own totals stay on the page: they are the numbers he checks */
+      para.textContent = line + ' — Term ' + ar(CUR.term) + ': ' + (state.counts || '');
       lessonsOf(u).forEach(function (n, k) { body.appendChild(sheet(u, n, k)); });
     }
 
