@@ -22,10 +22,28 @@
       speechSynthesis.addEventListener('voiceschanged', function () { voice = pick(); tried = true; });
     }
   } catch (e) {}
+  /* v1257: what is spoken is not always what is on screen. A slash is read as "or" (a minimal pair
+     like can/can't), an equals sign is a gloss marker and becomes a comma, an ellipsis and any
+     bracket are punctuation the voice should not name, and four acronyms the curriculum uses are
+     spelled out as letters instead of being read as a word. Nothing here touches what is displayed;
+     it only cleans the string handed to the voice. */
+  var ACR = { 'ICT': 'I C T', 'AI': 'A I', 'PE': 'P E', 'GEM': 'G E M' };
+  window.fdClean = function (text) {
+    var t = String(text == null ? '' : text);
+    if (!t) return '';
+    t = t.replace(/\bP\.?\s?E\.?\b/g, 'P E');
+    t = t.replace(/\bICT\b/g, 'I C T').replace(/\bAI\b/g, 'A I').replace(/\bGEM\b/g, 'G E M');
+    t = t.replace(/\s*\/\s*/g, ' or ');
+    t = t.replace(/\s*=\s*/g, ', ');
+    t = t.replace(/\.{2,}/g, ', ');
+    t = t.replace(/[()\[\]{}]/g, ' ');
+    t = t.replace(/\s*[,;]\s*/g, ', ').replace(/\s{2,}/g, ' ').replace(/^[\s,]+|[\s,]+$/g, '');
+    return t;
+  };
   window.fdSay = function (text) {
     try {
       if (!window.speechSynthesis) return false;
-      var t = String(text == null ? '' : text);
+      var t = window.fdClean ? window.fdClean(text) : String(text == null ? '' : text);
       if (!t) return false;
       var u = new SpeechSynthesisUtterance(t);
       var v = window.fdVoice();
