@@ -10,6 +10,12 @@ header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px
 header h1{font-size:16px;margin:0;font-weight:800}
 header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);white-space:nowrap}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+/* a written question: the book asks the pupil to write, so the screen gives them somewhere to
+   write and grades nothing. The model answer stays behind a button, and only exists where the
+   book or the notes actually carry one. */
+.item.fd-open .fdw{width:100%;box-sizing:border-box;min-height:110px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit;line-height:1.6;resize:vertical}
+.fdmodel{margin-top:8px;border:1px solid var(--line);background:var(--card);color:var(--acc);font:inherit;font-size:14px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer}
+.fdmodelbox{margin-top:6px;border-inline-start:3px solid var(--acc);padding-inline-start:10px}
 .tabs button{font:inherit;font-size:14px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:inherit;cursor:pointer}
 .tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 .sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-weight:700;margin-bottom:10px;line-height:1.7;font-size:14.5px}
@@ -448,6 +454,17 @@ function render(){
     if(cur==='q'){
       h=list.map(function(r,i){
         var nk=(r.flag==='needs-key'||r.flag==='open'||r.a===null||r.a===undefined||String(r.a).trim()==='');
+        /* a written question: the book asks the pupil to write, so there are no options and
+           nothing is marked. A model answer is offered only where the row carries one. */
+        if(String(r.kind||'')==='open'){
+          var model=String(r.model||r.why||'').trim();
+          var mid='fdm'+cur+'_'+i;
+          return '<div class="item fd-open"><div class="q"><bdi>'+esc(r.q)+'</bdi><span class="badge">سؤال مقالي</span></div>'+
+            '<textarea class="fdw" dir="ltr" rows="5" placeholder="اكتب إجابتك هنا"></textarea>'+
+            (model?('<button type="button" class="fdmodel" data-t="'+mid+'" aria-expanded="false">شوف إجابة نموذجية</button>'+
+                    '<div class="model fdmodelbox" id="'+mid+'" hidden dir="auto" style="white-space:pre-wrap">'+esc(model)+'</div>'):'')+
+            '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
+        }
         var optsArr=arr(r.o);
         /* v1185: a written or ordering item that sits in the multiple-choice file must never
            render as a bare sentence with nothing to tap. */
@@ -639,6 +656,15 @@ if(PENDING[G]){
     say('كتاب المعاصر — ثالثة ثانوي: لسه مش منزّل على المنصة.',
         'أول ما الكتاب يترفع هتلاقيه هنا. ارجع لصفحة الصف من اللينك فوق.');
   });
+document.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.fdmodel'):null; if(!b) return;
+  var box=document.getElementById(b.getAttribute('data-t'));
+  if(!box) return;
+  var open=b.getAttribute('aria-expanded')==='true';
+  b.setAttribute('aria-expanded',open?'false':'true');
+  box.hidden=open;
+  b.textContent=open?'شوف إجابة نموذجية':'اخفي إجابة نموذجية';
+});
 } else if(MGFILE||JOIN_GRADES[G]){loadJoins().then(function(){render()})}else{render()}
 </script>
 <script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>

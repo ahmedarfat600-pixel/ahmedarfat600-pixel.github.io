@@ -405,11 +405,51 @@
           uChips.appendChild(b);
         });
 
-        function drawGroup(u) {
+        function drawGroup(u, page) {
+          page = page || 'all';
           [].slice.call(uChips.children).forEach(function (c, j) { on(c, order[j] === u); });
           body.innerHTML = '';
+          /* the book prints each unit's vocabulary as a table on a printed page, and a word can
+             appear on more than one of them. The page row lets a pupil open the table for one
+             page and read it as the book prints it, in the book's order. It is drawn only when
+             the data carries page numbers, so nothing looks broken before they land. */
+          if (!isP) {
+            var seenPage = {}, pages = [];
+            byUnit[u].forEach(function (r) {
+              (r.pages || []).forEach(function (x) {
+                var n = +x;
+                if (n && !seenPage[n]) { seenPage[n] = 1; pages.push(n); }
+              });
+            });
+            pages.sort(function (a, b) { return a - b; });
+            if (pages.length) {
+              var pr = chipRow('صفحة الكتاب');
+              pr.className += ' fd-sec3-pages';
+              var allChip = chip('كل الصفحات', '#e9eefb');
+              allChip.addEventListener('click', function () { drawGroup(u, 'all'); });
+              on(allChip, page === 'all');
+              pr.appendChild(allChip);
+              pages.forEach(function (n) {
+                var pc = chip('صفحة ' + ar(n), '#eef7f0');
+                pc.addEventListener('click', function () { drawGroup(u, n); });
+                on(pc, +page === n);
+                pr.appendChild(pc);
+              });
+              body.appendChild(pr);
+            }
+          }
+          var rowsU = byUnit[u].filter(function (r) {
+            if (page === 'all') return true;
+            return (r.pages || []).map(Number).indexOf(+page) > -1;
+          });
+          if (!rowsU.length) {
+            var none = el('div', 'hub-h', 'مفيش كلمات على الصفحة دي');
+            none.dir = 'auto';
+            body.appendChild(none);
+            return;
+          }
           var bySec = {}, sorder = [];
-          byUnit[u].forEach(function (r) {
+          rowsU.forEach(function (r) {
             var k = String(r.section || '');
             if (!bySec[k]) { bySec[k] = []; sorder.push(k); }
             bySec[k].push(r);
@@ -422,7 +462,7 @@
               bySec[k].forEach(function (r) { body.appendChild(passCard(r)); });
             } else {
               var grid = el('div', 'hub-cards');
-              bySec[k].forEach(function (r) { grid.appendChild(wordCard(r)); });
+              bySec[k].forEach(function (r) { grid.appendChild(wordCard(r, page)); });
               body.appendChild(grid);
             }
           });
@@ -517,7 +557,7 @@
        under the tap, exactly as the prep grades study theirs. The picture is left to the app's own
        word-picture layer (fd-wordpic), which fills .hub-em from word-icons.json and leaves a word
        bare when it has no honest icon. No listen button: this grade has no word clips. */
-    function wordCard(r) {
+    function wordCard(r, page) {
       var card = el('div', 'hub-card hub-blue');
       var face = el('button', 'hub-card-face');
       face.type = 'button';
@@ -533,9 +573,12 @@
       front.appendChild(w);
       /* the meaning sits on the card face, under the word, always visible - the way the prep
          grades show theirs - so a pupil does not have to tap to find out what a word means */
-      if (r.ar) {
+      /* where the book glosses the same word differently on a printed page, the page's own
+         Arabic is the one shown; otherwise the word's Arabic stands */
+      var gloss = (page && page !== 'all' && r.arp && r.arp[page]) ? r.arp[page] : r.ar;
+      if (gloss) {
         front.appendChild(document.createElement('br'));
-        var mean = el('span', 'hub-ar', r.ar);
+        var mean = el('span', 'hub-ar', gloss);
         mean.dir = 'rtl';
         mean.style.cssText = 'display:inline-block;margin-top:2px;font-size:12px;opacity:.85';
         front.appendChild(mean);
