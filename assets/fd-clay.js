@@ -1,25 +1,30 @@
-/* fd-clay.js - mark the section heading so the clay sticker treatment applies to it.
-   Additive: it adds a class to an existing heading and one body class on exam routes; it never
-   adds, removes or moves an element. A heading is marked once; the app re-rendering it simply
-   gets marked again on the next tick. No MutationObserver. */
+/* fd-clay.js - pick the palette for the section heading and mark it.
+   The app does not carry a body class on every section, so the route decides the palette here
+   instead of a CSS selector that would miss. Additive only: one class on one existing heading,
+   no element added, removed or moved, no observer. */
 (function () {
   'use strict';
   if (window.__fdClay) return;
   window.__fdClay = 1;
+  var P = { home:'fd-clay--home', grade:'fd-clay--grade', exam:'fd-clay--exam', games:'fd-clay--games', found:'fd-clay--found' };
   function route() { return (location.hash || '#/').replace(/^#\/?/, '').split('?')[0]; }
+  function set(el, kind) {
+    if (!el) return;
+    el.classList.add('fd-clay');
+    Object.keys(P).forEach(function (k) { if (k !== kind) el.classList.remove(P[k]); });
+    el.classList.add(P[kind]);
+  }
   function mark() {
     var r = route();
-    var exam = /\/(exam|timed|assess|sheet)(\/|$)/.test(r);
-    try { document.body.classList.toggle('fd-exam', exam); } catch (e) {}
-    var home = document.querySelector('section.fd-title-hero > h1');
-    if (home) home.classList.add('fd-clay');
-    var groups = document.querySelectorAll('.fgroup > h2');
-    for (var i = 0; i < groups.length; i++) groups[i].classList.add('fd-clay');
-    var found = document.querySelectorAll('.fdhero-a > h2');
-    for (var j = 0; j < found.length; j++) found[j].classList.add('fd-clay');
+    var seg = r.split('/').filter(Boolean);
+    if (!seg.length) { set(document.querySelector('section.fd-title-hero > h1'), 'home'); return; }
+    if (seg[0] === 'foundations') { set(document.querySelector('.fcard h2, main h2, h2'), 'found'); return; }
+    if (seg[0] === 'games' || seg[0] === 'arena') { set(document.querySelector('.fgroup > h2, h2'), 'games'); return; }
+    var exam = /^(exam|timed|assess|sheet)$/.test(seg[1] || '');
+    set(document.querySelector('.fgroup > h2'), exam ? 'exam' : 'grade');
   }
   var n = 0;
-  var iv = setInterval(function () { mark(); if (++n > 40) clearInterval(iv); }, 250);
+  var iv = setInterval(function () { try { mark(); } catch (e) {} if (++n > 40) clearInterval(iv); }, 250);
   window.addEventListener('hashchange', function () { mark(); setTimeout(mark, 400); });
   document.addEventListener('DOMContentLoaded', mark);
 })();

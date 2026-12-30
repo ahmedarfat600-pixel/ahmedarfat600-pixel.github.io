@@ -25,36 +25,16 @@
   background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Ccircle cx='19' cy='19' r='17' fill='%23F3C9A6'/%3E%3Ccircle cx='19' cy='19' r='17' fill='none' stroke='%23D79E77' stroke-width='2'/%3E%3Ccircle cx='13' cy='16' r='2.4' fill='%23402C22'/%3E%3Ccircle cx='25' cy='16' r='2.4' fill='%23402C22'/%3E%3Cpath d='M12 24c3 3.4 11 3.4 14 0' fill='none' stroke='%23402C22' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
   filter:drop-shadow(0 2px 2px #00000026);
 }
-/* home: Baloo Bhaijaan 2, 40px, purple clay */
-body:not(.fd-grade):not(.fd-games) section.fd-title-hero>h1.fd-clay{
-  --clay-paper:#FCF6EB;
-  font-family:"Baloo Bhaijaan 2","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
-  color:#4A2A9E;
-  text-shadow:1.6px 0 0 #FCF6EB,-1.6px 0 0 #FCF6EB,0 1.6px 0 #FCF6EB,0 -1.6px 0 #FCF6EB,1.2px 1.2px 0 #FCF6EB,-1.2px 1.2px 0 #FCF6EB,1.2px -1.2px 0 #FCF6EB,-1.2px -1.2px 0 #FCF6EB;
-}
-/* curricula and exams: IBM Plex Sans Arabic / Alexandria, blue and amber clay */
-body.fd-grade .fgroup>h2.fd-clay{
-  --clay-paper:#E7EEFD;
-  font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
-  font-weight:700;color:#17368A;
-  text-shadow:1.5px 0 0 #E7EEFD,-1.5px 0 0 #E7EEFD,0 1.5px 0 #E7EEFD,0 -1.5px 0 #E7EEFD,1.1px 1.1px 0 #E7EEFD,-1.1px 1.1px 0 #E7EEFD,1.1px -1.1px 0 #E7EEFD,-1.1px -1.1px 0 #E7EEFD;
-}
-body.fd-exam .fgroup>h2.fd-clay{
-  --clay-paper:#F6EBD7;
-  font-family:"Alexandria","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
-  color:#5E3800;
-}
-/* games: Kufam, pink clay */
-body.fd-games .fgroup>h2.fd-clay{
-  --clay-paper:#FFE0EC;
-  font-family:"Kufam","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
-  font-weight:800;color:#8E0F44;
-}
-/* foundations: Playpen Sans Arabic, the strongest plate of the five */
-body.fds-found .fdhero-a>h2.fd-clay{
-  --clay-paper:#DFF5EE;
-  font-family:"Playpen Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;
-  color:#06544C;
-  text-shadow:1.5px 0 0 #DFF5EE,-1.5px 0 0 #DFF5EE,0 1.5px 0 #DFF5EE,0 -1.5px 0 #DFF5EE,1.1px 1.1px 0 #DFF5EE,-1.1px 1.1px 0 #DFF5EE,1.1px -1.1px 0 #DFF5EE,-1.1px -1.1px 0 #DFF5EE;
-}
-body.fds-found .fdhero-a>h2.fd-clay::before{inset:-4px -22px -12px;border-radius:24px;box-shadow:inset 0 3px 0 #ffffffd9,inset 0 -8px 0 #0000001a,0 8px 0 #00000016,0 16px 28px #00000024}
+/* one clay sticker, five palettes. The palette is chosen by route in fd-clay.js, because the
+   app does not put a body class on every section. */
+.fd-clay--home{--clay-paper:#FCF6EB;font-family:"Baloo Bhaijaan 2","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;color:#4A2A9E;
+  text-shadow:1.6px 0 0 #FCF6EB,-1.6px 0 0 #FCF6EB,0 1.6px 0 #FCF6EB,0 -1.6px 0 #FCF6EB,1.2px 1.2px 0 #FCF6EB,-1.2px 1.2px 0 #FCF6EB,1.2px -1.2px 0 #FCF6EB,-1.2px -1.2px 0 #FCF6EB}
+.fd-clay--grade{--clay-paper:#E7EEFD;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:700;color:#17368A;
+  text-shadow:1.5px 0 0 #E7EEFD,-1.5px 0 0 #E7EEFD,0 1.5px 0 #E7EEFD,0 -1.5px 0 #E7EEFD,1.1px 1.1px 0 #E7EEFD,-1.1px 1.1px 0 #E7EEFD,1.1px -1.1px 0 #E7EEFD,-1.1px -1.1px 0 #E7EEFD}
+.fd-clay--exam{--clay-paper:#F6EBD7;font-family:"Alexandria","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:700;color:#5E3800;
+  text-shadow:1.5px 0 0 #F6EBD7,-1.5px 0 0 #F6EBD7,0 1.5px 0 #F6EBD7,0 -1.5px 0 #F6EBD7,1.1px 1.1px 0 #F6EBD7,-1.1px 1.1px 0 #F6EBD7,1.1px -1.1px 0 #F6EBD7,-1.1px -1.1px 0 #F6EBD7}
+.fd-clay--games{--clay-paper:#FFE0EC;font-family:"Kufam","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:800;color:#8E0F44;
+  text-shadow:1.5px 0 0 #FFE0EC,-1.5px 0 0 #FFE0EC,0 1.5px 0 #FFE0EC,0 -1.5px 0 #FFE0EC,1.1px 1.1px 0 #FFE0EC,-1.1px 1.1px 0 #FFE0EC,1.1px -1.1px 0 #FFE0EC,-1.1px -1.1px 0 #FFE0EC}
+.fd-clay--found{--clay-paper:#DFF5EE;font-family:"Playpen Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:700;color:#06544C;
+  text-shadow:1.5px 0 0 #DFF5EE,-1.5px 0 0 #DFF5EE,0 1.5px 0 #DFF5EE,0 -1.5px 0 #DFF5EE,1.1px 1.1px 0 #DFF5EE,-1.1px 1.1px 0 #DFF5EE,1.1px -1.1px 0 #DFF5EE,-1.1px -1.1px 0 #DFF5EE}
+.fd-clay--found::before{inset:-4px -22px -12px;border-radius:24px;box-shadow:inset 0 3px 0 #ffffffd9,inset 0 -8px 0 #0000001a,0 8px 0 #00000016,0 16px 28px #00000024}
