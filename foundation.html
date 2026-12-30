@@ -201,12 +201,15 @@ function noAudio(msg){
    وبنشغّل الجزء ده بالظبط. لو الكلمة مش في المانيفست، بنرجع لملف /words/<slug>.mp3
    زي الأول، ولو الملف مش موجود بنقول للطالب بصراحة. */
 var SPK={man:{},load:{},cur:null};
-/* v1255: the sprite key is normalised on both sides, not just lowercased. Any punctuation
-   difference - "clean water" in the data against "clean-water" on a card - used to miss the
-   recording and fall through to an mp3 or the device voice. Everything that is not a letter or a
-   digit becomes a space, runs of spaces collapse, so the two forms land on the same key. */
-function spkKey(t){return String(t==null?'':t).toLowerCase().replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim()}
-try{window.__spkKey=spkKey}catch(e){}
+/* v1255: the sprite lookup runs two passes. The first is the key as it always was, lowercased and
+   trimmed, so every entry that matches today keeps matching the same clip - the packs carry pairs
+   like "fast food" and "fast-food" as two different recordings, and a blanket normalisation would
+   have quietly swapped which one plays for 38 of them. The second pass only runs when the first
+   finds nothing: it turns every run of punctuation into a space, so "clean water" and "clean-water"
+   land on the same key and a recording is not lost to a hyphen. */
+function spkKey(t){return String(t==null?'':t).toLowerCase().replace(/\s+/g,' ').trim()}
+function spkKeyLoose(t){return String(t==null?'':t).toLowerCase().replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim()}
+try{window.__spkKey=spkKey;window.__spkKeyLoose=spkKeyLoose}catch(e){}
 function spkLevel(){var l=(window.WB&&WB.level)?String(WB.level).toLowerCase():'a1';return l}
 function spkMan(l){
   if(SPK.man[l])return Promise.resolve(SPK.man[l]);
@@ -216,13 +219,18 @@ function spkMan(l){
 }
 function spkPick(d,w){
   if(!d)return null;
-  var k=spkKey(w),sets=[['short_clips','short_sprite'],['clips','sprite']];
-  for(var i=0;i<sets.length;i++){
-    var arr=d[sets[i][0]]||[],file=d[sets[i][1]];
-    for(var j=0;j<arr.length;j++){
-      if(spkKey(arr[j].en)!==k)continue;
-      var f=arr[j].file||file;if(!f)continue;
-      return {file:f,start:+arr[j].start||0,dur:+arr[j].dur||0,level:d.level||''};
+  var sets=[['short_clips','short_sprite'],['clips','sprite']];
+  var passes=[spkKey,spkKeyLoose];
+  for(var p=0;p<passes.length;p++){
+    var k=passes[p](w);
+    if(!k)continue;
+    for(var i=0;i<sets.length;i++){
+      var arr=d[sets[i][0]]||[],file=d[sets[i][1]];
+      for(var j=0;j<arr.length;j++){
+        if(passes[p](arr[j].en)!==k)continue;
+        var f=arr[j].file||file;if(!f)continue;
+        return {file:f,start:+arr[j].start||0,dur:+arr[j].dur||0,level:d.level||'',pass:p};
+      }
     }
   }
   return null;
