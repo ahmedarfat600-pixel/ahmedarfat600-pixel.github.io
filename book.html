@@ -256,6 +256,16 @@ function load(k){
   if(D[k]) return Promise.resolve(D[k]);
   return fetch(FILES[k].file).then(function(r){return r.json()}).then(function(d){
     var rows=(Array.isArray(d)?d:(d.items||d.rows||d.passages||d.words||[])).map(normRow);
+    /* v418: the reading tab draws a passage's English from `x` only, and one grade's file keeps
+       the same prose in `t` - the field that elsewhere holds a short label like "reading". So the
+       mapping runs on the passages tab alone, and only when `t` is long enough to be prose: a
+       label is a few characters, a passage is not. Nothing is invented and no row is rewritten;
+       the text already in the file is what gets drawn. */
+    if(k==='p') rows.forEach(function(r){
+      if(arr(r.x).length) return;
+      var t=String(r.t==null?'':r.t);
+      if(t.replace(/\s+/g,' ').trim().length>=80) r.x=[t];
+    });
     if(MGFILE&&FILES[k]&&FILES[k].file===MGFILE){
       /* one file, two tabs. The split rule is the presence of options and nothing else - not the
          type field, which the file uses loosely ("short", "text"). In this file the MCQ rows keep
