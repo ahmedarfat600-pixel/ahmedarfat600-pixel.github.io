@@ -212,7 +212,8 @@
           if (done) return;
           done = true;
           var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
-          why.textContent = iso(it.answer) + src;
+          why.classList.add('fd-s3-ans');
+          why.textContent = 'الإجابة: ' + iso(it.answer) + src;
           why.hidden = false;
           rev.disabled = true;
           var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
@@ -251,7 +252,8 @@
           if (done) return;
           done = true;
           var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
-          why.textContent = iso(it.answer) + src;
+          why.classList.add('fd-s3-ans');
+          why.textContent = 'الإجابة: ' + iso(it.answer) + src;
           why.hidden = false;
           rev.disabled = true;
           var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
