@@ -69,6 +69,7 @@ html.dark .gr-why.no{color:#f87171}
 .rd-en{text-align:left}
 .rd-en p{margin:6px 0 0}
 .rd-row{display:flex;gap:8px;margin-top:8px}
+.ex-listen{flex:none;margin-inline-start:8px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-weight:700;font-size:12px;cursor:pointer}
 .rd-listen{padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-weight:700;font-size:13.5px}
 .rd-ar{background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:9px 11px;margin-top:8px;font-size:14px}
 .rd-h{font-size:14.5px;margin:16px 0 8px;color:var(--mut);font-weight:800}
@@ -316,6 +317,14 @@ function screenExam(g){
   document.getElementById('ttl').textContent='امتحان '+NAMES[g];
   navBar('');
   var out=document.getElementById('out'), sel=[1,2,3], qs=null, ans={};
+  /* a listening question is only drawn when its clip exists: the bank row carries the index key
+     in "au", the index says which file that key is, and a row with no key stays out of the draw.
+     A listening question nobody can hear is worse than no question. */
+  var AUD={};
+  fetch('/listening-audio-index.json').then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(d&&d[g]){AUD=d[g]; if(qs) run()}
+  }).catch(function(){});
+  function clipFor(r){ if(!r||!r.au) return null; return AUD[r.au]||null }
   function pick(){
     out.innerHTML='<h2>امتحان تجريبي</h2><div class="note" style="margin-bottom:10px">'+esc(cfg.note)+'</div>'+
       '<div class="ex-chips">'+[1,2,3,4,5,6].map(function(n){return '<button type="button" class="ex-chip'+(sel.indexOf(n)>=0?' on':'')+'" data-u="'+n+'">وحدة '+n+'</button>'}).join('')+'</div>'+
@@ -323,10 +332,10 @@ function screenExam(g){
   }
   function start(){
     var go=function(all){
-      var pool=all.filter(function(r){return notListening(r)&&sel.indexOf(r.u)>=0});
+      var pool=all.filter(function(r){return (notListening(r)||r.au)&&sel.indexOf(r.u)>=0});
       qs=shuf(pool.slice()).slice(0,10).map(function(r){
         var opts=shuf(r.o.map(function(o,i){return {o:o,i:i}}));
-        return {q:r.q,o:opts.map(function(x){return x.o}),a:opts.map(function(x){return x.i}).indexOf(r.a)};
+        return {q:r.q,o:opts.map(function(x){return x.o}),a:opts.map(function(x){return x.i}).indexOf(r.a),au:r.au||null};
       });
       ans={}; draw();
     };
@@ -343,7 +352,9 @@ function screenExam(g){
         var cls=p===undefined?'':(d===m.a?' is-right':(d===p?' is-wrong':''));
         return '<button type="button" class="ex-opt'+cls+'" data-q="'+i+'" data-o="'+d+'"'+(p===undefined?'':' disabled')+'>'+esc(o)+'</button>';
       }).join('');
-      return '<div class="ex-q"><div class="ex-qt"><span class="ex-num">'+(i+1)+'</span><div class="ex-en">'+esc(m.q)+'</div></div>'+
+      var clip=clipFor(m);
+      return '<div class="ex-q"><div class="ex-qt"><span class="ex-num">'+(i+1)+'</span><div class="ex-en">'+esc(m.q)+'</div>'+
+        (clip?'<button type="button" class="ex-listen" data-aud="'+esc(clip)+'">اسمع القطعة</button>':'')+'</div>'+
         '<div class="ex-opts">'+opts+'</div></div>';
     }).join('');
     var tail=(done===qs.length?'<div class="ex-score">'+right+' من '+qs.length+'<span>'+(right>=9?'ممتاز!':right>=6?'شاطر! كمّل':'راجع الوحدات وحاول تاني')+'</span></div>':'')+
@@ -357,6 +368,8 @@ function screenExam(g){
     if(u){ var n=+u, k=sel.indexOf(n); if(k>=0)sel.splice(k,1); else sel.push(n); sel.sort(); draw(); return }
     if(t.id==='exgo'){ if(sel.length) start(); return }
     if(t.hasAttribute('data-new')){ qs=null; ans={}; draw(); return }
+    var aud=t.getAttribute('data-aud');
+    if(aud){ try{ var a=new Audio(aud); a.play(); t.textContent='بيشتغل'; a.onended=function(){t.textContent='اسمع القطعة'} }catch(err){} return }
     var qi=t.getAttribute('data-q'), oi=t.getAttribute('data-o');
     if(qi!==null&&oi!==null){ qi=+qi; if(ans[qi]!==undefined) return; ans[qi]=+oi; draw(); }
   };
