@@ -64,7 +64,15 @@
     if (n === 103) return 'مراجعة ٣';
     if (n === 104) return 'مراجعة ٤';
     if (n === 200) return 'الرواية';
-    return 'وحدة ' + ar(n) + (u.unit_title ? ' · ' + u.unit_title : '');
+    return 'وحدة ' + ar(n);
+  }
+  /* the unit's printed English name, shown on its own line the way the prep grades show the
+     unit banner - the chip stays as short as theirs */
+  function unitName(u) {
+    var n = +u.unit;
+    if (n === 0) return 'Start Smart';
+    if (n === 200) return 'The Novel';
+    return u.unit_title || '';
   }
 
   var COLORS = ['purple', 'teal', 'orange', 'blue', 'pink', 'yellow'];
@@ -91,11 +99,10 @@
     }
     var tChips = chipRow('اختار الترم');
     var uChips = chipRow('اختار الوحدة');
-    var lChips = chipRow('اختار الدرس');
     var para = el('p', 'fpara', 'بنحمّل…');
     var body = el('div');
     body.style.marginTop = '12px';
-    [tChips, uChips, lChips, para, body].forEach(function (x) { sec.appendChild(x); });
+    [tChips, uChips, para, body].forEach(function (x) { sec.appendChild(x); });
 
     var nav = card.querySelector('.hub-nav');
     if (nav && nav.parentNode === card) card.insertBefore(sec, nav.nextSibling);
@@ -131,7 +138,7 @@
     function drawTerm(term) {
       CUR.term = term;
       [].slice.call(tChips.children).forEach(function (c, i) { on(c, i === term - 1); });
-      uChips.innerHTML = ''; lChips.innerHTML = ''; body.innerHTML = '';
+      uChips.innerHTML = ''; body.innerHTML = '';
       para.textContent = 'Term ' + ar(term) + ' · بنحمّل…';
       load(term).then(function (units) {
         state.units = units;
@@ -141,9 +148,9 @@
         var withOpts = all.filter(function (i) { return i.options && i.options.length; }).length;
         var noAudio = all.filter(function (i) { return i.audio_required === true; }).length;
         h2.textContent = 'كتاب الوزارة — ثالثة ثانوي عام · Term ' + ar(term);
-        para.textContent = ar(all.length) + ' سؤالًا · ' + ar(withOpts) + ' اختيار من متعدد' +
-          (noAudio ? ' · ' + ar(noAudio) + ' محتاجة التسجيل الصوتي' : '') +
-          '. اضغط على أي درس عشان تفتحه، وكل سؤال بيتصحح فورًا.';
+        state.counts = ar(all.length) + ' سؤالًا · ' + ar(withOpts) + ' اختيار من متعدد' +
+          (noAudio ? ' · ' + ar(noAudio) + ' محتاجة التسجيل الصوتي' : '');
+        para.textContent = state.counts;
         units.forEach(function (u, i) {
           var b = chip(unitLabel(u), COLORS[i % COLORS.length]);
           b.addEventListener('click', function () { drawUnit(i); });
@@ -156,22 +163,11 @@
     function drawUnit(ui) {
       var u = state.units[ui];
       [].slice.call(uChips.children).forEach(function (c, j) { on(c, j === ui); });
-      lChips.innerHTML = ''; body.innerHTML = '';
-      var ls = lessonsOf(u);
-      ls.forEach(function (n, k) {
-        var b = chip(ar(n) + '. ' + lessonTitle(u, n), COLORS[(k + 2) % COLORS.length]);
-        b.addEventListener('click', function () {
-          [].slice.call(lChips.children).forEach(function (x) { on(x, x === b); });
-          var sh = body.querySelector('[data-lesson="' + n + '"]');
-          if (!sh) return;
-          sh.scrollIntoView({ block: 'start', behavior: 'smooth' });
-          var btn = sh.querySelector('.hub-sheet-btn');
-          if (btn && btn.getAttribute('aria-expanded') !== 'true') btn.click();
-        });
-        lChips.appendChild(b);
-      });
-      ls.forEach(function (n, k) { body.appendChild(sheet(u, n, k)); });
-      if (lChips.firstChild) on(lChips.firstChild, true);
+      body.innerHTML = '';
+      var nm = unitName(u);
+      para.textContent = (nm ? nm + ' — ' : '') + (state.counts || '');
+      lessonsOf(u).forEach(function (n, k) { body.appendChild(sheet(u, n, k)); });
+      body.scrollIntoView({ block: 'start', behavior: 'smooth' });
     }
 
     /* one accordion per lesson, the same .hub-sheet the prep grades open onto their questions */
