@@ -1,0 +1,45 @@
+#!/bin/bash
+# content-snapshot.sh - take a dated snapshot of every content file the platform serves.
+#
+# It reads the deploy tree and writes nothing to it. The snapshot is committed to a
+# separate branch (content-snapshots) so it can never end up in a deploy, and the
+# branch is the restore source: git checkout content-snapshots -- snapshots/<date>/<file>
+#
+# usage: scripts/content-snapshot.sh [YYYY-MM-DD]
+set -eu
+REPO=$(cd "$(dirname "$0")/.." && pwd)
+BRANCH=content-snapshots
+WT=${SNAP_DIR:-/tmp/faslna-snap}
+DATE=${1:-$(date +%F)}
+DEST="snapshots/$DATE"
+
+# a shallow working copy that holds only the snapshot branch
+if [ ! -d "$WT/.git" ]; then
+  git clone -q --depth 1 "$REPO" "$WT"
+fi
+cd "$WT"
+if git fetch -q --depth 1 origin "$BRANCH" 2>/dev/null; then
+  git checkout -q -B "$BRANCH" FETCH_HEAD
+else
+  git checkout -q --orphan "$BRANCH"
+  git rm -rq --cached . 2>/dev/null || true
+  find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+fi
+
+# the content: every JSON the app loads (words, questions, passages, writing models,
+# listening scripts and indexes, book units, mindmaps, assessments, dictionaries,
+# foundation banks, the maps that join them) plus the notes that describe them
+rm -rf "$DEST"; mkdir -p "$DEST"
+cd "$REPO"
+git ls-files -z '*.json' 'data-notes/*.md' | while IFS= read -r -d '' f; do
+  mkdir -p "$WT/$DEST/$(dirname "$f")"
+  cp "$f" "$WT/$DEST/$f"
+done
+cd "$WT"
+find "$DEST" -type f ! -name MANIFEST.txt -print0 | sort -z | xargs -0 sha256sum > "$DEST/MANIFEST.txt"
+FILES=$(find "$DEST" -type f | wc -l)
+BYTES=$(du -sb "$DEST" | cut -f1)
+git add -A
+git commit -q -m "content snapshot $DATE - $FILES files, $BYTES bytes. Every content JSON the platform serves, with a sha256 manifest. Restore one file with: git checkout $BRANCH -- $DEST/<path>"
+git push -q origin "$BRANCH"
+echo "snapshot $DATE: $FILES files, $BYTES bytes"
