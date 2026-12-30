@@ -57,7 +57,10 @@
      section and source, joined - because the id strings on the two sides were built from
      different text and never match. The key does. */
   function passageKey(r) {
-    return [r && r.u, r && r.sb, r && r.section, r && r.source].map(function (x) { return String(x == null ? '' : x); }).join('|');
+    return [r && r.u, r && r.sb, r && r.section, r && r.source].map(function (x) {
+      var v = String(x == null ? '' : x).replace(/\s+/g, ' ').trim();
+      return (v === 'None' || v === 'null' || v === 'undefined') ? '' : v;
+    }).join('|');
   }
   function passageManifest() {
     if (PMAN === null) {

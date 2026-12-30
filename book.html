@@ -16,6 +16,15 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .item.fd-open .fdw{width:100%;box-sizing:border-box;min-height:110px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit;line-height:1.6;resize:vertical}
 .fdmodel{margin-top:8px;border:1px solid var(--line);background:var(--card);color:var(--acc);font:inherit;font-size:14px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer}
 .fdmodelbox{margin-top:6px;border-inline-start:3px solid var(--acc);padding-inline-start:10px}
+/* an item that asks for more than one answer: the pupil taps several options and the screen
+   grades the set, not a single choice. Rows without that field never take this path. */
+.fd-multi .opts li{cursor:pointer;user-select:none}
+.fd-multi .opts li[aria-selected="true"]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--bg))}
+.fd-multi .opts li.ok{border-color:var(--ok)}
+.fdcheck{margin-top:8px;border:0;background:var(--acc);color:#fff;font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;cursor:pointer}
+.fdfb{margin-top:8px;font-size:14px;font-weight:700}
+.fdfb.good{color:var(--ok)}
+.fdfb.bad{color:var(--warn)}
 .tabs button{font:inherit;font-size:14px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:inherit;cursor:pointer}
 .tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 .sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-weight:700;margin-bottom:10px;line-height:1.7;font-size:14.5px}
@@ -466,6 +475,30 @@ function render(){
             '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
         }
         var optsArr=arr(r.o);
+        /* the half-book's theory-table rows carry the book's own explanation of the rule; it goes
+           under the options as secondary text, and only once the answer is on screen, because it
+           names the answer. */
+        var expl=(showAns&&r.expl&&String(r.expl).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.expl).trim())+'</div>':'';
+        /* the short line that settles the answer: the rule or the gloss. Same secondary style as
+           expl, under it, and only once the answer is on screen - it names the answer. A row
+           without it draws nothing, and it is never counted as a question or an answer. */
+        var why=(showAns&&r.why&&String(r.why).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'';
+        var kn=(showAns&&r.knote&&String(r.knote).trim())?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'';
+        /* an item that says «choose the TWO correct answers» carries its key in ans, and may
+           carry five options instead of four. The pupil picks a set and the screen grades the
+           set. Everything about the row that is not the picking stays as it is. */
+        if(Array.isArray(r.ans)&&r.ans.length){
+          var keyIdx=r.ans.map(Number).filter(function(n){return n>=0&&n<optsArr.length});
+          var mopts=optsArr.map(function(o,j){
+            var ok=showAns&&keyIdx.indexOf(j)>-1;
+            return '<li class="'+(ok?'ok':'')+'" data-j="'+j+'" aria-selected="false"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
+          }).join('');
+          return '<div class="item fd-multi" data-ans="'+keyIdx.join(',')+'"><div class="q"><bdi>'+esc(r.q)+'</bdi><span class="badge">اختار '+esc(ar(keyIdx.length))+'</span></div>'+
+            '<ul class="opts">'+mopts+'</ul>'+
+            '<button type="button" class="fdcheck">صحّح إجابتي</button><div class="fdfb" hidden></div>'+
+            scBox(scriptsFor(r))+expl+why+kn+
+            '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
+        }
         /* v1185: a written or ordering item that sits in the multiple-choice file must never
            render as a bare sentence with nothing to tap. */
         if(!optsArr.length){
@@ -488,12 +521,6 @@ function render(){
         /* the half-book's theory-table rows carry the book's own explanation of the rule; it goes
            under the options as secondary text, and only once the answer is on screen, because it
            names the answer. */
-        var expl=(showAns&&r.expl&&String(r.expl).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.expl).trim())+'</div>':'';
-        /* the short line that settles the answer: the rule or the gloss. Same secondary style as
-           expl, under it, and only once the answer is on screen - it names the answer. A row
-           without it draws nothing, and it is never counted as a question or an answer. */
-        var why=(showAns&&r.why&&String(r.why).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'';
-        var kn=(showAns&&r.knote&&String(r.knote).trim())?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'';
         return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+expl+why+kn+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
@@ -657,6 +684,33 @@ if(PENDING[G]){
         'أول ما الكتاب يترفع هتلاقيه هنا. ارجع لصفحة الصف من اللينك فوق.');
   });
 document.addEventListener('click',function(e){
+  var pick=e.target.closest?e.target.closest('.fd-multi .opts li'):null;
+  if(pick){
+    var on=pick.getAttribute('aria-selected')==='true';
+    pick.setAttribute('aria-selected',on?'false':'true');
+    return;
+  }
+  var ck=e.target.closest?e.target.closest('.fdcheck'):null;
+  if(ck){
+    var box=ck.closest('.fd-multi');
+    if(!box) return;
+    var key=String(box.getAttribute('data-ans')||'').split(',').filter(function(x){return x!==''}).map(Number).sort();
+    var got=[].slice.call(box.querySelectorAll('.opts li[aria-selected="true"]')).map(function(li){return +li.getAttribute('data-j')}).sort();
+    var same=key.length===got.length&&key.every(function(v,i){return v===got[i]});
+    [].slice.call(box.querySelectorAll('.opts li')).forEach(function(li){
+      var j=+li.getAttribute('data-j');
+      if(key.indexOf(j)>-1) li.classList.add('ok');
+      else li.classList.remove('ok');
+    });
+    var fb=box.querySelector('.fdfb');
+    if(fb){
+      fb.hidden=false;
+      fb.className='fdfb '+(same?'good':'bad');
+      fb.textContent=same?('صح، الإجابات '+key.map(function(j){return String.fromCharCode(97+j)}).join(' و '))
+                        :('الإجابات الصح: '+key.map(function(j){return String.fromCharCode(97+j)}).join(' و ')+' — جاوبت '+got.length+' من '+key.length);
+    }
+    return;
+  }
   var b=e.target.closest?e.target.closest('.fdmodel'):null; if(!b) return;
   var box=document.getElementById(b.getAttribute('data-t'));
   if(!box) return;
