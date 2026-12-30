@@ -41,5 +41,12 @@ FILES=$(find "$DEST" -type f | wc -l)
 BYTES=$(du -sb "$DEST" | cut -f1)
 git add -A
 git commit -q -m "content snapshot $DATE - $FILES files, $BYTES bytes. Every content JSON the platform serves, with a sha256 manifest. Restore one file with: git checkout $BRANCH -- $DEST/<path>"
-git push -q origin "$BRANCH"
+# the clone's origin is this repo, so the snapshot goes there first and is then
+# pushed to GitHub from the repo itself
+push=1
+if git push -q "$REPO" "$BRANCH" 2>/dev/null; then
+  git -C "$REPO" push -q origin "$BRANCH"
+else
+  echo "snapshot committed but not pushed" >&2; push=0
+fi
 echo "snapshot $DATE: $FILES files, $BYTES bytes"
