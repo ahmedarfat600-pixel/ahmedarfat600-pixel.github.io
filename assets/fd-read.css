@@ -1,0 +1,13 @@
+/* reading page: the passage card gets a coloured band, a tinted surface and real reading type.
+   Colour and type only - nothing moves. The app inverts the whole page in dark, so these are
+   light-theme values chosen to invert cleanly rather than paired light/dark rules. */
+.pp-card{background:#f7f4ff;border:1px solid #e3daf7;border-radius:18px;padding:0 14px 14px;box-shadow:0 2px 12px rgba(76,29,149,.06);overflow:hidden}
+.pp-card>.lv-h{display:block;margin:0 -14px 12px;padding:9px 14px;background:linear-gradient(90deg,#5b36c4,#8b6bff);color:#fff;font-weight:800;font-size:13px;letter-spacing:.2px;border-radius:0}
+.pp-title{font-size:19px;line-height:1.45;font-weight:800;color:#4b2e8f;margin:2px 0 10px}
+.pp-p{font-size:17px;line-height:1.95;color:#241f2e;margin:0 0 10px}
+.pp-p:last-child{margin-bottom:0}
+.pp-ar{background:#efe9ff;color:#3d2a63;border-radius:12px;padding:10px 12px;line-height:1.9;font-size:16px}
+.pp-card .hub-listen{background:#4b2e8f;color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:13.5px;margin:0 0 12px;box-shadow:0 2px 8px rgba(75,46,143,.25)}
+.pp-card .hub-listen[aria-pressed="true"]{background:#efe9ff;color:#4b2e8f}
+.pp-note{color:#6b6280;font-size:13px}
+@media (min-width:430px){.pp-p{font-size:17.5px}}
