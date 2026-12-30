@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-11",
+ "scope": "every word slug referenced by words-list.json or cards-data.json that has an mp3 on disk",
+ "files_scanned": 4646,
+ "gate": {
+  "min_dur_s": 0.15,
+  "min_rms_db": -45,
+  "min_peak_db": -25,
+  "max_lead_s": 0.35,
+  "max_tail_s": 0.6,
+  "max_internal_gap_s": 0.45
+ },
+ "flagged_total": 392,
+ "flagged_single_word": {
+  "club": {
+   "dur": 1.87,
+   "peak_db": -4.1,
+   "rms_db": -24.5,
+   "lead": 0.12,
+   "tail": 1.29,
+   "gap": 0.03,
+   "fail": "long-tail"
+  },
+  "dolphins": {
+   "dur": 1.87,
+   "peak_db": -4.1,
+   "rms_db": -22.8,
+   "lead": 0.12,
+   "tail": 1.01,
+   "gap": 0.07,
+   "fail": "long-tail"
+  },
+  "falcon": {
+   "dur": 1.87,
+   "peak_db": -3.2,
+   "rms_db": -25.4,
+   "lead": 0.17,
+   "tail": 1.19,
+   "gap": 0.03,
+   "fail": "long-tail"
+  },
+  "fossils": {
+   "dur": 1.87,
+   "peak_db": -2.3,
+   "rms_db": -22.5,
+   "lead": 0.19,
+   "tail": 0.98,
+   "gap": 0.0,
+   "fail": "long-tail"
+  },
+  "jupiter": {
+   "dur": 1.87,
+   "peak_db": -5.4,
+   "rms_db": -25.6,
+   "lead": 0.11,
+   "tail": 1.2,
+   "gap": 0.04,
+   "fail": "long-tail"
+  },
+  "leaky": {
+   "dur": 1.87,
+   "peak_db": -4.7,
+   "rms_db": -25.0,
+   "lead": 0.1,
+   "tail": 1.24,
+   "gap": 0.02,
+   "fail": "long-tail"
+  },
+  "lizard": {
+   "dur": 1.87,
+   "peak_db": -3.6,
+   "rms_db": -23.4,
+   "lead": 0.1,
+   "tail": 1.29,
+   "gap": 0.02,
+   "fail": "long-tail"
+  },
+  "mercury": {
+   "dur": 1.87,
+   "peak_db": -3.8,
+   "rms_db": -21.2,
+   "lead": 0.1,
+   "tail": 1.06,
+   "gap": 0.04,
+   "fail": "long-tail"
+  },
+  "neptune": {
+   "dur": 1.87,
+   "peak_db": -4.2,
+   "rms_db": -25.8,
+   "lead": 0.14,
+   "tail": 1.07,
+   "gap": 0.09,
+   "fail": "long-tail"
+  },
+  "pigeon": {
+   "dur": 1.87,
+   "peak_db": -5.2,
+   "rms_db": -25.4,
+   "lead": 0.11,
+   "tail": 1.28,
+   "gap": 0.0,
+   "fail": "long-tail"
+  },
+  "sandstorm": {
+   "dur": 1.87,
+   "peak_db": -5.9,
+   "rms_db": -24.4,
+   "lead": 0.11,
+   "tail": 0.86,
+   "gap": 0.02,
+   "fail": "long-tail"
+  },
+  "saturn": {
+   "dur": 1.87,
+   "peak_db": -3.7,
+   "rms_db": -25.4,
+   "lead": 0.1,
+   "tail": 1.14,
+   "gap": 0.0,
+   "fail": "long-tail"
+  },
+  "skating": {
+   "dur": 1.87,
+   "peak_db": -5.5,
+   "rms_db": -24.5,
+   "lead": 0.11,
+   "tail": 1.07,
+   "gap": 0.04,
+   "fail": "long-tail"
+  },
+  "thunderstorm": {
+   "dur": 1.87,
+   "peak_db": -3.5,
+   "rms_db": -21.6,
+   "lead": 0.19,
+   "tail": 0.91,
+   "gap": 0.02,
+   "fail": "long-tail"
+  },
+  "uranus": {
+   "dur": 1.87,
+   "peak_db": -4.8,
+   "rms_db": -22.0,
+   "lead": 0.1,
+   "tail": 1.1,
+   "gap": 0.01,
+   "fail": "long-tail"
+  },
+  "wildfires": {
+   "dur": 1.87,
+   "peak_db": -3.7,
+   "rms_db": -20.8,
+   "lead": 0.13,
+   "tail": 0.76,
+   "gap": 0.1,
+   "fail": "long-tail"
+  }
+ },
+ "flagged_multiword_count": 376,
+ "fixed_in_this_pass": [
+  "club",
+  "dolphins",
+  "falcon",
+  "fossils",
+  "jupiter",
+  "leaky",
+  "lizard",
+  "mercury",
+  "neptune",
+  "pigeon",
+  "sandstorm",
+  "saturn",
+  "skating",
+  "thunderstorm",
+  "uranus",
+  "wildfires"
+ ],
+ "note": "multiword entries are phrases and sentences; the 0.45 s gap threshold does not apply to them and they were not changed"
+}

@@ -1,0 +1,52 @@
+{
+ "prep1": [
+  "review-pictures/prep1.csv",
+  46588,
+  1395
+ ],
+ "prim4": [
+  "review-pictures/prim4.csv",
+  6884,
+  214
+ ],
+ "prim5": [
+  "review-pictures/prim5.csv",
+  22482,
+  706
+ ],
+ "prim6": [
+  "review-pictures/prim6.csv",
+  19311,
+  753
+ ],
+ "foundation-a1": [
+  "review-pictures/foundation-a1.csv",
+  21213,
+  719
+ ],
+ "foundation-a2": [
+  "review-pictures/foundation-a2.csv",
+  53497,
+  1618
+ ],
+ "foundation-b1": [
+  "review-pictures/foundation-b1.csv",
+  71279,
+  2073
+ ],
+ "foundation-b2": [
+  "review-pictures/foundation-b2.csv",
+  109603,
+  2863
+ ],
+ "foundation-c1": [
+  "review-pictures/foundation-c1.csv",
+  82670,
+  1754
+ ],
+ "foundation-c2": [
+  "review-pictures/foundation-c2.csv",
+  16179,
+  303
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "grade": "prim2",
+ "bookUnits": 6,
+ "builtFrom": {
+  "words": "words-prim2.json",
+  "questions": null
+ },
+ "units": {
+  "1": {
+   "u": 1,
+   "lessons": {
+    "none": {
+     "words": 22,
+     "questions": 0
+    }
+   }
+  },
+  "2": {
+   "u": 2,
+   "lessons": {
+    "none": {
+     "words": 16,
+     "questions": 0
+    }
+   }
+  },
+  "3": {
+   "u": 3,
+   "lessons": {
+    "none": {
+     "words": 13,
+     "questions": 0
+    }
+   }
+  },
+  "4": {
+   "u": 4,
+   "lessons": {
+    "none": {
+     "words": 16,
+     "questions": 0
+    }
+   }
+  },
+  "5": {
+   "u": 5,
+   "lessons": {
+    "none": {
+     "words": 24,
+     "questions": 0
+    }
+   }
+  },
+  "6": {
+   "u": 6,
+   "lessons": {
+    "none": {
+     "words": 11,
+     "questions": 0
+    }
+   }
+  }
+ },
+ "kinds": {
+  "review": [],
+  "home": []
+ },
+ "counts": {
+  "words": {
+   "total": 102,
+   "inUnits": 102
+  },
+  "questions": {
+   "total": 0
+  }
+ }
+}
