@@ -201,7 +201,12 @@ function noAudio(msg){
    وبنشغّل الجزء ده بالظبط. لو الكلمة مش في المانيفست، بنرجع لملف /words/<slug>.mp3
    زي الأول، ولو الملف مش موجود بنقول للطالب بصراحة. */
 var SPK={man:{},load:{},cur:null};
-function spkKey(t){return String(t==null?'':t).toLowerCase().replace(/\s+/g,' ').trim()}
+/* v1255: the sprite key is normalised on both sides, not just lowercased. Any punctuation
+   difference - "clean water" in the data against "clean-water" on a card - used to miss the
+   recording and fall through to an mp3 or the device voice. Everything that is not a letter or a
+   digit becomes a space, runs of spaces collapse, so the two forms land on the same key. */
+function spkKey(t){return String(t==null?'':t).toLowerCase().replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim()}
+try{window.__spkKey=spkKey}catch(e){}
 function spkLevel(){var l=(window.WB&&WB.level)?String(WB.level).toLowerCase():'a1';return l}
 function spkMan(l){
   if(SPK.man[l])return Promise.resolve(SPK.man[l]);
