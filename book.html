@@ -516,9 +516,11 @@ function render(){
             var ok=showAns&&keyIdx.indexOf(j)>-1;
             return '<li class="'+(ok?'ok':'')+'" data-j="'+j+'" aria-selected="false"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
           }).join('');
-          return '<div class="item fd-multi" data-ans="'+keyIdx.join(',')+'"><div class="q"><bdi>'+esc(r.q)+'</bdi><span class="badge">اختار '+esc(String(keyIdx.length).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}))+'</span></div>'+
+          var whyTxt=String(r.why||r.model||'').trim();
+          return '<div class="item fd-multi" data-ans="'+keyIdx.join(',')+'" data-why="'+esc(whyTxt)+'"><div class="q"><bdi>'+esc(r.q)+'</bdi><span class="badge">اختار '+esc(String(keyIdx.length).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}))+'</span></div>'+
             '<ul class="opts">'+mopts+'</ul>'+
             '<button type="button" class="fdcheck">صحّح إجابتي</button><div class="fdfb" hidden></div>'+
+            '<div class="model fdwhy" hidden dir="auto" style="white-space:pre-wrap"></div>'+
             scBox(scriptsFor(r))+expl+why+kn+
             '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
         }
@@ -730,6 +732,13 @@ document.addEventListener('click',function(e){
       if(key.indexOf(j)>-1) li.classList.add('ok');
       else li.classList.remove('ok');
     });
+    /* a wrong pick names the key and gives the reason there and then, without waiting for the
+       page-wide reveal - the pupil has just answered and needs to know why */
+    var wbox=box.querySelector('.fdwhy');
+    if(wbox){
+      var wt=String(box.getAttribute('data-why')||'').trim();
+      if(wt&&!same){ wbox.textContent=wt; wbox.hidden=false; } else { wbox.hidden=true; }
+    }
     var fb=box.querySelector('.fdfb');
     if(fb){
       fb.hidden=false;
