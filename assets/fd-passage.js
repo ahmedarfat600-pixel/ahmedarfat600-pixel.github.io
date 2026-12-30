@@ -35,20 +35,27 @@
       el.parentNode.insertBefore(build(e), el);
     }
   }
+  /* No DOM observer: an outside layer that watches the app's body and re-inserts
+     nodes is what stopped #/foundations painting twice tonight. A bounded retry
+     ladder plus a hashchange re-arm does the same job and always stops. */
+  var tries = 0, timer = null;
+  function ladder() {
+    tries++;
+    scan();
+    if (tries < 40) timer = setTimeout(ladder, 400);
+  }
   function boot() {
     fetch('/docs/prim4-passages-inline.json', { cache: 'force-cache' })
       .then(function (r) { return r.json(); })
       .then(function (d) {
         (d || []).forEach(function (e) { MAP[norm(e.q)] = e; });
         ready = true;
-        scan();
+        ladder();
       })
       .catch(function () {});
-    var mo = new MutationObserver(function () {
-      if (t) return;
-      t = setTimeout(function () { t = null; scan(); }, 120);
-    });
-    mo.observe(document.body, { childList: true, subtree: true });
+    function rearm() { clearTimeout(timer); tries = 0; ladder(); }
+    window.addEventListener('hashchange', rearm);
+    document.addEventListener('click', function () { setTimeout(rearm, 250); }, true);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
