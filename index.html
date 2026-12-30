@@ -4,7 +4,7 @@ function walk(r){if(r.nodeType===3){fix(r);return}var t=document.createTreeWalke
 function go(){walk(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="characterData")fix(m.target);else m.addedNodes.forEach(function(a){if(a.nodeType===1||a.nodeType===3)walk(a)})})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
 if(document.body)go();else document.addEventListener("DOMContentLoaded",go)}catch(e){}})();</script>
 <script defer src="/assets/fd-wordpic.js?v=4"></script>
-<script defer src="/wordcard.js?v=2"></script><script type="module" crossorigin src="/assets/main-8041b41f.js"></script><script defer src="/assets/fd-title.js?v=2"></script><script defer src="/assets/fd-games-art.js?v=1"></script>
+<script defer src="/wordcard.js?v=2"></script><script type="module" crossorigin src="/assets/main-0cdb9c9f.js"></script><script defer src="/assets/fd-title.js?v=2"></script><script defer src="/assets/fd-games-art.js?v=1"></script>
 <script defer src="/assets/fd-found2.js?v=2"></script>
   <link rel="modulepreload" crossorigin href="/assets/style-6c3a3b76.js">
   <link rel="stylesheet" crossorigin href="/assets/style-f6b0d81d.css"><link rel="stylesheet" href="/assets/fd-story-modal.css?v=1"><link rel="stylesheet" href="/assets/fd-corner.css?v=2"><link rel="stylesheet" href="/assets/fd-layout.css?v=3"><link rel="stylesheet" href="/assets/fd-title.css?v=2"><link rel="stylesheet" href="/assets/fd-party.css?v=3">
