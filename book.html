@@ -516,7 +516,7 @@ function render(){
             var ok=showAns&&keyIdx.indexOf(j)>-1;
             return '<li class="'+(ok?'ok':'')+'" data-j="'+j+'" aria-selected="false"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
           }).join('');
-          return '<div class="item fd-multi" data-ans="'+keyIdx.join(',')+'"><div class="q"><bdi>'+esc(r.q)+'</bdi><span class="badge">اختار '+esc(ar(keyIdx.length))+'</span></div>'+
+          return '<div class="item fd-multi" data-ans="'+keyIdx.join(',')+'"><div class="q"><bdi>'+esc(r.q)+'</bdi><span class="badge">اختار '+esc(String(keyIdx.length).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}))+'</span></div>'+
             '<ul class="opts">'+mopts+'</ul>'+
             '<button type="button" class="fdcheck">صحّح إجابتي</button><div class="fdfb" hidden></div>'+
             scBox(scriptsFor(r))+expl+why+kn+
