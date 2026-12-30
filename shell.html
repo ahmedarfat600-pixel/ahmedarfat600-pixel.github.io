@@ -2,14 +2,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>فصلنا</title>
 <style>
-:root{--bg:#fff;--fg:#171226;--mut:#6b6478;--card:#f4f1fb;--line:#e2dcef;--acc:#5b36c4}
+@font-face{font-family:'Baloo Bhaijaan 2';src:url('/fonts/baloo-800.ttf') format('truetype');font-weight:800;font-display:swap}
+:root{--bg:#f6f3ff;--fg:#241d3a;--mut:#6b6390;--card:#fff;--line:#e4dcfb;--acc:#6a3fd1;--ok:#1f7a3d;--no:#b42318}
 html.dark{--bg:#140f20;--fg:#f2edff;--mut:#a79fc0;--card:#221a35;--line:#3a2f57;--acc:#8b6bff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 96px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Cairo Variable","Cairo",system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 12px 96px}
 header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);margin:0 -12px 12px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
-header h1{font-size:16px;margin:0;font-weight:800}
+header h1{font-size:16px;margin:0;font-weight:800;font-family:"Baloo Bhaijaan 2","Cairo Variable",system-ui,sans-serif}
 header a{font-size:13px;font-weight:700;color:var(--acc);text-decoration:none}
-h2{font-size:15px;margin:16px 0 9px;color:var(--mut);font-weight:700}
+h2{font-size:15px;margin:16px 0 9px;color:var(--mut);font-weight:700;font-family:"Cairo Variable","Cairo",system-ui,sans-serif}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 a.t{display:block;text-decoration:none;color:inherit;background:var(--card);border:1.6px solid var(--acc);border-radius:14px;padding:15px 13px;font-weight:800;font-size:16px;text-align:center}
 a.t small{display:block;font-weight:600;font-size:12.5px;color:var(--mut);margin-top:4px}
@@ -27,8 +28,8 @@ nav a.on{color:var(--acc)}
 .ex-en{direction:ltr;text-align:left;font-size:15px;line-height:1.5}
 .ex-opts{display:flex;flex-direction:column;gap:7px;direction:ltr}
 .ex-opt{text-align:left;padding:10px 12px;border-radius:11px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-size:14.5px;direction:ltr}
-.ex-opt.is-right{border-color:#1a7f4b;color:#1a7f4b;font-weight:800}
-.ex-opt.is-wrong{border-color:#c0392b;color:#c0392b;font-weight:800}
+.ex-opt.is-right{border-color:var(--ok);color:var(--ok);font-weight:800}
+.ex-opt.is-wrong{border-color:var(--no);color:var(--no);font-weight:800}
 html.dark .ex-opt.is-right{border-color:#4ade80;color:#4ade80}
 html.dark .ex-opt.is-wrong{border-color:#f87171;color:#f87171}
 .ex-score{background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:13px;text-align:center;font-weight:800;margin:6px 0 10px}
@@ -53,8 +54,8 @@ html.dark .ex-opt.is-wrong{border-color:#f87171;color:#f87171}
 .gr-unit{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin:10px 0}
 .gr-rule{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-bottom:10px}
 .gr-why{margin:9px 0 0;font-size:13.5px;font-weight:700}
-.gr-why.ok{color:#1a7f4b}
-.gr-why.no{color:#c0392b}
+.gr-why.ok{color:var(--ok)}
+.gr-why.no{color:var(--no)}
 html.dark .gr-why.ok{color:#4ade80}
 html.dark .gr-why.no{color:#f87171}
 .rd-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:10px 0}
