@@ -19,13 +19,13 @@
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function uniq(a) { return a.filter(function (v, i) { return a.indexOf(v) === i; }); }
-  /* the notes are English sentences that contain "3ث"; without an isolate the Arabic run and
-     the digits either side of it swap places and the note reads "Gem 32027 ث". */
+  /* answers can carry "3ث" inside an English sentence; without an isolate the Arabic run and
+     the digits either side of it swap places. */
   function iso(x) { return String(x == null ? '' : x).replace(/3ث/g, '\u2066$&\u2069'); }
   /* the data files are replaced in place, so they carry their own version: without it a pupil
      who has loaded the page once keeps the old JSON forever behind force-cache. Bump this line
      whenever a file is swapped. */
-  var DATA_V = '7';
+  var DATA_V = '8';
   function get(f) {
     return fetch('/' + f + '?v=' + DATA_V, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
@@ -194,8 +194,9 @@
       }
 
       var why = el('p', 'fd-rf-why');
-      /* the answer notes are English prose on an Arabic page; without dir=auto the bidi run
-         reorders them into nonsense ("the listening 2027 listening"). */
+      /* the note field is editorial provenance - exercise number, script name, book page, cue
+         line - and it quotes the script, which gives the answer away. It is never drawn for a
+         pupil. The card shows the question, the audio flag, and the answer behind its button. */
       why.dir = 'auto';
       why.hidden = true;
       box.appendChild(why);
@@ -211,7 +212,7 @@
           if (done) return;
           done = true;
           var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
-          why.textContent = iso(it.answer) + src + (it.note ? ' — ' + iso(it.note) : '');
+          why.textContent = iso(it.answer) + src;
           why.hidden = false;
           rev.disabled = true;
           var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
@@ -224,13 +225,10 @@
       } else if (needsAudio) {
         foot.appendChild(el('span', 'fd-s3-open', 'محتاج التسجيل الصوتي — مش منشور'));
         if (!noMark) reveal('شوف الإجابة (من سكريبت الكتاب)');
-        else if (it.note) { why.textContent = iso(it.note); why.hidden = false; }
       } else if (isTalk) {
         foot.appendChild(el('span', 'fd-s3-open', 'للنقاش — مفيش إجابة واحدة صح'));
-        if (it.note) { why.textContent = iso(it.note); why.hidden = false; }
       } else if (open) {
         foot.appendChild(el('span', 'fd-s3-open', 'سؤال مفتوح — مفيش إجابة واحدة صح'));
-        if (it.note) { why.textContent = iso(it.note); why.hidden = false; }
       } else if (opts.length) {
         var chk = el('button', 'fd-rf-btn', 'صحّح');
         chk.type = 'button';
@@ -243,8 +241,7 @@
             if (j === right) { b.classList.add('fd-rf-right'); b.appendChild(el('span', 'fd-rf-tag', 'صح')); }
             else if (j === picked) { b.classList.add('fd-rf-wrong'); b.appendChild(el('span', 'fd-rf-tag', 'غلط')); }
           });
-          if (it.note) { why.textContent = iso(it.note); why.hidden = false; }
-          var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
+            var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
         });
         foot.appendChild(chk);
       } else {
@@ -254,7 +251,7 @@
           if (done) return;
           done = true;
           var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
-          why.textContent = iso(it.answer) + src + (it.note ? ' — ' + iso(it.note) : '');
+          why.textContent = iso(it.answer) + src;
           why.hidden = false;
           rev.disabled = true;
           var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
