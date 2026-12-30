@@ -452,7 +452,7 @@ function render(){
     rows.forEach(function(r){
       var p=pageOf(r);
       if(p&&!seen[p]&&!pgRange(r)){seen[p]=1;pgs.push(p)}
-      pgList(r).forEach(function(n){if(!seen[n]){seen[n]=1;pgs.push(n)}});
+      pgList(r).forEach(function(n){var q=String(n);if(!seen[q]){seen[q]=1;pgs.push(q)}});
     });
     pgs.sort(function(a,b){var na=parseInt(a,10),nb=parseInt(b,10);if(isNaN(na))na=9999;if(isNaN(nb))nb=9999;return na-nb||String(a).localeCompare(String(b))});
     var sel=document.getElementById('pgsel');
