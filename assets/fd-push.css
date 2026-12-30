@@ -1,0 +1,20 @@
+/* fd-push.css — notifications card + bar. Kept neutral so it reads on both themes. */
+.fdp-card{margin:12px 0;padding:12px 14px;border-radius:16px;border:1px solid rgba(124,92,214,.38);background:rgba(124,92,214,.12);color:inherit;font:inherit}
+.fdp-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.fdp-head strong{font-size:1rem}
+.fdp-badge{font-size:.72rem;padding:2px 8px;border-radius:999px;border:1px solid currentColor;opacity:.9}
+.fdp-badge.fdp-on{color:#1f9d55}
+.fdp-badge.fdp-off{color:#c0392b}
+.fdp-badge.fdp-idle{color:#8a7fb5}
+.fdp-note{margin:6px 0;font-size:.86rem;line-height:1.6;opacity:.85}
+.fdp-btn{margin-top:8px;margin-inline-end:8px;padding:8px 16px;border-radius:12px;border:0;background:#7c5cd6;color:#fff;font:inherit;font-size:.9rem;cursor:pointer}
+.fdp-btn[disabled]{opacity:.6}
+.fdp-ghost{background:transparent;color:inherit;border:1px solid rgba(124,92,214,.5)}
+.fdp-news{display:flex;flex-direction:column;gap:8px}
+.fdp-item{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border-radius:12px;background:rgba(0,0,0,.06)}
+.fdp-text{font-size:.92rem;line-height:1.6}
+.fdp-time{font-size:.72rem;opacity:.6}
+.fdp-bar{position:fixed;inset-inline:12px;bottom:14px;z-index:9999;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;border-radius:16px;background:#241f36;color:#fff;box-shadow:0 8px 28px rgba(0,0,0,.35);font:inherit;font-size:.85rem}
+.fdp-bar span{flex:1 1 180px;line-height:1.5}
+html[data-theme="light"] .fdp-bar{background:#fff;color:#221c33;border:1px solid rgba(124,92,214,.4)}
+@media (prefers-color-scheme: light){.fdp-bar{background:#fff;color:#221c33;border:1px solid rgba(124,92,214,.4)}}
