@@ -23,7 +23,7 @@
      index of what is recorded, and a button that says «قيد التسجيل» until the clip lands and then
      plays it - so a recording that arrives tonight needs no code change here. */
   function slugOf(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 120); }
-  var WAUD = null, PAUD = null, WM = null;
+  var WAUD = null, PAUD = null, WM = null, PMAN = null;
   function loadIndex(url, setter) {
     fetch(url, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (a) {
       var m = {};
@@ -53,8 +53,30 @@
     }
     return WM;
   }
+  /* a passage's recording is found by the key the audio index uses - unit, printed page,
+     section and source, joined - because the id strings on the two sides were built from
+     different text and never match. The key does. */
+  function passageKey(r) {
+    return [r && r.u, r && r.sb, r && r.section, r && r.source].map(function (x) { return String(x == null ? '' : x); }).join('|');
+  }
+  function passageManifest() {
+    if (PMAN === null) {
+      PMAN = {};
+      fetch('/passages-audio-by-key.json').then(function (r) { return r.json(); }).then(function (m) {
+        PMAN = (m && m.by_key) ? m : { by_key: {} };
+        refreshListen();
+      }).catch(function () { PMAN = { by_key: {} }; refreshListen(); });
+    }
+    return PMAN;
+  }
   function pickUrl(b, set) {
     var kind = b.getAttribute('data-kind');
+    if (kind === 'passage') {
+      var pm = passageManifest();
+      var pk = b.getAttribute('data-key') || '';
+      if (pk && pm.by_key && pm.by_key[pk]) return pm.by_key[pk];
+      return '';
+    }
     if (kind === 'word') {
       var w = wordManifest();
       var raw = String(b.getAttribute('data-word') || '').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -69,16 +91,30 @@
   function refreshListen() {
     [].slice.call(document.querySelectorAll('button.fd-sec3-listen')).forEach(function (b) {
       var set = b.getAttribute('data-kind') === 'word' ? WAUD : PAUD;
-      if (pickUrl(b, set)) { b.disabled = false; b.textContent = 'اسمع'; }
+      var url = pickUrl(b, set);
+      if (b.getAttribute('data-kind') === 'passage') {
+        /* a passage either has its recording or shows no control at all - never a dead button */
+        b.hidden = !url;
+        b.disabled = !url;
+        b.textContent = 'اسمع';
+        return;
+      }
+      if (url) { b.disabled = false; b.textContent = 'اسمع'; }
       else { b.disabled = true; b.textContent = 'قيد التسجيل'; }
     });
   }
   function listenBtn(kind, slug, word) {
-    var b = el('button', 'hub-listen fd-sec3-listen', 'قيد التسجيل');
+    var b = el('button', 'hub-listen fd-sec3-listen', kind === 'passage' ? 'اسمع' : 'قيد التسجيل');
     b.type = 'button';
     b.setAttribute('data-kind', kind);
     b.setAttribute('data-slug', slug);
     if (word) b.setAttribute('data-word', word);
+    if (kind === 'passage') {
+      b.setAttribute('data-key', slug);
+      b.hidden = true;
+      b.disabled = true;
+      passageManifest();
+    }
     b.disabled = true;
     var au = null;
     b.addEventListener('click', function () {
@@ -507,7 +543,7 @@
         });
         ctl.appendChild(tb);
       }
-      ctl.appendChild(listenBtn('passage', slugOf(lines.join(' '))));
+      ctl.appendChild(listenBtn('passage', passageKey(r)));
       lines.forEach(function (x, i) {
         var seg = el('div', 'pp-seg');
         var p = document.createElement('p');
