@@ -42,3 +42,11 @@ The app is shipped as an export: index.html plus a compiled bundle in assets/, w
 
 - Ahmed's حزمة إصلاح الطبقات (3 files): read, not deployed. Its z-index scale, its sheet cap and its restore rules target .fdm2-*, .fdc2-*, .fds-*, .fdt-*, .fde-* and .fds-collapsed, all of which count 0 elements on the live pages. Its hide list names .fdm-bottomnav (our bottom bar, 1 live element) and .fd-crumb, so it is refused. Only the body padding was taken.
 - Hidden content, measured on the live page at 390 with a seeded guest: #/prep1/games 5 cards 5 visible, #/prep1/read 10/10, #/prep2/passages 7/7, no clipped scroll box anywhere, no .fds-collapsed element. Nothing is hidden today.
+
+## 30 December 2026
+
+| file | change | why | commit |
+|---|---|---|---|
+| assets/fd-push.js, fd-push.css (new) + index.html | notifications card on #/remind and a server-backed announcements block on #/news; one gentle ask, never on first paint | Ahmed asked the app to send its own notifications | see above |
+| sw.js | push and notificationclick handlers appended; cache and fetch logic untouched | Web Push needs a handler in the service worker; a missing file cannot break install this way | see above |
+| worker faslna-push (Cloudflare) + D1 faslna-push | the sender: cron every 15 min decides who gets a revision reminder, exam alert, absence nudge or new-content announcement | automatic, free tier, no send button | n/a |
