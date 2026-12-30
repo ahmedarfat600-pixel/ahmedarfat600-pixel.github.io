@@ -18,3 +18,7 @@
 .fdp-bar span{flex:1 1 180px;line-height:1.5}
 html[data-theme="light"] .fdp-bar{background:#fff;color:#221c33;border:1px solid rgba(124,92,214,.4)}
 @media (prefers-color-scheme: light){.fdp-bar{background:#fff;color:#221c33;border:1px solid rgba(124,92,214,.4)}}
+.fdp-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.fdp-input{font:inherit;font-size:.9rem;padding:8px 10px;border-radius:10px;border:1px solid rgba(124,92,214,.45);background:transparent;color:inherit;min-width:120px}
+textarea.fdp-input{width:100%;resize:vertical}
+.fdp-card select.fdp-input{flex:1 1 140px}
