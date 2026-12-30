@@ -329,7 +329,7 @@
           });
         }
         drawGroup(order[0]);
-      }).catch(function () { para.textContent = 'تعذر تحميل البيانات'; });
+      }).catch(function (e) { window.__fdErr = String(e && (e.stack || e.message) || e); para.textContent = 'تعذر تحميل البيانات'; });
     }
 
     /* the platform's passage card: .pp-card with its header line, its English title, the
