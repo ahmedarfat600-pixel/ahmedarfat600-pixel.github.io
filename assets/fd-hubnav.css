@@ -18,16 +18,16 @@
 html.dark .hub-nav::-webkit-scrollbar-thumb{background:#8a76c9}
 /* more chips to the left: fade the left edge */
 .hub-nav.fd-more-left{
-  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 26px);
-  mask-image:linear-gradient(to right,transparent 0,#000 26px);
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38px);
+  mask-image:linear-gradient(to right,transparent 0,#000 38px);
 }
 /* more chips to the right: fade the right edge */
 .hub-nav.fd-more-right{
-  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 26px);
-  mask-image:linear-gradient(to left,transparent 0,#000 26px);
+  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 38px);
+  mask-image:linear-gradient(to left,transparent 0,#000 38px);
 }
 /* more on both sides */
 .hub-nav.fd-more-left.fd-more-right{
-  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 26px,#000 calc(100% - 26px),transparent 100%);
-  mask-image:linear-gradient(to right,transparent 0,#000 26px,#000 calc(100% - 26px),transparent 100%);
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 38px,#000 calc(100% - 38px),transparent 100%);
+  mask-image:linear-gradient(to right,transparent 0,#000 38px,#000 calc(100% - 38px),transparent 100%);
 }
