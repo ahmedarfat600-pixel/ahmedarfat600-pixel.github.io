@@ -34,11 +34,15 @@
   }
   function wordAudio() { if (WAUD === null) { WAUD = {}; loadIndex('/words-list.json', function (m) { WAUD = m; }); } return WAUD; }
   function passageAudio() { if (PAUD === null) { PAUD = {}; loadIndex('/passages-audio-index.json', function (m) { PAUD = m; }); } return PAUD; }
+  function pickSlug(b, set) {
+    var cands = String(b.getAttribute('data-slug') || '').split('|');
+    for (var i = 0; i < cands.length; i++) { if (cands[i] && set && set[cands[i]]) return cands[i]; }
+    return '';
+  }
   function refreshListen() {
     [].slice.call(document.querySelectorAll('button.fd-sec3-listen')).forEach(function (b) {
       var set = b.getAttribute('data-kind') === 'word' ? WAUD : PAUD;
-      var s = b.getAttribute('data-slug') || '';
-      if (set && set[s]) { b.disabled = false; b.textContent = 'اسمع'; }
+      if (pickSlug(b, set)) { b.disabled = false; b.textContent = 'اسمع'; }
       else { b.disabled = true; b.textContent = 'قيد التسجيل'; }
     });
   }
@@ -51,8 +55,10 @@
     var au = null;
     b.addEventListener('click', function () {
       if (b.disabled) return;
-      if (!au) {
-        au = new Audio('/words/' + slug + '.mp3');
+      var use = pickSlug(b, kind === 'word' ? WAUD : PAUD) || String(slug).split('|')[0];
+      if (!au || b.getAttribute('data-playing') !== use) {
+        b.setAttribute('data-playing', use);
+        au = new Audio('/words/' + use + '.mp3');
         au.addEventListener('ended', function () { b.textContent = 'اسمع'; });
         au.addEventListener('error', function () { b.disabled = true; b.textContent = 'قيد التسجيل'; });
       }
@@ -517,7 +523,9 @@
         back.style.display = open ? 'none' : '';
       });
       card.appendChild(face);
-      card.appendChild(listenBtn('word', slugOf(r.word)));
+      /* the clip may be filed under the bare word or under the form the book prints, so both
+         are offered and whichever the index has is the one that plays */
+      card.appendChild(listenBtn('word', slugOf(r.word) + '|' + slugOf(String(r.word || '').replace(/\([^)]*\)/g, ' '))));
       return card;
     }
 
