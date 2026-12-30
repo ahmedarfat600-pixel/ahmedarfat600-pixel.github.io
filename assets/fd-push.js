@@ -280,8 +280,26 @@
     return ensureAuth().then(function (f) {
       var provider = new f.mod.GoogleAuthProvider();
       provider.setCustomParameters({ prompt: 'select_account' });
-      return f.mod.signInWithPopup(f.auth, provider);
-    }).then(function (cred) { return cred.user.getIdToken(); }).then(function (t) { idToken = t; return t; });
+      // popups are blocked on some phones; fall back to a full redirect
+      return f.mod.signInWithPopup(f.auth, provider).catch(function (e) {
+        var code = (e && e.code) || '';
+        if (/popup|blocked|cancelled/i.test(code)) return f.mod.signInWithRedirect(f.auth, provider);
+        throw e;
+      });
+    }).then(function (cred) {
+      if (!cred || !cred.user) return null;
+      return cred.user.getIdToken();
+    }).then(function (t) { if (t) idToken = t; return t; });
+  }
+
+  function resumeSignIn() {
+    return ensureAuth().then(function (f) {
+      return f.mod.getRedirectResult(f.auth).then(function (cred) {
+        if (cred && cred.user) return cred.user.getIdToken();
+        if (f.auth.currentUser) return f.auth.currentUser.getIdToken();
+        return null;
+      });
+    }).then(function (t) { if (t) { idToken = t; try { render(); } catch (e) {} } }).catch(function () {});
   }
 
   function adminBlock() {
@@ -422,6 +440,7 @@
       setTimeout(function () { try { sync(); } catch (e) {} }, 3000);
       setInterval(function () { if (!document.hidden) { try { sync(); } catch (e) {} } }, 20 * 60000);
       setTimeout(maybeAsk, 45000);
+      setTimeout(function () { resumeSignIn(); }, 1500);
       if (on()) subscribe().then(sync);
       window.fdp = { status: status, subscribe: subscribe, sync: sync, device: deviceId, grade: grade };
     } catch (e) {}
