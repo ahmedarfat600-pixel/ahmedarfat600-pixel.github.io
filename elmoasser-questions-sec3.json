@@ -8000,7 +8000,8 @@
 "n": 19,
 "id": "u1-p83-f36f61",
 "asrc": "ours",
-"why": "الصح «a little» لأنها الكمية اللي تناسب المعنى هنا، والباقي مش مناسب."
+"why": "(slightly) تعني «قليلًا/بدرجة بسيطة»، والمرادف المناسب هو (a little)؛ أما (regularly) فبانتظام و(occasionally) أحيانًا و(a lot) كثيرًا، وهي تعطي معنى مضادًا.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 1,
@@ -8563,8 +8564,9 @@
 "sb": "88",
 "id": "u1-p88-088e53",
 "asrc": "ours",
-"why": "الصح «reforms» لأنها الإصلاحات اللي عملها سيدنا عثمان، والباقي مش مناسب.",
-"n": 1
+"why": "(reforms) تعني «إصلاحات»، و(financial reforms) هي الإصلاحات المالية التي قدّمها عثمان بن عفان؛ و(crisis) أزمة و(dependence) تبعية و(burden) عبء، وكلها ليست ما يقدّمه شخص بمهاراته المالية.",
+"n": 1,
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 1,
@@ -9342,7 +9344,7 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الفعل (prevent) يعني «يمنع/يقي من»، وهو المعنى المطلوب لغسل اليدين قبل المرض؛ (process) يعالج و(import) يستورد و(lay) يضع، ولا تناسب المعنى.",
+"why": "الفعل (prevent) يعني «يمنع/يقي من»، وهو المعنى المقصود لغسل اليدين قبل المرض؛ أما (process) فيعالج و(import) يستورد و(lay) يضع، ولا يعطي أي منها هذا المعنى.",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p93-de6e31",
 "note": "reason written by us: this page prints no Explanation column, so the point is explained from the language itself"
@@ -12325,9 +12327,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «b & c» لأنها اللي تحقق القاعدة هنا، والباقي مش مناسب.",
+"why": "الفعلان (advised) و(warned) يأخذان (مفعول به + not to + مصدر) ويناسبان معنى النصح والتحذير، فتصح الإجابتان معًا؛ أما (encouraged) فمعناها التشجيع على الفعل لا النهي عنه.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p113-0da6a7"
+"id": "u2-p113-0da6a7",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12362,9 +12365,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «to be washed» لأنها اللي تحقق القاعدة هنا، والباقي مش مناسب.",
+"why": "بعد (want) يأتي (to + مصدر)، ولأن النوافذ تُغسل (مبني للمجهول) تصبح (to be washed)؛ و(be washed) لا تأتي بعد want بلا to، و(to wash) و(washing) لا تعبّران عن المبني للمجهول.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p113-89cf22"
+"id": "u2-p113-89cf22",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12399,9 +12403,10 @@
 ],
 "a": 0,
 "asrc": "ours",
-"why": "الصح «not waiting» لأنها اللي تحقق القاعدة هنا، والباقي مش مناسب.",
+"why": "بعد (suggest) يأتي (v-ing) لا (to + مصدر)، والنفي يكون (not + ing)، فالإجابة (not waiting)؛ و(to waiting) خطأ في الصيغة، و(we waited) و(don't wait) لا تأتيان بعد suggest.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p113-4ace91"
+"id": "u2-p113-4ace91",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12436,9 +12441,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «to enrol» لأنها اللي تحقق القاعدة هنا، والباقي مش مناسب.",
+"why": "(recommend) تأخذ (مفعول به + to + مصدر)، فالإجابة (to enrol)؛ أما (enrolling) فتأتي بعد recommend بلا مفعول، و(should enrol) و(enrol) لا تصلح بعد المفعول به.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p113-b29722"
+"id": "u2-p113-b29722",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -12491,9 +12497,10 @@
 ],
 "a": 0,
 "asrc": "ours",
-"why": "الصح «wear» لأنها اللي تحقق القاعدة هنا، والباقي مش مناسب.",
+"why": "بعد (It is necessary that) يأتي الفعل في صيغة (should + مصدر) أو المصدر المجرد، فالإجابة (wear)؛ و(wore) و(had worn) و(was wearing) أزمنة ماضية لا تصلح في هذا التركيب.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p113-5a8338"
+"id": "u2-p113-5a8338",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -15330,9 +15337,10 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الصح «not to drive» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "النهي في الكلام غير المباشر يصبح (told + مفعول به + not to + مصدر)، فالإجابة (not to drive)؛ و(not drive) بلا to، و(to drive not) ترتيبها خطأ، و(don't drive) كلام مباشر لا يصلح بعد told.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p132-3473b1"
+"id": "u2-p132-3473b1",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -15583,9 +15591,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «Strong determination can compensate many things» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "الفقرة الثانية كلها عن إصرار جنيفر وعزيمتها القوية التي عوّضتها عن الظروف، فالتلخيص الصحيح (Strong determination can compensate many things)؛ و(a) تفصيل لا تلخيص، و(c) و(d) لا تذكرهما الفقرة.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p134-909b58"
+"id": "u2-p134-909b58",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -15602,9 +15611,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «help her family pay for college» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "النص يذكر أن الجائزة ساعدت أسرتها على دفع مصاريف الكلية، فالإجابة (help her family pay for college)؛ و(a) و(c) لم يُذكرا كسبب لأهمية الجائزة، و(d) السفر لا علاقة له بالنص.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p134-7d6b75"
+"id": "u2-p134-7d6b75",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -15621,9 +15631,10 @@
 ],
 "a": 2,
 "asrc": "ours",
-"why": "الصح «be persistent and have strong will» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "النص يذكر أن الطالبة تحتاج إلى المثابرة والإرادة القوية للاستمرار في الأكاديمية، فالإجابة (be persistent and have strong will)؛ و(a) عكس ما فعلته، و(b) و(d) غير مذكورين.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p134-845fed"
+"id": "u2-p134-845fed",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -16349,7 +16360,8 @@
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p142-8aed13",
 "asrc": "ours",
-"why": "الصح «had started» لأنها اللي تناسب القاعدة هنا، والباقي مش في مكانه."
+"why": "(by the time + ماضٍ) تدل على حدث سبق حدثًا ماضيًا آخر، فيلزم الماضي التام (had started)؛ و(has started) و(starts) لا تصلحان مع ماضٍ، و(would start) تفيد المستقبل في الماضي لا السبق.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -16404,7 +16416,8 @@
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p142-86c93b",
 "asrc": "ours",
-"why": "الصح «يجد المشاهير أن من الصعب منع التدخل في شئونهم الخاصة، فإنهم يعانون من تزيف أخبار عن حياتهم الشخصية ونشر الشائعات عن حياتهم.» لأنها اللي تناسب القاعدة هنا، والباقي مش في مكانه."
+"why": "(stop interference) تعني منع التدخل، و(spinning news) تزيف الأخبار، و(spreading rumours) نشر الشائعات، وهذا ما في (a)؛ أما (b) فترجم (interference) إلى «الانبهار»، و(c) و(d) قلبنا المعنى فجعلنا الصعوبة في التدخل نفسه.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -16423,7 +16436,8 @@
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p143-ec45aa",
 "asrc": "ours",
-"why": "الصح «إن راحة البال والسعادة تعتمد على القدرة على التحكم في الأفكار وتوجيهها. فيجب على الفرد أن يتجنب كل ما هو مؤلم وأن يحتفظ بالذكريات السارة فقط.» لأنها اللي تناسب القاعدة هنا، والباقي مش في مكانه."
+"why": "الصحيح (avoid what is painful) أي «يتجنب كل ما هو مؤلم»؛ و(a) قال «يعتاد على كل ما هو مؤلم» فقلب المعنى، و(c) ترجم (peace of mind) إلى «راحة البال والسلامة»، و(d) قال «عدم القدرة على التحكم» وهو عكس النص.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -16461,7 +16475,8 @@
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p143-d41d8c",
 "asrc": "ours",
-"why": "الصح «You must be an active member of your society. Do not be negative and only complain and criticize the opinions of others. We must be objective and strive for constructive criticism and the acceptance of others.» لأنها اللي تناسب القاعدة هنا، والباقي مش في مكانه."
+"why": "(an active member of your society) عضوا فعالًا في المجتمع، و(objective) موضوعيين، و(opinions of others) آراء الآخرين، وهذا كله في (b)؛ أما (a) فقالت worker وsubjective، و(c) قالت (Do not be positive)، و(d) قالت productive وsubjective.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -16948,9 +16963,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «generous» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "(generous) تعني كريمًا، وهي وصف الحكيم في مقابل أوصاف البخل في النص؛ أما (miser) و(avaricious) و(mean) فكلها بمعنى البخيل، أي عكس المطلوب.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p146-740103"
+"id": "u2-p146-740103",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17075,9 +17091,10 @@
 ],
 "a": 3,
 "asrc": "ours",
-"why": "الصح «a & c» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "بعد (suggested that) يأتي (should + مصدر) أو المصدر المجرد، فتصح (should be postponed) و(be postponed) معًا، ولذلك (a & c)؛ و(was postponed) ماضٍ لا يصلح في هذا التركيب.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p146-6a0572"
+"id": "u2-p146-6a0572",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17130,9 +17147,10 @@
 ],
 "a": 0,
 "asrc": "ours",
-"why": "الصح «said» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "(said) لا يأخذ مفعولًا به، فيأتي بعده الكلام المنقول مباشرة (Mum said Ahmed had done...)، وهذا هو الصحيح؛ و(told) و(asked) تحتاجان مفعولًا به، و(complained) معناها الشكوى ولا تناسب الجملة.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p146-76c9f7"
+"id": "u2-p146-76c9f7",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17167,9 +17185,10 @@
 ],
 "a": 1,
 "asrc": "ours",
-"why": "الصح «الكاتب المؤثر قادر على استخلاص الأفكار والمعتقدات المعقدة بلغة بسيطة وواضحة يفهمها الآخرون بسرعة وسهولة.» لأنها اللي تناسب القاعدة والمعنى هنا، والباقي مش في مكانه.",
+"why": "(An effective writer) هو «الكاتب المؤثر»، و(distill) «يستخلص»، وهذا ما في (b)؛ أما (a) فترجم effective إلى «البسيط»، و(c) ترجم distill إلى «تبسيط»، و(d) جمع الخطأين.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p146-4e5b8e"
+"id": "u2-p146-4e5b8e",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -17557,8 +17576,9 @@
 "flag": "needs-key",
 "id": "u2-p150-239af7",
 "asrc": "ours",
-"why": "الصح «disciples» بمعنى أتباع، والباقي مش مناسب.",
-"n": 3
+"why": "(disciples) تعني أتباعًا أو تلاميذ، ومدرسة الشافعي اجتذبت أتباعًا كثيرين، وهذا هو المعنى؛ أما (enemies) أعداء و(rivals) منافسون و(leaders) قادة فلا تناسب الفعل (attracted) في هذا السياق.",
+"n": 3,
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 2,
@@ -18058,7 +18078,8 @@
 "n": 21,
 "id": "u3-p156-5a7ce6",
 "asrc": "ours",
-"why": "الصح «humid» لأنها وصف الجو الرطب، والباقي مش مناسب."
+"why": "(humid) تعني رطبًا، وهي وصف الجو الحار الرطب، وهذا نص التعريف؛ أما (foggy) ضبابي و(stormy) عاصف و(baking) شديد الحرارة والجفاف فلا تعني الرطوبة.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -24711,7 +24732,8 @@
 "n": 15,
 "id": "u3-p201-46f5d9",
 "asrc": "ours",
-"why": "الصح «To analyze medical data for diagnostics.» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "النص يذكر أن الذكاء الاصطناعي يُستخدم في تحليل البيانات الطبية للتشخيص، فالإجابة (To analyze medical data for diagnostics)؛ و(a) إجراء العمليات يقوم به الأطباء، و(c) النص لا يقول إنه يستبدلهم، و(d) تصنيع الأجهزة ليس ما ذكره النص.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -24787,7 +24809,8 @@
 "n": 19,
 "id": "u3-p201-98d7df",
 "asrc": "ours",
-"why": "الصح «To ensure responsible development and use of AI.» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "النص يربط معالجة التحيّز الخوارزمي بضمان التطوير والاستخدام المسؤول للذكاء الاصطناعي، فالإجابة (To ensure responsible development and use of AI)؛ أما (a) و(b) و(d) ففوائد تقنية أو مالية لا تعالج فكرة التحيّز.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -24825,7 +24848,8 @@
 "n": 21,
 "id": "u3-p202-dbfc49",
 "asrc": "ours",
-"why": "الصح «By reducing the need for new materials.» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "إعادة التدوير تحفظ الموارد لأنها تقلل الحاجة إلى مواد خام جديدة، فالإجابة (By reducing the need for new materials)؛ أما (a) و(c) و(d) فكلها تزيد الهدر أو إزالة الغابات أو استنزاف الموارد، أي عكس المطلوب.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -24863,7 +24887,8 @@
 "n": 23,
 "id": "u3-p202-7a8b21",
 "asrc": "ours",
-"why": "الصح «By creating new jobs in recycling industries.» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "إعادة التدوير تخلق وظائف جديدة في صناعاتها، فالإجابة (By creating new jobs in recycling industries)؛ أما (a) و(c) و(d) فتعني إلغاء الوظائف أو نقلها للخارج أو تقليل العمالة، وهي عكس المعنى.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -24939,7 +24964,8 @@
 "n": 27,
 "id": "u3-p202-d9ee67",
 "asrc": "ours",
-"why": "الصح «Recycling costs much and could only be afforded in developed» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "العبارة غير الصحيحة هي أن إعادة التدوير مكلفة ولا تتحملها إلا الدول المتقدمة، لأن النص يقول إنها مطبقة ومطلوبة في الدول النامية أيضًا؛ أما (b) و(c) و(d) فكلها مما يذكره النص.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -24977,7 +25003,8 @@
 "n": 29,
 "id": "u3-p203-a1a4c5",
 "asrc": "ours",
-"why": "الصح «He can’t have trained well» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(can't have + p.p.) تفيد استنتاجًا قويًا بأنه لم يتدرب جيدًا، وهو ما يفسر فشله في الامتحان، فالإجابة (He can't have trained well)؛ و(a) لوم على ما لم يفعله، و(c) يناقض الفشل، و(d) لا تصح لأن (a) و(b) متعارضتان.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself ; booklet key for this stem is \"d. a & b\" (booklet p22, item 29); the row records only option b - answer not changed, flag for review"
 },
 {
 "u": 3,
@@ -25072,7 +25099,8 @@
 "n": 34,
 "id": "u3-p203-7c6539",
 "asrc": "ours",
-"why": "الصح «What amazing news! The police have found Uncle Adel’s car.» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "بعد التعجب (What amazing news!) تبدأ الجملة التالية بحرف كبير، والملكية في (Uncle Adel's car) بأبستروف قبل s، وهذا كله في (d)؛ أما (a) فوضعت فاصلة بعد التعجب، و(b) كتبت (Adels')، و(c) بدأت بحرف صغير.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25110,7 +25138,8 @@
 "n": 36,
 "id": "u3-p203-b426d7",
 "asrc": "ours",
-"why": "الصح «يحدث الذكاء الاصطناعي ثورة في العالم بوتيرة غير مسبوقة. تطبي» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(revolutionizing) = يحدث ثورة، و(unprecedented pace) = بوتيرة غير مسبوقة، و(vast applications) = تطبيقات متعددة، وهذا ما في (b)؛ أما (a) فغيّر التركيب، و(c) أسقط (revolutionizing)، و(d) غيّر معنى السرعة.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25129,7 +25158,8 @@
 "n": 37,
 "id": "u3-p203-43e842",
 "asrc": "ours",
-"why": "الصح «تعتبر فكرة السيارة بدون سائق فكرة مخيفة لبعض الناس. ومع ذلك،» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(a frightening thought for some people) تعني «فكرة مخيفة لبعض الناس»، وهذا ما في (a)؛ أما (b) فقالت «لجميع الناس» و«خائفة»، و(c) قالت «سابقة»، و(d) قالت «ثورية»، وكلها تغيّر معنى النص.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25167,7 +25197,8 @@
 "n": 39,
 "id": "u3-p204-c99e11",
 "asrc": "ours",
-"why": "الصح «E-commerce has made it easier for many people to buy and sel» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(E-commerce) هي التجارة الإلكترونية، و(benefits the consumer first) في صالح المستهلك، و(competitive environment) مناخ تنافسي، وهذا ما في (c)؛ أما (a) فقالت producer، و(b) قالت E-learning وcomplete climate، و(d) قالت electrically وfits.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25508,7 +25539,8 @@
 "n": 15,
 "id": "u3-p206-9a3c12",
 "asrc": "ours",
-"why": "الصح «People are not using the libraries as much as they did in th» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "الفقرة كلها عن انصراف الناس عن المكتبات إلى الإنترنت، فالتلخيص (People are not using the libraries as much as they did in the past)؛ و(a) تفصيل عن الطلاب، و(c) مبالغة غير مذكورة، و(d) تفصيل عن كتب حقوق النشر.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25546,7 +25578,8 @@
 "n": 17,
 "id": "u3-p206-db8de4",
 "asrc": "ours",
-"why": "الصح «it saves much time and efforts» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "ميزة الإنترنت أنه يوفر الوقت والجهد، فالإجابة (it saves much time and efforts)؛ أما (a) فيحتاج احترافًا، و(b) يحتاج اتصالًا بالإنترنت، و(c) مكلف، وكلها عيوب لا مزايا.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25603,7 +25636,8 @@
 "n": 20,
 "id": "u3-p206-ca3270",
 "asrc": "ours",
-"why": "الصح «writer’s mother was very ill» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "النص يقول إن أم الكاتب كانت مريضة جدًا فجاء الجيران للمساعدة، فالإجابة (writer's mother was very ill)؛ أما (a) و(b) فحديث عن حقيبة الطبيب واختفاء الدواء ورد في نهاية النص لا كسبب للزيارة، و(d) لا يذكره النص.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25774,7 +25808,8 @@
 "n": 29,
 "id": "u3-p207-5a75d5",
 "asrc": "ours",
-"why": "الصح «should have» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(should have + p.p.) تفيد اللوم على ما كان يجب أن يفعله قبل الامتحان، فالإجابة (He should have trained well)؛ و(b) استنتاج بالنفي و(c) يناقض الفشل، و(d) لا تصح لأن (a) و(b) متعارضتان.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself ; booklet key for this stem is \"d. a & b\" (booklet p22, item 29); the row records only option a - answer not changed, flag for review"
 },
 {
 "u": 3,
@@ -25907,7 +25942,8 @@
 "n": 36,
 "id": "u3-p207-0985dd",
 "asrc": "ours",
-"why": "الصح «في جميع أنحاء العالم يهتم العديد من الأشخاص باستخدام وسائل ا» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(All over the world) في جميع أنحاء العالم، و(means of communication) وسائل الاتصال، و(various tasks) المهام المختلفة، وهذا ما في (b)؛ أما (a) فقالت «معظم أنحاء العالم»، و(c) قالت «وسائل المواصلات»، و(d) قالت «نفس المهام».",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -25982,7 +26018,8 @@
 "n": 37,
 "id": "u3-p208-0b8d6e",
 "asrc": "ours",
-"why": "الصح «لقد خلق التوظيف عبر الإنترنت العديد من فرص العمل في مختلف ال» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(various industries) مختلف المجالات، و(not all jobs ... as some require face-to-face contact) أن بعض الوظائف فقط تتطلب التواصل وجهًا لوجه، وهذا ما في (b)؛ أما (a) فقالت «المصانع»، و(c) «بعض المجالات»، و(d) «معظمها».",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -26001,7 +26038,8 @@
 "n": 38,
 "id": "u3-p208-b037ff",
 "asrc": "ours",
-"why": "الصح «According to several studies, using social media excessively» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(excessively) المفرط، و(may result in) قد يؤدي إلى، و(anxiety and depression) القلق والاكتئاب، وهذا ما في (d)؛ أما (a) فقالت tightly و«anxious and depressed» صفة، و(b) قالت severe وresult from، و(c) قالت sociable media.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -26020,7 +26058,8 @@
 "n": 39,
 "id": "u3-p208-8de1ee",
 "asrc": "ours",
-"why": "الصح «Don’t be concerned with criticizing others without objectivi» لأنها اللي تناسب المعنى أو القاعدة هنا، والباقي مش في مكانه."
+"why": "(Don't be concerned with criticizing others) لا تشغل نفسك بانتقاد الآخرين، و(objectivity) الموضوعية، و(No one is flawless) ليس هناك أحد خالي من العيوب، وهذا ما في (a)؛ أما (b) فقالت supporting وsubjectivity، و(c) helping وagree، و(d) unconcerned فقلبت النهي.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -26096,7 +26135,8 @@
 "n": 9,
 "id": "u3-p211-990021",
 "asrc": "ours",
-"why": "الصح «3000,000» لأنها اللي تناسب المعنى هنا، والباقي مش في مكانه."
+"why": "نص القراءة يذكر أن في ألاسكا نحو ثلاثة ملايين بحيرة، وكتيب الإجابات يثبت (3,000,000)؛ أما 3000 و100,000 و1000,000 فأرقام أقل بكثير مما ورد في النص.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -27058,7 +27098,8 @@
 "n": 50,
 "id": "u3-p215-3192e3",
 "asrc": "ours",
-"why": "الصح «تعمل الآلات على زيادة الكفاءة والدقة في المهام، مما يقلل من » لأنها اللي تناسب المعنى هنا، والباقي مش في مكانه."
+"why": "(increase efficiency and accuracy) زيادة الكفاءة والدقة، و(reducing human effort and error) تقليل الجهد البشري والخطأ، وهذا ما في (c)؛ أما (a) فقالت «يزيد الجهد وعدم الخطأ»، و(b) «تقليل الكفاءة»، و(d) «يزيد الجهد والخطأ».",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -27077,7 +27118,8 @@
 "n": 51,
 "id": "u3-p215-2dc6b1",
 "asrc": "ours",
-"why": "الصح «تعتبر الأجهزة الحديثة ضرورية لأنها تعمل على سهولة الاتصالات » لأنها اللي تناسب المعنى هنا، والباقي مش في مكانه."
+"why": "(streamline communication) تسهيل الاتصالات، و(instant access) الوصول الفوري، و(automate complex tasks) إتمام المهام المعقدة، و(enhances productivity) يعزز الإنتاجية، وهذا ما في (b)؛ أما (a) فتعقيد وتأجيل، و(c) عدم توفير ومهام بسيطة، و(d) تعوق الإنتاجية.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -27115,7 +27157,8 @@
 "n": 52,
 "id": "u3-p216-648270",
 "asrc": "ours",
-"why": "الصح «We can protect our future by embracing sustainable practices» لأنها اللي تناسب المعنى هنا، والباقي مش في مكانه."
+"why": "(protect our future) حماية مستقبلنا، و(embracing sustainable practices) تبني الممارسات المستدامة، و(conserving natural resources) الحفاظ على الموارد الطبيعية، و(taking action against climate change) اتخاذ إجراءات ضد التغير المناخي، وهذا ما في (b)؛ أما (a) فـprevent وnormal resources، و(c) bracing وnatural sources وcharge، و(d) preserving sources وfor climate change.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
@@ -27134,7 +27177,8 @@
 "n": 53,
 "id": "u3-p216-f834a5",
 "asrc": "ours",
-"why": "الصح «Nurses play a vital role in patients care by monitoring heal» لأنها اللي تناسب المعنى هنا، والباقي مش في مكانه."
+"why": "(Nurses play a vital role in patient care) تلعب الممرضات دورًا حيويًا في رعاية المرضى، و(administering medications) إعطاء الأدوية، و(ensuring safe and effective treatment) ضمان علاج آمن وفعال، وهذا ما في (d)؛ أما (a) فبدأت بـNurse مفرد، و(b) قالت patience care، و(c) قالت demonstrating medications وto sure.",
+"note": "reason written by us: the page prints no Explanation column for this item, so the point is explained from the language itself"
 },
 {
 "u": 3,
