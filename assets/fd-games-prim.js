@@ -38,25 +38,24 @@
   function hubTiles() {
     var r = route();
     if (r.length !== 1 || r[0] !== 'games') return;
-    if (document.getElementById('fd-prim-games-tiles')) return;
+    if (document.getElementById('fd-prim-tile-prim1')) return;
     var tiles = document.querySelector('.hub-tiles');
     if (!tiles) return;
-    var box = document.createElement('div');
-    box.className = 'hub-tiles';
-    box.id = 'fd-prim-games-tiles';
-    Object.keys(GRADES).forEach(function (g) {
-      var a = document.createElement('a');
-      a.className = 'hub-tile ' + COLS[g];
-      a.href = '#/' + g + '/games';
-      a.innerHTML = '<strong>ألعاب ' + GRADES[g] + '</strong><span>ألعاب من كلمات المنهج</span>';
-      box.appendChild(a);
-    });
+    // insert the three tiles as siblings, inside the app's own grid, so they take its rhythm
     var anchor = null;
     for (var i = 0; i < tiles.children.length; i++) {
       if ((tiles.children[i].getAttribute('href') || '') === '#/prim4/games') { anchor = tiles.children[i]; break; }
     }
-    if (anchor && anchor.parentNode === tiles) anchor.insertAdjacentElement('beforebegin', box);
-    else tiles.appendChild(box);
+    Object.keys(GRADES).forEach(function (g, n) {
+      var a = document.createElement('a');
+      a.className = 'hub-tile ' + COLS[g];
+      a.id = 'fd-prim-tile-' + g;
+      a.href = '#/' + g + '/games';
+      a.innerHTML = '<strong>ألعاب ' + GRADES[g] + '</strong><span>ألعاب من كلمات المنهج</span>';
+      if (anchor && anchor.parentNode === tiles) tiles.insertBefore(a, anchor);
+      else tiles.appendChild(a);
+    });
+    tiles.setAttribute('data-fd-prim', '1');
   }
 
   function gradeScreen() {
