@@ -19,6 +19,67 @@
 
   function route() { return (location.hash || '#/').replace(/^#\/?/, '').split('?')[0].split('/').filter(Boolean); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  /* the platform's own listen convention (fd-prep2-passages.js): a slug for the clip, the book's
+     index of what is recorded, and a button that says «قيد التسجيل» until the clip lands and then
+     plays it - so a recording that arrives tonight needs no code change here. */
+  function slugOf(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 120); }
+  var WAUD = null, PAUD = null;
+  function loadIndex(url, setter) {
+    fetch(url, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (a) {
+      var m = {};
+      (a || []).forEach(function (k) { m[k] = 1; });
+      setter(m);
+      refreshListen();
+    }).catch(function () {});
+  }
+  function wordAudio() { if (WAUD === null) { WAUD = {}; loadIndex('/words-list.json', function (m) { WAUD = m; }); } return WAUD; }
+  function passageAudio() { if (PAUD === null) { PAUD = {}; loadIndex('/passages-audio-index.json', function (m) { PAUD = m; }); } return PAUD; }
+  function refreshListen() {
+    [].slice.call(document.querySelectorAll('button.fd-sec3-listen')).forEach(function (b) {
+      var set = b.getAttribute('data-kind') === 'word' ? WAUD : PAUD;
+      var s = b.getAttribute('data-slug') || '';
+      if (set && set[s]) { b.disabled = false; b.textContent = 'اسمع'; }
+      else { b.disabled = true; b.textContent = 'قيد التسجيل'; }
+    });
+  }
+  function listenBtn(kind, slug) {
+    var b = el('button', 'hub-listen fd-sec3-listen', 'قيد التسجيل');
+    b.type = 'button';
+    b.setAttribute('data-kind', kind);
+    b.setAttribute('data-slug', slug);
+    b.disabled = true;
+    var au = null;
+    b.addEventListener('click', function () {
+      if (b.disabled) return;
+      if (!au) {
+        au = new Audio('/words/' + slug + '.mp3');
+        au.addEventListener('ended', function () { b.textContent = 'اسمع'; });
+        au.addEventListener('error', function () { b.disabled = true; b.textContent = 'قيد التسجيل'; });
+      }
+      if (au.paused) { au.play().catch(function () { b.disabled = true; b.textContent = 'قيد التسجيل'; }); b.textContent = 'إيقاف'; }
+      else { au.pause(); au.currentTime = 0; b.textContent = 'اسمع'; }
+    });
+    return b;
+  }
+  /* the book's own word list for a unit, used to build a passage's glossary from the words that
+     actually appear in that passage - nothing is invented, every row is a word the book prints */
+  var WORDSBUF = null;
+  function wordsPromise() {
+    if (WORDSBUF && WORDSBUF.byUnit) return Promise.resolve(WORDSBUF);
+    if (!WORDSBUF) WORDSBUF = {};
+    if (!WORDSBUF.p) {
+      WORDSBUF.p = fetch('/elmoasser-words-sec3.json?v=3', { cache: 'force-cache' })
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .then(function (rows) {
+          var by = {};
+          (rows || []).forEach(function (x) { var u = +x.u; (by[u] = by[u] || []).push(x); });
+          WORDSBUF.byUnit = by;
+          return WORDSBUF;
+        })
+        .catch(function () { WORDSBUF.byUnit = {}; return WORDSBUF; });
+    }
+    return WORDSBUF.p;
+  }
   /* module scope, not inside run(): a redraw that returns early must never leave this unset */
   var KINDAR = { reading: 'قراءة', listening: 'استماع', writing: 'كتابة', 'reading & listening': 'قراءة' };
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
@@ -330,7 +391,8 @@
             }
           });
         }
-        drawGroup(order[0]);
+        if (isP) wordsPromise().then(function () { drawGroup(order[0]); passageAudio(); });
+        else { drawGroup(order[0]); wordAudio(); }
       }).catch(function (e) { window.__fdErr = String(e && (e.stack || e.message) || e); para.textContent = 'تعذر تحميل البيانات'; });
     }
 
@@ -369,6 +431,7 @@
         });
         ctl.appendChild(tb);
       }
+      ctl.appendChild(listenBtn('passage', slugOf(lines.join(' '))));
       lines.forEach(function (x, i) {
         var seg = el('div', 'pp-seg');
         var p = document.createElement('p');
@@ -383,6 +446,30 @@
         ctl.appendChild(seg);
       });
       card.appendChild(ctl);
+      /* كلمات القطعة: the book's own words for this unit that the passage actually prints */
+      var byUnit = (WORDSBUF && WORDSBUF.byUnit && WORDSBUF.byUnit[+r.u]) || [];
+      var body = lines.join(' ').toLowerCase();
+      var seen = {}, hits = [];
+      byUnit.forEach(function (w) {
+        var base = String(w.word || '').replace(/\([^)]*\)/g, '').trim();
+        if (base.length < 3) return;
+        var key = base.toLowerCase();
+        if (seen[key]) return;
+        if (body.indexOf(key) > -1) { seen[key] = 1; hits.push(w); }
+      });
+      if (hits.length) {
+        var gl = el('div', 'pp-gl');
+        gl.appendChild(el('strong', null, 'كلمات القطعة'));
+        hits.forEach(function (w) {
+          var row = el('div', 'lv-row');
+          var en = document.createElement('bdi');
+          en.dir = 'ltr'; en.className = 'lv-en'; en.textContent = String(w.word || '');
+          var ar2 = el('span', 'lv-ar', w.ar || '');
+          row.appendChild(en); row.appendChild(ar2);
+          gl.appendChild(row);
+        });
+        card.appendChild(gl);
+      }
       if (hasTr && String(r.tr_source || '') !== 'book') card.appendChild(el('div', 'pp-note', 'ترجمة مساعدة'));
       return card;
     }
@@ -405,18 +492,29 @@
       w.dir = 'ltr'; w.className = 'hub-word';
       w.textContent = String(r.word || '') + (r.pos ? ' ' + String(r.pos) : '');
       front.appendChild(w);
+      /* the meaning sits on the card face, under the word, always visible - the way the prep
+         grades show theirs - so a pupil does not have to tap to find out what a word means */
+      if (r.ar) {
+        front.appendChild(document.createElement('br'));
+        var mean = el('span', 'hub-ar', r.ar);
+        mean.dir = 'rtl';
+        mean.style.cssText = 'display:inline-block;margin-top:2px;font-size:12px;opacity:.85';
+        front.appendChild(mean);
+      }
       var back = el('span');
-      back.textContent = r.ar || r.def || String(r.word || '');
+      back.textContent = r.def || r.ar || String(r.word || '');
       back.dir = 'auto';
       back.style.display = 'none';
       face.appendChild(front); face.appendChild(back);
       face.addEventListener('click', function () {
+        if (!r.def) return;
         var open = face.getAttribute('aria-pressed') === 'true';
         face.setAttribute('aria-pressed', open ? 'false' : 'true');
         front.style.display = open ? '' : 'none';
         back.style.display = open ? 'none' : '';
       });
       card.appendChild(face);
+      card.appendChild(listenBtn('word', slugOf(r.word)));
       return card;
     }
 
