@@ -46,23 +46,14 @@
       '<g transform="translate(160,0) scale(-1,1)">' + hand('r') + '</g></svg>';
   }
 
-  function faceTop() {
-    var bottom = 0, rows = document.querySelectorAll('.hub-chips, .hub-subnav, .fd-nav, .hub-unit');
-    for (var i = 0; i < rows.length; i++) {
-      var r = rows[i].getBoundingClientRect();
-      if (r.height && r.bottom > bottom && r.top < innerHeight * 0.7) bottom = r.bottom;
-    }
-    var t = bottom ? bottom + 10 : innerHeight * 0.4;
-    return Math.round(Math.min(Math.max(t, 130), innerHeight * 0.52));
-  }
   function build() {
     if (overlay) return;
     overlay = node('div', 'fd-party', 'position:fixed;inset:0;z-index:2147482000;pointer-events:none;overflow:hidden');
     canvas = node('canvas', null, 'position:absolute;inset:0;width:100%;height:100%;display:block');
     overlay.appendChild(canvas);
-    face = node('div', 'fd-party-face', 'position:absolute;left:50%;top:' + faceTop() + 'px;transform:translateX(-50%);filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))');
+    face = node('div', 'fd-party-face', 'position:absolute;left:50%;bottom:246px;transform:translateX(-50%);filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))');
     overlay.appendChild(face);
-    hands = node('div', 'fd-party-hands', 'position:absolute;left:50%;top:' + (faceTop() + 108) + 'px;transform:translateX(-50%)');
+    hands = node('div', 'fd-party-hands', 'position:absolute;left:50%;bottom:176px;transform:translateX(-50%)');
     overlay.appendChild(hands);
     document.body.appendChild(overlay);
     dpr = Math.min(2, window.devicePixelRatio || 1);

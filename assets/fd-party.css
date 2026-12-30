@@ -14,3 +14,9 @@
 @keyframes fd-party-clap{from{transform:rotate(-14deg) translateX(-6px)}to{transform:rotate(3deg) translateX(4px)}}
 @keyframes fd-party-clap2{from{transform:rotate(14deg) translateX(6px)}to{transform:rotate(-3deg) translateX(-4px)}}
 @media (prefers-reduced-motion:reduce){.fd-party-face,.fd-party-hands svg g{animation:none!important}}
+
+/* the whole moment sits in one stack above the bottom bar: his face, the hands, then the pill.
+   The top of every screen carries the title and the unit chips, so nothing lands there. */
+#fdjy-root{top:auto!important;bottom:106px!important}
+#fdjy-root .fdjy-t{animation:fd-party-pillin .34s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes fd-party-pillin{from{transform:translateY(18px) scale(.9);opacity:0}to{transform:none;opacity:1}}
