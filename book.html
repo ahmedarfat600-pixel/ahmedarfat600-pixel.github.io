@@ -505,7 +505,12 @@ function render(){
         /* the short line that settles the answer: the rule or the gloss. Same secondary style as
            expl, under it, and only once the answer is on screen - it names the answer. A row
            without it draws nothing, and it is never counted as a question or an answer. */
-        var why=(showAns&&r.why&&String(r.why).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'';
+        /* the reason line sits under every answered question on every grade. Where the book's
+           reason has been written it is shown; where it has not, the line says so plainly rather
+           than inventing a reason or leaving the pupil with silence. */
+        var whyTxt=String(r.why||'').trim();
+        var why=(showAns&&whyTxt)?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(whyTxt)+'</div>'
+          :(showAns?'<div class="model why-pending" dir="auto" style="opacity:.72">السبب قيد الكتابة</div>':'');
         var kn=(showAns&&r.knote&&String(r.knote).trim())?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'';
         /* an item that says «choose the TWO correct answers» carries its key in ans, and may
            carry five options instead of four. The pupil picks a set and the screen grades the
@@ -601,7 +606,7 @@ function render(){
           (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
         return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+txHtml+
           (r.expl&&String(r.expl).trim()?'<div class="model" dir="auto">'+esc(String(r.expl).trim())+'</div>':'')+
-          (showAns&&r.why&&String(r.why).trim()?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'')+
+          (showAns?(String(r.why||'').trim()?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'<div class="model why-pending" dir="auto" style="opacity:.72">السبب قيد الكتابة</div>'):'')+
           (showAns&&r.knote&&String(r.knote).trim()?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'')+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
