@@ -165,7 +165,12 @@
       [].slice.call(uChips.children).forEach(function (c, j) { on(c, j === ui); });
       body.innerHTML = '';
       var nm = unitName(u);
-      para.textContent = (nm ? nm + ' — ' : '') + (state.counts || '');
+      var items = u.items || [];
+      var mcq = items.filter(function (i) { return i.options && i.options.length; }).length;
+      var aud = items.filter(function (i) { return i.audio_required === true; }).length;
+      para.textContent = (nm ? nm + ' — ' : '') + ar(items.length) + ' سؤالًا' +
+        (mcq ? ' · ' + ar(mcq) + ' اختيار من متعدد' : '') +
+        (aud ? ' · ' + ar(aud) + ' محتاجة التسجيل الصوتي' : '');
       lessonsOf(u).forEach(function (n, k) { body.appendChild(sheet(u, n, k)); });
     }
 
