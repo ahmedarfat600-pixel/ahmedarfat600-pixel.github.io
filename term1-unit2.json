@@ -393,9 +393,9 @@
    "kind": "comprehension",
    "page": 27,
    "prompt": "What's the name of the customer?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "answer": "Rania.",
+   "answer_source": "derived",
+   "note": "Exercise 3, question 1, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"This is Rania from Apex Marketing\".",
    "audio_required": true
   },
   {
@@ -408,9 +408,9 @@
    "kind": "comprehension",
    "page": 27,
    "prompt": "What is the customer's problem?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "answer": "The printer is not working properly and shows as offline.",
+   "answer_source": "derived",
+   "note": "Exercise 3, question 2, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Our printer isn't working properly\". The offline line is \"it shows as offline\".",
    "audio_required": true
   },
   {
@@ -423,9 +423,9 @@
    "kind": "comprehension",
    "page": 27,
    "prompt": "Why does she urgently need to fix the problem?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "answer": "She has an important presentation tomorrow.",
+   "answer_source": "derived",
+   "note": "Exercise 3, question 3, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"we have an important presentation tomorrow\".",
    "audio_required": true
   },
   {
@@ -438,9 +438,9 @@
    "kind": "comprehension",
    "page": 27,
    "prompt": "What should the customer do to prevent the same problem in the future?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "answer": "Restart the computer and the printer once a week, and do not turn the printer off while it is processing jobs.",
+   "answer_source": "derived",
+   "note": "Exercise 3, question 4, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"to prevent this from happening again, I recommend restarting both your computer and printer once a week\". The script adds \"please don't turn off the printer while it's processing jobs\" in the same breath; the drivers come later, as the technician's extra suggestion, and are the answer to question 5.",
    "audio_required": true
   },
   {
@@ -453,9 +453,9 @@
    "kind": "comprehension",
    "page": 27,
    "prompt": "What does the technician suggest at the end?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "answer": "He suggests keeping the printer drivers updated, since the company website has the latest versions.",
+   "answer_source": "derived",
+   "note": "Exercise 3, question 5, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"I suggest keeping the printer drivers updated. Our website has the latest versions\".",
    "audio_required": true
   },
   {
@@ -472,9 +472,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 4, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"This is Rania from Apex Marketing\". The statement names Egypt Technologies.",
    "audio_required": true
   },
   {
@@ -491,9 +491,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 4, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"all the cables are secure\". The fault is the printer being set offline, not a cable.",
    "audio_required": true
   },
   {
@@ -510,9 +510,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 4, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"open the printer settings on your computer\".",
    "audio_required": true
   },
   {
@@ -529,9 +529,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 4, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Yes, but it shows as offline\".",
    "audio_required": true
   },
   {
@@ -548,9 +548,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 4, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"right-click on the printer icon and select 'Use Printer Online'\". Drivers are only recommended afterwards, to prevent a repeat, not to fix this fault.",
    "audio_required": true
   },
   {
@@ -567,9 +567,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 4, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 2 (Gem p.53). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"to prevent this from happening again, I recommend restarting both your computer and printer once a week\".",
    "audio_required": true
   },
   {
@@ -806,9 +806,9 @@
    "kind": "comprehension",
    "page": 29,
    "prompt": "What did nurses mention about machines?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "They said machines made their work smoother and reduced mistakes.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 1, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Nurses also mentioned that machines made their work smoother and reduced mistakes\".",
    "audio_required": true
   },
   {
@@ -821,9 +821,9 @@
    "kind": "comprehension",
    "page": 29,
    "prompt": "What warning did the factory manager give?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "He warned that humans should check the machines regularly.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 2, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"he also warned that humans should check the machines regularly\".",
    "audio_required": true
   },
   {
@@ -836,9 +836,9 @@
    "kind": "comprehension",
    "page": 29,
    "prompt": "What did the teacher say about machines in school?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "That machines could save lives but might also cause accidents if not used carefully.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 3, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"machines could save lives but might also cause accidents if not used carefully\".",
    "audio_required": true
   },
   {
@@ -851,9 +851,9 @@
    "kind": "comprehension",
    "page": 29,
    "prompt": "Why can't machines replace humans completely?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "answer": "Because machines cannot replace creativity or compassion.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 4, on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"machines cannot replace creativity or compassion\".",
    "audio_required": true
   },
   {
@@ -870,9 +870,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 1, part 2, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"At the hospital, for example\". The script names hospitals, factories and schools, so \"only\" is wrong.",
    "audio_required": true
   },
   {
@@ -889,9 +889,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 1, part 2, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"A factory manager explained that machines could work all day without getting tired\".",
    "audio_required": true
   },
   {
@@ -908,9 +908,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 1, part 2, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Another student added that machines were changing the future of jobs\".",
    "audio_required": true
   },
   {
@@ -927,9 +927,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 1, part 2, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"machines cannot replace creativity or compassion\".",
    "audio_required": true
   },
   {
@@ -944,7 +944,7 @@
    "prompt": "The doctor said, \"Machines help me detect illnesses more quickly\".",
    "answer": "The doctor said that machines helped him detect illnesses more quickly.",
    "answer_source": "derived",
-   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page.",
+   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page. Corroborated by the Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70), which prints the sentence already reported: \"machines helped him detect illnesses more quickly\". The answer itself comes from the book's printed Reported Speech rule, not from the script.",
    "audio_required": false
   },
   {
@@ -959,7 +959,7 @@
    "prompt": "The manager said, \"Machines can work all day without getting tired\".",
    "answer": "The manager said that machines could work all day without getting tired.",
    "answer_source": "derived",
-   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page.",
+   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page. Corroborated by the Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70), which prints the sentence already reported: \"machines could work all day without getting tired\". The answer itself comes from the book's printed Reported Speech rule, not from the script.",
    "audio_required": false
   },
   {
@@ -974,7 +974,7 @@
    "prompt": "The teacher said, \"Machines might cause accidents if not used carefully\".",
    "answer": "The teacher said that machines might cause accidents if not used carefully.",
    "answer_source": "derived",
-   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page.",
+   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page. Corroborated by the Gem 3ث 2027 listening script, Unit 2 Lesson 3 (Gem p.70), which prints the sentence already reported: \"machines might cause accidents if not used carefully\". The answer itself comes from the book's printed Reported Speech rule, not from the script.",
    "audio_required": false
   },
   {

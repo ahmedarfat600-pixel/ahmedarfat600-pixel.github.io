@@ -19,12 +19,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 1,
    "lesson_title": "My Day in the Hospital",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 13,
    "prompt": "What do you think a typical day looks like for a hospital nurse?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start, pair discussion; more than one answer is right."
+   "note": "Before you start, pair discussion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-q02",
@@ -33,12 +34,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 1,
    "lesson_title": "My Day in the Hospital",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 13,
    "prompt": "What qualities make a good nurse?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start, pair discussion; more than one answer is right."
+   "note": "Before you start, pair discussion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-q03",
@@ -47,12 +49,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 1,
    "lesson_title": "My Day in the Hospital",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 13,
    "prompt": "Do you think we will see robot nurses in hospitals soon? Why / Why not?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start, opinion; more than one answer is right."
+   "note": "Before you start, opinion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-p01",
@@ -66,7 +69,8 @@
    "prompt": "A Day in the Life of a Hospital Nurse — Every morning, Nurse Sarah kicks off her day with a strong cup of coffee before her 12-hour shift begins. She is always preparing herself mentally for the challenges ahead. As soon as she arrives, she checks patients' charts and reviews updates from the night shift. The hospital is buzzing with activity - doctors rushing, monitors beeping, and patients waiting. Sarah's first task is administering medication to her patients. Some have been waiting anxiously, while others are resting quietly. She has cared for many patients over the years, but each day brings new surprises. One elderly patient, Mr. Ramy, has been recovering from surgery and needs extra attention. Sarah makes sure he is comfortable before moving on. By midday, emergencies arise - a car accident victim is rushed in, and the team springs into action. Sarah assists the doctors, ensuring everything runs smoothly. Despite the chaos, she remains calm and focuses on her duties. \"Teamwork makes the dream work,\" she often says, relying on her colleagues for support. By evening, Sarah has checked on all her patients and has documented their progress. She feels exhausted but fulfilled. As she heads home, she reflects on the day - some moments were heartbreaking, but many were rewarding. Nursing is a never-ending rollercoaster, but Sarah wouldn't trade it for anything.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2. The book's own question 'What makes a nurse successful in her career?' is open and is not keyed."
+   "note": "Reading text for exercise 2. The book's own question 'What makes a nurse successful in her career?' is open and is not keyed.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-q2a",
@@ -80,7 +84,8 @@
    "prompt": "Read the following article. What makes a nurse successful in her career?",
    "answer": "",
    "answer_source": "none",
-   "note": "Exercise 2, the lesson's main reading question. Open - the article suggests several qualities and the book prints no answer."
+   "note": "Exercise 2, the lesson's main reading question. Open - the article suggests several qualities and the book prints no answer.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v00",
@@ -96,7 +101,8 @@
    "answer_source": "book",
    "note": "Idiom Tip box; the book prints this meaning and its own example.",
    "ar": "ينطلق للعمل بسرعة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-q11",
@@ -110,7 +116,8 @@
    "prompt": "How does Nurse Sarah start her day, and why is preparation important?",
    "answer": "She starts with a strong cup of coffee before her 12-hour shift and prepares herself mentally for the challenges ahead.",
    "answer_source": "derived",
-   "note": "Exercise 3. The passage states this directly; the book prints no key."
+   "note": "Exercise 3. The passage states this directly; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-q12",
@@ -124,7 +131,8 @@
    "prompt": "Describe two tasks Sarah performs during her shift.",
    "answer": "She checks patients' charts and reviews updates from the night shift; she administers medication to her patients. (She also documents their progress and assists doctors in emergencies.)",
    "answer_source": "derived",
-   "note": "Exercise 3. The passage states this directly; the book prints no key."
+   "note": "Exercise 3. The passage states this directly; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-q13",
@@ -138,7 +146,8 @@
    "prompt": "How does the team handle emergencies in the hospital?",
    "answer": "They spring into action; Sarah assists the doctors and relies on her colleagues so everything runs smoothly, staying calm despite the chaos.",
    "answer_source": "derived",
-   "note": "Exercise 3. The passage states this directly; the book prints no key."
+   "note": "Exercise 3. The passage states this directly; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-q14",
@@ -152,7 +161,8 @@
    "prompt": "Why do you think Sarah finds her job \"rewarding\" despite the challenges?",
    "answer": "Because she feels fulfilled: some moments are heartbreaking, but many are rewarding, and she would not trade the job for anything.",
    "answer_source": "derived",
-   "note": "Exercise 3. The passage states this directly; the book prints no key."
+   "note": "Exercise 3. The passage states this directly; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v01",
@@ -166,7 +176,8 @@
    "prompt": "Read the text again. Find the meanings of the words in bold. Share your answers with the class.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4. The bold words are fixed in the book - twelve on p.13 (kicks off, shift, buzzing, beeping, administering, attention, emergencies, victim, chaos, heartbreaking, rewarding, rollercoaster). It stays unanswered because three of them (kicks off, beeping, emergencies) have no meaning printed in exercise 5, which covers only nine words."
+   "note": "Exercise 4. The bold words are fixed in the book - twelve on p.13 (kicks off, shift, buzzing, beeping, administering, attention, emergencies, victim, chaos, heartbreaking, rewarding, rollercoaster). It stays unanswered because three of them (kicks off, beeping, emergencies) have no meaning printed in exercise 5, which covers only nine words.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05shif",
@@ -182,7 +193,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "وردية العمل",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05buzz",
@@ -198,7 +210,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "ضجيج وطنين",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05admi",
@@ -214,7 +227,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "يعطي الدواء للمريض",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05atte",
@@ -230,7 +244,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "انتباه ورعاية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05vict",
@@ -246,7 +261,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "مصاب أو ضحية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05chao",
@@ -262,7 +278,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "فوضى",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05hear",
@@ -278,7 +295,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "محزن جداً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05rewa",
@@ -294,7 +312,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "مُجزٍ ويمنح شعورًا بالرضا",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-v05roll",
@@ -310,7 +329,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
    "ar": "تجربة متقلبة صعوداً وهبوطاً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e61",
@@ -324,7 +344,8 @@
    "prompt": "The loud ............. from the car alarm woke up the entire neighborhood.",
    "answer": "beep",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e62",
@@ -338,7 +359,8 @@
    "prompt": "The football match will ............. at exactly 7 p.m.",
    "answer": "kick off",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e63",
@@ -352,7 +374,8 @@
    "prompt": "The nurse gave the patient the correct ............. to help relieve the pain.",
    "answer": "medication",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e64",
@@ -366,7 +389,8 @@
    "prompt": "A sudden ............. broke out in the market when people started running randomly.",
    "answer": "chaos",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e65",
@@ -380,7 +404,8 @@
    "prompt": "The rescue team worked quickly to help the accident ............. before the ambulance arrived.",
    "answer": "victim",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e66",
@@ -394,7 +419,8 @@
    "prompt": "There was an exciting ............. in the classroom when the students heard about the school trip.",
    "answer": "buzz",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 6, word box: buzz - beep - victim - kick off - chaos - medication. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e07",
@@ -408,7 +434,8 @@
    "prompt": "In pairs, read the text again and guess the meaning of the idiom \"Teamwork makes the dream work\".",
    "answer": "Working well together as a team is what makes great results possible.",
    "answer_source": "derived",
-   "note": "Exercise 7. The passage's context makes the meaning clear; the book prints no key."
+   "note": "Exercise 7. The passage's context makes the meaning clear; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e08",
@@ -422,7 +449,8 @@
    "prompt": "Work in pairs. Use the internet to find (5) English idioms related to \"hard work\", write each idiom, its meaning and an example sentence. Then share with the class.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8. Open research task; the book gives two examples only (Go the extra mile / No pain, no gain)."
+   "note": "Exercise 8. Open research task; the book gives two examples only (Go the extra mile / No pain, no gain).",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e91",
@@ -436,7 +464,8 @@
    "prompt": "What should a nurse ask about when a patient arrives?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 9, role-play prompt; more than one answer is right."
+   "note": "Exercise 9, role-play prompt; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e92",
@@ -450,7 +479,8 @@
    "prompt": "What information is important to collect?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 9, role-play prompt; more than one answer is right."
+   "note": "Exercise 9, role-play prompt; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-e93",
@@ -464,7 +494,8 @@
    "prompt": "How can the nurse make the patient feel comfortable?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 9, role-play prompt; more than one answer is right."
+   "note": "Exercise 9, role-play prompt; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-q01",
@@ -473,12 +504,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 2,
    "lesson_title": "Emergency Call",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 16,
    "prompt": "Have you ever witnessed someone suddenly become very ill? What happened?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-q02",
@@ -487,12 +519,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 2,
    "lesson_title": "Emergency Call",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 16,
    "prompt": "What number should you call for an ambulance?",
    "answer": "123",
    "answer_source": "ours",
-   "note": "Before you start. The number is not printed in the book and is not in any text - it is a fact we supplied."
+   "note": "Before you start. The number is not printed in the book and is not in any text - it is a fact we supplied.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-q03",
@@ -501,12 +534,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 2,
    "lesson_title": "Emergency Call",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 16,
    "prompt": "What important details should you give the emergency operator about the patient?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; more than one answer is right."
+   "note": "Before you start; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-v2coll",
@@ -522,7 +556,8 @@
    "answer_source": "derived",
    "note": "Exercise 2, listening matching. The meanings are printed in column B and each word matches exactly one; the audio itself is not in the book.",
    "ar": "ينهار أو يفقد الوعي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-v2grab",
@@ -538,7 +573,8 @@
    "answer_source": "derived",
    "note": "Exercise 2, listening matching. The meanings are printed in column B and each word matches exactly one; the audio itself is not in the book.",
    "ar": "يمسك بسرعة وقوة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-v2ches",
@@ -554,7 +590,8 @@
    "answer_source": "derived",
    "note": "Exercise 2, listening matching. The meanings are printed in column B and each word matches exactly one; the audio itself is not in the book.",
    "ar": "الصدر",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-v2puls",
@@ -570,7 +607,8 @@
    "answer_source": "derived",
    "note": "Exercise 2, listening matching. The meanings are printed in column B and each word matches exactly one; the audio itself is not in the book.",
    "ar": "النبض",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-v2CPR",
@@ -586,7 +624,8 @@
    "answer_source": "derived",
    "note": "Exercise 2, listening matching. The meanings are printed in column B and each word matches exactly one; the audio itself is not in the book.",
    "ar": "الإنعاش القلبي الرئوي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-v2cons",
@@ -602,7 +641,8 @@
    "answer_source": "derived",
    "note": "Exercise 2, listening matching. The meanings are printed in column B and each word matches exactly one; the audio itself is not in the book.",
    "ar": "الوعي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-v2para",
@@ -618,7 +658,8 @@
    "answer_source": "derived",
    "note": "Exercise 2, listening matching. The meanings are printed in column B and each word matches exactly one; the audio itself is not in the book.",
    "ar": "المسعفون",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e31",
@@ -634,9 +675,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 2 (Gem p.10). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"He was walking downstairs\". The statement says upstairs.",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l2-e32",
@@ -652,9 +694,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 2 (Gem p.10). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"I have never seen him like this before\".",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l2-e33",
@@ -670,9 +713,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 2 (Gem p.10). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"his medication hadn't been taken\".",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l2-e34",
@@ -688,9 +732,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 2 (Gem p.10). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"So, CPR has been started\". The statement says CPR has not been started.",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l2-e41",
@@ -704,7 +749,8 @@
    "prompt": "The lifeguard tried to check the man's ............. before starting first aid.",
    "answer": "pulse",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e42",
@@ -718,7 +764,8 @@
    "prompt": "You must start ............. immediately if the person is not breathing.",
    "answer": "CPR",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e43",
@@ -732,7 +779,8 @@
    "prompt": "The firefighter had to ............. the child's arm and pull her to safety.",
    "answer": "grab",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e44",
@@ -746,7 +794,8 @@
    "prompt": "After running up the stairs, he felt dizzy and nearly ............. .",
    "answer": "collapsed",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e45",
@@ -760,7 +809,8 @@
    "prompt": "The nurse pressed gently on the patient's ............. to check for pain.",
    "answer": "chest",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e46",
@@ -774,7 +824,8 @@
    "prompt": "The ............. arrived within minutes to give emergency first aid to the patient.",
    "answer": "paramedics",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning."
+   "note": "Exercise 4, word box: grab - pulse - collapsed - CPR - chest - paramedics. Each gap is fixed by the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e05",
@@ -788,7 +839,8 @@
    "prompt": "In pairs, students reenact the 123 call, adding more details (e.g. Has he eaten anything unusual?)",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, role-play; more than one answer is right."
+   "note": "Exercise 5, role-play; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l2-e05b",
@@ -802,7 +854,8 @@
    "prompt": "Role-play, second instruction: focus on using present tenses for background (the doctor says the patient is suffering from a severe stomach pain due to having contaminated food).",
    "answer": "",
    "answer_source": "none",
-   "note": "Exercise 5, second bullet, printed on p.17 and missing from the first version of this file."
+   "note": "Exercise 5, second bullet, printed on p.17 and missing from the first version of this file.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e11",
@@ -818,9 +871,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 1, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 3 (Gem p.28). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"They spend long hours in hospitals\".",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l3-e12",
@@ -836,9 +890,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 1, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 3 (Gem p.28). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Hospitals have become really busy recently\". The statement says less busy.",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l3-e13",
@@ -854,9 +909,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 1, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 3 (Gem p.28). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"they have been working long shifts recently and they have treated hundreds of patients this week alone\". This one is settled by absence, not by a direct line: the script never says the nurses have been supporting the same patients for months, and the week-alone line tells against it.",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l3-e14",
@@ -872,9 +928,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 1, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 3 (Gem p.28). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Doctors and nurses also suffer emotionally\".",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l3-e15",
@@ -890,9 +947,10 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 1, True/False on the listening. Script: Gem 3ث 2027 listening script, Unit 1 Lesson 3 (Gem p.28). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"their efforts have inspired many young people to choose medicine as a career\". The statement says they do not inspire young people.",
+   "audio_required": true
   },
   {
    "id": "t1-u1-l3-e21",
@@ -912,7 +970,8 @@
    ],
    "answer": "have worked",
    "answer_source": "derived",
-   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key."
+   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e22",
@@ -932,7 +991,8 @@
    ],
    "answer": "have been supporting",
    "answer_source": "derived",
-   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key."
+   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e23",
@@ -952,7 +1012,8 @@
    ],
    "answer": "have improved",
    "answer_source": "derived",
-   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key."
+   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e24",
@@ -972,7 +1033,8 @@
    ],
    "answer": "received",
    "answer_source": "derived",
-   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key."
+   "note": "Exercise 2. Fixed by the present perfect rules the same lesson teaches; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e3m1",
@@ -986,7 +1048,8 @@
    "prompt": "I'm really tired because I have studied all night for my exam.",
    "answer": "have been studying",
    "answer_source": "derived",
-   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page."
+   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e3m2",
@@ -1000,7 +1063,8 @@
    "prompt": "She has know him for 10 years, so they are good friends.",
    "answer": "has known",
    "answer_source": "derived",
-   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page."
+   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e3m3",
@@ -1014,7 +1078,8 @@
    "prompt": "How many times have you been seeing that movie?",
    "answer": "have you seen",
    "answer_source": "derived",
-   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page."
+   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e3m4",
@@ -1028,7 +1093,8 @@
    "prompt": "School have be improved with technology.",
    "answer": "Schools have been improved",
    "answer_source": "derived",
-   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page."
+   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e3m5",
@@ -1042,7 +1108,8 @@
    "prompt": "He's out of breath because he has run.",
    "answer": "has been running",
    "answer_source": "derived",
-   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page."
+   "note": "Exercise 3, find the mistake and correct it. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e41",
@@ -1056,7 +1123,8 @@
    "prompt": "Someone has stolen my bicycle.",
    "answer": "My bicycle has been stolen.",
    "answer_source": "derived",
-   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page."
+   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e42",
@@ -1070,7 +1138,8 @@
    "prompt": "They have built a new hospital recently.",
    "answer": "A new hospital has been built recently.",
    "answer_source": "derived",
-   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page."
+   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e43",
@@ -1084,7 +1153,8 @@
    "prompt": "The students haven't written their essays yet.",
    "answer": "Their essays haven't been written yet.",
    "answer_source": "derived",
-   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page."
+   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e44",
@@ -1098,7 +1168,8 @@
    "prompt": "People have consumed too much sugar.",
    "answer": "Too much sugar has been consumed.",
    "answer_source": "derived",
-   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page."
+   "note": "Exercise 4, rewrite in the passive. Fixed by the passive form printed on the page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e51",
@@ -1112,7 +1183,8 @@
    "prompt": "How long ............. (you / learn) English?",
    "answer": "have you been learning",
    "answer_source": "derived",
-   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page."
+   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e52",
@@ -1126,7 +1198,8 @@
    "prompt": "I ............. (never / see) such a beautiful sunset.",
    "answer": "have never seen",
    "answer_source": "derived",
-   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page."
+   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e53",
@@ -1140,7 +1213,8 @@
    "prompt": "My hands are dirty because I ............. (work) in the garden.",
    "answer": "have been working",
    "answer_source": "derived",
-   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page."
+   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e54",
@@ -1154,7 +1228,8 @@
    "prompt": "Hospitals ............. (introduce) new technology.",
    "answer": "have introduced",
    "answer_source": "derived",
-   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page."
+   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e55",
@@ -1168,7 +1243,8 @@
    "prompt": "Staff ............. (learn) new skills and attending training sessions.",
    "answer": "have been learning",
    "answer_source": "derived",
-   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page."
+   "note": "Exercise 5, present perfect simple or continuous. Fixed by the rules printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e6m1",
@@ -1188,7 +1264,8 @@
    ],
    "answer": "have treated",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the tense rules on the same page."
+   "note": "Exercise 6. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e6m2",
@@ -1208,7 +1285,8 @@
    ],
    "answer": "have/seen",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the tense rules on the same page."
+   "note": "Exercise 6. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e6m3",
@@ -1228,7 +1306,8 @@
    ],
    "answer": "gone",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the tense rules on the same page."
+   "note": "Exercise 6. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e6m4",
@@ -1248,7 +1327,8 @@
    ],
    "answer": "have been working",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the tense rules on the same page."
+   "note": "Exercise 6. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-e6m5",
@@ -1268,7 +1348,8 @@
    ],
    "answer": "has been studying",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the tense rules on the same page."
+   "note": "Exercise 6. Fixed by the tense rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-w01",
@@ -1282,7 +1363,8 @@
    "prompt": "Write a short \"shift note\". Imagine you are a nurse working the morning shift, leaving a written note for the night nurse. Describe what happened with one patient today. Include: the patient's condition; important events or changes; any treatment or medication given; how the situation made you feel; what the night nurse needs to do.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 7, free writing. The prompt is a summary of the book's instruction, not the book's own words. The book prints no model answer."
+   "note": "Exercise 7, free writing. The prompt is a summary of the book's instruction, not the book's own words. The book prints no model answer.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-q01",
@@ -1291,12 +1373,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 4,
    "lesson_title": "Beyond the White Coat",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 20,
    "prompt": "What problems do doctors and nurses face when helping many sick people at the same time?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion and personal response."
+   "note": "Before you start; opinion and personal response.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-q02",
@@ -1305,12 +1388,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 4,
    "lesson_title": "Beyond the White Coat",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 20,
    "prompt": "What would you do if someone near you had a medical emergency?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion and personal response."
+   "note": "Before you start; opinion and personal response.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-q03",
@@ -1319,12 +1403,13 @@
    "unit_title": "Inside the World of Care",
    "lesson": 4,
    "lesson_title": "Beyond the White Coat",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 20,
    "prompt": "Do you think doctors and nurses are happy in spite of their hard jobs? Why / Why not?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion and personal response."
+   "note": "Before you start; opinion and personal response.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-p01",
@@ -1338,7 +1423,8 @@
    "prompt": "Last night, paramedics rushed in with a man injured in a car crash. He had broken his leg before arrival, and his face was covered in blood. Nurses quickly took him for X-rays while Dr. Maha prepared to stitch a deep cut on his forehead. \"Teamwork saved him,\" said the emergency room \"ER\" director proudly. Outside, it was raining cats and dogs as Dr. Basem ran into the hospital, soaked to the skin. Inside, the emergency room was in full chaos - patients groaning, nurses hurrying, and machines beeping non-stop. In one corner, a teenager with a broken arm moaned quietly. A construction worker, pale as a ghost, clutched his bleeding hand, trying not to cry out. Nurse Noura, calm under pressure, gave clear and confident instructions. \"Prepare the sterile equipment and state its condition before use\", she ordered. Suddenly, the ER doors flew open. A panicked mother rushed in, holding her toddler. \"He's not responding!\", she shouted. The child had swallowed a coin. Without hesitation, the team jumped into action. Using a flexible scope, they carefully removed the coin. Moments later, the child opened his eyes. The mother wept with relief and gratitude. Around her, staff members smiled - some hiding their own tears. As the sun began to rise, calm slowly returned. Dr. Basem sat down, exhausted. Around him, the team cleaned up and checked medical charts. Another night filled with fear, urgency, and life-saving teamwork had come to an end.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2."
+   "note": "Reading text for exercise 2.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2stit",
@@ -1354,7 +1440,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يخيط جرحاً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2fore",
@@ -1370,7 +1457,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "الجبهة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2groa",
@@ -1386,7 +1474,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يئن من الألم",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2moan",
@@ -1402,7 +1491,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "توجّع / أنّ بألم",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2clut",
@@ -1418,7 +1508,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "أمسك بقوة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2swal",
@@ -1434,7 +1525,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يبلع",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2scop",
@@ -1450,7 +1542,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "منظار طبي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-v2urge",
@@ -1466,7 +1559,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "إلحاح واستعجال",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-viItra",
@@ -1482,7 +1576,8 @@
    "answer_source": "book",
    "note": "Idioms in the lesson box; the book prints this meaning.",
    "ar": "أمطرت بغزارة شديدة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-viSoake",
@@ -1498,7 +1593,8 @@
    "answer_source": "book",
    "note": "Idioms in the lesson box; the book prints this meaning.",
    "ar": "مبلول حتى العظم",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-viJump",
@@ -1514,7 +1610,8 @@
    "answer_source": "book",
    "note": "Idioms in the lesson box; the book prints this meaning.",
    "ar": "يتحرك فوراً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-viPale",
@@ -1530,7 +1627,8 @@
    "answer_source": "book",
    "note": "Idioms in the lesson box; the book prints this meaning.",
    "ar": "شاحب كالشبح",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3a1",
@@ -1550,7 +1648,8 @@
    ],
    "answer": "had lost a lot of blood",
    "answer_source": "derived",
-   "note": "Exercise 3a. Inferred, not stated: the passage says the worker was \"pale as a ghost\" and \"clutched his bleeding hand\", which points to heavy blood loss. The book's Idioms box on p.20 glosses pale as a ghost as fear, shock or illness, so b is the best option rather than a stated fact."
+   "note": "Exercise 3a. Inferred, not stated: the passage says the worker was \"pale as a ghost\" and \"clutched his bleeding hand\", which points to heavy blood loss. The book's Idioms box on p.20 glosses pale as a ghost as fear, shock or illness, so b is the best option rather than a stated fact.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3a2",
@@ -1570,7 +1669,8 @@
    ],
    "answer": "removed the coin using a scope",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3a3",
@@ -1590,7 +1690,8 @@
    ],
    "answer": "calm and confident",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3a4",
@@ -1610,7 +1711,8 @@
    ],
    "answer": "was exhausted but felt fulfilled",
    "answer_source": "derived",
-   "note": "Exercise 3a. Inferred, not stated: the passage ends \"Dr. Basem sat down, exhausted\". \"Felt fulfilled\" is not in this passage (it appears in the Lesson 1 passage about Sarah), so a is the best option rather than a stated fact."
+   "note": "Exercise 3a. Inferred, not stated: the passage ends \"Dr. Basem sat down, exhausted\". \"Felt fulfilled\" is not in this passage (it appears in the Lesson 1 passage about Sarah), so a is the best option rather than a stated fact.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3b1",
@@ -1624,7 +1726,8 @@
    "prompt": "Suggest a title for the previous passage.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3b, open question; more than one title is right."
+   "note": "Exercise 3b, open question; more than one title is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3b2",
@@ -1638,7 +1741,8 @@
    "prompt": "What does the story show about the importance of teamwork in the ER?",
    "answer": "It shows that clear teamwork saved the patients: the director says \"Teamwork saved him\", and the team works together to remove the coin and keep the ER running.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3b3",
@@ -1652,7 +1756,8 @@
    "prompt": "Describe the atmosphere in the emergency room during the night. How did it change by morning?",
    "answer": "At night it was chaos - patients groaning, nurses hurrying, machines beeping, a bleeding worker and a choking child. By morning calm slowly returned and the team cleaned up and checked charts.",
    "answer_source": "derived",
-   "note": "Exercise 3b. Inferred, not stated: the passage says \"He's not responding!\" and \"The child had swallowed a coin\" - the word choking is our inference from those two facts."
+   "note": "Exercise 3b. Inferred, not stated: the passage says \"He's not responding!\" and \"The child had swallowed a coin\" - the word choking is our inference from those two facts.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-c3b4",
@@ -1666,7 +1771,8 @@
    "prompt": "What emotions did the medical staff experience during the shift, and how did they deal with them?",
    "answer": "Fear and exhaustion, and relief - the mother wept with gratitude, staff smiled while hiding their own tears, and Dr. Basem sat down exhausted. They kept working calmly and relied on each other.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-e41",
@@ -1680,7 +1786,8 @@
    "prompt": "The nurse asked the patient to ............. the medicine slowly to avoid choking.",
    "answer": "swallow",
    "answer_source": "derived",
-   "note": "Exercise 4, complete with a word from the text. The passage fixes it."
+   "note": "Exercise 4, complete with a word from the text. The passage fixes it.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-e42",
@@ -1694,7 +1801,8 @@
    "prompt": "In severe pain, the man began to ............. as the doctor treated his wound.",
    "answer": "groan",
    "answer_source": "derived",
-   "note": "Exercise 4, complete with a word from the text. The passage fixes it."
+   "note": "Exercise 4, complete with a word from the text. The passage fixes it.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-e43",
@@ -1708,7 +1816,8 @@
    "prompt": "She tried not to ............. , but the injury hurt badly.",
    "answer": "",
    "answer_source": "none",
-   "note": "Exercise 4. More than one answer is defensible: the text has \"moaned\" and \"groaning\" (base forms moan / groan) and \"tried not to cry out\" is also natural here. The printed forms are past and -ing, so they do not slot in literally. Left unanswered rather than choosing one."
+   "note": "Exercise 4. More than one answer is defensible: the text has \"moaned\" and \"groaning\" (base forms moan / groan) and \"tried not to cry out\" is also natural here. The printed forms are past and -ing, so they do not slot in literally. Left unanswered rather than choosing one.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-e44",
@@ -1722,7 +1831,8 @@
    "prompt": "The frightened child began to ............. his mother's hand in the emergency room.",
    "answer": "clutch",
    "answer_source": "derived",
-   "note": "Exercise 4, complete with a word from the text. The passage fixes it."
+   "note": "Exercise 4, complete with a word from the text. The passage fixes it.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l5-w01",
@@ -1736,7 +1846,8 @@
    "prompt": "Structure of a Blog Post. A good blog post usually has these parts: 1. Catchy Title (Headline). Purpose: To make people want to click and read! 2. Introduction (1-2 paragraphs). Purpose: To introduce your topic and hook the reader. 3. Main Body (2-4 paragraphs). Purpose: To develop your ideas, provide details, and explain your points. 4. Conclusion (1-2 paragraphs). Purpose: To summarize your main points and give a final thought.",
    "answer": "",
    "answer_source": "none",
-   "note": "Reference box, printed on p.22 with its own examples. Reproduced here in the book's own wording; it is guidance, not a question."
+   "note": "Reference box, printed on p.22 with its own examples. Reproduced here in the book's own wording; it is guidance, not a question.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l5-q01",
@@ -1750,7 +1861,8 @@
    "prompt": "Guess who or what is \"The Unwelcome Visitor\".",
    "answer": "A cold - the draft's title says \"A Recent Cold Experience\".",
    "answer_source": "derived",
-   "note": "Exercise 2. The page's own title settles it."
+   "note": "Exercise 2. The page's own title settles it.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l5-e03",
@@ -1764,7 +1876,8 @@
    "prompt": "Read this draft of the Blog Post \"My Unwelcome Visitor: A Recent Cold Experience\" and label each part (Title, Introduction, Main Body, Conclusion).",
    "answer": "Title = \"My Unwelcome Visitor: A Recent Cold Experience\"; Introduction = the \"Hello everyone!\" paragraph; Main Body = the paragraphs about the symptoms, the clinic visit and the prescription; Conclusion = \"Now, I am healthy again...\" with the closing questions.",
    "answer_source": "derived",
-   "note": "Exercise 3. Only two labels are printed in the margin (Title against the headline, Introduction against the \"Hello everyone!\" paragraph); the other three boxes are blank for the student. The labelling above follows the book's own structure rules from p.22."
+   "note": "Exercise 3. Only two labels are printed in the margin (Title against the headline, Introduction against the \"Hello everyone!\" paragraph); the other three boxes are blank for the student. The labelling above follows the book's own structure rules from p.22.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l5-w04",
@@ -1778,7 +1891,8 @@
    "prompt": "Write your Blog Post of (180-200) words on \"My Favorite Way to Relax After a Busy Day\".",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, free writing. The book prints no model answer."
+   "note": "Exercise 4, free writing. The book prints no model answer.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l1-rc01",
@@ -1792,7 +1906,8 @@
    "prompt": "Idiom Tip. An idiom is a fixed, multi-word expression whose meaning can't be deduced from the literal meanings of its individual words. e.g.: \"spring into action\". Meaning: To suddenly begin working or responding quickly. e.g.: The victim arrived and the team sprang into action.",
    "answer": "",
    "answer_source": "none",
-   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-rc01",
@@ -1806,7 +1921,8 @@
    "prompt": "Language in Context: Present Perfect Simple (Active & passive). Active form: Have/Has + Past Participle. Focuses on: completed actions with a present result; life experiences; how many times / how much; actions that started in the past and continue or still relate to the present. e.g., She has visited Paris three times. Passive voice: Object + have/has + been + p.p. - They haven't finished their project yet. (Active) / Their project hasn't been finished yet. (Passive)",
    "answer": "",
    "answer_source": "none",
-   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l3-rc02",
@@ -1820,7 +1936,8 @@
    "prompt": "Language in Context: Present Perfect Continuous. Form: Have/Has + been + Present Participle. Focuses on: actions that started in the past and are still continuing now; actions that have recently finished, with a visible result in the present; emphasis on the duration of an action; temporary habits or situations. e.g., I'm tired because I have been studying all night.",
    "answer": "",
    "answer_source": "none",
-   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l4-rc01",
@@ -1834,7 +1951,8 @@
    "prompt": "Comprehension Tip: This is how to grasp the main idea and supporting details of a text. Identify the Main Idea: ask yourself, \"What is the author's primary message?\" Look for the central theme or argument, often found in the introduction or conclusion. Locate Supporting Details: find the facts, examples, and evidence that back up the main idea. These details clarify and prove the author's point. Understand Structure: pay attention to how the text is organized. Is it a chronological story, a cause-and-effect explanation, or a compare-and-contrast essay? This helps you follow the flow of information.",
    "answer": "",
    "answer_source": "none",
-   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   },
   {
    "id": "t1-u1-l5-rc01",
@@ -1848,7 +1966,8 @@
    "prompt": "Tip for a Blog Post. A blog post is an article or a piece of writing published on a blog (an online journal or website). Blog posts are usually: informal or semi-formal - like talking to a friend, but maybe a bit more organized; engaging - they want to catch the reader's attention; about a specific topic - they share information, opinions, or personal experiences; not too long - easy to read online.",
    "answer": "",
    "answer_source": "none",
-   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   }
  ]
 }

@@ -22,7 +22,7 @@
   /* the data files are replaced in place, so they carry their own version: without it a pupil
      who has loaded the page once keeps the old JSON forever behind force-cache. Bump this line
      whenever a file is swapped. */
-  var DATA_V = '5';
+  var DATA_V = '6';
   function get(f) {
     return fetch('/' + f + '?v=' + DATA_V, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
@@ -194,12 +194,31 @@
       why.hidden = true;
       box.appendChild(why);
 
+      /* An item can need the recording and still have an answer: the ministry audio was never
+         published, but the Gem book prints the listening script, so the answer is known. Those
+         show the audio flag AND a way to see the answer - the flag stays, because a pupil still
+         cannot answer it by ear, and nothing pretends the audio exists. */
+      function reveal(label) {
+        var rev = el('button', 'fd-rf-btn', label || 'شوف الإجابة');
+        rev.type = 'button';
+        rev.addEventListener('click', function () {
+          if (done) return;
+          done = true;
+          var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
+          why.textContent = it.answer + src + (it.note ? ' — ' + it.note : '');
+          why.hidden = false;
+          rev.disabled = true;
+          var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
+        });
+        foot.appendChild(rev);
+      }
       var foot = el('div', 'fd-s3-foot');
       if (isText) {
         box.appendChild(el('p', 'fd-s3-open', 'نص للقراءة — مش سؤال'));
       } else if (needsAudio) {
         foot.appendChild(el('span', 'fd-s3-open', 'محتاج التسجيل الصوتي — مش منشور'));
-        if (it.note) { why.textContent = it.note; why.hidden = false; }
+        if (!noMark) reveal('شوف الإجابة (من سكريبت الكتاب)');
+        else if (it.note) { why.textContent = it.note; why.hidden = false; }
       } else if (isTalk) {
         foot.appendChild(el('span', 'fd-s3-open', 'للنقاش — مفيش إجابة واحدة صح'));
         if (it.note) { why.textContent = it.note; why.hidden = false; }
