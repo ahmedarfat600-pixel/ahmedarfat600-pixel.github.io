@@ -1,3 +1,4 @@
+/* v280: the header block keeps clear of the two buttons, title and description both. */
 /* v278: the buttons sit in the page's own header line and scroll away with it - the same
    behaviour the home screen already had. Nothing is pinned over the page while a pupil reads. */
 /* v277: the sound button and the light/dark button live in the header corner on every screen,
@@ -9,4 +10,4 @@ html .dark-toggle{right:8px}
 html #fx-tg{right:54px}
 html #fx-tg svg{width:22px;height:22px;stroke:#5b3bb8}
 /* the header line keeps clear of the two buttons instead of running under them */
-html:not(.on-home) .fhead h1{padding-right:96px;text-align:right}
+html:not(.on-home) .fhead{padding-right:100px}
