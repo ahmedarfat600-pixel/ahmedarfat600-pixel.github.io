@@ -146,7 +146,7 @@
     if (WORDSBUF && WORDSBUF.byUnit) return Promise.resolve(WORDSBUF);
     if (!WORDSBUF) WORDSBUF = {};
     if (!WORDSBUF.p) {
-      WORDSBUF.p = fetch('/elmoasser-words-sec3.json?v=4', { cache: 'force-cache' })
+      WORDSBUF.p = fetch('/elmoasser-words-sec3.json?v=5', { cache: 'force-cache' })
         .then(function (r) { return r.ok ? r.json() : []; })
         .then(function (rows) {
           var by = {};
@@ -429,7 +429,7 @@
       tChips.style.display = 'none';
       h2.textContent = (isP ? 'قطع' : 'كلمات') + ' — ثالثة ثانوي عام';
       para.textContent = 'بنحمّل…';
-      var file = isP ? '/elmoasser-passages-sec3.json?v=5' : '/elmoasser-words-sec3.json?v=4';
+      var file = isP ? '/elmoasser-passages-sec3.json?v=5' : '/elmoasser-words-sec3.json?v=5';
       fetch(file, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rows) {
         rows = (rows || []).filter(Boolean);
         if (!rows.length) { para.textContent = 'مفيش محتوى على الصفحة دي'; return; }
