@@ -89,4 +89,22 @@
   var iv = setInterval(function () { tick(); if (++n > 40) clearInterval(iv); }, 250);
   window.addEventListener('hashchange', function () { tick(); setTimeout(tick, 400); });
   document.addEventListener('DOMContentLoaded', tick);
+
+  /* v318: the three grades now have their games screen but no way to reach it from the grade
+     page - the subnav the bundle renders carries only the grade's own tab and كروت الكلمات.
+     This adds the الألعاب tab after it, on the grade root only, once per render. */
+  function addGamesTab() {
+    var parts = route();
+    var g = parts[0];
+    if (!GRADES[g] || parts.length > 1) return;
+    var nav = document.querySelector('.hub-subnav');
+    if (!nav || nav.querySelector('[data-fd-games-tab]')) return;
+    var a = document.createElement('a');
+    a.href = '#/' + g + '/games';
+    a.setAttribute('data-fd-games-tab', '1');
+    a.textContent = 'الألعاب';
+    nav.appendChild(a);
+  }
+  setInterval(addGamesTab, 600);
+  document.addEventListener('DOMContentLoaded', function () { setTimeout(addGamesTab, 200); });
 })();
