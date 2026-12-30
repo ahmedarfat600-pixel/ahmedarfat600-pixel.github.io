@@ -1,0 +1,12 @@
+/* v251: tapping a story chapter opens the video over the page, at the top of the screen */
+.fd-vidov{position:fixed;inset:0;z-index:2147483600;display:flex;flex-direction:column;align-items:stretch}
+.fd-vidov-bd{position:absolute;inset:0;background:rgba(22,16,34,.74)}
+.fd-vidov-pn{position:relative;margin:0 auto;width:100%;max-width:560px;background:#fff;border-radius:0 0 18px 18px;box-shadow:0 14px 34px rgba(0,0,0,.4);padding:8px 10px 12px;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow:auto}
+.fd-vidov-hd{display:flex;align-items:flex-start;gap:8px}
+.fd-vidov-x{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:2px solid #d9cdf5;background:#f4efff;color:#4b2e8f;font:inherit;font-size:18px;line-height:1;cursor:pointer}
+.fd-vidov-tt{display:flex;flex-direction:column;gap:2px;min-width:0;padding-top:2px}
+.fd-vidov-tt strong{text-align:left;font-size:15px;line-height:1.25}
+.fd-vidov-tt span{text-align:left;font-size:13px;color:#5b5560;line-height:1.25}
+.fd-vidov-note{font-size:13px;font-weight:700;color:#4b2e8f;background:#f4efff;border-radius:10px;padding:6px 10px;text-align:center}
+.fd-vidov-ch{flex-wrap:wrap;margin:0}
+.fd-vidov-cl{min-height:42px;border-radius:999px;border:2px solid #d9cdf5;background:#fff;color:#4b2e8f;font:inherit;font-weight:700;cursor:pointer}
