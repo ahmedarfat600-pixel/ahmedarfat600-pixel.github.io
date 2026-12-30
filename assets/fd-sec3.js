@@ -191,6 +191,9 @@
       }
 
       var why = el('p', 'fd-rf-why');
+      /* the answer notes are English prose on an Arabic page; without dir=auto the bidi run
+         reorders them into nonsense ("the listening 2027 listening"). */
+      why.dir = 'auto';
       why.hidden = true;
       box.appendChild(why);
 
