@@ -15,7 +15,7 @@ DEST="snapshots/$DATE"
 
 # a shallow working copy that holds only the snapshot branch
 if [ ! -d "$WT/.git" ]; then
-  git clone -q --depth 1 "$REPO" "$WT"
+  git clone -q --depth 1 "file://$REPO" "$WT"
 fi
 cd "$WT"
 if git fetch -q --depth 1 origin "$BRANCH" 2>/dev/null; then
