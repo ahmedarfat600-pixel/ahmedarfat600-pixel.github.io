@@ -1,0 +1,3 @@
+/* the app's stand-in line where «حمّل الكل» was */
+.fd-app-note{font-size:13.5px;line-height:1.7;color:#5b5468;text-align:center;padding:8px 4px}
+html.dark .fd-app-note{color:#b3aac9}
