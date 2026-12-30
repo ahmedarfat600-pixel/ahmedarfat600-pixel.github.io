@@ -1,0 +1,6 @@
+/* v276: the two round buttons (sound + light/dark) float at the bottom-left corner. On every
+   screen except the home screen the last line of a page - the last answer option, the last
+   word of a passage - could end underneath them. Every other screen now keeps a clear band at
+   the bottom of the scroll, so the end of the content always sits above the buttons. */
+html:not(.on-home) body{padding-bottom:60px}
+html:not(.on-home){scroll-padding-bottom:60px}
