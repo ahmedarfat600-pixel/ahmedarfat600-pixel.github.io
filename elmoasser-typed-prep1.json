@@ -8562,14 +8562,14 @@
   "u": 6,
   "t": "text",
   "q": "Model 2 - A. Write True (T) or False (F): 1. The sign for the bridge listed \"Kindness\" as a required quality.",
-  "a": "T",
+  "a": "F",
   "section": "Story: The Magic Classroom (Chapter 2) - General Exercises",
   "block": "Model 2 - A. Write True (T) or False (F)",
   "sb": "326",
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تختم بأن الدروس الكبرى كانت «about kindness, respect, and never giving up»، وهذا ما يجعل اللطف قيمة في الفصل؛ لكن لافتة الجسر نفسها ذكرت respect وambition وcourage فقط."
+  "why": "لافتة الجسر في الفصل الثاني مكتوب عليها «Only those with respect, ambition, and courage can cross» أي الاحترام والطموح والشجاعة، ومفيش فيها Kindness. اللطف بيجي في آخر الفصل مع الدروس الكبرى: «about kindness, respect, and never giving up»، فمكانه مش على اللافتة."
  },
  {
   "u": 6,
@@ -9875,25 +9875,27 @@
   "u": 6,
   "t": "text",
   "q": "Model 6 - A. Write True (T) or False (F): 2. Zain tested the water flow for the machine.",
-  "a": "T",
+  "a": "F",
   "section": "Story: The Dream Team - General Exercises on the whole story",
   "block": "Model 6 - A. Write True (T) or False (F)",
   "sb": "359",
   "tag": "tf",
   "asrc": "key",
-  "src": "El-Moasser Prep 1 - 2027 T1"
+  "src": "El-Moasser Prep 1 - 2027 T1",
+  "why": "الفصل الأول بيوزّع الأدوار: «Zain designed the model... Karim tested the water flow»، فاللي اختبر تدفق المياه هو كريم مش زين."
  },
  {
   "u": 6,
   "t": "text",
   "q": "Model 6 - B. 1. What did the team say when they faced problems ?",
-  "a": "\"Let's sing together. Maybe unity is the key\" / \"We have an aspiration - to save water for our village.\"",
+  "a": "We have an aspiration — to save water for our village.",
   "section": "Story: The Dream Team - General Exercises on the whole story",
   "block": "Model 6 - B. Answer the following questions",
   "sb": "359",
   "tag": "open",
   "asrc": "key",
-  "src": "El-Moasser Prep 1 - 2027 T1"
+  "src": "El-Moasser Prep 1 - 2027 T1",
+  "why": "في الفصل الثاني، لما واجه الفريق المشكلة، عمر قال «We have an aspiration—to save water for our village»، وسارة قالت «Our purpose isn't just to win the competition, it's to help people»."
  },
  {
   "u": 6,
