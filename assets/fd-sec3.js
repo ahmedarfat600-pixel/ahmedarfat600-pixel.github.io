@@ -56,8 +56,8 @@
         CUR.lesson = n;
         [].slice.call(chips.children).forEach(function (c) { c.classList.toggle('is-on', +c.dataset.n === n); });
         body.innerHTML = '';
-        var les = lessons.filter(function (l) { return +l.n === n; })[0] || {};
-        if (les.title) body.appendChild(el('h2', 'fd-s3-les', ar(n) + '. ' + les.title));
+        var title = lessonTitle(n);
+        if (title) body.appendChild(el('h2', 'fd-s3-les', ar(n) + '. ' + title));
         items.filter(function (i) { return +i.lesson === n; }).forEach(function (it, idx) {
           body.appendChild(card(it, idx));
         });
@@ -157,17 +157,23 @@
         return ({ exercise: 'تمرين', vocab: 'كلمة', comprehension: 'فهم', writing: 'كتابة', passage: 'قطعة' })[k] || (k || 'سؤال');
       }
 
+      /* the file lists the lessons as numbers; the titles live on the items */
+      function lessonTitle(n) {
+        var hit = items.filter(function (i) { return +i.lesson === n; })[0];
+        return (hit && hit.lesson_title) || '';
+      }
       lessons.forEach(function (l) {
-        var b = el('button', 'fd-s3-chip', ar(l.n) + '. ' + (l.title || ''));
+        var n = +l;
+        var b = el('button', 'fd-s3-chip', ar(n) + '. ' + lessonTitle(n));
         b.type = 'button';
-        b.dataset.n = l.n;
-        b.addEventListener('click', function () { drawLesson(+l.n); });
+        b.dataset.n = n;
+        b.addEventListener('click', function () { drawLesson(n); });
         chips.appendChild(b);
       });
 
       var anchor = host.querySelector('.hub-tiles') || host.lastElementChild || host;
       (anchor.parentNode || host).appendChild(sec);
-      drawLesson(lessons.length ? +lessons[0].n : 1);
+      drawLesson(lessons.length ? +lessons[0] : 1);
     });
   }
 
