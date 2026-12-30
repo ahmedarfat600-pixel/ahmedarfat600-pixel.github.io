@@ -7610,12 +7610,16 @@
 "n": 40,
 "q": "What is the setting of the 'Count of Monte Cristo' ?",
 "o": [],
-"a": null,
+"a": "The novel is set mainly in Marseilles, the French port city, in 1815 at the beginning of the story. Later events take place in Paris, in the Château d'If prison and on the island of Monte Cristo.",
 "kind": "open",
 "marks": "درجتان",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p81-09289a"
+"id": "u1-p81-09289a",
+"why": "الإجابة صحيحة لأن أحداث الرواية تبدأ في مارسيليا ومينائها سنة 1815، ثم تنتقل بعد ذلك إلى باريس وسجن شاتو ديف وجزيرة مونت كريستو، فالمكان الأساسي هو مارسيليا.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -7625,12 +7629,16 @@
 "n": 41,
 "q": "What is your impression of Monsieur Morrel ?",
 "o": [],
-"a": null,
+"a": "Monsieur Morrel is the kind, honest owner of the ship Pharaon. He is fair and generous with his crew, he trusts Edmond and promises to make him captain, and when Edmond is imprisoned he does everything he can to help him and his old father.",
 "kind": "open",
 "marks": "درجتان",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p81-3aea52"
+"id": "u1-p81-3aea52",
+"why": "الإجابة تصف شخصية موريل كما رسمتها الرواية: صاحب السفينة «فارعون»، رجل شريف وكريم وعادل مع بحارته، وثق في إدموند ووعده بقيادة السفينة، ثم حاول إنقاذه وساعد أباه بعد سجنه.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -7640,11 +7648,15 @@
 "n": 42,
 "q": "Write a six-line body paragraph to a blog post entitled: 'A day in the life of a nurse'",
 "o": [],
-"a": null,
+"a": "A nurse's day starts long before the sun is up. By seven o'clock I am already on the ward, checking charts, taking temperatures and making sure every patient has had breakfast and their medicine. The morning passes in doctors' rounds, blood tests and reassuring words to worried families. After lunch come new admissions, dressings to change and reports to write, and there is always someone who needs a hand. When my shift ends my feet ache, but I go home knowing I made a hard day a little easier for someone.",
 "kind": "open",
 "marks": "خمس درجات",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p81-432a73"
+"id": "u1-p81-432a73",
+"why": "الإجابة نموذجية لأنها متن فقرة مدونة من ستة أسطر: جملة جذب في البداية، ثم تفاصيل يوم عمل حقيقي (الجولة، الأدوية، العائلات، الأوراق)، وتنتهي بإحساس شخصي، وهذا هو المطلوب في متن المدونة.",
+"asrc": "ours",
+"note": "model answer written by us: the booklet prints \"Students' own answer\" for open writing tasks",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8305,11 +8317,15 @@
 "n": 1,
 "q": "What is scientific research?",
 "o": [],
-"a": null,
+"a": "Scientific research is a systematic way of studying the world to discover new knowledge. Scientists use it to understand natural phenomena and to solve problems, and it usually begins with a question or a problem that needs investigation.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p87-96445a"
+"id": "u1-p87-96445a",
+"why": "الإجابة من نص الصفحة نفسها: البحث العلمي طريقة منظمة لدراسة العالم لاكتشاف معرفة جديدة وحل المشكلات، ويبدأ عادة بسؤال أو مشكلة تحتاج بحثًا.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on p87 (Al-Azhar experimental model, section 3)",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8319,11 +8335,15 @@
 "n": 2,
 "q": "Why do scientists conduct research?",
 "o": [],
-"a": null,
+"a": "Scientists conduct research to understand natural phenomena and to solve problems. Their work also improves technology and medicine and increases our understanding of the universe.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p87-294389"
+"id": "u1-p87-294389",
+"why": "الإجابة من النص: العلماء يجرون البحث لفهم الظواهر الطبيعية وحل المشكلات، ولتحسين التكنولوجيا والطب وفهمنا للكون.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on p87",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8333,11 +8353,15 @@
 "n": 3,
 "q": "How do scientists test their hypotheses?",
 "o": [],
-"a": null,
+"a": "After forming a hypothesis, scientists carry out experiments or observations to collect data. Then they analyse the data carefully to see whether the hypothesis is correct or not.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p87-758332"
+"id": "u1-p87-758332",
+"why": "الإجابة من النص: بعد تكوين الفرضية يجرون التجارب أو الملاحظات لجمع البيانات، ثم يحللونها بعناية لمعرفة إن كانت الفرضية صحيحة أم لا.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on p87",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8347,11 +8371,15 @@
 "n": 4,
 "q": "What's peer review considered an important step before publishing scientific research?",
 "o": [],
-"a": null,
+"a": "Because other experts carefully check the research before it is published. Peer review makes sure the research is accurate and reliable, and it helps scientists improve their work and correct any mistakes.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p87-4b1246"
+"id": "u1-p87-4b1246",
+"why": "الإجابة من النص: لأن خبراء آخرين يفحصون البحث بعناية، وهذا يضمن أن يكون دقيقًا وموثوقًا قبل النشر، ويساعد العلماء على تحسين عملهم وتصحيح أخطائهم.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on p87",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8434,11 +8462,15 @@
 "n": 1,
 "q": "Why was the role of the Caliphs critical to the unity of the Muslim state?",
 "o": [],
-"a": null,
+"a": "The Caliphs were the political and religious leaders of the Muslims after the Prophet's death. They kept the community united by applying the teachings of Islam, settling disputes between people, appointing honest governors, collecting zakat and leading the army against those who left Islam, so the Muslim state stayed one strong body instead of splitting into small states.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p87-fb93af"
+"id": "u1-p87-fb93af",
+"why": "الإجابة صحيحة لأن الخليفة كان قائد المسلمين الديني والسياسي بعد وفاة النبي ﷺ، فوحّد الأمة بتطبيق الإسلام والفصل في الخلافات وتعيين الولاة وجمع الزكاة وقيادة الجيش ضد المرتدين، فبقيت الدولة قوية موحدة.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8448,11 +8480,15 @@
 "n": 2,
 "q": "What does Islam discourage in respect of moderation?",
 "o": [],
-"a": null,
+"a": "Islam discourages extremism and excess in religion, and it also discourages extravagance and stinginess in money and food. It asks Muslims to follow the middle path in worship, spending and daily life, because excess burdens the person and harms society.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p87-66850a"
+"id": "u1-p87-66850a",
+"why": "الإجابة صحيحة لأن الإسلام يرفض الغلو والتطرف في الدين، ويرفض أيضًا الإسراف والبخل، ويدعو إلى الوسطية في العبادة والمال والحياة اليومية.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8613,10 +8649,14 @@
 "n": 1,
 "q": "The importance of nurses in hospitals and describe their duties, challenges, and role in caring for patients.",
 "o": [],
-"a": null,
+"a": "Nurses are one of the most important parts of any hospital. Their duties begin early: they check patients' charts, give medicine on time, change dressings and follow the doctor's instructions. They also watch the patient hour by hour, so they are usually the first to notice a change for the worse. The work is not easy: nurses stand for long hours, work night shifts and face emergencies where a quick decision saves a life. Yet they still find time to comfort a frightened child or explain a treatment to a worried family. Their patience, strength and kindness make the hospital a place of healing.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p88-f1f669"
+"id": "u1-p88-f1f669",
+"why": "الإجابة نموذجية لأنها تغطي المطلوب كله في نحو 120 كلمة: واجبات الممرضة، ثم التحديات (ساعات طويلة، نوبات ليلية، طوارئ)، ثم دورها في رعاية المرضى، ثم خلاصة عن أهميتها.",
+"asrc": "ours",
+"note": "model answer written by us: the booklet prints \"Students' own answer\" for open writing tasks",
+"flag": "answer-by-us"
 },
 {
 "u": 1,
@@ -8626,10 +8666,14 @@
 "n": 2,
 "q": "How doctors and nurses work together to save lives and support patients in hospitals.",
 "o": [],
-"a": null,
+"a": "Doctors and nurses work as one team, and patients feel the difference. The doctor studies the case, orders the tests and decides the treatment, then explains the plan to the nurse who carries it out. The nurse is the doctor's eyes and ears: she notices a fever, a change in breathing or a patient's pain and reports it at once, so the treatment can be changed quickly. In an emergency they act together without wasting a second. This teamwork saves lives: when a doctor and a nurse respect each other's work, the patient receives fast, safe and kind care.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u1-p88-b77fc5"
+"id": "u1-p88-b77fc5",
+"why": "الإجابة نموذجية لأنها تشرح التعاون بين الطبيب والممرض خطوة بخطوة: الطبيب يقرر والممرض ينفذ ويلاحظ ويبلّغ، ثم تنتهي بأثر هذا التعاون في إنقاذ الأرواح وراحة المريض.",
+"asrc": "ours",
+"note": "model answer written by us: the booklet prints \"Students' own answer\" for open writing tasks",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -12793,9 +12837,10 @@
 ],
 "a": 3,
 "asrc": "book",
-"why": "الصح «admitted» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "عدم وجود مفعول بعد الفعل يجعل (admitted) هي الصحيحة، لأن (told) و(informed) و(convinced) كلها تحتاج مفعولًا به، و(admitted) تأتي بعدها الجملة مباشرة بمعنى «اعترف».",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-fe952b"
+"id": "u2-p115-fe952b",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12812,9 +12857,10 @@
 ],
 "a": 3,
 "asrc": "book",
-"why": "الصح «that tablet the day before» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "في الكلام غير المباشر تتحول (yesterday) إلى (the day before)، و(this) إلى (that)، ويتحول الماضي البسيط إلى ماضي تام (had bought)، فتكون الإجابة (that tablet the day before).",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-49ee98"
+"id": "u2-p115-49ee98",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12831,9 +12877,10 @@
 ],
 "a": 0,
 "asrc": "book",
-"why": "الصح «told» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "الجملة هنا خبرية وليست سؤالًا، ولها مفعول به (me)، فالفعل الصحيح (told) لأن (said) لا يأخذ مفعولًا و(wondered) للسؤال.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-da0bc8"
+"id": "u2-p115-da0bc8",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12850,9 +12897,10 @@
 ],
 "a": 3,
 "asrc": "book",
-"why": "الصح «said» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "لا يوجد مفعول به في الجملة، وزمن الجملة المنقولة ماضٍ (would make)، فالفعل الصحيح (said)، أما (told/tells) فتحتاج مفعولًا.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-cb2df9"
+"id": "u2-p115-cb2df9",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12869,9 +12917,10 @@
 ],
 "a": 3,
 "asrc": "book",
-"why": "الصح «those/his» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "بعد (said) تتحول (these) إلى (those)، ويتحول ضمير الملكية (mine) إلى (his) لأن الكلام ينقل عن أحمد، فتكون الإجابة (those/his).",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-3a3889"
+"id": "u2-p115-3a3889",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12888,9 +12937,10 @@
 ],
 "a": 1,
 "asrc": "book",
-"why": "الصح «boils» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "لا يتغير الزمن عند نقل حقيقة علمية ثابتة، فالمضارع البسيط (boils) يبقى كما هو ولا يتحول إلى ماضٍ.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-d89eef"
+"id": "u2-p115-d89eef",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12907,9 +12957,10 @@
 ],
 "a": 2,
 "asrc": "book",
-"why": "الصح «will buy» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "النقل وقع بعد لحظة من الكلام (a moment ago)، فيجوز إبقاء الزمن وظرف الزمان (tomorrow) كما هما لأن المعنى الزمني ما زال صحيحًا، فالإجابة (will buy).",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-8dccce"
+"id": "u2-p115-8dccce",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12926,9 +12977,10 @@
 ],
 "a": 3,
 "asrc": "book",
-"why": "الصح «lived» لأنها اللي تحقق القاعدة في الجملة دي، والباقي مش مناسب.",
+"why": "بعد (wish) يبقى الماضي البسيط ماضيًا بسيطًا دون تحول إلى الماضي التام، فالإجابة (lived)، وهي نفس القاعدة مع (would rather) و(It is time).",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-5a4fe9"
+"id": "u2-p115-5a4fe9",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12945,9 +12997,10 @@
 ],
 "a": 1,
 "asrc": "book",
-"why": "الصح «and that» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "عند نقل جملتين متتاليتين للمتحدث نفسه نربط بينهما بـ (and that)، فتكون الإجابة (and that) لأن الثانية معطوفة على الأولى لا سبب لها ولا استدراك.",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-0586f0"
+"id": "u2-p115-0586f0",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -12964,9 +13017,10 @@
 ],
 "a": 2,
 "asrc": "book",
-"why": "الصح «not to go» لأنها اللي تناسب معنى الجملة، والباقي مش في مكانه.",
+"why": "في الأمر المنفي يأتي فعل الإبلاغ ثم المفعول به ثم (not to + مصدر)، فتكون الإجابة (not to go) وليس (don't go) ولا (not going).",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p115-05ee60"
+"id": "u2-p115-05ee60",
+"note": "answer from the book Answer column and reason from the book Explanation column, printed p115"
 },
 {
 "u": 2,
@@ -16404,12 +16458,16 @@
 "n": 40,
 "q": "[SB] What were Edmond and Mercédès planning for their future ?",
 "o": [],
-"a": null,
+"a": "They planned to marry as soon as Edmond came back from his last voyage. Edmond hoped to become captain of the Pharaon, earn a good salary and rent a small house where he could live happily with Mercédès and look after his old father. Mercédès wanted to care for her old father and to build a quiet, simple family life with Edmond.",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p143-6a5c08",
 "kind": "open",
 "marks": "درجتان",
-"instruction": "Answer the following questions :"
+"instruction": "Answer the following questions :",
+"why": "الإجابة صحيحة لأنها تعتمد على الرواية: كانا يخططان للزواج فورًا، وكان إدموند يأمل أن يصبح قبطان «فارعون» ليعول أباه وميرسيديس ويستأجر بيتًا صغيرًا يعيشان فيه حياة هادئة.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -16419,12 +16477,16 @@
 "n": 41,
 "q": "[SB] Why did Ville fort destroy the letter ?",
 "o": [],
-"a": null,
+"a": "Because the letter was addressed to his own father, Noirtier de Villefort, who was a leading Bonapartist. If the authorities had known that, Villefort's career as deputy crown prosecutor would have been destroyed and he might have been arrested himself, so he burned the letter and sent Edmond to the Château d'If without trial to protect his name and his future.",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p143-a2f86a",
 "kind": "open",
 "marks": "درجتان",
-"instruction": "Answer the following questions :"
+"instruction": "Answer the following questions :",
+"why": "الإجابة صحيحة لأن الخطاب كان مرسلًا إلى والده نوارتييه، وهو من كبار البونابرتيين؛ فلو عُرف ذلك لهلك منصبه كمساعد النائب العام، فحرق الخطاب وسجن إدموند في شاتو ديف بلا محاكمة ليحمي نفسه.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -16434,11 +16496,15 @@
 "n": 42,
 "q": "Write a six-line body paragraph in an argumentative essay on : 'The power of machines'",
 "o": [],
-"a": null,
+"a": "Machines have changed human life more than any other invention. At home, washing machines, fridges and ovens save hours of work that people once did by hand. In factories, machines produce goods faster and more accurately than people can, which lowers prices for everyone. In medicine, scanners and robots help doctors find illness early and operate safely. Of course, machines also take jobs and can make us lazy, but that is a problem of how we use them, not of the machines themselves. Used wisely, they give us time, health and comfort that earlier generations never had.",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p143-d6db53",
 "kind": "open",
-"marks": "خمس درجات"
+"marks": "خمس درجات",
+"why": "الإجابة نموذجية لأنها فقرة متن حجة من ستة أسطر حول قوة الآلات: أمثلة في البيت والمصنع والطب، ثم ذكر الرأي المخالف (الوظائف والكسل) والرد عليه بأن المشكلة في طريقة الاستخدام.",
+"asrc": "ours",
+"note": "model answer written by us: the booklet prints \"Students' own answer\" for open writing tasks",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17152,32 +17218,40 @@
 {
 "u": 2,
 "l": "4-5",
-"section": "رابعًا: السؤال المقالى التالى",
+"section": "ثالثًا: الأسئلة المقالية",
 "sb": "147",
 "n": 40,
 "q": "[SB] Do you think Edmond should have noticed Fernand's jealousy earlier? Why or why not?",
 "o": [],
-"a": null,
+"a": "Yes, he should have. Fernand showed his feelings clearly: he was cold towards Edmond, he did not congratulate him on becoming captain, and his face changed whenever Mercédès was mentioned. If Edmond had noticed that envy and been careful, he might have understood who wrote the letter that sent him to prison, and he could have protected himself.",
 "marks": "درجتان",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p147-1a60f4",
-"instruction": "Answer the following questions :"
+"instruction": "Answer the following questions :",
+"why": "السؤال رأي شخصي، والإجابة مقبولة لأنها تستند إلى علامات غيرة فرناند الواضحة في الرواية (بروده، عدم تهنئته، غيرته من زواج إدموند)، وتربط ذلك بالخطاب الذي سُجن بسببه إدموند.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
 "l": "4-5",
-"section": "رابعًا: السؤال المقالى التالى",
+"section": "ثالثًا: الأسئلة المقالية",
 "sb": "147",
 "n": 41,
 "q": "[SB] Imagine you were Mercédès; would you trust Fernand as a friend after noticing his envy? Explain.",
 "o": [],
-"a": null,
+"a": "No, I would not. If I were Mercédès and I had seen Fernand's envy and his hatred of Edmond, I would not trust him as a friend. A friend does not wish you unhappiness or try to take the person you love. I would keep my distance from him, and I would not accept his help or his visits while I was waiting for news of Edmond.",
 "marks": "درجتان",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u2-p147-8bf396",
-"instruction": "Answer the following questions :"
+"instruction": "Answer the following questions :",
+"why": "السؤال تخيّلي، والإجابة مقبولة لأنها متسقة مع شخصية ميرسيديس وأحداث الرواية: من رأى غيرة فرناند وحقده على إدموند لا يأتمنه على نفسه ولا يقبل مساعدته.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17187,11 +17261,15 @@
 "n": 42,
 "q": "Write a body paragraph of about SIX (6) lines on the following topic : 'How Ancient Egyptians used simple machines'",
 "o": [],
-"a": null,
+"a": "The Ancient Egyptians were great builders, and they used simple machines to move stones that weighed tons. The lever helped them lift heavy blocks, and the inclined plane, or ramp, let them pull stones up to the top of a pyramid step by step. They used rollers and sledges to move statues over the sand, and the shaduf, a lever with a bucket, lifted water from the Nile to the fields. These machines needed no fuel or electricity; they used human strength in a clever way. That is why the pyramids still stand today.",
 "marks": "خمس درجات",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u2-p147-951b51"
+"id": "u2-p147-951b51",
+"why": "الإجابة نموذجية لأنها تعرض كيف استخدم المصري القديم الآلات البسيطة (الرافعة، المستوى المائل، الأسطوانات، الشادوف) في بناء الأهرام ونقل الأحجار ورفع الماء، في ستة أسطر.",
+"asrc": "ours",
+"note": "model answer written by us: the booklet prints \"Students' own answer\" for open writing tasks",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17201,11 +17279,15 @@
 "n": 1,
 "q": "What is history?",
 "o": [],
-"a": null,
+"a": "History is the study of past events, people and civilizations. It shows how societies developed and how the modern world was formed, and it is a way of understanding human experiences and learning lessons about society, culture and human behaviour.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p150-4f0e71"
+"id": "u3-p150-4f0e71",
+"why": "الإجابة من نص الصفحتين 149-150: التاريخ دراسة أحداث الماضي والناس والحضارات، ويفهمنا كيف تطورت المجتمعات وكيف تكوّن العالم الحديث.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on pp149-150",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17215,11 +17297,15 @@
 "n": 2,
 "q": "Why is studying history important for people today?",
 "o": [],
-"a": null,
+"a": "Because it helps people understand how societies developed and learn from the successes and failures of earlier generations. It also explains the causes of major events such as wars, revolutions and social changes, so people may be able to prevent similar problems in the future.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p150-f66851"
+"id": "u3-p150-f66851",
+"why": "الإجابة من النص: دراسة التاريخ تفهمنا تطور المجتمعات وتعلّمنا من نجاحات الأجيال السابقة وأخطائها، وتشرح أسباب الأحداث الكبرى حتى نتجنب تكرارها في المستقبل.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on pp149-150",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17229,11 +17315,15 @@
 "n": 3,
 "q": "Who studies historical documents and artifacts?",
 "o": [],
-"a": null,
+"a": "Historians are the people who study historical documents, letters and ancient artifacts. They spend years researching them to understand how people lived, what they believed in and how they solved their problems.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p150-c273a0"
+"id": "u3-p150-c273a0",
+"why": "الإجابة من النص: المؤرخون هم من يدرسون الوثائق التاريخية والخطابات والآثار القديمة، ويقضون سنوات في بحثها لفهم حياة الناس ومعتقداتهم.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on pp149-150",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17243,11 +17333,15 @@
 "n": 4,
 "q": "How does studying history encourage critical thinking?",
 "o": [],
-"a": null,
+"a": "Because students must analyse different sources and opinions before they form a conclusion, instead of accepting one account. Comparing sources and asking why they differ trains the mind to think critically.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p150-3841ba"
+"id": "u3-p150-3841ba",
+"why": "الإجابة من النص: لأن الطالب يجب أن يحلل مصادر وآراء مختلفة قبل أن يكوّن استنتاجًا، وهذا التدريب هو نفسه التفكير النقدي.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on pp149-150",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17257,11 +17351,15 @@
 "n": 5,
 "q": "What is the relationship between history and literature?",
 "o": [],
-"a": null,
+"a": "History and literature are closely connected. Many famous writers were inspired by historical events and real-life characters, and historical novels, biographies and poems reflect the culture and values of their time, so through literature readers can experience the emotions, struggles and hopes of people who lived in the past.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p150-235f3a"
+"id": "u3-p150-235f3a",
+"why": "الإجابة من النص: كثير من الكتاب استلهموا أحداثًا تاريخية وشخصيات حقيقية، والروايات التاريخية والسير والقصائد تعكس ثقافة عصرها وقيمه، فتعيش عبرها مشاعر الماضي.",
+"asrc": "ours",
+"note": "answer taken from the passage printed on pp149-150",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17361,11 +17459,15 @@
 "n": 1,
 "q": "What was one of the greatest achievements Abū Bakr (APWH) contributed to Islam?",
 "o": [],
-"a": null,
+"a": "One of Abu Bakr's greatest achievements was ordering the collection of the Qur'an into one written copy, so that it would be preserved for the whole Muslim nation. He also defeated the apostasy wars and kept the Muslim state united after the Prophet's death.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p150-848f15"
+"id": "u3-p150-848f15",
+"why": "الإجابة صحيحة لأن أبا بكر رضي الله عنه أمر بجمع القرآن في نسخة واحدة مكتوبة بعد معركة اليمامة حفظًا له، وقاد حروب الردة فوحّد الدولة الإسلامية بعد وفاة النبي ﷺ.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -17375,11 +17477,15 @@
 "n": 2,
 "q": "Why does Islam promote free market and keep an eye on it?",
 "o": [],
-"a": null,
+"a": "Because Islam encourages work, trade and private effort, which a free market allows and which make people productive. At the same time it watches the market to stop cheating, monopoly, hoarding, usury and unfair prices, so that dealings stay just and the poor are not harmed.",
 "kind": "open",
 "instruction": "Answer the following questions :",
 "src": "El-Moasser 3 Sec - 2027 T1",
-"id": "u3-p150-ce8b86"
+"id": "u3-p150-ce8b86",
+"why": "الإجابة صحيحة لأن الإسلام يشجع العمل والتجارة والملكية الفردية، وفي الوقت نفسه يرقب السوق ليمنع الغش والاحتكار والربا واستغلال الناس، فتقوم المعاملات على العدل.",
+"asrc": "ours",
+"note": "answer written by us: the booklet does not key this block, and the story text is not printed in the student book",
+"flag": "answer-by-us"
 },
 {
 "u": 2,
@@ -25040,12 +25146,16 @@
 "n": 40,
 "q": "[SB] Why was Edmond arrested even though he was innocent ?",
 "o": [],
-"a": null,
+"a": "Because Danglars, who was jealous of Edmond's promotion, wrote an anonymous letter, and Fernand, who wanted to marry Mercédès, made sure it reached the authorities. The letter said that Edmond was a Bonapartist agent who had carried a letter from the exiled Napoleon on Elba. He was arrested at his engagement party on the orders of the deputy prosecutor Villefort, although there was no proof that he was guilty.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u3-p204-20a85f",
 "marks": "درجتان",
-"instruction": "Answer the following questions:"
+"instruction": "Answer the following questions:",
+"why": "الإجابة صحيحة لأن دنجلارز وفرناند كتبا خطابًا مجهولًا يتهم إدموند بأنه عميل بونابرتي يحمل خطابًا من نابليون في إلبا، فأُوقف في حفل خطبته بأمر النائب العام المساعد فيلفور مع أنه بريء.",
+"asrc": "ours",
+"note": "answer written by us: the booklet prints \"Students' own answer\" for this item",
+"flag": "answer-by-us"
 },
 {
 "u": 3,
@@ -25055,12 +25165,16 @@
 "n": 41,
 "q": "Who tried to defend Edmond publicly ?",
 "o": [],
-"a": null,
+"a": "Monsieur Morrel, the owner of the Pharaon, defended Edmond publicly. He went to Villefort and to the authorities, spoke about Edmond's good character and honest work, and kept asking for his release. Mercédès and Edmond's old father also pleaded for him.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u3-p204-b23f9f",
 "marks": "درجتان",
-"instruction": "Answer the following questions:"
+"instruction": "Answer the following questions:",
+"why": "الإجابة صحيحة لأن موريل صاحب السفينة هو من دافع عن إدموند أمام فيلفور والسلطات وطالب بإطلاق سراحه، وشاركته ميرسيديس وأبو إدموند في التوسل من أجله.",
+"asrc": "ours",
+"note": "answer written by us: the booklet prints \"Students' own answer\" for this item",
+"flag": "answer-by-us"
 },
 {
 "u": 3,
@@ -25070,11 +25184,15 @@
 "n": 42,
 "q": "Write a six-line conclusion to an essay on : \"Global Warming\"",
 "o": [],
-"a": null,
+"a": "In conclusion, global warming is not a distant problem for scientists to worry about; it is already changing the weather, the seas and the lives of millions of people. The causes are clear: burning fossil fuels, cutting down forests and our careless use of energy. The solutions are clear too, and they are in our hands: cleaner sources of energy, less waste, and trees planted instead of cut. Governments must act, but so must each of us, in our homes and in our habits. If we start now, the next generation may still inherit a green and healthy planet.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u3-p204-9e123b",
-"marks": "خمس درجات"
+"marks": "خمس درجات",
+"why": "الإجابة نموذجية لأنها خاتمة مقال من ستة أسطر عن الاحتباس الحراري: إعادة الفكرة، ثم الأسباب، ثم الحلول، ثم دعوة للعمل، وهذا تركيب الخاتمة المطلوب.",
+"asrc": "ours",
+"note": "answer written by us: the booklet prints \"Students' own answer\" for this item",
+"flag": "answer-by-us"
 },
 {
 "u": 3,
@@ -25768,12 +25886,16 @@
 "n": 40,
 "q": "[SB] Do you think the authorities acted fairly when they arrested Edmond? Why or why not?",
 "o": [],
-"a": null,
+"a": "No, they did not. Edmond was innocent: he had only done what his captain had asked him to do, and he did not know what the letter contained. Villefort knew he was innocent but still sent him to the Château d'If without a trial, only to protect his own name. That is unjust and against the law, so the authorities did not act fairly.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u3-p208-0383aa",
 "marks": "درجتان",
-"instruction": "Answer the following questions:"
+"instruction": "Answer the following questions:",
+"why": "السؤال رأي، والإجابة تبرر الموقف: إدموند بريء ولم تكن له محاكمة، وفيلفور عرف براءته وسجنه ليحمي نفسه، فهذا ظلم ومخالف للقانون.",
+"asrc": "ours",
+"note": "answer written by us: the booklet prints \"Students' own answer\" for this item",
+"flag": "answer-by-us"
 },
 {
 "u": 3,
@@ -25783,12 +25905,16 @@
 "n": 41,
 "q": "[SB] The chains placed on Edmond symbolize more than imprisonment. What do they represent about his life and freedom?",
 "o": [],
-"a": null,
+"a": "The chains mean more than imprisonment. They represent the loss of his freedom and of his future: his plan to marry Mercédès, to become captain and to look after his father were all chained and stopped. They also stand for the injustice that held him, and for the moment when other people, not he, controlled his life.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u3-p208-a43cf0",
 "marks": "درجتان",
-"instruction": "Answer the following questions:"
+"instruction": "Answer the following questions:",
+"why": "الإجابة صحيحة لأن الأغلال في الرواية رمز أوسع من السجن: فقدان الحرية والأمل، وضياع خطته في الزواج والترقي، وسيطرة الآخرين على حياته.",
+"asrc": "ours",
+"note": "answer written by us: the booklet prints \"Students' own answer\" for this item",
+"flag": "answer-by-us"
 },
 {
 "u": 3,
@@ -25798,11 +25924,15 @@
 "n": 42,
 "q": "Write an introductory paragraph of about SIX (6) lines on the following topic : \"To protect nature is to protect the future\"",
 "o": [],
-"a": null,
+"a": "Have you ever stopped to think what we really owe to nature? The air we breathe, the water we drink and the food on our tables all come from it, yet we treat it as if it will last forever. Every year forests disappear, seas fill with plastic, and animals lose the homes they need to survive. When we damage nature we are not harming an empty landscape; we are damaging our own future. Protecting nature is therefore not a hobby for animal lovers. It is the most practical way to protect our health, our economy and the world we leave to our children.",
 "kind": "open",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "id": "u3-p208-a44879",
-"marks": "خمس درجات"
+"marks": "خمس درجات",
+"why": "الإجابة نموذجية لأنها مقدمة من ستة أسطر: سؤال جذب، ثم فكرة أن الطبيعة مصدر حياتنا، ثم خطر تدميرها، ثم تحديد الموقف (حماية الطبيعة = حماية مستقبلنا).",
+"asrc": "ours",
+"note": "answer written by us: the booklet prints \"Students' own answer\" for this item",
+"flag": "answer-by-us"
 },
 {
 "u": 3,
@@ -28398,7 +28528,7 @@
 "n": 48,
 "kind": "",
 "why": "«surprisingly small» تعني صغيرًا إلى حد الدهشة، وهي التي تصف الجملة. أما «accidentally small» فلا معنى لها لأن الحجم لا يحدث بالصدفة، و«amazingly» وحدها واردة لكنها ليست ما يطبع الكتاب في هذا الاختيار.",
-"knote": "مفتاح الكتاب ص. 223 يضع الاختيار d «a & b» أي accidentally وamazingly، وكلتاهما لا تصف الجملة: «accidentally small» لا معنى لها هنا. الصحيح c «surprisingly small» لأنها تصف درجة الصغر على وجه الدهشة. (ص. 223)",
+"knote": "مفتاح الكتاب ص. 24 يضع d «a & b» ومعه توضيح بين قوسين: amazingly - surprisingly، أي أنه يقصد b وc لا a وb. والاختيار a المطبوع «accidentally» لا يوصف به الحجم. فالإجابة c «surprisingly small» لأنها تصف درجة الصغر على وجه الدهشة. (ص. 223)",
 "rep": ""
 },
 {
@@ -55642,20 +55772,20 @@
 "l": "4-5",
 "q": "Coral reefs, often called \"colorful underwater cities,\" are a breathtaking, vibrant world teeming with thousands of diverse marine species.",
 "o": [
+"الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن المائية الملونة\"، عالم خلاب نابض بالحياة، يزخر بملايين الأنواع البحرية المتنوعة.",
+"الشعاب الجبلية، التي تُعرف غالبًا باسم \"المدن الدفينة الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة.",
 "الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن المائية الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة.",
-"الشعاب الجبلية، التي تُعرف غالبًا باسم \"المدن المائية الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة.",
-"الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن المائية الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة.",
-"الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن المائية الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة."
+"الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن الدفينة الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة."
 ],
-"a": 0,
+"a": 2,
 "section": "Review 2 - Translation 1 Choose the correct Arabic translation",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "sb": "394-396",
 "n": 67,
 "flag": "judged",
 "kind": "",
-"why": "الترجمة الصحيحة هي التي تقول «الشعاب المرجانية» و«المدن المائية الملونة» و«عالم خلاب نابض بالحياة يزخر بآلاف الأنواع المتنوعة»؛ وb وحدها تخالف النص بـ«الشعاب الجبلية».",
-"knote": "الخيارات a وc وd مطبوعة بنص واحد، فالسؤال لا يفرّق بينها.",
+"why": "«teeming with thousands of diverse marine species» تعني «يزخر بآلاف الأنواع البحرية المتنوعة»، و«colorful underwater cities» تعني «المدن المائية الملونة»، و«Coral reefs» تعني «الشعاب المرجانية». فـa تخطئ في «بملايين» بدل «بآلاف»، وb تخطئ في «الجبلية» و«الدفينة»، وd تخطئ في «الدفينة» بدل «المائية».",
+"knote": "الخيارات a وc وd شبه متطابقة: a تفارق c بكلمة «بملايين» بدل «بآلاف»، وd تفارقها بكلمة «الدفينة» بدل «المائية»، وb وحدها بلفظ «الشعاب الجبلية». فالسؤال يفرّق بينها بالعدد وبكلمة underwater.",
 "asrc": "ours",
 "rep": ""
 },
