@@ -6,7 +6,7 @@
  * ever read it. This layer reads it and fills only images that have no src, so a book
  * photo or an emoji that __emq already set is never replaced.
  *
- * v5 (2026-12-31): ثالثة ثانوي's words are printed on the card with their part of speech and
+ * v6 (2026-12-31): ثالثة ثانوي's words are printed on the card with their part of speech and
  * their book forms - "administer(ed) (v)", "kick - kicked - kicked (v)", "stitch (v) = sew,
  * mend, fasten", "clutch (v) ≠ release, let go, drop" - so a plain whole-string lookup missed
  * them all (1,375 of 1,764 cards were bare). The lookup now also tries the card's head word:
@@ -65,6 +65,26 @@
     }
     return null;
   }
+  /* one card image, with two retries: on a cold first load the browser fetches a couple of
+     hundred small SVGs at once and a few of them come back as an error; the same file loads
+     fine a moment later, so a single failure is not a reason to leave the card bare. */
+  function setSrc(im, src) {
+    im.onerror = function () {
+      var n = +(im.dataset.fdwpTry || 0);
+      if (n < 2) {
+        im.dataset.fdwpTry = String(n + 1);
+        var again = src + (n ? '?r=' + (n + 1) : '');
+        setTimeout(function () { try { im.src = again; } catch (e) {} }, 500 * (n + 1));
+        return;
+      }
+      im.onerror = null;
+      im.removeAttribute('src');
+      im.style.display = 'none';
+      im.dataset.fdwpfail = '1';
+    };
+    if (!im.dataset.fdwpTry) im.dataset.fdwpTry = '0';
+    im.src = src;
+  }
   function fill() {
     if (!icons) return;
     var words = document.querySelectorAll('.hub-card .hub-word');
@@ -76,16 +96,16 @@
       if (!im) continue;
       if (im.getAttribute('src')) { el.dataset.fdwp = 'have'; continue; }
       if (el.dataset.fdwp === 'none') continue;
+      if (im.dataset.fdwpfail) { im.dataset.fdwpfail = ''; im.dataset.fdwpTry = '0'; }
       var src = srcFor(String(el.textContent || '').trim());
       if (!src) { el.dataset.fdwp = 'none'; continue; }
-      im.onerror = function () { this.onerror = null; this.removeAttribute('src'); this.style.display = 'none'; this.dataset.fdwpfail = '1'; };
-      im.src = src;
+      setSrc(im, src);
       im.style.removeProperty('display');
       im.classList.add('fdwp-img');
       el.dataset.fdwp = 'icon';
     }
   }
-  fetch('/word-icons.json?v=5', { cache: 'force-cache' })
+  fetch('/word-icons.json?v=6', { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
     .catch(function () {});
@@ -95,7 +115,7 @@
   document.addEventListener('click', run, true);
   var root = document.getElementById('root');
   if (root && window.MutationObserver) new MutationObserver(run).observe(root, { childList: true, subtree: true });
-  setTimeout(fill, 500); setTimeout(fill, 1800);
+  setTimeout(fill, 500); setTimeout(fill, 1800); setTimeout(fill, 3500); setTimeout(fill, 6000);
   window.FDWordPicAudit = function () {
     var o = { cards: 0, pics: 0 };
     document.querySelectorAll('.hub-card').forEach(function (c) {
