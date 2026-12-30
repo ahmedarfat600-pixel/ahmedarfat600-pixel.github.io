@@ -5480,13 +5480,14 @@
    "reads",
    "reading"
   ],
-  "a": 2,
+  "a": 1,
   "sb": "172",
   "section": "Sample Test for Al-Azhar Students - On Unit 3",
   "ln": 3,
   "block": "3. Choose the correct answer",
   "tag": "",
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "«While» تصف حدثًا كان جاريًا عند وقوع حدث آخر، فالفعل يأتي ماضيًا مستمرًا was reading؛ و«reads» مضارع لا يصلح بعد while في الماضي."
  },
  {
   "u": 3,
@@ -6955,13 +6956,14 @@
    "private",
    "unknown"
   ],
-  "a": 1,
+  "a": 0,
   "sb": "211",
   "section": "Master the unit challenge - 1. Unlock",
   "ln": 3,
   "block": "Choose the correct answer from a, b, c or d",
   "tag": "",
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "«public» تعني عامًّا مشتركًا للجميع، ومرادفها «common»؛ «private» و«special» لا تعنيان العام، و«unknown» تعني مجهولًا."
  },
  {
   "u": 4,
@@ -9540,7 +9542,7 @@
  {
   "u": 6,
   "t": "mcq",
-  "q": "Choose the correct answer from a, b, c or d: 1.",
+  "q": "If I ......... fly, I would visit every country in the world.",
   "o": [
    "can",
    "will",
@@ -9551,12 +9553,13 @@
   "sb": "285",
   "section": "Al-Azhar Grammar Exercises (Lessons 1&2)",
   "ln": 1,
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "النتيجة would visit تجعل الشرط غير حقيقي، فيأتي could في جملة الشرط: If I could fly…؛ وcan لا تصلح في الشرط غير الحقيقي."
  },
  {
   "u": 6,
   "t": "mcq",
-  "q": "Choose the correct answer from a, b, c or d: 2.",
+  "q": "If you save some money, you ......... be able to buy a new phone.",
   "o": [
    "would",
    "will",
@@ -9567,12 +9570,13 @@
   "sb": "285",
   "section": "Al-Azhar Grammar Exercises (Lessons 1&2)",
   "ln": 2,
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "هذا شرط حقيقي (If + مضارع)، فنتيجته بـ will: will be able to buy؛ وwould للشرط غير الحقيقي."
  },
  {
   "u": 6,
   "t": "mcq",
-  "q": "Choose the correct answer from a, b, c or d: 3.",
+  "q": "If I ......... you, I would go to the doctor.",
   "o": [
    "were",
    "am",
@@ -9583,7 +9587,8 @@
   "sb": "285",
   "section": "Al-Azhar Grammar Exercises (Lessons 1&2)",
   "ln": 3,
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "بعد If I في الشرط غير الحقيقي يأتي were لا was ولا am، وهي صيغة النصيحة الثابتة If I were you."
  },
  {
   "u": 6,

@@ -2227,14 +2227,14 @@
   "u": 2,
   "t": "text",
   "q": "Salma washes the dishes after dinner. (by)",
-  "a": "The dishes were washed by Salma after dinner.",
+  "a": "The dishes are washed by Salma after dinner.",
   "sb": "103",
   "section": "General Exercises on Lesson 3 - El-Moasser Exercises",
   "ln": 4,
   "block": "2. Rewrite the following sentences",
   "tag": "rewrite",
   "src": "El-Moasser Prep 2 - 2027 T1",
-  "why": "التحويل إلى المبني للمجهول يجعل الأطباق مبتدأً، والفاعل Salma يأتي بعد by، والفعل يكون بـ be + التصريف الثالث washed."
+  "why": "الجملة أصلها مضارع بسيط، فالمبني للمجهول يكون are washed لا were washed، والفاعل Salma يذكر بعد by."
  },
  {
   "u": 2,
@@ -5928,12 +5928,12 @@
   "block": "Read and complete the text with the words in the box: colorful - mixed - message - metal - lazy",
   "tag": "box",
   "src": "El-Moasser Prep 2 - 2027 T1",
-  "why": "الصفة التي تصف اللوحات إلى جانب sculptures هي colorful أي ملونة."
+  "why": "الكلمة التي تصف اللوحات المليئة بالألوان من صندوق الكلمات هي colorful؛ و«lazy» لا تصف اللوحات."
  },
  {
   "u": 4,
   "t": "text",
-  "q": "They (2) ................. different kinds of materials like paper, clay, and (3) ................. .",
+  "q": "Artists showed their original artworks. They (2) ................. different kinds of materials like paper, clay, and metal.",
   "a": "mixed",
   "sb": "193",
   "section": "General Exercises on Lessons 1&2 - SB, AB & Previous Exams",
@@ -5941,19 +5941,33 @@
   "block": "Read and complete the text with the words in the box: colorful - mixed - message - metal - lazy",
   "tag": "box",
   "src": "El-Moasser Prep 2 - 2027 T1",
-  "why": "الفعل الذي يصف مزج مواد مختلفة هو mixed."
+  "why": "«mixed» هو الفعل الذي يصف مزج المواد في الجملة، و«message» اسم لا يصلح فعلًا بعد They."
  },
  {
   "u": 4,
   "t": "text",
-  "q": "This makes the artworks special and original. Each piece carries a meaningful (4) ................. .",
+  "q": "Artists showed their original artworks. They mixed different kinds of materials like paper, clay, and (3) ................. .",
   "a": "metal",
   "sb": "193",
   "section": "General Exercises on Lessons 1&2 - SB, AB & Previous Exams",
   "ln": 3,
   "block": "Read and complete the text with the words in the box: colorful - mixed - message - metal - lazy",
   "tag": "box",
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "«metal» هو المادة الثالثة في قائمة المواد بعد الورق والطين، و«message» اسم لا يصلح في موضع مادة."
+ },
+ {
+  "u": 4,
+  "t": "text",
+  "q": "This makes the artworks special and original. Each piece carries a meaningful (4) ................. .",
+  "a": "message",
+  "sb": "193",
+  "section": "General Exercises on Lessons 1&2 - SB, AB & Previous Exams",
+  "ln": 3,
+  "block": "Read and complete the text with the words in the box: colorful - mixed - message - metal - lazy",
+  "tag": "box",
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "«message» هي الكلمة التي تكمل «a meaningful ...» أي رسالة ذات معنى؛ و«metal» مادة لا تُحمل بمعنى."
  },
  {
   "u": 4,
@@ -6517,7 +6531,7 @@
  {
   "u": 4,
   "t": "text",
-  "q": "The exhibition showed many artworks by young artists. One (1) ................. named Ali, displayed a statue that became a (2) ................. of hope.",
+  "q": "The exhibition showed many artworks by young artists. One (1) ................. named Ali, displayed a statue that became a symbol of hope.",
   "a": "sculptor",
   "sb": "214",
   "section": "Sample Test 7 - On Unit 4",
@@ -6525,31 +6539,46 @@
   "block": "Read and complete the text with the words in the box: sculptor - promote - passion - symbol - artworks",
   "tag": "box",
   "src": "El-Moasser Prep 2 - 2027 T1",
-  "why": "من عرض تمثالًا من الفنانين الشباب هو النحات، أي sculptor."
+  "why": "«sculptor» تصف من نحت التمثال الذي صار رمزًا للأمل، وهي من صندوق الكلمات؛ و«artworks» جمع لا يصلح في هذا الموضع."
  },
  {
   "u": 4,
   "t": "text",
-  "q": "He had a great (3) ................. for his work,",
+  "q": "One sculptor named Ali, displayed a statue that became a (2) ................. of hope.",
   "a": "symbol",
   "sb": "214",
   "section": "Sample Test 7 - On Unit 4",
   "ln": 2,
   "block": "Read and complete the text with the words in the box: sculptor - promote - passion - symbol - artworks",
   "tag": "box",
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "ما يرمز إلى الأمل هو «symbol»، والتعبير «a symbol of hope» هو الصياغة الصحيحة."
  },
  {
   "u": 4,
   "t": "text",
-  "q": "and he hoped his art would (4) ................. a message of peace and understanding.",
+  "q": "He had a great (3) ................. for his work,",
   "a": "passion",
   "sb": "214",
   "section": "Sample Test 7 - On Unit 4",
   "ln": 3,
   "block": "Read and complete the text with the words in the box: sculptor - promote - passion - symbol - artworks",
   "tag": "box",
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "«passion» تعني شغفًا، وهي ما يوصف بأنه كبير تجاه العمل؛ و«symbol» اسم لا يدل على الشغف."
+ },
+ {
+  "u": 4,
+  "t": "text",
+  "q": "and he hoped his art would (4) ................. a message of peace and understanding.",
+  "a": "promote",
+  "sb": "214",
+  "section": "Sample Test 7 - On Unit 4",
+  "ln": 4,
+  "block": "Read and complete the text with the words in the box: sculptor - promote - passion - symbol - artworks",
+  "tag": "box",
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "«promote» تعني يروّج وينشر، وهي الفعل الذي يأخذ مفعولًا «a message»؛ و«passion» اسم لا يصلح بعد would."
  },
  {
   "u": 4,
@@ -7478,13 +7507,14 @@
   "u": 5,
   "t": "text",
   "q": "10. Ali is rich, but his brother is richer. (than)",
-  "a": "Ali is richer than his brother.",
+  "a": "Ali's brother is richer than Ali.",
   "sb": "236",
   "section": "Exercise on Language in Use (Lessons 1&2)",
   "ln": 10,
   "block": "Rewrite the following sentences",
   "tag": "rewrite",
-  "src": "El-Moasser Prep 2 - 2027 T1"
+  "src": "El-Moasser Prep 2 - 2027 T1",
+  "why": "الجملة المطبوعة تقول إن أخاه أغنى منه، فالصياغة الصحيحة تبدأ بالأخ: Ali's brother is richer than Ali؛ عكس الطرفين يغيّر المعنى."
  },
  {
   "u": 5,
