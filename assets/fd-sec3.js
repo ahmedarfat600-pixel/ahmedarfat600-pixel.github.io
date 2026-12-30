@@ -278,16 +278,17 @@
 
     function note(txt) { return el('p', 'fpara', txt); }
 
-    /* قطع and كلمات are the book's own files, shown with the same chips and the same accordions
-       the ministry view uses, so the two tabs read as one page. Nothing is marked, nothing is
-       answered: these are reading material. */
+    /* قطع and كلمات are the book's own files, drawn with the platform's own passage card and
+       word card - the .pp-card the prep grades open their passages onto, and the .hub-cards grid
+       they open their words onto - so the two tabs are the same components, not a lookalike.
+       Nothing is marked and nothing is scored: this is reading material. */
     function listView(kind) {
       var isP = kind === 'passages';
       tChips.innerHTML = '';
       tChips.style.display = 'none';
       h2.textContent = (isP ? 'قطع' : 'كلمات') + ' — ثالثة ثانوي عام';
       para.textContent = 'بنحمّل…';
-      var file = isP ? '/elmoasser-passages-sec3.json?v=2' : '/elmoasser-words-sec3.json?v=2';
+      var file = isP ? '/elmoasser-passages-sec3.json?v=3' : '/elmoasser-words-sec3.json?v=3';
       fetch(file, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rows) {
         rows = (rows || []).filter(Boolean);
         if (!rows.length) { para.textContent = 'مفيش محتوى على الصفحة دي'; return; }
@@ -314,97 +315,108 @@
             if (!bySec[k]) { bySec[k] = []; sorder.push(k); }
             bySec[k].push(r);
           });
-          sorder.forEach(function (k, j) { body.appendChild(groupSheet(isP, k, bySec[k], j)); });
+          sorder.forEach(function (k) {
+            var hd = el('div', 'hub-h', k);
+            hd.dir = 'auto';
+            body.appendChild(hd);
+            if (isP) {
+              bySec[k].forEach(function (r) { body.appendChild(passCard(r)); });
+            } else {
+              var grid = el('div', 'hub-cards');
+              bySec[k].forEach(function (r) { grid.appendChild(wordCard(r)); });
+              body.appendChild(grid);
+            }
+          });
         }
         drawGroup(order[0]);
       }).catch(function () { para.textContent = 'تعذر تحميل البيانات'; });
     }
 
-    function groupSheet(isP, title, rows, k) {
-      var wrap = el('div', 'hub-sheet hub-sec hub-' + COLORS[k % COLORS.length]);
-      wrap.style.marginBottom = '10px';
-      var btn = el('button', 'hub-sheet-btn');
-      btn.type = 'button';
-      btn.setAttribute('aria-expanded', 'false');
-      var mid = el('div');
-      mid.style.cssText = 'flex:1 1 0%;min-width:0;text-align:start';
-      var st = el('strong', null, title || (isP ? 'قطعة' : 'كلمات'));
-      st.dir = 'auto';
-      st.style.cssText = 'display:block;text-align:start;overflow-wrap:anywhere';
-      var sm = el('small', null, ar(rows.length) + (isP ? ' قطعة' : ' كلمة'));
-      sm.dir = 'rtl';
-      sm.style.cssText = 'display:block;margin-top:3px;opacity:.75;font-weight:400;text-align:right';
-      mid.appendChild(st); mid.appendChild(sm);
-      btn.appendChild(mid);
-      var pm = el('span', null, '+');
-      pm.setAttribute('aria-hidden', 'true');
-      btn.appendChild(pm);
-      var bd = el('div');
-      bd.style.cssText = 'padding:0 12px 12px;display:none';
-      rows.forEach(function (r) { bd.appendChild(isP ? passCard(r) : wordCard(r)); });
-      btn.addEventListener('click', function () {
-        var open = bd.style.display === 'none';
-        bd.style.display = open ? 'block' : 'none';
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        pm.textContent = open ? '−' : '+';
-      });
-      wrap.appendChild(btn); wrap.appendChild(bd);
-      return wrap;
-    }
-
+    /* the platform's passage card: .pp-card with its header line, its English title, the
+       «إخفاء الترجمة» control and one .pp-seg per paragraph holding the English and, under it,
+       the Arabic. The listen button is drawn only where a clip exists - none do on this grade -
+       so it is absent rather than dead. */
+    var KINDAR = { reading: 'قراءة', listening: 'استماع', writing: 'كتابة', 'reading & listening': 'قراءة' };
     function passCard(r) {
-      var box = el('div', 'hub-q');
-      var lines = (r.x && r.x.length) ? r.x : (r.text ? [r.text] : []);
-      if (r.title) {
-        var ti = el('strong', null, r.title);
-        ti.dir = 'auto';
-        ti.style.cssText = 'display:block;margin-bottom:6px';
-        box.appendChild(ti);
+      var card = el('div', 'pp-card');
+      var head = el('strong', 'lv-h');
+      var k = String(r.t || '').toLowerCase();
+      var lesson = String(r.l || '').split('-')[0];
+      head.appendChild(document.createTextNode((KINDAR[k] || 'نص') + ' - درس ' + ar(lesson) + ' - صفحة ' + ar(r.sb || '') + ' في كتاب الطالب'));
+      card.appendChild(head);
+
+      var title = String(r.source || '').split(' - on ')[0].trim();
+      if (title) {
+        var ti = document.createElement('bdi');
+        ti.dir = 'ltr'; ti.className = 'pp-title'; ti.textContent = title;
+        card.appendChild(ti);
       }
-      lines.forEach(function (x) {
-        var p2 = el('p');
-        p2.dir = 'ltr';
-        p2.style.cssText = 'text-align:left;margin:6px 0 0';
-        p2.textContent = x;
-        box.appendChild(p2);
+
+      var ctl = el('div');
+      var lines = (r.x && r.x.length) ? r.x : (r.text ? [r.text] : []);
+      var tr = r.tr || [];
+      var hasTr = tr.some(function (t) { return String(t || '').trim() !== ''; });
+      if (hasTr) {
+        var tb = el('button', 'hub-listen', 'إخفاء الترجمة');
+        tb.type = 'button';
+        tb.setAttribute('aria-pressed', 'true');
+        tb.addEventListener('click', function () {
+          var show = tb.getAttribute('aria-pressed') !== 'true';
+          tb.setAttribute('aria-pressed', show ? 'true' : 'false');
+          tb.textContent = show ? 'إخفاء الترجمة' : 'إظهار الترجمة';
+          [].slice.call(card.querySelectorAll('.pp-ar')).forEach(function (p) { p.style.display = show ? '' : 'none'; });
+        });
+        ctl.appendChild(tb);
+      }
+      lines.forEach(function (x, i) {
+        var seg = el('div', 'pp-seg');
+        var p = document.createElement('p');
+        p.dir = 'ltr'; p.className = 'pp-p'; p.textContent = x;
+        seg.appendChild(p);
+        var t2 = String(tr[i] || '').trim();
+        if (t2) {
+          var pa = document.createElement('p');
+          pa.dir = 'rtl'; pa.className = 'pp-ar'; pa.textContent = t2;
+          seg.appendChild(pa);
+        }
+        ctl.appendChild(seg);
       });
-      (r.tr || []).forEach(function (x) {
-        var p3 = el('p');
-        p3.dir = 'rtl';
-        p3.style.cssText = 'margin:4px 0 0;opacity:.8';
-        p3.textContent = x;
-        box.appendChild(p3);
-      });
-      var meta = el('small', null, [r.section, r.sb ? 'صفحة ' + ar(r.sb) : ''].filter(Boolean).join(' · '));
-      meta.dir = 'auto';
-      meta.style.cssText = 'display:block;margin-top:8px;opacity:.6';
-      box.appendChild(meta);
-      return box;
+      card.appendChild(ctl);
+      if (hasTr && String(r.tr_source || '') !== 'book') card.appendChild(el('div', 'pp-note', 'ترجمة مساعدة'));
+      return card;
     }
 
+    /* the platform's word card: .hub-card inside .hub-cards, the word on its face and the Arabic
+       under the tap, exactly as the prep grades study theirs. The picture is left to the app's own
+       word-picture layer (fd-wordpic), which fills .hub-em from word-icons.json and leaves a word
+       bare when it has no honest icon. No listen button: this grade has no word clips. */
     function wordCard(r) {
-      var box = el('div', 'hub-q');
-      var w = el('strong', null, r.word || r.en || '');
-      w.dir = 'ltr';
-      w.style.cssText = 'display:block;text-align:left';
-      box.appendChild(w);
-      if (r.ar) {
-        var a2 = el('div', null, r.ar);
-        a2.dir = 'auto';
-        a2.style.cssText = 'margin-top:4px';
-        box.appendChild(a2);
-      }
-      if (r.def) {
-        var d2 = el('div', null, r.def);
-        d2.dir = 'ltr';
-        d2.style.cssText = 'margin-top:4px;opacity:.85;text-align:left';
-        box.appendChild(d2);
-      }
-      var meta = el('small', null, [r.pos ? String(r.pos).replace(/[()]/g, '') : '', r.sb ? 'صفحة ' + ar(r.sb) : ''].filter(Boolean).join(' · '));
-      meta.dir = 'auto';
-      meta.style.cssText = 'display:block;margin-top:8px;opacity:.6';
-      box.appendChild(meta);
-      return box;
+      var card = el('div', 'hub-card hub-blue');
+      var face = el('button', 'hub-card-face');
+      face.type = 'button';
+      face.setAttribute('aria-pressed', 'false');
+      var front = el('span');
+      var im = document.createElement('img');
+      im.className = 'hub-em'; im.alt = ''; im.draggable = false;
+      front.appendChild(im);
+      front.appendChild(document.createElement('br'));
+      var w = document.createElement('bdi');
+      w.dir = 'ltr'; w.className = 'hub-word';
+      w.textContent = String(r.word || '') + (r.pos ? ' ' + String(r.pos) : '');
+      front.appendChild(w);
+      var back = el('span');
+      back.textContent = r.ar || r.def || String(r.word || '');
+      back.dir = 'auto';
+      back.style.display = 'none';
+      face.appendChild(front); face.appendChild(back);
+      face.addEventListener('click', function () {
+        var open = face.getAttribute('aria-pressed') === 'true';
+        face.setAttribute('aria-pressed', open ? 'false' : 'true');
+        front.style.display = open ? '' : 'none';
+        back.style.display = open ? 'none' : '';
+      });
+      card.appendChild(face);
+      return card;
     }
 
     /* the feedback the platform gives every marked question: the mascot and one line */
