@@ -364,6 +364,8 @@
       if (rows.length - mcq) line += ' · ' + ar(rows.length - mcq) + ' تمرين مكتوب';
       box.appendChild(el('div', 'fd-s3-bt', 'كتاب المعاصر — ثالثة ثانوي'));
       box.appendChild(el('div', 'fd-s3-bd', line + '. كلها من كتاب المعاصر نفسه.'));
+      /* the book is being built in two halves: say which half is in, plainly */
+      box.appendChild(el('div', 'fd-s3-bd', 'الوحدات ٤–٦ ومراجعة ٢ موجودة، والوحدات ١–٣ لسه بتتبني.'));
       var a = el('a', 'fd-s3-bbtn', 'افتح كتاب المعاصر');
       a.href = '/book.html?g=sec3';
       box.appendChild(a);

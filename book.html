@@ -447,7 +447,7 @@ function render(){
     var h='';
     if(cur==='q'){
       h=list.map(function(r,i){
-        var nk=(r.flag==='needs-key');
+        var nk=(r.flag==='needs-key'||r.flag==='open'||r.a===null||r.a===undefined||String(r.a).trim()==='');
         var optsArr=arr(r.o);
         /* v1185: a written or ordering item that sits in the multiple-choice file must never
            render as a bare sentence with nothing to tap. */
@@ -474,7 +474,7 @@ function render(){
     } else if(cur==='t'){
       var lastBlk=null;
       h=list.map(function(r){
-        var badge=(r.flag==='needs-key')?'<span class="badge">مش متصحح</span>':'';
+        var badge=(r.flag==='needs-key'||r.flag==='open'||r.a===null||r.a===undefined||String(r.a).trim()==='')?'<span class="badge">مش متصحح</span>':'';
         /* v1196: a gap-fill block prints the book's own word box above its blanks,
            once per block. Only blocks whose printed page we hold carry a box. */
         var boxHtml='';
@@ -522,6 +522,7 @@ function render(){
           arr(mm.model).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
           (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
         return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+txHtml+
+          (r.expl&&String(r.expl).trim()?'<div class="model" dir="auto">'+esc(String(r.expl).trim())+'</div>':'')+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
@@ -573,7 +574,10 @@ function render(){
         var pv=posLabel(r.pos||r.kind||'');
         var wp=[];if(r.section)wp.push(esc(r.section));if(r.page)wp.push('صفحة '+esc(r.page));if(r.sb)wp.push('صفحة '+esc(r.sb));
         var arHtml=noAr?'<span class="arw" style="opacity:.65">المعنى العربي مش مقروء في صورة الصفحة</span>':(arw?'<span class="arw">'+esc(arw)+(pv?' · '+esc(pv):'')+'</span>':'');
-        return '<div class="w"><b>'+esc(wv)+'</b>'+arHtml+'<small>'+wp.join(' · ')+'</small></div>';
+        /* the book's own definition or synonym list, where it prints one - secondary text under
+           the word, never the word and never the answer */
+        var defHtml=(r.def&&String(r.def).trim())?('<span class="arw" dir="ltr" style="opacity:.9">'+esc(String(r.def).trim())+'</span>'):'';
+        return '<div class="w"><b>'+esc(wv)+'</b>'+arHtml+defHtml+'<small>'+wp.join(' · ')+'</small></div>';
       }).join('')+'</div>';
     }
     out.innerHTML=h;
@@ -581,6 +585,13 @@ function render(){
 }
 var TABS=Object.keys(FILES).map(function(k){return '<button type="button" data-k="'+k+'">'+FILES[k].label+'</button>'}).join('');
 document.getElementById('tabs').innerHTML=TABS;
+if(PARTIAL[G]&&!document.getElementById('pnote')){
+  var pn=document.createElement('div');
+  pn.id='pnote'; pn.className='sum'; pn.style.cssText='margin:0 0 10px;font-weight:700;border:1px solid var(--acc);border-radius:10px;padding:9px 11px';
+  pn.textContent=PARTIAL[G];
+  var sumEl=document.getElementById('sum');
+  sumEl.parentNode.insertBefore(pn,sumEl.nextSibling);
+}
 document.getElementById('tabs').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
   cur=b.getAttribute('data-k');unit='all';
@@ -607,7 +618,10 @@ var JOIN_GRADES={prim6:1,prim4:1};
 /* v1300: a grade whose book has not been uploaded yet must say so in words, not show an empty
    shelf or a row of zeros. Only grades whose files are new get this probe - the six that are
    live go straight to render() exactly as before. */
-var PENDING={sec3:1};
+var PENDING={};
+/* 3ث's Al-Moasser book is being built in two halves. Units 4-6 and Review 2 are on the page;
+   units 1-3 are still being built, and the page says so in a line rather than looking broken. */
+var PARTIAL={sec3:'الوحدات ٤–٦ ومراجعة ٢ موجودة على الصفحة دلوقتي، والوحدات ١–٣ لسه بتتبني وهتنزل هنا أول ما تخلص.'};
 function say(msg,sub){
   document.getElementById('sum').textContent=msg;
   document.getElementById('ctl').style.display='none';
