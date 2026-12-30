@@ -233,6 +233,7 @@ function playWords(text){
 }
 function play(text){
   var word=String(text==null?'':text).trim();
+  try{if(SPK.timer){clearTimeout(SPK.timer);SPK.timer=null}}catch(e){}
   try{if(SPK.cur){SPK.cur.pause()}}catch(e){}
   try{if(curAudio){curAudio.pause();curAudio=null}}catch(e){}
   if(!word){noAudio('مفيش نص يتنطق هنا.');return}
@@ -241,13 +242,26 @@ function play(text){
     if(!c){playWords(word);return}
     try{
       var a=new Audio('/assets/audio-sprites/'+c.file);SPK.cur=a;
-      var end=c.start+(c.dur||0);
-      a.addEventListener('loadedmetadata',function(){try{a.currentTime=c.start}catch(e){}},{once:true});
-      a.addEventListener('timeupdate',function(){if(c.dur&&a.currentTime>=end-0.02){try{a.pause()}catch(e){}}});
-      a.addEventListener('error',function(){playWords(word)});
-      try{var pr=a.play();if(pr&&pr.catch)pr.catch(function(){})}catch(e){}
-      try{a.currentTime=c.start}catch(e){}
-      window.__fspkInfo={word:word,file:c.file,start:c.start,dur:c.dur,level:c.level};
+      /* v1253: the clip is placed before it starts and ended by a timer, not by timeupdate.
+         Two faults this fixes: play() was called before the seek, so the clip could open on the
+         previous word's tail; and the end was detected on timeupdate, which only fires about every
+         quarter second against a 0.2s gap between clips, so it could run into the next word. Now
+         the seek happens on loadedmetadata, then play, and a timer set from the clip's own duration
+         pauses it, with a 60ms margin that still leaves 140ms of the gap untouched. */
+      var end=c.start+(c.dur||0), started=false, timer=null;
+      var stopAt=function(){ if(timer){clearTimeout(timer);timer=null} try{a.pause()}catch(e){} };
+      var begin=function(){
+        if(started)return; started=true;
+        try{a.currentTime=c.start}catch(e){}
+        try{var pr=a.play();if(pr&&pr.catch)pr.catch(function(){})}catch(e){}
+        if(c.dur){ timer=setTimeout(stopAt,Math.round(c.dur*1000)+60); SPK.timer=timer; }
+      };
+      a.addEventListener('loadedmetadata',begin,{once:true});
+      a.addEventListener('canplay',begin,{once:true});
+      a.addEventListener('ended',stopAt);
+      a.addEventListener('error',function(){stopAt();playWords(word)});
+      if(a.readyState>=1)begin();
+      window.__fspkInfo={word:word,file:c.file,start:c.start,dur:c.dur,level:c.level,end:end};
     }catch(e){playWords(word)}
   }).catch(function(){playWords(word)});
 }
