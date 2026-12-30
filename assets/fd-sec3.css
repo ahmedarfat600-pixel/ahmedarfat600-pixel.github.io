@@ -1,0 +1,22 @@
+/* fd-sec3.css — ثالثة ثانوي عام page. Light values only: the app inverts the whole page in
+   dark mode (html.dark{filter:invert}), so a light palette here comes out right in both themes. */
+.fd-s3{max-width:720px;margin:0 auto;padding:8px 4px 96px}
+.fd-s3-head{text-align:center;margin:10px 0 14px}
+.fd-s3-title{margin:0;font-family:"Baloo Bhaijaan 2","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;
+  font-size:26px;color:#3a1d8f}
+.fd-s3-sub{margin:4px 0 2px;font-size:14px;color:#4b3b7a}
+.fd-s3-counts{margin:0;font-size:13px;color:#6b5f92}
+.fd-s3-chips{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 10px;scrollbar-width:thin}
+.fd-s3-chip{flex:0 0 auto;border:1px solid #d9d2ef;background:#f6f2ff;color:#3a2a6b;
+  border-radius:14px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer}
+.fd-s3-chip.is-on{background:#6b46d6;border-color:#6b46d6;color:#fff;font-weight:700}
+.fd-s3-les{margin:6px 2px 10px;font-size:17px;color:#2b1f57}
+.fd-s3-body{display:flex;flex-direction:column;gap:12px}
+.fd-s3-item{background:#fff;border:1px solid #e8e3f7;border-radius:16px;padding:12px}
+.fd-s3-meta{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.fd-s3-tag{font-size:11px;background:#efe9ff;color:#4a2f9e;border-radius:8px;padding:2px 8px}
+.fd-s3-pg{font-size:11px;color:#7a6f9c}
+.fd-s3-opts{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.fd-s3-foot{display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap}
+.fd-s3-open{font-size:12px;color:#7a6f9c;background:#f4f1fb;border-radius:10px;padding:6px 10px}
+.fd-s3-ar{font-size:14px;color:#2b1f57;background:#f7f4ff;border-radius:10px;padding:6px 10px;margin-top:6px}
