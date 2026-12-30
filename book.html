@@ -472,7 +472,11 @@ function render(){
            under the options as secondary text, and only once the answer is on screen, because it
            names the answer. */
         var expl=(showAns&&r.expl&&String(r.expl).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.expl).trim())+'</div>':'';
-        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+expl+
+        /* the short line that settles the answer: the rule or the gloss. Same secondary style as
+           expl, under it, and only once the answer is on screen - it names the answer. A row
+           without it draws nothing, and it is never counted as a question or an answer. */
+        var why=(showAns&&r.why&&String(r.why).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'';
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+expl+why+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='t'){
@@ -527,6 +531,7 @@ function render(){
           (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
         return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+txHtml+
           (r.expl&&String(r.expl).trim()?'<div class="model" dir="auto">'+esc(String(r.expl).trim())+'</div>':'')+
+          (showAns&&r.why&&String(r.why).trim()?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'')+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
