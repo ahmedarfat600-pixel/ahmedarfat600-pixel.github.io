@@ -26030,7 +26030,8 @@
   "options": null,
   "model_sb": "273",
   "model_title": "Sample Test 1 for Al-Azhar students on unit 1 - Khan El Khalili",
-  "kind": "writing_prompt"
+  "kind": "writing_prompt",
+  "why": "خمس جمل بس، كلها في الماضي (visited, bought, took, saw, enjoyed)، وكل عنصر من العناصر الخمسة داخل في جملة، فالفقرة بتحكي زيارة حصلت فعلًا."
  },
  {
   "u": 1,
@@ -26046,7 +26047,8 @@
   "options": null,
   "model_sb": "273",
   "model_title": "Sample Test 2 for Al-Azhar students on unit 1 - Daily life in Beni Suef",
-  "kind": "writing_prompt"
+  "kind": "writing_prompt",
+  "why": "الموديل بيوصف حياة الناس في بني سويف بالمضارع (wake up, work, grow) وبيغطي العناصر كلها: الفلاحين والقطن والمصانع، فهو وصف للحياة هناك مش رأي شخصي."
  },
  {
   "u": 1,
@@ -26062,7 +26064,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "272",
-  "model_title": "A day in Egypt (Unit 1, General Exercises on Lesson 1)"
+  "model_title": "A day in Egypt (Unit 1, General Exercises on Lesson 1)",
+  "why": "الموديل بيحكي اليوم كله في الماضي (visited, bought, took) وبيستخدم العنصرين المطلوبين، واللي يكتبه في المضارع يبقى بيحكي عن عادة مش عن يوم حصل."
  },
  {
   "u": 1,
@@ -26078,7 +26081,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "272",
-  "model_title": "Ras Mohamed National Park (Unit 1, General Exercises on Lesson 2)"
+  "model_title": "Ras Mohamed National Park (Unit 1, General Exercises on Lesson 2)",
+  "why": "الموديل بيجاوب السؤالين واحد ورا التاني: جمال الطبيعة (شعاب وأسماك وسلاحف) وبعدها ليه لازم نحميها، وبيختم بـ protected area فبيثبّت الفكرة."
  },
  {
   "u": 1,
@@ -26094,7 +26098,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "272",
-  "model_title": "Life in the village (Unit 1, General Exercises on Lesson 3)"
+  "model_title": "Life in the village (Unit 1, General Exercises on Lesson 3)",
+  "why": "الموديل بيسمّي أشغال القرية (صيد، مصانع سمك، زراعة) وبعدها يقول اللي بيخليها مميزة: الهدوء والناس اللي بتساعد بعض، فبيجاوب السؤالين."
  },
  {
   "u": 1,
@@ -26126,7 +26131,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "272",
-  "model_title": "Sample Test 1 on Unit 1 - My school activities (email to amir@gmail.com from ahmed@gmail.com); it is the email form of the same topic, not a paragraph"
+  "model_title": "Sample Test 1 on Unit 1 - My school activities (email to amir@gmail.com from ahmed@gmail.com); it is the email form of the same topic, not a paragraph",
+  "why": "الكتاب معندوش موديل لفقرة عن الأنشطة المدرسية، لكن عنده نفس المحتوى في صورة إيميل على صفحة 272 (صلاة العلم والحصص والفسحة)، فالفقرة تاخد نفس الجمل من غير شكل الإيميل."
  },
  {
   "u": 1,
@@ -26142,7 +26148,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "272",
-  "model_title": "Sample Test 1 on Unit 1 - My school activities (email to amir@gmail.com from ahmed@gmail.com)"
+  "model_title": "Sample Test 1 on Unit 1 - My school activities (email to amir@gmail.com from ahmed@gmail.com)",
+  "why": "الإيميل لازم يبدأ بـ To وFrom وSubject وتحيتة، والموديل بيحط الموضوع في جمل من الحياة المدرسية ويقفل بسؤال للصاحب وتوقيع Ahmed."
  },
  {
   "u": 1,
@@ -26158,7 +26165,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "272",
-  "model_title": "Sample Test 2 on Unit 1 - A day at your school"
+  "model_title": "Sample Test 2 on Unit 1 - A day at your school",
+  "why": "الموديل بيرتّب اليوم بترتيب الوقت (starts early, at 7:30, after that, at the end) وبيستخدم المضارع لأنه يوم متكرر، مش يوم واحد حصل وخلص."
  },
  {
   "u": 2,
@@ -26174,7 +26182,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "273",
-  "model_title": "How do plants help people and the environment? (Unit 2, General Exercises on Lesson 1)"
+  "model_title": "How do plants help people and the environment? (Unit 2, General Exercises on Lesson 1)",
+  "why": "الموديل بيشرح الفايدة بأمثلة محسوسة (أكل، مشروبات زي mint، هواء نضيف، ظل) وبيختم بـ should، فبيرد على «إزاي» مش بس يقول إنها مهمة."
  },
  {
   "u": 2,
@@ -26190,7 +26199,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "273",
-  "model_title": "Your favorite weather (Unit 2, General Exercises on Lesson 2)"
+  "model_title": "Your favorite weather (Unit 2, General Exercises on Lesson 2)",
+  "why": "الموديل بيسمّي الجو المفضل الأول (warm and sunny) وبعدها يقول بيعمل إيه فيه (المشي، الحديقة، النظارة الشمسية)، فبيجاوب السؤالين بالترتيب."
  },
  {
   "u": 2,
@@ -26206,7 +26216,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "273",
-  "model_title": "The importance of the Nile River (Unit 2, General Exercises on Lesson 3)"
+  "model_title": "The importance of the Nile River (Unit 2, General Exercises on Lesson 3)",
+  "why": "الموديل بيبدأ بأهمية النيل لمصر وبعدها يدّي أسباب: المية للشرب والزراعة، والطيور والحيوانات، والمراكب، فكل جملة بتضيف سبب جديد."
  },
  {
   "u": 2,
@@ -26222,7 +26233,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "273",
-  "model_title": "A trip to a famous place (Unit 2, General Exercises on Lessons 4&5)"
+  "model_title": "A trip to a famous place (Unit 2, General Exercises on Lessons 4&5)",
+  "why": "الموديل بيحكي الرحلة بالماضي وبترتيب زمني (On the way وبعدها After lunch)، واللي يحكيها بالمضارع أو من غير ترتيب بيضيّع فكرة القصة."
  },
  {
   "u": 2,
@@ -26238,7 +26250,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "Herbs (Unit 2, Sample Test 4)"
+  "model_title": "Herbs (Unit 2, Sample Test 4)",
+  "why": "الموديل بيستخدم العنصرين (flavor وbasil) جوه كلام عن أعشاب حقيقية في الجنينة، وبيفضل في المضارع لأنها حاجات موجودة دايمًا."
  },
  {
   "u": 2,
@@ -26254,7 +26267,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "Unforgettable trip (Sample Test 1 for Al-Azhar students on Unit 2)"
+  "model_title": "Unforgettable trip (Sample Test 1 for Al-Azhar students on Unit 2)",
+  "why": "الموديل بيحكي الرحلة بالماضي وبيغطي العناصر: التنظيم، الطريق بالباص، المزارع والكثبان، الصور، وإحساس الرحلة في الجملة الأخيرة."
  },
  {
   "u": 2,
@@ -26270,7 +26284,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "Animals in the Nile River (Sample Test 2 for Al-Azhar students on Unit 2)"
+  "model_title": "Animals in the Nile River (Sample Test 2 for Al-Azhar students on Unit 2)",
+  "why": "الموديل بيسمّي حيوانات النيل بالاسم (Nile perch, tilapia, crocodile, kingfisher) وبعدها يقول بتعمل إيه، زي إن الطيور بتيجي تشرب وتلاقي أكل."
  },
  {
   "u": 2,
@@ -26302,7 +26317,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "273",
-  "model_title": "Sample Test 3 on Unit 2 - A day in nature (email to seif@gmail.com from ali@gmail.com)"
+  "model_title": "Sample Test 3 on Unit 2 - A day in nature (email to seif@gmail.com from ali@gmail.com)",
+  "why": "الإيميل بيبدأ بحقول المرسل والمستقبل والموضوع والتحية (Dear Seif)، ويحكي الرحلة بالماضي، وبيجاوب على الجو والحيوانات والنباتات زي ما العناصر طلبت."
  },
  {
   "u": 3,
@@ -26318,7 +26334,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "Jobs that help the community (Unit 3, General Exercises on Lesson 1)"
+  "model_title": "Jobs that help the community (Unit 3, General Exercises on Lesson 1)",
+  "why": "الموديل بيدّي وظيفة في كل جملة ويقول كل واحدة بتساعد إزاي، وبيختم بجملة تجمع الفكرة، فهو مش مجرد قائمة أسماء وظايف."
  },
  {
   "u": 3,
@@ -26334,7 +26351,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "A problem in your neighborhood (Unit 3, General Exercises on Lesson 2)"
+  "model_title": "A problem in your neighborhood (Unit 3, General Exercises on Lesson 2)",
+  "why": "الموديل بيبدأ بالمشكلة وبعدها أثرها (منظر وحش وريحة) وبعدها الحل بـ will، واللي يكتب المشكلة بس من غير حل يبقى ناقص."
  },
  {
   "u": 3,
@@ -26366,7 +26384,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "Jobs that help the community (Unit 3, General Exercises on Lesson 1)"
+  "model_title": "Jobs that help the community (Unit 3, General Exercises on Lesson 1)",
+  "why": "نفس موديل الكتاب: وظيفة في كل جملة وإزاي بتساعد الناس، وجملة أخيرة تجمع إن الشغل ده بيخلي المجتمع أحسن."
  },
  {
   "u": 3,
@@ -26382,7 +26401,8 @@
   "options": null,
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "A problem in your neighborhood (Unit 3, General Exercises on Lesson 2)"
+  "model_title": "A problem in your neighborhood (Unit 3, General Exercises on Lesson 2)",
+  "why": "الموديل بيحط المشكلة والقذارة وأثرها وبعدها خطة الحل (أكياس، بوسترات، مساعدة الزمايل)، فالفكرة كاملة مش شكوى بس."
  },
  {
   "u": 3,
@@ -26701,6 +26721,7 @@
   "note": "the page prints this task with empty writing lines and no model of its own; the book prints one model for Herbs, in the Answers of Topics on printed 274 under Sample Test 4 on Unit 2",
   "kind": "writing_prompt",
   "model_sb": "274",
-  "model_title": "Herbs"
+  "model_title": "Herbs",
+  "why": "موديل «Herbs» بيتكلم عن أعشاب الجنينة: بتطلع بالعناية وبتتحط في الأكل، فبيدّي أمثلة (basil, mint, parsley) بدل كلام عام."
  }
 ]
