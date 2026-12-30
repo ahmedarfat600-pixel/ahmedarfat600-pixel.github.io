@@ -213,6 +213,13 @@ function cleanAns(a){
   t=t.replace(/\s{2,}/g,' ').replace(/^[\s.,;:·-]+|[\s.,;:·-]+$/g,'').trim();
   return t;
 }
+/* v409: a row's reason is filed under why on most screens and under reason in several of the
+   import files - the same fact under two names. Both are read, and neither is invented. */
+function whyOf(r){
+  var w=String((r&&r.why)||'').trim();
+  if(!w) w=String((r&&r.reason)||'').trim();
+  return w;
+}
 /* v1208: the primary grades' files were built with their own field names and some of them
    wrap their rows in an object. Map the aliases onto the shape this screen reads; the files
    themselves are not touched. */
@@ -508,9 +515,11 @@ function render(){
         /* the reason line sits under every answered question on every grade. Where the book's
            reason has been written it is shown; where it has not, the line says so plainly rather
            than inventing a reason or leaving the pupil with silence. */
-        var whyTxt=String(r.why||'').trim();
+        var whyTxt=whyOf(r);
+        /* v409: the pending line belongs only under a question that has an answer to explain.
+           A row with no key was never marked, so it is not missing its reason. */
         var why=(showAns&&whyTxt)?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(whyTxt)+'</div>'
-          :(showAns?'<div class="model why-pending" dir="auto" style="opacity:.72">السبب قيد الكتابة</div>':'');
+          :((showAns&&!nk)?'<div class="model why-pending" dir="auto" style="opacity:.72">السبب قيد الكتابة</div>':'');
         var kn=(showAns&&r.knote&&String(r.knote).trim())?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'';
         /* an item that says «choose the TWO correct answers» carries its key in ans, and may
            carry five options instead of four. The pupil picks a set and the screen grades the
@@ -521,7 +530,7 @@ function render(){
             var ok=showAns&&keyIdx.indexOf(j)>-1;
             return '<li class="'+(ok?'ok':'')+'" data-j="'+j+'" aria-selected="false"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
           }).join('');
-          var whyTxt=String(r.why||r.model||'').trim();
+          var whyTxt=whyOf(r)||String(r.model||'').trim();
           return '<div class="item fd-multi" data-ans="'+keyIdx.join(',')+'" data-why="'+esc(whyTxt)+'"><div class="q"><bdi>'+esc(r.q)+'</bdi><span class="badge">اختار '+esc(String(keyIdx.length).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]}))+'</span></div>'+
             '<ul class="opts">'+mopts+'</ul>'+
             '<button type="button" class="fdcheck">صحّح إجابتي</button><div class="fdfb" hidden></div>'+
@@ -539,8 +548,11 @@ function render(){
                           :'<div class="q"><bdi>'+esc(r.q)+'</bdi></div>';
           var body=words.length?('<ul class="opts">'+words.map(function(w){return '<li><bdi dir="ltr">'+esc(w)+'</bdi></li>'}).join('')+'</ul>'):'';
           var hint=isOrder?'':'<div class="meta">سؤال مكتوب، مش اختيار من متعدد.</div>';
+          var wWhy=whyOf(r);
+          var wLine=aTxt?(wWhy?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(wWhy)+'</div>'
+                          :'<div class="model why-pending" dir="auto" style="opacity:.72">السبب قيد الكتابة</div>'):'';
           return '<div class="item">'+head+(nk?'<span class="badge">مش متصحح</span>':'')+body+scBox(scriptsFor(r))+
-            (aTxt?('<div class="ans"><bdi>'+esc(aTxt)+'</bdi></div>'):'')+hint+
+            (aTxt?('<div class="ans"><bdi>'+esc(aTxt)+'</bdi></div>'):'')+wLine+hint+
             '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
         }
         var opts=optsArr.map(function(o,j){
@@ -604,9 +616,14 @@ function render(){
         var modelHtml=mm?('<div style="margin-top:8px;border:1px solid var(--acc);border-radius:10px;padding:9px 11px"><div class="meta" style="font-weight:700">نموذج الإجابة من الكتاب'+(mm.sb?' · صفحة '+esc(mm.sb):'')+'</div>'+
           arr(mm.model).map(function(x){return '<p class="en" dir="ltr" style="text-align:left;margin:6px 0 0">'+esc(x)+'</p>'}).join('')+
           (mm.guided?'<div class="meta">'+esc(mm.guided)+'</div>':'')+'</div>'):(r.model_sb?('<div class="meta">النموذج مطبوع في الكتاب، صفحة '+esc(r.model_sb)+'</div>'):'');
+        /* v409: the reason line sits where the row actually shows an answer - a key from the
+           file or the book's own model answer. An exercise nobody marked gets no line. */
+        var tWhyTxt=whyOf(r);
+        var tWhy=showAns?(tWhyTxt?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(tWhyTxt)+'</div>'
+          :((ansTxt||mmEarly)?'<div class="model why-pending" dir="auto" style="opacity:.72">السبب قيد الكتابة</div>':'')):'';
         return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+txHtml+
           (r.expl&&String(r.expl).trim()?'<div class="model" dir="auto">'+esc(String(r.expl).trim())+'</div>':'')+
-          (showAns?(String(r.why||'').trim()?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'<div class="model why-pending" dir="auto" style="opacity:.72">السبب قيد الكتابة</div>'):'')+
+          tWhy+
           (showAns&&r.knote&&String(r.knote).trim()?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'')+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
@@ -742,7 +759,9 @@ document.addEventListener('click',function(e){
     var wbox=box.querySelector('.fdwhy');
     if(wbox){
       var wt=String(box.getAttribute('data-why')||'').trim();
-      if(wt&&!same){ wbox.textContent=wt; wbox.hidden=false; } else { wbox.hidden=true; }
+      if(wt&&!same){ wbox.textContent=wt; wbox.hidden=false; }
+      else if(!wt&&!same){ wbox.textContent='السبب قيد الكتابة'; wbox.classList.add('why-pending'); wbox.style.opacity='.72'; wbox.hidden=false; }
+      else { wbox.hidden=true; }
     }
     var fb=box.querySelector('.fdfb');
     if(fb){
