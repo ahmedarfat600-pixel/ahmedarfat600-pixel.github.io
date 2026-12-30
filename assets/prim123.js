@@ -19,7 +19,10 @@
   }
   function load(g, cb) {
     if (DATA[g]) return cb(DATA[g]);
-    fetch('/prim123-' + g + '.json', { cache: 'force-cache' })
+    /* the data URL carries its own version: a browser that opened the grade before its file
+       existed cached the app's HTML fallback for this path under force-cache, and kept serving
+       it as a 200 afterwards, so the grade looked empty for good. A new URL is never poisoned. */
+    fetch('/prim123-' + g + '.json?v=2', { cache: 'force-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (j) { if (j) DATA[g] = j; cb(j); })
       .catch(function () { cb(null); });
