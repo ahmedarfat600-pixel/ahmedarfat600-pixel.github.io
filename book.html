@@ -468,7 +468,11 @@ function render(){
           return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
         }).join('');
         var badge=nk?'<span class="badge">مش متصحح</span>':'';
-        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+
+        /* the half-book's theory-table rows carry the book's own explanation of the rule; it goes
+           under the options as secondary text, and only once the answer is on screen, because it
+           names the answer. */
+        var expl=(showAns&&r.expl&&String(r.expl).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.expl).trim())+'</div>':'';
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+expl+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='t'){
@@ -612,16 +616,6 @@ var JOIN_GRADES={prim6:1,prim4:1};
    shelf or a row of zeros. Only grades whose files are new get this probe - the six that are
    live go straight to render() exactly as before. */
 var PENDING={};
-/* 3ث's Al-Moasser book is being built in two halves. Units 4-6 and Review 2 are on the page;
-   units 1-3 are still being built, and the page says so in a line rather than looking broken. */
-var PARTIAL={sec3:'الوحدات ٤–٦ ومراجعة ٢ موجودة على الصفحة دلوقتي، والوحدات ١–٣ لسه بتتبني وهتنزل هنا أول ما تخلص.'};
-if(PARTIAL[G]&&!document.getElementById('pnote')){
-  var pn=document.createElement('div');
-  pn.id='pnote'; pn.className='sum'; pn.style.cssText='margin:0 0 10px;font-weight:700;border:1px solid var(--acc);border-radius:10px;padding:9px 11px';
-  pn.textContent=PARTIAL[G];
-  var sumEl=document.getElementById('sum');
-  sumEl.parentNode.insertBefore(pn,sumEl.nextSibling);
-}
 function say(msg,sub){
   document.getElementById('sum').textContent=msg;
   document.getElementById('ctl').style.display='none';
