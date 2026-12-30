@@ -1,0 +1,16 @@
+/* v284: the grade strip at the top of a grade page is 3068px wide inside a 362px window, so
+   the grade you are on was never on screen and the cut edge read as broken rather than as
+   "there is more". Two things now: the edge fades so it is obvious the strip continues, and
+   the strip shows its own thin scrollbar instead of hiding it. Nothing is removed. */
+.hub-nav{
+  scrollbar-width:thin;scrollbar-color:#b9a7ee transparent;
+  scroll-snap-type:x proximity;
+  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 20px,#000 calc(100% - 20px),transparent 100%);
+  mask-image:linear-gradient(to left,transparent 0,#000 20px,#000 calc(100% - 20px),transparent 100%);
+  padding-bottom:2px;
+}
+.hub-nav>*{scroll-snap-align:center}
+.hub-nav::-webkit-scrollbar{height:6px}
+.hub-nav::-webkit-scrollbar-track{background:transparent}
+.hub-nav::-webkit-scrollbar-thumb{background:#b9a7ee;border-radius:3px}
+html.dark .hub-nav::-webkit-scrollbar-thumb{background:#8a76c9}
