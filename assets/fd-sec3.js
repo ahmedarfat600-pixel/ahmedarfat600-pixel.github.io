@@ -108,12 +108,7 @@
     if (nav && nav.parentNode === card) card.insertBefore(sec, nav.nextSibling);
     else card.appendChild(sec);
 
-    /* a grade page carries that grade's content and nothing from الرئيسية. Whatever else the
-       app drew into this card on this route (the teacher card) is hidden here, not removed. */
-    [].slice.call(card.children).forEach(function (c) {
-      if (c === sec || c.tagName === 'HEADER' || c.tagName === 'NAV' || c.classList.contains('hub-credit')) return;
-      c.style.setProperty('display', 'none', 'important');
-    });
+    hideExtras(card, sec);
 
     var state = { units: [] };
 
@@ -335,6 +330,19 @@
     bookCard(card, sec);
   }
 
+  /* A grade page carries that grade's content and nothing from الرئيسية. Whatever else the app
+     draws into this card on this route (the teacher card) is hidden here, not removed - and it
+     is hidden again on every pass, because the app re-renders that block after this layer has
+     already drawn. */
+  function hideExtras(card, sec) {
+    if (!card || !sec) return;
+    [].slice.call(card.children).forEach(function (c) {
+      if (c === sec || c.tagName === 'HEADER' || c.tagName === 'NAV' || c.classList.contains('hub-credit')) return;
+      if (c.style.getPropertyValue('display') === 'none') return;
+      c.style.setProperty('display', 'none', 'important');
+    });
+  }
+
   /* المعاصر sits beside the ministry book as its own book, the way the prep grades carry it:
      a card saying what is inside and a button to the book screen. Nothing is drawn until the
      book's own files exist, so while they are absent the page is exactly as it was - no empty
@@ -409,6 +417,7 @@
     var old = document.getElementById('fd-sec3');
     if (r[0] !== 'sec3') { if (old && old.parentNode) old.parentNode.removeChild(old); return; }
     build();
+    hideExtras(document.querySelector('.fcard'), document.getElementById('fd-sec3'));
   }
   window.addEventListener('hashchange', function () { soon(250); setTimeout(run, 900); });
   var root = document.getElementById('root');
