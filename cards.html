@@ -36,10 +36,14 @@ h1{font-size:18px;margin:0}
 <p class="note">دوس على الكارت تسمع النطق. في وضع التمرين المعنى بالإنجليزي مخفي، دوس تظهره.</p>
 <div id="app"></div>
 <div class="bar"><button id="bq" class="alt">وضع التمرين: مقفول</button><button id="bs" class="alt">اخلط الكروت</button></div>
-<script src="/assets/fd-tts.js?v=1"></script><script>
+<script src="/assets/fd-sprite.js?v=1"></script><script src="/assets/fd-tts.js?v=1"></script><script>
 var D,bk=(new URLSearchParams(location.search)).get('b')||'gem',un=+((new URLSearchParams(location.search)).get('u'))||1,quiz=false,shuf=false,cur=null;
 var BN={gem:'كتاب جيم',moasser:'كتاب المعاصر'};
-function speak(w){try{var sl=String(w.s||w.en).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120);var a=new Audio('/words/'+sl+'.mp3');a.onerror=function(){tts(w)};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){tts(w)});return}catch(e){}tts(w)}
+function speakMp3(w){try{var sl=String(w.s||w.en).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120);var a=new Audio('/words/'+sl+'.mp3');a.onerror=function(){tts(w)};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){tts(w)});return}catch(e){}tts(w)}
+/* v1256: the cards use the same lookup as the rest of the site. The sprite pack is asked first, and
+   only when it does not hold the word does the page fall back to /words/<slug>.mp3 and then to the
+   device voice. Before this, a word with a good recording in the pack could be read by the robot. */
+function speak(w){try{if(window.fdSpritePlay&&window.fdSpritePlay(String(w.s||w.en||''),function(){speakMp3(w)}))return}catch(e){}speakMp3(w)}
 function tts(w){if(window.fdSay&&window.fdSay(w&&w.en))return;try{var s=speechSynthesis;s.cancel();var u=new SpeechSynthesisUtterance(w.en);u.lang='en-US';u.rate=.9;s.speak(u)}catch(e){}}
 function render(){
  var b=document.getElementById('books');b.innerHTML='';
