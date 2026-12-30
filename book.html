@@ -744,7 +744,7 @@ document.addEventListener('click',function(e){
       fb.hidden=false;
       fb.className='fdfb '+(same?'good':'bad');
       fb.textContent=same?('صح، الإجابات '+key.map(function(j){return String.fromCharCode(97+j)}).join(' و '))
-                        :('الإجابات الصح: '+key.map(function(j){return String.fromCharCode(97+j)}).join(' و ')+' — جاوبت '+got.length+' من '+key.length);
+                        :('الإجابات الصح: '+key.map(function(j){return String.fromCharCode(97+j)}).join(' و ')+' — جاوبت '+got.filter(function(j){return key.indexOf(j)>-1}).length+' من '+key.length+' صح');
     }
     return;
   }
