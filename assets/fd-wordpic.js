@@ -1,16 +1,22 @@
 /* Faslna word-card pictures for the cards screen (additive; deletes nothing).
  *
  * Why the cards were blank: the card <img class="hub-em"> is filled by window.__emq from
- * cards-data.json only, and that file covers a fraction of the words on a grade's cards -
- * measured on the live site 2026-12-29: رابعة 192 of 573 cards had a picture, خامسة 189 of 619.
- * word-icons.json already maps words to the /emoji/*.svg set on disk, but nothing on this
- * screen ever read it. This layer reads it and fills only images that have no src, so a book
+ * cards-data.json only, and that file covers a fraction of the words on a grade's cards.
+ * word-icons.json maps words to the /emoji/*.svg set on disk, but nothing on this screen
+ * ever read it. This layer reads it and fills only images that have no src, so a book
  * photo or an emoji that __emq already set is never replaced.
  *
- * A word with no sensible icon in the set stays bare: the map is not padded with a generic
- * picture, because a wrong picture teaches a wrong meaning. As of this layer that is 10 words
- * in رابعة (same, need, fewer, put, cage, remain, crooked, poor work, origami, oxygen tank).
- * window.FDWordPicAudit() reports the live counts. */
+ * v5 (2026-12-31): ثالثة ثانوي's words are printed on the card with their part of speech and
+ * their book forms - "administer(ed) (v)", "kick - kicked - kicked (v)", "stitch (v) = sew,
+ * mend, fasten", "clutch (v) ≠ release, let go, drop" - so a plain whole-string lookup missed
+ * them all (1,375 of 1,764 cards were bare). The lookup now also tries the card's head word:
+ * parentheses dropped, the "= synonyms" / "≠ antonyms" tail dropped, a "verb - past - past"
+ * run cut to its first form, and the "/" alternatives tried one by one. The map was extended
+ * to cover those words; every entry points at an emoji that is on disk.
+ *
+ * A word still with no entry stays bare rather than getting a picture that does not mean it:
+ * a wrong picture teaches a wrong meaning. window.FDWordPicAudit() reports the live counts.
+ */
 (function () {
   'use strict';
   if (window.__FDWORDPIC) return; window.__FDWORDPIC = 1;
@@ -20,12 +26,42 @@
       .replace(/\s*\([^)]*\)\s*$/, '').replace(/^[^\w']+|[^\w']+$/g, '')
       .replace(/\s+/g, ' ').trim();
   }
+  /* the card's head word: "administer(ed) (v)" -> "administer", "kick - kicked - kicked (v)"
+     -> "kick", "stitch (v) = sew, mend, fasten" -> "stitch", "clutch (v) ≠ release" -> "clutch" */
+  function base(w) {
+    var s = String(w || '').toLowerCase();
+    s = s.split('≠')[0].split('=')[0];
+    s = s.replace(/\([^)]*\)/g, ' ');
+    s = s.replace(/[–—]/g, '-');
+    s = s.replace(/^([a-z']+)\s*-\s*[a-z' ,-]+$/, '$1');
+    s = s.replace(/\.\.\./g, ' ');
+    s = s.replace(/[^a-z0-9'\/ ]/g, ' ');
+    s = s.replace(/\s+/g, ' ').trim();
+    return s;
+  }
+  function cands(word) {
+    var raw = String(word || '').trim(), b = base(word), n = norm(word);
+    var out = [raw, raw.toLowerCase(), n, b];
+    if (b) {
+      out.push(b.replace(/^(a|an|the)\s+/, ''));
+      out.push(b.replace(/\s*\/\s*/g, ' / '));
+      var parts = b.split(' / ');
+      for (var i = 0; i < parts.length; i++) out.push(parts[i]);
+      out.push(b.replace(/s$/, ''));
+      out.push(b.replace(/es$/, ''));
+      out.push(b.replace(/ing$/, ''));
+      out.push(b.replace(/ed$/, ''));
+      out.push(b.split(' - ')[0]);
+      out.push(b.replace(/^(be|to)\s+/, ''));
+    }
+    return out;
+  }
   function srcFor(word) {
     if (!icons) return null;
-    var cands = [word, norm(word), String(word).replace(/\.$/, ''), norm(word).replace(/\.$/, '')];
-    for (var i = 0; i < cands.length; i++) {
-      var c = cands[i];
-      if (c && icons[c]) return '/emoji/' + icons[c];
+    var c = cands(word);
+    for (var i = 0; i < c.length; i++) {
+      var k = c[i];
+      if (k && icons[k]) return '/emoji/' + icons[k];
     }
     return null;
   }
@@ -34,22 +70,22 @@
     var words = document.querySelectorAll('.hub-card .hub-word');
     for (var i = 0; i < words.length; i++) {
       var el = words[i];
-      if (el.dataset.fdwp) continue;
       var card = el.closest ? el.closest('.hub-card') : null;
       if (!card) continue;
       var im = card.querySelector('img');
       if (!im) continue;
       if (im.getAttribute('src')) { el.dataset.fdwp = 'have'; continue; }
+      if (el.dataset.fdwp === 'none') continue;
       var src = srcFor(String(el.textContent || '').trim());
       if (!src) { el.dataset.fdwp = 'none'; continue; }
-      im.onerror = function () { this.onerror = null; this.removeAttribute('src'); this.style.display = 'none'; };
+      im.onerror = function () { this.onerror = null; this.removeAttribute('src'); this.style.display = 'none'; this.dataset.fdwpfail = '1'; };
       im.src = src;
       im.style.removeProperty('display');
       im.classList.add('fdwp-img');
       el.dataset.fdwp = 'icon';
     }
   }
-  fetch('/word-icons.json?v=3', { cache: 'force-cache' })
+  fetch('/word-icons.json?v=5', { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
     .catch(function () {});
