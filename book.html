@@ -57,6 +57,19 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .pass .en{direction:ltr;text-align:left}
 .pass .ar{color:var(--mut);font-size:14.5px}
 .model{margin-top:7px;font-size:14.5px;color:var(--mut)}
+
+/* v421: the tab row and the unit pills are grids, not a flex wrap. Equal cells, one gutter, so
+   every row starts and ends on the same edge whatever the label lengths are. A last item that
+   would sit alone in its row takes the whole row instead of leaving a hole. */
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.tabs button{width:100%;min-width:0;padding:8px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs button:last-child:nth-child(odd){grid-column:1 / -1}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:12px}
+.chips button{width:100%;min-width:0;padding:7px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chips button:last-child:nth-child(3n+1){grid-column:1 / -1}
+/* the bottom bar is fixed, so the page reserves its own height plus room to breathe - measured at
+   run time below, with this as the floor when the script has not run yet */
+body{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
 </style>
 <link rel="stylesheet" href="/assets/fd-modern.css">
 <script src="/assets/fd-modern.js" defer></script>
@@ -790,5 +803,19 @@ document.addEventListener('click',function(e){
   box.hidden=open;
   b.textContent=open?'شوف إجابة نموذجية':'اخفي إجابة نموذجية';
 });
+</script>
+<script>
+/* v421: the fixed bottom bar's own height plus 28px of air, measured rather than guessed, so the
+   last option of the last card clears it on a phone with a taller bar or a safe-area inset. */
+(function(){
+  function fit(){
+    var n=document.querySelector('.fdm-bottomnav')||document.querySelector('nav.fdm-bottomnav');
+    if(!n) return;
+    var h=Math.round(n.getBoundingClientRect().height)||0;
+    if(h>0) document.body.style.paddingBottom=(h+28)+'px';
+  }
+  window.addEventListener('resize',fit);
+  setTimeout(fit,300); setTimeout(fit,1500); setTimeout(fit,3000);
+})();
 </script>
 </body></html>
