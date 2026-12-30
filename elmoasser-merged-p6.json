@@ -6811,7 +6811,7 @@
   "sb": "95",
   "section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams - Read the text and answer the questions",
   "ln": 96,
-  "a": "d. remember",
+  "a": "a. forget",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 95",
   "note": "SB; the page prints no key; the answer is worked out from the unit text - the Wadi El Rayan text is printed above the questions",
   "options": [
@@ -6820,7 +6820,8 @@
    "c. drive",
    "d. remember"
   ],
-  "merge": "addition to printed 95 - that page already carries 5 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 95 - that page already carries 5 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "«unforgettable» يعني حاجة مستحيل تتنسي، فالفراغ يتكمّل بـ«forget»؛ «remember» معناها يتذكر، وده عكس المطلوب."
  },
  {
   "u": 2,
@@ -7758,11 +7759,12 @@
   "u": 2,
   "l": "Review through the Exam on Unit 2",
   "t": "short",
-  "q": "Put in order: are - mint - Herbs - like - and.",
+  "q": "Put in order: are - mint - Herbs - basil - like - and.",
   "sb": "103",
   "section": "Review through the Exam on Unit 2 - Reorder and write",
-  "a": "Herbs are like mint and.",
-  "ln": 104
+  "a": "Herbs are like mint and basil.",
+  "ln": 104,
+  "why": "الترتيب: «Herbs» مبتدأ، ثم «are»، ثم «like mint and basil»، يعني الأعشاب زي النعناع والريحان."
  },
  {
   "u": 2,
@@ -12231,14 +12233,15 @@
   "u": 3,
   "l": "l3",
   "t": "short",
-  "q": "Complete the following sentences using the words from the box: Unpleasant - award - peek - scientist. 1. To ................ means to hit or pick up something with a beak, like a bird does.",
+  "q": "Complete the following sentences using the words from the box: Unpleasant - award - peck - scientist. 1. To ................ means to hit or pick up something with a beak, like a bird does.",
   "sb": "139",
   "section": "Accumulative Dictation on Lessons 3, 4 & 5 - Complete the following sentences",
   "ln": 140,
-  "a": "peek",
+  "a": "peck",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 139",
   "note": "the box prints four words for four blanks; the page prints no key and the answer is the word that fits the sentence",
-  "merge": "addition to printed 139 - that page already carries 11 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 139 - that page already carries 11 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "«peck» يعني يضرب بمنقاره زي الطير، والكلمة مكتوبة في الصندوق على صفحة ١٣٩؛ «peek» معناها يبص بسرعة."
  },
  {
   "u": 3,
@@ -13657,10 +13660,11 @@
   "sb": "149",
   "section": "Sample Test 6 on Unit 3 (an exam collected from the pupil's book and previous assessments) - 1. Listen and write [T] True or [F] False",
   "ln": 150,
-  "a": "F",
+  "a": "T",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 149",
   "note": "a listening item: the page prints the statement and a box for T or F, and the listening text is printed at the end of the book; the page prints no key; the answer recorded here is ours, reasoned from the item, not the book's",
-  "merge": "addition to printed 149 - that page already carries 4 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 149 - that page already carries 4 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "النص المسموع المطبوع في آخر الكتاب (ص ٢٧٠) بيقول «He studied in Cairo before going to England»، فالجملة صح حسب الاستماع."
  },
  {
   "u": 3,
@@ -25671,66 +25675,71 @@
   "u": 5,
   "l": "test",
   "t": "short",
-  "q": "4. Read and circle the odd one out and replace it with the correct one: 1. eternal - symbol - beauty - afterlife.",
+  "q": "4. Read and circle the odd one out and replace it with the correct one: 1. explore - visit - city - travel.",
   "sb": "239",
   "section": "Sample Test 2 for Al-Azhar students, on Unit 5 - 4. Read and circle the odd one out and replace it with the correct one",
   "ln": 240,
-  "a": "symbol",
+  "a": "city",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 239",
   "note": "the page prints no key; the odd word recorded here is ours, reasoned from the item, not the book's; the replacement half is left empty because the page asks the pupil for his own replacement; the page prints as a landscape spread and was read from a rotated image",
-  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "التلاتة التانيين أفعال (explore, visit, travel)، و«city» اسم مكان، فهي الغريبة."
  },
  {
   "u": 5,
   "l": "test",
   "t": "short",
-  "q": "4. Read and circle the odd one out and replace it with the correct one: 2. special - beautiful - modern - ugly.",
+  "q": "4. Read and circle the odd one out and replace it with the correct one: 2. smart - empty - peaceful - vision.",
   "sb": "239",
   "section": "Sample Test 2 for Al-Azhar students, on Unit 5 - 4. Read and circle the odd one out and replace it with the correct one",
   "ln": 240,
-  "a": "",
+  "a": "vision",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 239",
   "note": "the page prints no key and the item is genuinely ambiguous - more than one word is equally defensible as the odd one - so the answer is left empty rather than picking one to look complete; the replacement half is left empty because the page asks the pupil for his own replacement; the page prints as a landscape spread and was read from a rotated image",
-  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "التلاتة التانيين صفات (smart, empty, peaceful)، و«vision» اسم، فهي الغريبة."
  },
  {
   "u": 5,
   "l": "test",
   "t": "short",
-  "q": "4. Read and circle the odd one out and replace it with the correct one: 3. canal - valley - sea - desert.",
+  "q": "4. Read and circle the odd one out and replace it with the correct one: 3. reduced - offered - plan - studied.",
   "sb": "239",
   "section": "Sample Test 2 for Al-Azhar students, on Unit 5 - 4. Read and circle the odd one out and replace it with the correct one",
   "ln": 240,
-  "a": "",
+  "a": "plan",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 239",
   "note": "the page prints no key and the item is genuinely ambiguous - more than one word is equally defensible as the odd one - so the answer is left empty rather than picking one to look complete; the replacement half is left empty because the page asks the pupil for his own replacement; the page prints as a landscape spread and was read from a rotated image",
-  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "التلاتة التانيين أفعال ماضي (reduced, offered, studied)، و«plan» فعل مضارع، فهي الغريبة."
  },
  {
   "u": 5,
   "l": "test",
   "t": "short",
-  "q": "4. Read and circle the odd one out and replace it with the correct one: 4. travelled - visited - explored - enjoyed.",
+  "q": "4. Read and circle the odd one out and replace it with the correct one: 4. passport - setting - characters - moral.",
   "sb": "239",
   "section": "Sample Test 2 for Al-Azhar students, on Unit 5 - 4. Read and circle the odd one out and replace it with the correct one",
   "ln": 240,
-  "a": "",
+  "a": "passport",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 239",
   "note": "the page prints no key and the item is genuinely ambiguous - more than one word is equally defensible as the odd one - so the answer is left empty rather than picking one to look complete; the replacement half is left empty because the page asks the pupil for his own replacement; the page prints as a landscape spread and was read from a rotated image",
-  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "التلاتة التانيين من عناصر القصة (setting, characters, moral)، و«passport» مش منها، فهي الغريبة."
  },
  {
   "u": 5,
   "l": "test",
   "t": "short",
-  "q": "4. Read and circle the odd one out and replace it with the correct one: 5. lotus - chalice - alabaster - ceremonies.",
+  "q": "4. Read and circle the odd one out and replace it with the correct one: 5. builders - electricity - engineers - vets.",
   "sb": "239",
   "section": "Sample Test 2 for Al-Azhar students, on Unit 5 - 4. Read and circle the odd one out and replace it with the correct one",
   "ln": 240,
-  "a": "",
+  "a": "electricity",
   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 239",
   "note": "the page prints no key and the item is genuinely ambiguous - more than one word is equally defensible as the odd one - so the answer is left empty rather than picking one to look complete; the replacement half is left empty because the page asks the pupil for his own replacement; the page prints as a landscape spread and was read from a rotated image",
-  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them"
+  "merge": "addition to printed 239 - that page already carries 9 row(s) in elmoasser-typed-p6.json; this row adds to them and does not replace them",
+  "why": "التلاتة التانيين أسماء وظايف (builders, engineers, vets)، و«electricity» مش وظيفة، فهي الغريبة."
  },
  {
   "u": 5,
