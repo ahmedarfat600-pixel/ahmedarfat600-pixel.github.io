@@ -28,7 +28,7 @@
     for (var i = 0; i < qs.length; i++) {
       var el = qs[i], prev = el.previousElementSibling;
       if (prev && prev.classList && prev.classList.contains('fd-passage')) continue;
-      var line = el.querySelector('.hub-qline');
+      var line = el.querySelector('.hub-qline') || el.querySelector('.hub-qtitle .hub-en') || el.querySelector('.hub-qtitle bdi') || el.querySelector('.hub-qtitle');
       if (!line) continue;
       var e = MAP[norm(line.textContent)];
       if (!e) continue;
