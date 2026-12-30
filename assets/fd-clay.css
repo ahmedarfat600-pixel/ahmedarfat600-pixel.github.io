@@ -27,14 +27,14 @@
 }
 /* one clay sticker, five palettes. The palette is chosen by route in fd-clay.js, because the
    app does not put a body class on every section. */
-.fd-clay--home{--clay-paper:#FCF6EB;font-family:"Baloo Bhaijaan 2","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;color:#4A2A9E!important;
+.fd-clay--home{--clay-paper:#FCF6EB;font-family:"Baloo Bhaijaan 2","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif!important;color:#4A2A9E!important;
   text-shadow:1.6px 0 0 #FCF6EB,-1.6px 0 0 #FCF6EB,0 1.6px 0 #FCF6EB,0 -1.6px 0 #FCF6EB,1.2px 1.2px 0 #FCF6EB,-1.2px 1.2px 0 #FCF6EB,1.2px -1.2px 0 #FCF6EB,-1.2px -1.2px 0 #FCF6EB}
-.fd-clay--grade{--clay-paper:#E7EEFD;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:700;color:#17368A!important;
+.fd-clay--grade{--clay-paper:#E7EEFD;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif!important;font-weight:700!important;color:#17368A!important;
   text-shadow:1.5px 0 0 #E7EEFD,-1.5px 0 0 #E7EEFD,0 1.5px 0 #E7EEFD,0 -1.5px 0 #E7EEFD,1.1px 1.1px 0 #E7EEFD,-1.1px 1.1px 0 #E7EEFD,1.1px -1.1px 0 #E7EEFD,-1.1px -1.1px 0 #E7EEFD}
-.fd-clay--exam{--clay-paper:#F6EBD7;font-family:"Alexandria","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:700;color:#5E3800!important;
+.fd-clay--exam{--clay-paper:#F6EBD7;font-family:"Alexandria","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif!important;font-weight:700!important;color:#5E3800!important;
   text-shadow:1.5px 0 0 #F6EBD7,-1.5px 0 0 #F6EBD7,0 1.5px 0 #F6EBD7,0 -1.5px 0 #F6EBD7,1.1px 1.1px 0 #F6EBD7,-1.1px 1.1px 0 #F6EBD7,1.1px -1.1px 0 #F6EBD7,-1.1px -1.1px 0 #F6EBD7}
-.fd-clay--games{--clay-paper:#FFE0EC;font-family:"Kufam","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:800;color:#8E0F44!important;
+.fd-clay--games{--clay-paper:#FFE0EC;font-family:"Kufam","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif!important;font-weight:800!important;color:#8E0F44!important;
   text-shadow:1.5px 0 0 #FFE0EC,-1.5px 0 0 #FFE0EC,0 1.5px 0 #FFE0EC,0 -1.5px 0 #FFE0EC,1.1px 1.1px 0 #FFE0EC,-1.1px 1.1px 0 #FFE0EC,1.1px -1.1px 0 #FFE0EC,-1.1px -1.1px 0 #FFE0EC}
-.fd-clay--found{--clay-paper:#DFF5EE;font-family:"Playpen Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif;font-weight:700;color:#06544C!important;
+.fd-clay--found{--clay-paper:#DFF5EE;font-family:"Playpen Sans Arabic","Noto Sans Arabic","Cairo Variable","Segoe UI",system-ui,sans-serif!important;font-weight:700!important;color:#06544C!important;
   text-shadow:1.5px 0 0 #DFF5EE,-1.5px 0 0 #DFF5EE,0 1.5px 0 #DFF5EE,0 -1.5px 0 #DFF5EE,1.1px 1.1px 0 #DFF5EE,-1.1px 1.1px 0 #DFF5EE,1.1px -1.1px 0 #DFF5EE,-1.1px -1.1px 0 #DFF5EE}
 .fd-clay--found::before{inset:-4px -22px -12px;border-radius:24px;box-shadow:inset 0 3px 0 #ffffffd9,inset 0 -8px 0 #0000001a,0 8px 0 #00000016,0 16px 28px #00000024}
