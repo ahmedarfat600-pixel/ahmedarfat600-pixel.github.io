@@ -647,9 +647,9 @@
    "kind": "comprehension",
    "page": 86,
    "prompt": "Listen to the audio track and find the answer to: how does socializing help us?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "It has benefits for both our physical and mental health: it releases hormones that reduce stress and boost mood, strengthens the immune system and helps us live longer, and it builds communication skills and confidence.",
+   "answer_source": "derived",
+   "note": "Listening question on the audio track, p.86. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"socializing has incredible benefits for both our physical and mental health\". The lines that follow name the hormones, the immune system and the longer lives.",
    "audio_required": true
   },
   {
@@ -666,9 +666,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 1. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"benefits for both our physical and mental health\". The statement says only mental health.",
    "audio_required": true
   },
   {
@@ -685,9 +685,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 2. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"strengthen our immune system and help us live longer lives\".",
    "audio_required": true
   },
   {
@@ -704,9 +704,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 3. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"increases our confidence in social situations\".",
    "audio_required": true
   },
   {
@@ -723,9 +723,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 4. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Having a few close friends is more beneficial than knowing many people superficially\". The statement says the opposite.",
    "audio_required": true
   },
   {
@@ -742,9 +742,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 5. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"online connections can also provide support\". The statement says they cannot provide any.",
    "audio_required": true
   },
   {
@@ -761,9 +761,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 6. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"next time someone invites you to hang out, remember: you're not just having fun, you're investing in your well-being\".",
    "audio_required": true
   },
   {
@@ -912,9 +912,9 @@
    "kind": "exercise",
    "page": 87,
    "prompt": "When we socialize, our bodies release ............. that reduce stress.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "answer": "hormones",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 1. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"our bodies release hormones that reduce stress\".",
    "audio_required": true
   },
   {
@@ -927,9 +927,9 @@
    "kind": "exercise",
    "page": 87,
    "prompt": "Regular social interaction can strengthen our ............. system.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "answer": "immune",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 2. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"strengthen our immune system\". The panel prints \"immune system\"; the blank takes the first word.",
    "audio_required": true
   },
   {
@@ -942,9 +942,9 @@
    "kind": "exercise",
    "page": 87,
    "prompt": "People with strong friendships have lower rates of ............. and anxiety.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "answer": "depression",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 3. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"lower rates of depression and anxiety\".",
    "audio_required": true
   },
   {
@@ -957,9 +957,9 @@
    "kind": "exercise",
    "page": 87,
    "prompt": "Socializing helps develop better ............. skills.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "answer": "communication",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 4. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Socializing helps us develop better communication skills\".",
    "audio_required": true
   },
   {
@@ -972,9 +972,9 @@
    "kind": "exercise",
    "page": 87,
    "prompt": "............. matters more than quantity in friendships.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "answer": "Quality",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 5. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"However, quality matters more than quantity\".",
    "audio_required": true
   },
   {
@@ -987,9 +987,9 @@
    "kind": "exercise",
    "page": 87,
    "prompt": "............. interaction is particularly powerful.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "answer": "Face-to-face",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 6. Script: Gem 3ث 2027 listening text, socialising and health panel (Gem p.221, footer \"Lessons 1 & 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Face-to-face interaction is particularly powerful\".",
    "audio_required": true
   },
   {

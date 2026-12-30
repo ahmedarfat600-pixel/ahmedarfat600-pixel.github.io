@@ -622,9 +622,9 @@
    "kind": "comprehension",
    "page": 74,
    "prompt": "How are smartphones described in the text?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "As pocket-sized computers.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 1. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Smartphones are now pocket-sized computers\".",
    "audio_required": true
   },
   {
@@ -637,9 +637,9 @@
    "kind": "comprehension",
    "page": 74,
    "prompt": "What did the engineer say about new machines?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "That new machines were improving production every month.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 2. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"an engineer added that new machines were improving production every month\".",
    "audio_required": true
   },
   {
@@ -652,9 +652,9 @@
    "kind": "comprehension",
    "page": 74,
    "prompt": "Why must workers learn new skills?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "Because rapid change brings challenges: some jobs disappear, so workers must learn new skills.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 3. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Some jobs disappear, and workers must learn new skills\".",
    "audio_required": true
   },
   {
@@ -667,9 +667,9 @@
    "kind": "comprehension",
    "page": 74,
    "prompt": "What risks come with technology?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "Pollution and over-dependence on machines.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 4. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"use technology responsibly to avoid risks like pollution or over-dependence on machines\".",
    "audio_required": true
   },
   {
@@ -682,9 +682,9 @@
    "kind": "comprehension",
    "page": 74,
    "prompt": "What does the future depend on?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "On how we adapt to this fast-moving world.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 5. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"The future depends on how we adapt to this fast-moving world\".",
    "audio_required": true
   },
   {
@@ -697,9 +697,9 @@
    "kind": "exercise",
    "page": 74,
    "prompt": "Smartphones are now ............. -sized computers.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "pocket",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 1. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Smartphones are now pocket-sized computers\". The panel prints \"pocket-sized\"; the blank takes the first half of that word.",
    "audio_required": true
   },
   {
@@ -712,9 +712,9 @@
    "kind": "exercise",
    "page": 74,
    "prompt": "Doctors explain that machines help them ............. patients.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "diagnose",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 2. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"machines help them diagnose patients more accurately\".",
    "audio_required": true
   },
   {
@@ -727,9 +727,9 @@
    "kind": "exercise",
    "page": 74,
    "prompt": "A manager said robots could work all day without ............. .",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "rest",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 3. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"robots could work all day without rest\".",
    "audio_required": true
   },
   {
@@ -742,9 +742,9 @@
    "kind": "exercise",
    "page": 74,
    "prompt": "Workers must learn new ............. to keep up with technology.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "skills",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 4. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"workers must learn new skills\".",
    "audio_required": true
   },
   {
@@ -757,9 +757,9 @@
    "kind": "exercise",
    "page": 74,
    "prompt": "Scientists warn that people should use technology ............. .",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "responsibly",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 5. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Scientists warn that people should use technology responsibly\".",
    "audio_required": true
   },
   {
@@ -776,9 +776,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 1. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Technology is changing faster than ever before\". The statement says slowly.",
    "audio_required": true
   },
   {
@@ -795,9 +795,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 2. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"robots could work all day without rest\".",
    "audio_required": true
   },
   {
@@ -814,9 +814,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 3. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"technology makes life easier but also requires constant learning\".",
    "audio_required": true
   },
   {
@@ -833,9 +833,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 4. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"Some jobs disappear\". The statement says no jobs disappear.",
    "audio_required": true
   },
   {
@@ -852,9 +852,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 5. Script: Gem 3ث 2027 listening text, \"The rapid change in technology\" panel (Gem p.196, footer \"196 Part 2\"). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. Cue: \"if humans use technology wisely, it can create opportunities, save time, and improve the quality of life\".",
    "audio_required": true
   },
   {

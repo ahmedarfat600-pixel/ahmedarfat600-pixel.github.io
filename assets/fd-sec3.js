@@ -27,7 +27,7 @@
   /* the data files are replaced in place, so they carry their own version: without it a pupil
      who has loaded the page once keeps the old JSON forever behind force-cache. Bump this line
      whenever a file is swapped. */
-  var DATA_V = '11';
+  var DATA_V = '12';
   function get(f) {
     return fetch('/' + f + '?v=' + DATA_V, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
@@ -147,9 +147,15 @@
         units.forEach(function (u) { (u.items || []).forEach(function (i) { all.push(i); }); });
         var withOpts = all.filter(function (i) { return i.options && i.options.length; }).length;
         var noAudio = all.filter(function (i) { return i.audio_required === true; }).length;
+        /* the audio items whose answer the book's own listening script gives: the number he
+           checks, so it sits on the page beside the others */
+        var audAns = all.filter(function (i) {
+          return i.audio_required === true && i.answer != null && i.answer !== '' && i.answer !== 'none' && i.answer_source !== 'none';
+        }).length;
         h2.textContent = 'كتاب الوزارة — ثالثة ثانوي عام · Term ' + ar(term);
         state.counts = ar(all.length) + ' سؤالًا · ' + ar(withOpts) + ' اختيار من متعدد' +
-          (noAudio ? ' · ' + ar(noAudio) + ' محتاجة التسجيل الصوتي' : '');
+          (noAudio ? ' · ' + ar(noAudio) + ' محتاجة التسجيل الصوتي' +
+            (audAns ? ' (منهم ' + ar(audAns) + ' معاهم إجابة)' : '') : '');
         para.textContent = state.counts;
         units.forEach(function (u, i) {
           var b = chip(unitLabel(u), COLORS[i % COLORS.length]);
