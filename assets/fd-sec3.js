@@ -435,7 +435,10 @@
       lines.forEach(function (x, i) {
         var seg = el('div', 'pp-seg');
         var p = document.createElement('p');
-        p.dir = 'ltr'; p.className = 'pp-p'; p.textContent = x;
+        p.dir = 'ltr'; p.className = 'pp-p';
+        /* a leading «|» is a column rule the OCR picked up, not a character the book prints in
+           the sentence; stripped at render only, the stored text is untouched */
+        p.textContent = String(x == null ? '' : x).replace(/^\|\s*/, '');
         seg.appendChild(p);
         var t2 = String(tr[i] || '').trim();
         if (t2) {

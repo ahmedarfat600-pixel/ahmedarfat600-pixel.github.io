@@ -1,7 +1,9 @@
-/* fd-sec3.css — ثالثة ثانوي عام.
-   This layer owns no styling. The page is the platform's own: section.fgroup, the clay heading,
-   the .hub-chips row, the .hub-sheet accordions, the .hub-q cards, and the .hub-subnav row the
-   prep grades carry. Every colour and shape comes from the app's tokens and the app's
-   stylesheet, so there is nothing to keep in step here and nothing to invert for dark mode.
-   The book card that used to live at the bottom of this page is gone: كتاب المعاصر is a tab in
-   that row now, so its four colour rules went with it. */
+/* 3ث layer — no colours and no shapes of its own: every rule on this page comes from the app's
+   stylesheet. This file exists for the one containment the page needs.
+
+   The audio engine parks 1px iframes at the end of the flow. On a tab whose last block is the
+   word grid, which ends flush with the right edge, those iframes tip the document 2px wider than
+   the screen; in RTL the browser then sits 1px off and the whole page twitches sideways on every
+   scroll. clip (not hidden) contains it without creating a scroll container or touching layout,
+   and the grade nav keeps its own horizontal scroll. */
+html, body { overflow-x: clip; }
