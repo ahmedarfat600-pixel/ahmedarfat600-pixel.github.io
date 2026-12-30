@@ -213,7 +213,7 @@
     box.appendChild(head);
     var cached = ls(K.ann, null);
     if (cached && cached.items) box.appendChild(newsBlock(cached.items));
-    else box.appendChild(el('p', 'fdp-note', 'بنحمّل الإعلانات...'));
+    else { var ph = el('div', 'fdp-news'); ph.appendChild(el('p', 'fdp-note', 'بنحمّل الإعلانات...')); box.appendChild(ph); }
     var anchor = host.querySelector('nav.hub-nav');
     if (anchor && anchor.nextSibling) host.insertBefore(box, anchor.nextSibling);
     else host.insertBefore(box, host.firstChild);
@@ -232,6 +232,7 @@
     if (!supported() || Notification.permission !== 'default') return;
     var asked = ls(K.asked, null);
     if (asked) return;
+    lset(K.asked, { at: Date.now(), result: 'shown' });
     if (ls(K.state, null) && ls(K.state, null).sub) return;
     var bar = el('div', 'fdp-bar');
     bar.appendChild(el('span', null, 'نفعّل الإشعارات؟ هنبعتلك مراجعة وإعلانات مهمة بس.'));
