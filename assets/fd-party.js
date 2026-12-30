@@ -21,19 +21,11 @@
   function muted() {
     try { return localStorage.getItem('fd-fx') === '0'; } catch (e) { return false; }
   }
-  function faceSvg(kind) {
-    var mouth = kind === 'right'
-      ? '<path d="M28 46q12 14 24 0" fill="none" stroke="#4b2e8f" stroke-width="5" stroke-linecap="round"/>'
-      : '<path d="M28 52q12 -12 24 0" fill="none" stroke="#4b2e8f" stroke-width="5" stroke-linecap="round"/>';
-    var eyes = kind === 'right'
-      ? '<circle cx="31" cy="34" r="4.5" fill="#4b2e8f"/><circle cx="49" cy="34" r="4.5" fill="#4b2e8f"/>'
-      : '<path d="M26 33q5 -5 10 0" fill="none" stroke="#4b2e8f" stroke-width="4" stroke-linecap="round"/><path d="M44 33q5 -5 10 0" fill="none" stroke="#4b2e8f" stroke-width="4" stroke-linecap="round"/>';
-    var cheeks = kind === 'right'
-      ? '<circle cx="21" cy="45" r="5" fill="#ffb3c7" opacity=".85"/><circle cx="59" cy="45" r="5" fill="#ffb3c7" opacity=".85"/>' : '';
-    return '<svg viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">' +
-      '<circle cx="40" cy="40" r="34" fill="#ffe9a8"/>' +
-      '<circle cx="40" cy="40" r="34" fill="none" stroke="#f0b429" stroke-width="3"/>' +
-      cheeks + eyes + mouth + '</svg>';
+  function faceImg(kind) {
+    var src = kind === 'right' ? '/assets/face/ahmed-happy.webp' : '/assets/face/ahmed-annoyed.webp';
+    return '<img src="' + src + '" width="96" height="96" alt="" ' +
+      'style="width:96px;height:96px;border-radius:50%;display:block;background:#fff;' +
+      'border:3px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.3)">';
   }
   function handsSvg() {
     return '<svg viewBox="0 0 80 40" width="80" height="40" aria-hidden="true">' +
@@ -133,7 +125,7 @@
     build();
     mode = kind;
     overlay.className = 'fd-party fd-party-' + kind;
-    face.innerHTML = faceSvg(kind);
+    face.innerHTML = faceImg(kind);
     hands.innerHTML = kind === 'right' ? handsSvg() : '';
     if (kind === 'right') {
       burst(innerWidth * 0.28, innerHeight * 0.3);
