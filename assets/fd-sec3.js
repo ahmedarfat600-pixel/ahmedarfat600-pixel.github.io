@@ -27,7 +27,7 @@
   /* the data files are replaced in place, so they carry their own version: without it a pupil
      who has loaded the page once keeps the old JSON forever behind force-cache. Bump this line
      whenever a file is swapped. */
-  var DATA_V = '10';
+  var DATA_V = '11';
   function get(f) {
     return fetch('/' + f + '?v=' + DATA_V, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }

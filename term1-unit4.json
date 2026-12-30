@@ -296,9 +296,9 @@
    "kind": "comprehension",
    "page": 58,
    "prompt": "Listen to the Podcast Clip on \"Saving the Whales\". What are the human-made dangers that threaten whales?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, on the podcast. The script is not printed in the book, so the answer cannot be proved from the text.",
+   "answer": "Noisy ship traffic that disrupts their communication, deadly fishing nets that trap them, and pollution that makes their migratory journeys more hazardous.",
+   "answer_source": "derived",
+   "note": "Listening question on the podcast clip, p.58. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Noisy ship traffic disrupts their communication, while deadly fishing nets trap them accidentally\". The next line adds \"Pollution makes their migratory journeys even more hazardous\".",
    "audio_required": true
   },
   {
@@ -315,9 +315,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 1. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"many species face critical threats\".",
    "audio_required": true
   },
   {
@@ -334,9 +334,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 2. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Using non-invasive drones, they track whale movements without disturbance\".",
    "audio_required": true
   },
   {
@@ -353,9 +353,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 3. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Whales play a vital role in our ecosystem\".",
    "audio_required": true
   },
   {
@@ -504,10 +504,10 @@
    "kind": "exercise",
    "page": 59,
    "prompt": "Whales are some of the ocean's most ............. creatures, known for their haunting songs and massive size.",
-   "answer": "magnificent",
+   "answer": "grand",
    "answer_source": "derived",
-   "note": "Exercise 5, fill in with words from the text. The word is fixed by the sentence.",
-   "audio_required": false
+   "note": "Exercise 5, blank 1. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Whales are some of the ocean's most grand creatures\". The word is numbered 1 in the panel. \"Magnificent\" also appears in the panel, but in a different sentence near the end (\"these magnificent animals\"), so it is not the word in this blank.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-e52",
@@ -519,9 +519,9 @@
    "kind": "exercise",
    "page": 59,
    "prompt": "Noisy ship traffic disrupts their ............. , while deadly fishing nets trap them accidentally.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The podcast script is not printed and more than one word fits this gap, so it is left unanswered rather than guessed.",
+   "answer": "communication",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 2. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Noisy ship traffic disrupts their communication\".",
    "audio_required": true
   },
   {
@@ -534,10 +534,10 @@
    "kind": "exercise",
    "page": 59,
    "prompt": "Dedicated scientists are working ............. to protect whales using non-invasive drones.",
-   "answer": "dedicated",
+   "answer": "tirelessly",
    "answer_source": "derived",
-   "note": "Exercise 5, fill in with words from the text. The word is fixed by the sentence.",
-   "audio_required": false
+   "note": "Exercise 5, blank 3. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Dedicated scientists are working tirelessly to protect them\".",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-e54",
@@ -549,9 +549,9 @@
    "kind": "exercise",
    "page": 59,
    "prompt": "Whales play a ............. role in our ecosystem, and their survival ensures healthier oceans for all.",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The podcast script is not printed and more than one word fits this gap, so it is left unanswered rather than guessed.",
+   "answer": "vital",
+   "answer_source": "derived",
+   "note": "Exercise 5, blank 4. Script: Gem 3ث 2027 listening text, whales panel (Gem p.139). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Whales play a vital role in our ecosystem\".",
    "audio_required": true
   },
   {
@@ -579,9 +579,9 @@
    "kind": "comprehension",
    "page": 60,
    "prompt": "What makes the underwater world mysterious?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "It is full of beauty and wonders, and it is a fascinating and little-known place.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 1. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"It's a fascinating and little-known place\".",
    "audio_required": true
   },
   {
@@ -594,9 +594,9 @@
    "kind": "comprehension",
    "page": 60,
    "prompt": "How do dolphins and whales communicate?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "Dolphins use high-pitched sounds to talk to one another, and whales sing long-distance songs that can travel for miles.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 2. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Dolphins use high-pitched sounds to talk to one another, and whales sing long-distance songs that can travel for miles\".",
    "audio_required": true
   },
   {
@@ -609,9 +609,9 @@
    "kind": "comprehension",
    "page": 60,
    "prompt": "What dangers are affecting marine life?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "Plastic-filled waters, overfishing and fast-rising temperatures; coral reefs are dying and sea animals are losing their safe spaces.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 3. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Plastic-filled waters, overfishing, and fast-rising temperatures damage marine life\".",
    "audio_required": true
   },
   {
@@ -624,9 +624,9 @@
    "kind": "comprehension",
    "page": 60,
    "prompt": "What actions are taken to protect oceans?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "Countries build protected marine areas, scientists study endangered species, and people are encouraged to use eco-friendly habits like recycling.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 4. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"countries build protected marine areas. Scientists study endangered species, and people are encouraged to use eco-friendly habits like recycling\".",
    "audio_required": true
   },
   {
@@ -639,9 +639,9 @@
    "kind": "comprehension",
    "page": 60,
    "prompt": "Why is cooperation important to save the seas?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "answer": "Because working together is what keeps the underwater world safe for future generations.",
+   "answer_source": "derived",
+   "note": "Exercise 1, question 5. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Working together, we can keep the underwater world safe for future generations\".",
    "audio_required": true
   },
   {
@@ -654,9 +654,9 @@
    "kind": "exercise",
    "page": 60,
    "prompt": "The underwater world is full of beauty and ............. .",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "wonders",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 1. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"The underwater world is full of beauty and wonders\".",
    "audio_required": true
   },
   {
@@ -669,9 +669,9 @@
    "kind": "exercise",
    "page": 60,
    "prompt": "Dolphins communicate with ............. .",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "high-pitched sounds",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 2. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Dolphins use high-pitched sounds to talk to one another\".",
    "audio_required": true
   },
   {
@@ -684,9 +684,9 @@
    "kind": "exercise",
    "page": 60,
    "prompt": "Some deep-sea creatures produce their own ............. .",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "answer": "light",
+   "answer_source": "derived",
+   "note": "Exercise 2, blank 3. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"some with light-producing bodies that help them find food\". The panel prints \"light-producing\"; the blank takes the first half of that word.",
    "audio_required": true
   },
   {
@@ -733,9 +733,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 1. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"the ocean is full of life, even more than the land we live on\". The statement says the sea has fewer species than the land.",
    "audio_required": true
   },
   {
@@ -752,9 +752,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 2. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"whales sing long-distance songs that can travel for miles\".",
    "audio_required": true
   },
   {
@@ -771,9 +771,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "True",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 3. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"Plastic-filled waters, overfishing, and fast-rising temperatures damage marine life\". The script words it as those three, not as \"pollution and climate change\"; the sense is the same.",
    "audio_required": true
   },
   {
@@ -790,9 +790,9 @@
     "True",
     "False"
    ],
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "answer": "False",
+   "answer_source": "derived",
+   "note": "Exercise 3, True/False item 4. Script: Gem 3ث 2027 listening text, underwater-world panel (Gem p.156). The ministry book prints no script; this answer rests on the Gem book's printed listening text, which is the same audio. The panel was read twice - my own OCR of the scan and a separate transcription - and the two reads agree word for word. Cue: \"countries build protected marine areas\". The statement says countries do nothing.",
    "audio_required": true
   },
   {
