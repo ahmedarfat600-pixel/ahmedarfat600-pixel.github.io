@@ -33,3 +33,6 @@ html.dark .fd-title-styled{background:linear-gradient(90deg,#c4b5fd,#f9a8d4,#fcd
 /* the app's dark theme inverts the whole page; the hero is drawn to be seen as it is,
    so it is inverted back - same trick the app already uses for photographs */
 html.dark .fd-hero{filter:invert(1) hue-rotate(180deg)}
+
+/* the description sentence sits under the banner, quiet, and never inside it */
+.fd-hero-desc{display:block!important;margin:6px 16px 10px!important;font-size:14px!important;line-height:1.6!important;opacity:.85;text-align:center}

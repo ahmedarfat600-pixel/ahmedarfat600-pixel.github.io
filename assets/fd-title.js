@@ -49,8 +49,10 @@ function dropPlainTitle(){
     if(t!=='ملعب الإنجليزي'&&t!=='ملعب الانجليزي')continue;
     var n=el.nextElementSibling;
     el.classList.add('fd-title-dupe');
+    /* Ahmed: the description sentence is the only place the home says what the platform is,
+       so it stays, under the banner rather than inside it. */
     if(n&&/^(P|SMALL|DIV|SPAN)$/.test(n.tagName)&&!n.querySelector('button,a,input')&&(n.textContent||'').trim().length<220){
-      n.classList.add('fd-title-dupe');
+      n.classList.add('fd-hero-desc');
     }
   }
 }
