@@ -52,6 +52,7 @@ fdfc599a29a18602af12f33914cd1eb1d5084c4fb03cf5a6819363078d9d843f  snapshots/2026
 7e85d2a00da8d418d0d29c1e929f1d9084ff98cb9a948743328059e9b9770982  snapshots/2026-12-30/data-notes/prim6-unit1-edition-evidence.md
 a11b047ca9bd1b987fde7616ca0f06f26f46bb4afe4a573065ac29072bbe067b  snapshots/2026-12-30/data-notes/word-boxes.md
 883f6fd2fd1d495daa78eba23531af2ba6da54e6dbb405f7905042a306cbbe2f  snapshots/2026-12-30/docs/duplicates-audit.json
+49d2f038ba0febb6348a959774fe72e6e32be0f23fb5d26a5e0dcc0dc229ecd8  snapshots/2026-12-30/docs/prim4-passages-inline.json
 dc2c69c3eaba85de7e1578686e50a9ec231f134f808b6af669c125d295f5ed45  snapshots/2026-12-30/duplicates-report.json
 2c5186c0f5b1622bd6662fc79559d3a0bafde02c2c5066474db854a1c4100600  snapshots/2026-12-30/elmoasser-bank-prim4.json
 dd74128c96cc8df7dad33117d4de25ff7a353b490d04811e41b46601160d7a20  snapshots/2026-12-30/elmoasser-conjugation-p6.json
@@ -86,7 +87,7 @@ b58792c7c71853a32aa0996ba6ae2d5efe230e2026c6e935562ab02c44338cac  snapshots/2026
 5365e67608008acc3d6b24df135e207a99011dcb6a88b83eb99e3b715c68eecc  snapshots/2026-12-30/elmoasser-questions-prep2.json
 ad6c3957a27aa65f5458fd60bc1d05d62c46a83dfe655d2c33ed91231b220745  snapshots/2026-12-30/elmoasser-questions-prep3.json
 c656235006d0b2a2d9d5900525e44322870d7f42a4a42455a0e93b89250b54b5  snapshots/2026-12-30/elmoasser-questions-prim4-pre.json
-b1bd3bf6135fe0d23d40afe8d69c887dcea8d6842eb55b2e3f8457a60b3f3cb7  snapshots/2026-12-30/elmoasser-questions-prim4.json
+89ba12b74adc1018efd976fa2584b9767265e59b4fbaf5febdf9f012dadcb379  snapshots/2026-12-30/elmoasser-questions-prim4.json
 44d275b0a6d7e1f2b1ca8c681a64f152b0eda5edd4dfe63d49f6264d606bf8a5  snapshots/2026-12-30/elmoasser-questions-prim5.json
 001047daf1efbd77408456553cf42990ce8af54b355ae91b8495757a0fc737be  snapshots/2026-12-30/elmoasser-reading-prep1-moasser.json
 f29d09be68f8ab7e0cd8c3b7252ade58d8e8f1d4f0758e47902cb24bf4c9e773  snapshots/2026-12-30/elmoasser-readingskill-prim5.json

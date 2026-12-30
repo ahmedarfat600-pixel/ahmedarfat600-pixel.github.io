@@ -2459,7 +2459,19 @@
 "sb": 72,
 "block": "Read the text and answer the questions: A. Choose the correct answer",
 "ln": 1,
-"section": "Lesson 1 SB, AB & Previous Exams"
+"section": "Lesson 1 SB, AB & Previous Exams",
+"passage": {
+"sb": "13",
+"t": "Helping the community",
+"x": [
+"My name is Farida.",
+"My sister Habiba and I like to help our community.",
+"Every Friday we clean trash from our street and plant trees in the park.",
+"Also, we feed dogs and cats in the streets.",
+"Our brother Ali likes to collect clothes and give them to poor people and help elderly people.",
+"When we all help, we make our community great."
+]
+}
 },
 {
 "u": 2,
@@ -3006,7 +3018,14 @@
 "sb": 78,
 "block": "Read the text and answer the questions: A. Choose the correct answer",
 "ln": 2,
-"section": "General Exercises on Lesson 2"
+"section": "General Exercises on Lesson 2",
+"passage": {
+"sb": "78",
+"t": "Trash in my neighborhood (General Exercises on Lesson 2 - Read the text and answer the questions)",
+"x": [
+"Trash is one of the biggest problems in my neighborhood. It is a very dangerous problem because it can make many people ill. This problem happens because people don't put trash in bins. They throw the trash on the ground so the streets look dirty. Solving this problem isn't easy. So my parents get together with our neighbors and find a solution to this problem. We will put bins everywhere."
+]
+}
 },
 {
 "u": 2,
@@ -3022,7 +3041,14 @@
 "sb": 78,
 "block": "Read the text and answer the questions: A. Choose the correct answer",
 "ln": 2,
-"section": "General Exercises on Lesson 2"
+"section": "General Exercises on Lesson 2",
+"passage": {
+"sb": "78",
+"t": "Trash in my neighborhood (General Exercises on Lesson 2 - Read the text and answer the questions)",
+"x": [
+"Trash is one of the biggest problems in my neighborhood. It is a very dangerous problem because it can make many people ill. This problem happens because people don't put trash in bins. They throw the trash on the ground so the streets look dirty. Solving this problem isn't easy. So my parents get together with our neighbors and find a solution to this problem. We will put bins everywhere."
+]
+}
 },
 {
 "u": 2,
@@ -3445,7 +3471,14 @@
 "block": "Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": 3,
 "section": "Lesson 3 SB, AB & Previous Exams",
-"note": "The set carries the printed exam tag [الغربية - زفتى ٢٠٢٦]."
+"note": "The set carries the printed exam tag [الغربية - زفتى ٢٠٢٦].",
+"passage": {
+"sb": "89",
+"t": "Northern Egypt and Southern Upper Egypt (SB, AB & Previous Exams - Read the text and answer the questions)",
+"x": [
+"Northern Egypt has the Delta with rice fields and factories. People wear modern clothes or traditional galabeyas. Southern Upper Egypt has sugar cane farms and hand-made carpets. Nubian villages have bright blue houses. Both regions share holidays and delicious food. Egyptians work hard, but always make time for family and celebrations. Their culture is old, but still strong today. Egyptians are always proud of their culture and traditions."
+]
+}
 },
 {
 "u": 2,
@@ -3462,7 +3495,14 @@
 "block": "Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": 3,
 "section": "Lesson 3 SB, AB & Previous Exams",
-"note": "The set carries the printed exam tag [الغربية - زفتى ٢٠٢٦]."
+"note": "The set carries the printed exam tag [الغربية - زفتى ٢٠٢٦].",
+"passage": {
+"sb": "89",
+"t": "Northern Egypt and Southern Upper Egypt (SB, AB & Previous Exams - Read the text and answer the questions)",
+"x": [
+"Northern Egypt has the Delta with rice fields and factories. People wear modern clothes or traditional galabeyas. Southern Upper Egypt has sugar cane farms and hand-made carpets. Nubian villages have bright blue houses. Both regions share holidays and delicious food. Egyptians work hard, but always make time for family and celebrations. Their culture is old, but still strong today. Egyptians are always proud of their culture and traditions."
+]
+}
 },
 {
 "u": 2,
@@ -4241,7 +4281,14 @@
 "block": "Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": null,
 "section": "Lessons 4&5 SB, AB & Previous Exams",
-"note": "The set carries the printed exam tag [كفر الشيخ - الرياض ٢٠٢٦]."
+"note": "The set carries the printed exam tag [كفر الشيخ - الرياض ٢٠٢٦].",
+"passage": {
+"sb": "96",
+"t": "Hana's grandpa and their neighborhood's history (SB, AB & Previous Exams - Read the text and answer the questions)",
+"x": [
+"Hana's grandpa told her about their neighborhood's history. Fifty years ago, it was very quiet. There were small houses with beautiful gardens. Instead of the big supermarkets, there was an old market with wooden stalls. People sold fresh vegetables and fruits every morning. Everyone knew their neighbors and children played safely in the streets."
+]
+}
 },
 {
 "u": 2,
@@ -4258,7 +4305,14 @@
 "block": "Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": null,
 "section": "Lessons 4&5 SB, AB & Previous Exams",
-"note": "The set carries the printed exam tag [كفر الشيخ - الرياض ٢٠٢٦]."
+"note": "The set carries the printed exam tag [كفر الشيخ - الرياض ٢٠٢٦].",
+"passage": {
+"sb": "96",
+"t": "Hana's grandpa and their neighborhood's history (SB, AB & Previous Exams - Read the text and answer the questions)",
+"x": [
+"Hana's grandpa told her about their neighborhood's history. Fifty years ago, it was very quiet. There were small houses with beautiful gardens. Instead of the big supermarkets, there was an old market with wooden stalls. People sold fresh vegetables and fruits every morning. Everyone knew their neighbors and children played safely in the streets."
+]
+}
 },
 {
 "u": 2,
@@ -5158,7 +5212,8 @@
 "sb": 106,
 "block": "Sample Test 3 - Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": null,
-"section": "Sample Test 3 on Unit 2"
+"section": "Sample Test 3 on Unit 2",
+"passage_missing": "106"
 },
 {
 "u": 2,
@@ -5174,7 +5229,8 @@
 "sb": 106,
 "block": "Sample Test 3 - Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": null,
-"section": "Sample Test 3 on Unit 2"
+"section": "Sample Test 3 on Unit 2",
+"passage_missing": "106"
 },
 {
 "u": 2,
@@ -5437,7 +5493,8 @@
 "block": "Sample Test 4 - Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": null,
 "section": "Sample Test 4 on Unit 2",
-"note": "The exercise carries the AB marker."
+"note": "The exercise carries the AB marker.",
+"passage_missing": "108"
 },
 {
 "u": 2,
@@ -5454,7 +5511,8 @@
 "block": "Sample Test 4 - Read the text and answer the questions: A. Choose the correct answer from a, b, c or d",
 "ln": null,
 "section": "Sample Test 4 on Unit 2",
-"note": "The exercise carries the AB marker."
+"note": "The exercise carries the AB marker.",
+"passage_missing": "108"
 },
 {
 "u": 2,
@@ -12331,41 +12389,7 @@
 "l": "2",
 "ln": 2,
 "section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
-"q": "My grandpa is the ............ person I know.",
-"o": [
-"wiser",
-"wiser than",
-"wisest",
-"wise"
-],
-"a": 2,
-"sb": 207,
-"mark": "book",
-"note": "SB item. Previous exam item. Printed exam tag: المنوفية - تلا ٢٠٢٦"
-},
-{
-"u": 5,
-"l": "2",
-"ln": 2,
-"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
-"q": "Ahmed told us the ............ story at the party.",
-"o": [
-"funniest",
-"funny",
-"funnier",
-"fun"
-],
-"a": 0,
-"sb": 207,
-"mark": "book",
-"note": "SB item. Previous exam item. Printed exam tag: الإسكندرية - العمرية ٢٠٢٦"
-},
-{
-"u": 5,
-"l": "2",
-"ln": 2,
-"section": "General Exercises on Lesson 2 - SB, AB & Previous Exams",
-"q": "Cheetahs are the ............ animal.",
+"q": "Cheetahs are the ............ animals.",
 "o": [
 "fast",
 "fastest",
@@ -12375,7 +12399,7 @@
 "a": 1,
 "sb": 207,
 "mark": "book",
-"note": "Previous exam item. Printed exam tag: الفيوم - إبشواي ٢٠٢٦"
+"note": "Previous exam item. Printed exam tag: الفيوم - إبشواي ٢٠٢٦ Stem corrected: plural subject takes a plural noun (was «animal»)."
 },
 {
 "u": 5,
@@ -13143,40 +13167,6 @@
 },
 {
 "u": 5,
-"l": "4-5",
-"ln": 4,
-"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams",
-"q": "The main idea of the text is about a ............ .",
-"o": [
-"nurse",
-"doctor",
-"firefighter",
-"teacher"
-],
-"a": 2,
-"sb": 220,
-"mark": "passage",
-"note": "SB item; reading passage item A"
-},
-{
-"u": 5,
-"l": "4-5",
-"ln": 4,
-"section": "General Exercises on Lessons 4&5 - SB, AB & Previous Exams",
-"q": "Omar uses a long water ............ to stop fires.",
-"o": [
-"truck",
-"ladder",
-"helmet",
-"hose"
-],
-"a": 3,
-"sb": 220,
-"mark": "passage",
-"note": "SB item; reading passage item A"
-},
-{
-"u": 5,
 "l": "0",
 "ln": null,
 "section": "Accumulative Dictation",
@@ -13516,22 +13506,6 @@
 "sb": 231,
 "mark": "book",
 "note": "Printed 231 Sample Test 10, exercise 2, item 2; the printed source tag beside it is AB."
-},
-{
-"u": 5,
-"l": "review",
-"section": "Sample Test 10 on Unit 5 - Choose the correct answer",
-"q": "A/An ............ works in a school and teaches lessons.",
-"o": [
-"engineer",
-"nurse",
-"teacher",
-"firefighter"
-],
-"a": 2,
-"sb": 231,
-"mark": "book",
-"note": "Printed 231 Sample Test 10, exercise 2, item 3; the printed source tag beside it is SB."
 },
 {
 "u": 5,
@@ -14116,70 +14090,6 @@
 "sb": 234,
 "mark": "passage",
 "note": "Printed 234 exercise 5 B, item 5, on the Mazen text."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Wanda always wore the same faded blue ............ every day.",
-"o": [
-"dress",
-"closet",
-"letter",
-"drawing"
-],
-"a": 0,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 1."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Miss Mason will choose one boy and one girl as ............ in the competition.",
-"o": [
-"walls",
-"medals",
-"winners",
-"playgrounds"
-],
-"a": 2,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 2."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Wanda drew and ............ all the drawings in the competition.",
-"o": [
-"moved",
-"sang",
-"spoke",
-"signed"
-],
-"a": 3,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 3."
-},
-{
-"u": 6,
-"l": "story",
-"section": "General Exercises on the story - Read and circle the correct answer",
-"q": "Peggy and Maddie wrote a ............ to Wanda to apologize.",
-"o": [
-"behavior",
-"letter",
-"dream",
-"closet"
-],
-"a": 1,
-"sb": 243,
-"mark": "book",
-"note": "Printed 243 exercise 1, item 4."
 },
 {
 "u": 6,
@@ -15310,25 +15220,6 @@
 "note": "Homework Notebook, printed 248, block WEEKS 5&6, printed heading WEEK 6. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
 },
 {
-"u": 2,
-"l": "0",
-"q": "I ............ trash from the garden.",
-"o": [
-"help",
-"collect",
-"play",
-"plant"
-],
-"a": 1,
-"sb": "249",
-"section": "Weekly Assessments - Week 7",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 249",
-"note": "Homework Notebook, printed 249, block WEEKS 7&8, printed heading WEEK 7. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
 "u": 3,
 "l": "0",
 "q": "The ............ is black and white. It has a striped coat.",
@@ -15502,44 +15393,6 @@
 {
 "u": 6,
 "l": "0",
-"q": "Peggy and Maddie wrote a ............ to Wanda to apologize.",
-"o": [
-"behavior",
-"letter",
-"dream",
-"closet"
-],
-"a": 1,
-"sb": "249",
-"section": "Weekly Assessments - Week 12",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 249",
-"note": "Homework Notebook, printed 249, block WEEKS 11&12, printed heading WEEK 12. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 6,
-"l": "0",
-"q": "Wanda always wore the same faded blue ............ every day.",
-"o": [
-"dress",
-"closet",
-"letter",
-"drawing"
-],
-"a": 0,
-"sb": "249",
-"section": "Weekly Assessments - Week 12",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 249",
-"note": "Homework Notebook, printed 249, block WEEKS 11&12, printed heading WEEK 12. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 6,
-"l": "0",
 "q": "Miss Mason will choose one boy and one girl as ............ in the competition.",
 "o": [
 "trees",
@@ -15548,25 +15401,6 @@
 "leaves"
 ],
 "a": 1,
-"sb": "250",
-"section": "Weekly Assessments - Week 13",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 250",
-"note": "Homework Notebook, printed 250, block WEEKS 13&14, printed heading WEEK 13. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 6,
-"l": "0",
-"q": "Wanda drew and ............ all the drawings in the competition.",
-"o": [
-"moved",
-"sang",
-"spoke",
-"signed"
-],
-"a": 3,
 "sb": "250",
 "section": "Weekly Assessments - Week 13",
 "ln": null,
@@ -15612,25 +15446,6 @@
 "mark": "determinate",
 "source": "printed 250",
 "note": "Homework Notebook, printed 250, block WEEKS 13&14, printed heading WEEK 14. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
-},
-{
-"u": 5,
-"l": "0",
-"q": "A/An ............ works in a school and teaches lessons.",
-"o": [
-"engineer",
-"nurse",
-"teacher",
-"firefighter"
-],
-"a": 2,
-"sb": "250",
-"section": "Weekly Assessments - Week 15",
-"ln": null,
-"tag": "Homework Notebook - Weekly Assessments",
-"mark": "determinate",
-"source": "printed 250",
-"note": "Homework Notebook, printed 250, block WEEKS 15&16, printed heading WEEK 15. u set from the unit the sentence revises. The notebook prints no answer key; the key is the option the sentence fixes."
 },
 {
 "u": 4,
@@ -16338,25 +16153,6 @@
 {
 "u": 4,
 "l": "0",
-"q": "The dog was ............ the chair.",
-"o": [
-"in",
-"next",
-"front",
-"behind"
-],
-"a": 3,
-"sb": "257",
-"section": "November Monthly Assessments - General Exercises - Model 3",
-"ln": null,
-"tag": "Homework Notebook - Monthly Assessments",
-"mark": "determinate",
-"source": "printed 257",
-"note": "Homework Notebook, printed 257, November Month, Model 3, item 3. u set from the unit the sentence revises. The notebook prints no answer key; the answer is the one the sentence or text fixes."
-},
-{
-"u": 4,
-"l": "0",
 "q": "We went to Khan Al-Khalili ............ to buy gifts.",
 "o": [
 "Museum",
@@ -17042,28 +16838,6 @@
 {
 "u": 2,
 "l": "0",
-"q": "They .......",
-"o": [
-"volunteer",
-"plant",
-"trash",
-"collect"
-],
-"a": 1,
-"sb": "254",
-"section": "October Monthly Assessments - General Exercises - Model 6",
-"ln": null,
-"tag": "Homework Notebook - Monthly Assessments",
-"mark": "determinate",
-"source": "printed 254",
-"block": "Read and complete the text with the words in the box (collect - feed - volunteer - trash - plant)",
-"g": 2,
-"of": 4,
-"note": "Homework Notebook, printed 254, Model 6, gap [2] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
-},
-{
-"u": 2,
-"l": "0",
 "q": "They clean .......",
 "o": [
 "volunteer",
@@ -17082,28 +16856,6 @@
 "g": 3,
 "of": 4,
 "note": "Homework Notebook, printed 254, Model 6, gap [3] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
-},
-{
-"u": 2,
-"l": "0",
-"q": "They .......",
-"o": [
-"volunteer",
-"plant",
-"trash",
-"collect"
-],
-"a": 3,
-"sb": "254",
-"section": "October Monthly Assessments - General Exercises - Model 6",
-"ln": null,
-"tag": "Homework Notebook - Monthly Assessments",
-"mark": "determinate",
-"source": "printed 254",
-"block": "Read and complete the text with the words in the box (collect - feed - volunteer - trash - plant)",
-"g": 4,
-"of": 4,
-"note": "Homework Notebook, printed 254, Model 6, gap [4] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
 },
 {
 "u": 1,
@@ -23871,45 +23623,6 @@
 "sb": 112,
 "section": "General Exercises on the story - Answer the following questions",
 "type": "short",
-"q": "Story elements: Setting",
-"o": [],
-"a": "The school",
-"note": "answer from the printed classroom picture and the story in this unit",
-"tag": "Look and complete the mind map. · MB112",
-"src": "w:MB112"
-},
-{
-"u": 6,
-"l": "Review 2",
-"sb": 112,
-"section": "General Exercises on the story - Answer the following questions",
-"type": "short",
-"q": "Story elements: Characters",
-"o": [],
-"a": "Wanda, Peggy, Maddie, Miss Mason",
-"note": "answer from the printed classroom picture and the story in this unit",
-"tag": "Look and complete the mind map. · MB112",
-"src": "w:MB112"
-},
-{
-"u": 6,
-"l": "Review 2",
-"sb": 112,
-"section": "General Exercises on the story - Answer the following questions",
-"type": "short",
-"q": "Story elements: Moral",
-"o": [],
-"a": "We shouldn't judge others by their appearance.",
-"note": "answer from the printed classroom picture and the story in this unit",
-"tag": "Look and complete the mind map. · MB112",
-"src": "w:MB112"
-},
-{
-"u": 6,
-"l": "Review 2",
-"sb": 112,
-"section": "General Exercises on the story - Answer the following questions",
-"type": "short",
 "q": "Write a new ending for the story. (printed opening: Wanda's family didn't move to the big city.)",
 "o": [],
 "a": null,
@@ -25094,5 +24807,49 @@
 "note": "answer from the printed picture and the numbered words at the top of the exercise",
 "tag": "Read, look, and number. · MB93",
 "src": "w:MB93"
+},
+{
+"u": 2,
+"l": "0",
+"q": "They .......",
+"o": [
+"volunteer",
+"plant",
+"trash",
+"collect"
+],
+"a": 1,
+"sb": "254",
+"section": "October Monthly Assessments - General Exercises - Model 6",
+"ln": null,
+"tag": "Homework Notebook - Monthly Assessments",
+"mark": "determinate",
+"source": "printed 254",
+"block": "Read and complete the text with the words in the box (collect - feed - volunteer - trash - plant)",
+"g": 2,
+"of": 4,
+"note": "Homework Notebook, printed 254, Model 6, gap [2] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
+},
+{
+"u": 2,
+"l": "0",
+"q": "They .......",
+"o": [
+"volunteer",
+"plant",
+"trash",
+"collect"
+],
+"a": 3,
+"sb": "254",
+"section": "October Monthly Assessments - General Exercises - Model 6",
+"ln": null,
+"tag": "Homework Notebook - Monthly Assessments",
+"mark": "determinate",
+"source": "printed 254",
+"block": "Read and complete the text with the words in the box (collect - feed - volunteer - trash - plant)",
+"g": 4,
+"of": 4,
+"note": "Homework Notebook, printed 254, Model 6, gap [4] of 4; the box prints five words, one is extra (feed). The notebook prints no answer key; the answer is the one the sentence or text fixes. Printed governorate tag at the foot of the model box: (القرية - طنطا)."
 }
 ]
