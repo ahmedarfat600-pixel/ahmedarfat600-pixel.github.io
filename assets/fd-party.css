@@ -6,7 +6,7 @@
 .fd-party-face{animation:fd-party-pop .5s cubic-bezier(.2,1.5,.5,1) both}
 .fd-party-wrong .fd-party-face{animation:fd-party-sag .6s ease-out both}
 .fd-party-hands{display:flex;justify-content:center}
-.fd-party-hands svg{width:160px;height:80px}
+.fd-party-hands svg{width:128px;height:64px}
 .fd-party-hands svg .fd-p-hl{animation:fd-party-clap .26s ease-in-out 0s 6 alternate;transform-origin:52px 56px}
 .fd-party-hands svg .fd-p-hr{animation:fd-party-clap2 .26s ease-in-out 0s 6 alternate;transform-origin:108px 56px}
 @keyframes fd-party-pop{0%{transform:translateX(-50%) scale(.2) rotate(-12deg);opacity:0}55%{transform:translateX(-50%) scale(1.14) rotate(4deg);opacity:1}100%{transform:translateX(-50%) scale(1) rotate(0)}}

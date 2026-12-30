@@ -16,3 +16,8 @@ img[width][height]{height:auto}
   html.on-home .hub-tile span{font-size:14px;line-height:1.55}
   html.on-home .hub-tile:last-child:nth-child(odd){grid-column:1/-1;min-height:120px}
 }
+
+/* v254: the install button sat on top of the last grade card and the word-of-the-day card.
+   On the home screen it sits in the page instead, so nothing is ever under it. */
+html.on-home .dl-link{position:static!important;inset:auto!important;margin:16px auto 22px!important;max-width:320px;display:flex!important}
+html.on-home .dl-link+.dl-link{display:none!important}

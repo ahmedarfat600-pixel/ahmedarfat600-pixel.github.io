@@ -23,8 +23,8 @@
   }
   function faceImg(kind) {
     var src = kind === 'right' ? '/assets/face/ahmed-happy.webp' : '/assets/face/ahmed-annoyed.webp';
-    return '<img src="' + src + '" width="96" height="96" alt="" ' +
-      'style="width:96px;height:96px;border-radius:50%;display:block;background:#fff;' +
+    return '<img src="' + src + '" width="76" height="76" alt="" ' +
+      'style="width:76px;height:76px;border-radius:50%;display:block;background:#fff;' +
       'border:3px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.3)">';
   }
   function handsSvg() {
@@ -46,14 +46,23 @@
       '<g transform="translate(160,0) scale(-1,1)">' + hand('r') + '</g></svg>';
   }
 
+  function faceTop() {
+    var bottom = 0, rows = document.querySelectorAll('.hub-chips, .hub-subnav, .fd-nav, .hub-unit');
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i].getBoundingClientRect();
+      if (r.height && r.bottom > bottom && r.top < innerHeight * 0.7) bottom = r.bottom;
+    }
+    var t = bottom ? bottom + 10 : innerHeight * 0.4;
+    return Math.round(Math.min(Math.max(t, 130), innerHeight * 0.52));
+  }
   function build() {
     if (overlay) return;
     overlay = node('div', 'fd-party', 'position:fixed;inset:0;z-index:2147482000;pointer-events:none;overflow:hidden');
     canvas = node('canvas', null, 'position:absolute;inset:0;width:100%;height:100%;display:block');
     overlay.appendChild(canvas);
-    face = node('div', 'fd-party-face', 'position:absolute;left:50%;top:33%;transform:translateX(-50%);filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))');
+    face = node('div', 'fd-party-face', 'position:absolute;left:50%;top:' + faceTop() + 'px;transform:translateX(-50%);filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))');
     overlay.appendChild(face);
-    hands = node('div', 'fd-party-hands', 'position:absolute;left:50%;top:calc(33% + 104px);transform:translateX(-50%)');
+    hands = node('div', 'fd-party-hands', 'position:absolute;left:50%;top:' + (faceTop() + 108) + 'px;transform:translateX(-50%)');
     overlay.appendChild(hands);
     document.body.appendChild(overlay);
     dpr = Math.min(2, window.devicePixelRatio || 1);
@@ -164,6 +173,14 @@
   // the fx layer already decides what counts as a right or a wrong answer on every
   // surface; it publishes each one through window.__onFx, and this is the listener.
   window.__onFx = function (k) {
-    try { if (k === 'ok' || k === 'win') fire('right'); else if (k === 'bad') fire('wrong'); } catch (e) {}
+    var right = k === 'ok' || k === 'win', wrong = k === 'bad';
+    if (!right && !wrong) return;
+    var state = right ? 'ok' : 'bad';
+    try { fire(right ? 'right' : 'wrong'); } catch (e) {}
+    // the app's own encouragement toast, with a line from its own bank, so every
+    // surface that scores an answer shows his face and a line he has not just seen
+    try {
+      if (window.__fdjy && window.__fdjypick) window.__fdjy(state, window.__fdjypick(state));
+    } catch (e) {}
   };
 })();
