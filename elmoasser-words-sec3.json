@@ -56,7 +56,7 @@
 "sb": "28",
 "word": "collapse(d)",
 "pos": "(n - v)",
-"ar": "الانهيار - ينهار / ينهاوي",
+"ar": "انهيار - ينهار / يتهاوى",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -586,7 +586,7 @@
 "sb": "29",
 "word": "recover(ed)",
 "pos": "(v)",
-"ar": "يتعافى - يستيقظ",
+"ar": "يتعافى - يستفيق",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -686,7 +686,7 @@
 "sb": "29",
 "word": "sharp",
 "pos": "(adj)",
-"ar": "حاد - قاس - لامع",
+"ar": "حاد - قاس - لماح",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -1087,7 +1087,8 @@
 "word": "rewarding",
 "pos": "(adj)",
 "ar": "مجز / مرض",
-"src": "El-Moasser 3 Sec - 2027 T1"
+"src": "El-Moasser 3 Sec - 2027 T1",
+"note": "الكتاب يطبعها في هذه الصفحة «مجز / مرض» بينما يطبع في ص33 «مرضي - مجزي»؛ نُقلت كما هي دون تصحيح"
 },
 {
 "u": 1,
@@ -1431,6 +1432,28 @@
 },
 {
 "u": 1,
+"l": "1-2",
+"section": "Key Idioms",
+"sb": "57",
+"word": "pale as a ghost",
+"pos": "(idiom)",
+"ar": "شديد الشحوب / باهت (من الخوف أو المرض أو الإحباط ...)",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "= Extremely pale, usually because of fear, shock, or illness. e.g. When my team received a goal in the last minute, I turned pale as a ghost."
+},
+{
+"u": 1,
+"l": "1-2",
+"section": "Key Idioms",
+"sb": "57",
+"word": "rain cats and dogs",
+"pos": "(idiom)",
+"ar": "تمطر بغزارة",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "= To rain very heavily. e.g. It was raining cats and dogs, so the exam was postponed."
+},
+{
+"u": 1,
 "l": "3-4",
 "section": "Verb + Prepositions",
 "sb": "62",
@@ -1546,7 +1569,7 @@
 "sb": "62",
 "word": "groan",
 "pos": "(v)",
-"ar": "يَتوجع (دهشة)",
+"ar": "يتأوه (دهشة)",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -2807,7 +2830,7 @@
 "sb": "94",
 "word": "automation",
 "pos": "(n)",
-"ar": "الميكنة (الأتمتة) | manual labor, handwork",
+"ar": "الميكنة (الأتمتة) (عكس: عمل يدوي) | manual labor, handwork",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -2817,7 +2840,7 @@
 "sb": "94",
 "word": "enhance(d)",
 "pos": "(v)",
-"ar": "يحسن | weaken, worsen",
+"ar": "يحسن (عكس: يضعف - يزيد سوء) | weaken, worsen",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -2827,7 +2850,7 @@
 "sb": "94",
 "word": "offline",
 "pos": "(adj)",
-"ar": "غير متصل | online, connected, linked",
+"ar": "غير متصل (عكس: متصل) | online, connected, linked",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -2837,7 +2860,7 @@
 "sb": "94",
 "word": "sophisticated",
 "pos": "(adj)",
-"ar": "متطور - دقيق | simple, primitive",
+"ar": "متطور - دقيق (عكس: بسيط - بدائي) | simple, primitive",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -4147,7 +4170,17 @@
 "sb": "122",
 "word": "application",
 "pos": "(n)",
-"ar": "استمارة / تطبيق (تنفيذ)",
+"ar": "استمارة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "4-5",
+"section": "Clear the confusion",
+"sb": "122",
+"word": "application",
+"pos": "(n)",
+"ar": "تطبيق (تنفيذ)",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -4187,7 +4220,17 @@
 "sb": "122",
 "word": "medicine",
 "pos": "(n)",
-"ar": "علم الطب / دواء",
+"ar": "علم الطب",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "4-5",
+"section": "Clear the confusion",
+"sb": "122",
+"word": "medicine",
+"pos": "(n)",
+"ar": "دواء",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -4411,6 +4454,46 @@
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
+"u": 2,
+"l": "4-5",
+"section": "Key Vocabulary",
+"sb": "137",
+"word": "adopt",
+"pos": "",
+"ar": "يتبنى",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "4-5",
+"section": "Key Vocabulary",
+"sb": "137",
+"word": "cotton gins",
+"pos": "",
+"ar": "محالج القطن",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "4-5",
+"section": "Key Vocabulary",
+"sb": "137",
+"word": "artifacts",
+"pos": "",
+"ar": "قطع أثرية",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "4-5",
+"section": "Key Vocabulary",
+"sb": "137",
+"word": "revolutionized",
+"pos": "(v)",
+"ar": "أحدث ثورة في",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
 "u": 3,
 "l": "1-2",
 "section": "Definitions",
@@ -4593,7 +4676,7 @@
 "sb": "158",
 "word": "emphasize",
 "pos": "(v)",
-"ar": "يؤكد",
+"ar": "يؤكد (عكس: يقلل من أهمية - يحط من قدر - يتجاهل)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "understate, downplay, minimize, ignore"
 },
@@ -4604,7 +4687,7 @@
 "sb": "158",
 "word": "equity",
 "pos": "(n)",
-"ar": "مساواة",
+"ar": "مساواة (عكس: عدم مساواة - ظلم)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "inequality, injustice"
 },
@@ -4615,7 +4698,7 @@
 "sb": "158",
 "word": "extreme",
 "pos": "(adj)",
-"ar": "متطرف",
+"ar": "متطرف (عكس: معتدل - خفيف)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "moderate, mild"
 },
@@ -4626,7 +4709,7 @@
 "sb": "158",
 "word": "marginalized",
 "pos": "(adj)",
-"ar": "مهمش / مهمل",
+"ar": "مهمش / مهمل (عكس: مشمول - ممكن - مقبول - مركز)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "included, empowered, accepted, focused"
 },
@@ -4637,7 +4720,7 @@
 "sb": "158",
 "word": "pessimistic",
 "pos": "(adj)",
-"ar": "متشائم",
+"ar": "متشائم (عكس: متفائل - متطلع - إيجابي - واثق)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "optimistic, hopeful, positive, confident"
 },
@@ -4648,7 +4731,7 @@
 "sb": "158",
 "word": "profound",
 "pos": "(adj)",
-"ar": "عميق / خطير",
+"ar": "عميق / خطير (عكس: سطحي - تافه)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "superficial, trivial"
 },
@@ -4659,7 +4742,7 @@
 "sb": "158",
 "word": "scorching hot",
 "pos": "(adj)",
-"ar": "شديد",
+"ar": "شديد (عكس: متجمد - بارد)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "freezing, chilly"
 },
@@ -4670,7 +4753,7 @@
 "sb": "158",
 "word": "tangible",
 "pos": "(adj)",
-"ar": "ملموس",
+"ar": "ملموس (عكس: غير ملموس - مجرد - نظري - خفي - غير واضح)",
 "src": "El-Moasser 3 Sec - 2027 T1",
 "def": "intangible, abstract, theoretical, invisible, vague"
 },
@@ -5444,9 +5527,9 @@
 "l": "1-2",
 "section": "Reading Text",
 "sb": "99",
-"word": "modern",
-"pos": "(adj)",
-"ar": "عصري - حديثة",
+"word": "era",
+"pos": "(n)",
+"ar": "عصر - حقبة",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -5487,6 +5570,96 @@
 "word": "machinery",
 "pos": "(n)",
 "ar": "آلات",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "cotton gins",
+"pos": "(n)",
+"ar": "محلج القطن",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "revolutionized",
+"pos": "(v)",
+"ar": "يحدث تغييرا جذريا",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "agriculture",
+"pos": "(n)",
+"ar": "الزراعة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "transportation",
+"pos": "(n)",
+"ar": "النقل",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "smooth",
+"pos": "(adj)",
+"ar": "سلس - سهل",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "traditional crafts",
+"pos": "(n)",
+"ar": "حرفة - مهن",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "disappeared",
+"pos": "(v)",
+"ar": "يختفي",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "adopt",
+"pos": "(v)",
+"ar": "يتبنى",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Reading Text",
+"sb": "100",
+"word": "computerized",
+"pos": "(adj)",
+"ar": "ينفذ باستخدام الكمبيوتر",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -5686,7 +5859,7 @@
 "sb": "40",
 "word": "reflects on",
 "pos": "(v phr)",
-"ar": "يتأمل - يمعل التفكير في",
+"ar": "يتأمل - يعمن التفكير في",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -6121,7 +6294,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "124",
 "word": "daily routines",
@@ -6131,7 +6304,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "124",
 "word": "influence",
@@ -6141,7 +6314,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "124",
 "word": "alarm clock",
@@ -6151,7 +6324,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "124",
 "word": "kettle",
@@ -6161,7 +6334,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "124",
 "word": "powered by",
@@ -6171,7 +6344,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "124",
 "word": "imagine",
@@ -6181,7 +6354,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "household",
@@ -6191,7 +6364,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "appliances",
@@ -6201,7 +6374,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "vacuum cleaners",
@@ -6211,7 +6384,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "chores",
@@ -6221,7 +6394,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "recent",
@@ -6231,7 +6404,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "shaped",
@@ -6241,7 +6414,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "keep us entertained",
@@ -6251,7 +6424,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "workplace",
@@ -6261,7 +6434,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "accurately",
@@ -6271,7 +6444,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "documents",
@@ -6281,7 +6454,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "meetings",
@@ -6291,7 +6464,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "pack",
@@ -6301,7 +6474,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "products",
@@ -6311,7 +6484,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "production",
@@ -6321,7 +6494,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "doubled",
@@ -6331,17 +6504,18 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "automated",
 "pos": "(adj)",
 "ar": "آلي - ممكن",
-"src": "El-Moasser 3 Sec - 2027 T1"
+"src": "El-Moasser 3 Sec - 2027 T1",
+"note": "الكتاب يطبع المعنى بهذه الصيغة؛ نُقل كما هو دون تصحيح (آلي - ممكن)"
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "monitored",
@@ -6351,7 +6525,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "Smartwatches",
@@ -6361,7 +6535,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "track",
@@ -6371,7 +6545,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "rate",
@@ -6381,7 +6555,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "scanners",
@@ -6391,7 +6565,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "detect",
@@ -6401,7 +6575,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "treatments",
@@ -6411,7 +6585,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "valuable",
@@ -6421,7 +6595,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "challenges",
@@ -6431,7 +6605,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "instant",
@@ -6441,7 +6615,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "interactive",
@@ -6451,7 +6625,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "distraction",
@@ -6461,7 +6635,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "disrupt",
@@ -6471,7 +6645,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "potential",
@@ -6481,7 +6655,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "benefits",
@@ -6491,7 +6665,7 @@
 },
 {
 "u": 2,
-"l": "1-2",
+"l": "4-5",
 "section": "Reading Text",
 "sb": "125",
 "word": "drawbacks",
@@ -6797,6 +6971,16 @@
 "word": "updated",
 "pos": "(adj)",
 "ar": "محدد",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 2,
+"l": "1-2",
+"section": "Listening Text",
+"sb": "100",
+"word": "versions",
+"pos": "(n)",
+"ar": "نسخ - إصدارات",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -7867,7 +8051,8 @@
 "word": "reverse(d)",
 "pos": "(v)",
 "ar": "يعكس / يبلغ",
-"src": "El-Moasser 3 Sec - 2027 T1"
+"src": "El-Moasser 3 Sec - 2027 T1",
+"note": "الكتاب يطبع المعنى بهذه الصيغة؛ نُقل كما هو دون تصحيح (يعكس / يبلغ)"
 },
 {
 "u": 3,
@@ -8003,7 +8188,8 @@
 "pos": "(v)",
 "ar": "يشير - يشير إلى",
 "def": "to show, point out, or make something clear or known",
-"src": "El-Moasser 3 Sec - 2027 T1"
+"src": "El-Moasser 3 Sec - 2027 T1",
+"note": "الكتاب يطبع المعنى بهذه الصيغة؛ نُقل كما هو دون تصحيح (يشير - يشير إلى)"
 },
 {
 "u": 3,
@@ -8199,7 +8385,7 @@
 "sb": "180",
 "word": "accompanied",
 "pos": "(adj)",
-"ar": "مصحوب بـ",
+"ar": "مصحوب بـ (عكس: وحيد - بمفرده)",
 "def": "alone, lonely, unaccompanied, solo",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8210,7 +8396,7 @@
 "sb": "180",
 "word": "exposed",
 "pos": "(adj)",
-"ar": "مكشوف - معرض للخطر",
+"ar": "مكشوف - معرض للخطر (عكس: محمي - آمن - مستور)",
 "def": "protected, safe, sheltered",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8221,7 +8407,7 @@
 "sb": "180",
 "word": "implement",
 "pos": "(v)",
-"ar": "يطبق - ينفذ",
+"ar": "يطبق - ينفذ (عكس: يتجاهل - يترك - يهمل - يلغي)",
 "def": "ignore, abandon, neglect, cancel",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8232,7 +8418,7 @@
 "sb": "180",
 "word": "intensify",
 "pos": "(v)",
-"ar": "يشتد - يشدّد",
+"ar": "يشتد - يشدّد (عكس: يضعف - يقلل - ينقص - يسهل)",
 "def": "weaken, reduce, decrease, ease",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8243,7 +8429,7 @@
 "sb": "180",
 "word": "large-scale",
 "pos": "(adj)",
-"ar": "على نطاق واسع",
+"ar": "على نطاق واسع (عكس: صغير الحجم - ثانوي - محدود)",
 "def": "small-scale, minor, limited",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8254,7 +8440,7 @@
 "sb": "180",
 "word": "expansion",
 "pos": "(n)",
-"ar": "تمدد",
+"ar": "تمدد (عكس: تقلص - انكماش)",
 "def": "reduction, contraction",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8265,7 +8451,7 @@
 "sb": "180",
 "word": "indicate(d)",
 "pos": "(v)",
-"ar": "يوضح - يشير إلى",
+"ar": "يوضح - يشير إلى (عكس: يخفي)",
 "def": "hide, obscure, deny",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8276,7 +8462,7 @@
 "sb": "180",
 "word": "mitigate(d)",
 "pos": "(v)",
-"ar": "يخفف",
+"ar": "يخفف (عكس: يفاقم)",
 "def": "worsen, intensify, aggravate",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -8287,7 +8473,7 @@
 "sb": "180",
 "word": "potential",
 "pos": "(adj)",
-"ar": "محتمل",
+"ar": "محتمل (عكس: حقيقي - مؤكد - مثبت)",
 "def": "actual, real, certain, definite, confirmed",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
@@ -9400,7 +9586,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Coral Reefs, pp. 233-234",
 "sb": "233",
-"word": "agile",
+"word": "graceful",
 "pos": "",
 "ar": "رشيق",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9420,7 +9606,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Coral Reefs, pp. 233-234",
 "sb": "233",
-"word": "form",
+"word": "pose",
 "pos": "",
 "ar": "يشكل",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9430,7 +9616,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Coral Reefs, pp. 233-234",
 "sb": "233",
-"word": "movement",
+"word": "motion",
 "pos": "",
 "ar": "حركة",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9470,7 +9656,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Coral Reefs, pp. 233-234",
 "sb": "234",
-"word": "undermine",
+"word": "underestimate",
 "pos": "",
 "ar": "يقلل من شأن",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9480,7 +9666,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Coral Reefs, pp. 233-234",
 "sb": "234",
-"word": "invaluable",
+"word": "priceless",
 "pos": "",
 "ar": "لا يقدر بثمن",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9500,7 +9686,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Saving the Whales, p. 234",
 "sb": "234",
-"word": "mighty",
+"word": "grand",
 "pos": "",
 "ar": "عظيمة / كبيرة",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9510,7 +9696,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Saving the Whales, p. 234",
 "sb": "234",
-"word": "moving",
+"word": "haunting",
 "pos": "",
 "ar": "مؤثرة",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9520,7 +9706,7 @@
 "l": "1-2",
 "section": "Reading text glossary - Saving the Whales, p. 234",
 "sb": "234",
-"word": "interfere with",
+"word": "disrupts",
 "pos": "",
 "ar": "يشوش على - يقطع",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9600,7 +9786,7 @@
 "l": "1-2",
 "section": "Reading text glossary - The Underwater World, p. 235",
 "sb": "235",
-"word": "unexplored",
+"word": "little-known place",
 "pos": "",
 "ar": "مكان غير معروف",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9620,7 +9806,7 @@
 "l": "1-2",
 "section": "Reading text glossary - The Underwater World, p. 235",
 "sb": "235",
-"word": "vibrant coral reefs",
+"word": "brightly-colored corals",
 "pos": "",
 "ar": "شعاب مرجانية زاهية الألوان",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9630,7 +9816,7 @@
 "l": "1-2",
 "section": "Reading text glossary - The Underwater World, p. 235",
 "sb": "235",
-"word": "strange-shaped plants",
+"word": "strange-looking",
 "pos": "",
 "ar": "نباتات غريبة الشكل",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9680,7 +9866,7 @@
 "l": "1-2",
 "section": "Reading text glossary - The Underwater World, p. 235",
 "sb": "235",
-"word": "shrill sounds",
+"word": "high-pitched sounds",
 "pos": "",
 "ar": "أصوات حادة",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9700,7 +9886,7 @@
 "l": "1-2",
 "section": "Reading text glossary - The Underwater World, p. 235",
 "sb": "235",
-"word": "freezing",
+"word": "ice-cold",
 "pos": "",
 "ar": "بارد جدا (كالجلد)",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9710,7 +9896,7 @@
 "l": "1-2",
 "section": "Reading text glossary - The Underwater World, p. 235",
 "sb": "235",
-"word": "pitch-black",
+"word": "really-dark",
 "pos": "",
 "ar": "مظلم تماما",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9750,7 +9936,7 @@
 "l": "1-2",
 "section": "Reading text glossary - The Underwater World, p. 235",
 "sb": "235",
-"word": "rising temperatures",
+"word": "fast-rising",
 "pos": "",
 "ar": "درجات حرارة متزايدة",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9763,6 +9949,26 @@
 "word": "eco-friendly habits",
 "pos": "",
 "ar": "عادات صديقة للبيئة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+"sb": "253",
+"word": "amazing",
+"pos": "(adj)",
+"ar": "مدهش",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+"sb": "253",
+"word": "glow-producing",
+"pos": "(adj)",
+"ar": "منتج للضوء",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -9790,6 +9996,16 @@
 "l": "4",
 "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
 "sb": "253",
+"word": "coordinated",
+"pos": "(adj)",
+"ar": "منسق",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+"sb": "253",
 "word": "detects",
 "pos": "",
 "ar": "يكتشف",
@@ -9810,7 +10026,17 @@
 "l": "4",
 "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
 "sb": "253",
-"word": "admirable",
+"word": "overfishing",
+"pos": "(n)",
+"ar": "الصيد الجائر",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+"sb": "253",
+"word": "awe-inspiring",
 "pos": "",
 "ar": "ملهم للإعجاب",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9881,7 +10107,7 @@
 "l": "4",
 "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
 "sb": "254",
-"word": "ignore",
+"word": "turn a blind eye",
 "pos": "",
 "ar": "يتجاهل",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9891,7 +10117,7 @@
 "l": "4",
 "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
 "sb": "254",
-"word": "in trouble",
+"word": "in deep water",
 "pos": "",
 "ar": "في ورطة",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9904,6 +10130,26 @@
 "word": "strange",
 "pos": "",
 "ar": "غريب",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
+"word": "legend",
+"pos": "(n)",
+"ar": "أسطورة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
+"word": "heart-stoppingly beautiful",
+"pos": "(adj)",
+"ar": "بشكل مدهش",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -9941,9 +10187,39 @@
 "l": "4",
 "section": "Reading text glossary - The Song of the Sea Woman, p. 254",
 "sb": "254",
-"word": "crashing",
+"word": "Thunder",
+"pos": "(n)",
+"ar": "رعد",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
+"word": "crashed",
 "pos": "",
 "ar": "يرتطم",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
+"word": "roaring",
+"pos": "(adj)",
+"ar": "مدو",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
+"word": "soft",
+"pos": "(adj)",
+"ar": "ناعم",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -9961,6 +10237,26 @@
 "l": "4",
 "section": "Reading text glossary - The Song of the Sea Woman, p. 254",
 "sb": "254",
+"word": "glowing",
+"pos": "(adj)",
+"ar": "متوهج",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
+"word": "figure",
+"pos": "(n)",
+"ar": "شخصية",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
 "word": "silver",
 "pos": "",
 "ar": "فضي",
@@ -9971,7 +10267,7 @@
 "l": "4",
 "section": "Reading text glossary - The Song of the Sea Woman, p. 254",
 "sb": "254",
-"word": "peer",
+"word": "stared",
 "pos": "",
 "ar": "يدقق النظر",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -9981,7 +10277,7 @@
 "l": "4",
 "section": "Reading text glossary - The Song of the Sea Woman, p. 254",
 "sb": "254",
-"word": "helpless",
+"word": "unable",
 "pos": "",
 "ar": "عاجز",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10001,10 +10297,21 @@
 "l": "4",
 "section": "Reading text glossary - The Song of the Sea Woman, p. 254",
 "sb": "254",
+"word": "sailed",
+"pos": "(v)",
+"ar": "يبحر",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 4,
+"l": "4",
+"section": "Reading text glossary - The Song of the Sea Woman, p. 254",
+"sb": "254",
 "word": "bewildered",
 "pos": "",
 "ar": "يحار",
-"src": "El-Moasser 3 Sec - 2027 T1"
+"src": "El-Moasser 3 Sec - 2027 T1",
+"note": "الكتاب لا يطبع كلمة bewildered ولا معنى «يحار» في نص الصفحة ولا في هامشها"
 },
 {
 "u": 4,
@@ -10091,7 +10398,7 @@
 "l": "1-2",
 "section": "Reading text glossary - U5 L1&2 reading text, p. 288",
 "sb": "288",
-"word": "digital culture",
+"word": "digital literacy",
 "pos": "",
 "ar": "الثقافة الرقمية",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10111,7 +10418,7 @@
 "l": "1-2",
 "section": "Reading text glossary - U5 L1&2 reading text, p. 288",
 "sb": "288",
-"word": "likely to offer",
+"word": "stay ahead of the curve",
 "pos": "",
 "ar": "يقدم على الأرجح",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10131,7 +10438,7 @@
 "l": "1-2",
 "section": "Reading text glossary - U5 L1&2 reading text, p. 288",
 "sb": "288",
-"word": "think creatively",
+"word": "think outside the box",
 "pos": "",
 "ar": "يفكر بإبداع",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10251,7 +10558,7 @@
 "l": "3",
 "section": "Reading text glossary - U5 L3 listening text, p. 289",
 "sb": "289",
-"word": "small-scale",
+"word": "pocket-sized",
 "pos": "",
 "ar": "صغير الحجم",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10301,7 +10608,7 @@
 "l": "3",
 "section": "Reading text glossary - U5 L3 listening text, p. 289",
 "sb": "289",
-"word": "permanent",
+"word": "constant",
 "pos": "",
 "ar": "دائم",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10311,9 +10618,9 @@
 "l": "3",
 "section": "Reading text glossary - U5 L3 listening text, p. 289",
 "sb": "289",
-"word": "quick expression",
+"word": "rapid change",
 "pos": "",
-"ar": "تعبير سريع",
+"ar": "تغير سريع",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -10321,7 +10628,7 @@
 "l": "3",
 "section": "Reading text glossary - U5 L3 listening text, p. 289",
 "sb": "289",
-"word": "over-reliance",
+"word": "over-dependence",
 "pos": "",
 "ar": "الاعتماد الزائد",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10351,9 +10658,49 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
+"word": "advanced",
+"pos": "(adj)",
+"ar": "يتقدم",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "diagnosed",
+"pos": "(adj)",
+"ar": "يشخص (مرض)",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "accuracy",
+"pos": "(n)",
+"ar": "دقة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
 "word": "assistants",
 "pos": "",
 "ar": "مساعدون",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "flawless",
+"pos": "(adj)",
+"ar": "خال من العيوب",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -10411,7 +10758,7 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "submit",
+"word": "introduced",
 "pos": "",
 "ar": "يقدم",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10421,9 +10768,29 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "essential",
+"word": "basic",
 "pos": "",
 "ar": "أساسي",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "income",
+"pos": "(n)",
+"ar": "دخل",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "future-proof",
+"pos": "(adj)",
+"ar": "مضمون المستقبل",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -10441,9 +10808,29 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "nevertheless",
+"word": "yet",
 "pos": "",
 "ar": "ومع ذلك",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "warmth",
+"pos": "(n)",
+"ar": "دفء",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "humanity",
+"pos": "(n)",
+"ar": "إنسانية",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -10454,14 +10841,15 @@
 "word": "elderly people",
 "pos": "",
 "ar": "مسن",
-"src": "El-Moasser 3 Sec - 2027 T1"
+"src": "El-Moasser 3 Sec - 2027 T1",
+"note": "الكتاب يطبع في الهامش عنصرا واحدا لكلمة elderly (رقم 18) ولا يطبع elderly people كعنصر منفصل"
 },
 {
 "u": 5,
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "rival",
+"word": "match",
 "pos": "",
 "ar": "يضاهي",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10471,9 +10859,39 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "charm",
+"word": "emotion",
+"pos": "(n)",
+"ar": "عاطفة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "spark",
+"pos": "(n)",
+"ar": "شرارة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "magic",
 "pos": "",
 "ar": "سحر",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "imitate",
+"pos": "(v)",
+"ar": "يقلد",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -10491,7 +10909,7 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "prominent",
+"word": "leading",
 "pos": "",
 "ar": "بارز",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10501,9 +10919,29 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "creativity",
+"word": "creation",
 "pos": "",
 "ar": "إبداع",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "storytelling",
+"pos": "(n)",
+"ar": "سرد القصص",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "Curious",
+"pos": "(adj)",
+"ar": "فضولي",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -10514,6 +10952,16 @@
 "word": "analyse",
 "pos": "",
 "ar": "يحلل",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4",
+"section": "Reading text glossary - U5 L4 reading text, p. 308",
+"sb": "308",
+"word": "firefly",
+"pos": "(n)",
+"ar": "حشرة مضيئة",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -10541,7 +10989,7 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "captivate",
+"word": "capture",
 "pos": "",
 "ar": "يآسر",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10551,10 +10999,11 @@
 "l": "4",
 "section": "Reading text glossary - U5 L4 reading text, p. 308",
 "sb": "308",
-"word": "fascination",
+"word": "gasps",
 "pos": "",
 "ar": "انبهار",
-"src": "El-Moasser 3 Sec - 2027 T1"
+"src": "El-Moasser 3 Sec - 2027 T1",
+"note": "الكتاب يطبع أمام gasps معنى «انبهار» وهو معنى غريب للكلمة؛ نُقل كما هو دون تصحيح"
 },
 {
 "u": 5,
@@ -10571,7 +11020,7 @@
 "l": "5",
 "section": "Reading text glossary - U5 L5 reading text, p. 309",
 "sb": "309",
-"word": "gentle",
+"word": "soft",
 "pos": "",
 "ar": "ناعم",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10641,7 +11090,7 @@
 "l": "5",
 "section": "Reading text glossary - U5 L5 reading text, p. 309",
 "sb": "309",
-"word": "myself",
+"word": "on my own",
 "pos": "",
 "ar": "بنفسي",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10671,7 +11120,7 @@
 "l": "5",
 "section": "Reading text glossary - U5 L5 reading text, p. 309",
 "sb": "309",
-"word": "dips into",
+"word": "getting lost",
 "pos": "",
 "ar": "يغمس في",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -10881,7 +11330,7 @@
 "l": "4",
 "section": "Reading text glossary - U6 L4 reading text, pp. 365-366",
 "sb": "366",
-"word": "shaping",
+"word": "forming",
 "pos": "",
 "ar": "يشكل",
 "src": "El-Moasser 3 Sec - 2027 T1"
@@ -11063,7 +11512,7 @@
 "sb": "220",
 "word": "magnificent",
 "pos": "(adj)",
-"ar": "مبهر",
+"ar": "رائعة - مبهر",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -12063,7 +12512,7 @@
 "sb": "226-229",
 "word": "entangle",
 "pos": "(v)",
-"ar": "يشابك / يشتك",
+"ar": "يشابك / يشتبك",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -13020,7 +13469,7 @@
 "sb": "259-263",
 "word": "underestimate",
 "pos": "",
-"ar": "يستبين بـ / يقلل من شأن",
+"ar": "يستهين بـ / يقلل من شأن",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -13717,6 +14166,72 @@
 "pos": "(n)",
 "ar": "ورشة (عمل)",
 "src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "1-2",
+"section": "Vocabulary Study - Antonyms",
+"sb": "282-283",
+"word": "collaboration",
+"pos": "(n)",
+"ar": "تعاون (عكس: صراع - منافسة)",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "conflict, competition"
+},
+{
+"u": 5,
+"l": "1-2",
+"section": "Vocabulary Study - Antonyms",
+"sb": "282-283",
+"word": "construction",
+"pos": "(n)",
+"ar": "إنشاء - بناء (عكس: دمار - هدم - خراب)",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "destruction, demolition"
+},
+{
+"u": 5,
+"l": "1-2",
+"section": "Vocabulary Study - Antonyms",
+"sb": "282-283",
+"word": "flexibility",
+"pos": "(n)",
+"ar": "مرونة (عكس: جمود - عدم المرونة)",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "rigidity, inflexibility"
+},
+{
+"u": 5,
+"l": "1-2",
+"section": "Vocabulary Study - Antonyms",
+"sb": "282-283",
+"word": "insight",
+"pos": "(n)",
+"ar": "بصيرة - الاستبصار (عكس: جهل - عمى)",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "ignorance, blindness"
+},
+{
+"u": 5,
+"l": "1-2",
+"section": "Vocabulary Study - Antonyms",
+"sb": "282-283",
+"word": "literacy",
+"pos": "(n)",
+"ar": "إجادة - معرفة (عكس: أمية - جهل - عدم القدرة)",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "illiteracy, ignorance, inability"
+},
+{
+"u": 5,
+"l": "1-2",
+"section": "Vocabulary Study - Antonyms",
+"sb": "282-283",
+"word": "repetitive",
+"pos": "(adj)",
+"ar": "متكرر (عكس: متنوع - مختلف - متغير)",
+"src": "El-Moasser 3 Sec - 2027 T1",
+"def": "varied, diverse, changing, different"
 },
 {
 "u": 5,
@@ -14949,6 +15464,26 @@
 "u": 5,
 "l": "4-5",
 "section": "Vocabulary Study - Clear the confusion",
+"sb": "304",
+"word": "alone",
+"pos": "(adj/adv)",
+"ar": "وحيد / بمفرده: بدون أي شخص آخر، بمفرده",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4-5",
+"section": "Vocabulary Study - Clear the confusion",
+"sb": "304",
+"word": "lonely",
+"pos": "(adj)",
+"ar": "وحيد حزين / منعزل: حزين أو غير سعيد بسبب الوحدة",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 5,
+"l": "4-5",
+"section": "Vocabulary Study - Clear the confusion",
 "sb": "305",
 "word": "on my own",
 "pos": "(phrase)",
@@ -15604,7 +16139,7 @@
 "sb": "334-338",
 "word": "appreciate(d)",
 "pos": "(v)",
-"ar": "يقدر - يمن",
+"ar": "يقدر - يثمن",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -16014,7 +16549,7 @@
 "sb": "339-343",
 "word": "glamour",
 "pos": "(n)",
-"ar": "فتنة - رونق",
+"ar": "فتنة - رونق - زهوة",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
@@ -16510,6 +17045,16 @@
 "word": "throughout",
 "pos": "(prep)",
 "ar": "خلال - في كل أجزاء",
+"src": "El-Moasser 3 Sec - 2027 T1"
+},
+{
+"u": 6,
+"l": "4-5",
+"section": "Vocabulary Study - Derivatives",
+"sb": "359-363",
+"word": "compromise",
+"pos": "(v)",
+"ar": "يتفاوض",
 "src": "El-Moasser 3 Sec - 2027 T1"
 },
 {
