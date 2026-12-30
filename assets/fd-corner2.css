@@ -1,8 +1,10 @@
+/* v278: the buttons sit in the page's own header line and scroll away with it - the same
+   behaviour the home screen already had. Nothing is pinned over the page while a pupil reads. */
 /* v277: the sound button and the light/dark button live in the header corner on every screen,
    the same way the home screen already had them. No floating layer over the page at all: on a
    phone they were sitting over the last line of a passage and over the last answer option.
    Same size, same icon, same reach - just in the header. */
-html .dark-toggle,html #fx-tg{position:fixed;left:auto;top:8px;bottom:auto;width:40px;height:40px;border-radius:20px;border:3px solid #7c5cd6;background:#fff7de;color:#5b3bb8;box-shadow:0 4px 0 #5b3bb855,0 8px 18px #0003;display:inline-flex;align-items:center;justify-content:center;padding:0;z-index:9999;opacity:1;pointer-events:auto;transition:none}
+html .dark-toggle,html #fx-tg{position:absolute;left:auto;top:8px;bottom:auto;width:40px;height:40px;border-radius:20px;border:3px solid #7c5cd6;background:#fff7de;color:#5b3bb8;box-shadow:0 4px 0 #5b3bb855,0 8px 18px #0003;display:inline-flex;align-items:center;justify-content:center;padding:0;z-index:9999;opacity:1;pointer-events:auto;transition:none}
 html .dark-toggle{right:8px}
 html #fx-tg{right:54px}
 html #fx-tg svg{width:22px;height:22px;stroke:#5b3bb8}
