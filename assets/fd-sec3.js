@@ -270,20 +270,48 @@
     drawTerm(1);
   }
 
-  function navChip() {
+  /* A pupil looks for a grade where the grades are: the tile grid on the home screen, and the
+     strip in grade order. The chip used to be tacked on the far end of the strip, past the
+     notifications bell, which is why the new grade could not be found. Both entries now sit
+     directly after تالتة إعدادي, copy the neighbouring tile's own classes, and move nothing
+     that was already there. */
+  function after(container, href) {
+    var hit = null;
+    [].slice.call(container.children).forEach(function (c) {
+      if ((c.getAttribute('href') || '') === href) hit = c;
+    });
+    return hit;
+  }
+  function gradeEntry() {
     var nav = document.querySelector('.hub-nav');
-    if (!nav || nav.querySelector('[data-fd-sec3]')) return;
-    var a = document.createElement('a');
-    a.href = '#/sec3';
-    a.textContent = 'ثالثة ثانوي';
-    a.setAttribute('data-fd-sec3', '1');
-    nav.appendChild(a);
+    if (nav && !nav.querySelector('[data-fd-sec3]')) {
+      var a = document.createElement('a');
+      a.href = '#/sec3';
+      a.textContent = 'ثالثة ثانوي';
+      a.setAttribute('data-fd-sec3', '1');
+      var at = after(nav, '#/prep3');
+      if (at && at.nextSibling) nav.insertBefore(a, at.nextSibling); else nav.appendChild(a);
+    }
+    var grid = document.querySelector('.hub-tiles');
+    if (grid && !grid.querySelector('[data-fd-sec3-tile]')) {
+      var ref = after(grid, '#/prep3');
+      if (!ref) return;
+      var t = document.createElement('a');
+      t.className = ref.className;
+      t.href = '#/sec3';
+      t.setAttribute('data-fd-sec3-tile', '1');
+      var s = document.createElement('strong'); s.textContent = 'ثالثة ثانوي عام';
+      var d = document.createElement('span');
+      d.textContent = 'الترم الأول والتاني: ٢٠ قسمًا، ١٨٤٤ سؤالًا، مراجعات ورواية';
+      t.appendChild(s); t.appendChild(d);
+      grid.insertBefore(t, ref.nextSibling);
+    }
   }
 
   var t = 0;
   function soon(ms) { clearTimeout(t); t = setTimeout(run, ms || 400); }
   function run() {
-    navChip();
+    gradeEntry();
     var r = route();
     var old = document.getElementById('fd-sec3');
     if (r[0] !== 'sec3') { if (old && old.parentNode) old.parentNode.removeChild(old); return; }
