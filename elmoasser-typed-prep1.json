@@ -380,7 +380,7 @@
   "sb": "55",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "السؤال عن الفكرة العامة، والنص يعرض يومًا كاملًا تُستخدم فيه الأجهزة الرقمية من الصباح إلى المساء."
+  "why": "النص يحكي يومًا كاملًا من الصباح إلى المساء تستخدم فيه الأجهزة الرقمية: الهاتف والebook والهيدفون واللابتوب، ففكرته العامة كيف تُستخدم الأجهزة الرقمية في الروتين اليومي."
  },
  {
   "u": 1,
@@ -392,7 +392,7 @@
   "sb": "55",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير it يعود على التكنولوجيا التي يتحدث عنها النص، فالجواب Technology."
+  "why": "الضمير it يعود على التكنولوجيا في جملة «Sometimes, I feel I use technology too much, but I also think it helps me learn faster»، فالتكنولوجيا هي التي تساعد على التعلم."
  },
  {
   "u": 1,
@@ -404,7 +404,7 @@
   "sb": "55",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر صراحة أنه يقرأ ebook لمدة 15 دقيقة بعد الفطور، فالمدة هي For 15 minutes."
+  "why": "النص يقول صراحة «After breakfast, I read an ebook for 15 minutes»، فالمدة 15 دقيقة."
  },
  {
   "u": 1,
@@ -548,7 +548,7 @@
   "sb": "65",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "السؤال عن الفكرة العامة، والنص كله عن تغيّر التعليم بفضل التكنولوجيا، لا عن جهاز واحد."
+  "why": "النص يبدأ بـ«Technology has changed the way students learn» ثم يشرح الأجهزة والفصول الحديثة والمشكلات، ففكرته العامة تغيّر التعليم بفضل التكنولوجيا."
  },
  {
   "u": 1,
@@ -560,7 +560,7 @@
   "sb": "65",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن السبورات الذكية ومكالمات الفيديو تصل الطلاب بالعالم وتجعل الدروس أمتع، وهذا سبب أفضلية الفصول الحديثة."
+  "why": "النص يقول «Modern classrooms now have smartboards and video calls, which help students learn better and connect with people around the world»، وهذا هو السبب المذكور."
  },
  {
   "u": 1,
@@ -572,7 +572,7 @@
   "sb": "65",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يحذّر من أن الإفراط في وقت الشاشة قد يضرّ إذا لم يُنظَّم، وهذه هي المشكلة المقصودة."
+  "why": "النص يقول «Spending too much time on screens can be harmful if students don't manage their time well»، وهذه هي المشكلة المقصودة."
  },
  {
   "u": 1,
@@ -680,7 +680,7 @@
   "sb": "72",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير It يعود على الأتوبيس الهجين الذي يتحدث عنه النص، وهو مفرد مذكور في الجملة السابقة."
+  "why": "الجملة الأولى «Egypt has launched its first hybrid bus in Aswan» ثم «It runs on both electricity and diesel»، فالضمير It يعود على الأتوبيس الهجين."
  },
  {
   "u": 1,
@@ -692,7 +692,7 @@
   "sb": "72",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "العنوان المناسب يلخص موضوع النص كله: أول أتوبيس هجين في مصر وما يهدف إليه من نقل أنظف."
+  "why": "النص كله عن إطلاق أول أتوبيس هجين في أسوان وما يهدف إليه، فالعنوان المناسب هو أول أتوبيس هجين في مصر."
  },
  {
   "u": 1,
@@ -704,7 +704,7 @@
   "sb": "72",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن الأتوبيس يعمل بالكهرباء والديزل معًا، وهذا ما يقلل التلوث، فالسؤال عن السبب لا عن النتيجة."
+  "why": "النص يقول «It runs on both electricity and diesel, helping reduce pollution and protect the environment»، فالعمل بالكهرباء والديزل معًا هو سبب تقليل التلوث."
  },
  {
   "u": 1,
@@ -716,7 +716,7 @@
   "sb": "72",
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر شعر بالتوتر في البداية فالجملة الأولى صحيحة، وأن الأطفال تحمّسوا لا خافوا بعد فتح الصندوق فالثانية خاطئة."
+  "why": "القصة تقول عن عمر «who sometimes felt shy, looked nervous»، وبعد فتح الصندوق «They smiled, ready for whatever came next» فهم لم يخافوا."
  },
  {
   "u": 1,
@@ -728,7 +728,7 @@
   "sb": "72",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن زين شجّع عمر بقوله «سنفعلها معًا»، فالسؤال عن فعل زين لا عن شعور عمر."
+  "why": "القصة تقول «Zain, calm and kind, encouraged him, We'll do it together»."
  },
  {
   "u": 1,
@@ -740,7 +740,7 @@
   "sb": "72",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الأطفال أحبوا الاكتشاف، والحجرة كانت مليئة بأشياء سحرية كالألغاز الطائرة والكتب المضيئة، ففضولهم سببه هذا."
+  "why": "القصة تذكر أنهم في مدرسة القرية «loved discovering new things»، وأن الحجرة كانت «filled with floating puzzles, shining books, and magical clues»."
  },
  {
   "u": 1,
@@ -848,7 +848,7 @@
   "sb": "75",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي استخدام الطلاب أجهزة رقمية مختلفة في الفصل للتعلم وإنجاز المهام، لا جهاز واحد."
+  "why": "النص يعدد أجهزة الفصل ووظيفة كل واحد وينتهي بـ«Each device has a special job to help us learn better and finish our work faster»، فالفكرة العامة استخدام الطلاب أجهزة رقمية للتعلم وإنجاز العمل."
  },
  {
   "u": 1,
@@ -860,7 +860,7 @@
   "sb": "75",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أجهزة متعددة منها keyboard وmouse، وأي جهازين مذكورين في النص يُقبلان."
+  "why": "النص يذكر keyboard وmouse وprinter وsmartboard وheadphones وwebcam وmicrophone، فأي جهازين منها إجابة صحيحة."
  },
  {
   "u": 1,
@@ -872,7 +872,7 @@
   "sb": "75",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يقول إن لكل جهاز وظيفة خاصة تجعل العمل أسهل والتعلم أمتع، وهذا سبب سهولة الدراسة."
+  "why": "الجملة الأخيرة في النص «Each device has a special job to help us learn better and finish our work faster» تفسر سبب سهولة العمل."
  },
  {
   "u": 1,
@@ -884,7 +884,7 @@
   "sb": "75",
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تقول إن النجاح يحتاج المسؤولية والعمل معًا، فالجملة الأولى خاطئة، وتؤكد فضول الأطفال وحماسهم فالثانية صحيحة."
+  "why": "مستر آدم يقول «To succeed, you need to show responsibility and work together»، والأطفال كانوا «curious and excited»، فالجملة الأولى خاطئة والثانية صحيحة."
  },
  {
   "u": 1,
@@ -896,7 +896,7 @@
   "sb": "75",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن المعلم مستر آدم هو من أعلن الخبر، فالسؤال عن صاحب الإعلان."
+  "why": "القصة تقول «their teacher, Mr. Adam, made an exciting announcement»."
  },
  {
   "u": 1,
@@ -908,7 +908,7 @@
   "sb": "75",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تربط النجاح بالمسؤولية والعمل الجماعي، وهو ما تكرره الشخصيات في الحوار."
+  "why": "نصيحة مستر آدم نفسها: «To succeed, you need to show responsibility and work together»."
  },
  {
   "u": 1,
@@ -1052,7 +1052,7 @@
   "sb": "77",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي أهمية التعلم الرقمي والأجهزة الحديثة في التعليم، لا تفصيلة عن جهاز بعينه."
+  "why": "النص يبدأ بـ«Digital learning has become a key part of modern education» ثم يشرح الأجهزة والتواصل ودور المعلم، ففكرته العامة أهمية التعلم الرقمي."
  },
  {
   "u": 1,
@@ -1064,7 +1064,7 @@
   "sb": "77",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير It يعود على التعلم الرقمي digital learning الذي يدور حوله النص، أو على الأجهزة الحديثة."
+  "why": "الضمير It في «It also gives students the chance to learn in their own way» يعود على التعلم الرقمي digital learning المذكور في بداية الفقرة."
  },
  {
   "u": 2,
@@ -1628,7 +1628,7 @@
   "sb": "96",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "السؤال عن الفكرة العامة، والنص يعرض أنواع أساليب التعلم: البصري والسمعي والحركي."
+  "why": "النص يقسم المتعلمين إلى visual وauditory وkinesthetic ويشرح طريقة كل واحد، ففكرته العامة أنواع أساليب التعلم."
  },
  {
   "u": 2,
@@ -1640,7 +1640,7 @@
   "sb": "96",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن المتعلمين السمعيين يستفيدون من الاستماع إلى التسجيلات، فالجواب By listening to recordings."
+  "why": "النص يقول «If you are an auditory learner, you can listen to recordings»، فالجواب هو الاستماع إلى التسجيلات."
  },
  {
   "u": 2,
@@ -1652,7 +1652,7 @@
   "sb": "96",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يعدد ثلاثة أساليب: visual وauditory وkinesthetic، فالجواب يجمعها."
+  "why": "النص يسمّي الأنواع الثلاثة صراحة: visual learners وauditory learners وkinesthetic learners."
  },
  {
   "u": 2,
@@ -1676,7 +1676,7 @@
   "sb": "104",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "العنوان المناسب يلخص موضوع النص: فوائد العمل الجماعي أو التعلم في مجموعات."
+  "why": "النص كله عن فوائد العمل الجماعي: المهارات والثقة والتواصل والقيادة والصداقات، فالعنوان المناسب فوائد العمل الجماعي."
  },
  {
   "u": 2,
@@ -1688,7 +1688,7 @@
   "sb": "104",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "العمل في مجموعات يجمع الطلاب وقتًا طويلًا في المشروعات وحل المشكلات والتجارب، وهذا ما يكوّن الصداقات."
+  "why": "النص يقول إن العمل الجماعي «helps students to make new friends because they spend much time with each other doing projects, solving problems, and doing experiments»، وهذا هو السبب."
  },
  {
   "u": 2,
@@ -1700,7 +1700,7 @@
   "sb": "104",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الرأي مبني على فوائد العمل الجماعي: تطوير التواصل وبناء الثقة والتفكير الإبداعي، وهذه أسباب اختياره."
+  "why": "النص يعدد فوائد العمل الجماعي: «develop their skills and be confident» و«cooperation and leadership» و«creative thinkers»، وهي أسباب تفضيل العمل في مجموعات."
  },
  {
   "u": 2,
@@ -1784,7 +1784,7 @@
   "sb": "111",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة للنص هي كيف حسّنت سلمى عادات دراستها ودرست بذكاء أكبر، لا تفصيلة واحدة."
+  "why": "النص يوضح كيف كانت سلمى تدرس ليلة الامتحان ثم غيّرت طريقتها بخطة أسبوعية وملاحظات واختبار لنفسها، ففكرته العامة كيف حسّنت عادات دراستها."
  },
  {
   "u": 2,
@@ -1796,7 +1796,7 @@
   "sb": "111",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير Her يعود على سلمى التي يتحدث عنها النص، وهي الأنثى المفردة المذكورة قبله."
+  "why": "الضمير Her في «Her teacher taught her to review a little each day» يعود على سلمى Salma التي يتحدث عنها النص."
  },
  {
   "u": 2,
@@ -1808,7 +1808,7 @@
   "sb": "111",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنها كانت تبدأ الدراسة ليلة الامتحان، فالجواب عن الزمن الماضي هو The night before an exam."
+  "why": "النص يقول في أول جملة «Salma used to start studying the night before an exam»، فالجواب هو ليلة الامتحان."
  },
  {
   "u": 2,
@@ -1940,7 +1940,7 @@
   "sb": "119",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "العنوان المناسب يلخص النص: أساليب التعلم وكيف يحسّن الكاتب لغته بها."
+  "why": "النص يعرض طرق الكاتب في الدراسة: الجلوس في المقدمة، والكتابة اليومية، وتسجيل الصوت، ومشاهدة الفيديوهات، والرسوم، فالعنوان المناسب أساليب التعلم وكيف يحسّن لغته."
  },
  {
   "u": 2,
@@ -1952,7 +1952,7 @@
   "sb": "119",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الرسوم تساعد على التذكر لأنها تربط المعلومة بصورة، وهذا ما يذكره النص عن فاطمة."
+  "why": "الجملة الأخيرة في النص «We like to draw diagrams to remind us» تفسر فائدة الرسوم: أنها تذكّرنا."
  },
  {
   "u": 2,
@@ -1964,7 +1964,7 @@
   "sb": "119",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الكاتب يجلس قريبًا من السبورة ليراها بوضوح، وهذا سبب يذكره النص نفسه."
+  "why": "النص يقول «In English class, I try to sit at the front to see the board clearly»، وهذا سبب الجلوس قريبًا من السبورة."
  },
  {
   "u": 2,
@@ -1976,7 +1976,7 @@
   "sb": "119",
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الأطفال عبروا الجسر ممسكين أيدي بعضهم فالجملة الأولى صحيحة، وأن اللوحة طلبت الوحدة لا اللطف وحده فالثانية خاطئة."
+  "why": "القصة تقول «They stepped onto the invisible bridge, holding hands»، واللافتة طلبت «respect, ambition, and courage» لا اللطف، فالجملة الثانية خاطئة."
  },
  {
   "u": 2,
@@ -1988,7 +1988,7 @@
   "sb": "119",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر هو من تردد على الجسر، أما بقية الأطفال فعبروا."
+  "why": "القصة تقول «When Omar hesitated, his friends cheered him on»."
  },
  {
   "u": 2,
@@ -2000,7 +2000,7 @@
   "sb": "119",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الكلمات الطيبة جعلت الجسر يظهر ببطء تحت أقدامهم، وهذا ما يصفه النص."
+  "why": "القصة تقول «Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet»."
  },
  {
   "u": 2,
@@ -2108,7 +2108,7 @@
   "sb": "122",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي أهمية التعلم الرقمي والأونلاين، لا تفصيلة عن أداة بعينها."
+  "why": "النص يبدأ بـ«Digital learning has become a key part of modern education» ويشرح الأجهزة والتعلم الأونلاين ودور المعلم، ففكرته العامة أهمية التعلم الرقمي."
  },
  {
   "u": 2,
@@ -2120,7 +2120,7 @@
   "sb": "122",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير It يعود على التعلم الأونلاين online learning الذي يدور حوله النص."
+  "why": "الضمير It في «It also gives students the chance to learn in their own way» يعود على التعلم الأونلاين online learning المذكور في أول الفقرة."
  },
  {
   "u": 2,
@@ -2132,7 +2132,7 @@
   "sb": "122",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن التعلم الأونلاين يحتاج تركيزًا ودافعًا ليكون فعّالًا، وهذا جواب السؤال."
+  "why": "النص يقول «Online learning needs focus and motivation to be effective»، فالجواب هو التركيز والدافع."
  },
  {
   "u": 2,
@@ -2144,7 +2144,7 @@
   "sb": "122",
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الجسر لم يظهر فورًا بل ببطء فالجملة الأولى خاطئة، وأن الباب الذهبي حمل رسالة عن العزيمة فالثانية صحيحة."
+  "why": "القصة تقول إن الجسر ظهر «slowly» لا فورًا، وإن الباب الذهبي حمل «Determination opens every door. Never give up»."
  },
  {
   "u": 2,
@@ -2156,7 +2156,7 @@
   "sb": "122",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الرسالة المكتوبة على الباب الذهبي هي «Determination opens every door. Never give up»، كما يذكر النص."
+  "why": "القصة تنقل الرسالة: «Determination opens every door. Never give up»."
  },
  {
   "u": 2,
@@ -2168,7 +2168,7 @@
   "sb": "122",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تجمع الوحدة والعمل الجماعي والعزيمة كأسباب للنجاح، وهذا ما تعلمه الأطفال."
+  "why": "القصة تنتهي بأن الوحدة هي المفتاح: «Let's sing together. Maybe unity is the key»، وبعدها فُتح الباب، مع العزيمة التي ذكرتها الرسالة."
  },
  {
   "u": 2,
@@ -2312,7 +2312,7 @@
   "sb": "124",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن حلم الكاتب أن يصبح مدرسًا، فالجواب عن dream job هو becoming a teacher."
+  "why": "النص يقول «I think I would like to be a teacher because I enjoy helping children»، فحلم الكاتب أن يصبح مدرسًا."
  },
  {
   "u": 2,
@@ -2324,7 +2324,7 @@
   "sb": "124",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "السبب مذكور في النص: يستمتع بمساعدة الأطفال على تعلم أشياء جديدة بطريقة سهلة وممتعة."
+  "why": "النص يذكر السبب صراحة: «because I enjoy helping children learn new things in a fun and easy way»."
  },
  {
   "u": 2,
@@ -2760,7 +2760,7 @@
   "sb": "142",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير she يعود على ماريا التي يتحدث عنها النص، وهي الأنثى المفردة المذكورة قبله."
+  "why": "الضمير she في «She is kind to sick people» يعود على ماريا Maria المذكورة في أول النص."
  },
  {
   "u": 3,
@@ -2772,7 +2772,7 @@
   "sb": "142",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "العنوان المناسب يلخص النص: ماريا الطبيبة التي تساعد الناس وتُقتدى بها."
+  "why": "النص كله عن ماريا الطبيبة التي تعتني بالمرضى وتفتح عيادة مجانية، فالعنوان المناسب ماريا الطبيبة التي تُقتدى بها."
  },
  {
   "u": 3,
@@ -2784,7 +2784,7 @@
   "sb": "142",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنها طيبة مع المرضى وتعمل بجد وتفتح عيادة مجانية للفقراء، ولهذا يحبها المجتمع."
+  "why": "النص يذكر «She is kind to sick people» و«Maria works hard and helps others» و«she opened a free clinic»، وهذه أسباب حب الناس لها."
  },
  {
   "u": 3,
@@ -2856,7 +2856,7 @@
   "sb": "150",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنه حصل على الدكتوراه من جامعة في إنجلترا، فالجواب From a university in England."
+  "why": "النص يقول «later got his PhD from a university in England»، فالجواب من جامعة في إنجلترا."
  },
  {
   "u": 3,
@@ -2868,7 +2868,7 @@
   "sb": "150",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير its يعود على مصر Egypt لأنها المذكورة قبله، فالملكية تعود على موقعها."
+  "why": "النص يقول «he wrote about Egypt's land, its people»، فالضمير its يعود على مصر Egypt."
  },
  {
   "u": 3,
@@ -2880,7 +2880,7 @@
   "sb": "150",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنه جمع الجغرافيا والتاريخ والسياسة ليشرح لماذا مصر بلد خاص، ولهذا تبقى كتبه مهمة."
+  "why": "النص يذكر أنه جمع «geography, history, and politics to explain why Egypt is a very special country»، وهذا سبب بقاء كتبه مهمة."
  },
  {
   "u": 3,
@@ -3001,7 +3001,7 @@
   "sb": "160",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي الدكتور محمد غنيم الطبيب المصري الشهير، لا تفصيلة عن عملية واحدة."
+  "why": "النص كله عن الدكتور محمد غنيم: طبيب مصري شهير وبطل لكثيرين، فالفكرة العامة هذا."
  },
  {
   "u": 3,
@@ -3013,7 +3013,7 @@
   "sb": "160",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يصفه بأنه طبيب مصمم عمل بجد لمساعدة مرضى الكلى، ولهذا يُعد بطلًا."
+  "why": "النص يقول «He is a determined doctor who worked hard to help people with kidney diseases»، وهذا سبب اعتباره بطلًا."
  },
  {
   "u": 3,
@@ -3025,7 +3025,7 @@
   "sb": "160",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير them يعود على الأطباء الشباب الذين يدربهم، وهم الجمع المذكور قبله."
+  "why": "الضمير them في «Many young doctors say that Dr. Ghoniem inspires them» يعود على الأطباء الشباب young doctors."
  },
  {
   "u": 3,
@@ -3159,7 +3159,7 @@
   "sb": "167",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "العنوان المناسب يلخص النص: الدكتورة سامية العالمة الملهمة."
+  "why": "النص يعرض الدكتورة سامية التي تستخدم العلم لحل المشكلات وتعلّم الأطفال، فالعنوان المناسب عالمة ملهمة."
  },
  {
   "u": 3,
@@ -3171,7 +3171,7 @@
   "sb": "167",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير her يعود على الدكتورة سامية التي يتحدث عنها النص، وهي الأنثى المفردة المذكورة قبله."
+  "why": "الضمير her في «Her method turns old bottles into new products» يعود على الدكتورة سامية Dr. Samia."
  },
  {
   "u": 3,
@@ -3183,7 +3183,7 @@
   "sb": "167",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنها طوّرت طريقة جديدة لإعادة تدوير البلاستيك وتحويل الزجاجات القديمة إلى منتجات جديدة."
+  "why": "النص يقول «She developed a new way to recycle plastic, turning old bottles into new products»، وهذا هو حل المشكلة."
  },
  {
   "u": 3,
@@ -3195,7 +3195,7 @@
   "sb": "167",
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الأطفال عادوا سعداء فالجملة الأولى صحيحة، وأن عمر كان شجاعًا بفضل أصدقائه لا مدرسيه فالثانية خاطئة."
+  "why": "القصة تقول «The children returned to their classroom, their hearts full of pride and happiness»، وأن عمر قال «I had courage because my friends believed in me» لا مدرسيه."
  },
  {
   "u": 3,
@@ -3207,7 +3207,7 @@
   "sb": "167",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم وجدوا معلمهم مستر آدم في الحجرة الأخيرة."
+  "why": "القصة تقول «Inside the final room... Mr. Adam appeared with a warm smile»."
  },
  {
   "u": 3,
@@ -3219,7 +3219,7 @@
   "sb": "167",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "المعلم فخور بهم لأنهم حلّوا المشكلات بالعمل معًا وأظهروا قيمًا مهمة، وهذا ما يذكره النص."
+  "why": "مستر آدم يقول «the real magic is not in the puzzles, it is in the values you showed»، وهم «solved every problem by working together»."
  },
  {
   "u": 3,
@@ -3329,7 +3329,7 @@
   "sb": "170",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير he يعود على الدكتور مجدي يعقوب الذي يتحدث عنه النص، وهو المذكر المفرد المذكور قبله."
+  "why": "الضمير he في «he works carefully, helps many families» يعود على الدكتور مجدي يعقوب Dr. Magdi Yacoub."
  },
  {
   "u": 3,
@@ -3341,7 +3341,7 @@
   "sb": "170",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن المعلم طلب من الفصل الكتابة عن شخص يؤثر في اختياراتهم."
+  "why": "النص يقول «The teacher asked the class to write about someone who influences their choices»، وهذا هو المطلوب."
  },
  {
   "u": 3,
@@ -3353,7 +3353,7 @@
   "sb": "170",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "مساعدة الآخرين تجعله قدوة لأنها تحسّن حياة الناس بأفعال Caring وسلوك إيجابي، وهذا ما يذكره النص."
+  "why": "النص ينتهي بـ«a true role model is someone who improves people's lives through caring actions and positive behavior»، وهذا سبب اعتباره قدوة."
  },
  {
   "u": 3,
@@ -3365,7 +3365,7 @@
   "sb": "170",
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الأطفال وجدوا كتابًا مضيئًا في الحجرة الأخيرة فالجملة الأولى صحيحة، وأن عمر نسب شجاعته إلى أصدقائه فالثانية صحيحة أيضًا."
+  "why": "القصة تقول «the children found a glowing book on a crystal stand»، وعمر قال «I had courage because my friends believed in me»."
  },
  {
   "u": 3,
@@ -3377,7 +3377,7 @@
   "sb": "170",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن مستر آدم هو من فتح الكتاب السحري."
+  "why": "القصة تقول «He opened the magical book» أي مستر آدم."
  },
  {
   "u": 3,
@@ -3389,7 +3389,7 @@
   "sb": "170",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تكرر أن الحل كان العمل معًا، فبه حلّ الأطفال كل مشكلة واجهتهم."
+  "why": "القصة تنقل قول سارة: «We solved every problem by working together»."
  },
  {
   "u": 3,
@@ -3498,7 +3498,7 @@
   "sb": "172",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي فريدة عثمان السباحة المصرية الشهيرة، لا تفصيلة عن بطولة واحدة."
+  "why": "النص كله عن فريدة عثمان السباحة المصرية وإنجازاتها، فالفكرة العامة هي ذلك."
  },
  {
   "u": 3,
@@ -3510,7 +3510,7 @@
   "sb": "172",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير she يعود على فريدة عثمان التي يتحدث عنها النص، وهي الأنثى المفردة المذكورة قبله."
+  "why": "الضمير she في «She practices every day to become better» يعود على فريدة عثمان Farida Osman."
  },
  {
   "u": 3,
@@ -3603,7 +3603,7 @@
   "sb": "176",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أجهزة مثل الأجهزة اللوحية والحواسيب والسبورات الذكية، وأي أجهزة مذكورة فيه تُقبل."
+  "why": "النص يذكر «devices like tablets and laptops» و«smartboards»، فهذه أجهزة التعلم الحديثة المذكورة فيه."
  },
  {
   "u": 3,
@@ -3615,7 +3615,7 @@
   "sb": "176",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يعدد ثلاثة أساليب: visual بالرؤية وauditory بالسماع وkinesthetic بالأنشطة، فالجواب يجمعها."
+  "why": "النص يقول «some by seeing, some by listening, and others by doing activities»، وهذه هي الأساليب الثلاثة visual وauditory وkinesthetic."
  },
  {
   "u": 3,
@@ -3627,7 +3627,7 @@
   "sb": "176",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن السبورات الذكية ومكالمات الفيديو تصل الطلاب بالعالم وتجعل التعلم أفضل."
+  "why": "النص يقول «Modern classrooms now have smartboards and video calls, which help students learn better and connect with people around the world»."
  },
  {
   "u": 3,
@@ -3919,7 +3919,7 @@
   "sb": "192",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي اتخاذ الخيارات الذكية وما يترتب عليها، لا قرار واحد بعينه."
+  "why": "النص كله عن اتخاذ الخيارات الذكية وخطواتها ونتائجها، فالفكرة العامة making smart choices."
  },
  {
   "u": 4,
@@ -3931,7 +3931,7 @@
   "sb": "192",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "السؤال يطلب مثالًا شخصيًا، وأي قرار كبير مثل اختيار الدراسة يُقبل لأنه يوضح الفكرة."
+  "why": "السؤال يطلب مثالًا شخصيًا، واختيار الدراسة مثال على قرار كبير يغيّر المستقبل كما يصفه النص."
  },
  {
   "u": 4,
@@ -3943,7 +3943,7 @@
   "sb": "192",
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن الاختيار السيئ ينتج عنه مشكلات، وهذا جواب السؤال."
+  "why": "النص يقول «while a poor choice might cause problems»، فالجواب problems."
  },
  {
   "u": 4,
@@ -4210,7 +4210,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "passage",
-  "why": "النص يذكر أنها كان عليها أن تقرر من يستطيع الذهاب، وهذا هو الاختيار الذي واجهته."
+  "why": "النص يقول «She had to decide who could go»، أي كان عليها أن تقرر من يستطيع الذهاب."
  },
  {
   "u": 4,
@@ -4223,7 +4223,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "passage",
-  "why": "الضمير their يعود على زملائها classmates الذين يتحدث النص عنهم، وهم الجمع المذكور قبله."
+  "why": "الضمير their في «Most of her classmates had finished their homework» يعود على زملائها classmates."
  },
  {
   "u": 4,
@@ -4394,7 +4394,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنه كان عليه أن يختار بين الراحة ومتابعة التدريب، وهذا هو الاختيار."
+  "why": "النص يقول «Ahmed had to choose between taking a break or continuing training»، وهذا هو الاختيار."
  },
  {
   "u": 4,
@@ -4407,7 +4407,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنه تحسن وأدى جيدًا في المسابقة، وهذه نتيجة قراره."
+  "why": "النص يقول «This careful decision helped him get better and do well during the competition»، وهذه هي النتيجة."
  },
  {
   "u": 4,
@@ -4420,7 +4420,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير his يعود على أحمد الذي يتحدث عنه النص، وهو المذكر المفرد المذكور قبله."
+  "why": "الضمير his في «This careful decision helped him get better» يعود على أحمد Ahmed."
  },
  {
   "u": 4,
@@ -4539,7 +4539,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن علي ظن أن العمل وحده أسرع، ولهذا أراد العمل منفردًا."
+  "why": "النص يقول «At first, Ali wanted to do everything alone because he thought it would be faster»، وهذا سبب رغبته في العمل منفردًا."
  },
  {
   "u": 4,
@@ -4552,7 +4552,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة للنص هي العمل الجماعي، لا تفصيلة عن مشروع بعينه."
+  "why": "النص يحكي كيف تحسّن مشروع علي بالعمل مع زملائه وينتهي بـ«good teamwork can lead to real changes»، فالفكرة العامة العمل الجماعي."
  },
  {
   "u": 4,
@@ -4565,7 +4565,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الرأي مبني على أن العمل الجماعي يجعل المشروع أفضل، وهذا ما يوضحه النص."
+  "why": "النص يقول «Ali realized that teamwork could make the project better»، وهذا سبب أن العمل الجماعي مفيد."
  },
  {
   "u": 4,
@@ -4735,7 +4735,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يصف الدكتور باسم بأنه helpful وfriendly، ولهذا يحبه المرضى."
+  "why": "النص يقول «Dr Bassim is helpful and friendly. All his patients like him»، وهذا سبب حب المرضى له."
  },
  {
   "u": 4,
@@ -4748,7 +4748,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير He يعود على الدكتور باسم الذي يتحدث عنه النص، وهو المذكر المفرد المذكور قبله."
+  "why": "الضمير He في «He has a small car which he uses to go to work» يعود على الدكتور باسم Dr Bassim."
  },
  {
   "u": 4,
@@ -4761,7 +4761,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أنه يقضي مساءه مستمتعًا مع أسرته، فالسؤال عن وقته بعد العمل."
+  "why": "النص يقول «In the evening, he enjoys a good time with his family»، وهذا جواب السؤال."
  },
  {
   "u": 4,
@@ -4979,7 +4979,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي توفير الكهرباء وكيفية المحافظة عليها، لا تفصيلة عن جهاز واحد."
+  "why": "النص كله عن طرق توفير الكهرباء: إطفاء الأنوار، والمصابيح الموفرة، وفصل الأجهزة، فالفكرة العامة توفير الكهرباء."
  },
  {
   "u": 4,
@@ -4992,7 +4992,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن الكهرباء مهمة لحياتنا وللبيئة، ولهذا يجب توفيرها."
+  "why": "النص يقول في أول جملة «Saving electricity is important for your life and the environment»، وهذا سبب الأهمية."
  },
  {
   "u": 5,
@@ -5402,7 +5402,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "الضمير he يعود على المدرب طارق الذي يتحدث عنه النص، وهو المذكر المفرد المذكور قبله."
+  "why": "الضمير he في «He taught the players how to work as a team» يعود على المدرب طارق Coach Tarek."
  },
  {
   "u": 5,
@@ -5415,7 +5415,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "النص يذكر أن الفريق بدأ يتدرب معًا ويساعد بعضه، ولهذا فاز بالمباراة."
+  "why": "النص يقول «The team began practicing together and helping each other. Soon, they won their first match»، وهذا سبب الفوز."
  },
  {
   "u": 5,
@@ -5428,7 +5428,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "وظيفة طارق أنه مدرب coach، وهو ما يذكره النص في وصفه."
+  "why": "النص يسمّيه «Coach Tarek»، فمهنيته مدرب coach."
  },
  {
   "u": 5,
@@ -5541,7 +5541,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "الضمير She يعود على الدكتورة سميرة خالد التي يتحدث عنها النص، وهي الأنثى المفردة المذكورة قبله."
+  "why": "الضمير She في «She studies dolphins and their habitats» يعود على الدكتورة سميرة خالد Dr. Samira Khaled."
  },
  {
   "u": 5,
@@ -5554,7 +5554,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "النص يذكر أن الدلافين تتواصل بالأصوات sounds، وهذا جواب السؤال."
+  "why": "النص يقول «dolphins communicate with sounds»، فالتواصل يكون بالأصوات."
  },
  {
   "u": 5,
@@ -5567,7 +5567,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "وظيفتها مهمة لأنها تحمي البحر والنظام البحري، وهذا ما يوضحه النص."
+  "why": "النص يذكر أنها تحمي البحر: «If we protect the sea, dolphins will survive and help balance our marine ecosystem»، ولهذا عملها مهم."
  },
  {
   "u": 5,
@@ -5606,7 +5606,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "الضمير me يعود على عمر المتحدث في النص، وهو المذكر المفرد المذكور قبله."
+  "why": "الضمير me في «makes me happy» يعود على عمر المتحدث Omar."
  },
  {
   "u": 5,
@@ -5619,7 +5619,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "الفكرة العامة هي حلم عمر ومهنته المستقبلية، لا تفصيلة عن مادة دراسية."
+  "why": "النص كله عن عمر وحلمه أن يصبح طبيبًا وطريقته للوصول، فالفكرة العامة حلمه المهني."
  },
  {
   "u": 5,
@@ -5632,7 +5632,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "النص يذكر أنه يحب مساعدة الناس وجعلهم يشعرون بتحسن ويبتسمون، ولهذا يريد أن يصبح طبيبًا."
+  "why": "النص يقول «I love helping people, so I want to become a doctor» و«to help people feel better and to make them smile»، وهذا السبب."
  },
  {
   "u": 5,
@@ -5645,7 +5645,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن الفريق لم يلُم كريم على خطئه، فالجملة صحيحة."
+  "why": "القصة تقول «When Karim made a mistake, no one blamed him. Instead, they helped him fix it»."
  },
  {
   "u": 5,
@@ -5658,7 +5658,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن الفريق احترم كل فكرة، فالجملة التي تنفي الاحترام خاطئة."
+  "why": "القصة تقول «They respected every idea»، فالجملة التي تنفي الاحترام خاطئة."
  },
  {
   "u": 5,
@@ -5671,7 +5671,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن الآلة عملت لكن ليس بشكل مثالي، وهذه المشكلة التي واجهتهم."
+  "why": "القصة تقول «The machine worked, but not perfectly»."
  },
  {
   "u": 5,
@@ -5684,7 +5684,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن الآلة استخدمت مياه المطر لري النباتات وتنظيف الممرات، وهذا ما جعلها فريدة."
+  "why": "القصة تقول «It used rainwater to water plants and clean small pathways. It wasn't perfect, but it was unique and full of heart»."
  },
  {
   "u": 5,
@@ -5885,7 +5885,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "الفكرة العامة هي كيف يقضي المرء وقت فراغه بأنشطة ممتعة، لا تفصيلة عن نشاط واحد."
+  "why": "النص كله عن أنشطة وقت الفراغ المفيدة والممتعة، فالفكرة العامة كيف تقضي وقت فراغك."
  },
  {
   "u": 5,
@@ -5898,7 +5898,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "النص يذكر أن فعل ما تحبه يساعد على الاسترخاء والشعور بالسعادة، وهذا جواب السؤال."
+  "why": "النص يقول «Doing things you enjoy helps you relax and it can also make you feel happy»، وهذا جواب السؤال."
  },
  {
   "u": 5,
@@ -5911,7 +5911,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "الرأي مبني على أن القراءة نشاط ممتع يفيد ويعلّم أشياء جديدة، وهذا ما يوضحه النص."
+  "why": "النص يذكر «Learning a new thing is a very good way to use your time» و«Every experience gives you happiness»، ولهذا القراءة مفيدة."
  },
  {
   "u": 5,
@@ -5924,7 +5924,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن الآلة استخدمت مياه المطر لري النباتات، فالجملة صحيحة."
+  "why": "القصة تقول «It used rainwater to water plants and clean small pathways»."
  },
  {
   "u": 5,
@@ -5937,7 +5937,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن بعض أعضاء الفريق شعروا بالإحباط عند مواجهة مشكلة جديدة، فالجملة صحيحة."
+  "why": "القصة تقول «But the team faced another problem... Some members felt discouraged»."
  },
  {
   "u": 5,
@@ -5950,7 +5950,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن هدف الفريق مساعدة الناس لا الفوز بالمسابقة فقط."
+  "why": "سارة تقول «Our purpose isn't just to win the competition, it's to help people»."
  },
  {
   "u": 5,
@@ -5963,7 +5963,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تؤكد أن الفريق يتعاون على إصلاح الأخطاء، وأن اللوم لا يحل المشكلة."
+  "why": "القصة تذكر أنهم لم يلوموا كريم بل ساعدوه على إصلاح خطئه، وأن اللوم لا يحل المشكلة."
  },
  {
   "u": 5,
@@ -6130,7 +6130,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "النص يذكر أن كريم اختاره قدوة لأنه عمل بجد وصبر ولم يتوقف عن تحسين أفكاره."
+  "why": "النص يذكر «he worked hard, stayed patient, and never stopped improving his ideas»، وهذا سبب اختيار كريم له."
  },
  {
   "u": 5,
@@ -6143,7 +6143,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "النص يذكر أن المعلم طلب من الفصل الكتابة عن شخص يُلهمهم."
+  "why": "النص يقول «the teacher asked the class to write about someone who inspires them»، وهذا المطلوب."
  },
  {
   "u": 5,
@@ -6304,7 +6304,7 @@
   "tag": "open",
   "asrc": "passage",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الضمير Her يعود على معلمة منى التي يتحدث عنها النص، وهي الأنثى المفردة المذكورة قبله."
+  "why": "الضمير Her في «Her teacher suggested she should take an online career quiz» يعود على معلمة منى Mona's teacher."
  },
  {
   "u": 5,
@@ -6939,7 +6939,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفكرة العامة هي أهمية المحيطات، لا تفصيلة عن حيوان بحري بعينه."
+  "why": "النص كله عن أهمية المحيطات: «They provide food, help control the climate, and are home to many sea animals and plants»، فالفكرة العامة أهميتها."
  },
  {
   "u": 6,
@@ -6952,7 +6952,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يقترح المشاركة في أنشطة تنظيف الشواطئ وتعليم الآخرين عن حماية المحيطات."
+  "why": "النص يقترح «join beach clean-up activities and teach others about protecting the oceans»."
  },
  {
   "u": 6,
@@ -6965,7 +6965,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "النص يذكر أن حماية المحيطات تساعد في التحكم بالمناخ وتوفير الغذاء والموطن للكائنات البحرية."
+  "why": "النص يذكر أن المحيطات «provide food, help control the climate» و«home to many sea animals and plants»، وهذا ما يبقى للأجيال القادمة."
  },
  {
   "u": 6,
@@ -8309,7 +8309,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الأطفال في مدرسة القرية أحبوا اكتشاف أشياء جديدة، فالجملة صحيحة."
+  "why": "أول جملة في القصة: «In a cheerful village school, the children loved discovering new things»."
  },
  {
   "u": 6,
@@ -8322,7 +8322,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن أول تحدٍّ كان صندوقًا مغلقًا يحتاج مفتاحًا، لا صندوقًا مفتوحًا، فالجملة خاطئة."
+  "why": "القصة تقول «Their first challenge was a locked box» أي صندوق مقفل لا مفتوح."
  },
  {
   "u": 6,
@@ -8335,7 +8335,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر نصيحة مستر آدم: المسؤولية والعمل معًا طريق النجاح."
+  "why": "القصة تنقل قول مستر آدم: «To succeed, you need to show responsibility and work together»."
  },
  {
   "u": 6,
@@ -8348,7 +8348,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "تبادل الأفكار يجعل حل المشكلات أسرع ويتيح التعلم من الآخرين، وهذا ما توضحه القصة."
+  "why": "القصة تقول إنهم «shared ideas and solved the challenge by working as a team»، فتبادل الأفكار هو ما حل التحدي."
  },
  {
   "u": 6,
@@ -8361,7 +8361,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن مستر آدم أعلن خبرًا مثيرًا للأطفال، فالجملة صحيحة."
+  "why": "القصة تقول «their teacher, Mr. Adam, made an exciting announcement»."
  },
  {
   "u": 6,
@@ -8374,7 +8374,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر كان خجولًا ومتوترًا في البداية لا شجاعًا، فالجملة خاطئة."
+  "why": "القصة تقول عن عمر «who sometimes felt shy, looked nervous»، فهو لم يكن شجاعًا في البداية."
  },
  {
   "u": 6,
@@ -8387,7 +8387,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تربط النجاح بالتعاون والفضول والمسؤولية، وهذه هي الصفات المطلوبة."
+  "why": "القصة تجمع المطلوب في قول مستر آدم «show responsibility and work together» وفي رسالة الحائط «Only those who collaborate and stay curious»."
  },
  {
   "u": 6,
@@ -8400,7 +8400,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر هو من شعر بالخجل في بعض المواقف."
+  "why": "القصة تقول «Omar, who sometimes felt shy, looked nervous»."
  },
  {
   "u": 6,
@@ -8413,7 +8413,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تكرر أن الأطفال عملوا معًا لحل الألغاز وفتح الأسرار، فالجملة صحيحة."
+  "why": "رسالة الحائط في القصة: «Only those who collaborate and stay curious can unlock the mysteries»."
  },
  {
   "u": 6,
@@ -8426,7 +8426,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن التحدي الأول كان حل لغز، فالجملة صحيحة."
+  "why": "الحجرة كانت «filled with floating puzzles, shining books, and magical clues»، فحل اللغز كان أول ما واجهوه."
  },
  {
   "u": 6,
@@ -8439,7 +8439,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "السؤال يطلب رأيًا شخصيًا، والجواب يعتمد على ما تعلمه القارئ من القصة: التعاون والفضول."
+  "why": "السؤال يطلب رأيًا، والجواب مبني على درس القصة نفسه: العمل معًا والفضول."
  },
  {
   "u": 6,
@@ -8452,7 +8452,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن التعاون ساعدهم على تبادل الأفكار وحل التحدي الأول بسهولة."
+  "why": "القصة تقول «They shared ideas and solved the challenge by working as a team»."
  },
  {
   "u": 6,
@@ -8465,7 +8465,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن التحدي الأول كان صندوقًا مقفلًا، فالجملة صحيحة."
+  "why": "القصة تقول «Their first challenge was a locked box»."
  },
  {
   "u": 6,
@@ -8478,7 +8478,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ضوءًا ساطعًا ظهر عند فتح الصندوق، فالجملة صحيحة."
+  "why": "القصة تقول «As the box clicked open, a bright light appeared»."
  },
  {
   "u": 6,
@@ -8491,7 +8491,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ضوءًا ساطعًا ظهر بعد فتح الصندوق وأن تحديًا جديدًا كان في انتظارهم."
+  "why": "القصة تقول «As the box clicked open, a bright light appeared, and a new challenge was waiting»."
  },
  {
   "u": 6,
@@ -8504,7 +8504,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "العمل الجماعي يجمع أفكار الجميع ويجعل المهام الصعبة أسهل، وهذا ما توضحه القصة."
+  "why": "القصة تقول إنهم «solved the challenge by working as a team» بعد أن تبادلوا الأفكار، وهذا ما يجعل المهمة أسهل."
  },
  {
   "u": 6,
@@ -8517,7 +8517,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن التحدي الأول في الحجرة السحرية كان جسرًا غير مرئي، فالجملة صحيحة."
+  "why": "القصة تبدأ بـ«In front of the children was an invisible bridge» في زيارتهم الثانية."
  },
  {
   "u": 6,
@@ -8530,7 +8530,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "اللافتة المضيئة طلبت صفات مثل الوحدة واللطف لا التسابق، فالجملة خاطئة."
+  "why": "اللافتة قالت «Only those with respect, ambition, and courage can cross»، ولم تطلب التسابق."
  },
  {
   "u": 6,
@@ -8543,7 +8543,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر هو من تردد على الجسر."
+  "why": "القصة تقول «When Omar hesitated, his friends cheered him on»."
  },
  {
   "u": 6,
@@ -8556,7 +8556,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تجمع الوحدة والاحترام والطموح والشجاعة كمفاتيح لكل الأبواب، وهذا هو الدرس."
+  "why": "القصة تجمع الصفات المطلوبة للعبور: «respect, ambition, and courage»، والوحدة التي فتحت الباب."
  },
  {
   "u": 6,
@@ -8569,7 +8569,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن لافتة الجسر ذكرت اللطف Kindness ضمن الصفات المطلوبة، فالجملة صحيحة."
+  "why": "القصة تختم بأن الدروس الكبرى كانت «about kindness, respect, and never giving up»، وهذا ما يجعل اللطف قيمة في الفصل؛ لكن لافتة الجسر نفسها ذكرت respect وambition وcourage فقط."
  },
  {
   "u": 6,
@@ -8582,7 +8582,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الأطفال عبروا الجسر ممسكين أيدي بعضهم، فالجملة صحيحة."
+  "why": "القصة تقول «They stepped onto the invisible bridge, holding hands»."
  },
  {
   "u": 6,
@@ -8595,7 +8595,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم جرّبوا أفكارًا كثيرة، ثم همس عمر بالغناء معًا لأن الوحدة هي المفتاح."
+  "why": "القصة تقول «The team tried many ideas but nothing worked... Finally, Omar whispered, Let's sing together. Maybe unity is the key»، ثم فُتح الباب."
  },
  {
   "u": 6,
@@ -8608,7 +8608,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الاحترام يعني الاستماع والاهتمام ببعضنا، وهذا يبني تعاونًا قويًا كما توضح القصة."
+  "why": "القصة تفسر الاحترام: «Respect means we listen and care for each other»."
  },
  {
   "u": 6,
@@ -8621,7 +8621,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الشجاعة تعني المحاولة رغم الخوف لا رغم الأمان، فالجملة خاطئة."
+  "why": "القصة تقول على لسان عمر: «Courage means we try even when we are scared» لا when we feel safe."
  },
  {
   "u": 6,
@@ -8634,7 +8634,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الباب فُتح بالغناء معًا لا بمفتاح فضي مخفي، فالجملة خاطئة."
+  "why": "القصة لا تذكر أي مفتاح فضي؛ الباب فُتح بالغناء معًا «Maybe unity is the key»."
  },
  {
   "u": 6,
@@ -8647,7 +8647,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن كل كلمة طيبة وكل خطوة شجاعة جعلت الجسر يظهر ببطء تحت أقدامهم."
+  "why": "القصة تقول «Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet»."
  },
  {
   "u": 6,
@@ -8660,7 +8660,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الغناء معًا وحّدهم وفتح الباب الذهبي، وهذا ما تذكره القصة."
+  "why": "القصة تقول «They sang, and slowly, the golden door opened»، أي أن الغناء معًا هو ما فتح الباب."
  },
  {
   "u": 6,
@@ -8673,7 +8673,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الوحدة كانت المفتاح الذي فتح الباب الذهبي، فالجملة التي تنفي ذلك خاطئة."
+  "why": "القصة تذكر أن الغناء معًا فتح الباب، فالوحدة ساعدتهم، والجملة التي تنفي ذلك خاطئة."
  },
  {
   "u": 6,
@@ -8686,7 +8686,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الجسر ظهر ببطء لا فورًا، فالجملة خاطئة."
+  "why": "القصة تقول إن الجسر ظهر «slowly» لا «instantly»."
  },
  {
   "u": 6,
@@ -8699,7 +8699,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الأطفال صفقوا وضحكوا فرحًا بتعاونهم بعد فتح الباب الذهبي."
+  "why": "القصة تقول «They clapped and laughed, proud of their teamwork»."
  },
  {
   "u": 6,
@@ -8712,7 +8712,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الجملة تعني أن الوقوف معًا والتعاون يحل أي مشكلة صعبة، وهذا درس القصة."
+  "why": "عمر قال «Maybe unity is the key» قبل أن يغنّوا، والغناء معًا فتح الباب، أي أن الوقوف معًا يحل الصعب."
  },
  {
   "u": 6,
@@ -8785,7 +8785,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن الأطفال وجدوا كتابًا مضيئًا على حامل من الكريستال، فالجملة صحيحة."
+  "why": "القصة تقول «the children found a glowing book on a crystal stand»."
  },
  {
   "u": 6,
@@ -8798,7 +8798,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "العزيمة تعني الاستمرار لا الاستسلام، فالجملة التي تعرّفها بالاستسلام خاطئة."
+  "why": "القصة تجعل العزيمة من القيم الكبرى ورسالة الباب تقول «Never give up»، فمعناها الاستمرار لا الاستسلام."
  },
  {
   "u": 6,
@@ -8811,7 +8811,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أنهم وجدوا معلمهم مستر آدم داخل الحجرة الأخيرة."
+  "why": "القصة تقول «Inside the final room, the children found a glowing book... Mr. Adam appeared with a warm smile»."
  },
  {
   "u": 6,
@@ -8824,7 +8824,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "مستر آدم كان فخورًا بهم لأنهم دخلوا الحجرة السحرية وتعلموا سحر القيم الحقيقي."
+  "why": "مستر آدم يقول «You have completed the Magic Classroom... the real magic is... in the values you showed»."
  },
  {
   "u": 6,
@@ -8837,7 +8837,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أنه ظهر مبتسمًا بعد أن أنهوا المهمة، فالجملة صحيحة."
+  "why": "القصة تقول «Mr. Adam appeared with a warm smile» بعد أن أكملوا الحجرة."
  },
  {
   "u": 6,
@@ -8850,7 +8850,7 @@
   "tag": "tf",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن عمر كان شجاعًا بفضل تشجيع أصدقائه لا ضحكهم عليه، فالجملة خاطئة."
+  "why": "القصة تقول «Omar grinned, I had courage because my friends believed in me»، أي بتشجيعهم لا بضحكهم عليه."
  },
  {
   "u": 6,
@@ -8863,7 +8863,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "القصة تذكر أن الحجرة تحولت إلى مكان فيه ألغاز طائرة وكتب مضيئة وأدلة سحرية، وبهذا حلّوا مشكلاتهم."
+  "why": "القصة تذكر أن الحجرة كانت «filled with floating puzzles, shining books, and magical clues»، وأنهم حلوا كل مشكلة بالعمل معًا."
  },
  {
   "u": 6,
@@ -8876,7 +8876,7 @@
   "tag": "open",
   "src": "El-Moasser Prep 1 - 2027 T1",
   "asrc": "key",
-  "why": "الصدق واللطف مهمان لأن الاحترام والاستماع يبنيان التعاون ويحلان المشكلات، كما توضح القصة."
+  "why": "مستر آدم يذكر أن «the real magic is... in the values you showed» ومنها الصدق، وسارة تقول إنهم حلوا المشكلات بالعمل معًا واحترام بعضهم."
  },
  {
   "u": 6,
@@ -8985,7 +8985,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن المناسبة كانت معرض اختراعات لا امتحان علوم، فالجملة خاطئة."
+  "why": "القصة تبدأ بـ«In the cheerful village, there is an annual invention fair»، فالمسابقة معرض اختراعات لا امتحان علوم."
  },
  {
   "u": 6,
@@ -8998,7 +8998,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم قرروا بناء آلة لتوفير المياه لا الكهرباء، فالجملة خاطئة."
+  "why": "القصة تقول «decided to build a Water-Saving Machine»، أي آلة توفير مياه لا كهرباء."
  },
  {
   "u": 6,
@@ -9011,7 +9011,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن مشروعهم آلة توفير المياه لمعرض الاختراعات السنوي."
+  "why": "القصة تقول «decided to build a Water-Saving Machine» لمعرض الاختراعات السنوي."
  },
  {
   "u": 6,
@@ -9024,7 +9024,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الصدق يبني الثقة ويساعد على الاختيار الصحيح، وهذا ما توضحه القصة."
+  "why": "كريم يقول في القصة «We must have honesty. Let's make honest choices and think carefully»."
  },
  {
   "u": 6,
@@ -9037,7 +9037,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر أراد أن يتولى القيادة وينهي العمل بسرعة، فالجملة صحيحة."
+  "why": "القصة تقول «In their first meeting, Omar wanted to finish quickly and take the lead»."
  },
  {
   "u": 6,
@@ -9050,7 +9050,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الفريق اتفق على احترام بعضه وإعطاء كل عضو فرصة الكلام، فالجملة صحيحة."
+  "why": "القصة تقول «They all agreed to respect each other and give everyone a chance to speak»."
  },
  {
   "u": 6,
@@ -9063,7 +9063,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تصف شعورهم بالحماس والشغف لصنع شيء مفيد."
+  "why": "القصة تقول «The children were excited to create something useful»."
  },
  {
   "u": 6,
@@ -9076,7 +9076,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "احترام الآراء والعدل يضمن أن رأي كل عضو مهم ويمنع شعور أي أحد بالاستبعاد، كما تذكر القصة."
+  "why": "سارة تقول «We need to be fair. Everyone's ideas matter»، وليلى شعرت بالاستبعاد لأن أفكارها تُجاهلت."
  },
  {
   "u": 6,
@@ -9089,7 +9089,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم قرروا بناء آلة لتوفير المياه، فالجملة صحيحة."
+  "why": "القصة تقول «decided to build a Water-Saving Machine»."
  },
  {
   "u": 6,
@@ -9102,7 +9102,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الآلة لتوفير المياه لا الكهرباء، فالجملة خاطئة."
+  "why": "القصة تذكر آلة توفير المياه لا الكهرباء."
  },
  {
   "u": 6,
@@ -9115,7 +9115,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ليلى شعرت بالاستبعاد لأن أفكارها تُجاهلت في البداية."
+  "why": "القصة تقول «Lily felt left out because her ideas were ignored»."
  },
  {
   "u": 6,
@@ -9128,7 +9128,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "لو لم يعترض الأطفال على تصرف عمر لضاع رأي ليلى، ولما نجح الفريق لأن مساهمة كل عضو مهمة."
+  "why": "لولا اعتراض سارة («We need to be fair. Everyone's ideas matter») لبقيت أفكار ليلى مُهملة، والفريق يحتاج كل أعضائه."
  },
  {
   "u": 6,
@@ -9141,7 +9141,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن كريم شجّع الفريق على عدم الاستسلام، فالجملة التي تقول إنه ذكّرهم بالاستسلام خاطئة."
+  "why": "كريم قال «We must have honesty» ولم يطلب الاستسلام، وسارة هي التي قالت «We can't give up»، فالجملة خاطئة."
  },
  {
   "u": 6,
@@ -9154,7 +9154,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر اتفاق الفريق على الاحترام وإعطاء كل عضو فرصة الكلام، فالجملة صحيحة."
+  "why": "القصة تقول «They all agreed to respect each other and give everyone a chance to speak»."
  },
  {
   "u": 6,
@@ -9167,7 +9167,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم اتفقوا في النهاية على احترام بعضهم وإعطاء كل واحد فرصة الكلام."
+  "why": "القصة تقول «They all agreed to respect each other and give everyone a chance to speak»."
  },
  {
   "u": 6,
@@ -9180,7 +9180,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الصدق يمنع سوء الفهم ويحفظ ثقة الفريق، وهذا ما توضحه القصة."
+  "why": "كريم يقول «We must have honesty. Let's make honest choices and think carefully»، فالصدق أساس الثقة والاختيار السليم."
  },
  {
   "u": 6,
@@ -9193,7 +9193,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الآلة عملت لكن ليس بشكل مثالي، فالجملة خاطئة."
+  "why": "القصة تقول «The machine worked, but not perfectly»، فالجملة خاطئة."
  },
  {
   "u": 6,
@@ -9206,7 +9206,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن هدف الفريق مساعدة الناس، فالجملة صحيحة."
+  "why": "سارة تقول «Our purpose isn't just to win the competition, it's to help people»."
  },
  {
   "u": 6,
@@ -9219,7 +9219,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم ساعدوا كريم على إصلاح خطئه بدل لومه."
+  "why": "القصة تقول «When Karim made a mistake, no one blamed him. Instead, they helped him fix it»."
  },
  {
   "u": 6,
@@ -9232,7 +9232,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الآلة استخدمت مياه المطر لري النباتات وتنظيف الممرات، وهذا ما جعلها فريدة."
+  "why": "القصة تقول «It used rainwater to water plants and clean small pathways... unique and full of heart»."
  },
  {
   "u": 6,
@@ -9245,7 +9245,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ليلى قدّمت أفكارًا مهمة، فوصفها بالخجل الشديد خاطئ."
+  "why": "القصة تقول «Lily, who felt shy before, found her voice, We can make it better if we test it again and again»، فقدّمت فكرتها."
  },
  {
   "u": 6,
@@ -9258,7 +9258,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الفريق أنهى الآلة معًا، فالجملة صحيحة."
+  "why": "القصة تقول «The team worked late, supporting each other» ثم «Finally, the machine was ready»."
  },
  {
   "u": 6,
@@ -9271,7 +9271,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر استخدامين للآلة: ري النباتات وتنظيف الممرات بمياه المطر."
+  "why": "القصة تقول «It used rainwater to water plants and clean small pathways»."
  },
  {
   "u": 6,
@@ -9284,7 +9284,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الآلة مفيدة لأنها تساعد الناس وتوفر مياه القرية، وهذا ما يوضحه النص."
+  "why": "القصة تقول إن هدفهم مساعدة الناس وتوفير المياه لقريتهم، ولهذا الآلة مفيدة."
  },
  {
   "u": 6,
@@ -9297,7 +9297,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر أراد توفير المياه، فالجملة صحيحة."
+  "why": "عمر يقول «We have an aspiration—to save water for our village»."
  },
  {
   "u": 6,
@@ -9310,7 +9310,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الفريق لم يلُم كريم بل ساعده، فالجملة خاطئة."
+  "why": "القصة تقول «When Karim made a mistake, no one blamed him»."
  },
  {
   "u": 6,
@@ -9323,7 +9323,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ليلى اقترحت استخدام مواد صديقة للبيئة واختبار الآلة مرارًا."
+  "why": "القصة تقول «Lily suggested eco-friendly materials» و«We can make it better if we test it again and again»."
  },
  {
   "u": 6,
@@ -9336,7 +9336,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الهدف الواضح يمنح المشروع اتجاهًا ويحفظ حماس الفريق، وهذا ما توضحه القصة."
+  "why": "سارة تقول «Our purpose isn't just to win the competition, it's to help people»، والهدف الواضح هو ما جمع الفريق."
  },
  {
   "u": 6,
@@ -9349,7 +9349,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الآلة استخدمت مياه المطر، فالجملة صحيحة."
+  "why": "القصة تقول «It used rainwater» في وصف الآلة."
  },
  {
   "u": 6,
@@ -9362,7 +9362,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الفريق استمر رغم الإحباط، فالجملة خاطئة."
+  "why": "القصة تقول إنهم استمروا رغم الإحباط: «The team worked late, supporting each other»."
  },
  {
   "u": 6,
@@ -9375,7 +9375,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم فخورون بما بنوه وبالصداقة التي جمعتهم."
+  "why": "القصة تقول «The team were proud of what they built—not just the machine, but the friendship they shared»."
  },
  {
   "u": 6,
@@ -9388,7 +9388,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الهدف الواضح يوجه العمل ويساعد على إنجاز الأهداف، وهذا ما توضحه القصة."
+  "why": "سارة تقول «Our purpose isn't just to win the competition, it's to help people»، والهدف الواضح هو ما وجّه عملهم."
  },
  {
   "u": 6,
@@ -9401,7 +9401,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الساحة كانت مليئة بصناديق ملونة لا زهور، فالجملة خاطئة."
+  "why": "القصة تقول «the school playground was filled with colorful tents and curious visitors»، لا زهور."
  },
  {
   "u": 6,
@@ -9414,7 +9414,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن سارة وفريقها شرحوا مشروعهم بوضوح وثقة، فالجملة صحيحة."
+  "why": "القصة تقول «Sara and her team explained their Water-Saving Machine clearly and confidently»."
  },
  {
   "u": 6,
@@ -9427,7 +9427,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم شرحوا آلة توفير المياه بوضوح وثقة."
+  "why": "القصة تقول «explained their Water-Saving Machine clearly and confidently»."
  },
  {
   "u": 6,
@@ -9440,7 +9440,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "المعلمة محقة لأن القيم كالصدق والتعاون أهم من أي كأس، وهذا ما توضحه القصة."
+  "why": "المعلمة قالت «You are the real winners. You showed honesty, cooperation, and teamwork. These values are more important than any trophy»."
  },
  {
   "u": 6,
@@ -9453,7 +9453,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الحكام أُعجبوا بالقيم والتعاون لا بالآلة وحدها، فالجملة خاطئة."
+  "why": "القصة تقول إن الحكام كانوا «impressed not only by the machine, but also by the teamwork and respect»."
  },
  {
   "u": 6,
@@ -9466,7 +9466,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الفريق أظهر الصدق والتعاون والعمل الجماعي، فالجملة صحيحة."
+  "why": "المعلمة تقول «You showed honesty, cooperation, and teamwork»."
  },
  {
   "u": 6,
@@ -9479,7 +9479,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الحكام والزوار أُعجبوا بمشروع سارة وفريقها."
+  "why": "القصة تقول «The judges smiled... impressed not only by the machine»، وحضر «curious visitors» كذلك."
  },
  {
   "u": 6,
@@ -9492,7 +9492,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القيم توجّه الشخصية وتبني علاقات دائمة، أما الكؤوس فمؤقتة، وهذا ما توضحه القصة."
+  "why": "المعلمة تقول «These values are more important than any trophy»، لأنها ما يبقى ويبني الفريق."
  },
  {
   "u": 6,
@@ -9505,7 +9505,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن فريقًا آخر فاز بالجائزة الأولى، فالجملة صحيحة."
+  "why": "القصة تقول «Though another team won first prize»."
  },
  {
   "u": 6,
@@ -9518,7 +9518,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم شعروا بالفخر لا بالحزن رغم عدم الفوز، فالجملة خاطئة."
+  "why": "القصة تقول «Sara and her friends didn't feel sad»."
  },
  {
   "u": 6,
@@ -9531,7 +9531,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تسمي سارة وفريقها «The Dream Team»."
+  "why": "القصة تقول «From that day, they became known as The Dream Team in their village»، وهم سارة وفريقها."
  },
  {
   "u": 6,
@@ -9544,7 +9544,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم وعدوا بحمل هذه القيم إلى المستقبل لمساعدة الآخرين."
+  "why": "القصة تقول «They promised to carry these values into the future and help others»."
  },
  {
   "u": 6,
@@ -9557,7 +9557,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن المعلمة صفقت لفريقهم بفخر، فالجملة صحيحة."
+  "why": "القصة تقول «Their teacher clapped proudly»."
  },
  {
   "u": 6,
@@ -9570,7 +9570,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم صاروا معروفين في القرية باسم «The Dream Team»، فالجملة صحيحة."
+  "why": "القصة تقول «they became known as The Dream Team in their village»."
  },
  {
   "u": 6,
@@ -9583,7 +9583,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم اختاروا مشروعًا له هدف: مساعدة قريتهم."
+  "why": "سارة تجيب الحكام: «We wanted to create something with a purpose to help our village»."
  },
  {
   "u": 6,
@@ -9596,7 +9596,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "شعروا بالفخر لأنهم صنعوا شيئًا ذا معنى لمجتمعهم وأظهروا تعاونًا كبيرًا."
+  "why": "القصة تقول إنهم «created something meaningful—not just for the competition, but for their community»، ولهذا شعروا بالفخر."
  },
  {
   "u": 6,
@@ -9609,7 +9609,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن كريم اقترح أن يكون الصدق قيمة أساسية للفريق، فالجملة صحيحة."
+  "why": "القصة تقول «Karim added wisely, We must have honesty»."
  },
  {
   "u": 6,
@@ -9622,7 +9622,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن مشروعهم هدفه مساعدة الناس وتوفير المياه، فالجملة صحيحة."
+  "why": "القصة تقول إنهم بنوا «a Water-Saving Machine» لمساعدة قريتهم، وسارة تقول «Our purpose... is to help people»."
  },
  {
   "u": 6,
@@ -9635,7 +9635,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ليلى شعرت بالاستبعاد في الاجتماع الأول."
+  "why": "القصة تقول «Lily felt left out because her ideas were ignored»."
  },
  {
   "u": 6,
@@ -9648,7 +9648,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الهدف الواضح يجعل الجميع يعملون نحو الغاية نفسها، وهذا ما توضحه القصة."
+  "why": "سارة تقول «Our purpose isn't just to win the competition, it's to help people»، والهدف الواضح هو ما جمع الفريق على عمل واحد."
  },
  {
   "u": 6,
@@ -9661,7 +9661,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن عمر أراد في الاجتماع الأول أن ينهي العمل بسرعة ويتولى القيادة، فالجملة صحيحة."
+  "why": "القصة تقول «In their first meeting, Omar wanted to finish quickly and take the lead»."
  },
  {
   "u": 6,
@@ -9674,7 +9674,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم استخدموا مياه المطر لري النباتات وتنظيف الممرات، فالجملة صحيحة."
+  "why": "القصة تقول «It used rainwater to water plants and clean small pathways»."
  },
  {
   "u": 6,
@@ -9687,7 +9687,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن سارة ذكّرتهم بالعزيمة: «Determination! We can't give up»."
+  "why": "القصة تقول «determination! Sara reminded them. We can't give up»."
  },
  {
   "u": 6,
@@ -9700,7 +9700,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "توزيع الأدوار ينظّم العمل ويجعله ناجحًا، وهذا ما توضحه القصة."
+  "why": "القصة تقول «Each member of the team had a role» ثم تعدد أدوارهم، وبهذا اكتمل العمل."
  },
  {
   "u": 6,
@@ -9713,7 +9713,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الحكام أُعجبوا بالآلة واحترام الفريق لبعضه، فالجملة صحيحة."
+  "why": "القصة تقول إن الحكام كانوا «impressed not only by the machine, but also by the teamwork and respect»."
  },
  {
   "u": 6,
@@ -9726,7 +9726,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم واجهوا مشكلات أثناء بناء الآلة، فالجملة التي تنفي المشكلات خاطئة."
+  "why": "القصة تذكر مشكلتين: «The machine worked, but not perfectly» و«Some members felt discouraged»، فالجملة خاطئة."
  },
  {
   "u": 6,
@@ -9739,7 +9739,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الهدف الرئيسي للفريق صنع آلة توفير مياه لمساعدة قريتهم."
+  "why": "القصة تقول إنهم أرادوا «to create something with a purpose to help our village» بصنع آلة توفير المياه."
  },
  {
   "u": 6,
@@ -9752,7 +9752,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الفوز ليس كل شيء، فصنع شيء مفيد وإظهار قيم طيبة أهم، وهذا ما توضحه القصة."
+  "why": "المعلمة تقول «You are the real winners... These values are more important than any trophy»، فالفوز ليس كل شيء."
  },
  {
   "u": 6,
@@ -9765,7 +9765,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ليلى شعرت بأن أفكارها تُجاهلت في الاجتماع الأول، فالجملة صحيحة."
+  "why": "القصة تقول «Lily felt left out because her ideas were ignored»."
  },
  {
   "u": 6,
@@ -9778,7 +9778,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر وعدهم بمساعدة الآخرين باللطف والاحترام، فالجملة صحيحة."
+  "why": "القصة تقول «They promised to carry these values into the future and help others with kindness, respect, and courage»."
  },
  {
   "u": 6,
@@ -9791,7 +9791,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن الحكام سألوهم: «Why did you choose this project?» أي لماذا اخترتم هذا المشروع."
+  "why": "القصة تقول «The judges smiled and asked, Why did you choose this project?»."
  },
  {
   "u": 6,
@@ -9804,7 +9804,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم عملوا بقلب وهدف ووحدة لمساعدة مجتمعهم، ولهذا اختاروا الاسم."
+  "why": "القصة تقول «From that day, they became known as The Dream Team in their village—a team with heart, purpose, and unity»."
  },
  {
   "u": 6,
@@ -9817,7 +9817,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن مشروعهم آلة توفير مياه لا روبوت، فالجملة خاطئة."
+  "why": "القصة تقول إنهم قرروا بناء «a Water-Saving Machine» لا روبوت."
  },
  {
   "u": 6,
@@ -9830,7 +9830,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن بعض الأعضاء شعروا بالإحباط عند مواجهة المشكلات، فالجملة صحيحة."
+  "why": "القصة تقول «Some members felt discouraged» عند مواجهة المشكلة."
  },
  {
   "u": 6,
@@ -9843,7 +9843,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن ليلى شعرت بالاستبعاد لأن أفكارها تُجاهلت في البداية."
+  "why": "القصة تقول «Lily felt left out because her ideas were ignored» في الاجتماع الأول."
  },
  {
   "u": 6,
@@ -9856,7 +9856,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "الصدق يبني الثقة ويحفظ شفافية الفريق وتعاونه، وهذا ما توضحه القصة."
+  "why": "كريم يقول «We must have honesty. Let's make honest choices and think carefully»، والصدق هو ما يجعل الفريق يثق بعضه."
  },
  {
   "u": 6,
@@ -9869,7 +9869,7 @@
   "tag": "tf",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن فريقًا آخر فاز بالمركز الأول لا فريق الأحلام، فالجملة خاطئة."
+  "why": "القصة تقول «Though another team won first prize»، فالجملة خاطئة."
  },
  {
   "u": 6,
@@ -9881,8 +9881,7 @@
   "sb": "359",
   "tag": "tf",
   "asrc": "key",
-  "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن زين اختبر تدفق المياه في الآلة، فالجملة صحيحة."
+  "src": "El-Moasser Prep 1 - 2027 T1"
  },
  {
   "u": 6,
@@ -9894,8 +9893,7 @@
   "sb": "359",
   "tag": "open",
   "asrc": "key",
-  "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أنهم قالوا في مواجهة المشكلات: لنغنِّ معًا ربما الوحدة هي المفتاح، وأن هدفهم توفير المياه لقريتهم."
+  "src": "El-Moasser Prep 1 - 2027 T1"
  },
  {
   "u": 6,
@@ -9908,7 +9906,7 @@
   "tag": "open",
   "asrc": "key",
   "src": "El-Moasser Prep 1 - 2027 T1",
-  "why": "القصة تذكر أن هدفهم الرئيسي مساعدة الناس ومجتمعهم لا الفوز بالمسابقة فقط."
+  "why": "سارة تقول «Our purpose isn't just to win the competition, it's to help people»، وهذا هدف الفريق كله."
  },
  {
   "u": 6,
