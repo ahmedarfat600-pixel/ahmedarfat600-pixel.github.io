@@ -118,20 +118,24 @@ function screenGrade(g){
   document.getElementById('ttl').textContent=NAMES[g];
   navBar('');
   var out=document.getElementById('out');
-  out.innerHTML='<div class="note">بحسب ملفات الصف...</div>';
+  /* v1251: the tiles are drawn first and the counts fill in after, so a grade screen can never sit
+     on the waiting line. The old order put the whole screen inside the fetch, so a slow or hung
+     request left the pupil on «بحسب ملفات الصف...» with nothing to tap. */
+  var secs=(SECBYG[g]||['words']).map(function(k){
+    var href=(k==='book')?((g==='prep1')?'#/'+g+'/book':'/book.html?g='+g):'#/'+g+'/'+k;
+    return '<a class="t" href="'+href+'" style="font-size:14px;padding:11px 9px">'+SECLAB[k]+'</a>';
+  }).join('');
+  out.innerHTML='<h2>كتاب المعاصر — '+NAMES[g]+'</h2>'+
+    '<div class="note" id="gcount" style="margin-bottom:10px">بحسب ملفات الصف...</div>'+
+    '<a class="t" href="/book.html?g='+g+'" style="display:block;margin-bottom:14px">افتح كتاب '+NAMES[g]+'</a>'+
+    '<h2>الأقسام</h2><div class="grid">'+secs+'</div>';
   var mp=GFILES[g]||{},keys=Object.keys(mp);
   Promise.all(keys.map(function(k){return countRows(mp[k])})).then(function(nums){
     var parts=[];
     keys.forEach(function(k,i){if(nums[i])parts.push(nums[i]+' '+GLABEL[k])});
-    var secs=(SECBYG[g]||['words']).map(function(k){
-      var href=(k==='book')?((g==='prep1')?'#/'+g+'/book':'/book.html?g='+g):'#/'+g+'/'+k;
-      return '<a class="t" href="'+href+'" style="font-size:14px;padding:11px 9px">'+SECLAB[k]+'</a>';
-    }).join('');
-    out.innerHTML='<h2>كتاب المعاصر — '+NAMES[g]+'</h2>'+
-      '<div class="note" style="margin-bottom:10px">'+parts.join(' · ')+'. كلها من كتاب الصف نفسه.</div>'+
-      '<a class="t" href="/book.html?g='+g+'" style="display:block;margin-bottom:14px">افتح كتاب '+NAMES[g]+'</a>'+
-      '<h2>الأقسام</h2><div class="grid">'+secs+'</div>';
-  });
+    var el=document.getElementById('gcount');
+    if(el) el.textContent=parts.length?(parts.join(' · ')+'. كلها من كتاب الصف نفسه.'):'كلها من كتاب الصف نفسه.';
+  }).catch(function(){});
 }
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function navBar(on){
