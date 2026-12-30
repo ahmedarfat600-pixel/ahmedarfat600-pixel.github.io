@@ -183,7 +183,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u000-l1-comp-08",
@@ -203,7 +204,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u000-l1-comp-09",
@@ -223,7 +225,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u000-l1-comp-10",
@@ -243,7 +246,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u000-l1-comp-11",
@@ -263,7 +267,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u000-l1-ex-01",
@@ -882,7 +887,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-comp-05",
@@ -897,7 +903,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-comp-06",
@@ -912,7 +919,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-comp-07",
@@ -927,7 +935,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-comp-08",
@@ -942,7 +951,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book. Open question as well."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book. Open question as well.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-comp-09",
@@ -962,7 +972,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-comp-10",
@@ -982,7 +993,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-comp-11",
@@ -1002,7 +1014,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l2-ex-01",
@@ -1212,7 +1225,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l3-ex-01",
@@ -1227,7 +1241,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l3-ex-02",
@@ -1242,7 +1257,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l3-ex-03",
@@ -1257,7 +1273,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l3-ex-04",
@@ -1272,7 +1289,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no answer key, so no answer can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u07-l3-pass-01",
@@ -2672,7 +2690,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l2-comp-04",
@@ -2692,7 +2711,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l2-comp-05",
@@ -2712,7 +2732,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l2-comp-06",
@@ -2732,7 +2753,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l2-comp-07",
@@ -2747,7 +2769,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l2-comp-08",
@@ -2822,7 +2845,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l2-wri-01",
@@ -2852,7 +2876,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-02",
@@ -2867,7 +2892,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-03",
@@ -2882,7 +2908,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-04",
@@ -2897,7 +2924,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-05",
@@ -2912,7 +2940,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-06",
@@ -2930,7 +2959,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-07",
@@ -2948,7 +2978,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-08",
@@ -2966,7 +2997,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-09",
@@ -2984,7 +3016,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-comp-10",
@@ -3002,7 +3035,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u08-l3-pass-01",
@@ -4412,7 +4446,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-voc-01",
@@ -4487,7 +4522,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-06",
@@ -4505,7 +4541,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-07",
@@ -4523,7 +4560,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-08",
@@ -4541,7 +4579,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-09",
@@ -4561,7 +4600,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-10",
@@ -4581,7 +4621,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-11",
@@ -4601,7 +4642,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-12",
@@ -4616,7 +4658,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-13",
@@ -4631,7 +4674,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l2-comp-14",
@@ -4766,7 +4810,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-02",
@@ -4784,7 +4829,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-03",
@@ -4802,7 +4848,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-04",
@@ -4820,7 +4867,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-05",
@@ -4838,7 +4886,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-06",
@@ -4856,7 +4905,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-07",
@@ -4876,7 +4926,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-08",
@@ -4896,7 +4947,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-09",
@@ -4916,7 +4968,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-comp-10",
@@ -4936,7 +4989,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u09-l3-pass-01",
@@ -8153,7 +8207,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-voc-01",
@@ -8225,7 +8280,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-05",
@@ -8240,7 +8296,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-06",
@@ -8255,7 +8312,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-07",
@@ -8275,7 +8333,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-08",
@@ -8295,7 +8354,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-09",
@@ -8315,7 +8375,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-10",
@@ -8335,7 +8396,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-11",
@@ -8355,7 +8417,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-12",
@@ -8373,7 +8436,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-13",
@@ -8391,7 +8455,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-14",
@@ -8409,7 +8474,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-15",
@@ -8427,7 +8493,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-comp-16",
@@ -8445,7 +8512,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-ex-01",
@@ -8460,7 +8528,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book. The table is completed from the audio."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book. The table is completed from the audio.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-ex-02",
@@ -8475,7 +8544,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book. The table is completed from the audio."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book. The table is completed from the audio.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l2-ex-03",
@@ -8490,7 +8560,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book. The table is completed from the audio."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book. The table is completed from the audio.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-01",
@@ -8510,7 +8581,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-02",
@@ -8530,7 +8602,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-03",
@@ -8550,7 +8623,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-04",
@@ -8570,7 +8644,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-05",
@@ -8588,7 +8663,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-06",
@@ -8606,7 +8682,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-07",
@@ -8624,7 +8701,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-comp-08",
@@ -8642,7 +8720,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u10-l3-pass-01",
@@ -10049,7 +10128,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-voc-01",
@@ -10174,7 +10254,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-06",
@@ -10194,7 +10275,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-07",
@@ -10214,7 +10296,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-08",
@@ -10229,7 +10312,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-09",
@@ -10244,7 +10328,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-10",
@@ -10259,7 +10344,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-11",
@@ -10277,7 +10363,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-12",
@@ -10295,7 +10382,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-13",
@@ -10313,7 +10401,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-comp-14",
@@ -10331,7 +10420,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l2-ex-01",
@@ -10361,7 +10451,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-02",
@@ -10376,7 +10467,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-03",
@@ -10391,7 +10483,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-04",
@@ -10406,7 +10499,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-05",
@@ -10424,7 +10518,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-06",
@@ -10442,7 +10537,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-07",
@@ -10460,7 +10556,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-08",
@@ -10478,7 +10575,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-comp-09",
@@ -10496,7 +10594,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l3-pass-01",
@@ -10781,7 +10880,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Before you start: pair discussion, open answer."
+   "note": "Before you start: pair discussion, open answer.",
+   "audio_required": true
   },
   {
    "id": "t2-u11-l4-comp-02",
@@ -11621,7 +11721,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-voc-01",
@@ -11779,7 +11880,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-05",
@@ -11797,7 +11899,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-06",
@@ -11815,7 +11918,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-07",
@@ -11833,7 +11937,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-08",
@@ -11851,7 +11956,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-09",
@@ -11866,7 +11972,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-10",
@@ -11881,7 +11988,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-11",
@@ -11896,7 +12004,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-12",
@@ -11911,7 +12020,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-comp-13",
@@ -11926,7 +12036,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l2-ex-01",
@@ -12076,7 +12187,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-02",
@@ -12091,7 +12203,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-03",
@@ -12106,7 +12219,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-04",
@@ -12121,7 +12235,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-05",
@@ -12136,7 +12251,8 @@
    "options": null,
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-06",
@@ -12154,7 +12270,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-07",
@@ -12172,7 +12289,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-08",
@@ -12190,7 +12308,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-09",
@@ -12208,7 +12327,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-comp-10",
@@ -12226,7 +12346,8 @@
    ],
    "answer": "",
    "answer_source": "none",
-   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book."
+   "note": "Listening task. The book prints no audio script and no printed answer, so nothing can be verified from the book.",
+   "audio_required": true
   },
   {
    "id": "t2-u12-l3-pass-01",
