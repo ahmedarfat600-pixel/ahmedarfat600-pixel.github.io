@@ -189,6 +189,14 @@ function rankOf(k){
   return 999;
 }
 function pageOf(r){var v=r.sb||r.page||'';return String(v).replace(/\s+/g,'').trim()}
+/* a row's printed page is sometimes a range like "222-223", and pg carries the single page
+   once we have it. A row is never dropped for having a range: it belongs to every page inside
+   it, and the order it is drawn in comes from the first number of the range, then the printed
+   question number. */
+function pgFirst(r){var v=String((r.pg!=null&&String(r.pg).trim()!=='')?r.pg:(r.sb||r.page||''));var m=v.match(/\d+/);return m?+m[0]:999999}
+function pgRange(r){var ms=String(r.sb||r.page||'').match(/\d+/g)||[];if(!ms.length)return null;var a=+ms[0],b=ms.length>1?+ms[1]:a;if(b<a){var t=a;a=b;b=t}return [a,b]}
+function pgList(r){var out=[];if(r.pg!=null&&String(r.pg).trim()!==''){var m=String(r.pg).match(/\d+/);if(m)return [+m[0]]}var rg=pgRange(r);if(!rg)return out;for(var n=rg[0];n<=rg[1]&&n-rg[0]<40;n++)out.push(n);return out}
+function inPage(r,page){var n=+page;if(!n)return true;if(r.pg!=null&&String(r.pg).trim()!==''){var m=String(r.pg).match(/\d+/);return !!m&&+m[0]===n}var rg=pgRange(r);return rg?(n>=rg[0]&&n<=rg[1]):false}
 var POSAR={'n':'اسم','noun':'اسم','v':'فعل','verb':'فعل','adj':'صفة','adjective':'صفة','adv':'ظرف','adverb':'ظرف',
   'collocation':'تعبير','expression':'تعبير','phr':'تعبير','phrase':'تعبير','prep':'حرف جر','preposition':'حرف جر',
   'syn/ant':'مرادف/مضاد','affix':'سابقة/لاحقة','suffix':'لاحقة','prefix':'سابقة','irregular verb':'فعل شاذ',
@@ -441,8 +449,12 @@ function render(){
     });
     /* printed-page filter, built from the pages this tab actually carries */
     var pgs=[],seen={};
-    rows.forEach(function(r){var p=pageOf(r);if(p&&!seen[p]){seen[p]=1;pgs.push(p)}});
-    pgs.sort(function(a,b){var na=parseInt(a,10),nb=parseInt(b,10);if(isNaN(na))na=9999;if(isNaN(nb))nb=9999;return na-nb||a.localeCompare(b)});
+    rows.forEach(function(r){
+      var p=pageOf(r);
+      if(p&&!seen[p]&&!pgRange(r)){seen[p]=1;pgs.push(p)}
+      pgList(r).forEach(function(n){if(!seen[n]){seen[n]=1;pgs.push(n)}});
+    });
+    pgs.sort(function(a,b){var na=parseInt(a,10),nb=parseInt(b,10);if(isNaN(na))na=9999;if(isNaN(nb))nb=9999;return na-nb||String(a).localeCompare(String(b))});
     var sel=document.getElementById('pgsel');
     if(page!=='all'&&pgs.indexOf(page)<0)page='all';
     sel.innerHTML='<option value="all">كل الصفحات</option>'+pgs.map(function(x){return '<option value="'+esc(x)+'">صفحة '+esc(x)+'</option>'}).join('');
@@ -453,9 +465,20 @@ function render(){
     ab.onclick=function(){showAns=!showAns;render()};
     var list=rows.filter(function(r){
       if(unit!=='all'&&key(r)!==unit)return false;
-      if(page!=='all'&&pageOf(r)!==page)return false;
+      if(page!=='all'&&!inPage(r,page))return false;
       return true;
     });
+    /* the book's own order: the printed page first, then the printed question number. Rows with
+       no number keep their place after the numbered ones on the same page. */
+    if(cur==='q'||cur==='t'){
+      list.sort(function(a,b){
+        var d=pgFirst(a)-pgFirst(b);
+        if(d) return d;
+        var na=+a.n,nb=+b.n;
+        if(isNaN(na))na=1e9; if(isNaN(nb))nb=1e9;
+        return na-nb;
+      });
+    }
     var parts=c.order.map(function(k){return label(k)+': '+c.per[k]}).join(' · ');
     document.getElementById('sum').textContent=FILES[cur].label+': '+rows.length+' عنصر · '+c.order.length+' أقسام — '+parts+
       (page!=='all'?' · صفحة '+page+': '+list.length+' عنصر':'');
