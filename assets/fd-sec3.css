@@ -1,9 +1,7 @@
-/* fd-sec3.css — ثالثة ثانوي عام. The page itself is built from the platform's own components
-   (.fgroup, .fd-clay, .hub-chips, .hub-sheet, .hub-q, .hub-opt, .hub-fb), so there is no card,
-   heading or chip styling of its own here. Only the المعاصر book card is this layer's own, and
-   it follows the prep grades' book card. Light values only: the app inverts the whole page in
-   dark mode (html.dark{filter:invert}), so a light palette comes out right in both themes. */
-.fd-s3-bookcard{margin:16px 0;padding:14px;border-radius:16px;background:#fff;border:1.6px solid #5b36c4}
-.fd-s3-bt{font-weight:800;font-size:16px;color:#3a1d8f;margin-bottom:6px}
-.fd-s3-bd{font-size:13.5px;color:#4b3b7a;line-height:1.7;margin-bottom:10px}
-.fd-s3-bbtn{display:block;text-align:center;text-decoration:none;background:#5b36c4;color:#fff;font-weight:800;padding:11px;border-radius:12px}
+/* fd-sec3.css — ثالثة ثانوي عام.
+   This layer owns no styling. The page is the platform's own: section.fgroup, the clay heading,
+   the .hub-chips row, the .hub-sheet accordions, the .hub-q cards, and the .hub-subnav row the
+   prep grades carry. Every colour and shape comes from the app's tokens and the app's
+   stylesheet, so there is nothing to keep in step here and nothing to invert for dark mode.
+   The book card that used to live at the bottom of this page is gone: كتاب المعاصر is a tab in
+   that row now, so its four colour rules went with it. */

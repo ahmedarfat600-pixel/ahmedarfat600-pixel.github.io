@@ -77,16 +77,71 @@
 
   var COLORS = ['purple', 'teal', 'orange', 'blue', 'pink', 'yellow'];
 
+  /* the grade's own row of sections, drawn with the platform's .hub-subnav exactly as the prep
+     grades draw it: same element, same classes, same place in the card. كتاب المعاصر is the book
+     screen itself, so it is an ordinary link; the other three are routes this layer renders. */
+  var SUBS = [['ministry', '#/sec3', 'كتاب الوزارة'],
+    ['moasser', '/book.html?g=sec3', 'كتاب المعاصر'],
+    ['passages', '#/sec3/passages', 'قطع'],
+    ['words', '#/sec3/words', 'كلمات']];
+  var TERM_KEY = 'faslna-s3-term';
+
+  function subKey() {
+    var r = route();
+    return (r[1] === 'passages' || r[1] === 'words') ? r[1] : 'ministry';
+  }
+
+  /* kept in step with the route on every pass; the anchors are the app's own subnav markup, so
+     the styling, the sticky behaviour and the dark theme come from the app's stylesheet. */
+  function syncSubnav(card) {
+    if (!card) return null;
+    var box = document.getElementById('fd-s3-subnav');
+    if (!box) {
+      box = el('div', 'hub-subnav');
+      box.id = 'fd-s3-subnav';
+      box.setAttribute('aria-label', 'أقسام ثالثة ثانوي');
+      SUBS.forEach(function (s) {
+        var a = document.createElement('a');
+        a.href = s[1];
+        a.textContent = s[2];
+        a.setAttribute('data-k', s[0]);
+        box.appendChild(a);
+      });
+    }
+    if (!box.parentNode) {
+      var nav = card.querySelector('.hub-nav');
+      if (nav && nav.parentNode === card) card.insertBefore(box, nav.nextSibling);
+      else card.insertBefore(box, card.firstChild ? card.firstChild.nextSibling : null);
+    }
+    var want = subKey();
+    [].slice.call(box.children).forEach(function (a) {
+      var on = a.getAttribute('data-k') === want;
+      a.className = on ? 'active' : '';
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    return box;
+  }
+
+  function savedTerm() {
+    try { var t = +localStorage.getItem(TERM_KEY); return (t === 1 || t === 2) ? t : 1; } catch (e) { return 1; }
+  }
+
   function build() {
     var host = document.getElementById('root');
     if (!host) return;
-    if (document.getElementById('fd-sec3')) return;
     var card = host.querySelector('.fcard') || host;
+    var want = subKey();
+    var old = document.getElementById('fd-sec3');
+    /* one view at a time: leaving وزارة for قطع redraws the section, and coming back redraws it
+       again. The guard is on the view, not on the section, so the observer below cannot loop. */
+    if (old && old.getAttribute('data-view') === want) return;
+    if (old && old.parentNode) old.parentNode.removeChild(old);
 
     /* section.fgroup is the grade page's own body: the same container, label and clay heading
        the prep grades carry. */
     var sec = el('section', 'fgroup');
     sec.id = 'fd-sec3';
+    sec.setAttribute('data-view', want);
     sec.appendChild(el('div', 'fgroup-label', 'ثالثة ثانوي عام'));
     var h2 = el('h2', 'fd-clay fd-clay--grade', 'كتاب الوزارة — ثالثة ثانوي عام');
     sec.appendChild(h2);
@@ -109,6 +164,7 @@
     else card.appendChild(sec);
 
     hideExtras(card, sec);
+    if (want === 'passages' || want === 'words') { listView(want); return; }
 
     var state = { units: [] };
 
@@ -132,6 +188,7 @@
 
     function drawTerm(term) {
       CUR.term = term;
+      try { localStorage.setItem(TERM_KEY, String(term)); } catch (e) {}
       [].slice.call(tChips.children).forEach(function (c, i) { on(c, i === term - 1); });
       uChips.innerHTML = ''; body.innerHTML = '';
       para.textContent = 'Term ' + ar(term) + ' · بنحمّل…';
@@ -204,7 +261,7 @@
       pm.setAttribute('aria-hidden', 'true');
       btn.appendChild(pm);
       var bd = el('div');
-      bd.style.cssText = 'padding:0 12px 12px;background:#fff;display:none';
+      bd.style.cssText = 'padding:0 12px 12px;display:none';
       items.forEach(function (it) { bd.appendChild(qcard(it)); });
       btn.addEventListener('click', function () {
         var open = bd.style.display === 'none';
@@ -217,6 +274,135 @@
     }
 
     function note(txt) { return el('p', 'fpara', txt); }
+
+    /* قطع and كلمات are the book's own files, shown with the same chips and the same accordions
+       the ministry view uses, so the two tabs read as one page. Nothing is marked, nothing is
+       answered: these are reading material. */
+    function listView(kind) {
+      var isP = kind === 'passages';
+      tChips.innerHTML = '';
+      tChips.style.display = 'none';
+      h2.textContent = (isP ? 'قطع' : 'كلمات') + ' — ثالثة ثانوي عام';
+      para.textContent = 'بنحمّل…';
+      var file = isP ? '/elmoasser-passages-sec3.json?v=2' : '/elmoasser-words-sec3.json?v=2';
+      fetch(file, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rows) {
+        rows = (rows || []).filter(Boolean);
+        if (!rows.length) { para.textContent = 'مفيش محتوى على الصفحة دي'; return; }
+        var byUnit = {}, order = [];
+        rows.forEach(function (r) {
+          var u = +r.u;
+          if (byUnit[u] === undefined) { byUnit[u] = []; order.push(u); }
+          byUnit[u].push(r);
+        });
+        order.sort(function (a, b) { return a - b; });
+        para.textContent = ar(rows.length) + (isP ? ' قطعة' : ' كلمة') + ' · ' + ar(order.length) + ' وحدات';
+        order.forEach(function (u, i) {
+          var b = chip('وحدة ' + ar(u), COLORS[i % COLORS.length]);
+          b.addEventListener('click', function () { drawGroup(u); });
+          uChips.appendChild(b);
+        });
+
+        function drawGroup(u) {
+          [].slice.call(uChips.children).forEach(function (c, j) { on(c, order[j] === u); });
+          body.innerHTML = '';
+          var bySec = {}, sorder = [];
+          byUnit[u].forEach(function (r) {
+            var k = String(r.section || '');
+            if (!bySec[k]) { bySec[k] = []; sorder.push(k); }
+            bySec[k].push(r);
+          });
+          sorder.forEach(function (k, j) { body.appendChild(groupSheet(isP, k, bySec[k], j)); });
+        }
+        drawGroup(order[0]);
+      }).catch(function () { para.textContent = 'تعذر تحميل البيانات'; });
+    }
+
+    function groupSheet(isP, title, rows, k) {
+      var wrap = el('div', 'hub-sheet hub-sec hub-' + COLORS[k % COLORS.length]);
+      wrap.style.marginBottom = '10px';
+      var btn = el('button', 'hub-sheet-btn');
+      btn.type = 'button';
+      btn.setAttribute('aria-expanded', 'false');
+      var mid = el('div');
+      mid.style.cssText = 'flex:1 1 0%;min-width:0;text-align:start';
+      var st = el('strong', null, title || (isP ? 'قطعة' : 'كلمات'));
+      st.dir = 'auto';
+      st.style.cssText = 'display:block;text-align:start;overflow-wrap:anywhere';
+      var sm = el('small', null, ar(rows.length) + (isP ? ' قطعة' : ' كلمة'));
+      sm.dir = 'rtl';
+      sm.style.cssText = 'display:block;margin-top:3px;opacity:.75;font-weight:400;text-align:right';
+      mid.appendChild(st); mid.appendChild(sm);
+      btn.appendChild(mid);
+      var pm = el('span', null, '+');
+      pm.setAttribute('aria-hidden', 'true');
+      btn.appendChild(pm);
+      var bd = el('div');
+      bd.style.cssText = 'padding:0 12px 12px;display:none';
+      rows.forEach(function (r) { bd.appendChild(isP ? passCard(r) : wordCard(r)); });
+      btn.addEventListener('click', function () {
+        var open = bd.style.display === 'none';
+        bd.style.display = open ? 'block' : 'none';
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        pm.textContent = open ? '−' : '+';
+      });
+      wrap.appendChild(btn); wrap.appendChild(bd);
+      return wrap;
+    }
+
+    function passCard(r) {
+      var box = el('div', 'hub-q');
+      var lines = (r.x && r.x.length) ? r.x : (r.text ? [r.text] : []);
+      if (r.title) {
+        var ti = el('strong', null, r.title);
+        ti.dir = 'auto';
+        ti.style.cssText = 'display:block;margin-bottom:6px';
+        box.appendChild(ti);
+      }
+      lines.forEach(function (x) {
+        var p2 = el('p');
+        p2.dir = 'ltr';
+        p2.style.cssText = 'text-align:left;margin:6px 0 0';
+        p2.textContent = x;
+        box.appendChild(p2);
+      });
+      (r.tr || []).forEach(function (x) {
+        var p3 = el('p');
+        p3.dir = 'rtl';
+        p3.style.cssText = 'margin:4px 0 0;opacity:.8';
+        p3.textContent = x;
+        box.appendChild(p3);
+      });
+      var meta = el('small', null, [r.section, r.sb ? 'صفحة ' + ar(r.sb) : ''].filter(Boolean).join(' · '));
+      meta.dir = 'auto';
+      meta.style.cssText = 'display:block;margin-top:8px;opacity:.6';
+      box.appendChild(meta);
+      return box;
+    }
+
+    function wordCard(r) {
+      var box = el('div', 'hub-q');
+      var w = el('strong', null, r.word || r.en || '');
+      w.dir = 'ltr';
+      w.style.cssText = 'display:block;text-align:left';
+      box.appendChild(w);
+      if (r.ar) {
+        var a2 = el('div', null, r.ar);
+        a2.dir = 'auto';
+        a2.style.cssText = 'margin-top:4px';
+        box.appendChild(a2);
+      }
+      if (r.def) {
+        var d2 = el('div', null, r.def);
+        d2.dir = 'ltr';
+        d2.style.cssText = 'margin-top:4px;opacity:.85;text-align:left';
+        box.appendChild(d2);
+      }
+      var meta = el('small', null, [r.pos ? String(r.pos).replace(/[()]/g, '') : '', r.sb ? 'صفحة ' + ar(r.sb) : ''].filter(Boolean).join(' · '));
+      meta.dir = 'auto';
+      meta.style.cssText = 'display:block;margin-top:8px;opacity:.6';
+      box.appendChild(meta);
+      return box;
+    }
 
     /* the feedback the platform gives every marked question: the mascot and one line */
     function feedback(ok, right, idx) {
@@ -326,8 +512,7 @@
       tChips.appendChild(b);
     });
 
-    drawTerm(1);
-    bookCard(card, sec);
+    drawTerm(savedTerm());
   }
 
   /* A grade page carries that grade's content and nothing from الرئيسية. Whatever else the app
@@ -337,38 +522,12 @@
   function hideExtras(card, sec) {
     if (!card || !sec) return;
     [].slice.call(card.children).forEach(function (c) {
-      if (c === sec || c.tagName === 'HEADER' || c.tagName === 'NAV' || c.classList.contains('hub-credit')) return;
+      if (c === sec || c.tagName === 'HEADER' || c.tagName === 'NAV') return;
+      if (c.classList.contains('hub-credit')) return;
+      if (c.classList.contains('hub-subnav')) { if (c.id !== 'fd-s3-subnav') c.style.setProperty('display', 'none', 'important'); return; }
       if (c.style.getPropertyValue('display') === 'none') return;
       c.style.setProperty('display', 'none', 'important');
     });
-  }
-
-  /* المعاصر sits beside the ministry book as its own book, the way the prep grades carry it:
-     a card saying what is inside and a button to the book screen. Nothing is drawn until the
-     book's own files exist, so while they are absent the page is exactly as it was - no empty
-     card, no zero counts, nothing to explain. */
-  function bookCard(card, sec) {
-    if (document.getElementById('fd-s3-book')) return;
-    fetch('/elmoasser-questions-sec3.json', { cache: 'no-store' }).then(function (r) {
-      if (!r.ok) throw 0;
-      return r.json();
-    }).then(function (d) {
-      var rows = Array.isArray(d) ? d : (d.items || d.rows || []);
-      if (!rows.length) throw 0;
-      var mcq = rows.filter(function (r) { return (r.options || r.o || []).length; }).length;
-      var box = el('section', 'fd-s3-bookcard');
-      box.id = 'fd-s3-book';
-      box.dir = 'rtl';
-      var line = ar(rows.length) + ' سؤالًا';
-      if (mcq) line += ' · ' + ar(mcq) + ' اختيار من متعدد';
-      if (rows.length - mcq) line += ' · ' + ar(rows.length - mcq) + ' تمرين مكتوب';
-      box.appendChild(el('div', 'fd-s3-bt', 'كتاب المعاصر — ثالثة ثانوي'));
-      box.appendChild(el('div', 'fd-s3-bd', line + '. كلها من كتاب المعاصر نفسه.'));
-      var a = el('a', 'fd-s3-bbtn', 'افتح كتاب المعاصر');
-      a.href = '/book.html?g=sec3';
-      box.appendChild(a);
-      sec.appendChild(box);
-    }).catch(function () {});
   }
 
   /* A pupil looks for a grade where the grades are: the tile grid on the home screen, and the
@@ -415,7 +574,13 @@
     gradeEntry();
     var r = route();
     var old = document.getElementById('fd-sec3');
-    if (r[0] !== 'sec3') { if (old && old.parentNode) old.parentNode.removeChild(old); return; }
+    if (r[0] !== 'sec3') {
+      if (old && old.parentNode) old.parentNode.removeChild(old);
+      var gone = document.getElementById('fd-s3-subnav');
+      if (gone && gone.parentNode) gone.parentNode.removeChild(gone);
+      return;
+    }
+    syncSubnav(document.querySelector('.fcard'));
     build();
     hideExtras(document.querySelector('.fcard'), document.getElementById('fd-sec3'));
   }
