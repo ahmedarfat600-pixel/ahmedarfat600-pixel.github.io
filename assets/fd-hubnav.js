@@ -29,4 +29,32 @@
   });
   document.addEventListener('DOMContentLoaded', function () { centre(); });
   setInterval(centre, 500);
+
+  /* v315: mark which sides of a strip have more chips, so the fade only appears where it means
+     "scroll for more". Direction-aware: in RTL the start of the row is the right edge. */
+  function paint(nav) {
+    var max = nav.scrollWidth - nav.clientWidth;
+    if (max < 4) { nav.classList.remove('fd-more-left', 'fd-more-right'); return; }
+    var rtl = getComputedStyle(nav).direction === 'rtl';
+    var sl = nav.scrollLeft, fromStart;
+    if (rtl) fromStart = sl <= 0 ? -sl : Math.max(0, max - sl);
+    else fromStart = sl;
+    var moreStart = fromStart > 4, moreEnd = fromStart < max - 4;
+    var left, right;
+    if (rtl) { right = moreStart; left = moreEnd; } else { left = moreStart; right = moreEnd; }
+    nav.classList.toggle('fd-more-left', left);
+    nav.classList.toggle('fd-more-right', right);
+  }
+  function paintAll() {
+    var all = document.querySelectorAll('.hub-nav');
+    for (var i = 0; i < all.length; i++) paint(all[i]);
+  }
+  document.addEventListener('scroll', function (e) {
+    var t = e.target;
+    if (t && t.classList && t.classList.contains('hub-nav')) paint(t);
+  }, true);
+  window.addEventListener('resize', paintAll);
+  window.addEventListener('hashchange', function () { setTimeout(paintAll, 80); setTimeout(paintAll, 400); });
+  document.addEventListener('DOMContentLoaded', function () { paintAll(); setTimeout(paintAll, 300); setTimeout(paintAll, 1200); });
+  setInterval(paintAll, 700);
 })();

@@ -1,12 +1,14 @@
 /* v284: the grade strip at the top of a grade page is 3068px wide inside a 362px window, so
    the grade you are on was never on screen and the cut edge read as broken rather than as
    "there is more". Two things now: the edge fades so it is obvious the strip continues, and
-   the strip shows its own thin scrollbar instead of hiding it. Nothing is removed. */
+   the strip shows its own thin scrollbar instead of hiding it. Nothing is removed.
+   v315: the fade is no longer painted on both edges all the time. It appears only on a side
+   that actually has more chips (classes set by fd-hubnav.js), so a strip that fits on screen
+   has clean edges, and a cut chip on the left says "scroll left" while the same strip scrolled
+   to its end has no left fade left over. */
 .hub-nav{
   scrollbar-width:thin;scrollbar-color:#b9a7ee transparent;
   scroll-snap-type:x proximity;
-  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 20px,#000 calc(100% - 20px),transparent 100%);
-  mask-image:linear-gradient(to left,transparent 0,#000 20px,#000 calc(100% - 20px),transparent 100%);
   padding-bottom:2px;
 }
 .hub-nav>*{scroll-snap-align:center}
@@ -14,3 +16,18 @@
 .hub-nav::-webkit-scrollbar-track{background:transparent}
 .hub-nav::-webkit-scrollbar-thumb{background:#b9a7ee;border-radius:3px}
 html.dark .hub-nav::-webkit-scrollbar-thumb{background:#8a76c9}
+/* more chips to the left: fade the left edge */
+.hub-nav.fd-more-left{
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 26px);
+  mask-image:linear-gradient(to right,transparent 0,#000 26px);
+}
+/* more chips to the right: fade the right edge */
+.hub-nav.fd-more-right{
+  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 26px);
+  mask-image:linear-gradient(to left,transparent 0,#000 26px);
+}
+/* more on both sides */
+.hub-nav.fd-more-left.fd-more-right{
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 26px,#000 calc(100% - 26px),transparent 100%);
+  mask-image:linear-gradient(to right,transparent 0,#000 26px,#000 calc(100% - 26px),transparent 100%);
+}
