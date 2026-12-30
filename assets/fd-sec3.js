@@ -1,6 +1,8 @@
 /* fd-sec3.js — ثالثة ثانوي عام (Secondary Three, general), Terms 1 and 2.
-   The app has no route for this grade, so this layer renders it at #/sec3: term chips, unit
-   chips, lessons and items, in the same markup the other grades use (.fd-rf-*).
+   The app has no route for this grade, so this layer renders it at #/sec3. It does not own a
+   card, a heading or a chip of its own: the page is built from the components the prep grades
+   already render (.fgroup, .fd-clay heading, .hub-chips/.hub-chip, .hub-sheet, .hub-q,
+   .hub-opts/.hub-opt, .hub-actions, .hub-why, .hub-fb), so it reads like every other grade.
    Additive only. Nothing is invented: an item is never marked when its answer_source is "none",
    when it is a reading text, a discussion prompt, or when it needs the ministry audio that was
    never published - and each of those says which it is. */
@@ -65,31 +67,59 @@
     return 'وحدة ' + ar(n) + (u.unit_title ? ' · ' + u.unit_title : '');
   }
 
+  var COLORS = ['purple', 'teal', 'orange', 'blue', 'pink', 'yellow'];
+
   function build() {
     var host = document.getElementById('root');
     if (!host) return;
     if (document.getElementById('fd-sec3')) return;
+    var card = host.querySelector('.fcard') || host;
 
-    var sec = el('section', 'fd-s3');
+    /* section.fgroup is the grade page's own body: the same container, label and clay heading
+       the prep grades carry. */
+    var sec = el('section', 'fgroup');
     sec.id = 'fd-sec3';
-    var head = el('div', 'fd-s3-head');
-    head.appendChild(el('h1', 'fd-s3-title', 'ثالثة ثانوي عام'));
-    var sub = el('p', 'fd-s3-sub');
-    var counts = el('p', 'fd-s3-counts');
-    head.appendChild(sub); head.appendChild(counts);
-    sec.appendChild(head);
+    sec.appendChild(el('div', 'fgroup-label', 'ثالثة ثانوي عام'));
+    var h2 = el('h2', 'fd-clay fd-clay--grade', 'كتاب الوزارة — ثالثة ثانوي عام');
+    sec.appendChild(h2);
 
-    var tChips = el('div', 'fd-s3-chips fd-s3-tchips');
-    sec.appendChild(tChips);
-    var uChips = el('div', 'fd-s3-chips fd-s3-uchips');
-    sec.appendChild(uChips);
-    var chips = el('div', 'fd-s3-chips');
-    sec.appendChild(chips);
-    var body = el('div', 'fd-s3-body');
-    sec.appendChild(body);
+    function chipRow(label) {
+      var d = el('div', 'hub-chips');
+      d.setAttribute('role', 'group');
+      d.setAttribute('aria-label', label);
+      return d;
+    }
+    var tChips = chipRow('اختار الترم');
+    var uChips = chipRow('اختار الوحدة');
+    var lChips = chipRow('اختار الدرس');
+    var para = el('p', 'fpara', 'بنحمّل…');
+    var body = el('div');
+    body.style.marginTop = '12px';
+    [tChips, uChips, lChips, para, body].forEach(function (x) { sec.appendChild(x); });
+
+    var nav = card.querySelector('.hub-nav');
+    if (nav && nav.parentNode === card) card.insertBefore(sec, nav.nextSibling);
+    else card.appendChild(sec);
+
+    /* a grade page carries that grade's content and nothing from الرئيسية. Whatever else the
+       app drew into this card on this route (the teacher card) is hidden here, not removed. */
+    [].slice.call(card.children).forEach(function (c) {
+      if (c === sec || c.tagName === 'HEADER' || c.tagName === 'NAV' || c.classList.contains('hub-credit')) return;
+      c.style.setProperty('display', 'none', 'important');
+    });
 
     var state = { units: [] };
 
+    function chip(txt, color) {
+      var b = el('button', 'hub-chip hub-' + color, txt);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', 'false');
+      return b;
+    }
+    function on(b, yes) {
+      b.classList.toggle('is-on', yes);
+      b.setAttribute('aria-pressed', yes ? 'true' : 'false');
+    }
     function lessonTitle(u, n) {
       var hit = (u.items || []).filter(function (i) { return +i.lesson === n; })[0];
       return (hit && hit.lesson_title) || '';
@@ -100,23 +130,22 @@
 
     function drawTerm(term) {
       CUR.term = term;
-      [].slice.call(tChips.children).forEach(function (c, i) { c.classList.toggle('is-on', i === term - 1); });
-      uChips.innerHTML = ''; chips.innerHTML = ''; body.innerHTML = '';
-      sub.textContent = 'Term ' + ar(term) + ' · بنحمّل…';
-      counts.textContent = '';
+      [].slice.call(tChips.children).forEach(function (c, i) { on(c, i === term - 1); });
+      uChips.innerHTML = ''; lChips.innerHTML = ''; body.innerHTML = '';
+      para.textContent = 'Term ' + ar(term) + ' · بنحمّل…';
       load(term).then(function (units) {
         state.units = units;
-        if (!units.length) { sub.textContent = 'Term ' + ar(term); counts.textContent = 'مفيش محتوى'; return; }
+        if (!units.length) { para.textContent = 'Term ' + ar(term) + ' · مفيش محتوى'; return; }
         var all = [];
         units.forEach(function (u) { (u.items || []).forEach(function (i) { all.push(i); }); });
         var withOpts = all.filter(function (i) { return i.options && i.options.length; }).length;
         var noAudio = all.filter(function (i) { return i.audio_required === true; }).length;
-        sub.textContent = 'Term ' + ar(term) + ' · ' + ar(units.length) + ' أقسام';
-        counts.textContent = ar(all.length) + ' سؤالًا · ' + ar(withOpts) + ' اختيار من متعدد' +
-          (noAudio ? ' · ' + ar(noAudio) + ' محتاجة التسجيل الصوتي' : '');
+        h2.textContent = 'كتاب الوزارة — ثالثة ثانوي عام · Term ' + ar(term);
+        para.textContent = ar(all.length) + ' سؤالًا · ' + ar(withOpts) + ' اختيار من متعدد' +
+          (noAudio ? ' · ' + ar(noAudio) + ' محتاجة التسجيل الصوتي' : '') +
+          '. اضغط على أي درس عشان تفتحه، وكل سؤال بيتصحح فورًا.';
         units.forEach(function (u, i) {
-          var b = el('button', 'fd-s3-chip', unitLabel(u));
-          b.type = 'button';
+          var b = chip(unitLabel(u), COLORS[i % COLORS.length]);
           b.addEventListener('click', function () { drawUnit(i); });
           uChips.appendChild(b);
         });
@@ -126,153 +155,145 @@
 
     function drawUnit(ui) {
       var u = state.units[ui];
-      [].slice.call(uChips.children).forEach(function (c, j) { c.classList.toggle('is-on', j === ui); });
-      chips.innerHTML = '';
-      lessonsOf(u).forEach(function (n) {
-        var b = el('button', 'fd-s3-chip', ar(n) + '. ' + lessonTitle(u, n));
-        b.type = 'button';
-        b.dataset.n = n;
-        b.addEventListener('click', function () { drawLesson(ui, n); });
-        chips.appendChild(b);
-      });
+      [].slice.call(uChips.children).forEach(function (c, j) { on(c, j === ui); });
+      lChips.innerHTML = ''; body.innerHTML = '';
       var ls = lessonsOf(u);
-      drawLesson(ui, ls.length ? ls[0] : 1);
+      ls.forEach(function (n, k) {
+        var b = chip(ar(n) + '. ' + lessonTitle(u, n), COLORS[(k + 2) % COLORS.length]);
+        b.addEventListener('click', function () {
+          [].slice.call(lChips.children).forEach(function (x) { on(x, x === b); });
+          var sh = body.querySelector('[data-lesson="' + n + '"]');
+          if (!sh) return;
+          sh.scrollIntoView({ block: 'start', behavior: 'smooth' });
+          var btn = sh.querySelector('.hub-sheet-btn');
+          if (btn && btn.getAttribute('aria-expanded') !== 'true') btn.click();
+        });
+        lChips.appendChild(b);
+      });
+      ls.forEach(function (n, k) { body.appendChild(sheet(u, n, k)); });
+      if (lChips.firstChild) on(lChips.firstChild, true);
     }
 
-    function drawLesson(ui, n) {
-      var u = state.units[ui];
-      [].slice.call(chips.children).forEach(function (c) { c.classList.toggle('is-on', +c.dataset.n === n); });
-      body.innerHTML = '';
-      var t = lessonTitle(u, n);
-      if (t) body.appendChild(el('h2', 'fd-s3-les', ar(n) + '. ' + t));
+    /* one accordion per lesson, the same .hub-sheet the prep grades open onto their questions */
+    function sheet(u, n, k) {
       var items = (u.items || []).filter(function (i) { return +i.lesson === n; });
-      if (!items.length) { body.appendChild(el('p', 'fd-s3-open', 'مفيش أسئلة في الدرس ده.')); return; }
-      items.forEach(function (it) { body.appendChild(card(it)); });
+      var wrap = el('div', 'hub-sheet hub-sec hub-' + COLORS[k % COLORS.length]);
+      wrap.style.marginBottom = '10px';
+      wrap.setAttribute('data-lesson', String(n));
+      var btn = el('button', 'hub-sheet-btn');
+      btn.type = 'button';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.appendChild(el('span', 'hub-secnum', ar(n)));
+      var mid = el('div');
+      mid.style.cssText = 'flex:1 1 0%;min-width:0;text-align:start';
+      var st = el('strong', null, lessonTitle(u, n) || ('درس ' + ar(n)));
+      st.dir = 'auto';
+      st.style.cssText = 'display:block;text-align:start;overflow-wrap:anywhere';
+      var sm = el('small', null, 'أسئلة الوزارة — ' + ar(items.length) + ' سؤال');
+      sm.dir = 'rtl';
+      sm.style.cssText = 'display:block;margin-top:3px;opacity:.75;font-weight:400;text-align:right';
+      mid.appendChild(st); mid.appendChild(sm);
+      btn.appendChild(mid);
+      var cnt = el('span', null, ar(items.length) + ' سؤال');
+      cnt.style.cssText = 'white-space:nowrap;flex-shrink:0';
+      btn.appendChild(cnt);
+      var pm = el('span', null, '+');
+      pm.setAttribute('aria-hidden', 'true');
+      btn.appendChild(pm);
+      var bd = el('div');
+      bd.style.cssText = 'padding:0 12px 12px;background:#fff;display:none';
+      items.forEach(function (it) { bd.appendChild(qcard(it)); });
+      btn.addEventListener('click', function () {
+        var open = bd.style.display === 'none';
+        bd.style.display = open ? 'block' : 'none';
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        pm.textContent = open ? '−' : '+';
+      });
+      wrap.appendChild(btn); wrap.appendChild(bd);
+      return wrap;
     }
 
-    function card(it) {
-      var box = el('div', 'fd-rf-q fd-s3-item');
-      var meta = el('div', 'fd-s3-meta');
-      meta.appendChild(el('span', 'fd-s3-tag', kindLabel(it.kind)));
-      if (it.page) meta.appendChild(el('span', 'fd-s3-pg', 'صفحة ' + ar(it.page)));
-      box.appendChild(meta);
+    function note(txt) { return el('p', 'fpara', txt); }
 
-      var q = el('div', 'fd-rf-qline', it.prompt || '');
-      q.dir = 'auto';
-      box.appendChild(q);
+    /* the feedback the platform gives every marked question: the mascot and one line */
+    function feedback(ok, right) {
+      var fb = el('div', 'hub-fb ' + (ok ? 'ok' : 'no'));
+      var img = document.createElement('img');
+      img.src = '/assets/mascot-BJlTcW0x.jpg';
+      img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+      img.width = 52; img.height = 52; img.className = 'hub-mascot';
+      fb.appendChild(img);
+      var d = el('div');
+      d.appendChild(el('strong', null, ok ? 'برافو عليك!' : 'مش دقيق'));
+      var x = el('div', 'hub-fbx', ok ? 'إجابة صح.' : ('الإجابة الصح: ' + iso(right)));
+      x.dir = 'auto';
+      d.appendChild(x);
+      fb.appendChild(d);
+      return fb;
+    }
 
+    function qcard(it) {
+      var box = el('div', 'hub-q');
       var kind = String(it.kind || '');
       var noMark = it.answer_source === 'none' || it.answer == null || it.answer === '' || it.answer === 'none';
       var isText = kind === 'passage';
       var isTalk = kind === 'discussion';
       var needsAudio = it.audio_required === true;
-      var open = noMark || isText || isTalk || needsAudio;
       var opts = it.options || [];
-      var picked = -1, done = false;
+      var done = false;
 
-      if (it.ar) {
-        var gl = el('div', 'fd-s3-ar', it.ar + (it.ar_source === 'ours' ? ' (معنى من عندنا)' : ''));
-        gl.dir = 'rtl'; gl.hidden = true;
-        box.appendChild(gl);
+      var q = el('div', 'hub-qline');
+      q.dir = 'auto';
+      if (it.page) {
+        var pg = el('small', null, kindLabel(kind) + ' · صفحة ' + ar(it.page));
+        pg.style.cssText = 'display:block;opacity:.6;font-weight:400;margin-bottom:4px';
+        q.appendChild(pg);
       }
+      q.appendChild(document.createTextNode(it.prompt || ''));
+      box.appendChild(q);
 
-      var list = null;
-      if (opts.length && !open) {
-        list = el('div', 'fd-s3-opts');
+      if (opts.length && !noMark && !needsAudio && !isText && !isTalk) {
+        var list = el('div', 'hub-opts');
+        list.dir = 'ltr';
         opts.forEach(function (o, j) {
-          var b = el('button', 'fd-rf-opt', o);
+          var b = el('button', 'hub-opt', o);
           b.type = 'button'; b.dir = 'auto';
           b.addEventListener('click', function () {
             if (done) return;
-            picked = j;
-            [].slice.call(list.children).forEach(function (x) { x.classList.remove('fd-rf-sel'); });
-            b.classList.add('fd-rf-sel');
+            done = true;
+            var right = answerIndex(it, opts);
+            [].slice.call(list.children).forEach(function (x, k) {
+              x.disabled = true;
+              if (k === right) x.classList.add('is-right');
+              else if (k === j) x.classList.add('is-wrong');
+            });
+            box.appendChild(feedback(j === right, right > -1 ? opts[right] : it.answer));
           });
           list.appendChild(b);
         });
         box.appendChild(list);
+        return box;
       }
 
-      var why = el('p', 'fd-rf-why');
-      /* the note field is editorial provenance - exercise number, script name, book page, cue
-         line - and it quotes the script, which gives the answer away. It is never drawn for a
-         pupil. The card shows the question, the audio flag, and the answer behind its button. */
-      why.dir = 'auto';
-      why.hidden = true;
-      box.appendChild(why);
+      if (isText) { box.appendChild(note('نص للقراءة — مش سؤال')); return box; }
+      if (isTalk) { box.appendChild(note('للنقاش — مفيش إجابة واحدة صح')); return box; }
+      if (needsAudio) box.appendChild(note('محتاج التسجيل الصوتي — مش منشور'));
+      else if (noMark) { box.appendChild(note('سؤال مفتوح — مفيش إجابة واحدة صح')); return box; }
 
-      /* An item can need the recording and still have an answer: the ministry audio was never
-         published, but the Gem book prints the listening script, so the answer is known. Those
-         show the audio flag AND a way to see the answer - the flag stays, because a pupil still
-         cannot answer it by ear, and nothing pretends the audio exists. */
-      function reveal(label) {
-        var rev = el('button', 'fd-rf-btn', label || 'شوف الإجابة');
-        rev.type = 'button';
-        rev.addEventListener('click', function () {
-          if (done) return;
-          done = true;
-          var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
-          why.classList.add('fd-s3-ans');
-          /* the label and the answer are separate lines: one paragraph holding both puts the
-             Arabic label at the wrong end of an English sentence. */
-          why.textContent = '';
-          why.appendChild(el('span', 'fd-s3-anslab', 'الإجابة'));
-          var ansTxt = el('div', 'fd-s3-ansbody', iso(it.answer) + src);
-          ansTxt.dir = 'auto';
-          why.appendChild(ansTxt);
-          why.hidden = false;
-          rev.disabled = true;
-          var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
-        });
-        foot.appendChild(rev);
-      }
-      var foot = el('div', 'fd-s3-foot');
-      if (isText) {
-        box.appendChild(el('p', 'fd-s3-open', 'نص للقراءة — مش سؤال'));
-      } else if (needsAudio) {
-        foot.appendChild(el('span', 'fd-s3-open', 'محتاج التسجيل الصوتي — مش منشور'));
-        if (!noMark) reveal('شوف الإجابة (من سكريبت الكتاب)');
-      } else if (isTalk) {
-        foot.appendChild(el('span', 'fd-s3-open', 'للنقاش — مفيش إجابة واحدة صح'));
-      } else if (open) {
-        foot.appendChild(el('span', 'fd-s3-open', 'سؤال مفتوح — مفيش إجابة واحدة صح'));
-      } else if (opts.length) {
-        var chk = el('button', 'fd-rf-btn', 'صحّح');
-        chk.type = 'button';
-        chk.addEventListener('click', function () {
-          if (done) return;
-          done = true;
-          var right = answerIndex(it, opts);
-          [].slice.call(list.children).forEach(function (b, j) {
-            b.disabled = true;
-            if (j === right) { b.classList.add('fd-rf-right'); b.appendChild(el('span', 'fd-rf-tag', 'صح')); }
-            else if (j === picked) { b.classList.add('fd-rf-wrong'); b.appendChild(el('span', 'fd-rf-tag', 'غلط')); }
-          });
-            var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
-        });
-        foot.appendChild(chk);
-      } else {
-        var rev = el('button', 'fd-rf-btn', 'شوف الإجابة');
-        rev.type = 'button';
-        rev.addEventListener('click', function () {
-          if (done) return;
-          done = true;
-          var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
-          why.classList.add('fd-s3-ans');
-          /* the label and the answer are separate lines: one paragraph holding both puts the
-             Arabic label at the wrong end of an English sentence. */
-          why.textContent = '';
-          why.appendChild(el('span', 'fd-s3-anslab', 'الإجابة'));
-          var ansTxt = el('div', 'fd-s3-ansbody', iso(it.answer) + src);
-          ansTxt.dir = 'auto';
-          why.appendChild(ansTxt);
-          why.hidden = false;
-          rev.disabled = true;
-          var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
-        });
-        foot.appendChild(rev);
-      }
-      box.appendChild(foot);
+      var act = el('div', 'hub-actions');
+      var rev = el('button', 'hub-mini', needsAudio ? 'شوف الإجابة (من سكريبت الكتاب)' : 'شوف الإجابة');
+      rev.type = 'button';
+      rev.addEventListener('click', function () {
+        if (done) return;
+        done = true;
+        var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
+        var w = el('div', 'hub-why ok', iso(it.answer) + src);
+        w.dir = 'auto';
+        box.appendChild(w);
+        rev.disabled = true;
+      });
+      act.appendChild(rev);
+      box.appendChild(act);
       return box;
     }
 
@@ -295,23 +316,20 @@
     }
 
     [1, 2].forEach(function (t) {
-      var b = el('button', 'fd-s3-chip', 'Term ' + ar(t));
-      b.type = 'button';
+      var b = chip('Term ' + ar(t), t === 1 ? 'purple' : 'teal');
       b.addEventListener('click', function () { drawTerm(t); });
       tChips.appendChild(b);
     });
 
-    var anchor = host.querySelector('.hub-tiles') || host.lastElementChild || host;
-    (anchor.parentNode || host).appendChild(sec);
     drawTerm(1);
-    bookCard(sec);
+    bookCard(card, sec);
   }
 
   /* المعاصر sits beside the ministry book as its own book, the way the prep grades carry it:
      a card saying what is inside and a button to the book screen. Nothing is drawn until the
      book's own files exist, so while they are absent the page is exactly as it was - no empty
      card, no zero counts, nothing to explain. */
-  function bookCard(host) {
+  function bookCard(card, sec) {
     if (document.getElementById('fd-s3-book')) return;
     fetch('/elmoasser-questions-sec3.json', { cache: 'no-store' }).then(function (r) {
       if (!r.ok) throw 0;
@@ -331,7 +349,7 @@
       var a = el('a', 'fd-s3-bbtn', 'افتح كتاب المعاصر');
       a.href = '/book.html?g=sec3';
       box.appendChild(a);
-      host.appendChild(box);
+      sec.appendChild(box);
     }).catch(function () {});
   }
 
