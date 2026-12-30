@@ -955,7 +955,7 @@ function renderBlock(b){
     d.appendChild(g);return d;
   }
   if(b.k==='abc'){
-    var d=el('div','blk');d.appendChild(el('h3','','الحروف الـ٢٦ — دوس على الحرف تسمع اسمه، وعلى الكلمة تسمعها'));
+    var d=el('div','blk');d.appendChild(el('h3','','الحروف الـ٢٦ — دوس على الحرف تسمع صوته، ودوس على «الاسم» تسمع اسمه، وعلى الكلمة تسمعها'));
     var g=el('div','abc');
     UNIT.letters.forEach(function(L){
       var c=el('button','lcard');
@@ -963,17 +963,27 @@ function renderBlock(b){
       c.appendChild(el('div','nm',L.name));
       if(L.i){var e2=emoji(L.i,'');e2.style.width='26px';e2.style.height='26px';e2.style.margin='0 auto';c.appendChild(e2)}
       c.appendChild(el('div','ex',L.ex));
-      c.onclick=function(){play(L.l)};
+      /* the card plays the letter's SOUND; its name has its own button, because a pupil who is
+         learning to read needs the sound and a teacher checking the sounds needs to hear the
+         sound too - the name was all this card could play. */
+      c.onclick=function(){play(L.l+'-sound')};
+      c.setAttribute('aria-label','صوت الحرف '+L.l);
       var pb=txt('button','play','🔊');pb.style.width='26px';pb.style.height='26px';pb.style.fontSize='12px';
       pb.onclick=function(ev){ev.stopPropagation();play(L.ex)};
       c.appendChild(pb);
       var cell=el('div','lcell');
       cell.appendChild(c);
+      var nb=txt('button','','الاسم');
+      nb.type='button';
+      nb.setAttribute('aria-label','اسم الحرف '+L.l);
+      nb.style.cssText='border:1px solid var(--line);background:var(--card2);color:var(--acc);border-radius:10px;padding:3px 6px;font:inherit;font-size:10.5px;font-weight:800;cursor:pointer';
+      nb.onclick=function(ev){ev.stopPropagation();play(L.l)};
+      cell.appendChild(nb);
       if(L.tip)cell.appendChild(el('div','tip',L.tip));
       g.appendChild(cell);
     });
     d.appendChild(g);
-    d.appendChild(el('p','note','اسم الحرف غير صوته: حرف b اسمه «بي» لكن صوته في ball هو «ب».'));
+    d.appendChild(el('p','note','اسم الحرف غير صوته: حرف b اسمه «بي» لكن صوته في ball هو «ب». الكارت بيشغّل الصوت، وزر «الاسم» بيشغّل الاسم.'));
     return d;
   }
   if(b.k==='pairs'){
