@@ -22,7 +22,9 @@
 }
 .fd-clay::after{
   content:"";position:absolute;inset-inline-end:-48px;bottom:-28px;width:38px;height:38px;z-index:3;
-  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Ccircle cx='19' cy='19' r='17' fill='%23F3C9A6'/%3E%3Ccircle cx='19' cy='19' r='17' fill='none' stroke='%23D79E77' stroke-width='2'/%3E%3Ccircle cx='13' cy='16' r='2.4' fill='%23402C22'/%3E%3Ccircle cx='25' cy='16' r='2.4' fill='%23402C22'/%3E%3Cpath d='M12 24c3 3.4 11 3.4 14 0' fill='none' stroke='%23402C22' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  /* v325: the clay face is replaced by a cheerful yellow clay star - same box, same anchor, so nothing shifts.
+     Two tones do the clay: a warm amber body and a lighter inner star sitting a pixel high. */
+  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Cpath d='M19.00 2.00 L23.47 12.85 L35.17 13.75 L26.23 21.35 L28.99 32.75 L19.00 26.60 L9.01 32.75 L11.77 21.35 L2.83 13.75 L14.53 12.85 Z' fill='%23F5B301'/%3E%3Cpath d='M19.00 7.64 L21.59 13.93 L28.38 14.45 L23.19 18.86 L24.80 25.48 L19.00 21.91 L13.20 25.48 L14.81 18.86 L9.62 14.45 L16.41 13.93 Z' fill='%23FFD84D' opacity='.95'/%3E%3C/svg%3E");
   filter:drop-shadow(0 2px 2px #00000026);
 }
 /* one clay sticker, five palettes. The palette is chosen by route in fd-clay.js, because the
