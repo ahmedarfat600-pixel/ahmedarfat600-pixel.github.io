@@ -476,7 +476,8 @@ function render(){
            expl, under it, and only once the answer is on screen - it names the answer. A row
            without it draws nothing, and it is never counted as a question or an answer. */
         var why=(showAns&&r.why&&String(r.why).trim())?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'';
-        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+expl+why+
+        var kn=(showAns&&r.knote&&String(r.knote).trim())?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'';
+        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+expl+why+kn+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='t'){
@@ -532,6 +533,7 @@ function render(){
         return '<div class="item">'+boxHtml+qHtml+opts+ans+noteHtml+modelHtml+scHtml+txHtml+
           (r.expl&&String(r.expl).trim()?'<div class="model" dir="auto">'+esc(String(r.expl).trim())+'</div>':'')+
           (showAns&&r.why&&String(r.why).trim()?'<div class="model" dir="auto" style="white-space:pre-wrap">'+esc(String(r.why).trim())+'</div>':'')+
+          (showAns&&r.knote&&String(r.knote).trim()?'<div class="knote" dir="auto" style="font-size:13px;opacity:.8;margin-top:4px;white-space:pre-wrap">'+esc(String(r.knote).trim())+'</div>':'')+
           '<div class="meta">'+esc(r.section||'')+(r.tag?' · '+esc(r.tag):'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='p'){
