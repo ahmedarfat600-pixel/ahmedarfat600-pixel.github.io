@@ -23,7 +23,7 @@
      index of what is recorded, and a button that says «قيد التسجيل» until the clip lands and then
      plays it - so a recording that arrives tonight needs no code change here. */
   function slugOf(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 120); }
-  var WAUD = null, PAUD = null;
+  var WAUD = null, PAUD = null, WM = null;
   function loadIndex(url, setter) {
     fetch(url, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (a) {
       var m = {};
@@ -34,31 +34,58 @@
   }
   function wordAudio() { if (WAUD === null) { WAUD = {}; loadIndex('/words-list.json', function (m) { WAUD = m; }); } return WAUD; }
   function passageAudio() { if (PAUD === null) { PAUD = {}; loadIndex('/passages-audio-index.json', function (m) { PAUD = m; }); } return PAUD; }
-  function pickSlug(b, set) {
+  /* the recorded-form manifest is the source of truth: the audio agent files each clip under a
+     slug and records the printed form it belongs to, so a card asks with the word the book
+     prints and the manifest says which file that is. Nothing here builds a path from a guess. */
+  function normWord(s) {
+    s = String(s || '').split(/\s*[=\u2260]\s*/)[0];
+    s = s.replace(/\([^)]*\)/g, ' ').replace(/\|/g, ' ');
+    s = s.replace(/[^A-Za-z0-9'\- ]/g, ' ');
+    return s.replace(/\s+/g, ' ').trim().toLowerCase();
+  }
+  function wordManifest() {
+    if (WM === null) {
+      WM = {};
+      fetch('/words-manifest.json').then(function (r) { return r.json(); }).then(function (m) {
+        WM = m && m.forms ? m : {};
+        refreshListen();
+      }).catch(function () { WM = {}; refreshListen(); });
+    }
+    return WM;
+  }
+  function pickUrl(b, set) {
+    var kind = b.getAttribute('data-kind');
+    if (kind === 'word') {
+      var w = wordManifest();
+      var k = normWord(b.getAttribute('data-word') || '');
+      if (k && w.forms && w.forms[k]) return w.forms[k];
+    }
     var cands = String(b.getAttribute('data-slug') || '').split('|');
-    for (var i = 0; i < cands.length; i++) { if (cands[i] && set && set[cands[i]]) return cands[i]; }
+    for (var i = 0; i < cands.length; i++) { if (cands[i] && set && set[cands[i]]) return '/words/' + cands[i] + '.mp3'; }
     return '';
   }
   function refreshListen() {
     [].slice.call(document.querySelectorAll('button.fd-sec3-listen')).forEach(function (b) {
       var set = b.getAttribute('data-kind') === 'word' ? WAUD : PAUD;
-      if (pickSlug(b, set)) { b.disabled = false; b.textContent = 'اسمع'; }
+      if (pickUrl(b, set)) { b.disabled = false; b.textContent = 'اسمع'; }
       else { b.disabled = true; b.textContent = 'قيد التسجيل'; }
     });
   }
-  function listenBtn(kind, slug) {
+  function listenBtn(kind, slug, word) {
     var b = el('button', 'hub-listen fd-sec3-listen', 'قيد التسجيل');
     b.type = 'button';
     b.setAttribute('data-kind', kind);
     b.setAttribute('data-slug', slug);
+    if (word) b.setAttribute('data-word', word);
     b.disabled = true;
     var au = null;
     b.addEventListener('click', function () {
       if (b.disabled) return;
-      var use = pickSlug(b, kind === 'word' ? WAUD : PAUD) || String(slug).split('|')[0];
+      var use = pickUrl(b, kind === 'word' ? WAUD : PAUD);
+      if (!use) { b.disabled = true; b.textContent = 'قيد التسجيل'; return; }
       if (!au || b.getAttribute('data-playing') !== use) {
         b.setAttribute('data-playing', use);
-        au = new Audio('/words/' + use + '.mp3');
+        au = new Audio(use);
         au.addEventListener('ended', function () { b.textContent = 'اسمع'; });
         au.addEventListener('error', function () { b.disabled = true; b.textContent = 'قيد التسجيل'; });
       }
@@ -71,6 +98,7 @@
      actually appear in that passage - nothing is invented, every row is a word the book prints */
   var WORDSBUF = null;
   function wordsPromise() {
+    wordManifest();
     if (WORDSBUF && WORDSBUF.byUnit) return Promise.resolve(WORDSBUF);
     if (!WORDSBUF) WORDSBUF = {};
     if (!WORDSBUF.p) {
@@ -525,7 +553,7 @@
       card.appendChild(face);
       /* the clip may be filed under the bare word or under the form the book prints, so both
          are offered and whichever the index has is the one that plays */
-      card.appendChild(listenBtn('word', slugOf(r.word) + '|' + slugOf(String(r.word || '').replace(/\([^)]*\)/g, ' '))));
+      card.appendChild(listenBtn('word', slugOf(r.word), r.word));
       return card;
     }
 
