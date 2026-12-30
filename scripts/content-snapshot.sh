@@ -40,7 +40,11 @@ find "$DEST" -type f ! -name MANIFEST.txt -print0 | sort -z | xargs -0 sha256sum
 FILES=$(find "$DEST" -type f | wc -l)
 BYTES=$(du -sb "$DEST" | cut -f1)
 git add -A
-git commit -q -m "content snapshot $DATE - $FILES files, $BYTES bytes. Every content JSON the platform serves, with a sha256 manifest. Restore one file with: git checkout $BRANCH -- $DEST/<path>"
+if git diff --cached --quiet; then
+  echo "snapshot $DATE is already recorded"
+else
+  git commit -q -m "content snapshot $DATE - $FILES files, $BYTES bytes. Every content JSON the platform serves, with a sha256 manifest. Restore one file with: git checkout $BRANCH -- $DEST/<path>"
+fi
 # the clone's origin is this repo, so the snapshot goes there first and is then
 # pushed to GitHub from the repo itself
 push=1
