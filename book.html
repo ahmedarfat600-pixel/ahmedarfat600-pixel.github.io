@@ -57,7 +57,7 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 <div id="out"></div>
 <script>
 try{if(localStorage.getItem('faslna-dark')!=='0')document.documentElement.classList.add('dark')}catch(e){}
-var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي'};
+var GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سادسة ابتدائي',sec3:'ثالثة ثانوي عام'};
 var G=(function(){var m=/[?&]g=([a-z0-9]+)/i.exec(location.search);return m?m[1].toLowerCase():'prep1'})();
 /* v1180: an unsupported grade must never silently show another grade's book */
 if(!GRADES[G]){
@@ -91,7 +91,11 @@ var SRC={
   prep3:{q:'elmoasser-questions-prep3.json',t:'elmoasser-typed-prep3.json',p:'elmoasser-passages-prep3.json',w:'elmoasser-writing-prep3.json',v:'elmoasser-vocab-prep3.json'},
   prim4:{q:'elmoasser-questions-prim4.json',t:'elmoasser-typed-prim4.json',p:'elmoasser-passages-prim4-moasser.json',w:'elmoasser-writing-prim4.json',v:'elmoasser-vocabulary-prim4-moasser.json'},
   prim5:{q:'elmoasser-questions-prim5.json',t:'elmoasser-typed-prim5.json',p:'elmoasser-passages-prim5.json',w:'elmoasser-writing-prim5.json',v:'elmoasser-vocabulary-prim5.json'},
-  prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6-moasser.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'}
+  prim6:{q:'elmoasser-questions-p6.json',t:'elmoasser-typed-p6.json',p:'elmoasser-passages-p6-moasser.json',w:'elmoasser-writing-p6.json',v:'elmoasser-vocabulary-p6.json'},
+  /* v1300: ثالثة ثانوي. The files are written by the المعاصر import and are named by agreement,
+     so the screen is wired before they exist; the guard below keeps an absent book from showing
+     as an empty page or a zero count. */
+  sec3:{q:'elmoasser-questions-sec3.json',t:'elmoasser-typed-sec3.json',p:'elmoasser-passages-sec3.json',v:'elmoasser-words-sec3.json'}
 };
 var LABELS={q:'أسئلة الاختيار',t:'تمارين مكتوبة',p:'قطع',w:'كتابة',v:'كلمات'};
 var FILES={};(function(){var m=SRC[G]||{};Object.keys(LABELS).forEach(function(k){if(m[k])FILES[k]={file:'/'+m[k],label:LABELS[k]}})})();
@@ -600,7 +604,26 @@ document.querySelector('.tabs button').className='on';
    that has a script-bearing passages file: سادسة (merged + its own file) and رابعة (its own
    file). The other grades are left exactly as they were - this is not a general switch. */
 var JOIN_GRADES={prim6:1,prim4:1};
-if(MGFILE||JOIN_GRADES[G]){loadJoins().then(function(){render()})}else{render()}
+/* v1300: a grade whose book has not been uploaded yet must say so in words, not show an empty
+   shelf or a row of zeros. Only grades whose files are new get this probe - the six that are
+   live go straight to render() exactly as before. */
+var PENDING={sec3:1};
+function say(msg,sub){
+  document.getElementById('sum').textContent=msg;
+  document.getElementById('chips').style.display='none';
+  document.getElementById('tabs').style.display='none';
+  document.getElementById('out').innerHTML='<div class="item">'+esc(sub)+'</div>';
+}
+if(PENDING[G]){
+  fetch(FILES.q.file,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+    var rows=Array.isArray(d)?d:(d.items||d.rows||[]);
+    if(!rows.length) throw 0;
+    if(MGFILE||JOIN_GRADES[G]){loadJoins().then(function(){render()})}else{render()}
+  }).catch(function(){
+    say('كتاب المعاصر — ثالثة ثانوي: لسه مش منزّل على المنصة.',
+        'أول ما الكتاب يترفع هتلاقيه هنا. ارجع لصفحة الصف من اللينك فوق.');
+  });
+} else if(MGFILE||JOIN_GRADES[G]){loadJoins().then(function(){render()})}else{render()}
 </script>
 <script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
 </body></html>

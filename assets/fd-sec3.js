@@ -304,6 +304,35 @@
     var anchor = host.querySelector('.hub-tiles') || host.lastElementChild || host;
     (anchor.parentNode || host).appendChild(sec);
     drawTerm(1);
+    bookCard(sec);
+  }
+
+  /* المعاصر sits beside the ministry book as its own book, the way the prep grades carry it:
+     a card saying what is inside and a button to the book screen. Nothing is drawn until the
+     book's own files exist, so while they are absent the page is exactly as it was - no empty
+     card, no zero counts, nothing to explain. */
+  function bookCard(host) {
+    if (document.getElementById('fd-s3-book')) return;
+    fetch('/elmoasser-questions-sec3.json', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw 0;
+      return r.json();
+    }).then(function (d) {
+      var rows = Array.isArray(d) ? d : (d.items || d.rows || []);
+      if (!rows.length) throw 0;
+      var mcq = rows.filter(function (r) { return (r.options || r.o || []).length; }).length;
+      var box = el('section', 'fd-s3-bookcard');
+      box.id = 'fd-s3-book';
+      box.dir = 'rtl';
+      var line = ar(rows.length) + ' سؤالًا';
+      if (mcq) line += ' · ' + ar(mcq) + ' اختيار من متعدد';
+      if (rows.length - mcq) line += ' · ' + ar(rows.length - mcq) + ' تمرين مكتوب';
+      box.appendChild(el('div', 'fd-s3-bt', 'كتاب المعاصر — ثالثة ثانوي'));
+      box.appendChild(el('div', 'fd-s3-bd', line + '. كلها من كتاب المعاصر نفسه.'));
+      var a = el('a', 'fd-s3-bbtn', 'افتح كتاب المعاصر');
+      a.href = '/book.html?g=sec3';
+      box.appendChild(a);
+      host.appendChild(box);
+    }).catch(function () {});
   }
 
   /* A pupil looks for a grade where the grades are: the tile grid on the home screen, and the

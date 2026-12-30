@@ -27,3 +27,9 @@
   padding:8px 10px;font-size:15px;color:#2b1f57}
 .fd-s3-anslab{display:block;font-size:12px;font-weight:700;color:#6b46d6;margin-bottom:2px}
 .fd-s3-ansbody{font-size:15px;color:#2b1f57}
+
+/* the المعاصر card, same shape as the prep grades' book card. Light values only. */
+.fd-s3-bookcard{margin:16px 0;padding:14px;border-radius:16px;background:#fff;border:1.6px solid #5b36c4}
+.fd-s3-bt{font-weight:800;font-size:16px;color:#3a1d8f;margin-bottom:6px}
+.fd-s3-bd{font-size:13.5px;color:#4b3b7a;line-height:1.7;margin-bottom:10px}
+.fd-s3-bbtn{display:block;text-align:center;text-decoration:none;background:#5b36c4;color:#fff;font-weight:800;padding:11px;border-radius:12px}
