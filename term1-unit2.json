@@ -19,12 +19,13 @@
    "unit_title": "The Power of Machines",
    "lesson": 1,
    "lesson_title": "Machines in Egypt: Past and Present",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 25,
    "prompt": "What ancient machines do you think were used to build the pyramids of Egypt? How might they be compared to modern machines?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start, pair discussion; more than one answer is right."
+   "note": "Before you start, pair discussion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-q02",
@@ -33,12 +34,13 @@
    "unit_title": "The Power of Machines",
    "lesson": 1,
    "lesson_title": "Machines in Egypt: Past and Present",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 25,
    "prompt": "Do you think machines help or harm traditional ways of life? Give examples from Egypt or other countries.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start, pair discussion; more than one answer is right."
+   "note": "Before you start, pair discussion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-p01",
@@ -49,10 +51,11 @@
    "lesson_title": "Machines in Egypt: Past and Present",
    "kind": "passage",
    "page": 25,
-   "prompt": "Machines in Egypt: Past and Present — Egypt, a land rich in ancient wonders, has a long and fascinating history with machines. From the very basic tools of the early dynasties to the sophisticated devices of today, machines have played an important role in shaping the nation. In ancient times, Egyptians relied heavily on simple machines like levers and ramps to build their monumental pyramids and temples. Historians believe that these early innovations laid the groundwork for future engineering marvels. One expert noted, \"The Egyptians were masters of mechanics long before the modern era.\" During the Industrial Revolution, Egypt began importing advanced machinery from Europe. Cotton gins and steam engines revolutionized agriculture and transportation. However, not all changes were smooth - some traditional crafts disappeared as machines took over. Today, Egypt continues to adopt modern technology, from computerized factories to renewable energy systems. While some fear that machines may replace human labor, others argue they enhance productivity. As one engineer remarked, \"Machines are tools, not replacements for human skills.\" Now, Egypt is also working with advanced technology like artificial intelligence and robots. Government initiatives and private-sector partnerships are driving forward projects in automation and smart infrastructure. Yet, even as the country charges full steam ahead into the digital age, it remains deeply connected to its past - museums now use 3D scanning to preserve ancient artifacts, blending old and new. As one historian said, \"Egypt is strong because it respects the past and looks to the future.\" By mixing old and new, Egypt shows how machines can connect history with modern life.",
+   "prompt": "Egypt, a land rich in ancient wonders, has a long and fascinating history with machines. From the very basic tools of the early dynasties to the sophisticated devices of today, machines have played an important role in shaping the nation. In ancient times, Egyptians relied heavily on simple machines like levers and ramps to build their monumental pyramids and temples. Historians believe that these early innovations laid the groundwork for future engineering marvels. One expert noted, \"The Egyptians were masters of mechanics long before the modern era.\" During the Industrial Revolution, Egypt began importing advanced machinery from Europe. Cotton gins and steam engines revolutionized agriculture and transportation. However, not all changes were smooth - some traditional crafts disappeared as machines took over. Today, Egypt continues to adopt modern technology, from computerized factories to renewable energy systems. While some fear that machines may replace human labor, others argue they enhance productivity. As one engineer remarked, \"Machines are tools, not replacements for human skills.\" Now, Egypt is also working with advanced technology like artificial intelligence and robots. Government initiatives and private-sector partnerships are driving forward projects in automation and smart infrastructure. Yet, even as the country charges full steam ahead into the digital age, it remains deeply connected to its past - museums now use 3D scanning to preserve ancient artifacts, blending old and new. As one historian said, \"Egypt is strong because it respects the past and looks to the future.\" By mixing old and new, Egypt shows how machines can connect history with modern life.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2."
+   "note": "Reading text for exercise 2.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-q11",
@@ -66,7 +69,8 @@
    "prompt": "What simple machines did ancient Egyptians use?",
    "answer": "Levers and ramps.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-q12",
@@ -80,7 +84,8 @@
    "prompt": "How did the Industrial Revolution change Egypt?",
    "answer": "Egypt began importing advanced machinery from Europe; cotton gins and steam engines revolutionized agriculture and transportation, and some traditional crafts disappeared as machines took over.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-q13",
@@ -94,7 +99,8 @@
    "prompt": "Why do some people worry about modern machines?",
    "answer": "Because they fear machines may replace human labour and human skills.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-q14",
@@ -108,7 +114,8 @@
    "prompt": "How is Egypt blending old and new technology today?",
    "answer": "It works with artificial intelligence, robots, automation and smart infrastructure, while museums use 3D scanning to preserve ancient artifacts.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-v3dyna",
@@ -124,7 +131,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "أسرة حاكمة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-v3soph",
@@ -140,7 +148,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "متطور ومعقد",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-v3cott",
@@ -156,7 +165,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "محلج القطن",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-v3adop",
@@ -172,7 +182,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "يتبنى",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-v3init",
@@ -188,7 +199,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "مبادرة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-v3infr",
@@ -204,10 +216,11 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "البنية التحتية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
-   "id": "t1-u2-l1-vilay t",
+   "id": "t1-u2-l1-vilayt",
    "term": "term1",
    "unit": 2,
    "unit_title": "The Power of Machines",
@@ -220,10 +233,11 @@
    "answer_source": "book",
    "note": "Idioms Tip box; the book prints this meaning.",
    "ar": "يمهّد الطريق",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
-   "id": "t1-u2-l1-vifull ",
+   "id": "t1-u2-l1-vifull",
    "term": "term1",
    "unit": 2,
    "unit_title": "The Power of Machines",
@@ -236,7 +250,8 @@
    "answer_source": "book",
    "note": "Idioms Tip box; the book prints this meaning.",
    "ar": "بكل قوة وسرعة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l1-e04",
@@ -250,7 +265,8 @@
    "prompt": "Presentation: imagine you have designed a machine to solve a problem in Egypt, past or present (e.g. a pyramid-building robot, a solar-powered irrigation tool, an AI archaeologist). Present your invention: what does it do, how does it help people, could it cause any problems?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, speaking task; more than one answer is right."
+   "note": "Exercise 4, speaking task; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-q01",
@@ -259,12 +275,13 @@
    "unit_title": "The Power of Machines",
    "lesson": 2,
    "lesson_title": "Technical Support Call",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 27,
    "prompt": "Have you ever had a problem with a printer or another device? What did you do to fix it?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-q02",
@@ -273,12 +290,13 @@
    "unit_title": "The Power of Machines",
    "lesson": 2,
    "lesson_title": "Technical Support Call",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 27,
    "prompt": "What do you think a technician might ask when helping someone fix a computer or a printer problem?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v2urge",
@@ -294,7 +312,8 @@
    "answer_source": "derived",
    "note": "Exercise 2. The book prints this definition in the exercise 5 matching on p.28, so the meaning is fixed even though the audio is not in the book.",
    "ar": "إلحاح واستعجال",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v2offl",
@@ -310,7 +329,8 @@
    "answer_source": "derived",
    "note": "Exercise 2. The book prints this definition in the exercise 5 matching on p.28, so the meaning is fixed even though the audio is not in the book.",
    "ar": "غير متصل بالشبكة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v2righ",
@@ -326,7 +346,8 @@
    "answer_source": "derived",
    "note": "Exercise 2. The book prints this definition in the exercise 5 matching on p.28, so the meaning is fixed even though the audio is not in the book.",
    "ar": "النقر بالزر الأيمن",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v2driv",
@@ -342,7 +363,8 @@
    "answer_source": "derived",
    "note": "Exercise 2. The book prints this definition in the exercise 5 matching on p.28, so the meaning is fixed even though the audio is not in the book.",
    "ar": "برامج تعريف الأجهزة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v2trou",
@@ -358,7 +380,8 @@
    "answer_source": "derived",
    "note": "Exercise 2. The book prints this definition in the exercise 5 matching on p.28, so the meaning is fixed even though the audio is not in the book.",
    "ar": "يستكشف الأعطال ويصلحها",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-q31",
@@ -372,7 +395,8 @@
    "prompt": "What's the name of the customer?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-q32",
@@ -386,7 +410,8 @@
    "prompt": "What is the customer's problem?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-q33",
@@ -400,7 +425,8 @@
    "prompt": "Why does she urgently need to fix the problem?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-q34",
@@ -414,7 +440,8 @@
    "prompt": "What should the customer do to prevent the same problem in the future?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-q35",
@@ -428,7 +455,8 @@
    "prompt": "What does the technician suggest at the end?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 3, on the listening. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-e41",
@@ -446,7 +474,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-e42",
@@ -464,7 +493,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-e43",
@@ -482,7 +512,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-e44",
@@ -500,7 +531,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-e45",
@@ -518,7 +550,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-e46",
@@ -536,7 +569,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 4, True/False on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l2-v5driv",
@@ -552,7 +586,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "برامج تعريف الأجهزة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v5vers",
@@ -568,7 +603,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "إصدار",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v5righ",
@@ -584,7 +620,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "النقر بالزر الأيمن",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v5trou",
@@ -600,7 +637,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "يصلح الأعطال خطوة بخطوة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v5urge",
@@ -616,7 +654,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "إلحاح واستعجال",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v5cabl",
@@ -632,7 +671,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "كابلات",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-v5offl",
@@ -648,7 +688,8 @@
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these definitions in column B; each word matches exactly one of them.",
    "ar": "غير متصل بالشبكة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-e61",
@@ -662,7 +703,8 @@
    "prompt": "The manager asked us to finish the report with ............. because the client was waiting.",
    "answer": "urgency",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence."
+   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-e62",
@@ -676,7 +718,8 @@
    "prompt": "The computer will not work if the correct ............. are not installed.",
    "answer": "drivers",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence."
+   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-e63",
@@ -690,7 +733,8 @@
    "prompt": "The IT team is trying to ............. the network problem.",
    "answer": "troubleshoot",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence."
+   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-e64",
@@ -704,7 +748,8 @@
    "prompt": "The website was ............. yesterday for maintenance.",
    "answer": "offline",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence."
+   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-e65",
@@ -718,7 +763,8 @@
    "prompt": "The software needs to be ............. to the latest version.",
    "answer": "updated",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence."
+   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-e66",
@@ -732,7 +778,8 @@
    "prompt": "We called a ............. to repair the broken printer.",
    "answer": "technician",
    "answer_source": "derived",
-   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence."
+   "note": "Exercise 6, word box: updated - offline - troubleshoot - urgency - drivers - technician. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l2-e07",
@@ -746,7 +793,8 @@
    "prompt": "Work in pairs. One student acts as the customer, the other is the technician. Use the phrases below to guide your call. Choose a different problem (e.g. internet not working, email won't open).",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 7, role-play; more than one answer is right."
+   "note": "Exercise 7, role-play; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-q11",
@@ -760,7 +808,8 @@
    "prompt": "What did nurses mention about machines?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-q12",
@@ -774,7 +823,8 @@
    "prompt": "What warning did the factory manager give?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-q13",
@@ -788,7 +838,8 @@
    "prompt": "What did the teacher say about machines in school?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-q14",
@@ -802,7 +853,8 @@
    "prompt": "Why can't machines replace humans completely?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, on the listening. The listening script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-e1t1",
@@ -820,7 +872,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-e1t2",
@@ -838,7 +891,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-e1t3",
@@ -856,7 +910,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-e1t4",
@@ -874,7 +929,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1, True/False on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u2-l3-e1r1",
@@ -888,7 +944,8 @@
    "prompt": "The doctor said, \"Machines help me detect illnesses more quickly\".",
    "answer": "The doctor said that machines helped him detect illnesses more quickly.",
    "answer_source": "derived",
-   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page."
+   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e1r2",
@@ -902,7 +959,8 @@
    "prompt": "The manager said, \"Machines can work all day without getting tired\".",
    "answer": "The manager said that machines could work all day without getting tired.",
    "answer_source": "derived",
-   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page."
+   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e1r3",
@@ -916,7 +974,8 @@
    "prompt": "The teacher said, \"Machines might cause accidents if not used carefully\".",
    "answer": "The teacher said that machines might cause accidents if not used carefully.",
    "answer_source": "derived",
-   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page."
+   "note": "Exercise 1.3, change to reported speech. Fixed by the reported-speech rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e2a1",
@@ -930,7 +989,8 @@
    "prompt": "The engineer said, \"We use solar energy.\"",
    "answer": "The engineer said that they used solar energy.",
    "answer_source": "derived",
-   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page."
+   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e2a2",
@@ -944,7 +1004,8 @@
    "prompt": "The teacher said, \"Ancient Egyptians built the pyramids.\"",
    "answer": "The teacher said that ancient Egyptians had built the pyramids.",
    "answer_source": "derived",
-   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page."
+   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e2a3",
@@ -958,7 +1019,8 @@
    "prompt": "The historian said, \"They have made a 3D model of the temple.\"",
    "answer": "The historian said that they had made a 3D model of the temple.",
    "answer_source": "derived",
-   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page."
+   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e2a4",
@@ -972,7 +1034,8 @@
    "prompt": "He said, \"We will visit the museum tomorrow.\"",
    "answer": "He said that they would visit the museum the next day.",
    "answer_source": "derived",
-   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page."
+   "note": "Exercise 2a, reported speech statements. Fixed by the tense-shift table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e2b1",
@@ -992,7 +1055,8 @@
    ],
    "answer": "had built",
    "answer_source": "derived",
-   "note": "Exercise 2b. Fixed by the reported-speech rules on the same page."
+   "note": "Exercise 2b. Fixed by the reported-speech rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e2b2",
@@ -1012,7 +1076,8 @@
    ],
    "answer": "had been built",
    "answer_source": "derived",
-   "note": "Exercise 2b. Fixed by the reported-speech rules on the same page."
+   "note": "Exercise 2b. Fixed by the reported-speech rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e2b3",
@@ -1032,7 +1097,8 @@
    ],
    "answer": "made",
    "answer_source": "derived",
-   "note": "Exercise 2b. Fixed by the reported-speech rules on the same page."
+   "note": "Exercise 2b. Fixed by the reported-speech rules on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e3a1",
@@ -1046,7 +1112,8 @@
    "prompt": "The teacher said, \"Please, write your name.\"",
    "answer": "The teacher asked us to write our names.",
    "answer_source": "derived",
-   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page."
+   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e3a2",
@@ -1060,7 +1127,8 @@
    "prompt": "The guide said, \"Don't touch the ancient statue.\"",
    "answer": "The guide warned us not to touch the ancient statue.",
    "answer_source": "derived",
-   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page."
+   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e3a3",
@@ -1074,7 +1142,8 @@
    "prompt": "He said, \"Turn off the lights.\"",
    "answer": "He told me to turn off the lights.",
    "answer_source": "derived",
-   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page."
+   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e3a4",
@@ -1088,7 +1157,8 @@
    "prompt": "The doctor said, \"Take this medicine twice a day.\"",
    "answer": "The doctor told me to take that medicine twice a day.",
    "answer_source": "derived",
-   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page."
+   "note": "Exercise 3a, reported commands and requests. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e3b1",
@@ -1108,7 +1178,8 @@
    ],
    "answer": "not to drive",
    "answer_source": "derived",
-   "note": "Exercise 3b. Fixed by the reported-command rule on the same page."
+   "note": "Exercise 3b. Fixed by the reported-command rule on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e3b2",
@@ -1128,7 +1199,8 @@
    ],
    "answer": "to write",
    "answer_source": "derived",
-   "note": "Exercise 3b. Fixed by the reported-command rule on the same page."
+   "note": "Exercise 3b. Fixed by the reported-command rule on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e3b3",
@@ -1148,7 +1220,8 @@
    ],
    "answer": "to do",
    "answer_source": "derived",
-   "note": "Exercise 3b. Fixed by the reported-command rule on the same page."
+   "note": "Exercise 3b. Fixed by the reported-command rule on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-w04",
@@ -1162,7 +1235,8 @@
    "prompt": "Choose a familiar machine or device and write about (180-200) words of process description. Include: introduction (what the machine is and its purpose); step-by-step process (how it works or how to use it); safety considerations; conclusion (benefits or final thoughts).",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, free writing. The book prints no model answer."
+   "note": "Exercise 4, free writing. The book prints no model answer.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l3-e05",
@@ -1176,7 +1250,8 @@
    "prompt": "In pairs: one student gives technical instructions for \"How to use a photocopier, printer, or scanner\", the other follows and then reports the instructions to the class.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, speaking; more than one answer is right."
+   "note": "Exercise 5, speaking; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q01",
@@ -1185,12 +1260,13 @@
    "unit_title": "The Power of Machines",
    "lesson": 4,
    "lesson_title": "Our Machine-Driven World",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 32,
    "prompt": "What types of machines do you use every day at home, at school, or in the street?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience."
+   "note": "Before you start; personal experience.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q02",
@@ -1199,12 +1275,13 @@
    "unit_title": "The Power of Machines",
    "lesson": 4,
    "lesson_title": "Our Machine-Driven World",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 32,
    "prompt": "How do these machines make your daily life easier or faster?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience."
+   "note": "Before you start; personal experience.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q03",
@@ -1213,12 +1290,13 @@
    "unit_title": "The Power of Machines",
    "lesson": 4,
    "lesson_title": "Our Machine-Driven World",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 32,
    "prompt": "Can you think of a time when a machine stopped working? How did it affect your day?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience."
+   "note": "Before you start; personal experience.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-p01",
@@ -1229,10 +1307,11 @@
    "lesson_title": "Our Machine-Driven World",
    "kind": "passage",
    "page": 32,
-   "prompt": "Our Machine-Driven World — Nowadays, machines are a big part of our daily routines. From the moment we wake up, they influence what we do. The alarm clock rings, the kettle boils, and the bus or metro takes us to school or work - all powered by machines. It's hard to imagine life without them. At home, we depend on household appliances like washing machines, microwaves, and vacuum cleaners. These devices save time and make chores easier. A recent study reported that most people use over five machines every single day. Even our free time is shaped by technology - smartphones, laptops, and smart TVs that keep us entertained and connected with friends and family. In the workplace, machines help us work faster and more accurately. Office workers use computers to write emails, prepare documents, and join online meetings. In factories, robots build cars, pack products, and carry heavy items. One factory manager said, \"Our production has doubled since we started using automated systems.\" Our health is also monitored by machines. Smartwatches track our heart rate, steps, and sleep quality. Doctors use advanced scanners and machines to detect illnesses early and plan treatments. However, some people worry that we rely too much on machines. They fear that if technology fails, our lives could come to a standstill. As one teacher explained, \"Students struggle to write without spellcheck or grammar tools.\" While machines bring comfort, speed, and efficiency, it's important to remember that we should control them - not the other way around. Life with machines is easier, but we must stay in charge of our choices and skills. After all, technology should serve us, not rule us.",
+   "prompt": "Nowadays, machines are a big part of our daily routines. From the moment we wake up, they influence what we do. The alarm clock rings, the kettle boils, and the bus or metro takes us to school or work - all powered by machines. It's hard to imagine life without them. At home, we depend on household appliances like washing machines, microwaves, and vacuum cleaners. These devices save time and make chores easier. A recent study reported that most people use over five machines every single day. Even our free time is shaped by technology - smartphones, laptops, and smart TVs that keep us entertained and connected with friends and family. In the workplace, machines help us work faster and more accurately. Office workers use computers to write emails, prepare documents, and join online meetings. In factories, robots build cars, pack products, and carry heavy items. One factory manager said, \"Our production has doubled since we started using automated systems.\" Our health is also monitored by machines. Smartwatches track our heart rate, steps, and sleep quality. Doctors use advanced scanners and machines to detect illnesses early and plan treatments. However, some people worry that we rely too much on machines. They fear that if technology fails, our lives could come to a standstill. As one teacher explained, \"Students struggle to write without spellcheck or grammar tools.\" While machines bring comfort, speed, and efficiency, it's important to remember that we should control them - not the other way around. Life with machines is easier, but we must stay in charge of our choices and skills. After all, technology should serve us, not rule us.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2."
+   "note": "Reading text for exercise 2.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-v2hous",
@@ -1248,7 +1327,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "منزلي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-v2appl",
@@ -1264,7 +1344,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "أجهزة منزلية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-v2chor",
@@ -1280,7 +1361,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "أعمال منزلية روتينية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-v2auto",
@@ -1296,7 +1378,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "آلي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-v2trac",
@@ -1312,7 +1395,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يتتبع",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-v2stan",
@@ -1328,7 +1412,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "توقف تام",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-v2effi",
@@ -1344,7 +1429,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "الكفاءة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q31",
@@ -1358,7 +1444,8 @@
    "prompt": "What is the main idea of the text?",
    "answer": "Machines are part of every part of our daily life - home, work and health - and we must stay in control of them.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q32",
@@ -1372,7 +1459,8 @@
    "prompt": "What is the author's viewpoint towards machines?",
    "answer": "Machines bring comfort, speed and efficiency, but we should control them rather than let them rule us.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q33",
@@ -1386,7 +1474,8 @@
    "prompt": "Summarize the third paragraph in one sentence.",
    "answer": "Machines help us work faster and more accurately in offices and factories.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q34",
@@ -1400,7 +1489,8 @@
    "prompt": "In the future, do you think people will control machines, or machines will control people? Why?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3a, opinion question; more than one answer is right."
+   "note": "Exercise 3a, opinion question; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q35",
@@ -1414,7 +1504,8 @@
    "prompt": "What are the possible risks of depending too much on machines in daily life?",
    "answer": "If technology fails, life could come to a standstill; people lose skills such as writing without spellcheck or grammar tools.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-q36",
@@ -1428,7 +1519,8 @@
    "prompt": "In your opinion, how can we make sure that machines serve us without replacing our own thinking and decision-making?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3a, opinion question; more than one answer is right."
+   "note": "Exercise 3a, opinion question; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e3b1",
@@ -1448,7 +1540,8 @@
    ],
    "answer": "Smartwatch",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e3b2",
@@ -1468,7 +1561,8 @@
    ],
    "answer": "by machines with little human help",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e3b3",
@@ -1488,7 +1582,8 @@
    ],
    "answer": "rely on machines",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e3b4",
@@ -1508,7 +1603,8 @@
    ],
    "answer": "stop completely",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e41",
@@ -1522,7 +1618,8 @@
    "prompt": "The GPS app helps drivers to stay on the right ............. to their destination.",
    "answer": "track",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e42",
@@ -1536,7 +1633,8 @@
    "prompt": "Modern washing machines and fridges are common ............. in most homes.",
    "answer": "appliances",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e43",
@@ -1550,7 +1648,8 @@
    "prompt": "The company installed an ............. system to pack the products without human labor.",
    "answer": "automated",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e44",
@@ -1564,7 +1663,8 @@
    "prompt": "Soap and vinegar are common ............. products.",
    "answer": "household",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l4-e45",
@@ -1578,7 +1678,8 @@
    "prompt": "After the power cut, all the machines in the factory came to a complete ............. .",
    "answer": "standstill",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: appliances - household - standstill - automated - track. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-w01",
@@ -1592,7 +1693,8 @@
    "prompt": "Structure of an argumentative essay: 1 Introduction - introduce the topic, give background, state your claim (thesis). 2 Body paragraph 1 - your first reason with examples or evidence. 3 Body paragraph 2 - your second reason with more examples or facts. 4 Opposing view - mention the opposite side and say why you disagree. 5 Conclusion - restate your claim and summarize your main points.",
    "answer": "The five-part structure above is the book's own, printed on the page.",
    "answer_source": "book",
-   "note": "Exercise 1, writing tip."
+   "note": "Exercise 1, writing tip.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e21",
@@ -1606,7 +1708,8 @@
    "prompt": "Stating your claim",
    "answer": "I believe that students should not use phones in class.",
    "answer_source": "derived",
-   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one."
+   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e22",
@@ -1620,7 +1723,8 @@
    "prompt": "Giving a reason",
    "answer": "Firstly, phones can distract students from the teacher.",
    "answer_source": "derived",
-   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one."
+   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e23",
@@ -1634,7 +1738,8 @@
    "prompt": "Opposing an idea",
    "answer": "On the other hand, some people think phones are useful for learning.",
    "answer_source": "derived",
-   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one."
+   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e24",
@@ -1648,7 +1753,8 @@
    "prompt": "Concluding",
    "answer": "In conclusion, phones can be helpful but are often a distraction.",
    "answer_source": "derived",
-   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one."
+   "note": "Exercise 2, match the sentence starters to their function. The functions are printed on the page and each starter matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e03",
@@ -1662,7 +1768,8 @@
    "prompt": "Read this draft of the essay \"Should Students Wear School Uniforms?\" and label each paragraph (Title, Introduction, Body paragraphs, Opposing view, Conclusion).",
    "answer": "Title = \"Should Students Wear School Uniforms?\"; Introduction = \"Many schools require students to wear uniforms...\"; Body 1 = \"Firstly, uniforms help students focus on learning, not fashion.\"; Body 2 = \"Secondly, they make everyone feel equal...\"; Opposing view = \"Some people say uniforms limit personal expression. However...\"; Conclusion = \"In conclusion, school uniforms are helpful for focus and fairness...\"",
    "answer_source": "derived",
-   "note": "Exercise 3. The book prints one label in the margin and the paragraphs are scrambled on the page; this labelling follows the book's own structure rules from p.34."
+   "note": "Exercise 3. The book prints one label in the margin and the paragraphs are scrambled on the page; this labelling follows the book's own structure rules from p.34.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e41",
@@ -1676,7 +1783,8 @@
    "prompt": "Smartphones can be valuable learning tools in the classroom; ............. , their use also presents challenges.",
    "answer": "however",
    "answer_source": "derived",
-   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence."
+   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e42",
@@ -1690,7 +1798,8 @@
    "prompt": "............. , students can quickly access information",
    "answer": "firstly",
    "answer_source": "derived",
-   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence."
+   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e43",
@@ -1704,7 +1813,8 @@
    "prompt": "they can look up a word they don't know or find an image related to a lesson",
    "answer": "for example",
    "answer_source": "derived",
-   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence."
+   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e44",
@@ -1718,7 +1828,8 @@
    "prompt": "............. , smartphones can be a major distraction",
    "answer": "on the other hand",
    "answer_source": "derived",
-   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence."
+   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e45",
@@ -1732,7 +1843,8 @@
    "prompt": "students may be tempted to use them for social media or games instead of focusing on the lesson",
    "answer": "because",
    "answer_source": "derived",
-   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence."
+   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-e46",
@@ -1746,7 +1858,8 @@
    "prompt": "............. , while phones offer great educational potential, a balance must be found",
    "answer": "in conclusion",
    "answer_source": "derived",
-   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence."
+   "note": "Exercise 4, linking words box: however - firstly - in conclusion - for example - because - on the other hand. Each blank is fixed by the meaning of the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u2-l5-w05",
@@ -1760,7 +1873,53 @@
    "prompt": "Write your argumentative essay of (180-200) words on: \"Should Mobile Phones be Allowed in Class?\"",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, free writing. The book prints no model answer."
+   "note": "Exercise 5, free writing. The book prints no model answer.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u2-l2-rc01",
+   "term": "term1",
+   "unit": 2,
+   "unit_title": "The Power of Machines",
+   "lesson": 2,
+   "lesson_title": "Technical Support Call",
+   "kind": "passage",
+   "page": 29,
+   "prompt": "Language in Context: Reported Speech (Statements). When we want to tell someone what another person said, we can use reported speech. Instead of using the exact words (direct speech), we change the sentence slightly. E.g.: Dr. Ali said, \"Machines help people work faster.\" / Dr. Ali said that machines helped people work faster. Don't forget: we often change pronouns (I -> he/she, we -> they); we often use that after reporting verbs (said, told, explained), but it's optional; we often change the verb: present -> past, past -> past / past perfect.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u2-l3-rc01",
+   "term": "term1",
+   "unit": 2,
+   "unit_title": "The Power of Machines",
+   "lesson": 3,
+   "lesson_title": "Technology: The Rapid change in",
+   "kind": "passage",
+   "page": 30,
+   "prompt": "Language: Reported (Commands & Requests). When someone tells or asks another person to do something, we use reported speech to share that message. Commands (imperatives): Subject + told/ordered/asked/warned + object + to/not to + infinitive. e.g. Direct: \"Turn off the machine!\" Reported: The supervisor told me to turn off the machine. Direct: \"Don't touch the controls!\" Reported: She warned us not to touch the controls. Requests: Subject + told/ordered + object + to/not to + infinitive. e.g. Direct: \"Could you check the system?\" Reported: He asked me to check the system. Direct: \"Can you update the software of my computer?\" Reported: He asked me to update the software of his computer. Change pronouns and time if needed.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u2-l5-rc01",
+   "term": "term1",
+   "unit": 2,
+   "unit_title": "The Power of Machines",
+   "lesson": 5,
+   "lesson_title": "For or Against?",
+   "kind": "passage",
+   "page": 34,
+   "prompt": "Writing Tip: Argumentative Essay. An argumentative essay is a type of writing where you give your claim on a topic and support it with reasons and evidence. You also mention the opposite claim and explain why you think your claim is stronger. Use these phrases when: stating your claim - I believe that..., In my opinion..., I think it is clear that...; supporting your claim - Firstly,..., Another reason is..., For example,...; introducing the other side - Some people say that..., It is argued that..., On the other hand,...; refuting the other side - However, I disagree because..., This may be true, but..., I believe this is not strong enough because...; concluding - In conclusion,..., To sum up,..., That's why I believe...",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   }
  ]
 }

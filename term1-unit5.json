@@ -19,12 +19,13 @@
    "unit_title": "From Muscles to Mindset",
    "lesson": 1,
    "lesson_title": "Discover Your Future!",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 69,
    "prompt": "How have machines and digital tools already changed the way people work in your community?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you read; opinion and personal knowledge."
+   "note": "Before you read; opinion and personal knowledge.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-q02",
@@ -33,12 +34,13 @@
    "unit_title": "From Muscles to Mindset",
    "lesson": 1,
    "lesson_title": "Discover Your Future!",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 69,
    "prompt": "What kinds of jobs do you think will be most common in the future, and why?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you read; opinion and personal knowledge."
+   "note": "Before you read; opinion and personal knowledge.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-q03",
@@ -47,12 +49,13 @@
    "unit_title": "From Muscles to Mindset",
    "lesson": 1,
    "lesson_title": "Discover Your Future!",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 69,
    "prompt": "How can a person prepare today to be successful in the jobs of the future?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you read; opinion and personal knowledge."
+   "note": "Before you read; opinion and personal knowledge.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-p01",
@@ -63,13 +66,14 @@
    "lesson_title": "Discover Your Future!",
    "kind": "passage",
    "page": 69,
-   "prompt": "Discover Your Future! — In the past, many jobs depended on physical effort. Workers were expected to use their strength in industries like farming, manufacturing, or construction. Today, however, workplaces increasingly have machines perform these tasks. Companies often get advanced systems to complete repetitive jobs, allowing human workers to focus on tasks that require creativity and judgment. As roles change, employers now have staff develop soft skills, including critical thinking, communication, and emotional intelligence. These abilities cannot be replaced by machines and are essential in modern work environments. For instance, many organizations get their teams to participate in problem-solving workshops or online training programs to improve collaboration. Digital transformation also means businesses frequently have employees trained in digital literacy, data management, and remote work tools such as \"Zoom\" and \"Google Meet\". Workers who want to stay ahead of the curve must be open to continuous learning and ready to think outside the box. Governments and educational institutions also play a role. They get training programs designed to help students prepare for roles that technology can't fully handle. The focus is no longer on physical strength, but on mental flexibility and human insight. Those who want to climb the career ladder must build a mindset of growth and learning.",
+   "prompt": "In the past, many jobs depended on physical effort. Workers were expected to use their strength in industries like farming, manufacturing, or construction. Today, however, workplaces increasingly have machines perform these tasks. Companies often get advanced systems to complete repetitive jobs, allowing human workers to focus on tasks that require creativity and judgment. As roles change, employers now have staff develop soft skills, including critical thinking, communication, and emotional intelligence. These abilities cannot be replaced by machines and are essential in modern work environments. For instance, many organizations get their teams to participate in problem-solving workshops or online training programs to improve collaboration. Digital transformation also means businesses frequently have employees trained in digital literacy, data management, and remote work tools such as \"Zoom\" and \"Google Meet\". Workers who want to stay ahead of the curve must be open to continuous learning and ready to think outside the box. Governments and educational institutions also play a role. They get training programs designed to help students prepare for roles that technology can't fully handle. The focus is no longer on physical strength, but on mental flexibility and human insight. Those who want to climb the career ladder must build a mindset of growth and learning.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2, spanning pp.69-70."
+   "note": "Reading text for exercise 2, spanning pp.69-70.",
+   "audio_required": false
   },
   {
-   "id": "t1-u5-l1-vistay ",
+   "id": "t1-u5-l1-vistay",
    "term": "term1",
    "unit": 5,
    "unit_title": "From Muscles to Mindset",
@@ -82,7 +86,8 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning.",
    "ar": "يسبق الآخرين ويواكب الجديد",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-vithink",
@@ -98,7 +103,8 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning.",
    "ar": "يفكر بطريقة إبداعية غير تقليدية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-viclimb",
@@ -114,7 +120,8 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning.",
    "ar": "يتدرج في السلم الوظيفي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-q31",
@@ -128,7 +135,8 @@
    "prompt": "What did many jobs depend on in the past?",
    "answer": "Physical effort - workers used their strength in farming, manufacturing and construction.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-q32",
@@ -142,7 +150,8 @@
    "prompt": "Why do companies often get advanced systems today?",
    "answer": "To complete repetitive jobs, so human workers can focus on tasks that need creativity and judgment.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-q33",
@@ -156,7 +165,8 @@
    "prompt": "What are the soft skills mentioned in the text?",
    "answer": "Critical thinking, communication and emotional intelligence.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-q34",
@@ -170,7 +180,8 @@
    "prompt": "What does digital literacy mean?",
    "answer": "Being able to use digital tools and technology - the text links it to data management and remote work tools such as Zoom and Google Meet.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-q35",
@@ -184,7 +195,8 @@
    "prompt": "What do you think a person needs to be employable in the future?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3a, opinion question; more than one answer is right."
+   "note": "Exercise 3a, opinion question; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-v3repe",
@@ -200,7 +212,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "متكرر",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-v3huma",
@@ -216,7 +229,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "بصيرة وفهم إنساني",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-v3mind",
@@ -232,7 +246,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "طريقة تفكير",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-v3coll",
@@ -248,7 +263,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "تعاون",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-v3cons",
@@ -264,7 +280,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "بناء وتشييد",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-v3digi",
@@ -280,7 +297,8 @@
    "answer_source": "derived",
    "note": "Exercise 3b. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "الإلمام الرقمي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-e3c1",
@@ -300,7 +318,8 @@
    ],
    "answer": "get / done",
    "answer_source": "derived",
-   "note": "Exercise 3c. The text and the causative rules state it."
+   "note": "Exercise 3c. The text and the causative rules state it.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-e3c2",
@@ -320,7 +339,8 @@
    ],
    "answer": "learn continuously and follow new trends",
    "answer_source": "derived",
-   "note": "Exercise 3c. The text and the causative rules state it."
+   "note": "Exercise 3c. The text and the causative rules state it.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-e3c3",
@@ -340,7 +360,8 @@
    ],
    "answer": "welcomes learning and improvement",
    "answer_source": "derived",
-   "note": "Exercise 3c. The text and the causative rules state it."
+   "note": "Exercise 3c. The text and the causative rules state it.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l1-e04",
@@ -354,7 +375,8 @@
    "prompt": "Debate in groups: \"Will AI create more jobs than it displaces?\" Discuss what new jobs AI creates, how it helps businesses grow, why replacing dangerous or repetitive jobs is good, and how people can prepare for AI-related fields.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, debate; more than one answer is right."
+   "note": "Exercise 4, debate; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l2-q01",
@@ -363,12 +385,13 @@
    "unit_title": "From Muscles to Mindset",
    "lesson": 2,
    "lesson_title": "Skills for the Future",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 72,
    "prompt": "Imagine your dream job in 10 years. What skills might help you stay competitive: coding, creativity or something else? Why?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal opinion."
+   "note": "Before you start; personal opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l2-q02",
@@ -382,7 +405,8 @@
    "prompt": "Listen to the following text. What is it about?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the listening. The script is not printed in the book, so the answer cannot be proved."
+   "note": "Exercise 2, on the listening. The script is not printed in the book, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-q3a1",
@@ -396,7 +420,8 @@
    "prompt": "What types of skills will be important in the future workforce?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-q3a2",
@@ -410,7 +435,8 @@
    "prompt": "Why will people need to keep learning new things?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-q3a3",
@@ -424,7 +450,8 @@
    "prompt": "Which job areas are expected to grow in the future?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-q3a4",
@@ -438,7 +465,8 @@
    "prompt": "How will technology change the way we work?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3a, on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-e3b1",
@@ -456,7 +484,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-e3b2",
@@ -474,7 +503,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-e3b3",
@@ -492,7 +522,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-e3b4",
@@ -510,7 +541,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-e3b5",
@@ -528,7 +560,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3b, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l2-v3cflex",
@@ -544,7 +577,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions; the two match one to one.",
    "ar": "مرونة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l2-v3cemot",
@@ -560,7 +594,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions; the two match one to one.",
    "ar": "الذكاء العاطفي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l2-e04",
@@ -574,7 +609,8 @@
    "prompt": "Imagine it is the year 2030. Half of the jobs have changed because of new technology. Choose 3 skills people will need most to keep their jobs and explain your choices.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, role-play; more than one answer is right."
+   "note": "Exercise 4, role-play; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-q11",
@@ -588,7 +624,8 @@
    "prompt": "How are smartphones described in the text?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-q12",
@@ -602,7 +639,8 @@
    "prompt": "What did the engineer say about new machines?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-q13",
@@ -616,7 +654,8 @@
    "prompt": "Why must workers learn new skills?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-q14",
@@ -630,7 +669,8 @@
    "prompt": "What risks come with technology?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-q15",
@@ -644,7 +684,8 @@
    "prompt": "What does the future depend on?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e21",
@@ -658,7 +699,8 @@
    "prompt": "Smartphones are now ............. -sized computers.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e22",
@@ -672,7 +714,8 @@
    "prompt": "Doctors explain that machines help them ............. patients.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e23",
@@ -686,7 +729,8 @@
    "prompt": "A manager said robots could work all day without ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e24",
@@ -700,7 +744,8 @@
    "prompt": "Workers must learn new ............. to keep up with technology.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e25",
@@ -714,7 +759,8 @@
    "prompt": "Scientists warn that people should use technology ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blank from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e31",
@@ -732,7 +778,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e32",
@@ -750,7 +797,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e33",
@@ -768,7 +816,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e34",
@@ -786,7 +835,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e35",
@@ -804,7 +854,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u5-l3-e41",
@@ -818,7 +869,8 @@
    "prompt": "We ............. the house ............. next month. (have/paint)",
    "answer": "are having / painted",
    "answer_source": "derived",
-   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page."
+   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e42",
@@ -832,7 +884,8 @@
    "prompt": "He ............. his teeth ............. now. (get/check)",
    "answer": "is getting / checked",
    "answer_source": "derived",
-   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page."
+   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e43",
@@ -846,7 +899,8 @@
    "prompt": "She ............. the gardener ............. the grass yesterday. (have/cut)",
    "answer": "had / cut",
    "answer_source": "derived",
-   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page."
+   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e44",
@@ -860,7 +914,8 @@
    "prompt": "They ............. the lawyer ............. the contract for 2 days. (get/review)",
    "answer": "have got / to review",
    "answer_source": "derived",
-   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page."
+   "note": "Exercise 4, causative in the right tense. Fixed by the causative table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e51",
@@ -880,7 +935,8 @@
    ],
    "answer": "fix",
    "answer_source": "derived",
-   "note": "Exercise 5. Fixed by the causative table on p.74."
+   "note": "Exercise 5. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e52",
@@ -900,7 +956,8 @@
    ],
    "answer": "to help",
    "answer_source": "derived",
-   "note": "Exercise 5. Fixed by the causative table on p.74."
+   "note": "Exercise 5. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e53",
@@ -920,7 +977,8 @@
    ],
    "answer": "cleaned",
    "answer_source": "derived",
-   "note": "Exercise 5. Fixed by the causative table on p.74."
+   "note": "Exercise 5. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e54",
@@ -940,7 +998,8 @@
    ],
    "answer": "to explain",
    "answer_source": "derived",
-   "note": "Exercise 5. Fixed by the causative table on p.74."
+   "note": "Exercise 5. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e55",
@@ -960,7 +1019,8 @@
    ],
    "answer": "repaired",
    "answer_source": "derived",
-   "note": "Exercise 5. Fixed by the causative table on p.74."
+   "note": "Exercise 5. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e61",
@@ -974,7 +1034,8 @@
    "prompt": "I had the electrician fixes the lights yesterday.",
    "answer": "fix",
    "answer_source": "derived",
-   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74."
+   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e62",
@@ -988,7 +1049,8 @@
    "prompt": "She got her laptop repair at the shop.",
    "answer": "repaired",
    "answer_source": "derived",
-   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74."
+   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e63",
@@ -1002,7 +1064,8 @@
    "prompt": "We will have the gardener to water the plants tomorrow.",
    "answer": "water",
    "answer_source": "derived",
-   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74."
+   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e64",
@@ -1016,7 +1079,8 @@
    "prompt": "He is getting the mechanic to repaired his car now.",
    "answer": "repair",
    "answer_source": "derived",
-   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74."
+   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e65",
@@ -1030,7 +1094,8 @@
    "prompt": "They have the teacher explains the rules again.",
    "answer": "explain",
    "answer_source": "derived",
-   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74."
+   "note": "Exercise 6, find the mistake and correct it. Fixed by the causative table on p.74.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e71",
@@ -1044,7 +1109,8 @@
    "prompt": "A technician is installing their internet.",
    "answer": "They are having their internet installed.",
    "answer_source": "derived",
-   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed)."
+   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed).",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e72",
@@ -1058,7 +1124,8 @@
    "prompt": "A tailor will make her dress.",
    "answer": "She will have her dress made.",
    "answer_source": "derived",
-   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed)."
+   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed).",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e73",
@@ -1072,7 +1139,8 @@
    "prompt": "A dentist checked my teeth.",
    "answer": "I had my teeth checked.",
    "answer_source": "derived",
-   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed)."
+   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed).",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e74",
@@ -1086,7 +1154,8 @@
    "prompt": "A friend is designing our website.",
    "answer": "We are having our website designed.",
    "answer_source": "derived",
-   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed)."
+   "note": "Exercise 7, rewrite with the causative. The book gives one worked example (I had my car fixed).",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e81",
@@ -1100,7 +1169,8 @@
    "prompt": "Did you have your phone repaired recently?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, speaking practice; personal answers."
+   "note": "Exercise 8, speaking practice; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e82",
@@ -1114,7 +1184,8 @@
    "prompt": "Who gets your school bag cleaned?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, speaking practice; personal answers."
+   "note": "Exercise 8, speaking practice; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e83",
@@ -1128,7 +1199,8 @@
    "prompt": "Have you ever got someone to help you with homework?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, speaking practice; personal answers."
+   "note": "Exercise 8, speaking practice; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e84",
@@ -1142,7 +1214,8 @@
    "prompt": "Will you get your hair cut this weekend?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, speaking practice; personal answers."
+   "note": "Exercise 8, speaking practice; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e85",
@@ -1156,7 +1229,8 @@
    "prompt": "Talk about the last time you had something repaired.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, speaking practice; personal answers."
+   "note": "Exercise 8, speaking practice; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e86",
@@ -1170,7 +1244,8 @@
    "prompt": "Would you rather do things yourself or have them done? Why?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, speaking practice; personal answers."
+   "note": "Exercise 8, speaking practice; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l3-e87",
@@ -1184,7 +1259,8 @@
    "prompt": "What services do students often get done before exams?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, speaking practice; personal answers."
+   "note": "Exercise 8, speaking practice; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q01",
@@ -1193,12 +1269,13 @@
    "unit_title": "From Muscles to Mindset",
    "lesson": 4,
    "lesson_title": "The Power of Human Connection",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 77,
    "prompt": "What are some things machines or computers do better than humans?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion."
+   "note": "Before you start; opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q02",
@@ -1207,12 +1284,13 @@
    "unit_title": "From Muscles to Mindset",
    "lesson": 4,
    "lesson_title": "The Power of Human Connection",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 77,
    "prompt": "What makes a story interesting or powerful to listen to?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion."
+   "note": "Before you start; opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q03",
@@ -1221,12 +1299,13 @@
    "unit_title": "From Muscles to Mindset",
    "lesson": 4,
    "lesson_title": "The Power of Human Connection",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 77,
    "prompt": "In what ways can AI provide safe and educational entertainment for children?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion."
+   "note": "Before you start; opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-p01",
@@ -1237,10 +1316,11 @@
    "lesson_title": "The Power of Human Connection",
    "kind": "passage",
    "page": 77,
-   "prompt": "The Power of Human Connection — We are now in the year 2045; the world had changed in ways no one expected. Technology had advanced so far that it could do almost everything people once did. Digital systems diagnosed illnesses with perfect accuracy, automated assistants wrote flawless contracts, and machines composed music that moved people to tears. As a result, many jobs in factories, offices, and even creative fields disappeared. In response, governments introduced basic income, and schools began teaching \"future-proof\" skills. Yet in a quiet corner of Cairo, a small café remained a place of warmth and humanity. Every Friday afternoon, children gathered around an elderly woman named Amina, who told stories in a way no machine could match. Parents often said her stories had something special - a deep emotion, a human spark, and a magic no program could imitate. One rainy afternoon, Dr. Sami, a leading engineer, visited the café. His newest creation had just won a prize for storytelling, but many readers still said something was missing. Curious, he asked Amina, \"Let my system analyze your storytelling. I want to understand what makes yours so special.\" Amina agreed. She told a story about a lonely moon and a brave firefly. The system collected everything - metaphors, plot twists, emotions - but it couldn't capture the gasps, smiles, and wide eyes of the children. When she finished, Dr. Sami stared at his results. \"We can copy the words,\" he said softly, \"but we can't restore the passion.\"",
+   "prompt": "We are now in the year 2045; the world had changed in ways no one expected. Technology had advanced so far that it could do almost everything people once did. Digital systems diagnosed illnesses with perfect accuracy, automated assistants wrote flawless contracts, and machines composed music that moved people to tears. As a result, many jobs in factories, offices, and even creative fields disappeared. In response, governments introduced basic income, and schools began teaching \"future-proof\" skills. Yet in a quiet corner of Cairo, a small café remained a place of warmth and humanity. Every Friday afternoon, children gathered around an elderly woman named Amina, who told stories in a way no machine could match. Parents often said her stories had something special - a deep emotion, a human spark, and a magic no program could imitate. One rainy afternoon, Dr. Sami, a leading engineer, visited the café. His newest creation had just won a prize for storytelling, but many readers still said something was missing. Curious, he asked Amina, \"Let my system analyze your storytelling. I want to understand what makes yours so special.\" Amina agreed. She told a story about a lonely moon and a brave firefly. The system collected everything - metaphors, plot twists, emotions - but it couldn't capture the gasps, smiles, and wide eyes of the children. When she finished, Dr. Sami stared at his results. \"We can copy the words,\" he said softly, \"but we can't restore the passion.\"",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2, spanning pp.77-78."
+   "note": "Reading text for exercise 2, spanning pp.77-78.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q2",
@@ -1254,7 +1334,8 @@
    "prompt": "What is Dr. Sami's job?",
    "answer": "He is a leading engineer.",
    "answer_source": "derived",
-   "note": "The question printed under exercise 2; the story states it."
+   "note": "The question printed under exercise 2; the story states it.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q31",
@@ -1268,7 +1349,8 @@
    "prompt": "What year is the story set in?",
    "answer": "2045.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q32",
@@ -1282,7 +1364,8 @@
    "prompt": "How did the world try to respond to job loss caused by new technologies?",
    "answer": "Governments introduced basic income, and schools began teaching \"future-proof\" skills.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q33",
@@ -1296,7 +1379,8 @@
    "prompt": "What made Amina's storytelling powerful even without special tools?",
    "answer": "Her deep emotion, a human spark and a magic no program could imitate - the children's gasps, smiles and wide eyes.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-q34",
@@ -1310,7 +1394,8 @@
    "prompt": "What lesson did Dr. Sami learn by the end of the story?",
    "answer": "That machines can copy the words but cannot restore the passion - true human feeling cannot be captured.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3b1",
@@ -1324,7 +1409,8 @@
    "prompt": "The children felt a sense of ............. when they listened to Amina's stories.",
    "answer": "warmth",
    "answer_source": "derived",
-   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence."
+   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3b2",
@@ -1338,7 +1424,8 @@
    "prompt": "Machines couldn't ............. the expressions on the children's faces.",
    "answer": "capture",
    "answer_source": "derived",
-   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence."
+   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3b3",
@@ -1352,7 +1439,8 @@
    "prompt": "Dr. Sami was ............. about what made Amina's stories special.",
    "answer": "curious",
    "answer_source": "derived",
-   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence."
+   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3b4",
@@ -1366,7 +1454,8 @@
    "prompt": "The moon in her story was ............. , just like some people in the modern world.",
    "answer": "lonely",
    "answer_source": "derived",
-   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence."
+   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3b5",
@@ -1380,7 +1469,8 @@
    "prompt": "The café was a place full of human ............. and connection.",
    "answer": "emotion",
    "answer_source": "derived",
-   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence."
+   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3b6",
@@ -1394,7 +1484,8 @@
    "prompt": "The storytelling had a kind of ............. that technology couldn't explain.",
    "answer": "magic",
    "answer_source": "derived",
-   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence."
+   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3b7",
@@ -1408,7 +1499,8 @@
    "prompt": "Technology has become very ............. and replaced many jobs.",
    "answer": "advanced",
    "answer_source": "derived",
-   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence."
+   "note": "Exercise 3b, word box: warmth - advanced - capture - emotion - curious - magic - lonely. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e3c",
@@ -1422,7 +1514,8 @@
    "prompt": "Find and write from the passage the sentence that shows: technology replaced many human jobs; Amina's story had emotional impact; machines couldn't copy true human feelings; how the audience reacted to Amina's storytelling.",
    "answer": "Jobs: \"As a result, many jobs in factories, offices, and even creative fields disappeared.\" Emotional impact: \"Parents often said her stories had something special - a deep emotion, a human spark, and a magic no program could imitate.\" Machines and feelings: \"We can copy the words, but we can't restore the passion.\" Audience reaction: \"...it couldn't capture the gasps, smiles, and wide eyes of the children.\"",
    "answer_source": "derived",
-   "note": "Exercise 3c. These sentences are in the passage; the book prints no key."
+   "note": "Exercise 3c. These sentences are in the passage; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l4-e04",
@@ -1436,7 +1529,8 @@
    "prompt": "Think-Pair-Share: which tasks on the list can be done by machines and which must be done by humans, and why? Add one extra task.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Speaking task; more than one answer is right."
+   "note": "Speaking task; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l5-q01",
@@ -1450,7 +1544,8 @@
    "prompt": "Read the text. What type of writing is it?",
    "answer": "A narrative - it is written in the first person about an imagined day in 2050, which is the narrative writing the page then defines.",
    "answer_source": "derived",
-   "note": "Exercise 1. The Writing Tip on the same page defines the type, which settles it."
+   "note": "Exercise 1. The Writing Tip on the same page defines the type, which settles it.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l5-w02",
@@ -1464,7 +1559,8 @@
    "prompt": "Key characteristics of narrative writing: characters; setting; plot (beginning, middle and end, with a problem and resolution); point of view (first or third person); dialog and description; theme or message; emotion and voice.",
    "answer": "The seven characteristics above are the book's own, printed on pp.80-81.",
    "answer_source": "book",
-   "note": "Writing Tip and Key Characteristics boxes."
+   "note": "Writing Tip and Key Characteristics boxes.",
+   "audio_required": false
   },
   {
    "id": "t1-u5-l5-w03",
@@ -1478,7 +1574,38 @@
    "prompt": "Now write your narrative story in about (180 to 200) words imagining your day in 2050. What kind of technology helps you? What do you like or dislike about it?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Writing Task, free writing. The book prints no model answer."
+   "note": "Writing Task, free writing. The book prints no model answer.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u5-l3-rc01",
+   "term": "term1",
+   "unit": 5,
+   "unit_title": "From Muscles to Mindset",
+   "lesson": 3,
+   "lesson_title": "Technology: The Rapid change in",
+   "kind": "passage",
+   "page": 74,
+   "prompt": "Language in Context: The Causative. We use the verbs have/get when we arrange for someone else to do something for us, rather than doing it ourselves. It shows that we cause the action to happen, but we are not the ones doing it. Active causative: have + person + inf. - I had a mechanic repair my car yesterday. get + person + to + inf. - I got a mechanic to repair my car yesterday. Passive form: have/get + object + p.p. - She is getting her eyes checked now. I had my car fixed yesterday. We use the verb make to say that someone or a situation forced someone else to do something - My mother makes Sama tidy her room. We use the verbs let and allow to say that someone has permission to do something - Mr. Nasser sometimes lets Asmaa go for walks. / Mr. Nasser sometimes allows Asmaa to go for walks.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u5-l5-rc01",
+   "term": "term1",
+   "unit": 5,
+   "unit_title": "From Muscles to Mindset",
+   "lesson": 5,
+   "lesson_title": "Life in the Year 2050",
+   "kind": "passage",
+   "page": 80,
+   "prompt": "Writing Tip: Narrative writing is a type of writing that tells a story. It can be real (personal experience) or imagined (fiction), and it usually follows a clear sequence of events.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   }
  ]
 }

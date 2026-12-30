@@ -78,7 +78,14 @@
           gl.hidden = true;
           box.appendChild(gl);
         }
-        var open = it.answer_source === 'none' || it.answer == null || it.answer === '' || it.answer === 'none';
+        /* a reading text, a speaking prompt and anything that needs the unpublished ministry
+           audio are all "no marking" cases, and each says which it is rather than looking broken */
+        var kind = String(it.kind || '');
+        var noMark = it.answer_source === 'none' || it.answer == null || it.answer === '' || it.answer === 'none';
+        var isText = kind === 'passage';
+        var isTalk = kind === 'discussion';
+        var needsAudio = it.audio_required === true;
+        var open = noMark || isText || isTalk || needsAudio;
         var opts = it.options || [];
         var picked = -1, done = false;
 
@@ -103,7 +110,17 @@
         box.appendChild(why);
 
         var foot = el('div', 'fd-s3-foot');
-        if (open) {
+        if (isText) {
+          var body2 = box.querySelector('.fd-rf-qline');
+          if (body2) body2.className = 'fd-s3-text';
+          box.appendChild(el('p', 'fd-s3-open', 'نص للقراءة — مش سؤال'));
+        } else if (needsAudio) {
+          foot.appendChild(el('span', 'fd-s3-open', 'محتاج التسجيل الصوتي — مش منشور'));
+          if (it.note) { why.textContent = it.note; why.hidden = false; }
+        } else if (isTalk) {
+          foot.appendChild(el('span', 'fd-s3-open', 'للنقاش — مفيش إجابة واحدة صح'));
+          if (it.note) { why.textContent = it.note; why.hidden = false; }
+        } else if (open) {
           foot.appendChild(el('span', 'fd-s3-open', 'سؤال مفتوح — مفيش إجابة واحدة صح'));
           if (it.note) { why.textContent = it.note; why.hidden = false; }
         } else if (opts.length) {
@@ -154,7 +171,8 @@
       }
 
       function kindLabel(k) {
-        return ({ exercise: 'تمرين', vocab: 'كلمة', comprehension: 'فهم', writing: 'كتابة', passage: 'قطعة' })[k] || (k || 'سؤال');
+        return ({ exercise: 'تمرين', vocab: 'كلمة', comprehension: 'فهم', writing: 'كتابة',
+          passage: 'نص', discussion: 'نقاش' })[k] || (k || 'سؤال');
       }
 
       /* the file lists the lessons as numbers; the titles live on the items */

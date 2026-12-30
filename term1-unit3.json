@@ -19,12 +19,13 @@
    "unit_title": "Protect Nature, Protect Future",
    "lesson": 1,
    "lesson_title": "Global Climate Justice and Activism",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 37,
    "prompt": "To what extent can global warming affect our world?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start, pair discussion; more than one answer is right."
+   "note": "Before you start, pair discussion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-q02",
@@ -33,12 +34,13 @@
    "unit_title": "Protect Nature, Protect Future",
    "lesson": 1,
    "lesson_title": "Global Climate Justice and Activism",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 37,
    "prompt": "What can we do to stop global warming?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start, pair discussion; more than one answer is right."
+   "note": "Before you start, pair discussion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-p01",
@@ -52,7 +54,8 @@
    "prompt": "Climate change must be seen not only as an environmental crisis but also as a profound issue of global justice. While industrialized nations are largely responsible for the majority of greenhouse gas emissions, it is often low-income and marginalized communities - particularly in the Global South - that bear the brunt of its consequences. These populations might face rising sea levels, long droughts, food shortage, and extreme weather events that threaten their health, and safety. Climate justice emphasizes that we cannot ignore these effects. It calls for fair policies, shared decisions, and cooperation to fix the unequal burdens of climate change. People who cause the least damage must not suffer the most. Youth around the world are actively working to stop climate change, showing great leadership and creativity. One initiative is the \"Youth Climate Lab\" which empowers young innovators to develop solutions for climate challenges, such as creating sustainable energy projects or designing waste reduction programs. Their efforts have resulted in tangible changes, like the implementation of community solar projects and successful recycling campaigns in various regions. At its core, climate justice is about equity, responsibility, and giving a voice to those who are often unheard in global debates. Without justice, there can be no true solution to the climate crisis.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2."
+   "note": "Reading text for exercise 2.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-q2",
@@ -66,10 +69,11 @@
    "prompt": "What is climate justice about?",
    "answer": "It is about equity, responsibility and giving a voice to those often unheard: fair policies, shared decisions and cooperation to fix the unequal burdens of climate change, so that the people who cause the least damage do not suffer the most.",
    "answer_source": "derived",
-   "note": "The question printed under exercise 2; the article answers it directly."
+   "note": "The question printed under exercise 2; the article answers it directly.",
+   "audio_required": false
   },
   {
-   "id": "t1-u3-l1-vibear ",
+   "id": "t1-u3-l1-vibear",
    "term": "term1",
    "unit": 3,
    "unit_title": "Protect Nature, Protect Future",
@@ -82,10 +86,11 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning and marks it formal or informal.",
    "ar": "يتحمل العبء الأكبر",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
-   "id": "t1-u3-l1-vitake ",
+   "id": "t1-u3-l1-vitake",
    "term": "term1",
    "unit": 3,
    "unit_title": "Protect Nature, Protect Future",
@@ -98,7 +103,8 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning and marks it formal or informal.",
    "ar": "يتحمل اللوم والانتقاد",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-vishoul",
@@ -114,10 +120,11 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning and marks it formal or informal.",
    "ar": "يتحمل المسؤولية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
-   "id": "t1-u3-l1-viface ",
+   "id": "t1-u3-l1-viface",
    "term": "term1",
    "unit": 3,
    "unit_title": "Protect Nature, Protect Future",
@@ -130,7 +137,8 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning and marks it formal or informal.",
    "ar": "يواجه العواقب",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-e3a1",
@@ -150,7 +158,8 @@
    ],
    "answer": "immediate and ambitious climate action",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-e3a2",
@@ -170,7 +179,8 @@
    ],
    "answer": "to suffer the worst effects",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-e3b1",
@@ -184,7 +194,8 @@
    "prompt": "Which communities suffer the most from the effects of climate change?",
    "answer": "Low-income and marginalized communities, particularly in the Global South.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The article states it; the book prints no key."
+   "note": "Exercise 3b. The article states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-e3b2",
@@ -198,7 +209,8 @@
    "prompt": "What does the term 'climate justice' emphasize?",
    "answer": "That we cannot ignore these effects: it calls for fair policies, shared decisions and cooperation so that people who cause the least damage do not suffer the most.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The article states it; the book prints no key."
+   "note": "Exercise 3b. The article states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-v3bear",
@@ -214,7 +226,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "يتحمل العبء الأكبر",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-v3gree",
@@ -230,7 +243,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "انبعاثات غازات الدفيئة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-v3marg",
@@ -246,7 +260,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "مجتمعات مهمشة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-v3equi",
@@ -262,7 +277,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "الإنصاف",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l1-e04",
@@ -276,7 +292,8 @@
    "prompt": "In groups, discuss: how can young people in your community take part in the global climate justice movement?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, group discussion; more than one answer is right."
+   "note": "Exercise 4, group discussion; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-q01",
@@ -285,12 +302,13 @@
    "unit_title": "Protect Nature, Protect Future",
    "lesson": 2,
    "lesson_title": "An Interview with a Meteorologist",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 39,
    "prompt": "What kind of weather do we usually experience in Egypt in summer?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal observation and opinion."
+   "note": "Before you start; personal observation and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-q02",
@@ -299,12 +317,13 @@
    "unit_title": "Protect Nature, Protect Future",
    "lesson": 2,
    "lesson_title": "An Interview with a Meteorologist",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 39,
    "prompt": "Have you noticed any unusual weather this year?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal observation and opinion."
+   "note": "Before you start; personal observation and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-q03",
@@ -313,12 +332,13 @@
    "unit_title": "Protect Nature, Protect Future",
    "lesson": 2,
    "lesson_title": "An Interview with a Meteorologist",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 39,
    "prompt": "What do you think the weather would be like if we didn't take action?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal observation and opinion."
+   "note": "Before you start; personal observation and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-q21",
@@ -332,7 +352,8 @@
    "prompt": "What does a meteorologist do?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l2-q22",
@@ -346,7 +367,8 @@
    "prompt": "How far ahead can the weather be predicted?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l2-q23",
@@ -360,7 +382,8 @@
    "prompt": "Has Egypt's weather changed much in the last ten years?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l2-q24",
@@ -374,7 +397,8 @@
    "prompt": "What kind of future weather does Tamer expect for Egypt?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l2-q25",
@@ -388,7 +412,8 @@
    "prompt": "Is Tamer hopeful about climate change?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 2, on the radio interview. The listening script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l2-ex03gap",
@@ -402,7 +427,8 @@
    "prompt": "The book has no exercise 3 on this page: the numbering jumps from 2 to 4. Recorded here so the gap is not mistaken for a missing item.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Book numbering slip, checked on the printed page."
+   "note": "Book numbering slip, checked on the printed page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e41",
@@ -416,7 +442,8 @@
    "prompt": "a very long period of dangerously hot weather",
    "answer": "heat wave",
    "answer_source": "derived",
-   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one."
+   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e42",
@@ -430,7 +457,8 @@
    "prompt": "someone who studies or predicts the weather",
    "answer": "meteorologist",
    "answer_source": "derived",
-   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one."
+   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e43",
@@ -444,7 +472,8 @@
    "prompt": "the prediction of future weather conditions",
    "answer": "forecast",
    "answer_source": "derived",
-   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one."
+   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e44",
@@ -458,7 +487,8 @@
    "prompt": "a weather condition that is unusually strong, dangerous, or destructive",
    "answer": "extreme weather",
    "answer_source": "derived",
-   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one."
+   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e45",
@@ -472,7 +502,8 @@
    "prompt": "very hot",
    "answer": "scorching",
    "answer_source": "derived",
-   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one."
+   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e46",
@@ -486,7 +517,8 @@
    "prompt": "expecting a bad or negative outcome",
    "answer": "pessimistic",
    "answer_source": "derived",
-   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one."
+   "note": "Exercise 4, write the word in front of its definition. The words are in the exercise 5 box on the same page, and each definition matches exactly one.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e51",
@@ -500,7 +532,8 @@
    "prompt": "The ............. predicted thunderstorms across the northern region.",
    "answer": "meteorologist",
    "answer_source": "derived",
-   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence."
+   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e52",
@@ -514,7 +547,8 @@
    "prompt": "It's absolutely ............. today - don't forget sunscreen and water!",
    "answer": "scorching",
    "answer_source": "derived",
-   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence."
+   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e53",
@@ -528,7 +562,8 @@
    "prompt": "The country experienced a deadly ............. that lasted for two weeks.",
    "answer": "heat wave",
    "answer_source": "derived",
-   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence."
+   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e54",
@@ -542,7 +577,8 @@
    "prompt": "Floods, hurricanes, and sandstorms are all examples of ............. .",
    "answer": "extreme weather",
    "answer_source": "derived",
-   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence."
+   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e55",
@@ -556,7 +592,8 @@
    "prompt": "According to the five-day ............. , temperatures will remain high.",
    "answer": "forecast",
    "answer_source": "derived",
-   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence."
+   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e56",
@@ -570,7 +607,8 @@
    "prompt": "Some scientists feel ............. about the future of our climate.",
    "answer": "pessimistic",
    "answer_source": "derived",
-   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence."
+   "note": "Exercise 5, word box: pessimistic - meteorologist - forecast - scorching - heat wave - extreme weather. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l2-e06",
@@ -584,7 +622,8 @@
    "prompt": "In pairs, discuss: do you agree with Tamer's view on climate change in Egypt? What might happen if the government doesn't act?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 6, speaking; more than one answer is right."
+   "note": "Exercise 6, speaking; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-q11",
@@ -598,7 +637,8 @@
    "prompt": "Why are coastal cities like Alexandria at risk?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-q12",
@@ -612,7 +652,8 @@
    "prompt": "What do scientists emphasize about sea levels?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-q13",
@@ -626,7 +667,8 @@
    "prompt": "What problems do families and shop owners face?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-q14",
@@ -640,7 +682,8 @@
    "prompt": "How can the state protect coastal areas?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-q15",
@@ -654,7 +697,8 @@
    "prompt": "What can citizens do to help?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text."
+   "note": "Exercise 1.1, on the listening. The script is not printed, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e1f1",
@@ -668,7 +712,8 @@
    "prompt": "Rising sea levels can cause serious ............. in coastal cities.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e1f2",
@@ -682,7 +727,8 @@
    "prompt": "Families in Alexandria worry about ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e1f3",
@@ -696,7 +742,8 @@
    "prompt": "Fishermen explain that the sea is ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e1f4",
@@ -710,7 +757,8 @@
    "prompt": "Governments can build stronger ............. walls.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 1.2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e1t1",
@@ -728,7 +776,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 1.3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e1t2",
@@ -746,7 +795,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 1.3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e1t3",
@@ -764,7 +814,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1.3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 1.3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u3-l3-e31",
@@ -778,7 +829,8 @@
    "prompt": "She ............. be at home; her lights are off.",
    "answer": "can't",
    "answer_source": "derived",
-   "note": "Exercise 3, present deduction. Fixed by the deduction table printed on the same page and the clue in each sentence."
+   "note": "Exercise 3, present deduction. Fixed by the deduction table printed on the same page and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e32",
@@ -792,7 +844,8 @@
    "prompt": "They ............. be tired after walking all day in the heat.",
    "answer": "must",
    "answer_source": "derived",
-   "note": "Exercise 3, present deduction. Fixed by the deduction table printed on the same page and the clue in each sentence."
+   "note": "Exercise 3, present deduction. Fixed by the deduction table printed on the same page and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e33",
@@ -806,7 +859,8 @@
    "prompt": "This ............. be the right place; the map shows we're still far away.",
    "answer": "can't",
    "answer_source": "derived",
-   "note": "Exercise 3, present deduction. Fixed by the deduction table printed on the same page and the clue in each sentence."
+   "note": "Exercise 3, present deduction. Fixed by the deduction table printed on the same page and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e41",
@@ -820,7 +874,8 @@
    "prompt": "The streets are flooded. There ............. been a heavy storm last night.",
    "answer": "must have",
    "answer_source": "derived",
-   "note": "Exercise 4, past deduction. Fixed by the deduction table printed on the same page."
+   "note": "Exercise 4, past deduction. Fixed by the deduction table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e42",
@@ -834,7 +889,8 @@
    "prompt": "They ............. heard the announcement - they didn't show up.",
    "answer": "can't have",
    "answer_source": "derived",
-   "note": "Exercise 4, past deduction. Fixed by the deduction table printed on the same page."
+   "note": "Exercise 4, past deduction. Fixed by the deduction table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e43",
@@ -848,7 +904,8 @@
    "prompt": "She ............. forgotten about the meeting. It's likely.",
    "answer": "must have",
    "answer_source": "derived",
-   "note": "Exercise 4, past deduction. Fixed by the deduction table printed on the same page."
+   "note": "Exercise 4, past deduction. Fixed by the deduction table printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e51",
@@ -862,7 +919,8 @@
    "prompt": "Many people in poor regions ............. (not cause) climate change, but they suffer the most.",
    "answer": "can't have caused",
    "answer_source": "derived",
-   "note": "Exercise 5, modal verbs of deduction. The first two are fixed by the clues in the sentence; the third admits must, may or might, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, modal verbs of deduction. The first two are fixed by the clues in the sentence; the third admits must, may or might, so it is left unanswered rather than guessed.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e52",
@@ -876,7 +934,8 @@
    "prompt": "That community ............. (experience) serious flooding after last week hurricane.",
    "answer": "must have experienced",
    "answer_source": "derived",
-   "note": "Exercise 5, modal verbs of deduction. The first two are fixed by the clues in the sentence; the third admits must, may or might, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, modal verbs of deduction. The first two are fixed by the clues in the sentence; the third admits must, may or might, so it is left unanswered rather than guessed.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e53",
@@ -890,7 +949,8 @@
    "prompt": "Activists ............. (feel) frustrated when leaders ignore their demands.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, modal verbs of deduction. The first two are fixed by the clues in the sentence; the third admits must, may or might, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, modal verbs of deduction. The first two are fixed by the clues in the sentence; the third admits must, may or might, so it is left unanswered rather than guessed.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e61",
@@ -904,7 +964,8 @@
    "prompt": "You look tired. You ............. (go) to bed earlier.",
    "answer": "should go",
    "answer_source": "derived",
-   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page."
+   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e62",
@@ -918,7 +979,8 @@
    "prompt": "We ............. (help) him when he asked for support.",
    "answer": "should have helped",
    "answer_source": "derived",
-   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page."
+   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e63",
@@ -932,7 +994,8 @@
    "prompt": "It was raining. You ............. (take) an umbrella.",
    "answer": "should have taken",
    "answer_source": "derived",
-   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page."
+   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e64",
@@ -946,7 +1009,8 @@
    "prompt": "She ............. (listen) to her teacher more carefully.",
    "answer": "should have listened",
    "answer_source": "derived",
-   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page."
+   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e65",
@@ -960,7 +1024,8 @@
    "prompt": "You ............. (eat) more vegetables. They're good for you.",
    "answer": "should eat",
    "answer_source": "derived",
-   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page."
+   "note": "Exercise 6, should or should have. Fixed by the rule printed on the same page.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e71",
@@ -980,7 +1045,8 @@
    ],
    "answer": "must",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e72",
@@ -1000,7 +1066,8 @@
    ],
    "answer": "must",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e73",
@@ -1020,7 +1087,8 @@
    ],
    "answer": "must",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e74",
@@ -1040,7 +1108,8 @@
    ],
    "answer": "must",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e75",
@@ -1060,7 +1129,8 @@
    ],
    "answer": "must",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e76",
@@ -1080,7 +1150,8 @@
    ],
    "answer": "can't",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e77",
@@ -1100,7 +1171,8 @@
    ],
    "answer": "must have",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-e78",
@@ -1120,7 +1192,8 @@
    ],
    "answer": "must have",
    "answer_source": "derived",
-   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence."
+   "note": "Exercise 7. Fixed by the deduction table on p.42 and the clue in each sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l3-w08",
@@ -1134,7 +1207,8 @@
    "prompt": "Write a descriptive essay of (180-200) words on what could happen if countries didn't take urgent precautions to solve climate problems.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 8, free writing. The book prints no model answer."
+   "note": "Exercise 8, free writing. The book prints no model answer.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-q01",
@@ -1143,12 +1217,13 @@
    "unit_title": "Protect Nature, Protect Future",
    "lesson": 4,
    "lesson_title": "Global Climate",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 44,
    "prompt": "Can you name any cities near the sea? What problems might they face if the sea level rises?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal knowledge and opinion."
+   "note": "Before you start; personal knowledge and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-q02",
@@ -1157,12 +1232,13 @@
    "unit_title": "Protect Nature, Protect Future",
    "lesson": 4,
    "lesson_title": "Global Climate",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 44,
    "prompt": "What are some ways people could protect cities from flooding?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal knowledge and opinion."
+   "note": "Before you start; personal knowledge and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-p01",
@@ -1173,10 +1249,11 @@
    "lesson_title": "Global Climate",
    "kind": "passage",
    "page": 44,
-   "prompt": "Global Climate — Scientific data indicate that global sea level in 2016 was approximately 82 mm higher than the 1983 average. Projections suggest a potential rise of 0.2 to 2 meters by 2100. This trend is accompanied by a documented increase in the frequency of coastal flooding in numerous regions compared to mid-20th-century levels. The phenomenon is primarily driven by two connected mechanisms: (1) the accelerated melting of glaciers and ice sheets due to rising global temperatures, which has become the dominant contributor to sea level rise over the past decade; (2) thermal expansion of seawater as ocean temperatures increase. These processes are expected to intensify under current climate change scenarios. The implications are severe, with an estimated 275 million people currently residing in low-lying coastal zones exposed to floods. Notably, the majority of the world's megacities are situated in coastal areas, including several major European urban centers facing significant flood risks. Climate migration models predict large population shift in coming decades. While international climate agreements aim to mitigate greenhouse gas emissions, their potential to slow sea level rise remains uncertain. Consequently, adaptation strategies are becoming increasingly critical. Innovative engineering solutions, such as amphibious architecture and large-scale coastal defense systems, are being implemented in flood-prone regions. These measures demonstrate the growing recognition that both modification and adaptation will be essential to address this pressing global challenge.",
+   "prompt": "Scientific data indicate that global sea level in 2016 was approximately 82 mm higher than the 1983 average. Projections suggest a potential rise of 0.2 to 2 meters by 2100. This trend is accompanied by a documented increase in the frequency of coastal flooding in numerous regions compared to mid-20th-century levels. The phenomenon is primarily driven by two connected mechanisms: (1) the accelerated melting of glaciers and ice sheets due to rising global temperatures, which has become the dominant contributor to sea level rise over the past decade; (2) thermal expansion of seawater as ocean temperatures increase. These processes are expected to intensify under current climate change scenarios. The implications are severe, with an estimated 275 million people currently residing in low-lying coastal zones exposed to floods. Notably, the majority of the world's megacities are situated in coastal areas, including several major European urban centers facing significant flood risks. Climate migration models predict large population shift in coming decades. While international climate agreements aim to mitigate greenhouse gas emissions, their potential to slow sea level rise remains uncertain. Consequently, adaptation strategies are becoming increasingly critical. Innovative engineering solutions, such as amphibious architecture and large-scale coastal defense systems, are being implemented in flood-prone regions. These measures demonstrate the growing recognition that both modification and adaptation will be essential to address this pressing global challenge.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2."
+   "note": "Reading text for exercise 2.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-q31",
@@ -1190,7 +1267,8 @@
    "prompt": "What were the two primary factors contributing to global sea level rise as identified in the text?",
    "answer": "The accelerated melting of glaciers and ice sheets due to rising global temperatures, and the thermal expansion of seawater as ocean temperatures increase.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-q32",
@@ -1204,7 +1282,8 @@
    "prompt": "How much higher was global sea level in 2016 compared to the 1983 average?",
    "answer": "Approximately 82 mm higher.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-q33",
@@ -1218,7 +1297,8 @@
    "prompt": "Why is thermal expansion of seawater a significant factor in rising sea levels?",
    "answer": "Because as ocean temperatures increase, seawater expands, which raises the sea level.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The text states it; the book prints no key."
+   "note": "Exercise 3a. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3b1",
@@ -1236,7 +1316,8 @@
    ],
    "answer": "True",
    "answer_source": "derived",
-   "note": "Exercise 3b. The text states it; the book prints no key."
+   "note": "Exercise 3b. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3b2",
@@ -1254,7 +1335,8 @@
    ],
    "answer": "False",
    "answer_source": "derived",
-   "note": "Exercise 3b. The text states it; the book prints no key."
+   "note": "Exercise 3b. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3b3",
@@ -1272,7 +1354,8 @@
    ],
    "answer": "False",
    "answer_source": "derived",
-   "note": "Exercise 3b. The text states it; the book prints no key."
+   "note": "Exercise 3b. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3b4",
@@ -1290,7 +1373,8 @@
    ],
    "answer": "True",
    "answer_source": "derived",
-   "note": "Exercise 3b. The text states it; the book prints no key."
+   "note": "Exercise 3b. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3b5",
@@ -1308,7 +1392,8 @@
    ],
    "answer": "True",
    "answer_source": "derived",
-   "note": "Exercise 3b. The text states it; the book prints no key."
+   "note": "Exercise 3b. The text states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3c1",
@@ -1322,7 +1407,8 @@
    "prompt": "Building the bridge was a ............. project that took five years to finish.",
    "answer": "large-scale",
    "answer_source": "derived",
-   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence."
+   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3c2",
@@ -1336,7 +1422,8 @@
    "prompt": "The scientist explained the strange natural ............. to the students.",
    "answer": "phenomenon",
    "answer_source": "derived",
-   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence."
+   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3c3",
@@ -1350,7 +1437,8 @@
    "prompt": "Climate change may cause the ............. of millions of people to safer areas.",
    "answer": "migration",
    "answer_source": "derived",
-   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence."
+   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3c4",
@@ -1364,7 +1452,8 @@
    "prompt": "The young athlete has the ............. to become a world champion.",
    "answer": "potential",
    "answer_source": "derived",
-   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence."
+   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3c5",
@@ -1378,7 +1467,8 @@
    "prompt": "The red light on the machine ............. that it is not working properly.",
    "answer": "indicates",
    "answer_source": "derived",
-   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence."
+   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3c6",
@@ -1392,7 +1482,8 @@
    "prompt": "The teacher ............. the students on their trip.",
    "answer": "accompanied",
    "answer_source": "derived",
-   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence."
+   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l4-e3c7",
@@ -1406,7 +1497,8 @@
    "prompt": "The company plans an ............. of its offices to hire more employees.",
    "answer": "expansion",
    "answer_source": "derived",
-   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence."
+   "note": "Exercise 3c, word box: accompanied - potential - migration - large-scale - expansion - indicates - phenomenon. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l5-w01",
@@ -1420,7 +1512,8 @@
    "prompt": "Characteristics of persuasive writing: 1 clear opinion or point of view; 2 strong reasons and evidence; 3 emotional appeal; 4 persuasive language (must, should, need to, important, urgent, we all know, clearly, obviously, rhetorical questions); 5 call to action.",
    "answer": "The five characteristics above are the book's own, printed in the Writing Tip box.",
    "answer_source": "book",
-   "note": "Writing Tip, used by exercise 1."
+   "note": "Writing Tip, used by exercise 1.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l5-e01",
@@ -1434,7 +1527,8 @@
    "prompt": "Read the article and put the number of the characteristic in each of the five brackets.",
    "answer": "1 clear opinion (the opening paragraph), 2 emotional appeal, 3 strong reasons and evidence, 4 persuasive language, 5 call to action, in the order the characteristics are listed in the Writing Tip box.",
    "answer_source": "derived",
-   "note": "Exercise 1. The five brackets follow the article's five moves and the box lists the characteristics in the same order; the book prints no key."
+   "note": "Exercise 1. The five brackets follow the article's five moves and the box lists the characteristics in the same order; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u3-l5-w02",
@@ -1448,7 +1542,68 @@
    "prompt": "Write a persuasive essay of (180-200) words on \"Small Actions, Big Impact\".",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, free writing. The book prints no model answer."
+   "note": "Exercise 2, free writing. The book prints no model answer.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u3-l1-rc01",
+   "term": "term1",
+   "unit": 3,
+   "unit_title": "Protect Nature, Protect Future",
+   "lesson": 1,
+   "lesson_title": "Global Climate Justice and Activism",
+   "kind": "passage",
+   "page": 38,
+   "prompt": "Tip: Compound Nouns. A compound noun is made of two nouns used together to form one word. The first noun describes the second noun. Examples: climate change, greenhouse gas, carbon footprint, energy efficiency, rainfall pattern.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u3-l1-rc02",
+   "term": "term1",
+   "unit": 3,
+   "unit_title": "Protect Nature, Protect Future",
+   "lesson": 1,
+   "lesson_title": "Global Climate Justice and Activism",
+   "kind": "passage",
+   "page": 38,
+   "prompt": "Reading Tip: Identify the Main Idea of Each Paragraph. As you read: summarize each paragraph in one sentence. Watch for Cause & Effect Relationships - climate justice texts often explain who caused the problem (industrialized nations), who suffers the most (low-income / marginalized communities), and use connectors like \"while\", \"even though\", \"as a result\", \"so\".",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u3-l3-rc01",
+   "term": "term1",
+   "unit": 3,
+   "unit_title": "Protect Nature, Protect Future",
+   "lesson": 3,
+   "lesson_title": "Coastal Climate Change and Cities",
+   "kind": "passage",
+   "page": 42,
+   "prompt": "Language in Context: Modal Verbs. We use the modal verbs below to express how sure we are about something - what we think is true or guess might be true, either in the present or past. 1. Present Deduction: must + base verb = 95-100% sure it's true; may / could + base verb = 50% possibility; might + base verb = 30% possibility; can't + base verb = 95-100% sure it's NOT true. 2. Past Deduction: must have + past participle = we are near certain it happened; may have + past participle = we are uncertain it happened; might have + past participle = we are very uncertain it happened; can't have + past participle = we are certain it did not happen. 3. Blame or regret: should have + past participle, shouldn't have + p.p. e.g. You should have finished this task 3 hours ago.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u3-l5-rc01",
+   "term": "term1",
+   "unit": 3,
+   "unit_title": "Protect Nature, Protect Future",
+   "lesson": 5,
+   "lesson_title": "How to Help Our Environment",
+   "kind": "passage",
+   "page": 46,
+   "prompt": "Writing Tip: Use Persuasive Writing if you want to convince the reader to take action, share your opinion and support it with reasons and evidence. Key characteristics: 1. Clear Opinion or Point of View. 2. Strong Reasons and Evidence - reasons, facts, examples, or statistics. 3. Emotional Appeal - words that make the reader feel something, like fear, hope, guilt, or pride. 4. Persuasive Language - words like must, should, need to, important, urgent, we all know, clearly, obviously; rhetorical questions such as \"What will happen if we do nothing?\". 5. Call to Action - tells the reader what they should do after reading.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   }
  ]
 }

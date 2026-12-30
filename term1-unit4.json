@@ -19,12 +19,13 @@
    "unit_title": "Marine Life",
    "lesson": 1,
    "lesson_title": "A Colorful Underwater City",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 56,
    "prompt": "Have you ever seen a coral reef in real life or in photos or videos? What did it look like?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-q02",
@@ -33,12 +34,13 @@
    "unit_title": "Marine Life",
    "lesson": 1,
    "lesson_title": "A Colorful Underwater City",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 56,
    "prompt": "Why do you think coral reefs are often called \"underwater cities\"?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-p01",
@@ -49,10 +51,11 @@
    "lesson_title": "A Colorful Underwater City",
    "kind": "passage",
    "page": 56,
-   "prompt": "Coral Reefs — Beneath the surface of the warm, crystal-clear ocean lies a breathtaking world known as the coral reef. Often called a \"colorful underwater city,\" the reef is home to thousands of marine species, from graceful sea turtles to tiny, brightly-colored fish. These ecosystems are incredibly diverse and provide essential shelter, food, and protection for ocean life. Coral reefs grow slowly over thousands of years, but they are surprisingly fragile. Pollution, climate change, and destructive fishing practices pose serious threats to these natural wonders. When conditions are poor, corals bleach, losing their vivid colors, and becoming lifeless. In contrast, a healthy reef is alive with motion and brilliant colors. Marine biologists work tirelessly to protect coral reefs. Their efforts include educating communities and promoting eco-friendly tourism. As the saying goes, \"a stitch in time saves nine\" - acting early can prevent long-term damage. We must act now, before the reefs become a thing of the past. Some people may underestimate the importance of coral reefs, but they are priceless. They not only support marine life, but also protect coastal areas from storms and erosion. With renewed effort and widespread awareness, we can help these underwater cities recover and thrive again. Every little action makes a difference - because in the ocean, everything is connected.",
+   "prompt": "Beneath the surface of the warm, crystal-clear ocean lies a breathtaking world known as the coral reef. Often called a \"colorful underwater city,\" the reef is home to thousands of marine species, from graceful sea turtles to tiny, brightly-colored fish. These ecosystems are incredibly diverse and provide essential shelter, food, and protection for ocean life. Coral reefs grow slowly over thousands of years, but they are surprisingly fragile. Pollution, climate change, and destructive fishing practices pose serious threats to these natural wonders. When conditions are poor, corals bleach, losing their vivid colors, and becoming lifeless. In contrast, a healthy reef is alive with motion and brilliant colors. Marine biologists work tirelessly to protect coral reefs. Their efforts include educating communities and promoting eco-friendly tourism. As the saying goes, \"a stitch in time saves nine\" - acting early can prevent long-term damage. We must act now, before the reefs become a thing of the past. Some people may underestimate the importance of coral reefs, but they are priceless. They not only support marine life, but also protect coastal areas from storms and erosion. With renewed effort and widespread awareness, we can help these underwater cities recover and thrive again. Every little action makes a difference - because in the ocean, everything is connected.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2."
+   "note": "Reading text for exercise 2.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-q2",
@@ -66,10 +69,11 @@
    "prompt": "What major threats are coral reefs facing today?",
    "answer": "Pollution, climate change and destructive fishing practices.",
    "answer_source": "derived",
-   "note": "The question printed under exercise 2; the article states it."
+   "note": "The question printed under exercise 2; the article states it.",
+   "audio_required": false
   },
   {
-   "id": "t1-u4-l1-via sti",
+   "id": "t1-u4-l1-viasti",
    "term": "term1",
    "unit": 4,
    "unit_title": "Marine Life",
@@ -82,10 +86,11 @@
    "answer_source": "book",
    "note": "Idioms Tip box; the book prints this meaning.",
    "ar": "درهم وقاية خير من قنطار علاج",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
-   "id": "t1-u4-l1-via thi",
+   "id": "t1-u4-l1-viathi",
    "term": "term1",
    "unit": 4,
    "unit_title": "Marine Life",
@@ -98,7 +103,8 @@
    "answer_source": "book",
    "note": "Idioms Tip box; the book prints this meaning.",
    "ar": "شيء من الماضي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-q31",
@@ -112,7 +118,8 @@
    "prompt": "Why are coral reefs important to both marine life and humans?",
    "answer": "They shelter, feed and protect ocean life, and they protect coastal areas from storms and erosion.",
    "answer_source": "derived",
-   "note": "Exercise 3. The article states it; the book prints no key."
+   "note": "Exercise 3. The article states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-q32",
@@ -126,7 +133,8 @@
    "prompt": "What are the main threats to coral reefs mentioned in the text?",
    "answer": "Pollution, climate change and destructive fishing practices.",
    "answer_source": "derived",
-   "note": "Exercise 3. The article states it; the book prints no key."
+   "note": "Exercise 3. The article states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-q33",
@@ -140,7 +148,8 @@
    "prompt": "The article says, \"a stitch in time saves nine.\" What does this idiom mean in the context of protecting coral reefs?",
    "answer": "That acting early prevents long-term damage - fixing the problem now is cheaper than repairing it later.",
    "answer_source": "derived",
-   "note": "Exercise 3. The article states it; the book prints no key."
+   "note": "Exercise 3. The article states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-q34",
@@ -154,7 +163,8 @@
    "prompt": "What actions can people take to help coral reefs survive and recover?",
    "answer": "Educating communities, promoting eco-friendly tourism, and acting early with widespread awareness.",
    "answer_source": "derived",
-   "note": "Exercise 3. The article states it; the book prints no key."
+   "note": "Exercise 3. The article states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-e41",
@@ -168,7 +178,8 @@
    "prompt": "Some marine ecosystems are extremely ............. and can be damaged easily.",
    "answer": "fragile",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-e42",
@@ -182,7 +193,8 @@
    "prompt": "Sea turtles can only ............. in clean waters with plenty of food sources.",
    "answer": "thrive",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-e43",
@@ -196,7 +208,8 @@
    "prompt": "Rising sea levels and strong waves can cause severe coastal ............. over time.",
    "answer": "erosion",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-e44",
@@ -210,7 +223,8 @@
    "prompt": "Coral reefs are home to many fish whose ............. colours attract divers from around the world.",
    "answer": "vivid",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-e45",
@@ -224,7 +238,8 @@
    "prompt": "The sun ............. the old wooden fence a pale gray.",
    "answer": "bleached",
    "answer_source": "derived",
-   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence."
+   "note": "Exercise 4, word box: vivid - fragile - erosion - thrive - bleached. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l1-e05",
@@ -238,7 +253,8 @@
    "prompt": "Discuss the advantages and disadvantages of tourism in the Red Sea, and suggest solutions to protect the environment while supporting tourism.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, speaking; more than one answer is right."
+   "note": "Exercise 5, speaking; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-q01",
@@ -247,12 +263,13 @@
    "unit_title": "Marine Life",
    "lesson": 2,
    "lesson_title": "The Ocean's Gentle Giants",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 58,
    "prompt": "What do you know about whales? Name two facts about these ocean animals.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal knowledge and opinion."
+   "note": "Before you start; personal knowledge and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-q02",
@@ -261,12 +278,13 @@
    "unit_title": "Marine Life",
    "lesson": 2,
    "lesson_title": "The Ocean's Gentle Giants",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 58,
    "prompt": "Why do you think whales might be in danger? What human activities could harm them?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal knowledge and opinion."
+   "note": "Before you start; personal knowledge and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-q2",
@@ -280,7 +298,8 @@
    "prompt": "Listen to the Podcast Clip on \"Saving the Whales\". What are the human-made dangers that threaten whales?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the podcast. The script is not printed in the book, so the answer cannot be proved from the text."
+   "note": "Exercise 2, on the podcast. The script is not printed in the book, so the answer cannot be proved from the text.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-e31",
@@ -298,7 +317,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-e32",
@@ -316,7 +336,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-e33",
@@ -334,7 +355,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the podcast. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-v4haun",
@@ -350,7 +372,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "عالق في الذهن",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-v4stru",
@@ -366,7 +389,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "يكابد ويحاول بجهد",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-v4disr",
@@ -382,7 +406,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "يعطّل ويقطع",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-v4haza",
@@ -398,7 +423,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "خطر",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-v4dedi",
@@ -414,7 +440,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "مخلص متفانٍ",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-v4non-",
@@ -430,7 +457,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "غير جراحي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-v4enta",
@@ -446,7 +474,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "متشابك",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-v4magn",
@@ -462,7 +491,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one. Column B prints nine meanings for eight words, a book slip recorded here rather than corrected.",
    "ar": "رائع ومهيب",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-e51",
@@ -476,7 +506,8 @@
    "prompt": "Whales are some of the ocean's most ............. creatures, known for their haunting songs and massive size.",
    "answer": "magnificent",
    "answer_source": "derived",
-   "note": "Exercise 5, fill in with words from the text. The word is fixed by the sentence."
+   "note": "Exercise 5, fill in with words from the text. The word is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-e52",
@@ -490,7 +521,8 @@
    "prompt": "Noisy ship traffic disrupts their ............. , while deadly fishing nets trap them accidentally.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The podcast script is not printed and more than one word fits this gap, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The podcast script is not printed and more than one word fits this gap, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-e53",
@@ -504,7 +536,8 @@
    "prompt": "Dedicated scientists are working ............. to protect whales using non-invasive drones.",
    "answer": "dedicated",
    "answer_source": "derived",
-   "note": "Exercise 5, fill in with words from the text. The word is fixed by the sentence."
+   "note": "Exercise 5, fill in with words from the text. The word is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l2-e54",
@@ -518,7 +551,8 @@
    "prompt": "Whales play a ............. role in our ecosystem, and their survival ensures healthier oceans for all.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The podcast script is not printed and more than one word fits this gap, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The podcast script is not printed and more than one word fits this gap, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l2-e06",
@@ -532,7 +566,8 @@
    "prompt": "Work in pairs or small groups. Discuss the human-made dangers whales face today (plastic pollution, oil spills, ship strikes, noise pollution), which is most serious and why, what people and governments can do, how awareness campaigns help, and whether technology can help.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 6, speaking; more than one answer is right."
+   "note": "Exercise 6, speaking; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-q11",
@@ -546,7 +581,8 @@
    "prompt": "What makes the underwater world mysterious?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-q12",
@@ -560,7 +596,8 @@
    "prompt": "How do dolphins and whales communicate?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-q13",
@@ -574,7 +611,8 @@
    "prompt": "What dangers are affecting marine life?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-q14",
@@ -588,7 +626,8 @@
    "prompt": "What actions are taken to protect oceans?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-q15",
@@ -602,7 +641,8 @@
    "prompt": "Why is cooperation important to save the seas?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e21",
@@ -616,7 +656,8 @@
    "prompt": "The underwater world is full of beauty and ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e22",
@@ -630,7 +671,8 @@
    "prompt": "Dolphins communicate with ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e23",
@@ -644,7 +686,8 @@
    "prompt": "Some deep-sea creatures produce their own ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e24",
@@ -658,7 +701,8 @@
    "prompt": "Coral reefs are in danger because of ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e25",
@@ -672,7 +716,8 @@
    "prompt": "People can help by reducing ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e31",
@@ -690,7 +735,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e32",
@@ -708,7 +754,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e33",
@@ -726,7 +773,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e34",
@@ -744,7 +792,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u4-l3-e4a1",
@@ -758,7 +807,8 @@
    "prompt": "The journey took ten hours. It was a ............. journey. (ten / hour)",
    "answer": "ten-hour",
    "answer_source": "derived",
-   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60."
+   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4a2",
@@ -772,7 +822,8 @@
    "prompt": "She has a very open mind. She is a very ............. person. (open / mind)",
    "answer": "open-minded",
    "answer_source": "derived",
-   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60."
+   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4a3",
@@ -786,7 +837,8 @@
    "prompt": "They offered me a job that was full time. They offered me a ............. job. (full / time)",
    "answer": "full-time",
    "answer_source": "derived",
-   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60."
+   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4a4",
@@ -800,7 +852,8 @@
    "prompt": "He is known all over the world. He is a ............. scientist. (world / famous)",
    "answer": "world-famous",
    "answer_source": "derived",
-   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60."
+   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4a5",
@@ -814,7 +867,8 @@
    "prompt": "My grandmother is nearly seventy years old. My ............. grandmother still loves hiking. (seventy / year / old)",
    "answer": "seventy-year-old",
    "answer_source": "derived",
-   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60."
+   "note": "Exercise 4a, rewrite with a compound adjective. Fixed by the compound-adjective rules printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4b1",
@@ -833,7 +887,8 @@
    ],
    "answer": "crystal clear",
    "answer_source": "derived",
-   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60."
+   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4b2",
@@ -852,7 +907,8 @@
    ],
    "answer": "colorful",
    "answer_source": "derived",
-   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60."
+   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4b3",
@@ -871,7 +927,8 @@
    ],
    "answer": "slow-moving",
    "answer_source": "derived",
-   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60."
+   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4b4",
@@ -890,7 +947,8 @@
    ],
    "answer": "breathtaking",
    "answer_source": "derived",
-   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60."
+   "note": "Exercise 4b. Fixed by the adjective forms printed on p.60.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4c1",
@@ -904,7 +962,8 @@
    "prompt": "The movie lasted for two hours.",
    "answer": "It was a two-hour movie.",
    "answer_source": "derived",
-   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident)."
+   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident).",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4c2",
@@ -918,7 +977,8 @@
    "prompt": "The shirt is easy to wear.",
    "answer": "It is an easy-to-wear shirt.",
    "answer_source": "derived",
-   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident)."
+   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident).",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4c3",
@@ -932,7 +992,8 @@
    "prompt": "The man is known all over the world.",
    "answer": "He is a world-famous man.",
    "answer_source": "derived",
-   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident)."
+   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident).",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4c4",
@@ -946,7 +1007,8 @@
    "prompt": "She has blue eyes.",
    "answer": "She is a blue-eyed girl.",
    "answer_source": "derived",
-   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident)."
+   "note": "Exercise 4c, rewrite with a compound adjective. The book gives one worked example (self-confident).",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4d1",
@@ -960,7 +1022,8 @@
    "prompt": "The children at the party were very ............. and listened to the rules.",
    "answer": "well-behaved",
    "answer_source": "derived",
-   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence."
+   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4d2",
@@ -974,7 +1037,8 @@
    "prompt": "My grandma loves to wear ............. dresses from 1970.",
    "answer": "old-fashioned",
    "answer_source": "derived",
-   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence."
+   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4d3",
@@ -988,7 +1052,8 @@
    "prompt": "The city is so ............. that there's always traffic.",
    "answer": "densely-populated",
    "answer_source": "derived",
-   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence."
+   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4d4",
@@ -1002,7 +1067,8 @@
    "prompt": "Writing a research paper is a ............. task that takes a lot of time and effort.",
    "answer": "time-consuming",
    "answer_source": "derived",
-   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence."
+   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4d5",
@@ -1016,7 +1082,8 @@
    "prompt": "We bought a ............. car that had a unique color.",
    "answer": "brand-new",
    "answer_source": "derived",
-   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence."
+   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e4d6",
@@ -1030,7 +1097,8 @@
    "prompt": "The battery in my phone is ............. , so it rarely needs to be charged.",
    "answer": "long-lasting",
    "answer_source": "derived",
-   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence."
+   "note": "Exercise 4d, word box: well-behaved - time-consuming - densely-populated - brand-new - old-fashioned - long-lasting. Each gap is fixed by the sentence.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l3-e05",
@@ -1044,7 +1112,8 @@
    "prompt": "Students act as a fussy customer and a persuasive waiter at a restaurant: the customer uses adjectives to complain, the waiter reassures with positive adjectives.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, role-play; more than one answer is right."
+   "note": "Exercise 5, role-play; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q01",
@@ -1053,12 +1122,13 @@
    "unit_title": "Marine Life",
    "lesson": 4,
    "lesson_title": "Into the Depth of the Ocean",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 63,
    "prompt": "What kinds of creatures do you think live deep in the ocean where there is no sunlight?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion and prediction."
+   "note": "Before you start; opinion and prediction.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q02",
@@ -1067,12 +1137,13 @@
    "unit_title": "Marine Life",
    "lesson": 4,
    "lesson_title": "Into the Depth of the Ocean",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 63,
    "prompt": "How might these creatures be different from animals that live near the surface?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion and prediction."
+   "note": "Before you start; opinion and prediction.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q03",
@@ -1081,12 +1152,13 @@
    "unit_title": "Marine Life",
    "lesson": 4,
    "lesson_title": "Into the Depth of the Ocean",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 63,
    "prompt": "If humans could explore the deep ocean easily, how might this affect the creatures that live there?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; opinion and prediction."
+   "note": "Before you start; opinion and prediction.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-p01",
@@ -1097,10 +1169,11 @@
    "lesson_title": "Into the Depth of the Ocean",
    "kind": "passage",
    "page": 63,
-   "prompt": "Into the Depth of the Ocean — The ocean is home to a wide variety of amazing creatures. Some are deep-sea animals that live in complete darkness, using glow-producing organs to attract prey. Others, like dolphins, are intelligent and social, often seen diving through the waves in coordinated groups. Sharks have an unbelievable sense of smell and can detect a single drop of blood from miles away. Despite their reputation, most sharks are not dangerous to humans. In fact, many species are endangered because of overfishing and pollution. Coral reefs are another awe-inspiring part of marine life. These colorful underwater ecosystems are built by tiny animals called coral polyps. They support thousands of marine species and are often referred to as the \"rainforests of the sea.\" Sadly, rising sea temperatures and human activities have caused coral bleaching, putting these habitats at risk. Sea turtles are known for their long-distance migrations and their strong connection to the beach where they were born. After hatching, baby turtles face a hard-to-survive journey to the sea. Many do not make it. Marine biologists work hard to protect the ocean. They study fast-changing environments and create awareness about conservation. Protecting marine life is not just important - it's life-saving. It's clear that we cannot afford to underestimate the value of the ocean. If we turn a blind eye to the damage being done, we might find ourselves in deep water - literally and figuratively.",
+   "prompt": "The ocean is home to a wide variety of amazing creatures. Some are deep-sea animals that live in complete darkness, using glow-producing organs to attract prey. Others, like dolphins, are intelligent and social, often seen diving through the waves in coordinated groups. Sharks have an unbelievable sense of smell and can detect a single drop of blood from miles away. Despite their reputation, most sharks are not dangerous to humans. In fact, many species are endangered because of overfishing and pollution. Coral reefs are another awe-inspiring part of marine life. These colorful underwater ecosystems are built by tiny animals called coral polyps. They support thousands of marine species and are often referred to as the \"rainforests of the sea.\" Sadly, rising sea temperatures and human activities have caused coral bleaching, putting these habitats at risk. Sea turtles are known for their long-distance migrations and their strong connection to the beach where they were born. After hatching, baby turtles face a hard-to-survive journey to the sea. Many do not make it. Marine biologists work hard to protect the ocean. They study fast-changing environments and create awareness about conservation. Protecting marine life is not just important - it's life-saving. It's clear that we cannot afford to underestimate the value of the ocean. If we turn a blind eye to the damage being done, we might find ourselves in deep water - literally and figuratively.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2, which spans pp.63-64."
+   "note": "Reading text for exercise 2, which spans pp.63-64.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2mind",
@@ -1116,7 +1189,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "مذهل",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2glow",
@@ -1132,7 +1206,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "منتج للضوء",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2orga",
@@ -1148,7 +1223,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "منظم",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2awe-",
@@ -1164,7 +1240,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "مهيب يبعث الرهبة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2hatc",
@@ -1180,7 +1257,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "فقس البيض",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2lite",
@@ -1196,7 +1274,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "حرفياً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2figu",
@@ -1212,7 +1291,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "مجازياً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v2dete",
@@ -1228,7 +1308,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يكتشف",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q31",
@@ -1242,7 +1323,8 @@
    "prompt": "Why are some marine animals able to produce light?",
    "answer": "To attract prey - deep-sea animals live in complete darkness and use glow-producing organs.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q32",
@@ -1256,7 +1338,8 @@
    "prompt": "What is the main reason many shark species are endangered?",
    "answer": "Overfishing and pollution.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q33",
@@ -1270,7 +1353,8 @@
    "prompt": "Why are coral reefs sometimes called \"the rainforests of the sea\"?",
    "answer": "Because they support thousands of marine species, like rainforests support huge numbers of species on land.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q34",
@@ -1284,7 +1368,8 @@
    "prompt": "What challenge do baby turtles face after they hatch?",
    "answer": "A hard-to-survive journey to the sea; many do not make it.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-q35",
@@ -1298,7 +1383,8 @@
    "prompt": "What is the main message of the last paragraph?",
    "answer": "That we must not underestimate the ocean or turn a blind eye to the damage, or we will find ourselves in deep water.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v3enda",
@@ -1314,7 +1400,8 @@
    "answer_source": "ours",
    "note": "Exercise 3b asks students to look this up in a dictionary and share it; the book prints no meaning, so the definition is ours.",
    "ar": "مهدد بالانقراض",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v3glow",
@@ -1330,7 +1417,8 @@
    "answer_source": "ours",
    "note": "Exercise 3b asks students to look this up in a dictionary and share it; the book prints no meaning, so the definition is ours.",
    "ar": "منتج للضوء",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-v3unde",
@@ -1346,10 +1434,11 @@
    "answer_source": "ours",
    "note": "Exercise 3b asks students to look this up in a dictionary and share it; the book prints no meaning, so the definition is ours.",
    "ar": "يقلل من قيمة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
-   "id": "t1-u4-l4-v3in d",
+   "id": "t1-u4-l4-v3ind",
    "term": "term1",
    "unit": 4,
    "unit_title": "Marine Life",
@@ -1362,7 +1451,8 @@
    "answer_source": "ours",
    "note": "Exercise 3b asks students to look this up in a dictionary and share it; the book prints no meaning, so the definition is ours.",
    "ar": "في مأزق",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c1",
@@ -1380,7 +1470,8 @@
    ],
    "answer": "amazing",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c2",
@@ -1398,7 +1489,8 @@
    ],
    "answer": "biologist",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c3",
@@ -1416,7 +1508,8 @@
    ],
    "answer": "hatched",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c4",
@@ -1434,7 +1527,8 @@
    ],
    "answer": "coordinate",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c5",
@@ -1452,7 +1546,8 @@
    ],
    "answer": "reputation",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c6",
@@ -1470,7 +1565,8 @@
    ],
    "answer": "detect",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c7",
@@ -1488,7 +1584,8 @@
    ],
    "answer": "figuratively",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c8",
@@ -1506,7 +1603,8 @@
    ],
    "answer": "conservation",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3c9",
@@ -1524,7 +1622,8 @@
    ],
    "answer": "thrive",
    "answer_source": "derived",
-   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning."
+   "note": "Exercise 3c. Fixed by the passage and the sentence's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l4-e3d",
@@ -1538,7 +1637,8 @@
    "prompt": "Read again and find in the text: two compound adjectives; two idioms; two collocations; synonyms of homes and of animals; antonyms of believable and of light.",
    "answer": "Compound adjectives: glow-producing, awe-inspiring (the text also has hard-to-survive, fast-changing, long-distance, life-saving). Idioms: turn a blind eye, in deep water. Synonyms: homes = habitats; animals = creatures. Antonyms: believable = unbelievable; light = darkness.",
    "answer_source": "derived",
-   "note": "Exercise 3d. The two idioms and the synonyms are printed in the passage; the collocations depend on which pair the class picks, so those are left to the teacher."
+   "note": "Exercise 3d. The two idioms and the synonyms are printed in the passage; the collocations depend on which pair the class picks, so those are left to the teacher.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l5-w01",
@@ -1552,7 +1652,8 @@
    "prompt": "Structure your story in three parts: beginning (introduce the characters, set time and place, show the problem); middle (the action or conflict, how the character tries to solve it, tension or surprise); ending (resolve the problem and show what the character learns or feels).",
    "answer": "The three-part structure and the useful tools listed above are the book's own.",
    "answer_source": "book",
-   "note": "Structure Your Story and Writing Tip boxes."
+   "note": "Structure Your Story and Writing Tip boxes.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l5-e01",
@@ -1566,7 +1667,8 @@
    "prompt": "Read the model short story \"The Song of the Sea Woman\" and write the notes in the second column: beginning (a collocation, a compound adjective); middle (participles used as adjectives); ending (a suffix, an idiom).",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1. The column asks the student to pick their own examples from the story - more than one is correct - so it is left unanswered rather than filled with ours."
+   "note": "Exercise 1. The column asks the student to pick their own examples from the story - more than one is correct - so it is left unanswered rather than filled with ours.",
+   "audio_required": false
   },
   {
    "id": "t1-u4-l5-w02",
@@ -1580,7 +1682,38 @@
    "prompt": "Write a short story about your adventure in the sea.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, free writing. The book prints no model answer."
+   "note": "Exercise 2, free writing. The book prints no model answer.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u4-l3-rc01",
+   "term": "term1",
+   "unit": 4,
+   "unit_title": "Marine Life",
+   "lesson": 3,
+   "lesson_title": "The Underwater World",
+   "kind": "passage",
+   "page": 60,
+   "prompt": "Language in Context: Compound Adjectives. They are adjectives made up of two or more words, often joined by a hyphen, that function as a single descriptive unit before a noun. Hyphens are crucial: when compound adjectives appear before the noun they modify, to show that the words work together as one idea; when they appear after the noun (or with a linking verb), hyphens are usually not used. Ex.: Mohamed Salah is a well-known footballer. / As a footballer, Mohamed Salah is well known. Common forms: number + noun (singular form) - a three-hour meeting; adjective + past participle - a well-dressed woman, a short-sighted man; adjective + present participle (-ing) - a good-looking person; adverb + past participle - a highly-respected professional; noun + present participle (-ing) - a time-saving device; noun + past participle - home-made cake; noun + adjective - a world-famous landmark.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u4-l5-rc01",
+   "term": "term1",
+   "unit": 4,
+   "unit_title": "Marine Life",
+   "lesson": 5,
+   "lesson_title": "Ocean Legends and Storytelling",
+   "kind": "passage",
+   "page": 66,
+   "prompt": "Writing Tip: Writing a short story. Use short paragraphs. Add feelings: scared, excited, proud. Use compound adjectives: ice-cold rain, heart-warming ending. Use idioms or expressions: \"She was over the moon.\"",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   }
  ]
 }

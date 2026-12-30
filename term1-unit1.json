@@ -69,6 +69,20 @@
    "note": "Reading text for exercise 2. The book's own question 'What makes a nurse successful in her career?' is open and is not keyed."
   },
   {
+   "id": "t1-u1-l1-q2a",
+   "term": "term1",
+   "unit": 1,
+   "unit_title": "Inside the World of Care",
+   "lesson": 1,
+   "lesson_title": "My Day in the Hospital",
+   "kind": "comprehension",
+   "page": 13,
+   "prompt": "Read the following article. What makes a nurse successful in her career?",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Exercise 2, the lesson's main reading question. Open - the article suggests several qualities and the book prints no answer."
+  },
+  {
    "id": "t1-u1-l1-v00",
    "term": "term1",
    "unit": 1,
@@ -76,7 +90,7 @@
    "lesson": 1,
    "lesson_title": "My Day in the Hospital",
    "kind": "vocab",
-   "page": 13,
+   "page": 14,
    "prompt": "spring into action",
    "answer": "To suddenly begin working or responding quickly.",
    "answer_source": "book",
@@ -152,7 +166,7 @@
    "prompt": "Read the text again. Find the meanings of the words in bold. Share your answers with the class.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4. The bold words are not keyed by the book and the meanings depend on which words the class picked."
+   "note": "Exercise 4. The bold words are fixed in the book - twelve on p.13 (kicks off, shift, buzzing, beeping, administering, attention, emergencies, victim, chaos, heartbreaking, rewarding, rollercoaster). It stays unanswered because three of them (kicks off, beeping, emergencies) have no meaning printed in exercise 5, which covers only nine words."
   },
   {
    "id": "t1-u1-l1-v05shif",
@@ -279,7 +293,7 @@
    "answer": "giving a feeling of satisfaction or pleasure because you helped someone or achieved something good",
    "answer_source": "derived",
    "note": "Exercise 5. The book prints these meanings in column B; each word matches exactly one of them, so the pairing follows from the book.",
-   "ar": "مُجزٍ ومُرضٍ",
+   "ar": "مُجزٍ ويمنح شعورًا بالرضا",
    "ar_source": "ours"
   },
   {
@@ -476,9 +490,9 @@
    "kind": "comprehension",
    "page": 16,
    "prompt": "What number should you call for an ambulance?",
-   "answer": "none",
-   "answer_source": "none",
-   "note": "Before you start. In Egypt the answer is 123; the book does not print it."
+   "answer": "123",
+   "answer_source": "ours",
+   "note": "Before you start. The number is not printed in the book and is not in any text - it is a fact we supplied."
   },
   {
    "id": "t1-u1-l2-q03",
@@ -559,7 +573,7 @@
    "ar_source": "ours"
   },
   {
-   "id": "t1-u1-l2-v2CPR ",
+   "id": "t1-u1-l2-v2CPR",
    "term": "term1",
    "unit": 1,
    "unit_title": "Inside the World of Care",
@@ -775,6 +789,20 @@
    "answer": "none",
    "answer_source": "none",
    "note": "Exercise 5, role-play; more than one answer is right."
+  },
+  {
+   "id": "t1-u1-l2-e05b",
+   "term": "term1",
+   "unit": 1,
+   "unit_title": "Inside the World of Care",
+   "lesson": 2,
+   "lesson_title": "Emergency Call",
+   "kind": "exercise",
+   "page": 17,
+   "prompt": "Role-play, second instruction: focus on using present tenses for background (the doctor says the patient is suffering from a severe stomach pain due to having contaminated food).",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Exercise 5, second bullet, printed on p.17 and missing from the first version of this file."
   },
   {
    "id": "t1-u1-l3-e11",
@@ -1254,7 +1282,7 @@
    "prompt": "Write a short \"shift note\". Imagine you are a nurse working the morning shift, leaving a written note for the night nurse. Describe what happened with one patient today. Include: the patient's condition; important events or changes; any treatment or medication given; how the situation made you feel; what the night nurse needs to do.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 7, free writing. The book prints no model answer."
+   "note": "Exercise 7, free writing. The prompt is a summary of the book's instruction, not the book's own words. The book prints no model answer."
   },
   {
    "id": "t1-u1-l4-q01",
@@ -1307,7 +1335,7 @@
    "lesson_title": "Beyond the White Coat",
    "kind": "passage",
    "page": 20,
-   "prompt": "Beyond the White Coat — Last night, paramedics rushed in with a man injured in a car crash. He had broken his leg before arrival, and his face was covered in blood. Nurses quickly took him for X-rays while Dr. Maha prepared to stitch a deep cut on his forehead. \"Teamwork saved him,\" said the emergency room \"ER\" director proudly. Outside, it was raining cats and dogs as Dr. Basem ran into the hospital, soaked to the skin. Inside, the emergency room was in full chaos - patients groaning, nurses hurrying, and machines beeping non-stop. In one corner, a teenager with a broken arm moaned quietly. A construction worker, pale as a ghost, clutched his bleeding hand, trying not to cry out. Nurse Noura, calm under pressure, gave clear and confident instructions. \"Prepare the sterile equipment and state its condition before use\", she ordered. Suddenly, the ER doors flew open. A panicked mother rushed in, holding her toddler. \"He's not responding!\", she shouted. The child had swallowed a coin. Without hesitation, the team jumped into action. Using a flexible scope, they carefully removed the coin. Moments later, the child opened his eyes. The mother wept with relief and gratitude. Around her, staff members smiled - some hiding their own tears. As the sun began to rise, calm slowly returned. Dr. Basem sat down, exhausted. Around him, the team cleaned up and checked medical charts. Another night filled with fear, urgency, and life-saving teamwork had come to an end.",
+   "prompt": "Last night, paramedics rushed in with a man injured in a car crash. He had broken his leg before arrival, and his face was covered in blood. Nurses quickly took him for X-rays while Dr. Maha prepared to stitch a deep cut on his forehead. \"Teamwork saved him,\" said the emergency room \"ER\" director proudly. Outside, it was raining cats and dogs as Dr. Basem ran into the hospital, soaked to the skin. Inside, the emergency room was in full chaos - patients groaning, nurses hurrying, and machines beeping non-stop. In one corner, a teenager with a broken arm moaned quietly. A construction worker, pale as a ghost, clutched his bleeding hand, trying not to cry out. Nurse Noura, calm under pressure, gave clear and confident instructions. \"Prepare the sterile equipment and state its condition before use\", she ordered. Suddenly, the ER doors flew open. A panicked mother rushed in, holding her toddler. \"He's not responding!\", she shouted. The child had swallowed a coin. Without hesitation, the team jumped into action. Using a flexible scope, they carefully removed the coin. Moments later, the child opened his eyes. The mother wept with relief and gratitude. Around her, staff members smiled - some hiding their own tears. As the sun began to rise, calm slowly returned. Dr. Basem sat down, exhausted. Around him, the team cleaned up and checked medical charts. Another night filled with fear, urgency, and life-saving teamwork had come to an end.",
    "answer": "none",
    "answer_source": "none",
    "note": "Reading text for exercise 2."
@@ -1323,8 +1351,8 @@
    "page": 20,
    "prompt": "stitch",
    "answer": "sew up a deep cut",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يخيط جرحاً",
    "ar_source": "ours"
   },
@@ -1339,8 +1367,8 @@
    "page": 20,
    "prompt": "forehead",
    "answer": "the part of the face above the eyes",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "الجبهة",
    "ar_source": "ours"
   },
@@ -1355,8 +1383,8 @@
    "page": 20,
    "prompt": "groaning",
    "answer": "making a low sound of pain",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يئن من الألم",
    "ar_source": "ours"
   },
@@ -1371,9 +1399,9 @@
    "page": 20,
    "prompt": "moaned",
    "answer": "made a low sound showing pain",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
-   "ar": "أنّ من الألم",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
+   "ar": "توجّع / أنّ بألم",
    "ar_source": "ours"
   },
   {
@@ -1387,8 +1415,8 @@
    "page": 20,
    "prompt": "clutched",
    "answer": "held something tightly",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "أمسك بقوة",
    "ar_source": "ours"
   },
@@ -1403,8 +1431,8 @@
    "page": 20,
    "prompt": "swallow",
    "answer": "make something pass down the throat",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "يبلع",
    "ar_source": "ours"
   },
@@ -1419,8 +1447,8 @@
    "page": 20,
    "prompt": "scope",
    "answer": "an instrument used to look inside the body",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "منظار طبي",
    "ar_source": "ours"
   },
@@ -1435,13 +1463,13 @@
    "page": 20,
    "prompt": "urgency",
    "answer": "the need to act immediately",
-   "answer_source": "derived",
-   "note": "Exercise 2 asks the student to guess this word's meaning from the passage; the passage's context fixes it and the book prints no meaning.",
+   "answer_source": "ours",
+   "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "إلحاح واستعجال",
    "ar_source": "ours"
   },
   {
-   "id": "t1-u1-l4-viIt ra",
+   "id": "t1-u1-l4-viItra",
    "term": "term1",
    "unit": 1,
    "unit_title": "Inside the World of Care",
@@ -1473,7 +1501,7 @@
    "ar_source": "ours"
   },
   {
-   "id": "t1-u1-l4-viJump ",
+   "id": "t1-u1-l4-viJump",
    "term": "term1",
    "unit": 1,
    "unit_title": "Inside the World of Care",
@@ -1489,7 +1517,7 @@
    "ar_source": "ours"
   },
   {
-   "id": "t1-u1-l4-viPale ",
+   "id": "t1-u1-l4-viPale",
    "term": "term1",
    "unit": 1,
    "unit_title": "Inside the World of Care",
@@ -1522,7 +1550,7 @@
    ],
    "answer": "had lost a lot of blood",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. Inferred, not stated: the passage says the worker was \"pale as a ghost\" and \"clutched his bleeding hand\", which points to heavy blood loss. The book's Idioms box on p.20 glosses pale as a ghost as fear, shock or illness, so b is the best option rather than a stated fact."
   },
   {
    "id": "t1-u1-l4-c3a2",
@@ -1582,7 +1610,7 @@
    ],
    "answer": "was exhausted but felt fulfilled",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. Inferred, not stated: the passage ends \"Dr. Basem sat down, exhausted\". \"Felt fulfilled\" is not in this passage (it appears in the Lesson 1 passage about Sarah), so a is the best option rather than a stated fact."
   },
   {
    "id": "t1-u1-l4-c3b1",
@@ -1624,7 +1652,7 @@
    "prompt": "Describe the atmosphere in the emergency room during the night. How did it change by morning?",
    "answer": "At night it was chaos - patients groaning, nurses hurrying, machines beeping, a bleeding worker and a choking child. By morning calm slowly returned and the team cleaned up and checked charts.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. Inferred, not stated: the passage says \"He's not responding!\" and \"The child had swallowed a coin\" - the word choking is our inference from those two facts."
   },
   {
    "id": "t1-u1-l4-c3b4",
@@ -1678,9 +1706,9 @@
    "kind": "exercise",
    "page": 21,
    "prompt": "She tried not to ............. , but the injury hurt badly.",
-   "answer": "cry out",
-   "answer_source": "derived",
-   "note": "Exercise 4, complete with a word from the text. The passage fixes it."
+   "answer": "",
+   "answer_source": "none",
+   "note": "Exercise 4. More than one answer is defensible: the text has \"moaned\" and \"groaning\" (base forms moan / groan) and \"tried not to cry out\" is also natural here. The printed forms are past and -ing, so they do not slot in literally. Left unanswered rather than choosing one."
   },
   {
    "id": "t1-u1-l4-e44",
@@ -1703,12 +1731,12 @@
    "unit_title": "Inside the World of Care",
    "lesson": 5,
    "lesson_title": "My Blog Post",
-   "kind": "writing",
+   "kind": "passage",
    "page": 22,
-   "prompt": "Structure of a Blog Post: 1 Catchy Title (Headline) - make people want to click and read. 2 Introduction (1-2 paragraphs) - introduce the topic and hook the reader. 3 Main Body (2-4 paragraphs) - develop ideas with details. 4 Conclusion (1-2 paragraphs) - summarise the main points and give a final thought.",
-   "answer": "The four parts above are the book's own structure, printed on the page.",
-   "answer_source": "book",
-   "note": "Exercise 1, writing guidance."
+   "prompt": "Structure of a Blog Post. A good blog post usually has these parts: 1. Catchy Title (Headline). Purpose: To make people want to click and read! 2. Introduction (1-2 paragraphs). Purpose: To introduce your topic and hook the reader. 3. Main Body (2-4 paragraphs). Purpose: To develop your ideas, provide details, and explain your points. 4. Conclusion (1-2 paragraphs). Purpose: To summarize your main points and give a final thought.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box, printed on p.22 with its own examples. Reproduced here in the book's own wording; it is guidance, not a question."
   },
   {
    "id": "t1-u1-l5-q01",
@@ -1736,7 +1764,7 @@
    "prompt": "Read this draft of the Blog Post \"My Unwelcome Visitor: A Recent Cold Experience\" and label each part (Title, Introduction, Main Body, Conclusion).",
    "answer": "Title = \"My Unwelcome Visitor: A Recent Cold Experience\"; Introduction = the \"Hello everyone!\" paragraph; Main Body = the paragraphs about the symptoms, the clinic visit and the prescription; Conclusion = \"Now, I am healthy again...\" with the closing questions.",
    "answer_source": "derived",
-   "note": "Exercise 3. The book prints the labels down the page margin and the paragraphs are scrambled on the page; the labelling above follows the book's own structure rules from p.22."
+   "note": "Exercise 3. Only two labels are printed in the margin (Title against the headline, Introduction against the \"Hello everyone!\" paragraph); the other three boxes are blank for the student. The labelling above follows the book's own structure rules from p.22."
   },
   {
    "id": "t1-u1-l5-w04",
@@ -1751,6 +1779,76 @@
    "answer": "none",
    "answer_source": "none",
    "note": "Exercise 4, free writing. The book prints no model answer."
+  },
+  {
+   "id": "t1-u1-l1-rc01",
+   "term": "term1",
+   "unit": 1,
+   "unit_title": "Inside the World of Care",
+   "lesson": 1,
+   "lesson_title": "My Day in the Hospital",
+   "kind": "passage",
+   "page": 14,
+   "prompt": "Idiom Tip. An idiom is a fixed, multi-word expression whose meaning can't be deduced from the literal meanings of its individual words. e.g.: \"spring into action\". Meaning: To suddenly begin working or responding quickly. e.g.: The victim arrived and the team sprang into action.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+  },
+  {
+   "id": "t1-u1-l3-rc01",
+   "term": "term1",
+   "unit": 1,
+   "unit_title": "Inside the World of Care",
+   "lesson": 3,
+   "lesson_title": "Tired Hands, Caring Hearts",
+   "kind": "passage",
+   "page": 18,
+   "prompt": "Language in Context: Present Perfect Simple (Active & passive). Active form: Have/Has + Past Participle. Focuses on: completed actions with a present result; life experiences; how many times / how much; actions that started in the past and continue or still relate to the present. e.g., She has visited Paris three times. Passive voice: Object + have/has + been + p.p. - They haven't finished their project yet. (Active) / Their project hasn't been finished yet. (Passive)",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+  },
+  {
+   "id": "t1-u1-l3-rc02",
+   "term": "term1",
+   "unit": 1,
+   "unit_title": "Inside the World of Care",
+   "lesson": 3,
+   "lesson_title": "Tired Hands, Caring Hearts",
+   "kind": "passage",
+   "page": 19,
+   "prompt": "Language in Context: Present Perfect Continuous. Form: Have/Has + been + Present Participle. Focuses on: actions that started in the past and are still continuing now; actions that have recently finished, with a visible result in the present; emphasis on the duration of an action; temporary habits or situations. e.g., I'm tired because I have been studying all night.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+  },
+  {
+   "id": "t1-u1-l4-rc01",
+   "term": "term1",
+   "unit": 1,
+   "unit_title": "Inside the World of Care",
+   "lesson": 4,
+   "lesson_title": "Beyond the White Coat",
+   "kind": "passage",
+   "page": 21,
+   "prompt": "Comprehension Tip: This is how to grasp the main idea and supporting details of a text. Identify the Main Idea: ask yourself, \"What is the author's primary message?\" Look for the central theme or argument, often found in the introduction or conclusion. Locate Supporting Details: find the facts, examples, and evidence that back up the main idea. These details clarify and prove the author's point. Understand Structure: pay attention to how the text is organized. Is it a chronological story, a cause-and-effect explanation, or a compare-and-contrast essay? This helps you follow the flow of information.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
+  },
+  {
+   "id": "t1-u1-l5-rc01",
+   "term": "term1",
+   "unit": 1,
+   "unit_title": "Inside the World of Care",
+   "lesson": 5,
+   "lesson_title": "My Blog Post",
+   "kind": "passage",
+   "page": 22,
+   "prompt": "Tip for a Blog Post. A blog post is an article or a piece of writing published on a blog (an online journal or website). Blog posts are usually: informal or semi-formal - like talking to a friend, but maybe a bit more organized; engaging - they want to catch the reader's attention; about a specific topic - they share information, opinions, or personal experiences; not too long - easy to read online.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question."
   }
  ]
 }

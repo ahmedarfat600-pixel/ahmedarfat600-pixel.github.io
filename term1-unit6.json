@@ -19,12 +19,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 1,
    "lesson_title": "An Embarrassing Moment",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 83,
    "prompt": "Have you ever had an embarrassing moment in public? What happened?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you read; personal experience and opinion."
+   "note": "Before you read; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-q02",
@@ -33,12 +34,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 1,
    "lesson_title": "An Embarrassing Moment",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 83,
    "prompt": "How would you feel if your friends laughed at you after a mistake?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you read; personal experience and opinion."
+   "note": "Before you read; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-q03",
@@ -47,12 +49,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 1,
    "lesson_title": "An Embarrassing Moment",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 83,
    "prompt": "Do you think true friends should forgive small accidents? Why or why not?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you read; personal experience and opinion."
+   "note": "Before you read; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-p01",
@@ -63,10 +66,11 @@
    "lesson_title": "An Embarrassing Moment",
    "kind": "passage",
    "page": 83,
-   "prompt": "An Embarrassing Moment — Last Saturday, I experienced the most mortifying situation of my life while hanging out with my friends. We had decided to hit the town and celebrate Rawan's promotion at a cool downtown restaurant. Everything started perfectly. We were having a wonderful time, laughing and catching up on old times. The atmosphere was lively, and everyone seemed cheerful - quite the opposite of our usual dull weeknight gatherings. I was feeling confident and sociable, completely unaware of the disaster that was about to happen. When the waiter brought our food, I reached for the salt shaker. Owing to my clumsiness, I knocked over not just my drink, but also Sarah's juice, which splashed all over her brand-new white dress. The silence that followed was unbearable. Sarah looked annoyed, and I felt absolutely helpless. Sarah was upset, and she went to clean her dress. When she came back, she found me pale as a ghost. Sarah felt how embarrassed I was, and told me that such incidents happen all the time. At this time, I realized how important it is to have true friends who stand by your side in thin and thick. I also learned to be more careful.",
+   "prompt": "Last Saturday, I experienced the most mortifying situation of my life while hanging out with my friends. We had decided to hit the town and celebrate Rawan's promotion at a cool downtown restaurant. Everything started perfectly. We were having a wonderful time, laughing and catching up on old times. The atmosphere was lively, and everyone seemed cheerful - quite the opposite of our usual dull weeknight gatherings. I was feeling confident and sociable, completely unaware of the disaster that was about to happen. When the waiter brought our food, I reached for the salt shaker. Owing to my clumsiness, I knocked over not just my drink, but also Sarah's juice, which splashed all over her brand-new white dress. The silence that followed was unbearable. Sarah looked annoyed, and I felt absolutely helpless. Sarah was upset, and she went to clean her dress. When she came back, she found me pale as a ghost. Sarah felt how embarrassed I was, and told me that such incidents happen all the time. At this time, I realized how important it is to have true friends who stand by your side in thin and thick. I also learned to be more careful.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2."
+   "note": "Reading text for exercise 2.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-q2",
@@ -80,10 +84,11 @@
    "prompt": "Does the writer appreciate his friends? Why / Why not?",
    "answer": "Yes. Sarah forgave him and told him such incidents happen all the time, and he says he realised how important it is to have true friends who stand by your side in thin and thick.",
    "answer_source": "derived",
-   "note": "The question printed under exercise 2; the story states it."
+   "note": "The question printed under exercise 2; the story states it.",
+   "audio_required": false
   },
   {
-   "id": "t1-u6-l1-vihit t",
+   "id": "t1-u6-l1-vihitt",
    "term": "term1",
    "unit": 6,
    "unit_title": "Let's Hang Out!",
@@ -96,10 +101,11 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning.",
    "ar": "يخرج للتنزه والاستمتاع في المدينة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
-   "id": "t1-u6-l1-vipale ",
+   "id": "t1-u6-l1-vipale",
    "term": "term1",
    "unit": 6,
    "unit_title": "Let's Hang Out!",
@@ -112,7 +118,8 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning.",
    "ar": "شاحب كالشبح",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-vistand",
@@ -128,7 +135,8 @@
    "answer_source": "book",
    "note": "Idioms box; the book prints this meaning.",
    "ar": "يقف بجانبك ويساندك",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-q31",
@@ -142,7 +150,8 @@
    "prompt": "What was the embarrassing situation?",
    "answer": "He knocked over his drink and Sarah's juice, which splashed all over her brand-new white dress.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-q32",
@@ -156,7 +165,8 @@
    "prompt": "How did the author feel after the accident?",
    "answer": "Absolutely helpless and embarrassed - he went pale as a ghost.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-q33",
@@ -170,7 +180,8 @@
    "prompt": "What did the friends do that showed their true character?",
    "answer": "Sarah forgave him, told him such incidents happen all the time, and did not stay angry.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-q34",
@@ -184,7 +195,8 @@
    "prompt": "What lesson did the author learn from this experience?",
    "answer": "That true friends stand by you in thin and thick, and that he must be more careful.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The story states it; the book prints no key."
+   "note": "Exercise 3a. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3b1",
@@ -202,7 +214,8 @@
    ],
    "answer": "True",
    "answer_source": "derived",
-   "note": "Exercise 3b. The story states it; the book prints no key."
+   "note": "Exercise 3b. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3b2",
@@ -220,7 +233,8 @@
    ],
    "answer": "False",
    "answer_source": "derived",
-   "note": "Exercise 3b. The story states it; the book prints no key."
+   "note": "Exercise 3b. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3b3",
@@ -238,7 +252,8 @@
    ],
    "answer": "False",
    "answer_source": "derived",
-   "note": "Exercise 3b. The story states it; the book prints no key."
+   "note": "Exercise 3b. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3b4",
@@ -256,7 +271,8 @@
    ],
    "answer": "True",
    "answer_source": "derived",
-   "note": "Exercise 3b. The story states it; the book prints no key."
+   "note": "Exercise 3b. The story states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-v3prom",
@@ -272,7 +288,8 @@
    "answer_source": "ours",
    "note": "Exercise 3c asks the student to guess the bold words from the text. The book prints no meaning, so the definition is ours.",
    "ar": "ترقية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-v3dull",
@@ -288,7 +305,8 @@
    "answer_source": "ours",
    "note": "Exercise 3c asks the student to guess the bold words from the text. The book prints no meaning, so the definition is ours.",
    "ar": "ممل",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-v3disa",
@@ -304,7 +322,8 @@
    "answer_source": "ours",
    "note": "Exercise 3c asks the student to guess the bold words from the text. The book prints no meaning, so the definition is ours.",
    "ar": "كارثة",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-v3unaw",
@@ -320,7 +339,8 @@
    "answer_source": "ours",
    "note": "Exercise 3c asks the student to guess the bold words from the text. The book prints no meaning, so the definition is ours.",
    "ar": "غير مدرك",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-v3mort",
@@ -336,7 +356,8 @@
    "answer_source": "ours",
    "note": "Exercise 3c asks the student to guess the bold words from the text. The book prints no meaning, so the definition is ours.",
    "ar": "محرج للغاية",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-v3pale",
@@ -352,7 +373,8 @@
    "answer_source": "ours",
    "note": "Exercise 3c asks the student to guess the bold words from the text. The book prints no meaning, so the definition is ours.",
    "ar": "شاحب",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3dprom",
@@ -366,7 +388,8 @@
    "prompt": "Exercise 3d: write an antonym for \"promotion\" from the text or a dictionary.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own."
+   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3ddull",
@@ -380,7 +403,8 @@
    "prompt": "Exercise 3d: write an antonym for \"dull\" from the text or a dictionary.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own."
+   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3ddisa",
@@ -394,7 +418,8 @@
    "prompt": "Exercise 3d: write an antonym for \"disaster\" from the text or a dictionary.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own."
+   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3dunaw",
@@ -408,7 +433,8 @@
    "prompt": "Exercise 3d: write an antonym for \"unaware\" from the text or a dictionary.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own."
+   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3dmort",
@@ -422,7 +448,8 @@
    "prompt": "Exercise 3d: write an antonym for \"mortifying\" from the text or a dictionary.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own."
+   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3dpale",
@@ -436,7 +463,8 @@
    "prompt": "Exercise 3d: write an antonym for \"pale\" from the text or a dictionary.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own."
+   "note": "Exercise 3d. The book prints the synonym for five of the six words (advancement, boring, catastrophe, ignorant, bloodless) but leaves every antonym blank, so the antonym is the student's own.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3e1",
@@ -456,7 +484,8 @@
    ],
    "answer": "promotion",
    "answer_source": "derived",
-   "note": "Exercise 3e. Fixed by the word's meaning in the story."
+   "note": "Exercise 3e. Fixed by the word's meaning in the story.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3e2",
@@ -476,7 +505,8 @@
    ],
    "answer": "dull",
    "answer_source": "derived",
-   "note": "Exercise 3e. Fixed by the word's meaning in the story."
+   "note": "Exercise 3e. Fixed by the word's meaning in the story.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3e3",
@@ -496,7 +526,8 @@
    ],
    "answer": "disaster",
    "answer_source": "derived",
-   "note": "Exercise 3e. Fixed by the word's meaning in the story."
+   "note": "Exercise 3e. Fixed by the word's meaning in the story.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3e4",
@@ -516,7 +547,8 @@
    ],
    "answer": "unaware",
    "answer_source": "derived",
-   "note": "Exercise 3e. Fixed by the word's meaning in the story."
+   "note": "Exercise 3e. Fixed by the word's meaning in the story.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3e5",
@@ -536,7 +568,8 @@
    ],
    "answer": "clumsy",
    "answer_source": "derived",
-   "note": "Exercise 3e. Fixed by the word's meaning in the story."
+   "note": "Exercise 3e. Fixed by the word's meaning in the story.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e3e6",
@@ -556,7 +589,8 @@
    ],
    "answer": "glamorous",
    "answer_source": "derived",
-   "note": "Exercise 3e. Fixed by the word's meaning in the story."
+   "note": "Exercise 3e. Fixed by the word's meaning in the story.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l1-e04",
@@ -570,7 +604,8 @@
    "prompt": "Discuss with your partner: what is your favourite way to spend time with friends, and how do you politely say no to an invitation in your language?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, speaking; personal answers."
+   "note": "Exercise 4, speaking; personal answers.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-q01",
@@ -579,12 +614,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 2,
    "lesson_title": "The Power of Socializing",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 86,
    "prompt": "How do you feel after spending time with your friends? Why?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and knowledge."
+   "note": "Before you start; personal experience and knowledge.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-q02",
@@ -593,12 +629,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 2,
    "lesson_title": "The Power of Socializing",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 86,
    "prompt": "Name some health benefits of socializing with others.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and knowledge."
+   "note": "Before you start; personal experience and knowledge.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-q2",
@@ -612,7 +649,8 @@
    "prompt": "Listen to the audio track and find the answer to: how does socializing help us?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 2, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e31",
@@ -630,7 +668,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e32",
@@ -648,7 +687,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e33",
@@ -666,7 +706,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e34",
@@ -684,7 +725,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e35",
@@ -702,7 +744,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e36",
@@ -720,7 +763,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-v4soci",
@@ -736,7 +780,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "التواصل الاجتماعي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-v4horm",
@@ -752,7 +797,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "هرمونات",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-v4stre",
@@ -768,7 +814,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "يقوّي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-v4main",
@@ -784,7 +831,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "يحافظ على",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-v4depr",
@@ -800,7 +848,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "اكتئاب",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-v4anxi",
@@ -816,7 +865,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "قلق",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-v4supe",
@@ -832,7 +882,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "سطحيًا",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-v4well",
@@ -848,7 +899,8 @@
    "answer_source": "derived",
    "note": "Exercise 4. The book prints these meanings in column B; each word matches exactly one.",
    "ar": "الرفاهية والسلام النفسي",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-e51",
@@ -862,7 +914,8 @@
    "prompt": "When we socialize, our bodies release ............. that reduce stress.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e52",
@@ -876,7 +929,8 @@
    "prompt": "Regular social interaction can strengthen our ............. system.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e53",
@@ -890,7 +944,8 @@
    "prompt": "People with strong friendships have lower rates of ............. and anxiety.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e54",
@@ -904,7 +959,8 @@
    "prompt": "Socializing helps develop better ............. skills.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e55",
@@ -918,7 +974,8 @@
    "prompt": "............. matters more than quantity in friendships.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e56",
@@ -932,7 +989,8 @@
    "prompt": "............. interaction is particularly powerful.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed."
+   "note": "Exercise 5, fill in with words from the text. The listening script is not printed and more than one word fits, so it is left unanswered rather than guessed.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l2-e61",
@@ -952,7 +1010,8 @@
    ],
    "answer": "maintain",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the word's meaning."
+   "note": "Exercise 6. Fixed by the word's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-e62",
@@ -972,7 +1031,8 @@
    ],
    "answer": "superficially",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the word's meaning."
+   "note": "Exercise 6. Fixed by the word's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-e63",
@@ -992,7 +1052,8 @@
    ],
    "answer": "socializing",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the word's meaning."
+   "note": "Exercise 6. Fixed by the word's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-e64",
@@ -1012,7 +1073,8 @@
    ],
    "answer": "anxiety",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the word's meaning."
+   "note": "Exercise 6. Fixed by the word's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-e65",
@@ -1032,7 +1094,8 @@
    ],
    "answer": "depression",
    "answer_source": "derived",
-   "note": "Exercise 6. Fixed by the word's meaning."
+   "note": "Exercise 6. Fixed by the word's meaning.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l2-e07",
@@ -1046,7 +1109,8 @@
    "prompt": "Role-play: one student is unconvinced about socializing, the other uses information from the listening to convince them.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 7, role-play; more than one answer is right."
+   "note": "Exercise 7, role-play; more than one answer is right.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-q11",
@@ -1060,7 +1124,8 @@
    "prompt": "What food did Hend and her friends bring?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-q12",
@@ -1074,7 +1139,8 @@
    "prompt": "What games did they play?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-q13",
@@ -1088,7 +1154,8 @@
    "prompt": "Where did they go in the evening?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-q14",
@@ -1102,7 +1169,8 @@
    "prompt": "Why was this day unforgettable for Hend?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved."
+   "note": "Exercise 1, on the listening. The script is not printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e21",
@@ -1116,7 +1184,8 @@
    "prompt": "Hend met her friends at the ............. in the morning.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e22",
@@ -1130,7 +1199,8 @@
    "prompt": "They had sandwiches, ............. , and juice.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e23",
@@ -1144,7 +1214,8 @@
    "prompt": "The friends played football and took ............. photos.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e24",
@@ -1158,7 +1229,8 @@
    "prompt": "Ducks were swimming in the ............. .",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 2, fill in the blanks from the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e31",
@@ -1176,7 +1248,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e32",
@@ -1194,7 +1267,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e33",
@@ -1212,7 +1286,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e34",
@@ -1230,7 +1305,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e35",
@@ -1248,7 +1324,8 @@
    ],
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved."
+   "note": "Exercise 3, True/False on the listening. No script printed, so the answer cannot be proved.",
+   "audio_required": true
   },
   {
    "id": "t1-u6-l3-e4a1",
@@ -1262,7 +1339,8 @@
    "prompt": "\"Have you been to that new restaurant?\", he asked.",
    "answer": "He asked if I had been to that new restaurant.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked."
+   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4a2",
@@ -1276,7 +1354,8 @@
    "prompt": "\"Did you enjoy the movie last night?\", dad asked.",
    "answer": "Dad asked if I had enjoyed the movie the night before.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked."
+   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4a3",
@@ -1290,7 +1369,8 @@
    "prompt": "\"Why can't you come to the party?\", she asked.",
    "answer": "She asked why I couldn't come to the party.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked."
+   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4a4",
@@ -1304,7 +1384,8 @@
    "prompt": "\"How long will you be in town?\", he asked.",
    "answer": "He asked how long I would be in town.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked."
+   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4a5",
@@ -1318,7 +1399,8 @@
    "prompt": "\"When are you free next week?\", my friend asked.",
    "answer": "My friend asked when I was free the following week.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked."
+   "note": "Reported Questions, exercise a. Fixed by the rules printed on p.88; the book gives the first one worked.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4b1",
@@ -1332,7 +1414,8 @@
    "prompt": "She asked do I want to go shopping.",
    "answer": "She asked if I wanted to go shopping.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88."
+   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4b2",
@@ -1346,7 +1429,8 @@
    "prompt": "He asked me where did I want to eat.",
    "answer": "He asked me where I wanted to eat.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88."
+   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4b3",
@@ -1360,7 +1444,8 @@
    "prompt": "They asked can we meet earlier.",
    "answer": "They asked if we could meet earlier.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88."
+   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4b4",
@@ -1374,7 +1459,8 @@
    "prompt": "She asked me why I didn't came to the party.",
    "answer": "She asked me why I hadn't come to the party.",
    "answer_source": "derived",
-   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88."
+   "note": "Reported Questions, exercise b. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4c1",
@@ -1388,7 +1474,8 @@
    "prompt": "A: What did Sarah ask you about the weekend plans? B: She asked ............. (Do you want to go hiking?)",
    "answer": "if I wanted to go hiking",
    "answer_source": "derived",
-   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88."
+   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4c2",
@@ -1402,7 +1489,8 @@
    "prompt": "A: I heard Magdy calling you yesterday. What did he want to know? B: He asked ............. (What are you doing tonight?)",
    "answer": "what I was doing that night",
    "answer_source": "derived",
-   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88."
+   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4c3",
@@ -1416,7 +1504,8 @@
    "prompt": "A: Did Lamia ask about the party details? B: Yes, she asked ............. (Where is the party?) and she also asked ............. (What should I wear?)",
    "answer": "where the party was; what she should wear",
    "answer_source": "derived",
-   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88."
+   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l3-e4c4",
@@ -1430,7 +1519,8 @@
    "prompt": "A: Did Hany ask you about the homework? B: Yes, he asked me ............. (Have you finished it?).",
    "answer": "if I had finished it",
    "answer_source": "derived",
-   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88."
+   "note": "Writing: complete the dialogs with reported questions. Fixed by the rules printed on p.88.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-q01",
@@ -1439,12 +1529,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 4,
    "lesson_title": "Why Hanging Out Matters",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 90,
    "prompt": "How does spending time with friends help you feel happier and more relaxed?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-q02",
@@ -1453,12 +1544,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 4,
    "lesson_title": "Why Hanging Out Matters",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 90,
    "prompt": "What problems can happen if we are too busy with work or study and have little time to socialize?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-q03",
@@ -1467,12 +1559,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 4,
    "lesson_title": "Why Hanging Out Matters",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 90,
    "prompt": "How can regular fun activities with friends improve our mood and reduce stress?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience and opinion."
+   "note": "Before you start; personal experience and opinion.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-p01",
@@ -1483,10 +1576,11 @@
    "lesson_title": "Why Hanging Out Matters",
    "kind": "passage",
    "page": 90,
-   "prompt": "Why Hanging Out Matters — Have you ever wondered why spending time with friends feels so good? Scientists have discovered that socializing isn't just fun - it's actually essential for our mental and physical well-being. When we hang out with friends, our brains release chemicals that make us feel happy and relaxed. Regular social interaction helps reduce stress, boost our immune system, and even helps us live longer. People who maintain strong friendships tend to be more confident and better at handling life challenges. But hanging out with friends offers more than just health benefits. It's also how we learn important social skills. When we chat with friends, we practice communication, learn to compromise, and develop empathy. These skills help us in school, at work, and in relationships throughout our lives. However, making plans with friends isn't always easy in today's busy world. Many people struggle to find time in their packed schedules. Technology can be both beneficial and harmful - while it's easier to stay in touch through social media and texting, some people prefer online interaction to face-to-face meetings. Others find it overwhelming to choose from so many entertainment options available today. Another challenge is that as we get older, our friend groups often change. People move away, start new jobs, or develop different interests. This means we sometimes need to make an effort to maintain old friendships while also being open to forming new ones. Despite these challenges, the effort to hang out with friends is always worth it. Whether you're having coffee, going to a movie, or just talking on a park bench, these moments of connection are what make life meaningful. So next time a friend suggests hanging out, remember - you're not just having fun, you're investing in your health and happiness.",
+   "prompt": "Have you ever wondered why spending time with friends feels so good? Scientists have discovered that socializing isn't just fun - it's actually essential for our mental and physical well-being. When we hang out with friends, our brains release chemicals that make us feel happy and relaxed. Regular social interaction helps reduce stress, boost our immune system, and even helps us live longer. People who maintain strong friendships tend to be more confident and better at handling life challenges. But hanging out with friends offers more than just health benefits. It's also how we learn important social skills. When we chat with friends, we practice communication, learn to compromise, and develop empathy. These skills help us in school, at work, and in relationships throughout our lives. However, making plans with friends isn't always easy in today's busy world. Many people struggle to find time in their packed schedules. Technology can be both beneficial and harmful - while it's easier to stay in touch through social media and texting, some people prefer online interaction to face-to-face meetings. Others find it overwhelming to choose from so many entertainment options available today. Another challenge is that as we get older, our friend groups often change. People move away, start new jobs, or develop different interests. This means we sometimes need to make an effort to maintain old friendships while also being open to forming new ones. Despite these challenges, the effort to hang out with friends is always worth it. Whether you're having coffee, going to a movie, or just talking on a park bench, these moments of connection are what make life meaningful. So next time a friend suggests hanging out, remember - you're not just having fun, you're investing in your health and happiness.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Reading text for exercise 2, spanning pp.90-91."
+   "note": "Reading text for exercise 2, spanning pp.90-91.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v2inte",
@@ -1502,7 +1596,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "تفاعل",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v2comp",
@@ -1518,7 +1613,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "حل وسط",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v2pack",
@@ -1534,7 +1630,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "مزدحم جداً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v2dest",
@@ -1550,7 +1647,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "مدمّر",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v2over",
@@ -1566,7 +1664,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "طاغٍ يصعب تحمله",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v2ente",
@@ -1582,7 +1681,8 @@
    "answer_source": "ours",
    "note": "Exercise 2 asks the student to guess this word's meaning from the passage. The book prints no meaning, so the definition is ours.",
    "ar": "ترفيه",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-q31",
@@ -1596,7 +1696,8 @@
    "prompt": "What challenges do people face when making plans?",
    "answer": "Packed schedules, and the choice between online contact and face-to-face meetings; some find the number of entertainment options overwhelming.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-q32",
@@ -1610,7 +1711,8 @@
    "prompt": "What happens in our brains when we socialize with friends?",
    "answer": "Our brains release chemicals that make us feel happy and relaxed, which reduces stress and boosts the immune system.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-q33",
@@ -1624,7 +1726,8 @@
    "prompt": "How does hanging out help us develop as people?",
    "answer": "We practise communication, learn to compromise and develop empathy - skills for school, work and relationships.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-q34",
@@ -1638,7 +1741,8 @@
    "prompt": "What is the main idea of the final paragraph?",
    "answer": "That the effort is worth it: moments of connection make life meaningful, and you are investing in your health and happiness.",
    "answer_source": "derived",
-   "note": "Exercise 3a. The passage states it; the book prints no key."
+   "note": "Exercise 3a. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-e3b1",
@@ -1658,7 +1762,8 @@
    ],
    "answer": "It reduces stress and boosts our immune system.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-e3b2",
@@ -1678,7 +1783,8 @@
    ],
    "answer": "It helps people stay connected but can replace in-person meetings.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-e3b3",
@@ -1698,7 +1804,8 @@
    ],
    "answer": "Life changes like moving or new jobs can shift social circles.",
    "answer_source": "derived",
-   "note": "Exercise 3b. The passage states it; the book prints no key."
+   "note": "Exercise 3b. The passage states it; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v3inte",
@@ -1714,7 +1821,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions in column B; each word matches exactly one.",
    "ar": "تفاعل",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v3comp",
@@ -1730,7 +1838,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions in column B; each word matches exactly one.",
    "ar": "حل وسط",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v3pack",
@@ -1746,7 +1855,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions in column B; each word matches exactly one.",
    "ar": "مزدحم جداً",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v3dest",
@@ -1762,7 +1872,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions in column B; each word matches exactly one.",
    "ar": "مدمّر",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v3over",
@@ -1778,7 +1889,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions in column B; each word matches exactly one.",
    "ar": "طاغٍ يصعب تحمله",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-v3ente",
@@ -1794,7 +1906,8 @@
    "answer_source": "derived",
    "note": "Exercise 3c. The book prints these definitions in column B; each word matches exactly one.",
    "ar": "ترفيه",
-   "ar_source": "ours"
+   "ar_source": "ours",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l4-w04",
@@ -1808,7 +1921,8 @@
    "prompt": "Write an essay of about 180 to 200 words on \"How important an individual should be sociable\". Make use of the vocabulary in the text.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 4, free writing. The book prints no model answer."
+   "note": "Exercise 4, free writing. The book prints no model answer.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-q01",
@@ -1817,12 +1931,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 5,
    "lesson_title": "Tell the World What You Saw!",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 93,
    "prompt": "Have you read a review online before buying something or watching a movie?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience."
+   "note": "Before you start; personal experience.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-q02",
@@ -1831,12 +1946,13 @@
    "unit_title": "Let's Hang Out!",
    "lesson": 5,
    "lesson_title": "Tell the World What You Saw!",
-   "kind": "comprehension",
+   "kind": "discussion",
    "page": 93,
    "prompt": "What information did you look for?",
    "answer": "none",
    "answer_source": "none",
-   "note": "Before you start; personal experience."
+   "note": "Before you start; personal experience.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-w02",
@@ -1850,7 +1966,8 @@
    "prompt": "Structure of a review: 1 introduction - the title, author, location or product type, plus your overall impression; 2 body paragraph 1 - the main aspects (plot, characters, acting, atmosphere, food, design) with descriptive adjectives; 3 body paragraph 2, optional - your opinion with reasons and examples; 4 conclusion - restate your opinion and recommend it, or not, and for whom.",
    "answer": "The four-part structure above is the book's own, printed on pp.93-94.",
    "answer_source": "book",
-   "note": "Writing Tip and Structure of a Review boxes."
+   "note": "Writing Tip and Structure of a Review boxes.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-e03",
@@ -1864,7 +1981,8 @@
    "prompt": "Read the review of The Olive Tree and fill in column 2 from the box: Opinions, Introduction, Recommendation, Description.",
    "answer": "Paragraph 1 = Introduction (\"Last weekend, I visited The Olive Tree...\"); paragraph 2 = Description (\"When we arrived, the waiter took a long time...\"); paragraph 3 = Opinions (\"Overall, I enjoyed the food...\"); paragraph 4 = Recommendation (\"I wouldn't recommend this restaurant...\").",
    "answer_source": "derived",
-   "note": "Exercise 3. The four parts follow the structure the book prints on p.93; the book prints no key."
+   "note": "Exercise 3. The four parts follow the structure the book prints on p.93; the book prints no key.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-e41",
@@ -1878,7 +1996,8 @@
    "prompt": "I really enjoyed...",
    "answer": "Stating a positive opinion",
    "answer_source": "derived",
-   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function."
+   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-e42",
@@ -1892,7 +2011,8 @@
    "prompt": "On the one hand...",
    "answer": "Giving a balanced opinion",
    "answer_source": "derived",
-   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function."
+   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-e43",
@@ -1906,7 +2026,8 @@
    "prompt": "The best thing about... was...",
    "answer": "Highlighting a positive point",
    "answer_source": "derived",
-   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function."
+   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-e44",
@@ -1920,7 +2041,8 @@
    "prompt": "Although it was interesting, I thought...",
    "answer": "Contrasting ideas",
    "answer_source": "derived",
-   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function."
+   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-e45",
@@ -1934,7 +2056,8 @@
    "prompt": "I wouldn't recommend it to...",
    "answer": "Making a recommendation",
    "answer_source": "derived",
-   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function."
+   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-e46",
@@ -1948,7 +2071,8 @@
    "prompt": "It was a bit disappointing because...",
    "answer": "Giving a negative opinion",
    "answer_source": "derived",
-   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function."
+   "note": "Exercise 4, match the phrase to its function. Each phrase matches exactly one function.",
+   "audio_required": false
   },
   {
    "id": "t1-u6-l5-w05",
@@ -1962,7 +2086,53 @@
    "prompt": "Write a short online review (60-80 words) of a concert, including a star rating.",
    "answer": "none",
    "answer_source": "none",
-   "note": "Exercise 5, free writing. The book prints no model answer."
+   "note": "Exercise 5, free writing. The book prints no model answer.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u6-l1-rc01",
+   "term": "term1",
+   "unit": 6,
+   "unit_title": "Let's Hang Out!",
+   "lesson": 1,
+   "lesson_title": "An Embarrassing Moment",
+   "kind": "passage",
+   "page": 85,
+   "prompt": "Speaking Tip: Making and responding to invitations. Inviting: Would you like to...? Do you want to join us...? Accepting: Yes, I'd love to. That sounds great. Declining politely: I'm sorry, I can't. Thanks, but maybe another time.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u6-l3-rc01",
+   "term": "term1",
+   "unit": 6,
+   "unit_title": "Let's Hang Out!",
+   "lesson": 3,
+   "lesson_title": "A Beautiful Day with Friends",
+   "kind": "passage",
+   "page": 88,
+   "prompt": "Language in Context: Reported Questions. When we tell someone about a question that another person asked, we use reported questions. We don't use the exact words, but we report what was asked. We usually use words like asked, wondered, and inquired. Basic rules: 1. Change the word order - no inversion (subject comes before verb). 2. Change the tense - usually one step back in time. 3. Use connecting words - if/whether for Yes/No questions, question words (what, where, when, why, how) for Wh-questions. 4. No question marks - reported questions are statements. Examples: Direct: Do you want to hang out? Reported: She asked if/whether I wanted to hang out. Direct: Where did you stay? Reported: He asked where I had stayed.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
+  },
+  {
+   "id": "t1-u6-l5-rc01",
+   "term": "term1",
+   "unit": 6,
+   "unit_title": "Let's Hang Out!",
+   "lesson": 5,
+   "lesson_title": "Tell the World What You Saw!",
+   "kind": "passage",
+   "page": 93,
+   "prompt": "Writing Tip: Writing a Review. A review is a written opinion about something you have experienced, like a movie, a book, a restaurant, a product, or a place. The main purpose of a review is to inform and persuade your readers. Paragraph 1: Introduction & Overall Impression. Paragraph 2: Specific Details. Paragraph 3: Pros and Cons. Paragraph 4: Conclusion & Recommendation.",
+   "answer": "",
+   "answer_source": "none",
+   "note": "Reference box printed on the page; reproduced verbatim. It is guidance, not a question.",
+   "audio_required": false
   }
  ]
 }
