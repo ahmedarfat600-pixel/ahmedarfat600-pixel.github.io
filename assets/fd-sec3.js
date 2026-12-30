@@ -108,11 +108,14 @@
         box.appendChild(a);
       });
     }
-    if (!box.parentNode) {
-      var nav = card.querySelector('.hub-nav');
-      if (nav && nav.parentNode === card) card.insertBefore(box, nav.nextSibling);
-      else card.insertBefore(box, card.firstChild ? card.firstChild.nextSibling : null);
-    }
+    /* it belongs directly above this grade's own section, exactly where the prep grades keep
+       theirs; if the section is not drawn yet it goes straight under the grade strip and is
+       moved again on the next pass. */
+    var sec = document.getElementById('fd-sec3');
+    var nav = card.querySelector('.hub-nav');
+    if (sec && sec.parentNode === card) { if (box.nextSibling !== sec) card.insertBefore(box, sec); }
+    else if (nav && nav.parentNode === card) { if (box.previousSibling !== nav) card.insertBefore(box, nav.nextSibling); }
+    else if (!box.parentNode) card.insertBefore(box, card.firstChild);
     var want = subKey();
     [].slice.call(box.children).forEach(function (a) {
       var on = a.getAttribute('data-k') === want;
@@ -582,6 +585,7 @@
     }
     syncSubnav(document.querySelector('.fcard'));
     build();
+    syncSubnav(document.querySelector('.fcard'));
     hideExtras(document.querySelector('.fcard'), document.getElementById('fd-sec3'));
   }
   window.addEventListener('hashchange', function () { soon(250); setTimeout(run, 900); });
