@@ -25,3 +25,5 @@
    question body. Light values only: the app inverts the page in dark mode. */
 .fd-s3-ans{margin-top:8px;background:#f2ecff;border:1px solid #d9cdf5;border-radius:12px;
   padding:8px 10px;font-size:15px;color:#2b1f57}
+.fd-s3-anslab{display:block;font-size:12px;font-weight:700;color:#6b46d6;margin-bottom:2px}
+.fd-s3-ansbody{font-size:15px;color:#2b1f57}

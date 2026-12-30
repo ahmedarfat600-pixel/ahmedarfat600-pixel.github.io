@@ -25,7 +25,7 @@
   /* the data files are replaced in place, so they carry their own version: without it a pupil
      who has loaded the page once keeps the old JSON forever behind force-cache. Bump this line
      whenever a file is swapped. */
-  var DATA_V = '9';
+  var DATA_V = '10';
   function get(f) {
     return fetch('/' + f + '?v=' + DATA_V, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
@@ -213,7 +213,13 @@
           done = true;
           var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
           why.classList.add('fd-s3-ans');
-          why.textContent = 'الإجابة: ' + iso(it.answer) + src;
+          /* the label and the answer are separate lines: one paragraph holding both puts the
+             Arabic label at the wrong end of an English sentence. */
+          why.textContent = '';
+          why.appendChild(el('span', 'fd-s3-anslab', 'الإجابة'));
+          var ansTxt = el('div', 'fd-s3-ansbody', iso(it.answer) + src);
+          ansTxt.dir = 'auto';
+          why.appendChild(ansTxt);
           why.hidden = false;
           rev.disabled = true;
           var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
@@ -253,7 +259,13 @@
           done = true;
           var src = it.answer_source === 'ours' ? ' (معنى من عندنا)' : '';
           why.classList.add('fd-s3-ans');
-          why.textContent = 'الإجابة: ' + iso(it.answer) + src;
+          /* the label and the answer are separate lines: one paragraph holding both puts the
+             Arabic label at the wrong end of an English sentence. */
+          why.textContent = '';
+          why.appendChild(el('span', 'fd-s3-anslab', 'الإجابة'));
+          var ansTxt = el('div', 'fd-s3-ansbody', iso(it.answer) + src);
+          ansTxt.dir = 'auto';
+          why.appendChild(ansTxt);
           why.hidden = false;
           rev.disabled = true;
           var g = box.querySelector('.fd-s3-ar'); if (g) g.hidden = false;
