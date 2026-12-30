@@ -4,18 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#7c5cd6">
+<script>try{var d=localStorage.getItem("faslna-dark");if(d===null)d=matchMedia("(prefers-color-scheme: dark)").matches?"1":"0";if(d==="1")document.documentElement.classList.add("dark")}catch(e){}</script>
 <title>خريطة التأسيس A1–C2</title>
 <style>
 @font-face{font-family:'Cairo Variable';font-style:normal;font-display:swap;font-weight:200 1000;src:url(/assets/cairo-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:'Cairo Variable';font-style:normal;font-display:swap;font-weight:200 1000;src:url(/assets/cairo-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
-:root{--bg:#12101b;--card:#1c1830;--card2:#241f3b;--line:rgba(155,124,240,.24);--txt:#eee9fb;--mut:#a49bc4;--acc:#9b7cf0;--acc2:#7c5cd6;--ok:#43c46e;--no:#ef5a6a}
+:root{--bg:#ffffff;--card:#f6f3fd;--card2:#eee8fb;--line:#e2dcef;--txt:#1d1530;--mut:#6b6478;--acc:#5b36c4;--acc2:#6a3fd1;--ok:#1f9d55;--no:#d93a4a;--head:#f7f4ff;--dim:#6b6478;--bar:#e6e0f5;--wash:rgba(20,15,32,.03);--wash2:rgba(20,15,32,.02)}
+html.dark{--bg:#12101b;--card:#1c1830;--card2:#241f3b;--line:rgba(155,124,240,.24);--txt:#eee9fb;--mut:#a49bc4;--acc:#9b7cf0;--acc2:#7c5cd6;--ok:#43c46e;--no:#ef5a6a;--head:#181428;--dim:#6f678f;--bar:#2a2540;--wash:rgba(255,255,255,.03);--wash2:rgba(255,255,255,.02)}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{font-family:'Cairo Variable',system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--txt);line-height:1.75;-webkit-tap-highlight-color:transparent}
 a{color:var(--acc)}
-header{position:sticky;top:0;z-index:20;background:#181428;border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:10px;justify-content:space-between}
-header h1{font-size:16px;margin:0;font-weight:800}
+header{position:sticky;top:0;z-index:20;background:var(--head);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:10px;justify-content:space-between}
+header h1{font-size:15px;margin:0;font-weight:800;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);white-space:nowrap}
+header>span{flex:none}
 .wrap{padding:12px 14px 112px;max-width:860px;margin:0 auto}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:0 0 12px}
 .lead b{color:var(--acc)}
@@ -35,20 +38,20 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .unit .name{font-weight:800;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
 @media(min-width:560px){.slots{grid-template-columns:repeat(4,1fr)}}
-.slot{border:1px dashed var(--line);background:transparent;border-radius:11px;padding:7px 4px;text-align:center;font-size:11.5px;color:#6f678f;font-weight:700;line-height:1.3}
+.slot{border:1px dashed var(--line);background:transparent;border-radius:11px;padding:7px 4px;text-align:center;font-size:11.5px;color:var(--dim);font-weight:700;line-height:1.3}
 .slot.open{border-style:solid;border-color:var(--acc);background:rgba(155,124,240,.08);color:var(--txt);cursor:pointer}
 .slot .n{display:block;font-size:10px;opacity:.7;font-weight:700}
 .btn{display:inline-block;border:0;border-radius:14px;padding:11px 18px;font:inherit;font-weight:800;font-size:14.5px;background:var(--acc2);color:#fff;cursor:pointer;text-decoration:none}
 .btn.alt{background:var(--card2);color:var(--txt);border:1px solid var(--line)}
 .btn.wide{width:100%;display:block;text-align:center}
-.btn:disabled{background:#2a2540;color:#6f678f;cursor:default}
+.btn:disabled{background:var(--bar);color:var(--dim);cursor:default}
 .note{font-size:12.5px;color:var(--mut);margin:8px 0 0}
 /* الإنجليزي المعزول بياخد مسافة صغيرة على الجانبين، عشان ما يلزقش في حرف عربي */
 bdi[dir="ltr"]{unicode-bidi:isolate;margin:0 6px;padding:0 1px;display:inline-block}
 /* شريط الأقسام: ثمانية أزرار في سطرين، من غير زر لوحده */
 .sectrow{gap:6px!important}
 .sectrow .chip{font-size:12.5px!important;padding:0 10px!important;min-height:32px!important}
-.prog{height:8px;border-radius:8px;background:#2a2540;overflow:hidden;margin:8px 0 4px;direction:rtl}
+.prog{height:8px;border-radius:8px;background:var(--bar);overflow:hidden;margin:8px 0 4px;direction:rtl}
 .prog i{display:block;height:100%;background:var(--ok);width:0}
 .lrow{display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:9px;font:inherit;color:inherit;cursor:pointer}
 .lrow:disabled{opacity:.5;cursor:default}
@@ -93,7 +96,7 @@ bdi[dir="ltr"]{unicode-bidi:isolate;margin:0 6px;padding:0 1px;display:inline-bl
 .opt.ok{border-color:var(--ok);background:rgba(67,196,110,.14)}
 .opt.no{border-color:var(--no);background:rgba(239,90,106,.14)}
 .opt:disabled{cursor:default}
-.fb{border-radius:14px;padding:11px 13px;margin-top:9px;border:1px solid var(--line);border-inline-start-width:4px;background:rgba(255,255,255,.03)}
+.fb{border-radius:14px;padding:11px 13px;margin-top:9px;border:1px solid var(--line);border-inline-start-width:4px;background:var(--wash)}
 .fb.ok{border-inline-start-color:var(--ok)}
 .fb.no{border-inline-start-color:var(--no)}
 .fb .v{font-weight:800;font-size:14.5px}
@@ -105,14 +108,14 @@ bdi[dir="ltr"]{unicode-bidi:isolate;margin:0 6px;padding:0 1px;display:inline-bl
 .hide{display:none!important}
 .tin{display:flex;gap:7px;flex-wrap:wrap}
 .tin input{flex:1;min-width:130px;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:13px;padding:11px 13px;font:inherit;font-size:15px;direction:ltr}
-.ordline{min-height:44px;border:1px dashed var(--line);border-radius:13px;padding:7px;display:flex;gap:7px;flex-wrap:wrap;background:rgba(255,255,255,.02)}
+.ordline{min-height:44px;border:1px dashed var(--line);border-radius:13px;padding:7px;display:flex;gap:7px;flex-wrap:wrap;background:var(--wash2)}
 .ordbank{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
 .wchip{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:11px;padding:7px 12px;font:inherit;font-weight:700;direction:ltr;cursor:pointer}
 .wchip.used{opacity:.32}
 textarea{width:100%;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:13px;padding:11px;font:inherit;direction:ltr;min-height:70px}
 .model{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin-top:7px;font-size:13px;direction:ltr}
 .model small{display:block;direction:rtl;color:var(--mut);margin-top:4px}
-.score{position:fixed;bottom:0;right:0;left:0;background:#181428;border-top:1px solid var(--line);padding:10px 14px 12px;z-index:30}
+.score{position:fixed;bottom:0;right:0;left:0;background:var(--head);border-top:1px solid var(--line);padding:10px 14px 12px;z-index:30}
 .score .cnt{display:block;text-align:center;font-size:13px;color:var(--mut);margin:0 auto 7px;font-weight:700;max-width:860px}
 .score .btn.wide{max-width:860px;margin:0 auto}
 .score b{font-weight:800;color:var(--txt)}
@@ -140,7 +143,7 @@ textarea{width:100%;border:1px solid var(--line);background:var(--card);color:va
 .rec .t{display:flex;align-items:center;gap:10px;margin-bottom:9px}
 .rec .t .en{font-weight:800;direction:ltr;font-size:16px}
 .rec .t .ar{color:var(--mut);font-size:13px;flex:1}
-.rec .lvl{height:8px;border-radius:8px;background:#2a2540;overflow:hidden;margin:8px 0}
+.rec .lvl{height:8px;border-radius:8px;background:var(--bar);overflow:hidden;margin:8px 0}
 .rec .lvl i{display:block;height:100%;width:0;background:var(--acc)}
 .rec .row{display:flex;gap:8px;flex-wrap:wrap}
 .rec .msg{font-size:13px;color:var(--mut);margin-top:8px}
@@ -150,6 +153,12 @@ textarea{width:100%;border:1px solid var(--line);background:var(--card);color:va
 .check input{width:20px;height:20px;accent-color:var(--acc2)}
 .back{display:flex;gap:9px;align-items:center;margin-bottom:11px}
 .back button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:13px;padding:8px 14px;font:inherit;font-weight:800;cursor:pointer}
+
+/* v1300: «تأسيس ٢» — the foundation section carries two tabs: الأساسيات (the app page) and this old map. */
+.fd2tabs{display:flex;gap:8px;align-items:center;padding:10px 14px 2px;max-width:860px;margin:0 auto}
+.fd2tabs a{flex:1 1 0;min-width:124px;text-align:center;text-decoration:none;font-weight:800;font-size:15px;padding:11px 12px;border-radius:16px;border:1.6px solid var(--line);background:var(--card2);color:var(--txt)}
+.fd2tabs a.on{background:var(--acc2);border-color:var(--acc2);color:#fff}
+.fd2tg{flex:none;border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:999px;font:inherit;font-size:12px;font-weight:800;line-height:1;cursor:pointer;padding:9px 10px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -158,9 +167,10 @@ textarea{width:100%;border:1px solid var(--line);background:var(--card);color:va
   <h1 id="hTitle">خريطة التأسيس A1–C2</h1>
   <span style="display:flex;gap:12px;align-items:center">
     <a id="allSec" href="/foundation-sections.html">كل الأقسام</a>
-    <a id="backHome" href="/">رجوع للمنصة</a>
+    <a id="backHome" href="/">المنصة</a>
   </span>
 </header>
+<nav class="fd2tabs" aria-label="أقسام التأسيس"><a href="/index.html#/foundations">الأساسيات</a><a class="on" href="/foundation.html" aria-current="page">تأسيس ٢</a><button id="fd2theme" class="fd2tg" type="button">الوضع الداكن</button></nav>
 <div class="wrap" id="app"><p style="text-align:center;color:#6a62a0">بيحمّل…</p></div>
 <div class="score hide" id="scoreBar"><span class="cnt" id="scoreTxt"></span><button class="btn wide" id="nextBtn">اللي بعده</button></div>
 <script>
@@ -1342,5 +1352,11 @@ boot();
 </script>
 <link rel="stylesheet" href="/assets/fd-modern.css"><script src="/assets/fd-modern.js" defer></script>
 <script defer src="/assets/fd-navfix.js"></script>
+
+<script>/* v1300: one theme switch for the whole page, same key the app uses (faslna-dark). */
+(function(){var b=document.getElementById("fd2theme");if(!b)return;
+function paint(){var dark=document.documentElement.classList.contains("dark");b.textContent=dark?"الوضع الفاتح":"الوضع الداكن";b.setAttribute("aria-label",dark?"تحويل الصفحة للوضع الفاتح":"تحويل الصفحة للوضع الداكن")}
+b.onclick=function(){var dark=!document.documentElement.classList.contains("dark");document.documentElement.classList.toggle("dark",dark);try{localStorage.setItem("faslna-dark",dark?"1":"0")}catch(e){}paint()};
+paint()})();</script>
 </body>
 </html>
