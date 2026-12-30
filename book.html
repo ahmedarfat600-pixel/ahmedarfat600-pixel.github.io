@@ -21,6 +21,11 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .fd-multi .opts li{cursor:pointer;user-select:none}
 .fd-multi .opts li[aria-selected="true"]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--bg))}
 .fd-multi .opts li.ok{border-color:var(--ok)}
+/* v425: the same picking on a normal question row, graded from the row's own key */
+.fd-mc .opts li{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+.fd-mc .opts li.ok{border-color:var(--ok);color:var(--ok);font-weight:800}
+.fd-mc .opts li.bad{border-color:var(--warn);color:var(--warn)}
+.fd-mc .opts li[aria-selected="true"]{background:color-mix(in srgb,var(--acc) 10%,var(--bg))}
 .fdcheck{margin-top:8px;border:0;background:var(--acc);color:#fff;font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;cursor:pointer}
 .fdfb{margin-top:8px;font-size:14px;font-weight:700}
 .fdfb.good{color:var(--ok)}
@@ -578,15 +583,20 @@ function render(){
             (aTxt?('<div class="ans"><bdi>'+esc(aTxt)+'</bdi></div>'):'')+wLine+hint+
             '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+(r.tag?' · '+esc(r.tag):'')+'</div></div>';
         }
+        /* v425: a row that carries a key is answerable, not a picture of an answer. The option
+           taps, the screen grades from the row's own `a` - never from anything recomputed - and a
+           wrong tap also shows the right one. Rows with no key keep no tapping at all. */
+        var keyOk=(typeof r.a==='number' && r.a>=0 && r.a<optsArr.length && !nk);
         var opts=optsArr.map(function(o,j){
-          var ok=(showAns && !nk && typeof r.a==='number' && r.a===j);
-          return '<li class="'+(ok?'ok':'')+'"><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
+          var ok=(showAns && keyOk && r.a===j);
+          return '<li class="'+(ok?'ok':'')+'" data-j="'+j+'"'+(keyOk?' role="button" tabindex="0"':'')+'><bdi dir="ltr">'+esc(String.fromCharCode(97+j))+'. '+esc(o)+'</bdi>'+(ok?' ✓':'')+'</li>';
         }).join('');
         var badge=nk?'<span class="badge">مش متصحح</span>':'';
         /* the half-book's theory-table rows carry the book's own explanation of the rule; it goes
            under the options as secondary text, and only once the answer is on screen, because it
            names the answer. */
-        return '<div class="item"><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+scBox(scriptsFor(r))+expl+why+kn+
+        return '<div class="item'+(keyOk?' fd-mc':'')+'"'+(keyOk?' data-key="'+r.a+'" data-why="'+esc(whyTxt||'')+'"':'')+'><div class="q"><bdi>'+esc(r.q)+'</bdi>'+badge+'</div><ul class="opts">'+opts+'</ul>'+
+          (keyOk?'<div class="fdfb" hidden></div>':'')+scBox(scriptsFor(r))+expl+why+kn+
           '<div class="meta">'+esc(r.section||'')+(r.sb?' · صفحة '+esc(r.sb):'')+'</div></div>';
       }).join('');
     } else if(cur==='t'){
@@ -758,6 +768,32 @@ if(PENDING[G]){
 <script>(function(){try{var t=0;var iv=setInterval(function(){var n=document.querySelector('.fdm-bottomnav');if(n){n.querySelectorAll('a').forEach(function(a){var on=a.dataset.k==='book';a.classList.toggle('fdm-on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});clearInterval(iv)}if(++t>40)clearInterval(iv)},150)}catch(e){}})();</script>
 
 <script>
+document.addEventListener('click',function(e){
+  var li=e.target.closest?e.target.closest('.fd-mc .opts li'):null;
+  if(!li)return;
+  var box=li.closest('.fd-mc');
+  if(!box||box.getAttribute('data-done'))return;
+  var key=parseInt(box.getAttribute('data-key'),10);
+  if(isNaN(key))return;
+  var j=parseInt(li.getAttribute('data-j'),10);
+  if(isNaN(j))return;
+  box.setAttribute('data-done','1');
+  var lis=box.querySelectorAll('.opts li');
+  lis[j].classList.add(j===key?'ok':'bad');
+  lis[j].setAttribute('aria-selected','true');
+  if(j!==key&&lis[key]){lis[key].classList.add('ok');lis[key].innerHTML=lis[key].innerHTML+' ✓';}
+  var fb=box.querySelector('.fdfb');
+  if(fb){
+    fb.textContent=(j===key?'إجابة صح ✓':'مش صح — الإجابة الصح: '+String.fromCharCode(97+key));
+    fb.className='fdfb '+(j===key?'good':'bad');
+    fb.hidden=false;
+  }
+  var w=box.getAttribute('data-why');
+  if(w){
+    var d=document.createElement('div');d.className='model';d.dir='auto';d.style.whiteSpace='pre-wrap';d.textContent=w;
+    if(fb&&fb.parentNode)fb.parentNode.insertBefore(d,fb.nextSibling);else box.appendChild(d);
+  }
+});
 document.addEventListener('click',function(e){
   var pick=e.target.closest?e.target.closest('.fd-multi .opts li'):null;
   if(pick){
