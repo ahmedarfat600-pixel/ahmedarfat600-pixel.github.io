@@ -74,24 +74,54 @@
   /* a real picture beats a symbol: word-photos.json holds licensed photographs
      (Wikimedia Commons, licence and author recorded per word) - the words screen never
      read that file, so its 21 real photos were dead weight. Checked first, emoji after. */
-  function srcFor(word) {
-    var c = cands(word), i, k;
+  /* v9 (2026-12-31): the pictogram layer. A real photograph wins, then the ARASAAC pictogram the
+     picture agent drew for the word (img/word-pict/<grade>/<word>.png, licence CC BY-NC-SA 4.0),
+     and only then the old emoji map. The pictograms are walked as candidate URLs and an image that
+     does not exist simply falls through to the next one, so a word with no PNG keeps its emoji. */
+  var PICT_GRADES = ['sec3', 'phrases', 'prep1'];
+  function srcList(word) {
+    var c = cands(word), out = [], i, k;
     if (photos) {
       for (i = 0; i < c.length; i++) {
         k = c[i];
-        if (k && photos[k] && photos[k].f) return photos[k].f;
+        if (k && photos[k] && photos[k].f) { out.push(photos[k].f); break; }
       }
     }
-    if (!icons) return null;
-    for (i = 0; i < c.length; i++) {
-      k = c[i];
-      if (k && icons[k]) return '/emoji/' + icons[k];
+    for (i = 0; i < c.length && out.length < 6; i++) {
+      k = String(c[i] || '').trim();
+      if (!k || /[^a-z0-9' -]/i.test(k)) continue;
+      var slug = k.toLowerCase().replace(/\s+/g, '-');
+      for (var g = 0; g < PICT_GRADES.length; g++) {
+        var u = '/img/word-pict/' + PICT_GRADES[g] + '/' + slug + '.png';
+        if (out.indexOf(u) < 0) out.push(u);
+      }
+      if (out.length >= 6) break;
     }
-    return null;
+    if (icons) {
+      for (i = 0; i < c.length; i++) {
+        k = c[i];
+        if (k && icons[k]) { out.push('/emoji/' + icons[k]); break; }
+      }
+    }
+    return out;
+  }
+  function srcFor(word) {
+    var l = srcList(word);
+    return l.length ? l[0] : null;
   }
   /* one card image, with two retries: on a cold first load the browser fetches a couple of
      hundred small SVGs at once and a few of them come back as an error; the same file loads
      fine a moment later, so a single failure is not a reason to leave the card bare. */
+  function setList(im, list) {
+    var i = 0;
+    im.onerror = function () {
+      i++;
+      if (i < list.length) { im.src = list[i]; return; }
+      setSrc(im, list[list.length - 1]);
+    };
+    im.dataset.fdwpTry = '0';
+    im.src = list[0];
+  }
   function setSrc(im, src) {
     im.onerror = function () {
       var n = +(im.dataset.fdwpTry || 0);
@@ -139,9 +169,9 @@
       if (im.getAttribute('src')) { el.dataset.fdwp = 'have'; continue; }
       if (el.dataset.fdwp === 'none') continue;
       if (im.dataset.fdwpfail) { im.dataset.fdwpfail = ''; im.dataset.fdwpTry = '0'; }
-      var src = srcFor(String(el.textContent || '').trim());
-      if (!src) { el.dataset.fdwp = 'none'; blank(im); continue; }
-      setSrc(im, src);
+      var list = srcList(String(el.textContent || '').trim());
+      if (!list.length) { el.dataset.fdwp = 'none'; blank(im); continue; }
+      setList(im, list);
       im.style.removeProperty('display');
       im.classList.add('fdwp-img');
       el.dataset.fdwp = 'icon';
@@ -151,7 +181,7 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { photos = d; fill(); } })
     .catch(function () {});
-  fetch('/word-icons.json?v=9', { cache: 'force-cache' })
+  fetch('/word-icons.json?v=10', { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
     .catch(function () {});
