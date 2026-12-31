@@ -70,13 +70,20 @@ function tabs(){
   var r=route(),g=r[0];
   if(!/^prim[1-6]$/.test(g)||r.length>1)return;
   var sub=document.querySelector('.hub-subnav');
-  if(!sub||sub.getAttribute('data-fdmmp')==='1')return;
+  if(!sub)return;
+  var want='#/mindmaps?g='+g;
+  var have=sub.querySelector('[data-fdmmp="1"]');
+  if(have){
+    if(have.getAttribute('href')!==want)have.setAttribute('href',want);
+    if(sub.children[1]!==have)sub.insertBefore(have,sub.children[1]||null);
+    return;
+  }
   var tpl=sub.children[sub.children.length-1];
   if(!tpl)return;
-  sub.setAttribute('data-fdmmp','1');
   var a=document.createElement(tpl.tagName.toLowerCase()==='a'?'a':'button');
   a.className=String(tpl.className||'');
-  if(a.tagName==='A'){a.href='#/mindmaps?g='+g}else{a.type='button';a.onclick=function(){location.hash='#/mindmaps?g='+g}}
+  a.setAttribute('data-fdmmp','1');
+  if(a.tagName==='A'){a.href=want}else{a.type='button';a.onclick=function(){location.hash=want}}
   a.textContent='خريطة المنهج';
   sub.insertBefore(a,sub.children[1]||null);
 }
