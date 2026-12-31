@@ -647,9 +647,18 @@ function finish(kind){
 
 /* ---------------- boot ---------------- */
 const WORDS='/games/words-by-lesson.json';
+async function gamePageCache(){
+ /* the page cache name carries the build, so a cached page can never be served against a newer
+    shell: a name that never changes is the same defect as a script URL that never changes. */
+ var n='0';
+ try{var r=await fetch('/version.json',{cache:'no-store'});var j=await r.json();if(j&&j.build)n=String(j.build).replace(/[^0-9]/g,'')||'0';}catch(_){}
+ var name='faslna-game-pages-v'+n;
+ try{var ks=await caches.keys();for(const k of ks){if(/^faslna-game-pages-v/.test(k)&&k!==name)await caches.delete(k)}}catch(_){}
+ return caches.open(name);
+}
 async function cachePage(){
  if(!('serviceWorker' in navigator)||!('caches' in window))return;
- try{const c=await caches.open('faslna-game-pages-v1'),u=location.origin+location.pathname,r=await fetch(u,{cache:'no-cache'});
+ try{const c=await gamePageCache(),u=location.origin+location.pathname,r=await fetch(u,{cache:'no-cache'});
  await c.add('/games/lesson-note.js').catch(()=>{});
  if(r.ok&&r.headers.get('content-type')?.includes('text/html')){const b=await r.text();if(b.includes('<meta name="faslna-game"'))await c.put(u,new Response(b,{headers:{'content-type':'text/html; charset=utf-8'}}));}
  }catch(_){}
