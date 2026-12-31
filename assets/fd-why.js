@@ -29,7 +29,10 @@
       .replace(/[\u061F?]/g, '')
       .replace(/\s+/g, ' ')
       .trim()
-      .toLowerCase();
+      .toLowerCase()
+      /* a stem that opens with a mark of its own («/ Maged : …», a dash, a bullet) has to key
+         the same as the same stem without it, because the screen and the file disagree there */
+      .replace(/^[^a-z\u0600-\u06FF0-9]+/, '');
   }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -46,6 +49,11 @@
       i = m.index + m[0].length;
     }
     return out + esc(t.slice(i));
+  }
+  function arDigits(n) {
+    return String(n == null ? '' : n).replace(/[0-9]/g, function (d) {
+      return String.fromCharCode(0x0660 + (+d));
+    });
   }
   function gradeNow() {
     var r = (location.hash || '').replace(/^#\/?/, '').split('?')[0].split('/').filter(Boolean);
@@ -65,18 +73,19 @@
         (rows || []).forEach(function (row) {
           var why = String(row && row.why || '').trim();
           if (!why) return;
+          var val = { w: why, p: String(row.sb == null ? '' : row.sb).trim() };
           var raw = String(row.q || row.prompt || '');
           var k = norm(raw);
-          if (k && !map[k]) map[k] = why;
+          if (k && !map[k]) map[k] = val;
           /* a short prefix key catches the screen's own trimming and punctuation differences */
-          if (k.length > 25 && !map['~' + k.slice(0, 25)]) map['~' + k.slice(0, 25)] = why;
+          if (k.length > 25 && !map['~' + k.slice(0, 25)]) map['~' + k.slice(0, 25)] = val;
           /* a block row is printed as one prompt but the screen splits it into its numbered
              lines, so each line is a key of its own: a True/False card taken out of a block
              still finds the block's reason. */
           if (raw.indexOf('\n') > -1) {
             raw.split('\n').forEach(function (ln) {
               var lk = norm(ln);
-              if (lk && lk.length > 8 && !map[lk]) map[lk] = why;
+              if (lk && lk.length > 8 && !map[lk]) map[lk] = val;
             });
           }
         });
@@ -99,11 +108,16 @@
     }
     return '';
   }
-  function attach(fb) {
-    var box = fb.closest ? fb.closest('.hub-q') : null;
+  function revealed(box) {
+    if (box.querySelector('.hub-fb')) return true;
+    var graded = box.querySelector('.hub-opt.is-right,.hub-opt.is-wrong');
+    return !!graded;
+  }
+  function attach(box) {
     if (!box || box.getAttribute('data-fdwhy')) return;
+    if (!revealed(box)) return;
     box.setAttribute('data-fdwhy', '1');
-    var line = box.querySelector('.hub-qline');
+    var line = box.querySelector('.hub-qline') || box.querySelector('.hub-qtitle') || box.querySelector('.hub-en');
     var key = norm(line ? line.textContent : '');
     /* the card prints its own label («فهم · صفحة ١٠») inside the same line as the stem, so the
        key starts at the first Latin letter - the printed stem is English on every grade. */
@@ -112,16 +126,27 @@
     var g = gradeNow();
     if (!g || !key) return;
     ensure(g).then(function (map) {
-      var why = map[key] || map['~' + key.slice(0, 25)] || scan(map, key);
-      try { window.__fdWhyLast = { key: key, hit: !!why, size: Object.keys(map).length }; } catch (e) {}
+      var hit = map[key] || map['~' + key.slice(0, 25)] || scan(map, key);
+      var why = hit ? hit.w : '';
+      try { window.__fdWhyLast = { key: key, hit: !!why, size: Object.keys(map).length, grade: g }; } catch (e) {}
       if (!why) return;
       if (box.querySelector('.fd-why')) return;
       var d = document.createElement('div');
       d.className = 'fd-why';
       d.dir = 'rtl';
       d.style.cssText = 'margin-top:8px;padding:8px 10px;border-radius:12px;background:#f6f1ff;font-size:14px;line-height:1.7;text-align:right';
-      d.innerHTML = rtlHtml(why);
-      var host = box.querySelector('.hub-fb') || fb;
+      /* On رابعة the answer is the book's own key, so the answer is not ours to label - the
+         explanation is. The label sits above the reason and carries the printed page. */
+      if (g === 'prim4') {
+        var lab = document.createElement('div');
+        lab.className = 'fd-why-src';
+        lab.dir = 'rtl';
+        lab.style.cssText = 'font-size:12px;font-weight:700;color:#5b5470;margin-bottom:4px';
+        lab.textContent = 'الشرح بصياغتنا' + (hit.p ? ' · ص ' + '⁦' + arDigits(hit.p) + '⁩' : '');
+        d.appendChild(lab);
+      }
+      d.insertAdjacentHTML('beforeend', rtlHtml(why));
+      var host = box.querySelector('.hub-fb') || box.querySelector('.hub-opts') || null;
       if (host && host.parentNode) host.parentNode.insertBefore(d, host.nextSibling);
       else box.appendChild(d);
     }).catch(function () {});
@@ -139,7 +164,9 @@
   }
   function scan() {
     trimLetters(document);
-    [].slice.call(document.querySelectorAll('.hub-fb')).forEach(attach);
+    [].slice.call(document.querySelectorAll('.hub-q')).forEach(function (box) {
+      if (box.querySelector('.hub-fb') || box.querySelector('.hub-opt.is-right,.hub-opt.is-wrong')) attach(box);
+    });
   }
   var t = null;
   function later() { clearTimeout(t); t = setTimeout(scan, 60); }
