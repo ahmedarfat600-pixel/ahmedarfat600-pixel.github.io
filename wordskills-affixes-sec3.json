@@ -1,7 +1,7 @@
 {
  "_source": "El-Moasser 3 Sec 2027 T1 — the book's own Prefixes & Suffixes tables, read off the printed pages",
  "_read": "pages read as images of the printed book; every row below is what the page prints, including the book's Function column in Arabic",
- "_note": "Units 1-3 done (U1 printed 32, 50, 58; U2 printed 81, 99, 107; U3 printed 145). Unit 4 complete: printed 179, 195, 201 (Lessons 1&2, Lesson 3, Lessons 5&6), read off the page images. Units 5-6 not in this file yet - their table pages are located (PDF 216, 232, 239) but not transcribed. Nothing here is inferred.",
+ "_note": "Units 1-4 done (U1 printed 32, 50, 58; U2 81, 99, 107; U3 145; U4 179, 195, 201). Unit 5 done: printed 222, 238, 245, read off the page images. Unit 6 not in this file yet - nothing here is inferred.",
  "units": {
   "1": [
    {
@@ -457,6 +457,167 @@
       "function_ar": "تحول الفعل / الاسم إلى صفة",
       "example": "stressed",
       "example_ar": "متوتر / مشغوط"
+     }
+    ]
+   }
+  ],
+  "5": [
+   {
+    "printed_page": 222,
+    "rows": [
+     {
+      "word": "disappoint",
+      "word_ar": "يحبط",
+      "affix": "-ed",
+      "function_ar": "تحول الفعل إلى صفة",
+      "example": "disappointed",
+      "example_ar": "محبَط"
+     },
+     {
+      "word": "design",
+      "word_ar": "يصمم",
+      "affix": "-er",
+      "function_ar": "تحول الفعل إلى اسم فاعل",
+      "example": "designer",
+      "example_ar": "مصمم"
+     },
+     {
+      "word": "sure",
+      "word_ar": "متأكد",
+      "affix": "un-",
+      "function_ar": "يعطي عكس المعنى",
+      "example": "unsure",
+      "example_ar": "غير متأكد"
+     },
+     {
+      "word": "skill",
+      "word_ar": "مهارة",
+      "affix": "-ful",
+      "function_ar": "تحول الاسم إلى صفة بمعنى مليء بـ",
+      "example": "skillful",
+      "example_ar": "ماهر"
+     },
+     {
+      "word": "real",
+      "word_ar": "حقيقي",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة إلى اسم",
+      "example": "reality",
+      "example_ar": "حقيقة - واقعية"
+     },
+     {
+      "word": "able",
+      "word_ar": "قادر",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة إلى اسم",
+      "example": "ability",
+      "example_ar": "قدرة"
+     },
+     {
+      "word": "excite",
+      "word_ar": "يحمس",
+      "affix": "-ment",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "excitement",
+      "example_ar": "حماس"
+     },
+     {
+      "word": "achieve",
+      "word_ar": "يحقق - ينجز",
+      "affix": "-ment",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "achievement",
+      "example_ar": "إنجاز"
+     }
+    ]
+   },
+   {
+    "printed_page": 238,
+    "rows": [
+     {
+      "word": "train",
+      "word_ar": "يتدرب",
+      "affix": "-ing",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "training",
+      "example_ar": "تدريب"
+     },
+     {
+      "word": "regular",
+      "word_ar": "منتظم",
+      "affix": "-ly",
+      "function_ar": "تحول الصفة إلى ظرف",
+      "example": "regularly",
+      "example_ar": "بطريقة منتظمة"
+     },
+     {
+      "word": "educate",
+      "word_ar": "يعلم",
+      "affix": "-ion",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "education",
+      "example_ar": "التعليم"
+     },
+     {
+      "word": "nature",
+      "word_ar": "الطبيعة",
+      "affix": "-al",
+      "function_ar": "تحول الاسم لصفة",
+      "example": "natural",
+      "example_ar": "طبيعي"
+     }
+    ]
+   },
+   {
+    "printed_page": 245,
+    "rows": [
+     {
+      "word": "own",
+      "word_ar": "يملك",
+      "affix": "-er",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "owner",
+      "example_ar": "صاحب / مالك"
+     },
+     {
+      "word": "differ",
+      "word_ar": "يختلف",
+      "affix": "-ence",
+      "function_ar": "يحول الفعل إلى اسم",
+      "example": "difference",
+      "example_ar": "اختلاف / فارق"
+     },
+     {
+      "word": "success",
+      "word_ar": "نجاح",
+      "affix": "-ful",
+      "function_ar": "تحول الاسم إلى صفة",
+      "example": "successful",
+      "example_ar": "ناجح"
+     },
+     {
+      "word": "predict",
+      "word_ar": "يتنبأ",
+      "affix": "-ion",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "prediction",
+      "example_ar": "تنبؤ"
+     },
+     {
+      "word": "create",
+      "word_ar": "يبدع - يصنع",
+      "affix": "-ive",
+      "function_ar": "تحول الفعل لصفة",
+      "example": "creative",
+      "example_ar": "مبدع"
+     },
+     {
+      "word": "assess",
+      "word_ar": "يقيم",
+      "affix": "-ment",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "assessment",
+      "example_ar": "تقييم"
      }
     ]
    }
