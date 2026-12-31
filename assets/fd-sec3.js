@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=17';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=18';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -251,6 +251,17 @@
     ['passages', '#/sec3/passages', 'قطع'],
     ['words', '#/sec3/words', 'كلمات'],
     ['games', '#/sec3/games', 'الألعاب']];
+  /* How Al-Moasser splits a unit into parts. Only Unit 1 has been mapped so far - Part One is
+     Lessons 1-2 (pp. 28-40, vocabulary), Part Two is Lesson 3 (pp. 41-56, grammar only, no
+     vocabulary tables), Part Three is Lessons 4-5 (pp. 57-67, vocabulary). A unit with no map
+     here keeps the plain lesson tabs, so nothing is guessed for the units still being mapped. */
+  var PARTS = {
+    '1': [
+      { n: 'الجزء الأول', lessons: [1, 2], pages: [28, 40], kind: 'words' },
+      { n: 'الجزء الثاني', lessons: [3], pages: [41, 56], kind: 'grammar' },
+      { n: 'الجزء الثالث', lessons: [4, 5], pages: [57, 67], kind: 'words' }
+    ]
+  };
   var TERM_KEY = 'faslna-s3-term';
 
   function subKey() {
@@ -781,6 +792,19 @@
             var lessons = (unit && unit.lessons) || [];
             if (!lessons.length) { pane.appendChild(el('p', 'fpara', 'الوحدة دي لسه مش متاحة')); return; }
             if (unit.title) { var ti = el('div', 'fd-s3-unit-title', unit.title); ti.dir = 'ltr'; pane.appendChild(ti); }
+            var MAP = PARTS[String(u)];
+            if (MAP) {
+              /* the book's own parts, with their lessons and their printed page range */
+              MAP.forEach(function (P, i) {
+                var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
+                  ' · ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1]);
+                var b = chip(lbl, COLORS[i % COLORS.length]);
+                b.addEventListener('click', function () { drawPart(P, i); });
+                box.appendChild(b);
+              });
+              drawPart(MAP[0], 0);
+              return;
+            }
             lessons.forEach(function (L) {
               var b = chip('الدرس ' + ar(L.n), COLORS[(L.n - 1) % COLORS.length]);
               b.addEventListener('click', function () { drawLesson(L.n); });
@@ -808,6 +832,46 @@
               if (n === 3) { drawGrammar(host, u, L); return; }
               if (n === 5) { drawWriting(host, L); return; }
               drawLessonWords(host, u, L, n === lastWordLesson);
+            }
+
+            function drawPart(P, idx) {
+              [].slice.call(box.children).forEach(function (c, i) { on(c, i === idx); });
+              [].slice.call(pane.querySelectorAll('.fd-s3-lbody')).forEach(function (x) { x.parentNode.removeChild(x); });
+              var host = el('div', 'fd-s3-lbody');
+              pane.appendChild(host);
+              var head = el('div', 'fd-s3-lesson');
+              head.dir = 'rtl';
+              head.appendChild(el('strong', null, P.n + ' · ' +
+                (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0]))));
+              head.appendChild(el('span', 'fd-s3-lesson-pg', 'ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1])));
+              host.appendChild(head);
+              if (P.kind === 'grammar') { drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {}); return; }
+              var rows = [], seen = {};
+              lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; }).forEach(function (L) {
+                (L.lesson_words || []).forEach(function (w) {
+                  var r = rowOf(w);
+                  if (!r.word) return;
+                  var k = r.word.toLowerCase();
+                  if (seen[k]) return;
+                  seen[k] = 1; rows.push(r);
+                });
+              });
+              var bySec = {}, sorder = [];
+              rows.forEach(function (r) {
+                var k = String(r.section || '');
+                if (!bySec[k]) { bySec[k] = []; sorder.push(k); }
+                bySec[k].push(r);
+              });
+              sorder.forEach(function (k) {
+                var hd = el('div', 'hub-h', String(k).replace(/^\s*\d+\s+/, ''));
+                hd.dir = 'auto';
+                hd.appendChild(el('span', 'fd-s3-secn', ar(bySec[k].length)));
+                host.appendChild(hd);
+                var grid = el('div', 'hub-cards');
+                bySec[k].forEach(function (r) { grid.appendChild(wordCard(r, 'all')); });
+                host.appendChild(grid);
+              });
+              if (!rows.length) host.appendChild(el('div', 'hub-h', 'الجزء ده مفيهوش كلمات مطبوعة'));
             }
 
             function drawLessonWords(host, u, L, withLeftovers) {
