@@ -124,8 +124,43 @@ function menu(){
   c.appendChild(chips);
   app.appendChild(c);
 }
-fetch('/games/story/stories.json').then(function(r){return r.json()}).then(function(d){
-  S=(d||[]).filter(function(x){return x.s&&x.s.length>=3});
+/* the novel's chapters come from the same shared scene file the reader uses
+   (/monte-cristo-scene-text.json), so a correction to the book's text reaches both pages.
+   Every existing passage in stories.json is kept exactly as it is; the chapters are added to it. */
+function novelChapters(blocks){
+  var out=[],by={};
+  (blocks||[]).forEach(function(b){
+    if(!by[b.chapter]){by[b.chapter]=[];out.push(by[b.chapter])}
+    by[b.chapter].push(b);
+  });
+  var titles={};
+  return out.map(function(list){
+    var ch=list[0].chapter;
+    var sents=[];
+    list.forEach(function(b){
+      String(b.text||'').split(/(?<=[.!?])\s+/).forEach(function(t){
+        t=t.replace(/\s+/g,' ').trim();
+        if(t.length>=15) sents.push(t);
+      });
+    });
+    return {g:'sec3',t:'The Count of Monte Cristo - Chapter '+ch+(titles[ch]?' - '+titles[ch]:''),s:sents};
+  }).filter(function(x){return x.s.length>=3});
+}
+Promise.all([
+  fetch('/games/story/stories.json').then(function(r){return r.json()}),
+  fetch('/monte-cristo-scene-text.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null}),
+  fetch('/monte-cristo-scenes.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null})
+]).then(function(res){
+  var d=res[0]||[], extra=[];
+  if(res[1]&&res[1].blocks){
+    var ttl={};
+    ((res[2]&&res[2].scenes)||[]).forEach(function(x){if(!ttl[x.chapter])ttl[x.chapter]=x.chapter_title});
+    extra=novelChapters(res[1].blocks).map(function(x){
+      var m=/Chapter (\d+)/.exec(x.t);
+      var t=ttl[+m[1]]; return t?{g:x.g,t:'The Count of Monte Cristo - Chapter '+m[1]+': '+t,s:x.s}:x;
+    });
+  }
+  S=d.concat(extra).filter(function(x){return x.s&&x.s.length>=3});
   if(S.length<5)throw 0;
   /* A tile in a grade's games row carries ?g=<grade>; without this the pupil lands on the grade
      menu and has to find their grade again. Only a grade that actually has stories jumps straight
