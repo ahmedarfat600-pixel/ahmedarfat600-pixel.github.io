@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=15';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=16';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -1253,6 +1253,9 @@
 
     [1, 2].forEach(function (t) {
       var b = chip('Term ' + ar(t), t === 1 ? 'purple' : 'teal');
+      /* the pill is an RTL context, so a Latin «Term 1» laid out as «1 Term». Keeping the
+         label in its own LTR run reads it the way it is written. */
+      b.dir = 'ltr';
       b.addEventListener('click', function () { drawTerm(t); });
       tChips.appendChild(b);
     });
