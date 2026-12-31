@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>امتحان بوقت</title>
+<link rel="stylesheet" href="/assets/prim123.css?v=1">
+<style>
+  body{margin:0;background:#0d0b12;color:#f4f1ea;font-family:"Cairo","Cairo Variable",system-ui,sans-serif;padding:14px 12px 70px}
+  h1{font-size:1.05rem;margin:4px 0 6px}
+  .note{font-size:.8rem;opacity:.75;line-height:1.6;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .chip{border:0;border-radius:999px;padding:9px 14px;background:#221d2e;color:#f4f1ea;font:inherit;font-size:.86rem}
+  .chip.on{background:#7c5cff;color:#fff}
+  .start{width:100%;border:0;border-radius:14px;padding:14px;background:#7c5cff;color:#fff;font:inherit;font-size:1rem;font-weight:700}
+  .bar{position:sticky;top:0;background:#0d0b12;padding:8px 0;z-index:5;font-size:.9rem}
+  .q{background:#171320;border:1px solid #2a2438;border-radius:16px;padding:12px;margin:0 0 12px}
+  .qn{display:inline-block;background:#2a2438;border-radius:999px;padding:2px 9px;font-size:.78rem;margin-inline-end:6px}
+  .stem{direction:ltr;text-align:left;font-size:.92rem;line-height:1.6;margin:6px 0 10px}
+  .opt{display:block;width:100%;text-align:left;direction:ltr;border:1px solid #2f2840;background:#1f1a2b;color:#f4f1ea;border-radius:12px;padding:11px 12px;margin:0 0 8px;font:inherit;font-size:.9rem}
+  .opt.on{border-color:#7c5cff}
+  .opt.right{border-color:#2fa96b;background:#12291d}
+  .opt.wrong{border-color:#c8483f;background:#2a1414}
+  .submit{width:100%;border:0;border-radius:14px;padding:13px;background:#2fa96b;color:#04150c;font:inherit;font-weight:700}
+  .res{background:#171320;border-radius:16px;padding:14px;margin:0 0 12px;font-size:.95rem}
+</style>
+</head>
+<body>
+<h1>امتحان بوقت</h1>
+<p class="note" id="intro">دقيقة لكل سؤال. مفيش إجابات صح وغلط قدامك أثناء الامتحان، والتصحيح بيتم لما تسلّم أو لما الوقت يخلص. الأسئلة من كتاب المعاصر، وكل إجابة صح بنقطتين.</p>
+<div id="setup">
+  <div class="chips" id="units"></div>
+  <div class="chips" id="counts"></div>
+  <button class="start" id="go">ابدأ الامتحان</button>
+</div>
+<div id="exam" hidden>
+  <div class="bar" id="bar"></div>
+  <div id="qs"></div>
+  <button class="submit" id="submit">سلّم الامتحان</button>
+</div>
+<div id="done" hidden></div>
+<script src="/assets/fd-numerals.js?v=7" defer></script>
+<script>
+(function(){
+  var g=(location.search.match(/[?&]g=(prim[0-9])/)||[])[1]||'prim4';
+  var FILE={prim4:'/elmoasser-questions-prim4.json',prim5:'/elmoasser-questions-prim5.json'}[g];
+  var LABEL={prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي'}[g]||'';
+  document.title='امتحان بوقت — '+LABEL;
+  var ALL=[],units=[],cnt=10,cur=[],ans={},left=0,timer=null,ended=false;
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function setup(){
+    var u=document.getElementById('units'); u.innerHTML='';
+    units.forEach(function(n){
+      var b=el('button','chip'+(n==='all'?' on':''),n==='all'?'كل الوحدات':'وحدة '+n);
+      b.onclick=function(){curUnit=n;[].forEach.call(u.children,function(c){c.classList.remove('on')});b.classList.add('on')};
+      u.appendChild(b);
+    });
+    var c=document.getElementById('counts'); c.innerHTML='';
+    [10,20,30].forEach(function(n){
+      var b=el('button','chip'+(n===cnt?' on':''),n+' سؤال');
+      b.onclick=function(){cnt=n;[].forEach.call(c.children,function(x){x.classList.remove('on')});b.classList.add('on')};
+      c.appendChild(b);
+    });
+  }
+  var curUnit='all';
+  function start(){
+    var pool=ALL.filter(function(q){return curUnit==='all'||String(q.u)===String(curUnit)});
+    if(!pool.length)return;
+    cur=shuffle(pool.slice()).slice(0,cnt);
+    ans={}; ended=false; left=cur.length*60;
+    document.getElementById('setup').hidden=true;
+    document.getElementById('done').hidden=true;
+    document.getElementById('exam').hidden=false;
+    draw(); tick();
+    if(window.FD_NUMS) FD_NUMS(document.body);
+  }
+  function tick(){
+    clearInterval(timer);
+    timer=setInterval(function(){
+      left--;
+      paintBar();
+      if(left<=0){clearInterval(timer);finish()}
+    },1000);
+  }
+  function paintBar(){
+    var m=Math.floor(left/60),s=left%60;
+    document.getElementById('bar').textContent='تم حل '+Object.keys(ans).length+' من '+cur.length+' · الوقت '+m+':'+String(s).padStart(2,'0');
+    if(window.FD_NUMS) FD_NUMS(document.getElementById('bar'));
+  }
+  function draw(){
+    var host=document.getElementById('qs'); host.innerHTML='';
+    cur.forEach(function(q,i){
+      var d=el('div','q');
+      var t=el('div'); t.appendChild(el('span','qn',String(i+1))); d.appendChild(t);
+      d.appendChild(el('div','stem',q.q));
+      q.o.forEach(function(o,j){
+        var b=el('button','opt',o);
+        b.onclick=function(){ if(ended)return; ans[i]=j;
+          [].forEach.call(d.querySelectorAll('.opt'),function(x,k){x.classList.toggle('on',k===j)});
+          paintBar(); };
+        d.appendChild(b);
+      });
+      host.appendChild(d);
+    });
+    paintBar();
+    if(window.FD_NUMS) FD_NUMS(host);
+  }
+  function finish(){
+    ended=true; clearInterval(timer);
+    var right=cur.filter(function(q,i){return ans[i]===q.a}).length;
+    var score=right*2;
+    document.getElementById('exam').hidden=true;
+    var box=document.getElementById('done'); box.hidden=false; box.innerHTML='';
+    var r=el('div','res');
+    r.appendChild(el('div',null,'النتيجة: '+score+' من '+cur.length*2+' · صح '+right+' من '+cur.length));
+    box.appendChild(r);
+    cur.forEach(function(q,i){
+      var d=el('div','q');
+      var t=el('div'); t.appendChild(el('span','qn',String(i+1))); d.appendChild(t);
+      d.appendChild(el('div','stem',q.q));
+      q.o.forEach(function(o,j){
+        var b=el('button','opt'+(j===q.a?' right':(ans[i]===j?' wrong':'')),o);
+        b.disabled=true; d.appendChild(b);
+      });
+      if(q.why) d.appendChild(el('p','note',q.why));
+      box.appendChild(d);
+    });
+    if(window.FD_NUMS) FD_NUMS(box);
+    window.scrollTo(0,0);
+  }
+  document.getElementById('go').onclick=start;
+  document.getElementById('submit').onclick=finish;
+  fetch(FILE,{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){
+    ALL=d.filter(function(q){return q.q&&q.o&&q.o.length>1&&typeof q.a==='number'});
+    units=['all'].concat(Array.from(new Set(ALL.map(function(q){return String(q.u)}))).sort());
+    setup();
+  }).catch(function(){document.getElementById('intro').textContent='الأسئلة مش محمّلة.'});
+})();
+</script>
+</body>
+</html>
