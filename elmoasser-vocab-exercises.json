@@ -15640,67 +15640,99 @@
    "part": "U1P1",
    "span": "28-40",
    "first_printed_page": 28,
-   "last_printed_page": 40
+   "last_printed_page": 40,
+   "has_exercise_set": true
   },
   {
    "part": "U1P3",
    "span": "57-68",
    "first_printed_page": 57,
-   "last_printed_page": 68
+   "last_printed_page": 68,
+   "has_exercise_set": true
   },
   {
    "part": "U2P1",
    "span": "90-100",
    "first_printed_page": 90,
-   "last_printed_page": 100
+   "last_printed_page": 100,
+   "has_exercise_set": true
   },
   {
    "part": "U2P3",
    "span": "116-129",
    "first_printed_page": 116,
-   "last_printed_page": 129
+   "last_printed_page": 129,
+   "has_exercise_set": true
   },
   {
    "part": "U3P1",
    "span": "153-165",
    "first_printed_page": 153,
-   "last_printed_page": 165
+   "last_printed_page": 165,
+   "has_exercise_set": true
   },
   {
    "part": "U3P3",
    "span": "176-190",
    "first_printed_page": 176,
-   "last_printed_page": 190
+   "last_printed_page": 190,
+   "has_exercise_set": true
+  },
+  {
+   "part": "U4P1",
+   "span": "220-234",
+   "first_printed_page": 220,
+   "last_printed_page": 234,
+   "has_exercise_set": false
+  },
+  {
+   "part": "U4P2",
+   "span": "235-244",
+   "first_printed_page": 235,
+   "last_printed_page": 244,
+   "has_exercise_set": false
   },
   {
    "part": "U4P3",
    "span": "245-256",
    "first_printed_page": 245,
-   "last_printed_page": 256
+   "last_printed_page": 256,
+   "has_exercise_set": true
   },
   {
    "part": "U5P1",
    "span": "278-288",
    "first_printed_page": 278,
-   "last_printed_page": 288
+   "last_printed_page": 288,
+   "has_exercise_set": true
   },
   {
    "part": "U5P3",
    "span": "298-312",
    "first_printed_page": 298,
-   "last_printed_page": 312
+   "last_printed_page": 312,
+   "has_exercise_set": true
   },
   {
    "part": "U6P1",
    "span": "335-347",
    "first_printed_page": 335,
-   "last_printed_page": 347
+   "last_printed_page": 347,
+   "has_exercise_set": true
+  },
+  {
+   "part": "U6P2",
+   "span": "348-356",
+   "first_printed_page": 348,
+   "last_printed_page": 356,
+   "has_exercise_set": false
   },
   {
    "part": "U6P3",
    "span": "357-370",
    "first_printed_page": 357,
-   "last_printed_page": 370
+   "last_printed_page": 370,
+   "has_exercise_set": true
   }
  ],
  "part_spans_note": "Authoritative part spans, read from the printed page footers in the scan. A part runs from its divider page (which also carries I Vocabulary / Key Vocabulary) to the last page before the next part's divider or the unit's General Exercises section. This is the same table as elmoasser-words-sec3-note.md; section-level pages (each set's printed_page) are unchanged.",
