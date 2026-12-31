@@ -91,6 +91,13 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     d.appendChild(el('div','ph','\u0627\u0644\u0635\u0648\u0631\u0629 \u0644\u0633\u0647 \u0645\u0634 \u0645\u0648\u0635\u0648\u0644\u0629'));
     return d;
   }
+  /* a block's pictures are its own chapter's scene numbers, but a picture may live in another
+     chapter's numbering (the book splits the chapters differently from the picture list), so an
+     entry may also be the string "5-08" meaning chapter 5, scene 8. */
+  function pic(sn,home){
+    if(typeof sn==='string'){ var m=/^(\d+)-(\d+)$/.exec(sn); if(m) return {ch:+m[1],sc:+m[2]}; return null; }
+    return {ch:home,sc:+sn};
+  }
   function shots(b){
     var nums=b.scene_numbers||[];
     if(!nums.length) return ph();
@@ -102,8 +109,9 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       wrap.className='shots n'+Math.min(live.length,4);
     }
     nums.forEach(function(sn){
+      var pi=pic(sn,b.chapter); if(!pi){ pending--; return; }
       var d=el('div','shot');
-      var nn=(sn<10?'0':'')+sn;
+      var nn=(pi.sc<10?'0':'')+pi.sc;
       var img=document.createElement('img');
       img.alt=''; img.loading='lazy'; img.decoding='async';
       var ok=false, tries=0;
@@ -111,7 +119,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       /* the reader shows the light copy (720px, /story-img/lite) and falls back to the original in
          /story-img; the ?v=<build> keeps the service worker from answering with an older cached miss.
          Neither folder is ever rewritten: the full-size picture stays the source of truth. */
-      var stem='ch'+b.chapter+'-s'+nn, q=VER?'?v='+VER:'';
+      var stem='ch'+pi.ch+'-s'+nn, q=VER?'?v='+VER:'';
       var cands=['/story-img/lite/'+stem+'.jpg'+q,'/story-img/lite/'+stem+'.png'+q,'/story-img/'+stem+'.jpg'+q,'/story-img/'+stem+'.png'+q];
       img.onerror=function(){
         tries++;
@@ -121,6 +129,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       img.src=cands[0];
       d.appendChild(img); wrap.appendChild(d);
     });
+    if(!pending){ wrap.className='shots n1'; wrap.appendChild(ph()); }
     return wrap;
   }
   function render(){
@@ -130,7 +139,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     if(h){ var t=el('h2','',h); t.style.cssText='font-family:Baloo,system-ui,sans-serif;direction:ltr;text-align:left;font-size:17px;margin:0'; host.appendChild(t); }
     if(b.printed_pages){ var pg=el('div','','\u0635 '+ar(b.printed_pages).replace('-','\u2013')); pg.setAttribute('dir','ltr'); pg.style.cssText='font-size:11.5px;color:var(--mut);font-weight:400;text-align:left'; host.appendChild(pg); }
     host.appendChild(shots(b));
-    var chars=[]; (b.scene_numbers||[]).forEach(function(sn){var sc=P[b.chapter+'|'+sn]||{};(sc.characters||[]).forEach(function(c){chars.push(c)})});
+    var chars=[]; (b.scene_numbers||[]).forEach(function(sn){var pi=pic(sn,b.chapter); var sc=pi?(P[pi.ch+'|'+pi.sc]||{}):{}; (sc.characters||[]).forEach(function(c){chars.push(c)})});
     if(chars.length) host.appendChild(chips(chars));
     var en=el('div','en',b.text||''); en.setAttribute('data-fd-nolatin',''); host.appendChild(en);
     var ab=el('div','ar-box');
