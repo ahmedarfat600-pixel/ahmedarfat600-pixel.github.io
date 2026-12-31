@@ -191,6 +191,10 @@
      who has loaded the page once keeps the old JSON forever behind force-cache. Bump this line
      whenever a file is swapped. */
   var DATA_V = '12';
+  /* the parts, the lesson sets and the grammar files change with the build, and they used to sit
+     behind a pinned ?v=1, so a pupil who had loaded once never saw a new part or a merged
+     glossary. Tie them to the build stamp instead: every new build fetches them once more. */
+  var BUILD = ((document.querySelector('meta[name="fd-build"]') || {}).content) || '0';
   function get(f) {
     return fetch('/' + f + '?v=' + DATA_V, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
@@ -267,7 +271,7 @@
   var PARTDATA = null;
   function partsData() {
     if (PARTDATA) return PARTDATA;
-    PARTDATA = fetch('/sec3-parts.json?v=1', { cache: 'force-cache' })
+    PARTDATA = fetch('/sec3-parts.json?v=' + BUILD, { cache: 'force-cache' })
       .then(function (r) { return r.ok ? r.json() : {}; })
       .catch(function () { return {}; });
     return PARTDATA;
@@ -781,12 +785,12 @@
            section and its page - so nothing is invented and nothing is lost. */
         var LESSF = null, GRAMF = null;
         function lessonData() {
-          if (!LESSF) LESSF = fetch('/sec3-term1-lessons.json?v=1', { cache: 'force-cache' })
+          if (!LESSF) LESSF = fetch('/sec3-term1-lessons.json?v=' + BUILD, { cache: 'force-cache' })
             .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
           return LESSF;
         }
         function grammarData() {
-          if (!GRAMF) GRAMF = fetch('/sec3-term1-grammar.json?v=1', { cache: 'force-cache' })
+          if (!GRAMF) GRAMF = fetch('/sec3-term1-grammar.json?v=' + BUILD, { cache: 'force-cache' })
             .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
           return GRAMF;
         }
