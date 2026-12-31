@@ -126,7 +126,19 @@
       else box.appendChild(d);
     }).catch(function () {});
   }
+
+  /* the app prints each option with its own letter («a. Hybrid»); the card now shows the letter
+     in its own disc, so the printed one is dropped rather than read twice. */
+  function trimLetters(root) {
+    [].slice.call((root || document).querySelectorAll('.hub-opt')).forEach(function (b) {
+      var n = b.firstChild;
+      if (!n || n.nodeType !== 3) return;
+      var t = n.nodeValue.replace(/^\s*[a-eA-E]\s*[).]\s+/, '');
+      if (t !== n.nodeValue) n.nodeValue = t;
+    });
+  }
   function scan() {
+    trimLetters(document);
     [].slice.call(document.querySelectorAll('.hub-fb')).forEach(attach);
   }
   var t = null;
