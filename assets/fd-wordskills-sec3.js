@@ -13,16 +13,21 @@
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function ltr(e) { e.dir = 'ltr'; e.style.textAlign = 'left'; e.setAttribute('data-fd-nolatin', ''); return e; }
+  /* The book's own section names, kept apart: several of its sets share the long heading
+     "Exercise On Definitions, Synonyms & Antonyms", and only the tail after the dash says which
+     of the three it is. Read the tail first, or every set collapses into Antonyms. */
   function grp(r) {
     var s = r.section || '';
+    var tail = (/\s[-–—]\s(.+)$/.exec(s) || [])[1] || '';
     if (/clear the confusion/i.test(s)) return 'Vocabulary Study — Clear the Confusion';
     if (/deriv/i.test(s)) return 'Vocabulary Study — Derivatives';
     if (/colloc/i.test(s)) return 'Vocabulary Study — Collocations';
     if (/expression/i.test(s)) return 'Vocabulary Study — Expressions';
     if (/preposition/i.test(s)) return 'Vocabulary Study — Prepositions';
-    if (/antonym/i.test(s)) return 'Definitions, Synonyms & Antonyms — Antonyms';
-    if (/synonym/i.test(s)) return 'Definitions, Synonyms & Antonyms — Synonyms';
-    if (/definition/i.test(s)) return 'Definitions, Synonyms & Antonyms — Definitions';
+    if (/antonym/i.test(tail)) return 'Definitions, Synonyms & Antonyms — Antonyms';
+    if (/synonym/i.test(tail)) return 'Definitions, Synonyms & Antonyms — Synonyms';
+    if (/definition/i.test(tail)) return 'Definitions, Synonyms & Antonyms — Definitions';
+    if (/antonym|synonym|definition/i.test(s)) return 'Definitions, Synonyms & Antonyms';
     return s || 'Vocabulary Study';
   }
   function render() {
@@ -69,7 +74,7 @@
     .then(function (d) {
       ROWS = (d || []).filter(function (r) { return WANT.test(r.section || ''); });
       if (!ROWS.length) { document.getElementById('body').appendChild(el('p', 'note', 'مفيش محتوى')); return; }
-      var units = Object.keys(ROWS.reduce(function (m, r) { m[r.u] = 1; return m; })).sort(function (a, b) { return +a - +b; });
+      var units = Object.keys(ROWS.reduce(function (m, r) { m[r.u] = 1; return m; }, {})).sort(function (a, b) { return +a - +b; });
       var row = document.getElementById('units'); row.innerHTML = '';
       units.forEach(function (u, i) {
         var b = el('button', 'chip' + (+u === unit ? ' on' : ''), 'وحدة ' + ar(u));
