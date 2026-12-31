@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=7';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=8';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -244,7 +244,7 @@
      grades draw it: same element, same classes, same place in the card. كتاب المعاصر is the book
      screen itself, so it is an ordinary link; the other three are routes this layer renders. */
   var SUBS = [['ministry', '#/sec3', 'كتاب الوزارة'],
-    ['moasser', '/book.html?g=sec3', 'كتاب المعاصر'],
+    ['moasser', '#/sec3/book', 'كتاب المعاصر'],
     ['passages', '#/sec3/passages', 'قطع'],
     ['words', '#/sec3/words', 'كلمات']];
   var TERM_KEY = 'faslna-s3-term';
@@ -303,6 +303,15 @@
     var old = document.getElementById('fd-sec3');
     /* one view at a time: leaving وزارة for قطع redraws the section, and coming back redraws it
        again. The guard is on the view, not on the section, so the observer below cannot loop. */
+    /* the book is the app's own screen, inside the app: on #/sec3/book the app draws it and
+       this layer keeps its hands off, so the tab behaves exactly like the other grades' book
+       tab instead of dropping the pupil onto a separate page. */
+    if (route()[1] === 'book') {
+      if (old && old.parentNode) old.parentNode.removeChild(old);
+      var card0 = host.querySelector('.fcard') || host;
+      syncSubnav(card0);
+      return;
+    }
     if (old && old.getAttribute('data-view') === want) return;
     if (old && old.parentNode) old.parentNode.removeChild(old);
 
