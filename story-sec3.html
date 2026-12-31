@@ -77,11 +77,15 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     if(!hit.length) return null;
     return hit[0];
   }
+  /* the nine character names main gave, transliterated; roles (guards, sailors, crowd...) stay in
+     English on purpose - they are roles, not characters, and translating them would put words in
+     the book's mouth. Villefort is فيلفور in Arabic; the English caption waits on the book's count. */
+  var NAME_AR={'edmond':'إدموند دانتيس','edmond dantès':'إدموند دانتيس','faria':'الأب فاريا','abbé faria':'الأب فاريا','mercédès':'ميرسيديس','fernand':'فرناند موندجو','fernand mondego':'فرناند موندجو','villefort':'فيلفور','gérard de villefort':'جيرار دو فيلفور','danglars':'دنجلار','morrel':'موريل','monsieur morrel':'موريل',"edmond's father":'والد إدموند','his father':'والد إدموند'};
   function chipNames(list){
     var box=el('div','chips');
     (list||[]).forEach(function(n){
       var nm=typeof n==='string'?n:(n.name||'');
-      var arn=typeof n==='string'?'':(n.name_ar||'');
+      var arn=typeof n==='string'?(NAME_AR[nm.toLowerCase()]||''):(n.name_ar||NAME_AR[String(n.name||'').toLowerCase()]||'');
       var c=el('span','chip');
       c.appendChild(el('b',null,nm));
       if(arn)c.appendChild(el('span','ar',arn));
