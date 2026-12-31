@@ -10,7 +10,9 @@
   var GR = null, unit = 1;
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
-  function ltr(e) { e.dir = 'ltr'; e.style.textAlign = 'left'; return e; }
+  /* Latin digits belong inside English text, so every English line this page draws is marked
+     data-fd-nolatin: the numeral rule skips it instead of turning "Mini Test 1" into "Mini Test ١". */
+  function ltr(e) { e.dir = 'ltr'; e.style.textAlign = 'left'; e.setAttribute('data-fd-nolatin', ''); return e; }
 
   function block(b) {
     var box = el('div', 'blk');
@@ -25,7 +27,7 @@
     if (b.sub) box.appendChild(el('p', 'ar', b.sub));
     if (b.rule_en) box.appendChild(ltr(el('p', 'en', b.rule_en)));
     if (b.examples && b.examples.length) {
-      var ul = el('ul', 'ex');
+      var ul = el('ul', 'ex'); ul.setAttribute('data-fd-nolatin', '');
       b.examples.forEach(function (x) { ul.appendChild(el('li', null, x)); });
       box.appendChild(ul);
     }
@@ -50,7 +52,7 @@
     /* the mind map: the book's own topic headings for this unit, nothing added to them */
     var map = el('div', 'map');
     map.appendChild(ltr(el('div', 'root', (u.unit_title || '') + ' — ' + (GR.units[String(unit)].topics || []).length + ' topics')));
-    (u.topics || []).forEach(function (t) { map.appendChild(el('div', 'br', t)); });
+    (u.topics || []).forEach(function (t) { var br = el('div', 'br', t); br.setAttribute('data-fd-nolatin', ''); map.appendChild(br); });
     card.appendChild(map);
 
     (u.explanation || []).forEach(function (s) {
