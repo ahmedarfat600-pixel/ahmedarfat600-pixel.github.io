@@ -67,7 +67,12 @@
     units.sort();
     host.innerHTML = '';
     var h = document.createElement('div'); h.className = 'hub-h';
-    h.dir = 'auto'; h.textContent = 'كل كلمات الصف — ' + ar(all.length) + ' كلمة';
+    h.dir = 'auto'; h.textContent = 'كل كلمات الصف — ';
+    var hn = document.createElement('span');
+    hn.style.fontFamily = '"Cairo", "Cairo Variable", system-ui, sans-serif';
+    hn.textContent = ar(all.length);
+    h.appendChild(hn);
+    h.appendChild(document.createTextNode(' كلمة'));
     host.appendChild(h);
     var note = document.createElement('div'); note.className = 'fpara'; note.dir = 'auto';
     note.textContent = 'الفهرس الكامل: كلمات الكتاب كلها، ومعاها اللي ظاهر فوق. دوس على الوحدة تفلتر.';
@@ -96,7 +101,13 @@
       });
       chips.appendChild(c);
     }
-    chip('الكل · ' + ar(all.length), '');
+    var c0 = chip('الكل · ', '');
+    if (c0) {
+      var cn = document.createElement('span');
+      cn.style.fontFamily = '"Cairo", "Cairo Variable", system-ui, sans-serif';
+      cn.textContent = ar(all.length);
+      c0.appendChild(cn);
+    }
     units.forEach(function (u) { chip('وحدة ' + ar(u), u); });
     host.appendChild(chips); host.appendChild(grid);
     draw();
