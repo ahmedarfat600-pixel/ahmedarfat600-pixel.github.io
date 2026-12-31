@@ -29,6 +29,13 @@
   th{font-size:.76rem;opacity:.75;font-weight:600}
   td.en{direction:ltr;text-align:left}
   .key{margin-top:10px;font-size:.75rem;opacity:.65}
+  .study .box{background:#1f1a2b;border-radius:12px;padding:10px;margin:0 0 10px}
+  .study .tag{display:inline-block;background:#1f7a4d;color:#eafff2;font-size:.72rem;padding:3px 8px;border-radius:999px;margin:0 0 6px}
+  .study h3{font-size:.9rem;margin:2px 0 6px;direction:ltr;text-align:left}
+  .study ol li{font-size:.82rem;direction:ltr;text-align:left}
+  .study .obj{font-size:.8rem;opacity:.8;background:#241d31;border-radius:10px;padding:8px;margin:0 0 10px}
+  .studywrap{display:grid;grid-template-columns:1fr;gap:10px}
+  @media(min-width:620px){.studywrap{grid-template-columns:1fr 180px}}
   a.back{display:inline-block;margin-top:8px;color:#b9a8ff;font-size:.82rem;text-decoration:none}
 </style>
 </head>
@@ -102,12 +109,37 @@
     var t=document.getElementById('tabs'); t.innerHTML='';
     [5,6].forEach(function(u){
       var b=el('button','tab'+(String(u)===String(cur)?' on':''),'الوحدة '+u);
-      b.onclick=function(){cur=u;history.replaceState(null,'','/review.html?u='+u);tabs();draw(u);};
+      b.onclick=function(){cur=u;history.replaceState(null,'','/review.html?u='+u);tabs();draw(u);study(u);};
       t.appendChild(b);
     });
   }
+  function study(u){
+    fetch('/study-sec3-u'+u+'.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){
+      var host=document.getElementById('body');
+      (d.blocks||[]).forEach(function(p){
+        if(String(p.unit)!==String(u)||!p.texts)return;
+        var sec=el('section','study');
+        sec.appendChild(el('h2',null,p.section||''));
+        sec.appendChild(el('p','note','صفحة الكتاب المطبوعة '+p.printed_page+(p.unit_title?' — '+p.unit_title:'')));
+        var wrap=el('div','studywrap'); var main=el('div'); var aside=el('div');
+        if(p.objectives_ar&&p.objectives_ar.length){
+          var o=el('div','obj'); o.appendChild(el('b',null,'أهداف الوحدة')); o.appendChild(el('div',null,p.objectives_ar.join(' · '))); aside.appendChild(o);
+        }
+        p.texts.forEach(function(t){
+          var b=el('div','box');
+          b.appendChild(el('span','tag',(t.lesson||'')+(t.sb_pages?' — SB '+t.sb_pages:'')));
+          b.appendChild(el('h3',null,t.title||''));
+          var ol=el('ol'); (t.points||[]).forEach(function(pt){ol.appendChild(el('li',null,pt))}); b.appendChild(ol);
+          main.appendChild(b);
+        });
+        wrap.appendChild(main); wrap.appendChild(aside); sec.appendChild(wrap);
+        host.appendChild(sec);
+      });
+      if(window.FD_NUMS) FD_NUMS(host);
+    }).catch(function(){});
+  }
   var cur=parseInt((location.search.match(/[?&]u=(\d)/)||[])[1]||'5',10);
-  fetch('/review-sec3-u5u6.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){DATA=d;tabs();draw(cur);})
+  fetch('/review-sec3-u5u6.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){DATA=d;tabs();draw(cur);study(cur);})
     .catch(function(){document.getElementById('body').appendChild(el('p','note','المحتوى مش محمّل.'));});
 })();
 </script>
