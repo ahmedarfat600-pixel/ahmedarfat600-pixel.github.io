@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=6';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=7';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -472,7 +472,150 @@
           uChips.appendChild(b);
         });
 
+        /* ---- the book's own five lessons per unit -------------------------------------------
+           The ministry book files each unit into five lessons: 1, 2 and 4 carry vocabulary,
+           3 carries the grammar box (Language in Context), 5 carries the writing task. The word
+           rows under a lesson are Al-Moasser's own rows for that lesson - its Arabic, its
+           section and its page - so nothing is invented and nothing is lost. */
+        var LESSF = null, GRAMF = null;
+        function lessonData() {
+          if (!LESSF) LESSF = fetch('/sec3-term1-lessons.json?v=1', { cache: 'force-cache' })
+            .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+          return LESSF;
+        }
+        function grammarData() {
+          if (!GRAMF) GRAMF = fetch('/sec3-term1-grammar.json?v=1', { cache: 'force-cache' })
+            .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+          return GRAMF;
+        }
+        function rowOf(x) {
+          var a = x && x.almoasser || null;
+          return { word: x && x.word || '', pos: (a && a.pos) || '',
+            ar: (a && a.ar) || '', section: (a && a.section) || 'كلمات الدرس',
+            sb: (a && a.page) || '' };
+        }
+        function drawWordsUnit(u) {
+          [].slice.call(uChips.children).forEach(function (c, j) { on(c, order[j] === u); });
+          body.innerHTML = '';
+          var box = el('div', 'fd-s3-lessons');
+          var pane = el('div');
+          body.appendChild(box); body.appendChild(pane);
+          lessonData().then(function (d) {
+            var unit = d && d.units && d.units[String(u)];
+            var lessons = (unit && unit.lessons) || [];
+            if (!lessons.length) { pane.appendChild(el('p', 'fpara', 'الوحدة دي لسه مش متاحة')); return; }
+            if (unit.title) { var ti = el('div', 'fd-s3-unit-title', unit.title); ti.dir = 'ltr'; pane.appendChild(ti); }
+            lessons.forEach(function (L) {
+              var b = chip('الدرس ' + ar(L.n), COLORS[(L.n - 1) % COLORS.length]);
+              b.addEventListener('click', function () { drawLesson(L.n); });
+              box.appendChild(b);
+            });
+            var lastWordLesson = lessons.filter(function (x) { return x.n !== 3 && x.n !== 5; })
+              .map(function (x) { return x.n; }).pop() || 4;
+            drawLesson(lessons[0].n);
+
+            function drawLesson(n) {
+              [].slice.call(box.children).forEach(function (c, i) { on(c, lessons[i].n === n); });
+              [].slice.call(pane.querySelectorAll('.fd-s3-lbody')).forEach(function (x) { x.parentNode.removeChild(x); });
+              var host = el('div', 'fd-s3-lbody');
+              pane.appendChild(host);
+              var L = lessons.filter(function (x) { return x.n === n; })[0];
+              if (!L) return;
+              var head = el('div', 'fd-s3-lesson');
+              head.dir = 'rtl';
+              head.appendChild(el('strong', null, 'الدرس ' + ar(L.n) + (L.title ? ' · ' + L.title : '')));
+              if (L.pages && L.pages.length) {
+                head.appendChild(el('span', 'fd-s3-lesson-pg', 'صفحة ' + ar(L.pages[0]) +
+                  (L.pages.length > 1 ? '–' + ar(L.pages[L.pages.length - 1]) : '')));
+              }
+              host.appendChild(head);
+              if (n === 3) { drawGrammar(host, u, L); return; }
+              if (n === 5) { drawWriting(host, L); return; }
+              drawLessonWords(host, u, L, n === lastWordLesson);
+            }
+
+            function drawLessonWords(host, u, L, withLeftovers) {
+              var rows = (L.lesson_words || []).map(rowOf).filter(function (r) { return r.word; });
+              if (withLeftovers) {
+                var known = {};
+                lessons.forEach(function (x) { (x.lesson_words || []).forEach(function (y) { known[String(y.word || '').toLowerCase()] = 1; }); });
+                var left = byUnit[u].filter(function (r) { return !known[String(r.word || '').toLowerCase()]; })
+                  .map(function (r) { return { word: r.word, pos: r.pos || '', ar: r.ar || '', section: 'بقية كلمات الوحدة', sb: r.sb || '' }; });
+                rows = rows.concat(left);
+              }
+              if (!rows.length) {
+                var none = el('div', 'hub-h', 'الدرس ده مفيهوش كلمات مطبوعة');
+                none.dir = 'auto';
+                host.appendChild(none);
+                return;
+              }
+              var bySec = {}, sorder = [];
+              rows.forEach(function (r) {
+                var k = String(r.section || '');
+                if (!bySec[k]) { bySec[k] = []; sorder.push(k); }
+                bySec[k].push(r);
+              });
+              sorder.forEach(function (k) {
+                var hd = el('div', 'hub-h', String(k).replace(/^\s*\d+\s+/, ''));
+                hd.dir = 'auto';
+                hd.appendChild(el('span', 'fd-s3-secn', ar(bySec[k].length)));
+                host.appendChild(hd);
+                var grid = el('div', 'hub-cards');
+                bySec[k].forEach(function (r) { grid.appendChild(wordCard(r, 'all')); });
+                host.appendChild(grid);
+              });
+            }
+
+            function drawGrammar(host, u, L) {
+              var note = el('p', 'fpara fd-s3-note',
+                'الكتاب ماعندهوش إجابة لتمارين القواعد دي - دي تدريبات تتشال على الكتاب نفسه، والمنصة مش بتحاسب عليها.');
+              note.dir = 'auto';
+              grammarData().then(function (g) {
+                var G = g && (g[String(u)] || g[u]);
+                if (!G) { host.appendChild(el('p', 'fpara', 'قواعد الوحدة دي لسه مش متاحة')); return; }
+                var box = el('div', 'fd-s3-rule');
+                box.appendChild(el('strong', 'fd-s3-rule-h', 'القواعد · ' + (G.grammar || '')));
+                if (G.pages && G.pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + ar(G.pages[0]) + '–' + ar(G.pages[G.pages.length - 1])));
+                var body2 = el('div', 'fd-s3-rule-body');
+                body2.dir = 'auto';
+                String(G.box || '').split(/\n+/).forEach(function (line) {
+                  var t = line.replace(/\s+$/, '');
+                  if (!t.trim()) return;
+                  body2.appendChild(el('p', null, t));
+                });
+                box.appendChild(body2);
+                host.appendChild(box);
+                var ex = (G.exercise_items || []);
+                if (ex.length) {
+                  host.appendChild(el('div', 'hub-h', 'تدريبات الكتاب · ' + ar(ex.length)));
+                  var ol = el('div', 'fd-s3-ex');
+                  ex.forEach(function (t) {
+                    var row = el('div', 'fd-s3-exrow');
+                    row.dir = 'ltr';
+                    row.appendChild(el('span', 'fd-s3-exn', String(t).replace(/^\s*\d+[.)]\s*/, '')));
+                    ol.appendChild(row);
+                  });
+                  host.appendChild(ol);
+                }
+                host.appendChild(note);
+              });
+            }
+
+            function drawWriting(host, L) {
+              var box = el('div', 'fd-s3-rule');
+              box.appendChild(el('strong', 'fd-s3-rule-h', 'الكتابة · ' + (L.title || '')));
+              if (L.pages && L.pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + ar(L.pages[0]) + '–' + ar(L.pages[L.pages.length - 1])));
+              var b2 = el('div', 'fd-s3-rule-body');
+              b2.dir = 'auto';
+              b2.appendChild(el('p', null, 'مهمة الكتابة مطبوعة في الكتاب على الصفحة دي، والكتاب مابيعرضش نموذج إجابة ليها. اكتب في الكشكول وبعته للمدرس.'));
+              box.appendChild(b2);
+              host.appendChild(box);
+            }
+          });
+        }
+
         function drawGroup(u, page) {
+          if (!isP) { drawWordsUnit(u); return; }
           page = page || 'all';
           [].slice.call(uChips.children).forEach(function (c, j) { on(c, order[j] === u); });
           body.innerHTML = '';

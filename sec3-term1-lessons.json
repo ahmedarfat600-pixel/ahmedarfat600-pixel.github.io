@@ -1,0 +1,3311 @@
+{
+ "book": "Ministry of Education, English, 3rd secondary, Term 1, 2026/2027",
+ "source_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/English_language_Sec3_tr1.pdf",
+ "method": "reading_words = the words the book prints in bold inside the lesson reading text (its own target vocabulary). word_boxes = the word box of the lesson vocabulary exercise. idioms = the lesson Idioms box. grammar_raw = the Language in Context block of Lesson 3, raw text. ar/pos/page come from the existing Al-Moasser rows where the same word exists.",
+ "units": {
+  "1": {
+   "unit": 1,
+   "title": "Inside the World of Care",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "My Day in the Hospital",
+     "pages": [
+      13,
+      15
+     ],
+     "reading_words": [
+      {
+       "word": "kicks off",
+       "almoasser": {
+        "ar": "يبدأ - ينطلق",
+        "pos": "(v phr)",
+        "section": "Reading Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "shift",
+       "almoasser": {
+        "ar": "دوام (وردية عمل)",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "buzzing",
+       "almoasser": null
+      },
+      {
+       "word": "beeping",
+       "almoasser": {
+        "ar": "يصفر",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "administering",
+       "almoasser": {
+        "ar": "يعطي دواء",
+        "pos": "(v)",
+        "section": "Reading Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "attention",
+       "almoasser": {
+        "ar": "اهتمام - انتباه",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "emergencies",
+       "almoasser": {
+        "ar": "حالات الطوارئ",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "victim",
+       "almoasser": {
+        "ar": "ضحية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "chaos",
+       "almoasser": {
+        "ar": "فوضى",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "Teamwork makes the dream work",
+       "almoasser": {
+        "ar": "العمل الجماعي يحول الحلم إلى واقع",
+        "pos": "(idiom)",
+        "section": "Key Idioms",
+        "page": "28"
+       }
+      },
+      {
+       "word": "heartbreaking",
+       "almoasser": {
+        "ar": "مؤلم - محزن",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "rewarding",
+       "almoasser": {
+        "ar": "مرضي - مجزي",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "rollercoaster",
+       "almoasser": {
+        "ar": "قطار ملاهي - موقف متأرجح - تقلبات شديدة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      }
+     ],
+     "word_boxes": [
+      "buzz - beep - victim - kick off - chaos - medication"
+     ],
+     "idioms": [],
+     "box_words": [
+      {
+       "word": "buzz",
+       "almoasser": null
+      },
+      {
+       "word": "beep",
+       "almoasser": {
+        "ar": "يصفر",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "kick off",
+       "almoasser": {
+        "ar": "يبدأ - يستهل - ينطلق",
+        "pos": "(phr. v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "medication",
+       "almoasser": {
+        "ar": "دواء",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "kicks off",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يبدأ - ينطلق",
+        "pos": "(v phr)",
+        "section": "Reading Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "shift",
+       "source": "reading",
+       "almoasser": {
+        "ar": "دوام (وردية عمل)",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "buzzing",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "beeping",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يصفر",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "administering",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يعطي دواء",
+        "pos": "(v)",
+        "section": "Reading Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "attention",
+       "source": "reading",
+       "almoasser": {
+        "ar": "اهتمام - انتباه",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "emergencies",
+       "source": "reading",
+       "almoasser": {
+        "ar": "حالات الطوارئ",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "victim",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ضحية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "chaos",
+       "source": "reading",
+       "almoasser": {
+        "ar": "فوضى",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "Teamwork makes the dream work",
+       "source": "reading",
+       "almoasser": {
+        "ar": "العمل الجماعي يحول الحلم إلى واقع",
+        "pos": "(idiom)",
+        "section": "Key Idioms",
+        "page": "28"
+       }
+      },
+      {
+       "word": "heartbreaking",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مؤلم - محزن",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "rewarding",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مرضي - مجزي",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "rollercoaster",
+       "source": "reading",
+       "almoasser": {
+        "ar": "قطار ملاهي - موقف متأرجح - تقلبات شديدة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "buzz",
+       "source": "word_box",
+       "almoasser": null
+      },
+      {
+       "word": "beep",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "يصفر",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "kick off",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "يبدأ - يستهل - ينطلق",
+        "pos": "(phr. v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "medication",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "دواء",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Emergency Call",
+     "pages": [
+      16,
+      17
+     ],
+     "reading_words": [],
+     "word_boxes": [
+      "grab - pulse - collapsed - CPR - chest - paramedics"
+     ],
+     "idioms": [],
+     "box_words": [
+      {
+       "word": "grab",
+       "almoasser": {
+        "ar": "شدة / جذبة - يمسك بشدة",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "pulse",
+       "almoasser": {
+        "ar": "النبض",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "collapsed",
+       "almoasser": {
+        "ar": "يسقط أرضا - يغمى عليه",
+        "pos": "(v)",
+        "section": "Listening Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "CPR",
+       "almoasser": {
+        "ar": "الإنعاش القلبي الرئوي",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "chest",
+       "almoasser": {
+        "ar": "صدر",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "paramedics",
+       "almoasser": {
+        "ar": "مسعفين",
+        "pos": "(n)",
+        "section": "Listening Text",
+        "page": "40"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "grab",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "شدة / جذبة - يمسك بشدة",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "pulse",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "النبض",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "collapsed",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "يسقط أرضا - يغمى عليه",
+        "pos": "(v)",
+        "section": "Listening Text",
+        "page": "40"
+       }
+      },
+      {
+       "word": "CPR",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "الإنعاش القلبي الرئوي",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "chest",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "صدر",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "28"
+       }
+      },
+      {
+       "word": "paramedics",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "مسعفين",
+        "pos": "(n)",
+        "section": "Listening Text",
+        "page": "40"
+       }
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Tired Hands, Caring Hearts",
+     "pages": [
+      18,
+      19
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "grammar_raw": "18\nUnit 1  Inside the World of Care\nListen\n4. School have be improved with technology. \n( ......................... )\n5.  He's out of breath because he has run. \n( ......................... )\n4   Rewrite the following sentences in the passive voice:\n1. Someone has stolen my bicycle.\n2. They have built a new hospital recently.\n3. The students haven’t written their essays yet.\n4. People have consumed too much sugar.\n5   Complete with the correct form (Present \nPerfect Simple or Present Perfect Continuous):\n1. How long ...................... (you / learn) English?\n2. I ...................... (never / see) such a beautiful sunset.\n3.  My hands are dirty because I ...................... (work) \nin the garden.\n4. Hospitals ...................... (introduce) new technology.\n5.  Staff ...................... (learn) new skills and attending \ntraining sessions.\n6   Choose the correct answer from a, b, c, or d:\n1.  The doctors .............. many patients today.\na. treated \nb. have treated \nc. are treating \nd. will treat  \n2.  I .............. never .............. a surgery before.\na. am/seeing \nb. have/seen \nc. has/seen \nd. will /see  \n3.  The patient has just .............. to the recovery room.\na. gone \nb. going \nc. goes \nd. went  \n4.  Nurses .............. in the emergency room since early morning.\na. had worked \nb. has worked \nc. is working \nd. have been working \n5.  He .............. medical English for three months.\na. had studied \nb. studies \nc. has been studied \nd. has been studying",
+     "box_words": [],
+     "lesson_words": []
+    },
+    {
+     "n": 4,
+     "title": "Beyond the White Coat",
+     "pages": [
+      20,
+      21
+     ],
+     "reading_words": [
+      {
+       "word": "stitch",
+       "almoasser": {
+        "ar": "يخيط (يبغر)",
+        "pos": "(v)",
+        "section": "Definitions",
+        "page": "60"
+       }
+      },
+      {
+       "word": "forehead",
+       "almoasser": {
+        "ar": "جبهة / جبين",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "63"
+       }
+      },
+      {
+       "word": "raining cats and dogs",
+       "almoasser": {
+        "ar": "تمطر بغزارة",
+        "pos": "(idm)",
+        "section": "Reading Text",
+        "page": "63"
+       }
+      },
+      {
+       "word": "groaning",
+       "almoasser": {
+        "ar": "يئن - يَتوجع",
+        "pos": "(v)",
+        "section": "Definitions",
+        "page": "60"
+       }
+      },
+      {
+       "word": "arm moaned",
+       "almoasser": null
+      },
+      {
+       "word": "clutched",
+       "almoasser": {
+        "ar": "يمسك بقوة - يقبض بإحكام",
+        "pos": "",
+        "section": "Synonyms",
+        "page": "60"
+       }
+      },
+      {
+       "word": "swallowed",
+       "almoasser": {
+        "ar": "يبتلع",
+        "pos": "(v)",
+        "section": "Reading Text",
+        "page": "63"
+       }
+      },
+      {
+       "word": "scope",
+       "almoasser": {
+        "ar": "منظار طبي",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "60"
+       }
+      },
+      {
+       "word": "urgency",
+       "almoasser": {
+        "ar": "إلحاح - ضرورة",
+        "pos": "",
+        "section": "Synonyms",
+        "page": "60"
+       }
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "stitch",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يخيط (يبغر)",
+        "pos": "(v)",
+        "section": "Definitions",
+        "page": "60"
+       }
+      },
+      {
+       "word": "forehead",
+       "source": "reading",
+       "almoasser": {
+        "ar": "جبهة / جبين",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "63"
+       }
+      },
+      {
+       "word": "raining cats and dogs",
+       "source": "reading",
+       "almoasser": {
+        "ar": "تمطر بغزارة",
+        "pos": "(idm)",
+        "section": "Reading Text",
+        "page": "63"
+       }
+      },
+      {
+       "word": "groaning",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يئن - يَتوجع",
+        "pos": "(v)",
+        "section": "Definitions",
+        "page": "60"
+       }
+      },
+      {
+       "word": "arm moaned",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "clutched",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يمسك بقوة - يقبض بإحكام",
+        "pos": "",
+        "section": "Synonyms",
+        "page": "60"
+       }
+      },
+      {
+       "word": "swallowed",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يبتلع",
+        "pos": "(v)",
+        "section": "Reading Text",
+        "page": "63"
+       }
+      },
+      {
+       "word": "scope",
+       "source": "reading",
+       "almoasser": {
+        "ar": "منظار طبي",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "60"
+       }
+      },
+      {
+       "word": "urgency",
+       "source": "reading",
+       "almoasser": {
+        "ar": "إلحاح - ضرورة",
+        "pos": "",
+        "section": "Synonyms",
+        "page": "60"
+       }
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "My Blog Post",
+     "pages": [
+      22,
+      23
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": []
+    }
+   ]
+  },
+  "2": {
+   "unit": 2,
+   "title": "The Power of Machines",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Machines in Egypt: Past and Present",
+     "pages": [
+      25,
+      26
+     ],
+     "reading_words": [
+      {
+       "word": "dynasties",
+       "almoasser": {
+        "ar": "الأسر الحاكمة",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "99"
+       }
+      },
+      {
+       "word": "sophisticated",
+       "almoasser": {
+        "ar": "متطور - دقيق التركيب",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "laid the groundwork",
+       "almoasser": {
+        "ar": "تمهد الطريق",
+        "pos": "(v phr)",
+        "section": "Reading Text",
+        "page": "99"
+       }
+      },
+      {
+       "word": "Cotton gins",
+       "almoasser": {
+        "ar": "محالج القطن",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "137"
+       }
+      },
+      {
+       "word": "revolutionized",
+       "almoasser": {
+        "ar": "أحدث ثورة في",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "137"
+       }
+      },
+      {
+       "word": "adopt",
+       "almoasser": {
+        "ar": "يتبنى",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "initiatives",
+       "almoasser": {
+        "ar": "مبادرة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "partnerships",
+       "almoasser": {
+        "ar": "شراكة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "automation",
+       "almoasser": {
+        "ar": "الميكنة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "infrastructure",
+       "almoasser": {
+        "ar": "البنية التحتية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "charges full steam ahead",
+       "almoasser": null
+      },
+      {
+       "word": "artifacts",
+       "almoasser": {
+        "ar": "قطع أثرية",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "137"
+       }
+      },
+      {
+       "word": "Presentation",
+       "almoasser": {
+        "ar": "عرض تقديمي",
+        "pos": "(n)",
+        "section": "Listening Text",
+        "page": "100"
+       }
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "dynasties",
+       "source": "reading",
+       "almoasser": {
+        "ar": "الأسر الحاكمة",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "99"
+       }
+      },
+      {
+       "word": "sophisticated",
+       "source": "reading",
+       "almoasser": {
+        "ar": "متطور - دقيق التركيب",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "laid the groundwork",
+       "source": "reading",
+       "almoasser": {
+        "ar": "تمهد الطريق",
+        "pos": "(v phr)",
+        "section": "Reading Text",
+        "page": "99"
+       }
+      },
+      {
+       "word": "Cotton gins",
+       "source": "reading",
+       "almoasser": {
+        "ar": "محالج القطن",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "137"
+       }
+      },
+      {
+       "word": "revolutionized",
+       "source": "reading",
+       "almoasser": {
+        "ar": "أحدث ثورة في",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "137"
+       }
+      },
+      {
+       "word": "adopt",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يتبنى",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "initiatives",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مبادرة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "partnerships",
+       "source": "reading",
+       "almoasser": {
+        "ar": "شراكة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "automation",
+       "source": "reading",
+       "almoasser": {
+        "ar": "الميكنة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "infrastructure",
+       "source": "reading",
+       "almoasser": {
+        "ar": "البنية التحتية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "charges full steam ahead",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "artifacts",
+       "source": "reading",
+       "almoasser": {
+        "ar": "قطع أثرية",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "137"
+       }
+      },
+      {
+       "word": "Presentation",
+       "source": "reading",
+       "almoasser": {
+        "ar": "عرض تقديمي",
+        "pos": "(n)",
+        "section": "Listening Text",
+        "page": "100"
+       }
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Technical Support Call",
+     "pages": [
+      27,
+      28
+     ],
+     "reading_words": [],
+     "word_boxes": [
+      "updated - offline - troubleshoot - urgency - drivers - technician"
+     ],
+     "idioms": [],
+     "box_words": [
+      {
+       "word": "updated",
+       "almoasser": {
+        "ar": "محدد",
+        "pos": "(adj)",
+        "section": "Listening Text",
+        "page": "100"
+       }
+      },
+      {
+       "word": "offline",
+       "almoasser": {
+        "ar": "غير متصل بالإنترنت",
+        "pos": "(adj - adv)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "troubleshoot",
+       "almoasser": {
+        "ar": "يصلح المشكلة",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "urgency",
+       "almoasser": {
+        "ar": "إلحاح - ضرورة",
+        "pos": "",
+        "section": "Synonyms",
+        "page": "60"
+       }
+      },
+      {
+       "word": "drivers",
+       "almoasser": {
+        "ar": "ملفات التعريف",
+        "pos": "(n)",
+        "section": "Listening Text",
+        "page": "100"
+       }
+      },
+      {
+       "word": "technician",
+       "almoasser": {
+        "ar": "فني متخصص - تقني",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "updated",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "محدد",
+        "pos": "(adj)",
+        "section": "Listening Text",
+        "page": "100"
+       }
+      },
+      {
+       "word": "offline",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "غير متصل بالإنترنت",
+        "pos": "(adj - adv)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "troubleshoot",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "يصلح المشكلة",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      },
+      {
+       "word": "urgency",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "إلحاح - ضرورة",
+        "pos": "",
+        "section": "Synonyms",
+        "page": "60"
+       }
+      },
+      {
+       "word": "drivers",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "ملفات التعريف",
+        "pos": "(n)",
+        "section": "Listening Text",
+        "page": "100"
+       }
+      },
+      {
+       "word": "technician",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "فني متخصص - تقني",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "90"
+       }
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Role of Machines",
+     "pages": [
+      29,
+      31
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "grammar_raw": "Listen\n30\nUnit 2  The Power of Machines\nb  Choose the correct answer from a, b, c or d.\n1.  She said that they .............. a new machine.\na. builds \nb. build\nc. have built \nd. had built\n2.  He said that their house .............. long time \nago.\na. is built \nb. had been built\nc. built \nd. has been built\n3.  The engineer said that machines .............. \njobs easier.\na. makes \nb. made\nc. are making \nd. has made \n3   Study the Language Tip. Pay attention to \nhow commands and requests are reported. \nThen, do the following tasks.\na  Change these sentences into reported speech.\n1.  The teacher said, “Please, write your name.”\n........................................................................................\n2.  The guide said, “Don’t touch the ancient  \nstatue.”\n........................................................................................\n3. He said, “Turn off the lights.”\n........................................................................................\n4.  The doctor said, “Take this medicine twice \na day.”\n........................................................................................\nb  Choose the correct answer from a, b, c or d.\n1.  The police officer told us .............. without \na seat belt.\na. not drive \nb. to not drive \nc. not to drive \nd. don’t drive\n2. He asked me .............. the report.\na. writing \nb. to write \nc. write \nd. wrote\n3.  The teacher told the students .............. their homework.\na. do \nb. to do \nc. did \nd. doing \nWhen someone tells or asks another \nperson to do something, we use reported \nspeech to share that message.\n‣ Commands (Imperatives):\n‣ Commands (Imperatives):\nSubject + told/ordered/asked/warned \nSubject + told/ordered/asked/warned \n+ object + to/not to + infinitive\n+ object + to/not to + infinitive\ne.g.\ne.g.- Direct: “\n- Direct: “Turn off the machine!”\nReported:\nReported: The supervisor told me to \nturn off the machine.\nDirect:\nDirect: “Don’t touch the controls!”\nReported:\nReported: She warned us not to touch \nthe controls. \n‣ Requests:\n‣ Requests:\nSubject + told/ordered + object + \nSubject + told/ordered + object + \nto/not to + infinitive\nto/not to + infinitive\ne.g.\ne.g.- Direct:\n- Direct:  “Could you check the \nsystem?”\nReported:\nReported: He asked me to check the \nsystem.\nDirect:\nDirect: “Can you update the software \nof my computer?”\nReported:\nReported: He asked me to update the \nsoftware of his computer.\n‣ ‣ Change pronouns and time if needed.\ne.g.\ne.g. - Direct :\n - Direct :  \"Please, help me with my \nhomework\".\n- Reported :\n- Reported :  He told me to help him with \nhis homework.\nLanguage\nReported (Commands & Requests)\n31\nUnit 2  The Power of Machines",
+     "box_words": [],
+     "lesson_words": []
+    },
+    {
+     "n": 4,
+     "title": "Our Machine-Driven World",
+     "pages": [
+      32,
+      33
+     ],
+     "reading_words": [
+      {
+       "word": "household",
+       "almoasser": {
+        "ar": "أسرة - جهاز منزلي",
+        "pos": "(n - adj)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "appliances",
+       "almoasser": {
+        "ar": "أجهزة",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "125"
+       }
+      },
+      {
+       "word": "chores",
+       "almoasser": {
+        "ar": "عمل يومي",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "automated",
+       "almoasser": {
+        "ar": "آلي - أوتوماتيكي",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "come to a standstill",
+       "almoasser": {
+        "ar": "يتوقف تماما - يتعطل كليا | to stop completely; to no longer move or make progress. e.g. Some people worry that we rely too much on machines. They fear that if technology fails, our lives could come to a standstill.",
+        "pos": "(idiom)",
+        "section": "Key Idioms",
+        "page": "116"
+       }
+      },
+      {
+       "word": "efficiency",
+       "almoasser": {
+        "ar": "كفاءة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      }
+     ],
+     "word_boxes": [
+      "appliances - household - standstill - automated - track"
+     ],
+     "idioms": [],
+     "box_words": [
+      {
+       "word": "standstill",
+       "almoasser": {
+        "ar": "توقف تام",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "track",
+       "almoasser": {
+        "ar": "مسار - يراقب / يتتبع",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "household",
+       "source": "reading",
+       "almoasser": {
+        "ar": "أسرة - جهاز منزلي",
+        "pos": "(n - adj)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "appliances",
+       "source": "reading",
+       "almoasser": {
+        "ar": "أجهزة",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "125"
+       }
+      },
+      {
+       "word": "chores",
+       "source": "reading",
+       "almoasser": {
+        "ar": "عمل يومي",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "automated",
+       "source": "reading",
+       "almoasser": {
+        "ar": "آلي - أوتوماتيكي",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "come to a standstill",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يتوقف تماما - يتعطل كليا | to stop completely; to no longer move or make progress. e.g. Some people worry that we rely too much on machines. They fear that if technology fails, our lives could come to a standstill.",
+        "pos": "(idiom)",
+        "section": "Key Idioms",
+        "page": "116"
+       }
+      },
+      {
+       "word": "efficiency",
+       "source": "reading",
+       "almoasser": {
+        "ar": "كفاءة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "standstill",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "توقف تام",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      },
+      {
+       "word": "track",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "مسار - يراقب / يتتبع",
+        "pos": "(n - v)",
+        "section": "Key Vocabulary",
+        "page": "116"
+       }
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "For or Against?",
+     "pages": [
+      34,
+      35
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [
+      {
+       "idiom": "Your second reason",
+       "meaning": "more examples or facts"
+      },
+      {
+       "idiom": "Supporting your claim",
+       "meaning": "Supporting your claim:"
+      }
+     ],
+     "box_words": [],
+     "lesson_words": []
+    }
+   ]
+  },
+  "3": {
+   "unit": 3,
+   "title": "Protect Nature, Protect Future",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Climate Justice and Global Activism",
+     "pages": [
+      37,
+      38
+     ],
+     "reading_words": [
+      {
+       "word": "profound",
+       "almoasser": {
+        "ar": "عميق / خطير",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "emissions",
+       "almoasser": {
+        "ar": "انبعاث",
+        "pos": "(n)",
+        "section": "Derivatives",
+        "page": "161"
+       }
+      },
+      {
+       "word": "marginalized",
+       "almoasser": {
+        "ar": "مهمش / مهمل",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "communities",
+       "almoasser": null
+      },
+      {
+       "word": "bear",
+       "almoasser": null
+      },
+      {
+       "word": "the brunt",
+       "almoasser": null
+      },
+      {
+       "word": "droughts",
+       "almoasser": {
+        "ar": "جفاف",
+        "pos": "(n)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "tangible",
+       "almoasser": {
+        "ar": "ملموس",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "equity",
+       "almoasser": {
+        "ar": "إنصاف",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "profound",
+       "source": "reading",
+       "almoasser": {
+        "ar": "عميق / خطير",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "emissions",
+       "source": "reading",
+       "almoasser": {
+        "ar": "انبعاث",
+        "pos": "(n)",
+        "section": "Derivatives",
+        "page": "161"
+       }
+      },
+      {
+       "word": "marginalized",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مهمش / مهمل",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "communities",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "bear",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "the brunt",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "droughts",
+       "source": "reading",
+       "almoasser": {
+        "ar": "جفاف",
+        "pos": "(n)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "tangible",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ملموس",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "158"
+       }
+      },
+      {
+       "word": "equity",
+       "source": "reading",
+       "almoasser": {
+        "ar": "إنصاف",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "An Interview with a Meteorologist",
+     "pages": [
+      39,
+      40
+     ],
+     "reading_words": [],
+     "word_boxes": [
+      "pessimistic - meteorologist – forecast – scorching – heat wave – extreme weather"
+     ],
+     "idioms": [],
+     "box_words": [
+      {
+       "word": "pessimistic",
+       "almoasser": {
+        "ar": "متشائم",
+        "pos": "(adj)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "meteorologist",
+       "almoasser": {
+        "ar": "خبير الأرصاد الجوية",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "forecast",
+       "almoasser": {
+        "ar": "توقع",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "scorching",
+       "almoasser": {
+        "ar": "شديد الحرارة",
+        "pos": "",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "heat wave",
+       "almoasser": {
+        "ar": "موجة حر",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "extreme weather",
+       "almoasser": {
+        "ar": "طقس قاس / شديد",
+        "pos": "",
+        "section": "Definitions",
+        "page": "158"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "pessimistic",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "متشائم",
+        "pos": "(adj)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "meteorologist",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "خبير الأرصاد الجوية",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "forecast",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "توقع",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "scorching",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "شديد الحرارة",
+        "pos": "",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "heat wave",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "موجة حر",
+        "pos": "(n)",
+        "section": "Definitions",
+        "page": "158"
+       }
+      },
+      {
+       "word": "extreme weather",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "طقس قاس / شديد",
+        "pos": "",
+        "section": "Definitions",
+        "page": "158"
+       }
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Climate Change and Coastal Cities",
+     "pages": [
+      41,
+      43
+     ],
+     "reading_words": [
+      {
+       "word": "Modal Verbs",
+       "almoasser": null
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "grammar_raw": "43\nUnit 3  Protect Nature, Protect Future\n7 Choose the correct answer from a, b, c or d.   \n1. You haven't eaten anything since morning, you ............. be hungry.\na. must \nb. might \nc. can’t \nd. should\n2.  It’s very cold outside, but the windows are open. He ............. have forgotten to close \nthem. \na. must \nb. should \nc. can’t \nd. shouldn’t\n3.  The alarm didn’t go off last night, so it ............. have been turned off by mistake. \n I’m sure.\na. must \nb. might \nc. can’t \nd. should\n4.  There is no food in the fridge. She ............. have gone shopping this morning. \na. must \nb. might \nc. can’t \nd. may\n5.  The garden looks wet. It ............. have rained last night. \na. must \nb. might \nc. can’t \nd. should\n6.  He ............. be at home now because his car is not in the driveway. \na. must \nb. might \nc. can’t \nd. should\n7.  They ............. left early because their bags are gone. \na. must have \nb. might have \nc. can’t have \nd. should have\n8.  The lights are still on even though everyone left. Someone ............. forgotten to switch \nthem off. \na. must have \nb. might have \nc. can’t have \nd. should have",
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "Modal Verbs",
+       "source": "reading",
+       "almoasser": null
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Global Climate",
+     "pages": [
+      44,
+      45
+     ],
+     "reading_words": [
+      {
+       "word": "accompanied",
+       "almoasser": {
+        "ar": "مصحوب بـ",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "179"
+       }
+      },
+      {
+       "word": "phenomenon",
+       "almoasser": {
+        "ar": "ظاهرة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "intensify",
+       "almoasser": {
+        "ar": "يشتد - يزداد",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "exposed",
+       "almoasser": {
+        "ar": "مكشوف - معرض للخطر",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "megacities",
+       "almoasser": {
+        "ar": "مدن ضخمة",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "185"
+       }
+      },
+      {
+       "word": "Climate migration",
+       "almoasser": {
+        "ar": "هجرة مناخية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "mitigate",
+       "almoasser": {
+        "ar": "يخفف - يقلل",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "amphibious",
+       "almoasser": {
+        "ar": "برمائي",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      }
+     ],
+     "word_boxes": [
+      "accompanied – potential – migration – large-scale – expansion – indicates – phenomenon"
+     ],
+     "idioms": [],
+     "box_words": [
+      {
+       "word": "potential",
+       "almoasser": {
+        "ar": "إمكانيات",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "125"
+       }
+      },
+      {
+       "word": "migration",
+       "almoasser": {
+        "ar": "هجرة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "large",
+       "almoasser": null
+      },
+      {
+       "word": "scale",
+       "almoasser": null
+      },
+      {
+       "word": "expansion",
+       "almoasser": {
+        "ar": "توسع - تمدد",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "indicates",
+       "almoasser": {
+        "ar": "يوحي بـ - يشير إلى",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "accompanied",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مصحوب بـ",
+        "pos": "(adj)",
+        "section": "Synonyms",
+        "page": "179"
+       }
+      },
+      {
+       "word": "phenomenon",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ظاهرة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "intensify",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يشتد - يزداد",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "exposed",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مكشوف - معرض للخطر",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "megacities",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مدن ضخمة",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "185"
+       }
+      },
+      {
+       "word": "Climate migration",
+       "source": "reading",
+       "almoasser": {
+        "ar": "هجرة مناخية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "mitigate",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يخفف - يقلل",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "amphibious",
+       "source": "reading",
+       "almoasser": {
+        "ar": "برمائي",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "potential",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "إمكانيات",
+        "pos": "(n)",
+        "section": "Reading Text",
+        "page": "125"
+       }
+      },
+      {
+       "word": "migration",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "هجرة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "large",
+       "source": "word_box",
+       "almoasser": null
+      },
+      {
+       "word": "scale",
+       "source": "word_box",
+       "almoasser": null
+      },
+      {
+       "word": "expansion",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "توسع - تمدد",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      },
+      {
+       "word": "indicates",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "يوحي بـ - يشير إلى",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "176"
+       }
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "How to Help Our Environment",
+     "pages": [
+      46,
+      46
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": []
+    }
+   ]
+  },
+  "4": {
+   "unit": 4,
+   "title": "Marine Life",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "A Colorful Underwater City",
+     "pages": [
+      56,
+      57
+     ],
+     "reading_words": [
+      {
+       "word": "breathtaking",
+       "almoasser": {
+        "ar": "اسر - خلاب",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "diverse",
+       "almoasser": {
+        "ar": "متنوع - مختلف",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "fragile",
+       "almoasser": {
+        "ar": "هش - ضعيف",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "pose",
+       "almoasser": {
+        "ar": "يشكل",
+        "pos": "",
+        "section": "Reading text glossary - Coral Reefs, pp. 233-234",
+        "page": "233"
+       }
+      },
+      {
+       "word": "bleach",
+       "almoasser": {
+        "ar": "يبيض - يبهت",
+        "pos": "(v)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "vivid",
+       "almoasser": {
+        "ar": "زاهية - ناصعة",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "underestimate",
+       "almoasser": {
+        "ar": "يقلل من شأن",
+        "pos": "",
+        "section": "Reading text glossary - Coral Reefs, pp. 233-234",
+        "page": "234"
+       }
+      },
+      {
+       "word": "erosion",
+       "almoasser": {
+        "ar": "التآكل",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "thrive",
+       "almoasser": {
+        "ar": "يزدهر",
+        "pos": "(v)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      }
+     ],
+     "word_boxes": [
+      "vivid – fragile – erosion – thrive – bleached"
+     ],
+     "idioms": [
+      {
+       "idiom": "Suggest solutions",
+       "meaning": "to protect the environment"
+      }
+     ],
+     "box_words": [
+      {
+       "word": "bleached",
+       "almoasser": {
+        "ar": "باهت لونه",
+        "pos": "",
+        "section": "Review through the Exam on Unit 4 - 25 Vocabulary",
+        "page": "259-263"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "breathtaking",
+       "source": "reading",
+       "almoasser": {
+        "ar": "اسر - خلاب",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "diverse",
+       "source": "reading",
+       "almoasser": {
+        "ar": "متنوع - مختلف",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "fragile",
+       "source": "reading",
+       "almoasser": {
+        "ar": "هش - ضعيف",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "pose",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يشكل",
+        "pos": "",
+        "section": "Reading text glossary - Coral Reefs, pp. 233-234",
+        "page": "233"
+       }
+      },
+      {
+       "word": "bleach",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يبيض - يبهت",
+        "pos": "(v)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "vivid",
+       "source": "reading",
+       "almoasser": {
+        "ar": "زاهية - ناصعة",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "underestimate",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يقلل من شأن",
+        "pos": "",
+        "section": "Reading text glossary - Coral Reefs, pp. 233-234",
+        "page": "234"
+       }
+      },
+      {
+       "word": "erosion",
+       "source": "reading",
+       "almoasser": {
+        "ar": "التآكل",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "thrive",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يزدهر",
+        "pos": "(v)",
+        "section": "1 Key Vocabulary",
+        "page": "220"
+       }
+      },
+      {
+       "word": "bleached",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "باهت لونه",
+        "pos": "",
+        "section": "Review through the Exam on Unit 4 - 25 Vocabulary",
+        "page": "259-263"
+       }
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "The Ocean's Gentle Giants",
+     "pages": [
+      58,
+      59
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": []
+    },
+    {
+     "n": 3,
+     "title": "The Underwater World",
+     "pages": [
+      60,
+      62
+     ],
+     "reading_words": [],
+     "word_boxes": [
+      "well–behaved"
+     ],
+     "idioms": [],
+     "grammar_raw": "Listen\n61\nUnit 4  Marine Life\n4  In pairs or small groups, study the Language Tip on adjectives.  \nThen, work with your partner to complete the following tasks.   \na  Rewrite the sentences using a suitable compound adjective formed from the words \nin brackets. Remember to use hyphens where necessary!\n1.  The journey took ten hours. It was a .............. journey. (ten / hour)\n2.  She has a very open mind. She is a very .............. person. (open / mind)\n3.  They offered me a job that was full time. They offered me a .............. job. (full / time)\n4.  He is known all over the world. He is a .............. scientist. (world / famous)\n5.  My grandmother is nearly seventy years old. My .............. grandmother still loves hiking. \n \n(seventy / year / old)\nb  Choose the best adjective or compound adjective to complete each sentence:\n1.  The water was so .............. (solid / crystal clear / cloud).\n2.  The Red Sea is home to many .............. fish. (color / colorful / colorfully)\n3.  I took a photo of a .............. turtle. (slow-moving / slowly-moving / move-slowly)\n4.  We enjoyed a .............. sunset on the beach. (breathtaking / heart-breaking / breathless)\nc Rewrite the following sentences using compound adjectives:\ne.g- The man has full confidence in himself.\n- He is a self-confident man.\n1. The movie lasted for two hours.\n.................................................................................................................................................................................\n2. The shirt is easy to wear.\n.................................................................................................................................................................................\n3. The man is known all over the world.\n.................................................................................................................................................................................\n4. She has blue eyes.\n.................................................................................................................................................................................\n62\nUnit 4  Marine Life\nd Complete the following sentences with the correct compound adjective from the box.\nwell–behaved\ndensely–populated\nold–fashioned\ntime–consuming\n brand–new\nlong–lasting\n1. The children at the party were very .............. and listened to the rules.\n2. My grandma  loves to wear .............. dresses from 1970.\n3. The city is so .............. that there’s always traffic.\n4. Writing a research paper is a .............. task that takes a lot of time and effort.\n5. We bought a .............. car that had a unique color.\n6. The battery in my phone is .............., so it rarely needs to be charged.",
+     "box_words": [
+      {
+       "word": "well",
+       "almoasser": null
+      },
+      {
+       "word": "behaved",
+       "almoasser": null
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "well",
+       "source": "word_box",
+       "almoasser": null
+      },
+      {
+       "word": "behaved",
+       "source": "word_box",
+       "almoasser": null
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Into the Depth of the Ocean",
+     "pages": [
+      63,
+      65
+     ],
+     "reading_words": [
+      {
+       "word": "glow-producing",
+       "almoasser": {
+        "ar": "منتج للضوء",
+        "pos": "(adj)",
+        "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+        "page": "253"
+       }
+      },
+      {
+       "word": "coordinated",
+       "almoasser": {
+        "ar": "منسق",
+        "pos": "(adj)",
+        "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+        "page": "253"
+       }
+      },
+      {
+       "word": "detect",
+       "almoasser": {
+        "ar": "يكتشف",
+        "pos": "(v)",
+        "section": "Reading Text",
+        "page": "125"
+       }
+      },
+      {
+       "word": "awe-inspiring",
+       "almoasser": {
+        "ar": "ملهم للإعجاب",
+        "pos": "",
+        "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+        "page": "253"
+       }
+      },
+      {
+       "word": "hatching",
+       "almoasser": {
+        "ar": "فقس",
+        "pos": "(n)",
+        "section": "Vocabulary Study - Derivatives",
+        "page": "249-253"
+       }
+      },
+      {
+       "word": "literally",
+       "almoasser": {
+        "ar": "حرفيا",
+        "pos": "(adv)",
+        "section": "1 Key Vocabulary",
+        "page": "245-247"
+       }
+      },
+      {
+       "word": "figuratively",
+       "almoasser": {
+        "ar": "مجازيا",
+        "pos": "(adv)",
+        "section": "1 Key Vocabulary",
+        "page": "245-247"
+       }
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "glow-producing",
+       "source": "reading",
+       "almoasser": {
+        "ar": "منتج للضوء",
+        "pos": "(adj)",
+        "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+        "page": "253"
+       }
+      },
+      {
+       "word": "coordinated",
+       "source": "reading",
+       "almoasser": {
+        "ar": "منسق",
+        "pos": "(adj)",
+        "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+        "page": "253"
+       }
+      },
+      {
+       "word": "detect",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يكتشف",
+        "pos": "(v)",
+        "section": "Reading Text",
+        "page": "125"
+       }
+      },
+      {
+       "word": "awe-inspiring",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ملهم للإعجاب",
+        "pos": "",
+        "section": "Reading text glossary - Lesson 4 (SB 63-64) listening text, pp. 253-254",
+        "page": "253"
+       }
+      },
+      {
+       "word": "hatching",
+       "source": "reading",
+       "almoasser": {
+        "ar": "فقس",
+        "pos": "(n)",
+        "section": "Vocabulary Study - Derivatives",
+        "page": "249-253"
+       }
+      },
+      {
+       "word": "literally",
+       "source": "reading",
+       "almoasser": {
+        "ar": "حرفيا",
+        "pos": "(adv)",
+        "section": "1 Key Vocabulary",
+        "page": "245-247"
+       }
+      },
+      {
+       "word": "figuratively",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مجازيا",
+        "pos": "(adv)",
+        "section": "1 Key Vocabulary",
+        "page": "245-247"
+       }
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Ocean Legends and Storytelling",
+     "pages": [
+      66,
+      67
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [
+      {
+       "idiom": "Describe how the character tries",
+       "meaning": "to solve the problem"
+      }
+     ],
+     "box_words": [],
+     "lesson_words": []
+    }
+   ]
+  },
+  "5": {
+   "unit": 5,
+   "title": "From Muscles to Mindset",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Discover Your Future!",
+     "pages": [
+      69,
+      71
+     ],
+     "reading_words": [
+      {
+       "word": "construction",
+       "almoasser": {
+        "ar": "إنشاء - بناء",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "repetitive",
+       "almoasser": {
+        "ar": "متكرر",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "collaboration",
+       "almoasser": {
+        "ar": "تعاون",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "Digital transformation",
+       "almoasser": {
+        "ar": "التحول الرقمي",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "digital",
+       "almoasser": {
+        "ar": "رقمي",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "literacy",
+       "almoasser": {
+        "ar": "إجادة - معرفة",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "stay ahead of",
+       "almoasser": null
+      },
+      {
+       "word": "the curve",
+       "almoasser": null
+      },
+      {
+       "word": "human insight",
+       "almoasser": {
+        "ar": "فهم بشري عميق",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "climb the career ladder",
+       "almoasser": {
+        "ar": "يترقى في السلم الوظيفي - يطور مسيرته المهنية",
+        "pos": "",
+        "section": "2 Key Idioms",
+        "page": "278"
+       }
+      },
+      {
+       "word": "mindset",
+       "almoasser": {
+        "ar": "عقلية - ميل - نزعة",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "construction",
+       "source": "reading",
+       "almoasser": {
+        "ar": "إنشاء - بناء",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "repetitive",
+       "source": "reading",
+       "almoasser": {
+        "ar": "متكرر",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "collaboration",
+       "source": "reading",
+       "almoasser": {
+        "ar": "تعاون",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "Digital transformation",
+       "source": "reading",
+       "almoasser": {
+        "ar": "التحول الرقمي",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "digital",
+       "source": "reading",
+       "almoasser": {
+        "ar": "رقمي",
+        "pos": "(adj)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "literacy",
+       "source": "reading",
+       "almoasser": {
+        "ar": "إجادة - معرفة",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "stay ahead of",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "the curve",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "human insight",
+       "source": "reading",
+       "almoasser": {
+        "ar": "فهم بشري عميق",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      },
+      {
+       "word": "climb the career ladder",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يترقى في السلم الوظيفي - يطور مسيرته المهنية",
+        "pos": "",
+        "section": "2 Key Idioms",
+        "page": "278"
+       }
+      },
+      {
+       "word": "mindset",
+       "source": "reading",
+       "almoasser": {
+        "ar": "عقلية - ميل - نزعة",
+        "pos": "(n)",
+        "section": "1 Key Vocabulary",
+        "page": "278"
+       }
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Skills for the Future",
+     "pages": [
+      72,
+      73
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [
+      {
+       "idiom": "Prepare",
+       "meaning": "to explain your choices to the class."
+      }
+     ],
+     "box_words": [],
+     "lesson_words": []
+    },
+    {
+     "n": 3,
+     "title": "The Rapid Change in Technology",
+     "pages": [
+      74,
+      76
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [
+      {
+       "idiom": "We use the verb make",
+       "meaning": "to say that"
+      }
+     ],
+     "grammar_raw": "The Causative\nListen\n75\nUnit 5  From Muscles to Mindset\n5   Choose the correct answer to complete the sentences.\n1. I had the mechanic .............. my brakes yesterday.\na. fix \nb. fixed \nc. to fix \nd. fixing\n2. She got her brother .............. her with her project.\na. help \nb. helped \nc. to help \nd. helping\n3. We get the carpets .............. every three months.\na. clean \nb. cleaned \nc. to clean \nd. cleaning\n4.  They got the teacher .............. the instructions again.\na. explain \nb. explained \nc. to explain \nd. explains\n5. He had his phone .............. at the service center.\na. repair \nb. repaired \nc. to repair \nd. repairing\n6  Find the mistake in each sentence and correct it.\n1. I had the electrician fixes the lights yesterday. \n( .................................. )\n2. She got her laptop repair at the shop. \n( .................................. )\n3.  We will have the gardener to water the plants tomorrow. \n( .................................. )\n4. He is getting the mechanic to repaired his car now. \n( .................................. )\n5. They have the teacher explains the rules again. \n( .................................. )\n7  Rewrite the sentences using the causative form:\n1. A mechanic fixed my car.\n   → I had my car fixed.\n2. A technician is installing their internet.\n   → They .................................................................................................................................................................\n3. A tailor will make her dress.\n   → She ................................................................................................................................................................. \n4. A dentist checked my teeth.\n   → I .................................................................................................................................................................\n5. A friend is designing our website.\n   → We .................................................................................................................................................................\n76\nUnit 5  From Muscles to Mindset",
+     "box_words": [],
+     "lesson_words": []
+    },
+    {
+     "n": 4,
+     "title": "The Power of Human Connection",
+     "pages": [
+      77,
+      79
+     ],
+     "reading_words": [
+      {
+       "word": "advanced",
+       "almoasser": {
+        "ar": "متطور",
+        "pos": "(adj)",
+        "section": "Reading Text",
+        "page": "99"
+       }
+      },
+      {
+       "word": "diagnosed",
+       "almoasser": {
+        "ar": "يشخص (مرض)",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "accuracy",
+       "almoasser": {
+        "ar": "دقة",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "flawless",
+       "almoasser": {
+        "ar": "خال من العيوب",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "In response",
+       "almoasser": {
+        "ar": "ردا على",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "298-299"
+       }
+      },
+      {
+       "word": "income",
+       "almoasser": {
+        "ar": "دخل",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "future-proof",
+       "almoasser": {
+        "ar": "مضمون المستقبل",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "warmth",
+       "almoasser": {
+        "ar": "دفء",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "emotion",
+       "almoasser": {
+        "ar": "عاطفة",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "magic",
+       "almoasser": {
+        "ar": "سحر",
+        "pos": "",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "imitate",
+       "almoasser": {
+        "ar": "يقلد",
+        "pos": "(v)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "Curious",
+       "almoasser": {
+        "ar": "فضولي",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "analyze",
+       "almoasser": {
+        "ar": "يحلل",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "298-299"
+       }
+      },
+      {
+       "word": "capture",
+       "almoasser": {
+        "ar": "يآسر",
+        "pos": "",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      }
+     ],
+     "word_boxes": [
+      "warmth – advanced – capture – emotion – curious – magic – lonely"
+     ],
+     "idioms": [],
+     "box_words": [
+      {
+       "word": "lonely",
+       "almoasser": {
+        "ar": "وحيد - منعزل",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "298-299"
+       }
+      }
+     ],
+     "lesson_words": [
+      {
+       "word": "advanced",
+       "source": "reading",
+       "almoasser": {
+        "ar": "متطور",
+        "pos": "(adj)",
+        "section": "Reading Text",
+        "page": "99"
+       }
+      },
+      {
+       "word": "diagnosed",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يشخص (مرض)",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "accuracy",
+       "source": "reading",
+       "almoasser": {
+        "ar": "دقة",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "flawless",
+       "source": "reading",
+       "almoasser": {
+        "ar": "خال من العيوب",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "In response",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ردا على",
+        "pos": "",
+        "section": "Key Vocabulary",
+        "page": "298-299"
+       }
+      },
+      {
+       "word": "income",
+       "source": "reading",
+       "almoasser": {
+        "ar": "دخل",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "future-proof",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مضمون المستقبل",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "warmth",
+       "source": "reading",
+       "almoasser": {
+        "ar": "دفء",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "emotion",
+       "source": "reading",
+       "almoasser": {
+        "ar": "عاطفة",
+        "pos": "(n)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "magic",
+       "source": "reading",
+       "almoasser": {
+        "ar": "سحر",
+        "pos": "",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "imitate",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يقلد",
+        "pos": "(v)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "Curious",
+       "source": "reading",
+       "almoasser": {
+        "ar": "فضولي",
+        "pos": "(adj)",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "analyze",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يحلل",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "298-299"
+       }
+      },
+      {
+       "word": "capture",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يآسر",
+        "pos": "",
+        "section": "Reading text glossary - U5 L4 reading text, p. 308",
+        "page": "308"
+       }
+      },
+      {
+       "word": "lonely",
+       "source": "word_box",
+       "almoasser": {
+        "ar": "وحيد - منعزل",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "298-299"
+       }
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Life in the Year 2050",
+     "pages": [
+      80,
+      81
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": []
+    }
+   ]
+  },
+  "6": {
+   "unit": 6,
+   "title": "Let's Hang Out!",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "An Embarrassing Moment",
+     "pages": [
+      83,
+      85
+     ],
+     "reading_words": [
+      {
+       "word": "mortifying",
+       "almoasser": {
+        "ar": "مدل / مخز",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "hanging out",
+       "almoasser": {
+        "ar": "تنزه",
+        "pos": "(n)",
+        "section": "Vocabulary Study - Derivatives",
+        "page": "339-343"
+       }
+      },
+      {
+       "word": "hit the town",
+       "almoasser": {
+        "ar": "يخرج للتنزه في المدينة",
+        "pos": "",
+        "section": "Key Idioms",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "promotion",
+       "almoasser": {
+        "ar": "ترقية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "weeknight",
+       "almoasser": {
+        "ar": "أحد ليالي أيام العمل",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "disaster",
+       "almoasser": {
+        "ar": "كارثة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "salt shaker",
+       "almoasser": {
+        "ar": "مملحة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "clumsiness",
+       "almoasser": {
+        "ar": "خفة عقل - حركة غير متقنة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "brand-new",
+       "almoasser": {
+        "ar": "جديد تماما / حديث جدا",
+        "pos": "",
+        "section": "2 Key compound adjectives",
+        "page": "220"
+       }
+      },
+      {
+       "word": "pale",
+       "almoasser": {
+        "ar": "شاحب اللون",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "as a ghost",
+       "almoasser": null
+      },
+      {
+       "word": "stand by your side",
+       "almoasser": null
+      },
+      {
+       "word": "thin and thick",
+       "almoasser": null
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "mortifying",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مدل / مخز",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "hanging out",
+       "source": "reading",
+       "almoasser": {
+        "ar": "تنزه",
+        "pos": "(n)",
+        "section": "Vocabulary Study - Derivatives",
+        "page": "339-343"
+       }
+      },
+      {
+       "word": "hit the town",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يخرج للتنزه في المدينة",
+        "pos": "",
+        "section": "Key Idioms",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "promotion",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ترقية",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "weeknight",
+       "source": "reading",
+       "almoasser": {
+        "ar": "أحد ليالي أيام العمل",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "disaster",
+       "source": "reading",
+       "almoasser": {
+        "ar": "كارثة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "salt shaker",
+       "source": "reading",
+       "almoasser": {
+        "ar": "مملحة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "clumsiness",
+       "source": "reading",
+       "almoasser": {
+        "ar": "خفة عقل - حركة غير متقنة",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "brand-new",
+       "source": "reading",
+       "almoasser": {
+        "ar": "جديد تماما / حديث جدا",
+        "pos": "",
+        "section": "2 Key compound adjectives",
+        "page": "220"
+       }
+      },
+      {
+       "word": "pale",
+       "source": "reading",
+       "almoasser": {
+        "ar": "شاحب اللون",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "as a ghost",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "stand by your side",
+       "source": "reading",
+       "almoasser": null
+      },
+      {
+       "word": "thin and thick",
+       "source": "reading",
+       "almoasser": null
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "The Power of Socializing",
+     "pages": [
+      86,
+      87
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": []
+    },
+    {
+     "n": 3,
+     "title": "A Beautiful Day with Friends",
+     "pages": [
+      88,
+      89
+     ],
+     "reading_words": [
+      {
+       "word": "questions",
+       "almoasser": null
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "grammar_raw": "Listen\n89\nUnit 6  Let’s Hang Out!\n4.  \"Why can't you come to the party?\", she asked.\n.............................................................................................................................................................................\n5.  \"How long will you be in town?\", he asked.\n.............................................................................................................................................................................\n6. \"When are you free next week?\", my friend asked. \n.............................................................................................................................................................................\nb  Find and correct the mistakes in these reported questions:\n1. She asked do I want to go shopping. .......................\n2. He asked me where did I want to eat. .......................\n3. They asked can we meet earlier. .......................\n4. She asked me why I didn't came to the party. .......................",
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "questions",
+       "source": "reading",
+       "almoasser": null
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Why Hanging Out Matters",
+     "pages": [
+      90,
+      92
+     ],
+     "reading_words": [
+      {
+       "word": "interaction",
+       "almoasser": {
+        "ar": "تفاعل",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "compromise",
+       "almoasser": {
+        "ar": "تسوية - حل وسط",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "packed",
+       "almoasser": {
+        "ar": "ممتلئ / مزدحم",
+        "pos": "(adj)",
+        "section": "Derivatives",
+        "page": "121"
+       }
+      },
+      {
+       "word": "harmful",
+       "almoasser": {
+        "ar": "ضار",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "overwhelming",
+       "almoasser": {
+        "ar": "جارف - مرهق",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "entertainment",
+       "almoasser": {
+        "ar": "تسلية - ترفيه",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "maintain",
+       "almoasser": {
+        "ar": "يحافظ على",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "worth",
+       "almoasser": {
+        "ar": "ذو قيمة / جدير بـ",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      }
+     ],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": [
+      {
+       "word": "interaction",
+       "source": "reading",
+       "almoasser": {
+        "ar": "تفاعل",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "compromise",
+       "source": "reading",
+       "almoasser": {
+        "ar": "تسوية - حل وسط",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "packed",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ممتلئ / مزدحم",
+        "pos": "(adj)",
+        "section": "Derivatives",
+        "page": "121"
+       }
+      },
+      {
+       "word": "harmful",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ضار",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "overwhelming",
+       "source": "reading",
+       "almoasser": {
+        "ar": "جارف - مرهق",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "entertainment",
+       "source": "reading",
+       "almoasser": {
+        "ar": "تسلية - ترفيه",
+        "pos": "(n)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      },
+      {
+       "word": "maintain",
+       "source": "reading",
+       "almoasser": {
+        "ar": "يحافظ على",
+        "pos": "(v)",
+        "section": "Key Vocabulary",
+        "page": "334-338"
+       }
+      },
+      {
+       "word": "worth",
+       "source": "reading",
+       "almoasser": {
+        "ar": "ذو قيمة / جدير بـ",
+        "pos": "(adj)",
+        "section": "Key Vocabulary",
+        "page": "357-358"
+       }
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Tell the World What You Saw!",
+     "pages": [
+      93,
+      93
+     ],
+     "reading_words": [],
+     "word_boxes": [],
+     "idioms": [],
+     "box_words": [],
+     "lesson_words": []
+    }
+   ]
+  }
+ }
+}

@@ -91,3 +91,17 @@ body.fd-s3 .hub-h .fd-s3-secn{font-size:11px;font-weight:700;opacity:.6}
 body.dark.fd-s3 .fd-s3-lesson{background:linear-gradient(180deg,rgba(139,107,255,.22),rgba(139,107,255,.08));
   border-color:rgba(139,107,255,.3);color:#e9e2ff}
 body.dark.fd-s3 .hub-h{color:#c9c1e4}
+/* the five lessons of a unit, and the grammar/writing panes the book puts on lessons 3 and 5 */
+body.fd-s3 .fd-s3-lessons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+body.fd-s3 .fd-s3-unit-title{direction:ltr;text-align:left;font-weight:800;font-size:13px;color:#7c5cd6;margin:6px 0 0}
+body.fd-s3 .fd-s3-rule{background:#fffc;border:2px solid rgba(124,92,214,.16);border-radius:16px;
+  box-shadow:0 3px 0 rgba(124,92,214,.14);padding:12px 14px;margin:12px 0}
+body.fd-s3 .fd-s3-rule-h{display:block;font-size:15px;font-weight:800;color:#3b2f63;margin-bottom:4px}
+body.fd-s3 .fd-s3-rule-pg{display:block;font-size:11px;color:#6b6480;margin-bottom:8px}
+body.fd-s3 .fd-s3-rule-body p{margin:6px 0;font-size:13px;line-height:1.8;color:#2f2a3d}
+body.fd-s3 .fd-s3-ex{display:grid;gap:8px;margin:8px 0 0}
+body.fd-s3 .fd-s3-exrow{background:#fffc;border:2px solid rgba(124,92,214,.16);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.5;color:#251f21}
+body.fd-s3 .fd-s3-note{font-size:12px;color:#6b6480;margin:10px 0 0}
+body.dark.fd-s3 .fd-s3-rule,body.dark.fd-s3 .fd-s3-exrow{background:#2a2140;border-color:rgba(139,107,255,.28);box-shadow:0 3px 0 rgba(0,0,0,.35)}
+body.dark.fd-s3 .fd-s3-rule-h,body.dark.fd-s3 .fd-s3-rule-body p,body.dark.fd-s3 .fd-s3-exrow{color:#f4efff}
+body.dark.fd-s3 .fd-s3-note,body.dark.fd-s3 .fd-s3-rule-pg{color:#c9c1e4}
