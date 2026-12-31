@@ -1522,13 +1522,17 @@
      unknown deep hash by drawing the home screen, and it can do that after our first two passes,
      so the words screen was wiped and the pupil saw the hub under a #/sec3/... address. Keep
      asking until our own screen is actually in the page. */
+  /* The app hydrates late on a slow first load and draws over our screen when it does, so a
+     fixed number of retries can run out before the app has finished. The watch below keeps
+     asking for as long as the pupil is on a 3ث screen and our own screen is missing or empty,
+     and it stops the moment the screen is there with content in it. */
   var coldTries = 0;
   function cold() {
     if (route()[0] !== 'sec3') return;
     var mine = document.getElementById('fd-sec3');
-    if (mine && (mine.innerText || '').trim().length > 40) return;
+    if (mine && (mine.innerText || '').trim().length > 40) { coldTries = 0; return; }
     run();
-    if (coldTries++ < 40) setTimeout(cold, 350);
+    if (coldTries++ < 300) setTimeout(cold, 400);
   }
   setTimeout(run, 600); setTimeout(run, 1600);
   setTimeout(cold, 900);
