@@ -55,6 +55,19 @@
       out.push(b.replace(/ed$/, ''));
       out.push(b.split(' - ')[0]);
       out.push(b.replace(/^(be|to)\s+/, ''));
+      /* v8 (2026-12-31): a phrase card ("attend sessions", "build team spirit", "ups and downs")
+         has nothing to match - the map holds words, not phrases - so the card stayed blank. Fall
+         back to the phrase's own words, head first, and the card shows its head word's picture. */
+      var toks = b.split(/[^a-z0-9']+/);
+      for (var j = 0; j < toks.length; j++) {
+        var t = toks[j];
+        if (!t || t.length < 2) continue;
+        out.push(t);
+        out.push(t.replace(/es$/, ''));
+        out.push(t.replace(/s$/, ''));
+        out.push(t.replace(/ing$/, ''));
+        out.push(t.replace(/ed$/, ''));
+      }
     }
     return out;
   }
