@@ -101,20 +101,39 @@
   }
   /* the manifests arrive after the first paint, so a card may already be showing its emoji
      fallback by the time its pictogram is known. Drop those fallbacks and fill again. */
+  /* cards are painted after the manifests land (wordcard.js builds them on each route change),
+     so a pass that only runs at manifest time leaves every card on its emoji. This pass looks at
+     each card and swaps the emoji only when a pictogram really exists for that word: the guard
+     also stops it from fighting fill() forever, because once the pictogram is in place the src no
+     longer starts with /emoji/ and the card is skipped. */
   function upgrade() {
-    var ims = document.querySelectorAll('.hub-card img');
-    for (var i = 0; i < ims.length; i++) {
-      var s = ims[i].getAttribute('src') || '';
-      if (s.indexOf('/emoji/') === 0) {
-        ims[i].removeAttribute('src');
-        ims[i].dataset.fdwpTry = '0';
-        ims[i].dataset.fdwpfail = '';
-        var w = ims[i].closest && ims[i].closest('.hub-card');
-        if (w) { var el2 = w.querySelector('.hub-word'); if (el2) el2.dataset.fdwp = ''; }
-      }
+    var words = document.querySelectorAll('.hub-card .hub-word');
+    for (var i = 0; i < words.length; i++) {
+      var el = words[i];
+      var card = el.closest ? el.closest('.hub-card') : null;
+      if (!card) continue;
+      var im = card.querySelector('img');
+      if (!im) continue;
+      var s = im.getAttribute('src') || '';
+      if (s.indexOf('/emoji/') !== 0) continue;
+      var list = srcList(String(el.textContent || '').trim());
+      if (!list.length || list[0].indexOf('/img/word-pict/') !== 0) continue;
+      im.removeAttribute('src');
+      im.dataset.fdwpTry = '0';
+      im.dataset.fdwpfail = '';
+      el.dataset.fdwp = '';
     }
     fill();
   }
+  /* a debounced pass whenever the page grows: the hub re-renders its cards on every route and
+     filter change, and those cards need the same upgrade. */
+  var _upT = 0;
+  try {
+    new MutationObserver(function () {
+      clearTimeout(_upT);
+      _upT = setTimeout(function () { try { upgrade(); } catch (e) {} }, 300);
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  } catch (e) {}
   function srcList(word) {
     var c = cands(word), out = [], i, k;
     if (photos) {
