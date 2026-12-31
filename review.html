@@ -41,7 +41,7 @@
 </head>
 <body>
 <h1>مراجعة الامتحان — الوحدتان ٥ و٦</h1>
-<p class="sub">من كتاب المعاصر ٣ ث، الصفحات المطبوعة ٣١٩-٣٢٠ و٣٧٧-٣٧٨. الكتاب ما فيهوش مفتاح إجابة، فالكلمة المطلوبة معلَّمة ومش محلولة.</p>
+<p class="sub">من كتاب المعاصر ثالثة ثانوي، الصفحات المطبوعة ٣١٩-٣٢٠ و٣٧٧-٣٧٨. الكتاب ما فيهوش مفتاح إجابة، فالكلمة المطلوبة معلَّمة ومش محلولة.</p>
 <div class="tabs" id="tabs"></div>
 <div id="body"></div>
 <a class="back" href="/#/sec3/book">رجوع لكتاب المعاصر</a>
@@ -49,6 +49,9 @@
 <script>
 (function(){
   var DATA=null;
+  /* a number inside an Arabic sentence is Arabic-Indic; Latin digits stay only inside text that
+     is itself English (the book's headings, SB page numbers). */
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]});}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   function num(t){var s=el('span','fd-num',t);s.style.fontFamily='"Cairo","Cairo Variable",system-ui,sans-serif';return s;}
   function examList(items){
@@ -100,7 +103,7 @@
     var pages=(DATA.blocks||[]).filter(function(p){return String(p.unit)===String(u)&&p.blocks&&p.blocks.length;});
     if(!pages.length){host.appendChild(el('p','note','مفيش محتوى محفوظ للوحدة دي.'));return;}
     pages.forEach(function(p){
-      host.appendChild(el('p','note','صفحة الكتاب المطبوعة '+p.printed_page+' — '+(p.section||'')));
+      host.appendChild(el('p','note','صفحة الكتاب المطبوعة '+ar(p.printed_page)+' — '+(p.section||'')));
       p.blocks.forEach(function(b){host.appendChild(block(b));});
     });
     if(window.FD_NUMS) FD_NUMS(host);
@@ -108,7 +111,7 @@
   function tabs(){
     var t=document.getElementById('tabs'); t.innerHTML='';
     [5,6].forEach(function(u){
-      var b=el('button','tab'+(String(u)===String(cur)?' on':''),'الوحدة '+u);
+      var b=el('button','tab'+(String(u)===String(cur)?' on':''),'الوحدة '+ar(u));
       b.onclick=function(){cur=u;history.replaceState(null,'','/review.html?u='+u);tabs();draw(u);study(u);};
       t.appendChild(b);
     });
@@ -120,7 +123,7 @@
         if(String(p.unit)!==String(u)||!p.texts)return;
         var sec=el('section','study');
         sec.appendChild(el('h2',null,p.section||''));
-        sec.appendChild(el('p','note','صفحة الكتاب المطبوعة '+p.printed_page+(p.unit_title?' — '+p.unit_title:'')));
+        sec.appendChild(el('p','note','صفحة الكتاب المطبوعة '+ar(p.printed_page)+(p.unit_title?' — '+p.unit_title:'')));
         var wrap=el('div','studywrap'); var main=el('div'); var aside=el('div');
         if(p.objectives_ar&&p.objectives_ar.length){
           var o=el('div','obj'); o.appendChild(el('b',null,'أهداف الوحدة')); o.appendChild(el('div',null,p.objectives_ar.join(' · '))); aside.appendChild(o);
