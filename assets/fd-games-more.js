@@ -27,7 +27,7 @@
     ['skills', 'الحروف الناقصة', '/games/skills/?g=%G&m=miss'],
     ['story', 'قصة تفاعلية']
   ];
-  var NEEDS_WORDS = { quiz: 1, memory: 1, hangman: 1, 'match-pairs': 1, 'flying-words': 1, survival: 1, millionaire: 1, race: 1, 'listen-type': 1, 3d: 1, skills: 1, 'word-order': 1 };
+  var NEEDS_WORDS = { quiz: 1, memory: 1, hangman: 1, 'match-pairs': 1, 'flying-words': 1, survival: 1, millionaire: 1, race: 1, 'listen-type': 1, '3d': 1, skills: 1, 'word-order': 1 };
   var DATA = null, LOADING = null;
 
   function route() {
