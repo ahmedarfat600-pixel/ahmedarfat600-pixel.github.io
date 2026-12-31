@@ -64,8 +64,18 @@
         (rows || []).forEach(function (row) {
           var why = String(row && row.why || '').trim();
           if (!why) return;
-          var k = norm(row.q || row.prompt || '');
+          var raw = String(row.q || row.prompt || '');
+          var k = norm(raw);
           if (k && !map[k]) map[k] = why;
+          /* a block row is printed as one prompt but the screen splits it into its numbered
+             lines, so each line is a key of its own: a True/False card taken out of a block
+             still finds the block's reason. */
+          if (raw.indexOf('\n') > -1) {
+            raw.split('\n').forEach(function (ln) {
+              var lk = norm(ln);
+              if (lk && lk.length > 8 && !map[lk]) map[lk] = why;
+            });
+          }
         });
       });
       CACHE[g] = map;
