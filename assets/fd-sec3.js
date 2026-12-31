@@ -30,7 +30,7 @@
   (function ui(){
     try{
       if (isSec3()) document.body.classList.add('fd-s3');
-      var HREF='/assets/fd-s3-ui.css?v=42';
+      var HREF='/assets/fd-s3-ui.css?v=43';
       var l=document.getElementById('fd-s3-ui');
       if(!l){
         l=document.createElement('link');
@@ -396,6 +396,7 @@
      a plain link into the game with ?g=sec3, which is the same door أولى إعدادي uses. Nothing
      in a game is restyled or rebuilt here. */
   var S3_GAMES = [
+    ['quiz', 'كويز سريع (زي كاهوت)'],
     ['word-sort', 'صنّف الكلمة'], ['match-pairs', 'وصل الكلمتين'], ['flying-words', 'بالونات الكلمات'],
     ['survival', 'نجاة الكلمات'], ['boss-battle', 'معركة الزعيم'], ['millionaire', 'من سيربح المليون'],
     ['race', 'سباق ٦٠ ثانية'], ['word-order', 'رتّب الجملة'], ['listen-type', 'اسمع واكتب'],

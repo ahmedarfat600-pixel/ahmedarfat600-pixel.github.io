@@ -1,0 +1,144 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>كويز سريع · فصلنا</title>
+<meta name="faslna-game" content="quiz">
+<meta name="theme-color" content="#F4EFFE">
+<link rel="manifest" href="/manifest.webmanifest">
+<style>
+@font-face{font-family:'Baloo';src:url('/fonts/baloo-800.ttf') format('truetype');font-weight:800;font-display:swap}
+@font-face{font-family:'Baloo';src:url('/fonts/baloo-400.ttf') format('truetype');font-weight:400;font-display:swap}
+:root{--bg:#F4EFFE;--card:#FFFFFF;--purple:#6C4BD8;--purple-d:#5636BE;--gold:#FFC531;--green:#22C55E;--green-d:#16803C;--red:#EF4444;--ink:#2B2350;--mut:#7A739E;--line:#E7E0FB}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Baloo','Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;font-weight:800}
+body{min-height:100dvh}
+#app{max-width:430px;margin:0 auto;padding:8px 12px 16px;display:flex;flex-direction:column;gap:10px;min-height:100dvh}
+button{font:inherit;color:inherit;cursor:pointer}
+.hdr{display:flex;align-items:center;gap:8px;min-height:42px}
+.hdr .sp{flex:1}
+.iconbtn{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:15px;background:#fff;box-shadow:0 4px 0 rgba(108,75,216,.12);color:var(--purple);text-decoration:none;font-size:20px}
+.tally{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:999px;background:#fff;box-shadow:0 4px 0 rgba(108,75,216,.12);font-size:13.5px}
+.tally b{font-size:15px;color:var(--purple-d)}
+.title{text-align:center;font-size:24px;line-height:1.2;color:#3B2C8C;margin:2px 0 0}
+.subtitle{text-align:center;font-size:12.5px;color:var(--mut);font-weight:400;margin-top:-4px}
+.card{background:var(--card);border-radius:20px;padding:14px;box-shadow:0 6px 0 rgba(108,75,216,.10)}
+.start{display:flex;flex-direction:column;gap:10px;align-items:stretch;text-align:center}
+.btn{border:0;border-radius:16px;padding:14px;background:var(--purple);color:#fff;font-size:17px;box-shadow:0 5px 0 var(--purple-d)}
+.btn:active{transform:translateY(2px);box-shadow:0 3px 0 var(--purple-d)}
+.q{font-size:20px;line-height:1.45;text-align:center;margin:4px 0 12px;direction:ltr;unicode-bidi:isolate}
+.opts{display:grid;gap:9px}
+.opt{display:flex;align-items:center;gap:10px;border:2px solid var(--line);background:#fff;border-radius:16px;padding:12px;font-size:16px;text-align:right;min-height:52px}
+.opt .lt{width:28px;height:28px;flex:0 0 28px;border-radius:999px;background:#EDE7FB;color:var(--purple-d);display:inline-flex;align-items:center;justify-content:center;font-size:13px;direction:ltr}
+.opt.ok{border-color:var(--green);background:#E8F9EE}
+.opt.no{border-color:var(--red);background:#FDEEF0}
+.opt[disabled]{opacity:1}
+.bar{height:10px;border-radius:999px;background:#EDE7FB;overflow:hidden}
+.bar>i{display:block;height:100%;width:100%;background:var(--gold);transition:width .25s linear}
+.why{margin-top:10px;padding:10px 12px;border-radius:14px;background:#F6F1FF;font-size:14px;line-height:1.7;font-weight:400;text-align:right}
+.why b{font-weight:800;color:var(--purple-d)}
+.meta{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--mut);font-weight:400}
+.end{text-align:center}
+.end .score{font-size:40px;color:var(--purple-d);line-height:1.1;margin:6px 0}
+</style></head><body><div id="app">
+<div class="hdr">
+  <a class="iconbtn" href="/#/sec3/games" aria-label="رجوع">›</a>
+  <div class="sp"></div>
+  <div class="tally"><span id="qno">١</span><span class="sep">/</span><b id="qtotal">١٠</b></div>
+</div>
+<h1 class="title">كويز سريع (زي كاهوت)</h1>
+<p class="subtitle" id="sub">ثالثة ثانوي · كل الصف</p>
+<div class="card" id="card"></div>
+</div>
+<script>
+(function(){
+  'use strict';
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
+  var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سنة ستة ابتدائي',sec3:'ثالثة ثانوي'};
+  var m=/[?&]g=([a-z0-9]+)/i.exec(location.search||'');
+  var grade=(m&&NAMES[m[1].toLowerCase()])?m[1].toLowerCase():'sec3';
+  document.getElementById('sub').textContent=NAMES[grade]+' · كل الصف';
+  var TOTAL=10, POOL=[], i=0, score=0, timer=null, left=0;
+  var card=document.getElementById('card');
+  var qno=document.getElementById('qno'), qtotal=document.getElementById('qtotal');
+  qtotal.textContent=ar(TOTAL);
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=a[k];a[k]=a[j];a[j]=t}return a}
+  function pick(list,n){return shuffle(list.slice()).slice(0,n)}
+  fetch('/games/words-by-grade.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(all){
+    var words=(all&&all[grade])||[];
+    words=words.filter(function(w){return w&&w.en&&w.ar&&String(w.ar).length>1});
+    var seen={},clean=[];
+    words.forEach(function(w){var k=String(w.en).toLowerCase();if(seen[k])return;seen[k]=1;clean.push(w)});
+    POOL=clean;
+    render();
+  }).catch(function(){ card.innerHTML=''; card.appendChild(el('p','subtitle','مش قادر أحمّل كلمات الصف.')); });
+
+  function buildQuestion(){
+    var w=POOL[Math.floor(Math.random()*POOL.length)];
+    var others=pick(POOL.filter(function(x){return x.en!==w.en}),3).map(function(x){return x.ar});
+    var opts=shuffle([w.ar].concat(others));
+    return {w:w,opts:opts,right:w.ar};
+  }
+  function render(){
+    if(!POOL.length){card.innerHTML='';card.appendChild(el('p','subtitle','مفيش كلمات للصف ده.'));return}
+    if(i>=TOTAL) return finish();
+    i++; qno.textContent=ar(i);
+    var q=buildQuestion();
+    card.innerHTML='';
+    var bar=el('div','bar'); var fill=el('i'); bar.appendChild(fill);
+    card.appendChild(bar);
+    var meta=el('div','meta'); meta.appendChild(el('span',null,'السؤال '+ar(i)));
+    meta.appendChild(el('span',null,'النقط: '+ar(score))); card.appendChild(meta);
+    var stem=el('p','q',q.w.en); card.appendChild(stem);
+    var opts=el('div','opts');
+    var letters=['a','b','c','d'];
+    q.opts.forEach(function(o,n){
+      var b=el('button','opt'); b.type='button';
+      var lt=el('span','lt',letters[n]); b.appendChild(lt);
+      b.appendChild(el('span',null,o));
+      b.addEventListener('click',function(){answer(b,o,q,opts,fill)});
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);
+    startTimer(fill,q,opts);
+  }
+  function startTimer(fill,q,opts){
+    clearInterval(timer); left=12000;
+    timer=setInterval(function(){
+      left-=100; fill.style.width=Math.max(0,left/12000*100)+'%';
+      if(left<=0){clearInterval(timer); answer(null,null,q,opts,fill)}
+    },100);
+  }
+  function answer(btn,choice,q,opts,fill){
+    clearInterval(timer);
+    var right=false;
+    Array.prototype.forEach.call(opts.children,function(b,n){
+      b.disabled=true;
+      var txt=b.lastChild.textContent;
+      if(txt===q.right) b.className='opt ok';
+      else if(b===btn) b.className='opt no';
+    });
+    if(choice===q.right){right=true;score++}
+    var why=el('div','why');
+    var b1=el('b',null,q.w.en+' = '+q.right); why.appendChild(b1);
+    why.appendChild(document.createTextNode(' — الإجابة الصح اتحددت من معنى الكلمة في الكتاب.'));
+    card.appendChild(why);
+    var next=el('button','btn',i>=TOTAL?'شوف النتيجة':'السؤال اللي بعده');
+    next.style.marginTop='10px';
+    next.addEventListener('click',render);
+    card.appendChild(next);
+  }
+  function finish(){
+    card.innerHTML='';
+    var box=el('div','end');
+    box.appendChild(el('p','subtitle','خلصت الكويز'));
+    box.appendChild(el('div','score',ar(score)+' / '+ar(TOTAL)));
+    var msg=score>=8?'ممتاز':score>=5?'كويس، كمّل':'راجع الكلمات وجرب تاني';
+    box.appendChild(el('p','subtitle',msg));
+    var again=el('button','btn','جولة جديدة'); again.style.marginTop='12px';
+    again.addEventListener('click',function(){i=0;score=0;render()});
+    box.appendChild(again);
+    card.appendChild(box);
+  }
+})();
+</script></body></html>
