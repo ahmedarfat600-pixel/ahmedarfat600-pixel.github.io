@@ -55,7 +55,7 @@ html.dark .leaf{background:#2a2044;color:var(--ink)}
     var t=(T&&T[cur])||null;
     document.getElementById('ut').textContent=(t&&t.title)?('وحدة '+num(cur)+' · '+t.title):('وحدة '+num(cur));
     var gname=(t&&t.grammar)?t.grammar:((u&&u.topics&&u.topics[0])||'');
-    document.getElementById('us').textContent=gname?('القاعدة: '+gname+(u&&u.printed_pages?(' · صفحات المعاصر '+u.printed_pages):'')):'';
+    document.getElementById('us').textContent=gname?('القاعدة: '+gname):'';
     var body=document.getElementById('body');body.innerHTML='';
     if(!u||!u.topics||!u.topics.length){body.innerHTML='<div class="empty">مفيش قواعد مسجلة للوحدة دي.</div>';wire();return}
     var hub=document.createElement('div');hub.className='hub';hub.id='hub';
@@ -65,7 +65,7 @@ html.dark .leaf{background:#2a2044;color:var(--ink)}
     u.topics.forEach(function(tp,i){
       var sec=ex[i]||null;
       var d=document.createElement('div');d.className='branch';d.id='b'+i;
-      var page=(sec&&sec.printed_page)?('<span> · ص '+num(sec.printed_page)+'</span>'):'';
+      var page='';
       var labels=[];
       if(sec&&sec.blocks)sec.blocks.forEach(function(bl){if(bl&&bl.label&&labels.indexOf(bl.label)<0)labels.push(bl.label)});
       d.innerHTML='<h3>'+esc(tp)+page+'</h3><div class="leaves">'+(labels.length?labels.map(function(l){return '<span class="leaf">'+esc(l)+'</span>'}).join(''):'<span class="leaf">'+esc(gname||'')+'</span>')+'</div>';
@@ -104,5 +104,5 @@ html.dark .leaf{background:#2a2044;color:var(--ink)}
   boot();
 })();
 </script>
-<script src="/assets/fd-numerals.js?v=663"></script>
+<script src="/assets/fd-numerals.js?v=664"></script>
 </body></html>

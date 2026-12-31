@@ -193,9 +193,9 @@ html.rm .qcard::after,html.rm .track .cloud{animation:none!important}
 html.rm .shake,html.rm .pop,html.rm .sheet,html.rm .sheet .inner,html.rm .car,html.rm .count span{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){.qcard::after,.track .cloud{animation:none}}
 .hdr .tally{margin-inline:auto}.big:disabled{opacity:.48;box-shadow:none;cursor:not-allowed}.race-start .startline{margin:10px 0}.race-start .opps{margin-bottom:12px}.race-start>.lbl{font-size:16px;color:#3B2C8C;margin-bottom:0}.startline .lane{height:70px}.track{padding-top:clamp(38px,8dvh,72px);padding-bottom:8px}.track::before{content:'';position:absolute;inset:20px 0 auto;height:50px;background:radial-gradient(ellipse at 22% 90%,#CCF1D5 21%,transparent 22%),radial-gradient(ellipse at 70% 90%,#D8F0CA 26%,transparent 27%);pointer-events:none}.track .cloud{width:64px!important;height:18px!important;overflow:visible;animation:drift-cloud 12s linear infinite}.cloud::before,.cloud::after{content:'';position:absolute;background:inherit;border-radius:50%;width:38%;height:132%;bottom:12%;left:15%}.cloud::after{width:42%;left:46%;height:165%}@keyframes drift-cloud{from{translate:100px 0}to{translate:-300px 0}}.car .speedlines{left:57px;right:auto}.car .speedlines i{width:22px;top:2px}.car .speedlines i:nth-child(2){width:30px;top:11px}.car .speedlines i:nth-child(3){width:14px;top:20px}.car.smoke::after{left:auto;right:-9px}.opts{grid-template-columns:repeat(2,minmax(0,1fr));min-height:124px}.opt .wd{overflow-wrap:anywhere}.race-play .qcard{min-height:clamp(104px,18dvh,154px)}.foot{min-height:62px}.end .head{margin:0}.end a.ghost{text-decoration:none}.confetti{position:absolute;width:6px;height:8px;bottom:30%;background:hsl(var(--h) 76% 49%);animation:confetti 1.05s ease-out both}@keyframes confetti{0%{opacity:1;transform:translateY(0)}70%{opacity:1}100%{transform:translateY(-115px) rotate(340deg);opacity:0}}.victory svg{animation:victory 1s ease-in-out both}@keyframes victory{0%{transform:scale(1)}30%{transform:scale(1.28)}67%{transform:translateX(27px) scaleX(-1)}100%{transform:scale(1.12)}}.race-start .big{margin-top:4px}.rm *,.rm *::before,.rm *::after{animation:none!important;transition:none!important}.rm .car.smoke::after{opacity:.65}
-</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=663"><script src="/assets/fd-dark-games.js?v=663"></script>
+</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=664"><script src="/assets/fd-dark-games.js?v=664"></script>
 </head><body>
-<div id="app"></div><script src="/games/lesson-note.js?v=663"></script>
+<div id="app"></div><script src="/games/lesson-note.js?v=664"></script>
 <script>
 (function(){
 'use strict';
@@ -462,4 +462,4 @@ addEventListener('pagehide',()=>{if(G){G.live=false;clearTimeout(G.bot);}motor(f
 cachePage();
 loadWords().then(d=>{DATA=d;indexData();pickInitial();if(!SEL)throw Error('empty');renderStart();}).catch(()=>app.replaceChildren(el('p','note','مش قادرين نحمّل الكلمات دلوقتي. جرّب تاني لما الإنترنت يرجع.')));
 })();
-</script><script src="/assets/fd-grade.js?v=663" defer></script></body></html>
+</script><script src="/assets/fd-grade.js?v=664" defer></script></body></html>
