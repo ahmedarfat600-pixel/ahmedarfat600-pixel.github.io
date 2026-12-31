@@ -1753,7 +1753,8 @@
       t.setAttribute('data-fd-sec3-tile', '1');
       var s = document.createElement('strong'); s.textContent = 'ثالثة ثانوي عام';
       var d = document.createElement('span');
-      d.textContent = 'الترم الأول والتاني: ٢٠ قسمًا، ١٨٤٤ سؤالًا، مراجعات ورواية';
+      d.textContent = 'الترم الأول والتاني: ١٥٩ قسمًا، ٢٨٤٦ سؤال اختيار و٣٦٧ مكتوب، مراجعات ورواية';
+    if (window.FD_NUMS) FD_NUMS(d);
       t.appendChild(s); t.appendChild(d);
       grid.insertBefore(t, ref.nextSibling);
     }
