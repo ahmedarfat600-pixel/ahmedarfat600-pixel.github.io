@@ -47,7 +47,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <div class="hdr">
   <a class="iconbtn" href="/#/sec3/games" aria-label="رجوع">›</a>
   <div class="sp"></div>
-  <div class="tally"><span id="wno">١</span><span class="sep">من</span><b id="wtotal">٥</b></div>
+  <div class="tally"><span id="wno">١</span><span class="sep">من</span><b id="wtotal">خمسة</b></div>
 </div>
 <h1 class="title">هانج مان</h1>
 <p class="subtitle" id="sub">ثالثة ثانوي · كل الصف</p>
@@ -58,6 +58,8 @@ button{font:inherit;color:inherit;cursor:pointer}
   'use strict';
   var AR='٠١٢٣٤٥٦٧٨٩';
   function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
+  var NUMW=['صفر','واحدة','اتنين','تلاتة','أربعة','خمسة'];
+  function nw(n){return NUMW[n]!=null?NUMW[n]:ar(n)}
   var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سنة ستة ابتدائي',sec3:'ثالثة ثانوي'};
   var m=/[?&]g=([a-z0-9]+)/i.exec(location.search||'');
   var grade=(m&&NAMES[m[1].toLowerCase()])?m[1].toLowerCase():'sec3';
@@ -103,7 +105,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   function render(){
     if(!POOL.length){card.innerHTML='';card.appendChild(el('p','subtitle','مفيش كلمات للصف ده.'));return}
     if(i>=TOTAL) return finish();
-    i++; wno.textContent=ar(i);
+    i++; wno.textContent=nw(i);
     wrongs=0;
     cur=POOL[Math.floor(Math.random()*POOL.length)];
     var display=head(cur.en).toUpperCase();
@@ -164,7 +166,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     var box=el('div','end');
     var right=played.filter(function(x){return x.ok}).length;
     box.appendChild(el('p','subtitle','خلصت هانج مان'));
-    box.appendChild(el('div','score',ar(right)+' من '+ar(TOTAL)+' كلمات'));
+    box.appendChild(el('div','score',right>=TOTAL?('كل ال'+nw(TOTAL)+' كلمات صح'):(nw(right)+' من '+nw(TOTAL)+' كلمات صح')));
     box.appendChild(el('p','subtitle',right>=4?'تمام، كمّل':'جرّب تاني وافتكر المعنى'));
     if(played.length){
       box.appendChild(el('p','words-title','الكلمات اللي لعبتها — دوس على أي كلمة تسمعها:'));
