@@ -30,7 +30,7 @@
   (function ui(){
     try{
       if (isSec3()) document.body.classList.add('fd-s3');
-      var HREF='/assets/fd-s3-ui.css?v=25';
+      var HREF='/assets/fd-s3-ui.css?v=26';
       var l=document.getElementById('fd-s3-ui');
       if(!l){
         l=document.createElement('link');
@@ -828,6 +828,12 @@
               var U = D && D[String(u)];
               var MAP = partsOf(U) || PARTS[String(u)];
               if (MAP) {
+                /* the Al-Moasser vocabulary exercises for this unit, before the word tables:
+                   every answer in them is ours (the book prints no key), and each item says so
+                   when it reveals, after the pupil has picked */
+                var exBtn = chip('تمارين الكلمات', COLORS[3]);
+                exBtn.addEventListener('click', function () { drawVocabEx(u); });
+                box.appendChild(exBtn);
                 MAP.forEach(function (P, i) {
                   var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
                     ' · ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1]);
@@ -884,6 +890,83 @@
               if (n === 3) { drawGrammar(host, u, L); return; }
               if (n === 5) { drawWriting(host, L); return; }
               drawLessonWords(host, u, L, n === lastWordLesson);
+            }
+
+            /* ---- the vocabulary exercises ------------------------------------------------
+               The book prints no answer key for these, so every answer here is ours and each
+               item carries that note on its reveal. Nothing is marked before the pupil picks:
+               the reveal is the click, not a button beside the question. */
+            var VEXF = null;
+            function vocabExData() {
+              if (!VEXF) VEXF = fetch('/elmoasser-vocab-exercises.json?v=1', { cache: 'force-cache' })
+                .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+              return VEXF;
+            }
+            function drawVocabEx(u) {
+              [].slice.call(box.children).forEach(function (c, i) { on(c, c.textContent.indexOf('تمارين') > -1); });
+              [].slice.call(pane.querySelectorAll('.fd-s3-lbody')).forEach(function (x) { x.parentNode.removeChild(x); });
+              var host = el('div', 'fd-s3-lbody');
+              pane.appendChild(host);
+              var head = el('div', 'fd-s3-lesson');
+              head.dir = 'rtl';
+              head.appendChild(el('strong', null, 'تمارين كلمات الوحدة ' + ar(u)));
+              host.appendChild(head);
+              var noteP = el('p', 'fpara fd-s3-exnote-top', 'الكتاب مابيطبعش مفتاح لتمارين الكلمات دي. كل الإجابات اللي تحت إجاباتنا، وكل سؤال بيقول كده وقت ما تختار.');
+              noteP.dir = 'auto';
+              host.appendChild(noteP);
+              vocabExData().then(function (D) {
+                if (!D || !D.parts) { host.appendChild(el('p', 'fpara', 'التمارين مش متاحة دلوقتي')); return; }
+                var mine = D.parts.filter(function (x) { return +x.unit === +u; });
+                if (!mine.length) { host.appendChild(el('p', 'fpara', 'مفيش تمارين للوحدة دي')); return; }
+                var note = D.answer_note_ar || 'إجابة من إعدادنا، الكتاب مابيعرضش مفتاح';
+                mine.forEach(function (P) {
+                  var ph = el('div', 'hub-h', String(P.part || '') + (P.printed_pages ? ' · ص ' + String(P.printed_pages).replace(/-/g, '-') : ''));
+                  ph.dir = 'auto';
+                  host.appendChild(ph);
+                  (P.sets || []).forEach(function (S) {
+                    var sh = el('div', 'fd-s3-set');
+                    var st = el('strong', null, String(S.title || ''));
+                    st.dir = 'ltr';
+                    sh.appendChild(st);
+                    if (S.instruction) { var ins = el('div', 'fd-s3-setins', String(S.instruction)); ins.dir = 'ltr'; sh.appendChild(ins); }
+                    if (S.printed_page) sh.appendChild(el('span', 'fd-s3-setpg', 'صفحة ' + ar(S.printed_page)));
+                    host.appendChild(sh);
+                    (S.items || []).forEach(function (it) {
+                      var row = el('div', 'fd-s3-exrow');
+                      var stem = el('div', 'fd-s3-exstem', String(it.n || '') + '. ' + String(it.stem || ''));
+                      stem.dir = 'ltr';
+                      row.appendChild(stem);
+                      var opts = el('div', 'fd-s3-opts');
+                      ['a', 'b', 'c', 'd'].forEach(function (k) {
+                        var v = it.options && it.options[k];
+                        if (v == null || v === '') return;
+                        var b = el('button', 'fd-s3-opt', k + '. ' + String(v));
+                        b.type = 'button'; b.dir = 'ltr'; b.dataset.k = k;
+                        b.addEventListener('click', function () {
+                          if (row.dataset.done) return;
+                          row.dataset.done = '1';
+                          [].slice.call(opts.children).forEach(function (o) {
+                            o.disabled = true;
+                            if (o.dataset.k === it.answer) o.classList.add('ok');
+                          });
+                          if (k !== it.answer) b.classList.add('no');
+                          var fb = el('div', 'fd-s3-exfb ' + (k === it.answer ? 'ok' : 'no'));
+                          fb.appendChild(el('strong', null, k === it.answer ? 'صح' :
+                            'الإجابة الصح: ' + it.answer + '. ' + String((it.options || {})[it.answer] || '')));
+                          if (it.reason) { var why = el('div', 'fd-s3-exwhy', String(it.reason)); why.dir = 'ltr'; fb.appendChild(why); }
+                          var nt = el('div', 'fd-s3-exnote', String(it.answer_note_ar || note));
+                          nt.dir = 'rtl';
+                          fb.appendChild(nt);
+                          row.appendChild(fb);
+                        });
+                        opts.appendChild(b);
+                      });
+                      row.appendChild(opts);
+                      host.appendChild(row);
+                    });
+                  });
+                });
+              });
             }
 
             function drawPart(P, idx) {

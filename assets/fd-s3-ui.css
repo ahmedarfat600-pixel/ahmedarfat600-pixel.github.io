@@ -152,3 +152,24 @@ body.dark.fd-s3 .fd-s3-secp{color:#c9c1e4}
    its content and the row stretches the shorter card so the row still lines up */
 .hub-card img.fdwp-blank{display:none !important}
 .hub-card.fdwp-nopic .hub-card-face{justify-content:flex-start}
+/* the vocabulary exercises: four option cards under the stem, a reveal only after a tap */
+.fd-s3-set{margin:14px 0 6px;padding:10px 12px;border-radius:14px;background:rgba(124,92,214,.08)}
+.fd-s3-set strong{display:block;font-size:13px;line-height:1.5;color:#3b2f5e}
+.fd-s3-setins{font-size:12px;opacity:.75;margin-top:3px;color:#3b2f5e}
+.fd-s3-setpg{display:inline-block;margin-top:4px;font-size:11px;opacity:.6;color:#3b2f5e}
+.fd-s3-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}
+.fd-s3-opt{font:inherit;font-size:13px;line-height:1.4;text-align:start;padding:10px 12px;border-radius:12px;
+  border:1.5px solid rgba(124,92,214,.35);background:#fff;color:#2f2a3d;cursor:pointer}
+.fd-s3-opt:disabled{cursor:default;opacity:.9}
+.fd-s3-opt.ok{border-color:#2fa36b;background:rgba(47,163,107,.12)}
+.fd-s3-opt.no{border-color:#c9463d;background:rgba(201,70,61,.12)}
+.fd-s3-exfb{margin:6px 0 12px;padding:10px 12px;border-radius:12px;background:rgba(124,92,214,.07)}
+.fd-s3-exfb.ok{background:rgba(47,163,107,.1)}
+.fd-s3-exfb.no{background:rgba(201,70,61,.09)}
+.fd-s3-exwhy{font-size:12.5px;line-height:1.5;margin-top:4px;opacity:.9}
+.fd-s3-exnote{font-size:11.5px;line-height:1.5;margin-top:6px;opacity:.7}
+body.dark.fd-s3 .fd-s3-set{background:rgba(139,107,255,.16)}
+body.dark.fd-s3 .fd-s3-set strong,body.dark.fd-s3 .fd-s3-setins,body.dark.fd-s3 .fd-s3-setpg{color:#f4efff}
+body.dark.fd-s3 .fd-s3-opt{background:#221a33;border-color:rgba(139,107,255,.4);color:#f4efff}
+body.dark.fd-s3 .fd-s3-opt.ok{background:rgba(47,163,107,.22)}
+body.dark.fd-s3 .fd-s3-opt.no{background:rgba(201,70,61,.22)}
