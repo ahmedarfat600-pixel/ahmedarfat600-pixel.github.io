@@ -1,0 +1,620 @@
+{
+ "book": "El-Moasser 3 Sec - 2027 T1",
+ "kind": "gap",
+ "unit": "Unit 2 - Question Bank For Al-Azhar students",
+ "title_ar": "بنك أسئلة الأزهر — الوحدة ٢ · صفحة 148-149",
+ "printed_pages": "148-149",
+ "sb": null,
+ "sb_note": "This question-bank page prints no SB label of its own.",
+ "notice_ar": "الكتاب مابيديش إجابة: الأسئلة دي مش مطبوع لها مفتاح في الكتاب.",
+ "blocks": [
+  {
+   "type": "set",
+   "title": "1 A. Supply the missing parts in the following dialogue:",
+   "kind": "dialogue_gap",
+   "printed_page": "148",
+   "dialogue": [
+    "Nour : We use machines everywhere these days. (1) .................... ?",
+    "Omar : They help us at home, at school, and at work.",
+    "Nour : (2) .................... ?",
+    "Omar : Yes, they do. Smartwatches track our heart rate, and doctors use scanners to detect illnesses.",
+    "Nour : (3) .................... .",
+    "Omar : You are right. They save time and make many tasks easier.",
+    "Nour : (4) .................... .",
+    "Omar : That's right. Technology should serve us, not rule us."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Nour : We use machines everywhere these days. (1) .................... ?",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 2,
+     "stem": "Nour : (2) .................... ?",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 3,
+     "stem": "Nour : (3) .................... .",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 4,
+     "stem": "Nour : (4) .................... .",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "B. Supply the missing parts in the following dialogue:",
+   "kind": "dialogue_gap",
+   "printed_page": "148",
+   "dialogue": [
+    "Mariam : I've just read an article about machines in ancient Egypt. (1) .................... ?",
+    "Youssef : They used simple machines like levers and ramps to build pyramids and temples.",
+    "Mariam : That's amazing. (2) .................... ?",
+    "Youssef : Yes, it did. During the Industrial Revolution, advanced machinery changed agriculture and transportation.",
+    "Mariam : (3) .................... .",
+    "Youssef : I agree. Egypt now uses modern technology like artificial intelligence and robots.",
+    "Mariam : (4) .................... .",
+    "Youssef : Exactly. Egypt blends old and new and stays connected to its past."
+   ],
+   "items": [
+    {
+     "n": 1,
+     "stem": "Mariam : I've just read an article about machines in ancient Egypt. (1) .................... ?",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 2,
+     "stem": "Mariam : That's amazing. (2) .................... ?",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 3,
+     "stem": "Mariam : (3) .................... .",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 4,
+     "stem": "Mariam : (4) .................... .",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "2 Rewrite the following sentences using the word(s) in brackets to give the same meaning:",
+   "kind": "rewrite",
+   "printed_page": "148",
+   "dialogue": null,
+   "items": [
+    {
+     "n": 1,
+     "stem": "\"I am studying English now,\" she said.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(She said...)"
+    },
+    {
+     "n": 2,
+     "stem": "\"We live in Cairo,\" they said to me.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(They told me...)"
+    },
+    {
+     "n": 3,
+     "stem": "\"I will call you tomorrow,\" he promised.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(He promised...)"
+    },
+    {
+     "n": 4,
+     "stem": "\"Don't be late,\" my mother said to me.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(My mother told ...)"
+    },
+    {
+     "n": 5,
+     "stem": "\"We can finish this project today,\" they said.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(They said...)"
+    },
+    {
+     "n": 6,
+     "stem": "\"I have never seen such a beautiful view,\" said Amira.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(that)"
+    },
+    {
+     "n": 7,
+     "stem": "\"I can't come to the meeting because I am unwell,\" said Zeinab.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(Zeinab explained ...)"
+    },
+    {
+     "n": 8,
+     "stem": "\"We won't have finished the project by tomorrow,\" said the students.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(The students admitted that ...)"
+    },
+    {
+     "n": 9,
+     "stem": "\"I bought this book last week,\" said Ayman.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(that)"
+    },
+    {
+     "n": 10,
+     "stem": "\"We have been waiting here for over an hour,\" said the group.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(complained that ...)"
+    },
+    {
+     "n": 11,
+     "stem": "\"I might move to Canada next year,\" said Yasmeen.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(that)"
+    },
+    {
+     "n": 12,
+     "stem": "\"You always help me when I need it,\" Fatma said to Mohammed.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(told)"
+    },
+    {
+     "n": 13,
+     "stem": "\"I have not received any emails today,\" said Walid.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(stated)"
+    },
+    {
+     "n": 14,
+     "stem": "\"I will do my best to succeed,\" said Rodayna.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(that)"
+    },
+    {
+     "n": 15,
+     "stem": "\"I had never traveled abroad before 2023,\" said Adam.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(reported)"
+    },
+    {
+     "n": 16,
+     "stem": "\"I will never forget your kindness, aunt Noha\" said Mariam.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(that)"
+    },
+    {
+     "n": 17,
+     "stem": "\"We have seen this movie several times,\" said Malak.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(complained that)"
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "2 Rewrite the following sentences using the word(s) in brackets to give the same meaning (continued)",
+   "kind": "rewrite",
+   "printed_page": "149",
+   "items": [
+    {
+     "n": 18,
+     "stem": "\"This place is more beautiful than I have expected,\" said Lujain.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(said that)"
+    },
+    {
+     "n": 19,
+     "stem": "\"I don't have any siblings,\" said Taha.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(that)"
+    },
+    {
+     "n": 20,
+     "stem": "\"We were discussing the project until late last night,\" said Ahmed.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(that)"
+    },
+    {
+     "n": 21,
+     "stem": "\"I will send you the details as soon as I can,\" said Nadeen.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(told me)"
+    },
+    {
+     "n": 22,
+     "stem": "\"I wasn't feeling well yesterday,\" said Ashraf.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(complained that)"
+    },
+    {
+     "n": 23,
+     "stem": "\"You have always supported me,\" Zeina said to Rodayna.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(told)"
+    },
+    {
+     "n": 24,
+     "stem": "\"Be careful when crossing the road,\" Malak told her brother.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(warned)"
+    },
+    {
+     "n": 25,
+     "stem": "\"Don't forget to lock the door,\" Rodayna told her brother.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(reminded)"
+    },
+    {
+     "n": 26,
+     "stem": "\"Don't give up easily,\" the coach told the players.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(encouraged)"
+    },
+    {
+     "n": 27,
+     "stem": "\"Don't leave your belongings unattended,\" the officer said.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(cautioned)"
+    },
+    {
+     "n": 28,
+     "stem": "\"Don't make so much noise,\" said the librarian.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(asked)"
+    },
+    {
+     "n": 29,
+     "stem": "\"Don't open the windows,\" the driver said to the passengers.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(instructed)"
+    },
+    {
+     "n": 30,
+     "stem": "\"Don't run in the corridor,\" the supervisor said to the children.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(forbade)"
+    },
+    {
+     "n": 31,
+     "stem": "\"Don't touch the electric wires,\" the teacher said to the students.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(warned)"
+    },
+    {
+     "n": 32,
+     "stem": "\"Don't waste water,\" the mother told her children.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(advised)"
+    },
+    {
+     "n": 33,
+     "stem": "\"Never park here again,\" the guard said.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(ordered)"
+    },
+    {
+     "n": 34,
+     "stem": "\"Please, remain seated,\" the flight attendant said to the passengers.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(requested)"
+    },
+    {
+     "n": 35,
+     "stem": "\"Please, show me your ID,\" the security guard said to Mohammed.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(requested)"
+    },
+    {
+     "n": 36,
+     "stem": "\"Please, help me with my bags,\" said Joury to Adam.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(begged)"
+    },
+    {
+     "n": 37,
+     "stem": "\"Read the instructions carefully,\" the examiner said.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(directed)"
+    },
+    {
+     "n": 38,
+     "stem": "\"Submit your assignments before the deadline,\" said Mr Walid.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(reminded)"
+    },
+    {
+     "n": 39,
+     "stem": "\"Switch off the lights when you leave,\" Mr Rasheedy said.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(reminded)"
+    },
+    {
+     "n": 40,
+     "stem": "\"Take your medicine regularly,\" Dr Ahmed said to his patient.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(urged)"
+    },
+    {
+     "n": 41,
+     "stem": "\"Try to stay positive,\" Yasmeen said to Reem.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(encouraged)"
+    },
+    {
+     "n": 42,
+     "stem": "\"Turn off your phones during the meeting,\" the manager said to the staff.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(instructed)"
+    },
+    {
+     "n": 43,
+     "stem": "\"They should submit the forms before this Friday,\" said the supervisor.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(insisted that)"
+    },
+    {
+     "n": 44,
+     "stem": "She told me her aunt was very ill the day before.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(My aunt ..)"
+    },
+    {
+     "n": 45,
+     "stem": "I told them they owed me a favour.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(direct speech)"
+    },
+    {
+     "n": 46,
+     "stem": "You told me you hadn't finished by then.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(I haven't)"
+    },
+    {
+     "n": 47,
+     "stem": "\"You made fun of me by your trick,\" said Sama.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(Sama said that ...)"
+    },
+    {
+     "n": 48,
+     "stem": "\"You made fun of me by your trick, Ahmed,\" said Sama.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(Sama told ...)"
+    },
+    {
+     "n": 49,
+     "stem": "\"I should have prepared well for the exam,\" said Hossam.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(Hossam regretted ...)"
+    },
+    {
+     "n": 50,
+     "stem": "\"Come and join us for dinner,\" Nour said to Aya.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(invited)"
+    },
+    {
+     "n": 51,
+     "stem": "\"Don't eat too much junk food,\" Ahmed said to Zeina.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(discouraged)"
+    },
+    {
+     "n": 52,
+     "stem": "\"Never arrive late for class,\" Mr Ashraf told the students.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(insisted that)"
+    },
+    {
+     "n": 53,
+     "stem": "\"Take an umbrella with you,\" Nadeen said to Rodayna.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(suggested that)"
+    },
+    {
+     "n": 54,
+     "stem": "\"Call me if you need any help of any kind,\" Hossam said to his friend.",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "cue": "(offered)"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "items": 62,
+  "sets": 4,
+  "dialogue_blanks": 8
+ }
+}
