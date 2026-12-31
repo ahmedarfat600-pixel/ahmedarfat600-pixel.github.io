@@ -43,7 +43,11 @@
   function convert(node) {
     var text = node.nodeValue;
     if (!text || !/[0-9]/.test(text) || !AR_LETTER.test(text)) return;
-    if (!AR_LETTER.test(text.replace(/[0-9]/g, ''))) return; /* digits only: not an Arabic sentence */
+    /* React renders a number as its own text node inside an Arabic sentence ("(", "1451", " سؤال)"),
+       so a digits-only node is judged by the sentence it sits in, not by itself. Inside English
+       text the parent holds no Arabic letter and the node is left alone. */
+    var parentText = node.parentNode ? (node.parentNode.textContent || '') : text;
+    if (!AR_LETTER.test(text.replace(/[0-9]/g, '')) && !AR_LETTER.test(parentText.replace(/[0-9]/g, ''))) return;
     var out = '', last = 0, changed = false;
     text.replace(LAT_RUN, function (run, idx) {
       var before = text.charAt(idx - 1), after = text.charAt(idx + run.length);
