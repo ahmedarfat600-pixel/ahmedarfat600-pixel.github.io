@@ -413,6 +413,8 @@
     ['skills', 'مين التعريف ده؟', '/games/skills/?g=sec3&m=def'],
     ['skills', 'صح ولا غلط', '/games/skills/?g=sec3&m=tf'],
     ['skills', 'رتّب الحروف', '/games/skills/?g=sec3&m=scr'],
+    ['skills', 'اكتب الكلمة', '/games/skills/?g=sec3&m=tr'],
+    ['skills', 'الحروف الناقصة', '/games/skills/?g=sec3&m=miss'],
     /* the fifteenth game: the book's own reading passages, 28 of them long enough to run, as the
        interactive story. Nothing written for it - the lines are the passage's lines. */
     ['story', 'قصة تفاعلية']

@@ -54,6 +54,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .pool{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
 .pool button{width:34px;height:42px;border-radius:10px;border:2px solid var(--line);background:var(--card);font-family:'Baloo',system-ui,sans-serif;font-size:20px;direction:ltr}
 .pool button[disabled]{opacity:.35}
+.wr{display:flex;gap:8px;margin-top:6px}
+.wr input{flex:1;border:2px solid var(--line);background:var(--soft);border-radius:14px;padding:12px;font-family:'Baloo',system-ui,sans-serif;font-size:19px;direction:ltr;text-align:center;color:var(--ink);font-weight:800}
+.wr button{border:0;border-radius:14px;padding:12px 16px;background:var(--purple);color:#fff;font-size:15px;box-shadow:0 4px 0 var(--purple-d)}
 </style></head><body><div id="app">
 <div class="hdr">
   <a class="iconbtn" href="/#/sec3/games" aria-label="رجوع">›</a>
@@ -70,7 +73,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   var AR='٠١٢٣٤٥٦٧٨٩';
   function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
   var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سنة ستة ابتدائي',sec3:'ثالثة ثانوي'};
-  var MODES={bee:{t:'سبيلينج بي',s:'بطاقات الكلمات: اقلب الكارت واسمع'},enar:{t:'اختار المعنى',s:'الكلمة بالإنجليزي واختار معناها'},def:{t:'مين التعريف ده؟',s:'المعنى بالعربي واختار الكلمة'},tf:{t:'صح ولا غلط',s:'الكلمة ومعناها — صح ولا غلط'},scr:{t:'رتّب الحروف',s:'رتّب حروف الكلمة'}};
+  var MODES={bee:{t:'سبيلينج بي',s:'بطاقات الكلمات: اقلب الكارت واسمع'},enar:{t:'اختار المعنى',s:'الكلمة بالإنجليزي واختار معناها'},def:{t:'مين التعريف ده؟',s:'المعنى بالعربي واختار الكلمة'},tf:{t:'صح ولا غلط',s:'الكلمة ومعناها — صح ولا غلط'},scr:{t:'رتّب الحروف',s:'رتّب حروف الكلمة'},tr:{t:'اكتب الكلمة',s:'اسمع المعنى واكتب الكلمة'},miss:{t:'الحروف الناقصة',s:'حرف ناقص في الكلمة — اختاره'}};
   var m=/[?&]g=([a-z0-9]+)/i.exec(location.search||'');
   var grade=(m&&NAMES[m[1].toLowerCase()])?m[1].toLowerCase():'sec3';
   var mm=/[?&]m=([a-z]+)/i.exec(location.search||'');
@@ -115,7 +118,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     if(i>=TOTAL) return finish();
     i++; qno.textContent=ar(i);
     var src=POOL;
-    if(mode==='scr'){ var one=POOL.filter(function(x){var t=head(x.en);return /^[a-zA-Z]{3,12}$/.test(t)}); if(one.length>20) src=one; }
+    if(mode==='scr'||mode==='tr'||mode==='miss'){ var one=POOL.filter(function(x){var t=head(x.en);return /^[a-zA-Z]{3,12}$/.test(t)}); if(one.length>20) src=one; }
     var w=src[Math.floor(Math.random()*src.length)];
     card.innerHTML='';
     var bar=el('div','bar'),fill=el('i');bar.appendChild(fill);card.appendChild(bar);
@@ -172,6 +175,54 @@ button{font:inherit;color:inherit;cursor:pointer}
         var sp=(slots._spans||[]).pop();if(sp)sp.remove();
       });
       card.appendChild(undo);
+      startTimer(fill);
+    } else if(mode==='tr'){
+      card.appendChild(el('p','q ar',w.ar));
+      var hint=el('p','subtitle','اكتب الكلمة بالإنجليزي'+(clipFor(w.en)?' (دوس 🔊 تسمعها)':''));card.appendChild(hint);
+      var wr=el('div','wr');
+      var inp=document.createElement('input');inp.type='text';inp.autocapitalize='off';inp.autocorrect='off';inp.spellcheck=false;inp.setAttribute('dir','ltr');inp.placeholder='...';
+      var go=el('button',null,'تحقق');go.type='button';
+      wr.appendChild(inp);wr.appendChild(go);card.appendChild(wr);
+      if(clipFor(w.en)){var sp=el('button','btn','🔊 اسمع الكلمة');sp.style.marginTop='8px';sp.addEventListener('click',function(){say(w.en)});card.appendChild(sp)}
+      var done=false;
+      function check(){
+        if(done)return;done=true;clearInterval(timer);
+        var target=head(w.en).replace(/[^a-zA-Z]/g,'').toLowerCase();
+        var got=String(inp.value||'').replace(/[^a-zA-Z]/g,'').toLowerCase();
+        var ok=got===target;
+        if(ok)score++;else wrong.push(w);
+        inp.disabled=true;go.disabled=true;
+        var why=el('div','why');why.appendChild(el('b',null,head(w.en)));why.appendChild(document.createTextNode(' = '+w.ar));
+        if(!ok&&got)why.appendChild(document.createTextNode(' (كتبت: '+got+')'));
+        card.appendChild(why);nextBtn();
+      }
+      go.addEventListener('click',check);
+      inp.addEventListener('keydown',function(e){if(e.key==='Enter')check()});
+      startTimer(fill);
+    } else if(mode==='miss'){
+      var full=head(w.en).replace(/[^a-zA-Z]/g,'');
+      var at=Math.floor(Math.random()*full.length);
+      var hidden=full[at].toLowerCase();
+      var shown=full.slice(0,at)+'_'+full.slice(at+1);
+      card.appendChild(el('p','q ar',w.ar));
+      card.appendChild(el('p','q',shown.toLowerCase()));
+      var choices=[hidden];
+      var alpha='abcdefghijklmnopqrstuvwxyz'.split('');
+      while(choices.length<4){var c=alpha[Math.floor(Math.random()*26)];if(choices.indexOf(c)<0)choices.push(c)}
+      var mbox=el('div','pool');
+      var mans=false;
+      shuffle(choices).forEach(function(ch){
+        var b=el('button',null,ch);b.type='button';b.style.width='46px';b.style.height='52px';b.style.fontSize='22px';
+        b.addEventListener('click',function(){
+          if(mans)return;mans=true;clearInterval(timer);
+          Array.prototype.forEach.call(mbox.children,function(x){x.disabled=true});
+          if(ch===hidden)score++;else wrong.push(w);
+          var why=el('div','why');why.appendChild(el('b',null,head(w.en)));why.appendChild(document.createTextNode(' = '+w.ar));
+          card.appendChild(why);nextBtn();
+        });
+        mbox.appendChild(b);
+      });
+      card.appendChild(mbox);
       startTimer(fill);
     }
   }
