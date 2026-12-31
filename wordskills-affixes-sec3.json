@@ -1,7 +1,7 @@
 {
  "_source": "El-Moasser 3 Sec 2027 T1 — the book's own Prefixes & Suffixes tables, read off the printed pages",
  "_read": "pages read as images of the printed book; every row below is what the page prints, including the book's Function column in Arabic",
- "_note": "Units 1-4 done (U1 printed 32, 50, 58; U2 81, 99, 107; U3 145; U4 179, 195, 201). Unit 5 done: printed 222, 238, 245, read off the page images. Unit 6 not in this file yet - nothing here is inferred.",
+ "_note": "Units 1-6 complete, every row read off the printed page images: U1 printed 32, 50, 58; U2 81, 99, 107; U3 145; U4 179, 195, 201; U5 222, 238, 245; U6 266, 282, 289. Nothing here is inferred or filled in.",
  "units": {
   "1": [
    {
@@ -618,6 +618,111 @@
       "function_ar": "تحول الفعل لاسم",
       "example": "assessment",
       "example_ar": "تقييم"
+     }
+    ]
+   }
+  ],
+  "6": [
+   {
+    "printed_page": 266,
+    "rows": [
+     {
+      "word": "courage",
+      "word_ar": "شجاعة",
+      "affix": "en-",
+      "function_ar": "تحول الاسم إلى فعل",
+      "example": "encourage",
+      "example_ar": "يشجع"
+     },
+     {
+      "word": "fair",
+      "word_ar": "عادل",
+      "affix": "un-",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "unfair",
+      "example_ar": "غير عادل"
+     },
+     {
+      "word": "responsible",
+      "word_ar": "مسئول",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة إلى اسم",
+      "example": "responsibility",
+      "example_ar": "مسئولية"
+     },
+     {
+      "word": "globe",
+      "word_ar": "العالم",
+      "affix": "-al",
+      "function_ar": "تحول الاسم إلى صفة",
+      "example": "global",
+      "example_ar": "عالمي"
+     }
+    ]
+   },
+   {
+    "printed_page": 282,
+    "rows": [
+     {
+      "word": "usable",
+      "word_ar": "صالح للاستخدام",
+      "affix": "re-",
+      "function_ar": "تعطي معنى إعادة الفعل مرة أخرى",
+      "example": "reusable",
+      "example_ar": "يمكن إعادة استخدامه"
+     },
+     {
+      "word": "beauty",
+      "word_ar": "جمال",
+      "affix": "-ful",
+      "function_ar": "تكون الصفة من الاسم",
+      "example": "beautiful",
+      "example_ar": "جميل"
+     },
+     {
+      "word": "pollute",
+      "word_ar": "يلوث",
+      "affix": "-tion",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "pollution",
+      "example_ar": "تلوث"
+     },
+     {
+      "word": "reuse",
+      "word_ar": "يعيد الاستخدام",
+      "affix": "-able",
+      "function_ar": "تحول الفعل إلى صفة",
+      "example": "reusable",
+      "example_ar": "قابل لإعادة الاستخدام"
+     },
+     {
+      "word": "diverse",
+      "word_ar": "متنوع",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة لاسم",
+      "example": "diversity",
+      "example_ar": "تنوع"
+     }
+    ]
+   },
+   {
+    "printed_page": 289,
+    "rows": [
+     {
+      "word": "include",
+      "word_ar": "يتضمن",
+      "affix": "-ed",
+      "function_ar": "تكون الصفة من الفعل",
+      "example": "included",
+      "example_ar": "مندمج - متضمن"
+     },
+     {
+      "word": "recycle",
+      "word_ar": "يعيد تدوير",
+      "affix": "-ing",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "recycling",
+      "example_ar": "إعادة التدوير"
      }
     ]
    }
