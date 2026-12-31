@@ -373,6 +373,21 @@ function menu(){
 }
 function startG(g){
   var items=shuffle(DATA.filter(function(x){return x.g===g})).slice(0,5);
+  if(!items.length){
+    /* an empty round is worse than a message: read the file again past every cache, and if the
+       grade really has nothing, say so instead of opening a game with no sentences in it. */
+    app.textContent='';
+    app.appendChild(topRow(false));
+    var m=el('div','tiny','بنجهز الجمل…');m.style.textAlign='center';app.appendChild(m);
+    loadJson('/games/listen-type/sentences.json').then(function(d){
+      DATA=(d||[]).filter(function(x){return x.s});
+      var again=shuffle(DATA.filter(function(x){return x.g===g})).slice(0,5);
+      if(again.length){st={g:g,items:again,i:0,right:0,wrongs:[]};ask();return}
+      m.textContent='مفيش جمل للصف ده لسه.';
+      var bk=el('button','big','رجوع');bk.type='button';bk.addEventListener('click',menu);app.appendChild(bk);
+    }).catch(function(){m.textContent='مش قادرين نجيب الجمل دلوقتي.';});
+    return;
+  }
   st={g:g,items:items,i:0,right:0,wrongs:[]};
   ask();
 }
@@ -452,7 +467,7 @@ async function cachePage(){
 }
 async function loadJson(U){
  const c=await ('caches' in window?caches.open('faslna-game-words-v1').catch(()=>null):null);
- try{const r=await fetch(U);if(!r.ok)throw Error('json');const copy=r.clone(),d=await r.json();if(c)await c.put(U,copy).catch(()=>{});return d;}
+ try{const r=await fetch(U,{cache:'reload'});if(!r.ok)throw Error('json');const copy=r.clone(),d=await r.json();if(c)await c.put(U,copy).catch(()=>{});return d;}
  catch(e){const r=c&&await c.match(U);if(r)return r.json();throw e;}
 }
 cachePage();
