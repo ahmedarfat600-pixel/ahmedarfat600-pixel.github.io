@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=16';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=17';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -358,12 +358,14 @@
     hideExtras(card, sec);
 
     var tabs = el('div', 'fd-s3-booktabs');
+    var sum = el('div', 'fd-s3-bsummary');
+    var units = el('div', 'fd-s3-bookunits');
     var pages = el('div', 'fd-s3-bookpages');
     var note = el('p', 'fpara', 'بنحمّل…');
     var body = el('div');
-    [tabs, pages, note, body].forEach(function (x) { sec.appendChild(x); });
+    [tabs, sum, units, pages, note, body].forEach(function (x) { sec.appendChild(x); });
 
-    var DATA = { q: null, t: null }, CUR = 'q', PAGE = 'all';
+    var DATA = { q: null, t: null }, CUR = 'q', PAGE = 'all', UNIT = 'all';
     function loadQ() {
       if (DATA.q) return Promise.resolve(DATA.q);
       return fetch('/elmoasser-questions-sec3.json?v=6', { cache: 'force-cache' })
@@ -394,11 +396,36 @@
 
     function draw() {
       [].slice.call(tabs.children).forEach(function (c, i) { if (i < 2) c.className = 'hub-chip ' + ((i === 0 ? 'q' : 't') === CUR ? 'hub-blue is-on' : 'hub-purple'); });
-      pages.innerHTML = ''; body.innerHTML = ''; note.textContent = 'بنحمّل…';
+      units.innerHTML = ''; pages.innerHTML = ''; body.innerHTML = ''; sum.innerHTML = ''; note.textContent = 'بنحمّل…';
       var loader = CUR === 'q' ? loadQ : loadT;
       loader().then(function (rows) {
         rows = (rows || []).filter(function (r) { return r && r.q; });
-        var pgAll = rows.map(function (r) { return String(r.sb || ''); }).filter(Boolean);
+        /* the same numbers the standalone book page shows, in the platform's own digits: a
+           summary line, then a chip per unit with its count, then the page chips */
+        var byU = {}, uorder = [];
+        rows.forEach(function (r) {
+          var u = String(r.u == null ? '' : r.u);
+          if (!byU[u]) { byU[u] = []; uorder.push(u); }
+          byU[u].push(r);
+        });
+        uorder.sort(function (a, b) { return (+a || 999) - (+b || 999); });
+        var secs = {};
+        rows.forEach(function (r) { var k = String(r.section || '').trim(); if (k) secs[k] = 1; });
+        var sumTxt = (CUR === 'q' ? 'أسئلة الاختيار: ' : 'تمارين مكتوبة: ') + ar(rows.length) +
+          (CUR === 'q' ? ' عنصر' : ' تمرين') + ' · ' + ar(Object.keys(secs).length) + ' أقسام — ' +
+          uorder.map(function (u) { return (u === '0' ? 'البداية' : 'وحدة ' + ar(u)) + ': ' + ar(byU[u].length); }).join(' · ');
+        sum.dir = 'auto';
+        sum.textContent = sumTxt;
+        function uchp(label, val) {
+          var b = el('button', 'hub-chip ' + (UNIT === val ? 'hub-blue is-on' : 'hub-green'), label);
+          b.type = 'button';
+          b.addEventListener('click', function () { UNIT = val; PAGE = 'all'; draw(); });
+          units.appendChild(b);
+        }
+        uchp('الكل · ' + ar(rows.length), 'all');
+        uorder.forEach(function (u) { uchp((u === '0' ? 'البداية' : 'وحدة ' + ar(u)) + ' · ' + ar(byU[u].length), u); });
+        var pool = UNIT === 'all' ? rows : rows.filter(function (r) { return String(r.u == null ? '' : r.u) === UNIT; });
+        var pgAll = pool.map(function (r) { return String(r.sb || ''); }).filter(Boolean);
         var uniq = pgAll.filter(function (v, i, a) { return a.indexOf(v) === i; })
           .sort(function (a, b) { return (+a || 0) - (+b || 0); });
         function pchip(label, val) {
@@ -411,9 +438,9 @@
           pchip('كل الصفحات', 'all');
           uniq.slice(0, 40).forEach(function (n) { pchip('صفحة ' + ar(n), n); });
         }
-        var list = PAGE === 'all' ? rows : rows.filter(function (r) { return String(r.sb || '') === PAGE; });
+        var list = PAGE === 'all' ? pool : pool.filter(function (r) { return String(r.sb || '') === PAGE; });
         note.textContent = ar(list.length) + (CUR === 'q' ? ' سؤال اختيار من متعدد' : ' تمرين مكتوب') +
-          ' · من كتاب المعاصر' + (PAGE === 'all' ? '' : ' · صفحة ' + ar(PAGE));
+          ' · من كتاب المعاصر' + (UNIT === 'all' ? '' : ' · وحدة ' + ar(UNIT)) + (PAGE === 'all' ? '' : ' · صفحة ' + ar(PAGE));
         list.slice(0, 400).forEach(function (r) { body.appendChild(CUR === 'q' ? qCard(r) : tCard(r)); });
       });
     }
