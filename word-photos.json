@@ -124,5 +124,17 @@
   "lic": "Public domain",
   "by": "Wikimedia Commons",
   "src": "https://commons.wikimedia.org/wiki/File:Brise_Fan_LACMA_M.78.108.10.jpg"
+ },
+ "chest": {
+  "f": "/img/word/chest.jpg",
+  "lic": "CC BY-SA 2.5",
+  "by": "Anatomography Henry Vandyke Carter",
+  "src": "https://commons.wikimedia.org/wiki/File:Costal_cartilages.jpg"
+ },
+ "administer": {
+  "f": "/img/word/administer.jpg",
+  "lic": "CC BY 2.0",
+  "by": "Prefeitura de Olinda from Brasil",
+  "src": "https://commons.wikimedia.org/wiki/File:13.09.17_Atendimento_Plocl%C3%ADnica_de_Ouro_Preto_(Sandro_Barros)_(36392809623).jpg"
  }
 }
