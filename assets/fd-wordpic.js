@@ -6,6 +6,8 @@
  * ever read it. This layer reads it and fills only images that have no src, so a book
  * photo or an emoji that __emq already set is never replaced.
  *
+ * v7 (2026-12-31): word-photos.json (real, licensed photographs) is read first, emoji only
+ * as the stand-in until a word has one.
  * v6 (2026-12-31): ثالثة ثانوي's words are printed on the card with their part of speech and
  * their book forms - "administer(ed) (v)", "kick - kicked - kicked (v)", "stitch (v) = sew,
  * mend, fasten", "clutch (v) ≠ release, let go, drop" - so a plain whole-string lookup missed
@@ -20,7 +22,7 @@
 (function () {
   'use strict';
   if (window.__FDWORDPIC) return; window.__FDWORDPIC = 1;
-  var icons = null;
+  var icons = null, photos = null;
   function norm(w) {
     return String(w || '').toLowerCase()
       .replace(/\s*\([^)]*\)\s*$/, '').replace(/^[^\w']+|[^\w']+$/g, '')
@@ -56,11 +58,20 @@
     }
     return out;
   }
+  /* a real picture beats a symbol: word-photos.json holds licensed photographs
+     (Wikimedia Commons, licence and author recorded per word) - the words screen never
+     read that file, so its 21 real photos were dead weight. Checked first, emoji after. */
   function srcFor(word) {
+    var c = cands(word), i, k;
+    if (photos) {
+      for (i = 0; i < c.length; i++) {
+        k = c[i];
+        if (k && photos[k] && photos[k].f) return photos[k].f;
+      }
+    }
     if (!icons) return null;
-    var c = cands(word);
-    for (var i = 0; i < c.length; i++) {
-      var k = c[i];
+    for (i = 0; i < c.length; i++) {
+      k = c[i];
       if (k && icons[k]) return '/emoji/' + icons[k];
     }
     return null;
@@ -123,6 +134,10 @@
       el.dataset.fdwp = 'icon';
     }
   }
+  fetch('/word-photos.json?v=2', { cache: 'force-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) { if (d) { photos = d; fill(); } })
+    .catch(function () {});
   fetch('/word-icons.json?v=6', { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
