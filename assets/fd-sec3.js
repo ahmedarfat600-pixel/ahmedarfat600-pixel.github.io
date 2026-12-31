@@ -811,7 +811,7 @@
           return LESSF;
         }
         function grammarData() {
-          if (!GRAMF) GRAMF = fetch('/sec3-term1-grammar.json?v=' + BUILD, { cache: 'force-cache' })
+          if (!GRAMF) GRAMF = fetch('/elmoasser-grammar-sec3.json?v=' + BUILD, { cache: 'force-cache' })
             .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
           return GRAMF;
         }
@@ -1084,76 +1084,137 @@
             }
 
             function drawGrammar(host, u, L) {
-              var note = el('p', 'fpara fd-s3-note',
-                'الكتاب ماعندهوش إجابة لتمارين القواعد دي - دي تدريبات تتشال على الكتاب نفسه، والمنصة مش بتحاسب عليها.');
-              note.dir = 'auto';
               grammarData().then(function (g) {
-                var G = g && (g[String(u)] || g[u]);
-                if (!G) { host.appendChild(el('p', 'fpara', 'قواعد الوحدة دي لسه مش متاحة')); return; }
-                /* both rule boxes the book prints for the unit - Unit 1 carries Present Perfect
-                   Simple and Present Perfect Continuous - each with the page it sits on */
-                function ruleBox(title, text, pages) {
+                var U = g && g.units && (g.units[String(u)] || g.units[u]);
+                if (!U) { host.appendChild(el('p', 'fpara', 'قواعد الوحدة دي لسه مش متاحة')); return; }
+                var workedNote = g.answer_note_ar || 'إجابة من إعدادنا، الكتاب مابيعرضش مفتاح';
+                var printedNote = g.printed_note_ar || 'إجابة مطبوعة في الكتاب';
+                var C = U.counts || {};
+                var head = el('div', 'fd-s3-lesson');
+                head.dir = 'rtl';
+                head.appendChild(el('strong', null, 'القواعد · ' + String(U.unit_title || '')));
+                if (U.printed_pages) head.appendChild(el('span', 'fd-s3-lesson-pg', 'صفحة ' + rng(U.printed_pages)));
+                host.appendChild(head);
+                /* how much of this unit's key the book itself prints - the pupil is told up front,
+                   not left to guess which answers are the book's and which are ours */
+                var line = el('p', 'fpara fd-s3-note');
+                line.dir = 'rtl';
+                line.textContent = ar(C.items_graded || 0) + ' سؤال · ' + ar(C.items_printed_answer || 0) +
+                  ' إجابة مطبوعة في الكتاب · ' + ar(C.items_worked_answer || 0) + ' إجابة من إعدادنا';
+                host.appendChild(line);
+                if (U.sb_pages) {
+                  var sb = el('div', 'fd-s3-secp', 'كتاب الطالب ' + rng(U.sb_pages));
+                  sb.dir = 'rtl';
+                  host.appendChild(sb);
+                }
+                /* the book's own grammar, section by section, each with the page it is printed on */
+                (U.explanation || []).forEach(function (E) {
                   var box = el('div', 'fd-s3-rule');
-                  box.appendChild(el('strong', 'fd-s3-rule-h', 'القواعد · ' + title));
-                  if (pages && pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + rng(pages[0], pages[pages.length - 1])));
-                  var b2 = el('div', 'fd-s3-rule-body');
-                  b2.dir = 'auto';
-                  String(text || '').split(/\n+/).forEach(function (line) {
-                    var t = line.replace(/\s+$/, '');
-                    if (!t.trim()) return;
-                    b2.appendChild(el('p', null, t));
+                  var h = el('strong', 'fd-s3-rule-h', 'القاعدة · ' + String(E.heading || ''));
+                  h.dir = 'auto';
+                  box.appendChild(h);
+                  if (E.printed_page) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + ar(E.printed_page) + (E.sb ? ' · كتاب الطالب ' + ar(E.sb) : '')));
+                  var body = el('div', 'fd-s3-rule-body');
+                  (E.blocks || []).forEach(function (B) {
+                    if (B.label) { var lab = el('p', 'fd-s3-rule-l', String(B.label)); lab.dir = 'auto'; body.appendChild(lab); }
+                    if (B.rule_ar) { var ra = el('p', null, String(B.rule_ar)); ra.dir = 'rtl'; body.appendChild(ra); }
+                    if (B.rule_en) { var re = el('p', 'fd-s3-rule-en', String(B.rule_en)); re.dir = 'ltr'; body.appendChild(re); }
+                    (B.examples || []).forEach(function (x) { var ex = el('p', 'fd-s3-rule-ex', '• ' + String(x)); ex.dir = 'ltr'; body.appendChild(ex); });
                   });
-                  box.appendChild(b2);
-                  return box;
-                }
-                host.appendChild(ruleBox(G.grammar || '', G.box, G.pages));
-                if (G.box_2 && String(G.box_2).trim()) {
-                  var h2b = (String(G.box_2).split(/\n/)[0] || '').trim();
-                  host.appendChild(ruleBox(h2b || 'القاعدة التانية', G.box_2, G.pages));
-                }
-                var ex = (G.exercise_items || []);
-                if (ex.length) {
-                  host.appendChild(el('div', 'hub-h', 'تدريبات الكتاب · ' + ar(ex.length) + ' تمرين'));
-                  var ol = el('div', 'fd-s3-ex');
-                  ex.forEach(function (t) {
-                    var row = el('div', 'fd-s3-exrow');
-                    var stem = el('div', 'fd-s3-exstem');
-                    stem.dir = 'ltr';
-                    stem.textContent = String(t).replace(/^\s*\d+[.)]\s*/, '');
-                    row.appendChild(stem);
-                    /* the pupil writes the answer, then asks to see how it is done. The book
-                       prints no key for these, so what is revealed says exactly that and points
-                       at the rule above - it never marks him wrong against an answer nobody
-                       verified, and it never shows a worked answer we have not written. */
-                    var inp = document.createElement('input');
-                    inp.type = 'text';
-                    inp.className = 'fd-s3-exin';
-                    inp.dir = 'ltr';
-                    inp.setAttribute('aria-label', 'إجابتك');
-                    inp.placeholder = 'اكتب إجابتك';
-                    row.appendChild(inp);
-                    var rev = el('button', 'hub-listen fd-s3-reveal', 'شوف الحل');
-                    rev.type = 'button';
-                    var out = el('div', 'hub-fb');
-                    out.style.display = 'none';
-                    out.appendChild(el('strong', null, 'الكتاب مابيعرضش إجابة للتمرين ده'));
-                    var msg = el('div', 'hub-fbx');
-                    msg.dir = 'auto';
-                    msg.textContent = 'راجع القاعدة فوق، وبعدها اكتب إجابتك هنا. المنصة مش بتحاسب على تمارين القواعد لأن مفيش إجابة مطبوعة نتحقق منها.';
-                    out.appendChild(msg);
-                    rev.addEventListener('click', function () {
-                      var open = out.style.display === 'none';
-                      out.style.display = open ? '' : 'none';
-                      rev.textContent = open ? 'إخفاء' : 'شوف الحل';
+                  box.appendChild(body);
+                  host.appendChild(box);
+                });
+                /* the book's own exercise sets, item by item */
+                (U.exercises || []).forEach(function (S) {
+                  var sh = el('div', 'fd-s3-set');
+                  var st = el('strong', null, String(S.title || ''));
+                  st.dir = 'ltr';
+                  sh.appendChild(st);
+                  if (S.instruction) { var ins = el('div', 'fd-s3-setins', String(S.instruction)); ins.dir = 'ltr'; sh.appendChild(ins); }
+                  if (S.printed_page) sh.appendChild(el('span', 'fd-s3-setpg', 'صفحة ' + rng(S.printed_page)));
+                  host.appendChild(sh);
+                  var items = S.items || [];
+                  var groups = [];
+                  if (S.blocks && S.blocks.length) {
+                    /* a set the book splits into labelled blocks keeps its blocks, in its order */
+                    var used = {};
+                    S.blocks.forEach(function (B) {
+                      var m = nums(B.items);
+                      var lo = m.length ? m[0] : -1, hi = m.length > 1 ? m[1] : lo;
+                      var arr = items.filter(function (it) { var n = +it.n; if (n >= lo && n <= hi) { used[n] = 1; return true; } return false; });
+                      groups.push({ label: String(B.label || '') + (B.printed_page ? ' · ص ' + rng(B.printed_page) : ''), items: arr });
                     });
-                    row.appendChild(rev);
-                    row.appendChild(out);
-                    ol.appendChild(row);
+                    var rest = items.filter(function (it) { return !used[+it.n]; });
+                    if (rest.length) groups.push({ label: '', items: rest });
+                  } else if (items.some(function (it) { return it.block; })) {
+                    var ord = [], map = {};
+                    items.forEach(function (it) { var k = String(it.block || ''); if (!map[k]) { map[k] = []; ord.push(k); } map[k].push(it); });
+                    ord.forEach(function (k) { groups.push({ label: k, items: map[k] }); });
+                  } else {
+                    groups.push({ label: '', items: items });
+                  }
+                  groups.forEach(function (G) {
+                    if (G.label) { var gh = el('div', 'hub-h', G.label); gh.dir = 'auto'; host.appendChild(gh); }
+                    G.items.forEach(function (it) { host.appendChild(grammarRow(it, S, workedNote, printedNote)); });
                   });
-                  host.appendChild(ol);
-                }
-                host.appendChild(note);
+                });
               });
+            }
+
+            /* One grammar item: the book's stem and its four options in the book's order, then -
+               after the pupil picks - the answer, its reason, and whose answer it is. The book
+               prints a key for 109 of the 636 items; the other 527 are ours, and every marked
+               item says which, on the reveal itself. */
+            function grammarRow(it, S, workedNote, printedNote) {
+              var row = el('div', 'fd-s3-exrow');
+              var stem = el('div', 'fd-s3-exstem', String(it.n || '') + '. ' + String(it.stem || ''));
+              stem.dir = 'ltr';
+              row.appendChild(stem);
+              var opts = el('div', 'fd-s3-opts');
+              opts.dir = 'ltr';
+              ['a', 'b', 'c', 'd'].forEach(function (k) {
+                var v = it.options && it.options[k];
+                if (v == null || v === '') return;
+                var b = el('button', 'fd-s3-opt', k + '. ' + String(v));
+                b.type = 'button'; b.dir = 'ltr'; b.dataset.k = k;
+                b.addEventListener('click', function () {
+                  if (row.dataset.done) return;
+                  row.dataset.done = '1';
+                  [].slice.call(opts.children).forEach(function (o) {
+                    o.disabled = true;
+                    if (o.dataset.k === it.answer) o.classList.add('ok');
+                  });
+                  if (k !== it.answer) b.classList.add('no');
+                  var fb = el('div', 'fd-s3-exfb ' + (k === it.answer ? 'ok' : 'no'));
+                  fb.appendChild(el('strong', null, k === it.answer ? 'صح' :
+                    'الإجابة الصح: ' + it.answer + '. ' + String((it.options || {})[it.answer] || '')));
+                  if (it.explanation_ar) {
+                    var why = el('div', 'fd-s3-exwhy', String(it.explanation_ar));
+                    why.dir = 'rtl';
+                    fb.appendChild(why);
+                  }
+                  if (it.book_answer && it.book_answer !== it.answer) {
+                    var bk = el('div', 'fd-s3-exwhy', 'الكتاب بيطبع: ' + it.book_answer + '. ' +
+                      String((it.options || {})[it.book_answer] || '') + ' - والصواب ' + it.answer + '.');
+                    bk.dir = 'auto';
+                    fb.appendChild(bk);
+                  }
+                  var src = el('div', 'fd-s3-exnote', it.answer_source === 'printed'
+                    ? printedNote + (S && S.printed_page ? ' · صفحة ' + rng(S.printed_page) : '')
+                    : workedNote);
+                  src.dir = 'rtl';
+                  fb.appendChild(src);
+                  if (it.note) {
+                    var nt = el('div', 'fd-s3-exnote', String(it.note));
+                    nt.dir = 'ltr';
+                    fb.appendChild(nt);
+                  }
+                  row.appendChild(fb);
+                });
+                opts.appendChild(b);
+              });
+              row.appendChild(opts);
+              return row;
             }
 
             function drawWriting(host, L) {

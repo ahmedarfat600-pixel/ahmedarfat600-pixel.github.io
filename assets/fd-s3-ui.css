@@ -173,3 +173,10 @@ body.dark.fd-s3 .fd-s3-set strong,body.dark.fd-s3 .fd-s3-setins,body.dark.fd-s3 
 body.dark.fd-s3 .fd-s3-opt{background:#221a33;border-color:rgba(139,107,255,.4);color:#f4efff}
 body.dark.fd-s3 .fd-s3-opt.ok{background:rgba(47,163,107,.22)}
 body.dark.fd-s3 .fd-s3-opt.no{background:rgba(201,70,61,.22)}
+
+/* the grammar block: the book's section label, its English rule line and its examples */
+body.fd-s3 .fd-s3-rule-l{font-size:12px;font-weight:800;color:#4a3d72;margin:12px 0 2px}
+body.fd-s3 .fd-s3-rule-en{direction:ltr;text-align:left;font-size:13px;line-height:1.7;margin:2px 0}
+body.fd-s3 .fd-s3-rule-ex{direction:ltr;text-align:left;font-size:12px;line-height:1.6;opacity:.82;margin:1px 0}
+body.dark.fd-s3 .fd-s3-rule-l{color:#d9d2f2}
+body.dark.fd-s3 .fd-s3-rule-en,body.dark.fd-s3 .fd-s3-rule-ex{color:#efe9ff}
