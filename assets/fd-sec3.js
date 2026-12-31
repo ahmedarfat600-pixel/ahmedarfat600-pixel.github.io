@@ -396,7 +396,7 @@
      a plain link into the game with ?g=sec3, which is the same door أولى إعدادي uses. Nothing
      in a game is restyled or rebuilt here. */
   var S3_GAMES = [
-    ['quiz', 'كويز سريع (زي كاهوت)'],
+    ['quiz', 'كويز سريع (زي كاهوت)'], ['memory', 'لعبة الذاكرة'],
     ['word-sort', 'صنّف الكلمة'], ['match-pairs', 'وصل الكلمتين'], ['flying-words', 'بالونات الكلمات'],
     ['survival', 'نجاة الكلمات'], ['boss-battle', 'معركة الزعيم'], ['millionaire', 'من سيربح المليون'],
     ['race', 'سباق ٦٠ ثانية'], ['word-order', 'رتّب الجملة'], ['listen-type', 'اسمع واكتب'],
