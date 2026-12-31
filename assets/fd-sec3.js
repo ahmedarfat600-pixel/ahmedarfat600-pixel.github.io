@@ -289,6 +289,12 @@
   };
   /* the rebuilt vocabulary, part by part, with the book's own sections in the book's own order.
      Loaded from /sec3-parts.json; a unit without an entry falls back to the lesson tabs. */
+  /* One render at a time. Every draw takes a ticket; a draw that comes back from an await with
+     an old ticket writes nothing, so a slower earlier render can never paint over the unit the
+     pupil is looking at. */
+  var DRAW = { seq: 0, unit: null };
+  function ticket(u) { DRAW.seq++; DRAW.unit = u; return DRAW.seq; }
+  function current(t) { return t === DRAW.seq; }
   var PARTDATA = null;
   function partsData() {
     if (PARTDATA) return PARTDATA;
@@ -851,12 +857,14 @@
             sb: (a && a.page) || '' };
         }
         function drawWordsUnit(u) {
+          var T = ticket(u);
           [].slice.call(uChips.children).forEach(function (c, j) { on(c, order[j] === u); });
           body.innerHTML = '';
           var box = el('div', 'fd-s3-lessons');
           var pane = el('div');
           body.appendChild(box); body.appendChild(pane);
           lessonData().then(function (d) {
+            if (!current(T)) return;
             var unit = d && d.units && d.units[String(u)];
             var lessons = (unit && unit.lessons) || [];
             if (!lessons.length) { pane.appendChild(el('p', 'fpara', 'الوحدة دي لسه مش متاحة')); return; }
@@ -865,6 +873,7 @@
                Part One is Lessons 1-2, Part Two is Lesson 3 (the divider prints LESSON 3),
                Part Three is Lessons 4-5. A unit with no part data keeps the plain lesson tabs. */
             Promise.all([partsData(), spansData(), grammarData()]).then(function (R) {
+              if (!current(T)) return;
               var D = R[0], GR = R[2];
               var U = D && D[String(u)];
               var MAP = partsOf(U) || PARTS[String(u)];
@@ -891,10 +900,13 @@
                   var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + rng(P.lessons[0], P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
                     ' · ص ' + rng(sp[0], sp[1]);
                   var b = chip(lbl, COLORS[i % COLORS.length]);
+                  b.dataset.key = P.key || '';
+                  b.dataset.unit = String(u);
                   b.addEventListener('click', function () { drawPart(P, i); });
                   box.appendChild(b);
                 });
                 drawPart(MAP[0], 0);
+                paintCheck(u, MAP[0] && MAP[0].key, pane);
                 return;
               }
               plainLessons();
@@ -939,6 +951,7 @@
                 head.appendChild(el('span', 'fd-s3-lesson-pg', 'صفحة ' + rng(L.pages[0], L.pages[L.pages.length - 1])));
               }
               host.appendChild(head);
+              paintCheck(P.u, P.key, host);
               if (n === 3) { drawGrammar(host, u, L); return; }
               if (n === 5) { drawWriting(host, L); return; }
               drawLessonWords(host, u, L, n === lastWordLesson);
@@ -1022,7 +1035,42 @@
               });
             }
 
+            /* Paint-time check. The selected unit, the part chip row and the part header have to
+               agree on the same unit and the same pages; when they do not, the screen says so on
+               window.__fdPaint rather than quietly showing one unit's words under another
+               unit's heading. */
+            function paintCheck(u, key, pane) {
+              var probs = [];
+              [].slice.call(box.children).forEach(function (c) {
+                if (!c.dataset || c.dataset.key == null) return;
+                if (c.dataset.unit && String(c.dataset.unit) !== String(u)) probs.push('chip ' + c.dataset.key + ' belongs to unit ' + c.dataset.unit);
+                var w = spanOf(u, c.dataset.key, null);
+                var n = nums(c.textContent);
+                if (w && n.length >= 2 && (n[n.length - 2] !== w[0] || n[n.length - 1] !== w[1])) {
+                  probs.push('chip ' + c.dataset.key + ' shows ' + n[n.length - 2] + '-' + n[n.length - 1] + ' want ' + w[0] + '-' + w[1]);
+                }
+              });
+              if (pane) {
+                var pg = pane.querySelector('.fd-s3-lesson-pg');
+                var want = spanOf(u, key, null);
+                if (pg && want) {
+                  var n2 = nums(pg.textContent);
+                  if (n2.length >= 2 && (n2[0] !== want[0] || n2[1] !== want[1])) probs.push('part header shows ' + n2[0] + '-' + n2[1] + ' want ' + want[0] + '-' + want[1]);
+                }
+                var sec = pane.querySelector('.fd-s3-secp');
+                if (sec && want) {
+                  var n3 = nums(sec.textContent);
+                  if (n3.length && (n3[0] < want[0] || n3[0] > want[1])) probs.push('first section page ' + n3[0] + ' outside ' + want[0] + '-' + want[1]);
+                }
+              }
+              window.__fdPaint = { unit: String(u), key: key, ok: probs.length === 0, problems: probs };
+              return probs;
+            }
+
             function drawPart(P, idx) {
+              /* a part can only paint under the unit that is selected right now */
+              if (P && P.u != null && String(P.u) !== String(DRAW.unit)) return;
+              var T = DRAW.seq;
               [].slice.call(box.children).forEach(function (c, i) { on(c, i === idx); });
               [].slice.call(pane.querySelectorAll('.fd-s3-lbody')).forEach(function (x) { x.parentNode.removeChild(x); });
               var host = el('div', 'fd-s3-lbody');
@@ -1062,10 +1110,10 @@
                   });
                   host.appendChild(grid);
                 });
-                if (grammarAfter) drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {});
+                if (grammarAfter) drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {}, T);
                 return;
               }
-              if (grammarAfter) { drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {}); return; }
+              if (grammarAfter) { drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {}, T); return; }
               var rows = [], seen = {};
               lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; }).forEach(function (L) {
                 (L.lesson_words || []).forEach(function (w) {
@@ -1126,8 +1174,9 @@
               });
             }
 
-            function drawGrammar(host, u, L) {
+            function drawGrammar(host, u, L, T) {
               grammarData().then(function (g) {
+                if (T != null && !current(T)) return;
                 var U = g && g.units && (g.units[String(u)] || g.units[u]);
                 if (!U) { host.appendChild(el('p', 'fpara', 'قواعد الوحدة دي لسه مش متاحة')); return; }
                 var workedNote = g.answer_note_ar || 'إجابة من إعدادنا، الكتاب مابيعرضش مفتاح';
