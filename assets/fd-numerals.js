@@ -54,8 +54,12 @@
       var before = text.charAt(idx - 1), after = text.charAt(idx + run.length);
       if (/[A-Za-z0-9]/.test(before) || /[A-Za-z]/.test(after)) return run;
       if (/[:\/.,\-\u2013%+]/.test(before) || /[:\/.,\-\u2013%+]/.test(after)) return arabicIndic(run);
-      if (run === '0') return '\u0635\u0641\u0631';        /* صفر */
-      if (run === '5') return '\u062e\u0645\u0633\u0629';  /* خمسة */
+      /* words only where the number IS the value a pupil reads (a score, a count, a mark), not
+         where a word beside it already carries the meaning, like a unit chip «وحدة 5». */
+      var pEl = node.parentNode, pTxt = pEl ? (pEl.textContent || '').trim() : '';
+      var isValue = /\u0627\u0644\u0646\u062a\u064a\u062c\u0629|\u0627\u0644\u0646\u0642\u0627\u0637|\u0627\u0644\u062f\u0631\u062c\u0629|\u062a\u0645 \u062d\u0644/.test(pTxt) || pTxt === run;
+      if (isValue && run === '0') return '\u0635\u0641\u0631';
+      if (isValue && run === '5') return '\u062e\u0645\u0633\u0629';
       return arabicIndic(run);
     });
     if (out === text) return;
