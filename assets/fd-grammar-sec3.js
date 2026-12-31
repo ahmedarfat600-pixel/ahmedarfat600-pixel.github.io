@@ -42,8 +42,8 @@
   function mapNode(unit, u) {
     var box = el('div', 'gmap');
     var root = el('div', 'gmap-root');
-    root.appendChild(ltr(el('div', 'gmap-ut', u.unit_title || '')));
-    root.appendChild(el('div', 'gmap-sub', 'القواعد · الوحدة ' + ar(unit) + ' · ' + ar((u.explanation || []).length) + ' قاعدة'));
+    root.appendChild(el('div', 'gmap-ut', 'خريطة قواعد الوحدة ' + ar(unit)));
+    root.appendChild(el('div', 'gmap-sub', ar((u.explanation || []).length) + ' قاعدة · عناوين الكتاب وصفحاته'));
     box.appendChild(root);
     var list = el('div', 'gmap-branches');
     var heads = [];
@@ -58,7 +58,8 @@
       var leaves = el('div', 'gmap-leaves');
       (sec.blocks || []).slice(0, 4).forEach(function (b) {
         var txt = b.label || b.rule_en || b.rule_ar || '';
-        txt = String(txt).replace(/\s+/g, ' ').slice(0, 96);
+        var full = String(txt).replace(/\s+/g, ' ');
+        txt = full.length > 96 ? full.slice(0, 96).replace(/\s+\S*$/, '') + '…' : full;
         if (!txt) return;
         var lf = el('div', 'gmap-lf');
         if (b.label || b.rule_en) { lf.dir = 'ltr'; lf.style.textAlign = 'left'; lf.setAttribute('data-fd-nolatin', ''); }
