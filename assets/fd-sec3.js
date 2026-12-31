@@ -19,9 +19,13 @@
 
   /* the shared components live in one stylesheet, scoped to html.fd-s3, so the question card,
      the option row and the pills read like the words card this grade already uses. */
+  function isSec3() {
+    var r = (location.hash || '').replace(/^#\/?/, '').split('?')[0].split('/').filter(Boolean);
+    return r[0] === 'sec3';
+  }
   (function ui(){
     try{
-      document.body.classList.add('fd-s3');
+      if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
         l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=3';
@@ -284,7 +288,9 @@
   }
 
   function build() {
-    try { document.body.classList.add('fd-s3'); } catch (e) {}
+    /* the components are 3ث's for now: on every other grade the app's own card is untouched,
+       so nothing changes there until the same components are rolled out deliberately. */
+    try { document.body.classList.toggle('fd-s3', isSec3()); } catch (e) {}
     var host = document.getElementById('root');
     if (!host) return;
     var card = host.querySelector('.fcard') || host;
