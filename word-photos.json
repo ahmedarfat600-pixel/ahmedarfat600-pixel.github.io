@@ -5,6 +5,12 @@
   "lic": "CC BY 2.0",
   "src": "https://commons.wikimedia.org/wiki/File:13.09.17_Atendimento_Plocl%C3%ADnica_de_Ouro_Preto_(Sandro_Barros)_(36392809623).jpg"
  },
+ "agriculture": {
+  "by": "Laura Wilson farm , USDA Natural Resources Conservation Service",
+  "f": "/img/word/agriculture.jpg",
+  "lic": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:PivotWithDrops.JPG"
+ },
  "axe": {
   "by": "タクナワン",
   "f": "/img/word/axe.jpg",
@@ -89,6 +95,12 @@
   "lic": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Alinamin_A.jpg"
  },
+ "nurse": {
+  "by": "Linda Bartlett (Photographer)",
+  "f": "/img/word/nurse.jpg",
+  "lic": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg"
+ },
  "olive": {
   "by": "en:User:Nickfraser",
   "f": "/img/word/olive.jpg",
@@ -154,6 +166,12 @@
   "f": "/img/word/surgery.jpg",
   "lic": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:12_Operating_Room_Aravind.jpg"
+ },
+ "technician": {
+  "by": "Bill Branson (Photographer)",
+  "f": "/img/word/technician.jpg",
+  "lic": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Technician_checks_circuit_card.jpg"
  },
  "whale": {
   "by": "Michaël CATANZARITI",
