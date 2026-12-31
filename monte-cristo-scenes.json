@@ -1,6 +1,6 @@
 {
  "novel": "The Count of Monte Cristo",
- "chapters": 6,
+ "chapters": 12,
  "source": "ministry student book 2026/2027, Term 1, pages 106-152",
  "scenes": [
   {
@@ -704,6 +704,510 @@
    "characters": [
     "Edmond"
    ]
+  },
+  {
+   "chapter": 7,
+   "scene": 1,
+   "heading": "A New Sailor",
+   "picture": "Edmond hauling rope on a ship under a false name, quiet among the crew, watching everything",
+   "characters": [
+    "Edmond",
+    "sailors"
+   ],
+   "file": "ch7-s01"
+  },
+  {
+   "chapter": 7,
+   "scene": 2,
+   "heading": "The Smugglers",
+   "picture": "A smuggler's boat at night between Italy and Corsica, crates of secret goods on deck, Edmond at the rail",
+   "characters": [
+    "Edmond",
+    "smugglers"
+   ],
+   "file": "ch7-s02"
+  },
+  {
+   "chapter": 7,
+   "scene": 3,
+   "heading": "The Treasure Transforms Him",
+   "picture": "Edmond alone in the cavern before an open chest of gold and jewels, the light on his face",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s03"
+  },
+  {
+   "chapter": 7,
+   "scene": 4,
+   "heading": "Returning to Marseille",
+   "picture": "Edmond in a simple sailor's dress standing in the street before his father's closed, empty house",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s04"
+  },
+  {
+   "chapter": 7,
+   "scene": 5,
+   "heading": "Returning to Marseille (second beat)",
+   "picture": "A neighbour in a doorway telling him what happened; Edmond's hands clenching",
+   "characters": [
+    "Edmond",
+    "a neighbour"
+   ],
+   "file": "ch7-s05"
+  },
+  {
+   "chapter": 7,
+   "scene": 6,
+   "heading": "The Friend Who Remained Loyal",
+   "picture": "Edmond in disguise at Morrel's shipping office, quietly arranging for the old man's debts to be paid",
+   "characters": [
+    "Edmond",
+    "Morrel",
+    "clerks"
+   ],
+   "file": "ch7-s06"
+  },
+  {
+   "chapter": 7,
+   "scene": 7,
+   "heading": "Building His New Identity",
+   "picture": "Edmond among nobles in Rome or Paris, dressed as a gentleman, a different name in every port",
+   "characters": [
+    "Edmond",
+    "nobles"
+   ],
+   "file": "ch7-s07"
+  },
+  {
+   "chapter": 7,
+   "scene": 8,
+   "heading": "Preparing for Justice",
+   "picture": "Edmond at a desk by candlelight with three names written on a list",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s08"
+  },
+  {
+   "chapter": 7,
+   "scene": 9,
+   "heading": "A Heart Full of Conflicts",
+   "picture": "Edmond alone at night, torn between justice and revenge, Faria's warning in his mind",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s09"
+  },
+  {
+   "chapter": 7,
+   "scene": 10,
+   "heading": "The Mask of the Count",
+   "picture": "Edmond transformed: rich but elegant clothes, refined manners, a face no one can read",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s10"
+  },
+  {
+   "chapter": 8,
+   "scene": 1,
+   "heading": "A Return with Purpose",
+   "picture": "A boat at the island, hired sailors unloading chests of tools and supplies",
+   "characters": [
+    "Edmond",
+    "sailors"
+   ],
+   "file": "ch8-s01"
+  },
+  {
+   "chapter": 8,
+   "scene": 2,
+   "heading": "The Secret Caverns",
+   "picture": "The cavern lit by torches, mountains of coins, diamonds, rubies and pearls",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s02"
+  },
+  {
+   "chapter": 8,
+   "scene": 3,
+   "heading": "Building a Base",
+   "picture": "Hidden storerooms, secret locks, a hidden dock where a small boat can land unseen",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s03"
+  },
+  {
+   "chapter": 8,
+   "scene": 4,
+   "heading": "The Transformation of Edmond",
+   "picture": "Edmond practising noble manners in the cavern, calm and controlled",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s04"
+  },
+  {
+   "chapter": 8,
+   "scene": 5,
+   "heading": "Memories of Pain",
+   "picture": "Edmond on the cliffs at dusk, staring at the endless sea",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s05"
+  },
+  {
+   "chapter": 8,
+   "scene": 6,
+   "heading": "Experiments with Power",
+   "picture": "Edmond as a rich banker in a Roman salon, then as a foreign aristocrat in Paris",
+   "characters": [
+    "Edmond",
+    "nobles",
+    "politicians"
+   ],
+   "file": "ch8-s06"
+  },
+  {
+   "chapter": 8,
+   "scene": 7,
+   "heading": "Experiments with Power (second beat)",
+   "picture": "Edmond on a high rock at sunset letting a handful of gold coins fall into the waves, swearing his oath",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s07"
+  },
+  {
+   "chapter": 8,
+   "scene": 8,
+   "heading": "Preparing the Future",
+   "picture": "Documents, ledgers and bank papers spread out; Edmond dividing the treasure across Europe",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s08"
+  },
+  {
+   "chapter": 8,
+   "scene": 9,
+   "heading": "Shadows of Doubt",
+   "picture": "Edmond alone, Faria's last warning returning to him",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s09"
+  },
+  {
+   "chapter": 8,
+   "scene": 10,
+   "heading": "Leaving the Island",
+   "picture": "The yacht sailing away, the island standing behind like a silent guardian",
+   "characters": [
+    "Edmond",
+    "crew"
+   ],
+   "file": "ch8-s10"
+  },
+  {
+   "chapter": 9,
+   "scene": 1,
+   "heading": "Arrival in Paris",
+   "picture": "The Count's luxurious carriage rolling through Paris, people turning their heads",
+   "characters": [
+    "the Count",
+    "Parisians"
+   ],
+   "file": "ch9-s01"
+  },
+  {
+   "chapter": 9,
+   "scene": 2,
+   "heading": "Masks and Disguises",
+   "picture": "One man, three faces: the Count, the Italian priest Abbé Busoni, the Englishman Lord Wilmore",
+   "characters": [
+    "Edmond in his three identities"
+   ],
+   "file": "ch9-s02"
+  },
+  {
+   "chapter": 9,
+   "scene": 3,
+   "heading": "Meeting Old Names",
+   "picture": "The Count reading a list of four names and what each of them has become",
+   "characters": [
+    "the Count"
+   ],
+   "file": "ch9-s03"
+  },
+  {
+   "chapter": 9,
+   "scene": 4,
+   "heading": "First Impressions in Society",
+   "picture": "His house on the Champs-Élysées, rare paintings, servants in uniform, guests arriving",
+   "characters": [
+    "the Count",
+    "servants",
+    "guests"
+   ],
+   "file": "ch9-s04"
+  },
+  {
+   "chapter": 10,
+   "scene": 1,
+   "heading": "The Power of Wealth",
+   "picture": "The Count lending huge sums to Danglars, and giving rich gifts to influential families",
+   "characters": [
+    "the Count",
+    "Danglars",
+    "families"
+   ],
+   "file": "ch10-s01"
+  },
+  {
+   "chapter": 10,
+   "scene": 2,
+   "heading": "The Visit to Caderousse",
+   "picture": "The Count disguised as Abbé Busoni standing in Caderousse's poor inn",
+   "characters": [
+    "the Count",
+    "Caderousse"
+   ],
+   "file": "ch10-s02"
+  },
+  {
+   "chapter": 10,
+   "scene": 3,
+   "heading": "A Cold Heart",
+   "picture": "Edmond among admirers at a gathering, then catching sight of Mercédès across the room",
+   "characters": [
+    "Edmond",
+    "Mercédès",
+    "guests"
+   ],
+   "file": "ch10-s03"
+  },
+  {
+   "chapter": 10,
+   "scene": 4,
+   "heading": "The Count's Reputation",
+   "picture": "A Paris salon buzzing with talk of the Count's generosity and his cold power",
+   "characters": [
+    "Parisians"
+   ],
+   "file": "ch10-s04"
+  },
+  {
+   "chapter": 10,
+   "scene": 5,
+   "heading": "A Silent Oath",
+   "picture": "The Count standing before a mirror late at night, the shadow of Edmond Dantès behind him",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch10-s05"
+  },
+  {
+   "chapter": 10,
+   "scene": 6,
+   "heading": "The First Blow: Caderousse",
+   "picture": "A stormy night, the dying Caderousse on the ground, the Abbé beside him, the diamond and the jeweller's shop behind",
+   "characters": [
+    "the Count",
+    "Caderousse"
+   ],
+   "file": "ch10-s06"
+  },
+  {
+   "chapter": 10,
+   "scene": 7,
+   "heading": "Danglars the Banker",
+   "picture": "Danglars at his bank surrounded by debts, while the Count praises his wisdom at dinner",
+   "characters": [
+    "Danglars",
+    "the Count",
+    "guests"
+   ],
+   "file": "ch10-s07"
+  },
+  {
+   "chapter": 10,
+   "scene": 8,
+   "heading": "Villefort the Prosecutor",
+   "picture": "Villefort's proud house falling apart: newspapers, his daughter carried out, his wife in disgrace",
+   "characters": [
+    "Villefort",
+    "Valentine",
+    "his wife"
+   ],
+   "file": "ch10-s08"
+  },
+  {
+   "chapter": 10,
+   "scene": 9,
+   "heading": "Fernand the Traitor",
+   "picture": "The courtroom: Fernand branded a traitor, Mercédès pale, Albert on his feet, the Count watching",
+   "characters": [
+    "Fernand",
+    "Mercédès",
+    "Albert",
+    "the Count",
+    "officials"
+   ],
+   "file": "ch10-s09"
+  },
+  {
+   "chapter": 10,
+   "scene": 10,
+   "heading": "The Weight of Revenge",
+   "picture": "Edmond alone at night, the victory turning to emptiness",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch10-s10"
+  },
+  {
+   "chapter": 10,
+   "scene": 11,
+   "heading": "A Ray of Light",
+   "picture": "Edmond secretly giving Valentine the medicine, Maximilien kneeling by her",
+   "characters": [
+    "Edmond",
+    "Valentine",
+    "Maximilien"
+   ],
+   "file": "ch10-s11"
+  },
+  {
+   "chapter": 10,
+   "scene": 12,
+   "heading": "The World Whispers",
+   "picture": "Paris street talk: an angel to some, a devil to others",
+   "characters": [
+    "Parisians"
+   ],
+   "file": "ch10-s12"
+  },
+  {
+   "chapter": 11,
+   "scene": 1,
+   "heading": "Danglars: Prisoner of Greed",
+   "picture": "Danglars starved and broken in a cell, the Count standing over him",
+   "characters": [
+    "Danglars",
+    "the Count",
+    "guards"
+   ],
+   "file": "ch11-s01"
+  },
+  {
+   "chapter": 11,
+   "scene": 2,
+   "heading": "Villefort: Madness and Despair",
+   "picture": "Villefort wandering his ruined house, speaking to ghosts",
+   "characters": [
+    "Villefort"
+   ],
+   "file": "ch11-s02"
+  },
+  {
+   "chapter": 11,
+   "scene": 3,
+   "heading": "Mercédès",
+   "picture": "Mercédès visiting the Count in secret, pleading with him for mercy",
+   "characters": [
+    "Mercédès",
+    "the Count"
+   ],
+   "file": "ch11-s03"
+  },
+  {
+   "chapter": 11,
+   "scene": 4,
+   "heading": "Maximilien and Valentine: A Different Justice",
+   "picture": "Maximilien on his knees before Valentine, alive; the Count watching, smiling warmly for the first time",
+   "characters": [
+    "Maximilien",
+    "Valentine",
+    "the Count"
+   ],
+   "file": "ch11-s04"
+  },
+  {
+   "chapter": 11,
+   "scene": 5,
+   "heading": "The Last Visit",
+   "picture": "Edmond at Mercédès's poor home, Albert beside her, offering back Fernand's fortune",
+   "characters": [
+    "Edmond",
+    "Mercédès",
+    "Albert"
+   ],
+   "file": "ch11-s05"
+  },
+  {
+   "chapter": 12,
+   "scene": 1,
+   "heading": "The Empty Victory",
+   "picture": "Edmond alone in his luxurious house among treasures, all of it lifeless",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch12-s01"
+  },
+  {
+   "chapter": 12,
+   "scene": 2,
+   "heading": "A Farewell to Mercédès",
+   "picture": "A small house by the sea; Mercédès and Albert; Edmond taking his leave",
+   "characters": [
+    "Edmond",
+    "Mercédès",
+    "Albert"
+   ],
+   "file": "ch12-s02"
+  },
+  {
+   "chapter": 12,
+   "scene": 3,
+   "heading": "A Gift of Love",
+   "picture": "Edmond giving Albert his father's fortune; Mercédès in silent tears",
+   "characters": [
+    "Edmond",
+    "Albert",
+    "Mercédès"
+   ],
+   "file": "ch12-s03"
+  },
+  {
+   "chapter": 12,
+   "scene": 4,
+   "heading": "The Lovers' Reward",
+   "picture": "The sunlit gardens of Monte Cristo; Maximilien and Valentine; Edmond telling them the fortune is theirs",
+   "characters": [
+    "Edmond",
+    "Maximilien",
+    "Valentine"
+   ],
+   "file": "ch12-s04"
+  },
+  {
+   "chapter": 12,
+   "scene": 5,
+   "heading": "Sailing into the Unknown",
+   "picture": "The yacht of Monte Cristo sailing into the sunrise, Edmond and Haydée at the rail",
+   "characters": [
+    "Edmond",
+    "Haydée",
+    "crew"
+   ],
+   "file": "ch12-s05"
   }
  ],
  "characters": [

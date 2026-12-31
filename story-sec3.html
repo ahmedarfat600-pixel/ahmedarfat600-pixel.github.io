@@ -43,6 +43,9 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
 .shots.n4{grid-template-columns:1fr 1fr}
 .shots .shot{aspect-ratio:1/1;border-radius:14px}
 .shots.n1 .shot{aspect-ratio:4/3}
+.endcard{background:var(--tint);border:2px dashed var(--line);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center}
+.endcard b{font-family:'CairoAr',system-ui,sans-serif;font-size:24px;color:var(--purple-d)}
+.endcard span{font-size:12.5px;color:var(--mut);font-weight:400;line-height:1.75}
 </style></head>
 <div id="app">
   <div class="hdr">
@@ -99,19 +102,19 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     return {ch:home,sc:+sn};
   }
   function shots(b){
-    var nums=b.scene_numbers||[];
-    if(!nums.length) return ph();
+    var stems=[];
+    if(b.pictures&&b.pictures.length){ b.pictures.forEach(function(s){ var t=String(s||'').trim(); if(t) stems.push(t); }); }
+    else { (b.scene_numbers||[]).forEach(function(sn){ var pi=pic(sn,b.chapter); if(!pi) return; stems.push('ch'+pi.ch+'-s'+((pi.sc<10?'0':'')+pi.sc)); }); }
+    if(!stems.length) return ph();
     var wrap=el('div','shots');
-    var live=[], pending=nums.length, done=0;
+    var live=[], pending=stems.length, done=0;
     function settle(){
       if(++done<pending) return;
       if(!live.length){ wrap.textContent=''; wrap.className='shots n1'; wrap.appendChild(ph()); return; }
       wrap.className='shots n'+Math.min(live.length,4);
     }
-    nums.forEach(function(sn){
-      var pi=pic(sn,b.chapter); if(!pi){ pending--; return; }
+    stems.forEach(function(stem){
       var d=el('div','shot');
-      var nn=(pi.sc<10?'0':'')+pi.sc;
       var img=document.createElement('img');
       img.alt=''; img.loading='lazy'; img.decoding='async';
       var ok=false, tries=0;
@@ -119,7 +122,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       /* the reader shows the light copy (720px, /story-img/lite) and falls back to the original in
          /story-img; the ?v=<build> keeps the service worker from answering with an older cached miss.
          Neither folder is ever rewritten: the full-size picture stays the source of truth. */
-      var stem='ch'+pi.ch+'-s'+nn, q=VER?'?v='+VER:'';
+      var q=VER?'?v='+VER:'';
       var cands=['/story-img/lite/'+stem+'.jpg'+q,'/story-img/lite/'+stem+'.png'+q,'/story-img/'+stem+'.jpg'+q,'/story-img/'+stem+'.png'+q];
       img.onerror=function(){
         tries++;
@@ -146,11 +149,21 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     if(TR[b.id]) ab.textContent=TR[b.id];
     else ab.appendChild(el('div',null,'\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0633\u0647 \u0645\u0634 \u0645\u0648\u0635\u0648\u0644\u0629'));
     host.appendChild(ab);
+    if(i===B.length-1){
+      var chs2=[]; B.forEach(function(x){ if(chs2.indexOf(+x.chapter)<0) chs2.push(+x.chapter); });
+      var ec=el('div','endcard');
+      ec.appendChild(el('b',null,'\u0627\u0644\u0646\u0647\u0627\u064a\u0629'));
+      ec.appendChild(el('span',null,'\u062a\u0645\u062a \u0631\u0648\u0627\u064a\u0629 \u0627\u0644\u0643\u0648\u0646\u062a \u062f\u064a \u0645\u0648\u0646\u062a \u0643\u0631\u064a\u0633\u062a\u0648'));
+      ec.appendChild(el('span',null,ar(B.length)+' \u0642\u0637\u0639\u0629 \u0641\u064a '+ar(chs2.length)+' \u0641\u0635\u0644'));
+      host.appendChild(ec);
+    }
     document.getElementById('ctr').textContent='قطعة '+ar(i+1)+' من '+ar(B.length);
     document.getElementById('chtitle').textContent=TITLE[b.chapter]||('الفصل '+ar(b.chapter));
     document.getElementById('chlab').textContent='\u0627\u0644\u0641\u0635\u0644 '+ar(b.chapter);
     document.getElementById('prev').disabled=i===0;
-    document.getElementById('next').disabled=i===B.length-1;
+    var last=(i===B.length-1);
+    document.getElementById('next').disabled=last;
+    document.getElementById('next').textContent=last?'\u0627\u0644\u0646\u0647\u0627\u064a\u0629':'\u0627\u0644\u062a\u0627\u0644\u064a';
     var cb=document.querySelectorAll('.chaps button');
     for(var k=0;k<cb.length;k++) cb[k].className=(+cb[k].getAttribute('data-c'))===+b.chapter?'on':'';
     window.scrollTo(0,0);

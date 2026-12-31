@@ -1,9 +1,9 @@
 {
  "novel": "The Count of Monte Cristo",
- "chapters": 6,
- "source": "ministry student book, English for Secondary Three (general) 2026/2027, Term 1, printed pages 5-40",
- "note": "Text verbatim from the printed pages: running heads and page numbers removed, line breaks joined. Nothing summarised, shortened or corrected.",
- "word_total": 6415,
+ "chapters": 12,
+ "source": "ministry student book, English for Secondary Three (general) 2026/2027, Term 1 printed pages 5-40 (chapters 1-6) and Term 2 novel section (chapters 7-12)",
+ "note": "Text verbatim from the printed pages: running heads and page numbers removed, line breaks joined. Nothing summarised, shortened or corrected. The second half (C7-46 to C12-89) is appended from the Term 2 blocks file exactly as delivered, headings, printed pages, text and picture stems untouched.",
+ "word_total": 10982,
  "blocks": [
   {
    "id": "C1-01",
@@ -514,6 +514,670 @@
     10
    ],
    "text": "For a long time, Edmond could only stare, blinded by the brightness of his fortune. Then he knelt and whispered: “Abbé Faria, your secret lives. I am free, and I will use this gift.” At that moment, Edmond Dantès the poor sailor died, and a new man was born—the Count of Monte Cristo. With this treasure, he would build a new identity, powerful and untouchable. He would reward those who had been kind, such as his faithful friend Morrel. And he would punish those who had destroyed his life. The sea had carried him from prison to freedom. The treasure of Monte Cristo would carry him from despair to destiny."
+  },
+  {
+   "id": "C7-46",
+   "chapter": 7,
+   "heading": "A New Sailor",
+   "printed_pages": "3",
+   "book_scan_pages": "255-274",
+   "words": 117,
+   "text": "After escaping, Edmond worked on different ships under false names. He had the strong body of a sailor and the sharp mind of a leader, so no captain refused his help. He learned quickly, stayed quiet, and never spoke of his past. In those days, he was cautious. He was not yet ready to show himself to the world as Edmond Dantès. If people knew his name, Villefort the prosecutor, Danglars the jealous clerk, and Fernand the false friend might hear of his survival. They would try again to destroy him. So Edmond waited. He used his time at sea to collect information about ports, routes, and politics. Every new detail was a tool for his future.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch7-s01"
+   ]
+  },
+  {
+   "id": "C7-47",
+   "chapter": 7,
+   "heading": "The Smugglers",
+   "printed_pages": "4",
+   "book_scan_pages": "255-274",
+   "words": 102,
+   "text": "One evening, Edmond joined a group of smugglers sailing between Italy and Corsica. They carried secret goods and sold them without paying taxes. Life with them was dangerous but useful. He gained experience, courage, and, most importantly, freedom of movement. It was with these smugglers that he returned to the island of Monte Cristo. The men thought it was only a hiding place for their cargo. Edmond knew it was the key to his destiny. He pretended to be interested only in hunting on the rocky island. But when left alone, he dug deep and uncovered the treasure of the Spada family.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch7-s02"
+   ]
+  },
+  {
+   "id": "C7-48",
+   "chapter": 7,
+   "heading": "The Treasure Transforms Him",
+   "printed_pages": "4",
+   "book_scan_pages": "255-274",
+   "words": 110,
+   "text": "Edmond could hardly believe his eyes when he opened the chest full of gold and jewels. The treasure was greater than his wildest dreams. Suddenly, he was no longer a poor sailor or an escaped prisoner. With such wealth, he could buy ships, houses, clothes, titles—even respect. He could create a new life, powerful and untouchable. He remembered Abbé Faria’s words: This treasure is yours. Use it wisely. Edmond swore that day to become someone new. Edmond Dantès was the name of a victim. Now, he would choose another name, one that no man could stain with lies. He whispered to himself: “I will be the Count of Monte Cristo.”",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch7-s03"
+   ]
+  },
+  {
+   "id": "C7-49",
+   "chapter": 7,
+   "heading": "Returning to Marseille",
+   "printed_pages": "4-5",
+   "book_scan_pages": "255-274",
+   "words": 186,
+   "text": "Before beginning his plans, Edmond felt the need to return to his old home in Marseille. He wanted to see with his own eyes what had happened during his years in prison. When he arrived, dressed as a simple sailor, he walked the streets of his youth. But nothing was the same. His father’s small house was closed, empty, and silent. The neighbors told him the truth: his poor father had died of hunger and sadness soon after Edmond’s arrest. Tears filled Edmond’s eyes. His heart burned with both grief and rage. They killed him as surely as if they had struck him with a knife, he thought. Then he asked about Mercédès, his beloved fiancée. The neighbors told him she had waited for a while, but believing Edmond was guilty or dead, she had married Fernand. Together, they had moved into a fine house. Fernand had become a respected man, even rich. Edmond’s hands clenched. The man who betrayed me now lives happily with the woman I 4 Story The Count of Monte Cristo loved. It was more painful than all his years in prison.",
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "pictures": [
+    "ch7-s04",
+    "ch7-s05"
+   ]
+  },
+  {
+   "id": "C7-50",
+   "chapter": 7,
+   "heading": "The Friend Who Remained Loyal",
+   "printed_pages": "5",
+   "book_scan_pages": "255-274",
+   "words": 80,
+   "text": "Not everything was lost. Edmond visited the shipping company of Morrel, the kind shipowner who had always trusted him. He learned that Morrel had fallen into debt and was close to losing his business. Edmond, still in disguise, secretly used part of his new fortune to save Morrel’s company. He wanted to reward loyalty, just as he planned to punish betrayal. This small act gave him strength. He knew now how he would live: as an invisible hand of justice.",
+   "scene_numbers": [
+    6
+   ],
+   "pictures": [
+    "ch7-s06"
+   ]
+  },
+  {
+   "id": "C7-51",
+   "chapter": 7,
+   "heading": "Building His New Identity",
+   "printed_pages": "5",
+   "book_scan_pages": "255-274",
+   "words": 116,
+   "text": "To prepare for the future, Edmond traveled widely. He visited Rome, Paris, and the great cities of the Mediterranean. With his treasure, he bought jewels, fine clothes, and even a yacht. He learned the manners of noblemen, studied languages, and moved among the wealthy without suspicion. Soon, he was no longer a poor sailor in appearance but a gentleman of mystery. In every port, he used different names. Sometimes he was a rich banker, sometimes a merchant, sometimes a sailor again. Each mask taught him something new about people—their greed, their fears, and their secrets. But in his heart, he remained the same man: Edmond Dantès, betrayed and wronged, waiting for the right time to strike.",
+   "scene_numbers": [
+    7
+   ],
+   "pictures": [
+    "ch7-s07"
+   ]
+  },
+  {
+   "id": "C7-52",
+   "chapter": 7,
+   "heading": "Preparing for Justice",
+   "printed_pages": "6",
+   "book_scan_pages": "255-274",
+   "words": 84,
+   "text": "Edmond’s mind worked like a machine. He made lists of his enemies: • Danglars, the greedy clerk who envied his success. • Fernand, the false friend who stole his fiancée. • Villefort, the corrupt prosecutor who condemned him to hide a family scandal. Each man had grown rich and powerful in the years of Edmond’s suffering. But Edmond was patient. He would not attack in anger. He would prepare carefully, so that when the moment came, each enemy would fall by his own weakness.",
+   "scene_numbers": [
+    8
+   ],
+   "pictures": [
+    "ch7-s08"
+   ]
+  },
+  {
+   "id": "C7-53",
+   "chapter": 7,
+   "heading": "A Heart Full of Conflicts",
+   "printed_pages": "6",
+   "book_scan_pages": "255-274",
+   "words": 89,
+   "text": "Still, there were moments of doubt. At night, when he was alone, Edmond remembered the words of Abbé Faria: \"Do not let hatred destroy you.\" Sometimes he wondered: \"Was he seeking justice, or revenge? Could he still live as a happy man, or was his soul forever chained to the past?\" He tried to silence these questions. He told himself he was the instrument of justice, chosen to reward the good and punish the guilty. But deep inside, Edmond felt the dangerous fire of revenge growing stronger every day.",
+   "scene_numbers": [
+    9
+   ],
+   "pictures": [
+    "ch7-s09"
+   ]
+  },
+  {
+   "id": "C7-54",
+   "chapter": 7,
+   "heading": "The Mask of the Count",
+   "printed_pages": "6-7",
+   "book_scan_pages": "255-274",
+   "words": 171,
+   "text": "Finally, after years of preparation, Edmond was ready. He no longer looked like a sailor, but like a nobleman of ancient blood. His clothes were rich but elegant, his manners refined, his voice calm and controlled. He had built an identity that could not be questioned. To the world, he was now The Count of Monte Cristo—a man of great wealth, mysterious origins, and powerful influence. With this mask, he could move freely in high society. He could meet his enemies face to face, and they would not recognize the poor sailor they had betrayed. The hunter was ready, and the prey did not even know danger was near. 6 Story The Count of Monte Cristo The Island of Monte Cristo The name Monte Cristo was now more than a legend for Edmond Dantès. It was a symbol of destiny. The treasure of the Spada family had already lifted him from misery to power, but the island itself became his refuge, his secret base, and the birthplace of his new identity.",
+   "scene_numbers": [
+    10
+   ],
+   "pictures": [
+    "ch7-s10"
+   ]
+  },
+  {
+   "id": "C8-55",
+   "chapter": 8,
+   "heading": "A Return with Purpose",
+   "printed_pages": "7",
+   "book_scan_pages": "255-274",
+   "words": 113,
+   "text": "After saving Morrel in secret and traveling through Europe, Edmond returned to the rocky island once again. This time, he did not come as a poor smuggler or a desperate fugitive. He came as the master of untold riches, ready to transform the barren rocks into a fortress of wealth and mystery. The smugglers who once brought him here had no idea that their “hunting trip” had changed his life forever. Now, Edmond returned alone with hired sailors. He ordered them to unload supplies—chests of tools, food, and equipment. The men thought he was simply a rich adventurer who wanted a private place to rest. None guessed the truth: this was his kingdom.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch8-s01"
+   ]
+  },
+  {
+   "id": "C8-56",
+   "chapter": 8,
+   "heading": "The Secret Caverns",
+   "printed_pages": "8",
+   "book_scan_pages": "255-274",
+   "words": 108,
+   "text": "Deep inside Monte Cristo lay the hidden caverns where the Spada treasure had rested for centuries. Edmond entered with torches, and the golden light danced across mountains of coins, diamonds, rubies, and pearls. No matter how many times he looked at it, Edmond could hardly believe it was real. The treasure was not just money—it was power, freedom, and the promise of revenge. He arranged everything carefully. Jewels were sorted, gold weighed, and documents organized. He prepared secret passages to move small amounts without suspicion. For the world, he would always seem rich but never reveal the full size of his fortune. Mystery was part of his weapon.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch8-s02"
+   ]
+  },
+  {
+   "id": "C8-57",
+   "chapter": 8,
+   "heading": "Building a Base",
+   "printed_pages": "8",
+   "book_scan_pages": "255-274",
+   "words": 88,
+   "text": "On the island, Edmond built hidden storerooms and secret locks. He kept barrels of food, weapons, and clothing. He even created a hidden dock where a small boat could land unseen. Monte Cristo became more than a hiding place. It became his fortress, a place where he could retreat when needed. Whenever danger grew, he would always have this island as his refuge. To sailors and traders who passed by, it was just another rocky island in the Mediterranean. To Edmond, it was the foundation of his destiny.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch8-s03"
+   ]
+  },
+  {
+   "id": "C8-58",
+   "chapter": 8,
+   "heading": "The Transformation of Edmond",
+   "printed_pages": "8",
+   "book_scan_pages": "255-274",
+   "words": 129,
+   "text": "Each day on Monte Cristo, Edmond felt himself changing. He was no longer the simple sailor who dreamed of marrying Mercédès. That young man had been destroyed in the dark prison of Château d’If. Here, on the island, a new man was born: mysterious, wealthy, untouchable. He chose the title Count of Monte Cristo not only to honor the island but also to hide his past. A count had power, respect, and influence. A count could move freely in Parisian society, where sailors had no place. He practiced the noble manners he had studied in Italy and France. His speech grew calm and elegant. His movements became controlled, his face unreadable. He was creating a mask that no enemy could see through. 8 Story The Count of Monte Cristo",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch8-s04"
+   ]
+  },
+  {
+   "id": "C8-59",
+   "chapter": 8,
+   "heading": "Memories of Pain",
+   "printed_pages": "9",
+   "book_scan_pages": "255-274",
+   "words": 73,
+   "text": "Still, even in this paradise of gold, Edmond could not escape his memories. Sometimes he would walk along the rocky cliffs and stare at the endless sea. He remembered the nights in Château d’If, when he thought he would die forgotten. He remembered the last look of his father, the sweet smile of Mercédès, the cruel words of Villefort. The treasure gave him freedom, but not peace. Peace would only come with justice.",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch8-s05"
+   ]
+  },
+  {
+   "id": "C8-60",
+   "chapter": 8,
+   "heading": "Experiments with Power",
+   "printed_pages": "9-10",
+   "book_scan_pages": "255-274",
+   "words": 212,
+   "text": "Edmond used his wealth to gain more power. Disguised under different names, he lent money to merchants, funded ships, and made investments. He quickly learned how power worked in the modern world: money opened doors more easily than swords. In Rome, he played the role of a rich banker and was welcomed in noble houses. In Paris, he appeared as a foreign aristocrat and attracted the attention of politicians. Wherever he went, people respected him, but no one truly knew him. This game of masks delighted him. It showed him how easily society could be deceived. Those who had once destroyed his life had built their fortunes on lies. Now Edmond would use lies of his own to bring them down. One evening, as the sun set over the sea, Edmond stood on a high rock of Monte Cristo. He held a handful of golden coins and let them fall slowly into the waves. “Gold is nothing without purpose,” he whispered. “I swear to use this treasure to reward the faithful and punish the wicked. Danglars, Fernand, Villefort—you shall see justice. I am no longer Edmond Dantès. I am the Count of Monte Cristo.” The waves carried away the gold, but his words echoed in his heart. The oath gave him strength.",
+   "scene_numbers": [
+    6,
+    7
+   ],
+   "pictures": [
+    "ch8-s06",
+    "ch8-s07"
+   ]
+  },
+  {
+   "id": "C8-61",
+   "chapter": 8,
+   "heading": "Preparing the Future",
+   "printed_pages": "10",
+   "book_scan_pages": "255-274",
+   "words": 88,
+   "text": "Edmond made careful plans before leaving the island. He divided the treasure into parts and placed them in different banks across Europe. This way, no single government or thief could take everything from him. He ordered documents proving noble ancestry, created with the help of experts he paid well. Soon, no one would doubt that the Count of Monte Cristo was of ancient and respected blood. The Count of Monte Cristo was no longer an idea. He was now a living reality, prepared to enter the world stage.",
+   "scene_numbers": [
+    8
+   ],
+   "pictures": [
+    "ch8-s08"
+   ]
+  },
+  {
+   "id": "C8-62",
+   "chapter": 8,
+   "heading": "Shadows of Doubt",
+   "printed_pages": "10",
+   "book_scan_pages": "255-274",
+   "words": 83,
+   "text": "Yet, even with all his success, Edmond sometimes felt a shadow in his soul. Abbé Faria’s last words returned to him: “Be careful, Edmond. Do not let hatred eat your heart.” Was he becoming too focused on revenge? Could a man build happiness only on destruction? He tried to silence these doubts. He told himself he was not seeking personal pleasure but carrying out justice where the law had failed. Still, a part of him feared he was slowly turning into something darker.",
+   "scene_numbers": [
+    9
+   ],
+   "pictures": [
+    "ch8-s09"
+   ]
+  },
+  {
+   "id": "C8-63",
+   "chapter": 8,
+   "heading": "Leaving the Island",
+   "printed_pages": "10-11",
+   "book_scan_pages": "255-274",
+   "words": 133,
+   "text": "When all was ready, Edmond left Monte Cristo with a final look. The island would remain his secret, his fortress, and his name. As his yacht sailed away, the island stood behind him like a silent guardian. The next part of his journey awaited him in Paris, where his enemies had built their lives of wealth and lies. Edmond Dantès, once a prisoner without hope, now sailed as the mysterious Count of Monte Cristo. The game of revenge was about to begin. 10 Story The Count of Monte Cristo A New Identity The world now knew Edmond Dantès only by a different name: the Count of Monte Cristo. The poor sailor had disappeared forever, buried in the darkness of Château d’If. In his place stood a man of elegance, mystery, and unlimited wealth.",
+   "scene_numbers": [
+    10
+   ],
+   "pictures": [
+    "ch8-s10"
+   ]
+  },
+  {
+   "id": "C9-64",
+   "chapter": 9,
+   "heading": "Arrival in Paris",
+   "printed_pages": "11",
+   "book_scan_pages": "255-274",
+   "words": 104,
+   "text": "When Edmond’s luxurious carriage rolled through the streets of Paris, people turned their heads. They whispered about the foreign nobleman who had recently arrived from the East, bringing jewels, fine horses, and strange servants. Paris was a city where appearances mattered. To survive, one needed money, connections, and an old family name. The Count had all three—at least, he made it seem so. He rented a magnificent house in the Champs-Élysées, filled it with rare paintings, rich carpets, and shining silver. His servants wore elegant uniforms. No one doubted his fortune, but few could discover its true source. This mystery only increased his fame.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch9-s01"
+   ]
+  },
+  {
+   "id": "C9-65",
+   "chapter": 9,
+   "heading": "Masks and Disguises",
+   "printed_pages": "12",
+   "book_scan_pages": "255-274",
+   "words": 93,
+   "text": "Edmond understood that to win his secret battle, he needed more than wealth. He needed to play roles, to wear masks. At times, he appeared as the mysterious Count, charming and untouchable. At other times, he disguised himself as an Italian priest, Abbé Busoni, to gather information. He also used the identity of Lord Wilmore, an English nobleman known for acts of generosity. Each mask gave him access to different worlds: the aristocracy, the business community. His enemies would never suspect that the generous Englishman, and the powerful Count were the same man.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch9-s02"
+   ]
+  },
+  {
+   "id": "C9-66",
+   "chapter": 9,
+   "heading": "Meeting Old Names",
+   "printed_pages": "12",
+   "book_scan_pages": "255-274",
+   "words": 114,
+   "text": "The Count soon learned what had happened to the men who betrayed him. • \u0007Danglars, once a jealous ship clerk, had become a wealthy banker. He now lived among Paris’s richest, proud of his success. • \u0007Fernand, who stole Mercédès from him, was now Count de Morcerf, a respected soldier and politician. • \u0007Villefort, the prosecutor who sent him to prison, had risen high in the legal world, with influence and honor. • \u0007Caderousse, the neighbor who remained silent during Edmond’s arrest, had fallen into misery, living as a greedy innkeeper and criminal. Each had built a new life, but Edmond saw them differently. To him, they were thieves of his youth and happiness.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch9-s03"
+   ]
+  },
+  {
+   "id": "C9-67",
+   "chapter": 9,
+   "heading": "First Impressions in Society",
+   "printed_pages": "12",
+   "book_scan_pages": "255-274",
+   "words": 119,
+   "text": "The Count’s arrival in Parisian society caused a storm of curiosity. At dinner parties and salons, people spoke of his strange knowledge of the East, his endless fortune, and his mysterious character. Some feared him; others admired him. But all wanted to know him. The Count accepted invitations with polite coldness. He never revealed too much about himself, and this silence made him even more interesting. Mercédès, now Madame de Morcerf, also heard of the Count’s arrival. When she first saw him from a distance, she felt a strange pain in her heart. The man’s face seemed familiar, but twenty-four years of sorrow and change had hidden the sailor she once loved. 12 Story The Count of Monte Cristo",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch9-s04"
+   ]
+  },
+  {
+   "id": "C10-68",
+   "chapter": 10,
+   "heading": "The Power of Wealth",
+   "printed_pages": "13",
+   "book_scan_pages": "255-274",
+   "words": 90,
+   "text": "The Count began using his money to test the weakness of Parisian society. He lent huge sums to Danglars and watched the banker become greedy and careless. He gave rich gifts to influential families, ensuring they opened their doors to him. He also rewarded the good. He secretly helped young Maximilien Morrel, son of the man who had once been kind to him. To Maximilien, he became a silent guardian, watching from the shadows. Edmond had learned that money was not just wealth—it was a weapon sharper than any sword.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch10-s01"
+   ]
+  },
+  {
+   "id": "C10-69",
+   "chapter": 10,
+   "heading": "The Visit to Caderousse",
+   "printed_pages": "13",
+   "book_scan_pages": "255-274",
+   "words": 81,
+   "text": "Before striking at his greatest enemies, the Count wanted to see what had become of Caderousse. Disguised as Abbé Busoni, he visited the man’s inn. Edmond’s heart. Caderousse lived poorly, filled with bitterness and greed. He confessed how he had witnessed Edmond’s arrest years ago and had done nothing to stop it. His words burned in The Count realized that some men destroy themselves without help. He decided Caderousse would not need punishment from him—his own choices would bring his ruin.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch10-s02"
+   ]
+  },
+  {
+   "id": "C10-70",
+   "chapter": 10,
+   "heading": "A Cold Heart",
+   "printed_pages": "13-14",
+   "book_scan_pages": "255-274",
+   "words": 117,
+   "text": "The more Edmond played his roles, the more he felt himself changing inside. The warmhearted sailor who once dreamed of a simple life was gone. Now, every meeting, every word, and every smile was part of a plan. He had friends, but he did not love them. He had admirers, but he did not trust them. His heart was no longer free—it was a prisoner of revenge. Still, when he saw Mercédès at a social gathering, something old awoke inside him. Her eyes were softer, older, and touched with sadness. For a moment, Edmond felt the pain of his lost love. But he quickly pushed the memory aside. The Count of Monte Cristo could not afford weakness.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch10-s03"
+   ]
+  },
+  {
+   "id": "C10-71",
+   "chapter": 10,
+   "heading": "The Count’s Reputation",
+   "printed_pages": "14",
+   "book_scan_pages": "255-274",
+   "words": 72,
+   "text": "Soon, the Count’s name spread through every corner of Paris. He was known for his sudden acts of generosity, like saving a poor family from debt, or paying for a young artist’s education. At the same time, he was feared for his cold intelligence and strange power. No one could resist his influence. Doors opened, secrets were revealed, and his enemies welcomed him into their homes without suspecting who he really was.",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch10-s04"
+   ]
+  },
+  {
+   "id": "C10-72",
+   "chapter": 10,
+   "heading": "A Silent Oath",
+   "printed_pages": "14-15",
+   "book_scan_pages": "255-274",
+   "words": 135,
+   "text": "Late at night, in his grand house, the Count sometimes stood before a mirror. He saw the elegant nobleman staring back at him, but deep inside he still felt the shadow of Edmond Dantès. He remembered the prison walls, his father’s lonely death, and his stolen love. These memories reminded him why he wore the mask. “I will not stop,” he whispered to himself. “Justice will be done. The guilty will fall. And I, the Count of Monte Cristo, will see it happen.” 14 Story The Count of Monte Cristo Justice and Revenge For years, Edmond Dantès had dreamed of this moment. His wealth, his masks, and his patience had brought him into the homes of those who had betrayed him. Now the time had come. The Count of Monte Cristo would begin to strike.",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch10-s05"
+   ]
+  },
+  {
+   "id": "C10-73",
+   "chapter": 10,
+   "heading": "The First Blow: Caderousse",
+   "printed_pages": "15",
+   "book_scan_pages": "255-274",
+   "words": 99,
+   "text": "The first test was Caderousse, the greedy neighbor who had kept silent during Edmond’s arrest. Though not the mastermind, he had chosen selfishness over justice. One stormy night, Caderousse attempted to steal a diamond from a jeweler. In the struggle, he killed a man. Later, while trying to escape, he was stabbed by an accomplice. The Count, disguised once again as Abbé Busoni, visited him as he lay dying. “Your greed destroyed you, Caderousse,” he said coldly. Caderousse whispered with his final breath, “You… you are Edmond Dantès!” Then he died. The Count left silently. \"Justice had been served.\"",
+   "scene_numbers": [
+    6
+   ],
+   "pictures": [
+    "ch10-s06"
+   ]
+  },
+  {
+   "id": "C10-74",
+   "chapter": 10,
+   "heading": "Danglars the Banker",
+   "printed_pages": "16",
+   "book_scan_pages": "255-274",
+   "words": 80,
+   "text": "Next came Danglars, the jealous ship clerk who had accused Edmond of treason. Now a rich banker, Danglars cared only for money. The Count began to attack not his body, but his fortune. Using his knowledge of finance, he tricked him into lending enormous sums of money and then manipulated the market so that Danglars lost millions. At dinner parties, the Count praised Danglars’s “wisdom,” while secretly guiding him toward ruin. Soon, the proud banker found himself drowning in debts.",
+   "scene_numbers": [
+    7
+   ],
+   "pictures": [
+    "ch10-s07"
+   ]
+  },
+  {
+   "id": "C10-75",
+   "chapter": 10,
+   "heading": "Villefort the Prosecutor",
+   "printed_pages": "16",
+   "book_scan_pages": "255-274",
+   "words": 121,
+   "text": "The cruelest betrayal had come from Villefort, the public prosecutor who had sent Edmond to prison without trial. Villefort had destroyed Edmond’s life to protect his own career. Now the Count prepared a punishment worse than death; he would destroy Villefort’s family honor. Through careful investigation, the Count uncovered Villefort’s darkest secrets. Step by step, he revealed his hidden crimes to society. Newspapers whispered about corruption and dishonor in Villefort’s family. Slowly, the prosecutor’s reputation collapsed. In his proud home, Villefort felt his life fall apart. His daughter Valentine was poisoned by his second wife. His wife was caught in lies. Villefort’s mind broke. He wandered his house like a madman, unable to face the justice he had once denied Edmond.",
+   "scene_numbers": [
+    8
+   ],
+   "pictures": [
+    "ch10-s08"
+   ]
+  },
+  {
+   "id": "C10-76",
+   "chapter": 10,
+   "heading": "Fernand the Traitor",
+   "printed_pages": "16",
+   "book_scan_pages": "255-274",
+   "words": 141,
+   "text": "The most painful revenge was reserved for Fernand, once Edmond’s best friend and later the thief of Mercédès. He had married her, taken Edmond’s happiness, and risen to power as Count de Morcerf. The Count attacked him by revealing his secret past. During the war, Fernand had betrayed his commander, Ali Pasha, and sold him to the enemy. The Count gathered witnesses, letters, and proof. At a government trial, these crimes were read aloud. Paris gasped in horror. Fernand, once a hero, was now branded a traitor. Mercédès stood pale in the courtroom. Their son Albert challenged the Count to a duel, but Mercédès went to beg for mercy. “Edmond, if you ever loved me, spare my son.” The Count spared Albert, but Fernand’s life was over. Shamed, abandoned, and dishonored, Fernand shot himself. 16 Story The Count of Monte Cristo",
+   "scene_numbers": [
+    9
+   ],
+   "pictures": [
+    "ch10-s09"
+   ]
+  },
+  {
+   "id": "C10-77",
+   "chapter": 10,
+   "heading": "The Weight of Revenge",
+   "printed_pages": "17",
+   "book_scan_pages": "255-274",
+   "words": 37,
+   "text": "Each act of justice gave Edmond a strange satisfaction. Yet with each victory, he felt a new emptiness. Sometimes at night, he asked himself; “Am I the hand of justice, or only another sinner blinded by hatred?”",
+   "scene_numbers": [
+    10
+   ],
+   "pictures": [
+    "ch10-s10"
+   ]
+  },
+  {
+   "id": "C10-78",
+   "chapter": 10,
+   "heading": "A Ray of Light",
+   "printed_pages": "17",
+   "book_scan_pages": "255-274",
+   "words": 93,
+   "text": "In the middle of this darkness, one person reminded him of goodness: Maximilien Morrel, the son of the shipowner who had once tried to save Edmond from prison. The Count watched him in secret and saw his honesty, courage, and love for Valentine, Villefort’s daughter. When Valentine was poisoned, the Count stepped in. He secretly gave her medicine that made her appear dead but kept her alive. He placed her in safety until Maximilien could be reunited with her. For the first time, Edmond used his power not for revenge but for protection.",
+   "scene_numbers": [
+    11
+   ],
+   "pictures": [
+    "ch10-s11"
+   ]
+  },
+  {
+   "id": "C10-79",
+   "chapter": 10,
+   "heading": "The World Whispers",
+   "printed_pages": "17-18",
+   "book_scan_pages": "255-274",
+   "words": 84,
+   "text": "Paris buzzed with rumors. Some said the Count of Monte Cristo was an angel, others said he was a devil. Wherever he appeared, people felt awe and fear. But only Edmond knew the truth: he was a man who had suffered deeply and who had chosen to punish those who had stolen his life. The Fall of the Guilty The storm that Edmond Dantès had carefully prepared for years now swept through Paris. Each of his enemies faced the weight of their own sins.",
+   "scene_numbers": [
+    12
+   ],
+   "pictures": [
+    "ch10-s12"
+   ]
+  },
+  {
+   "id": "C11-80",
+   "chapter": 11,
+   "heading": "Danglars: Prisoner of Greed",
+   "printed_pages": "18",
+   "book_scan_pages": "255-274",
+   "words": 135,
+   "text": "Danglars, the banker who had once plotted Edmond’s destruction, had finally reached the bottom of his ruin. His greed, encouraged by the Count’s tricks, left him surrounded by debts. In despair, Danglars tried to escape the city with the little gold he still possessed. But his flight ended in Italy, where he fell into the hands of the Count’s allies. They robbed him of everything. For days he was kept prisoner, starved until his pride broke. When at last the Count himself appeared, Danglars fell to his knees. “Who are you?” he cried. “I am Edmond Dantès—the man you sent to die in prison.” Danglars wept. “Spare me, at least my life!” “I will not kill you,” Edmond replied. “Your punishment is to live, empty, dishonored, and alone.” 18 Story The Count of Monte Cristo",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch11-s01"
+   ]
+  },
+  {
+   "id": "C11-81",
+   "chapter": 11,
+   "heading": "Villefort: Madness and Despair",
+   "printed_pages": "19",
+   "book_scan_pages": "255-274",
+   "words": 110,
+   "text": "If Danglars was ruined by greed, Villefort was destroyed by ambition. The Count had revealed every secret of Villefort’s past. The crimes of his second wife, the poisoning in his house—all of it had become public. The once-proud prosecutor stood in court, pale and broken. The society he once ruled now spit his name in disgust. When Villefort returned home, he found his worst punishment waiting. His wife had poisoned herself and their young son. Only Valentine, whom the Count had secretly saved, remained alive. Madness overcame him. He wandered his ruined house, speaking to ghosts. His brilliant mind collapsed under the weight of guilt. The Ghost of the Past:",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch11-s02"
+   ]
+  },
+  {
+   "id": "C11-82",
+   "chapter": 11,
+   "heading": "Mercédès",
+   "printed_pages": "19",
+   "book_scan_pages": "255-274",
+   "words": 79,
+   "text": "Mercédès had lost her husband to shame and death. She had seen her son Albert nearly ruined, and in the mysterious Count she had finally recognized her lost fience. One evening, she visited him in secret. “Edmond,” she whispered, “have you found peace in your revenge?” The Count’s face hardened. “Peace? No. I have seen justice done.” “Justice without mercy is only another kind of cruelty,” she said. “Do not let hatred destroy what is left of your heart.”",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch11-s03"
+   ]
+  },
+  {
+   "id": "C11-83",
+   "chapter": 11,
+   "heading": "Maximilien and Valentine: A Different Justice",
+   "printed_pages": "19-20",
+   "book_scan_pages": "255-274",
+   "words": 96,
+   "text": "While his enemies fell, Edmond found hope in the young lovers Maximilien Morrel and Valentine Villefort. Maximilien, son of the man who had once tried to save Edmond, represented loyalty and honor. Valentine, innocent victim of her stepmother’s poison, represented purity. In grief, Maximilien prepared to kill himself. On the appointed day, Edmond revealed the truth: Valentine lived. He had hidden her until the danger passed. When Maximilien saw her alive, he fell to his knees, overcome with joy. For the first time, Edmond smiled—not the cold smile of revenge, but the warm smile of hope.",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch11-s04"
+   ]
+  },
+  {
+   "id": "C11-84",
+   "chapter": 11,
+   "heading": "The Last Visit",
+   "printed_pages": "20-21",
+   "book_scan_pages": "255-274",
+   "words": 113,
+   "text": "Before leaving Paris, Edmond returned one last time to Mercédès. She lived now in quiet poverty, her son Albert beside her. “I cannot give you back the years we lost,” he said softly, “but I can give you the fortune Fernand left behind.” Mercédès shook her head. “I need no fortune. I only wish you peace, Edmond.” Her forgiveness broke through the walls of anger around his heart. 20 Story The Count of Monte Cristo A New Dawn The storm had passed. Paris no longer whispered about the mysterious Count of Monte Cristo. His enemies were destroyed, their power and pride reduced to dust. Yet Edmond Dantès felt no triumph in his heart.",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch11-s05"
+   ]
+  },
+  {
+   "id": "C12-85",
+   "chapter": 12,
+   "heading": "The Empty Victory",
+   "printed_pages": "21",
+   "book_scan_pages": "255-274",
+   "words": 47,
+   "text": "In his luxurious house, Edmond sat alone. Around him were treasures collected from across the world—gems, gold, works of art. Yet all seemed lifeless. He thought of his father, of Mercédès, of the sailor he once was. “Have I killed that man forever?” he whispered to himself.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch12-s01"
+   ]
+  },
+  {
+   "id": "C12-86",
+   "chapter": 12,
+   "heading": "A Farewell to Mercédès",
+   "printed_pages": "21",
+   "book_scan_pages": "255-274",
+   "words": 83,
+   "text": "One morning, Edmond visited Mercédès one last time. She now lived quietly in a small house by the sea with her son Albert. “You still carry the man I once loved,” she said, “but he is buried beneath anger.” He bowed his head. “I have punished those who betrayed me, but I do not feel free. Instead, I feel more chained than ever.” “Then let go of hatred,” she urged. “You cannot bring back the past, but you can still choose the future.”",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch12-s02"
+   ]
+  },
+  {
+   "id": "C12-87",
+   "chapter": 12,
+   "heading": "A Gift of Love",
+   "printed_pages": "22",
+   "book_scan_pages": "255-274",
+   "words": 36,
+   "text": "Before leaving, Edmond gave Albert the fortune of his father, Fernand. “Use it to build a new life, a life of honor.” Albert swore to live with courage and honesty. Mercédès thanked Edmond with silent tears.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch12-s03"
+   ]
+  },
+  {
+   "id": "C12-88",
+   "chapter": 12,
+   "heading": "The Lovers’ Reward",
+   "printed_pages": "22",
+   "book_scan_pages": "255-274",
+   "words": 100,
+   "text": "Edmond’s last act of kindness was for Maximilien Morrel and Valentine Villefort. He had saved them both— Valentine from poison, Maximilien from despair. He brought them to his island home, Monte Cristo itself. There, in the gardens filled with sunlight, he revealed the truth. “You were the light that saved me from darkness,” he said. “Through your love, I have learned that mercy is greater than revenge.” On the island, Edmond made his final decision. “The fortune of Monte Cristo will be yours. Gold has no meaning without love, and revenge brings no peace. Only freedom remains. Wait and hope.”",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch12-s04"
+   ]
+  },
+  {
+   "id": "C12-89",
+   "chapter": 12,
+   "heading": "Sailing into the Unknown",
+   "printed_pages": "22",
+   "book_scan_pages": "255-274",
+   "words": 106,
+   "text": "Edmond boarded his ship, the Yacht of Monte Cristo. With him was Haydée, the daughter of Ali Pasha, whom he had once saved from slavery. As the sails caught the wind, Edmond turned to her. “Haydée, I have nothing left but you. Will you walk with me into this new life?” She answered with quiet certainty, “Forever.” Together they sailed away, leaving behind the prisons of the past, the ruins of Paris, and the ashes of revenge. The sun rose on the horizon, bright and full of promise. For the first time in decades, Edmond Dantès felt truly free. 22 Story The Count of Monte Cristo",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch12-s05"
+   ]
   }
  ]
 }
