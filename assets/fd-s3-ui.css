@@ -42,3 +42,23 @@ body.dark.fd-s3 .hub-opt.is-right .fd-let{background:#4ade80;color:#12251b}
 body.dark.fd-s3 .hub-opt.is-wrong{background:#4a2026;border-color:#f87171}
 body.dark.fd-s3 .hub-opt.is-wrong .fd-let{background:#f87171;color:#2a0f12}
 body.dark.fd-s3 .hub-why{background:#2a2140}
+/* the exercise cards and the feedback panel were the cream blocks; in the words card's language
+   they take the same soft surface, the same hairline and the same solid shadow as the cards. */
+body.fd-s3 .hub-sheet{
+  background:#f7f3ff;
+  border:2px solid rgba(124,92,214,.16);
+  border-radius:16px;
+  box-shadow:0 3px 0 rgba(124,92,214,.14);
+}
+body.fd-s3 .hub-fb{
+  background:#f7f3ff;
+  border:2px solid rgba(124,92,214,.16);
+  border-radius:14px;
+  box-shadow:0 2px 0 rgba(124,92,214,.10);
+}
+body.fd-s3 .hub-fb.ok{background:#e4f7ec;border-color:rgba(46,157,107,.35)}
+body.fd-s3 .hub-fb.no{background:#fdeef0;border-color:rgba(237,49,62,.30)}
+body.dark.fd-s3 .hub-sheet{background:#221a35;border-color:rgba(139,107,255,.28);box-shadow:0 3px 0 rgba(0,0,0,.35)}
+body.dark.fd-s3 .hub-fb{background:#2a2140;border-color:rgba(139,107,255,.24)}
+body.dark.fd-s3 .hub-fb.ok{background:#1f4634;border-color:#4ade80}
+body.dark.fd-s3 .hub-fb.no{background:#4a2026;border-color:#f87171}
