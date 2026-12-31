@@ -108,7 +108,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     card.innerHTML='';
     var meta=el('div','meta');
     meta.appendChild(el('span',null,'المحاولات: '));
-    var mv=el('b',null,ar(0)); mv.style.color='var(--purple-d)'; meta.appendChild(mv);
+    var mv=el('b',null,nw(0)); mv.style.color='var(--purple-d)'; meta.appendChild(mv);
     meta.appendChild(el('span',null,'الأزواج: '+nw(found)+' من '+ar(PAIRS)));
     card.appendChild(meta);
     var grid=el('div','grid');
@@ -130,7 +130,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     b.classList.add('open');
     if(!first){ first={b:b,c:c}; return }
     if(first.c===b||first.b===b) return;
-    moves++; mv.textContent=ar(moves);
+    moves++; mv.textContent=nw(moves);
     var a=first; first=null;
     if(a.c.id===c.id && a.c.kind!==c.kind){
       a.b.classList.add('done'); b.classList.add('done');
