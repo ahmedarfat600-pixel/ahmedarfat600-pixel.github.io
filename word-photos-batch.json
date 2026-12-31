@@ -5,5 +5,26 @@
   "lic": "CC BY-SA 4.0",
   "by": "<a href=\"//commons.wikimedia.org/wiki/User:Miyuki_Meinaka\" title=\"User:Miyuki Meinaka\">Miyuki Meinaka</a>",
   "crop": "square, centred on the pills, no text"
+ },
+ "paramedic": {
+  "file": "paramedic.jpg",
+  "src": "https://commons.wikimedia.org/wiki/File:ACTAS_Paramedics-photo.jpg",
+  "lic": "CC BY-SA 3.0",
+  "by": "Chris Wagner",
+  "crop": "square, single subject, no text"
+ },
+ "stethoscope": {
+  "file": "stethoscope.jpg",
+  "src": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Jacek Halicki",
+  "crop": "square, single subject, no text"
+ },
+ "surgery": {
+  "file": "surgery.jpg",
+  "src": "https://commons.wikimedia.org/wiki/File:12_Operating_Room_Aravind.jpg",
+  "lic": "CC BY-SA 4.0",
+  "by": "Itsagoodlife",
+  "crop": "square, single subject, no text"
  }
 }
