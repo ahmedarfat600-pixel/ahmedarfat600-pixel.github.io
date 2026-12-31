@@ -107,6 +107,12 @@
   "lic": "CC BY-SA 3.0",
   "src": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
  },
+ "paramedic": {
+  "by": "Chris Wagner",
+  "f": "/img/word/paramedic.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:ACTAS_Paramedics-photo.jpg"
+ },
  "parrot": {
   "by": "Wikimedia Commons contributor",
   "f": "/img/word/parrot.jpg",
@@ -136,6 +142,18 @@
   "f": "/img/word/spoon.jpg",
   "lic": "CC BY-SA 3.0",
   "src": "https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg"
+ },
+ "stethoscope": {
+  "by": "Jacek Halicki",
+  "f": "/img/word/stethoscope.jpg",
+  "lic": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg"
+ },
+ "surgery": {
+  "by": "Itsagoodlife",
+  "f": "/img/word/surgery.jpg",
+  "lic": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:12_Operating_Room_Aravind.jpg"
  },
  "whale": {
   "by": "Michaël CATANZARITI",
