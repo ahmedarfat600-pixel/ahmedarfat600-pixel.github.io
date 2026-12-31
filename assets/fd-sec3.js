@@ -269,13 +269,15 @@
      grades draw it: same element, same classes, same place in the card. كتاب المعاصر is the book
      screen itself, so it is an ordinary link; the other three are routes this layer renders. */
   var SUBS = [['ministry', '#/sec3', 'كتاب الوزارة'],
+    /* القواعد goes second in the row on purpose: the strip scrolls sideways at 390px and a pill
+       parked at the far end is cut off, which is how the امتحان بوقت pill was lost before. */
+    ['grammar', '/grammar-sec3.html', 'القواعد'],
     /* until the book screen is actually drawn inside the app at #/sec3/book, this pill goes to
        the page that has the book on it: an empty room is worse for a pupil than a page he
        dislikes. It flips to '#/sec3/book' the moment the in-app screen draws the questions. */
     ['moasser', '#/sec3/book', 'كتاب المعاصر'],
     ['passages', '#/sec3/passages', 'قطع'],
     ['words', '#/sec3/words', 'كلمات'],
-    ['grammar', '/grammar-sec3.html', 'القواعد'],
     ['games', '#/sec3/games', 'الألعاب'],
     /* the three-page run at the end of units 5 and 6 that the bank skips: a study page and two
        Review-through-the-Exam pages each. Rendered by /review.html from the scan's own JSON. */
