@@ -65,7 +65,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
   'use strict';
   var AR='\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
   function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
-  var B=[], P={}, TITLE={}, TR={}, i=0;
+  var B=[], P={}, TITLE={}, TR={}, VER='', i=0;
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
   /* the book agent's own beat labels ("(second beat)", "(opening)") are not the book's words:
      they are never printed, and a block whose heading is nothing but a label gets no heading line. */
@@ -106,15 +106,19 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       var nn=(sn<10?'0':'')+sn;
       var img=document.createElement('img');
       img.alt=''; img.loading='lazy'; img.decoding='async';
-      var ok=false;
+      var ok=false, tries=0;
       img.onload=function(){ if(ok) return; ok=true; live.push(d); settle(); };
-      /* the pictures are named ch<c>-s<nn> and may be .jpg or .png: try .jpg first, then .png,
-         and only then fall back to the placeholder. */
+      /* the reader shows the light copy (720px, /story-img/lite) and falls back to the original in
+         /story-img; the ?v=<build> keeps the service worker from answering with an older cached miss.
+         Neither folder is ever rewritten: the full-size picture stays the source of truth. */
+      var stem='ch'+b.chapter+'-s'+nn, q=VER?'?v='+VER:'';
+      var cands=['/story-img/lite/'+stem+'.jpg'+q,'/story-img/lite/'+stem+'.png'+q,'/story-img/'+stem+'.jpg'+q,'/story-img/'+stem+'.png'+q];
       img.onerror=function(){
-        if(!img.dataset.alt){ img.dataset.alt='1'; img.src='/story-img/ch'+b.chapter+'-s'+nn+'.png'; }
+        tries++;
+        if(tries<cands.length){ img.src=cands[tries]; }
         else if(!ok){ d.remove(); settle(); }
       };
-      img.src='/story-img/ch'+b.chapter+'-s'+nn+'.jpg';
+      img.src=cands[0];
       d.appendChild(img); wrap.appendChild(d);
     });
     return wrap;
@@ -155,9 +159,11 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
   Promise.all([
     fetch('/monte-cristo-scene-text.json',{cache:'no-cache'}).then(function(r){return r.json()}),
     fetch('/monte-cristo-scenes.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return {scenes:[]}}),
-    fetch('/monte-cristo-scene-text-ar.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return {ar:{}}})
+    fetch('/monte-cristo-scene-text-ar.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return {ar:{}}}),
+    fetch('/version.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return {}})
   ]).then(function(res){
     TR=(res[2]&&res[2].ar)||{};
+    VER=(res[3]&&(res[3].build||res[3].v))||'';
     B=(res[0].blocks||[]).slice().sort(function(a,b){return a.chapter-b.chapter||String(a.id).localeCompare(String(b.id))});
     (res[1].scenes||[]).forEach(function(s){P[s.chapter+'|'+s.scene]=s; if(s.chapter_title&&!TITLE[s.chapter])TITLE[s.chapter]=s.chapter_title});
     var chs=[]; B.forEach(function(b){if(chs.indexOf(+b.chapter)<0)chs.push(+b.chapter)}); chs.sort(function(a,b){return a-b});
