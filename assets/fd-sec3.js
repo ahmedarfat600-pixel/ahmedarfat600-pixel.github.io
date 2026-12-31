@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=13';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=14';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -820,26 +820,64 @@
               grammarData().then(function (g) {
                 var G = g && (g[String(u)] || g[u]);
                 if (!G) { host.appendChild(el('p', 'fpara', 'قواعد الوحدة دي لسه مش متاحة')); return; }
-                var box = el('div', 'fd-s3-rule');
-                box.appendChild(el('strong', 'fd-s3-rule-h', 'القواعد · ' + (G.grammar || '')));
-                if (G.pages && G.pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + ar(G.pages[0]) + '–' + ar(G.pages[G.pages.length - 1])));
-                var body2 = el('div', 'fd-s3-rule-body');
-                body2.dir = 'auto';
-                String(G.box || '').split(/\n+/).forEach(function (line) {
-                  var t = line.replace(/\s+$/, '');
-                  if (!t.trim()) return;
-                  body2.appendChild(el('p', null, t));
-                });
-                box.appendChild(body2);
-                host.appendChild(box);
+                /* both rule boxes the book prints for the unit - Unit 1 carries Present Perfect
+                   Simple and Present Perfect Continuous - each with the page it sits on */
+                function ruleBox(title, text, pages) {
+                  var box = el('div', 'fd-s3-rule');
+                  box.appendChild(el('strong', 'fd-s3-rule-h', 'القواعد · ' + title));
+                  if (pages && pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + ar(pages[0]) + '–' + ar(pages[pages.length - 1])));
+                  var b2 = el('div', 'fd-s3-rule-body');
+                  b2.dir = 'auto';
+                  String(text || '').split(/\n+/).forEach(function (line) {
+                    var t = line.replace(/\s+$/, '');
+                    if (!t.trim()) return;
+                    b2.appendChild(el('p', null, t));
+                  });
+                  box.appendChild(b2);
+                  return box;
+                }
+                host.appendChild(ruleBox(G.grammar || '', G.box, G.pages));
+                if (G.box_2 && String(G.box_2).trim()) {
+                  var h2b = (String(G.box_2).split(/\n/)[0] || '').trim();
+                  host.appendChild(ruleBox(h2b || 'القاعدة التانية', G.box_2, G.pages));
+                }
                 var ex = (G.exercise_items || []);
                 if (ex.length) {
                   host.appendChild(el('div', 'hub-h', 'تدريبات الكتاب · ' + ar(ex.length)));
                   var ol = el('div', 'fd-s3-ex');
                   ex.forEach(function (t) {
                     var row = el('div', 'fd-s3-exrow');
-                    row.dir = 'ltr';
-                    row.appendChild(el('span', 'fd-s3-exn', String(t).replace(/^\s*\d+[.)]\s*/, '')));
+                    var stem = el('div', 'fd-s3-exstem');
+                    stem.dir = 'ltr';
+                    stem.textContent = String(t).replace(/^\s*\d+[.)]\s*/, '');
+                    row.appendChild(stem);
+                    /* the pupil writes the answer, then asks to see how it is done. The book
+                       prints no key for these, so what is revealed says exactly that and points
+                       at the rule above - it never marks him wrong against an answer nobody
+                       verified, and it never shows a worked answer we have not written. */
+                    var inp = document.createElement('input');
+                    inp.type = 'text';
+                    inp.className = 'fd-s3-exin';
+                    inp.dir = 'ltr';
+                    inp.setAttribute('aria-label', 'إجابتك');
+                    inp.placeholder = 'اكتب إجابتك';
+                    row.appendChild(inp);
+                    var rev = el('button', 'hub-listen fd-s3-reveal', 'شوف الحل');
+                    rev.type = 'button';
+                    var out = el('div', 'hub-fb');
+                    out.style.display = 'none';
+                    out.appendChild(el('strong', null, 'الكتاب مابيعرضش إجابة للتمرين ده'));
+                    var msg = el('div', 'hub-fbx');
+                    msg.dir = 'auto';
+                    msg.textContent = 'راجع القاعدة فوق، وبعدها اكتب إجابتك هنا. المنصة مش بتحاسب على تمارين القواعد لأن مفيش إجابة مطبوعة نتحقق منها.';
+                    out.appendChild(msg);
+                    rev.addEventListener('click', function () {
+                      var open = out.style.display === 'none';
+                      out.style.display = open ? '' : 'none';
+                      rev.textContent = open ? 'إخفاء' : 'شوف الحل';
+                    });
+                    row.appendChild(rev);
+                    row.appendChild(out);
                     ol.appendChild(row);
                   });
                   host.appendChild(ol);

@@ -136,3 +136,8 @@ body.fd-s3 .fd-s3-bq .hub-fb .hub-mascot{width:40px !important;height:40px !impo
 body.fd-s3 .fd-s3-bq .hub-fb strong{display:block !important;font-size:14px !important;line-height:1.6 !important}
 body.fd-s3 .fd-s3-bq .hub-fbx{display:block !important;width:100% !important;font-size:14px !important;line-height:1.9 !important;margin-top:2px !important}
 body.fd-s3 .fd-s3-bq .fd-s3-why{display:block !important;width:100% !important;font-size:13px !important;line-height:1.9 !important;margin-top:6px !important}
+/* lesson 3: the book's own exercise stems, an answer box, and the honest reveal */
+body.fd-s3 .fd-s3-exstem{direction:ltr;text-align:left;font-size:14px;line-height:1.6}
+body.fd-s3 .fd-s3-exin{display:block;width:100%;box-sizing:border-box;margin:8px 0 0;min-height:44px;
+  border-radius:12px;border:2px solid rgba(124,92,214,.16);background:#fff;padding:8px 12px;font:inherit;font-size:14px}
+body.dark.fd-s3 .fd-s3-exin{background:#221a35;border-color:rgba(139,107,255,.28);color:#f4efff}
