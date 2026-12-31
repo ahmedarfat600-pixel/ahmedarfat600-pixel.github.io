@@ -1,6 +1,9 @@
 name: word-pict import
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'word-photos-manifest-*.json'
 permissions:
   contents: write
 jobs:
@@ -33,5 +36,6 @@ jobs:
             echo "nothing new"
           else
             git commit -m "word-pict: download the pictograms the manifests name (bot)"
+            git pull --rebase --autostash origin main
             git push
           fi
