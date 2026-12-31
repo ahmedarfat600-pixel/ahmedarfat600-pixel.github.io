@@ -25,7 +25,7 @@ function pill(){
 }
 function itemLi(it){
   var li=el('li');li.style.direction='auto';li.style.listStyle='none';
-  var num=el('b',null,ar(it.n)+'. ');li.appendChild(num);
+  var num=el('b');num.appendChild(lat(String(it.n)+'. '));li.appendChild(num);
   li.appendChild(document.createTextNode(it.stem||''));
   if(it.cue){li.appendChild(document.createTextNode('  '));li.appendChild(el('span','t',it.cue));}
   if(it.options&&typeof it.options==='object'){
