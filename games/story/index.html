@@ -87,7 +87,6 @@ function draw(){
       others=st.sents.filter(function(x,k){return k>st.shown&&x!==next}).slice(0,2);
     }
     var opts=shuffle([next].concat(others));
-    c.appendChild(mk('div','sub','اختار الجملة اللي بتيجي بعد كده:'));
     var box2=mk('div','opts');
     opts.forEach(function(o){
       var b=mk('button','opt',o);b.type='button';
