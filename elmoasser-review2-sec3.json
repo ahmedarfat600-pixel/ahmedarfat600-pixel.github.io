@@ -1,0 +1,1502 @@
+{
+ "book": "El-Moasser 3 Sec - 2027 T1",
+ "kind": "review",
+ "unit": "Review 2",
+ "based_on": "Units 4, 5 & 6",
+ "printed_pages": "391-396",
+ "sb": "96:104",
+ "notice_ar": "مراجعة ٢ — إجابات الأسئلة الاختيارية من إعدادنا، الكتاب مابيعرضش مفتاح. التمارين الكتابية والنقطة الأدبية ملهاش إجابة مطبوعة.",
+ "note": "Every item of Review 2 in the book’s order. Items already live in the site bank are flagged with their bank id and page; the rest are new.",
+ "sets": [
+  {
+   "title": "A 1 Vocabulary — Choose the (Two) correct answers out of the FIVE (5) options given",
+   "kind": "mcq_two_answers",
+   "printed_page": "391",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 1,
+     "stem": "Her face looked pale after hearing the shocking news, as if all the color had drained away. The antonym of the underlined word \"pale\" is .......... .",
+     "options": {
+      "a": "strong",
+      "b": "bright",
+      "c": "weak",
+      "d": "faded",
+      "e": "soft"
+     },
+     "answer": null,
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-45a4c0",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 2,
+     "stem": "The child was fragile about the strange noise and slowly opened the door to investigate. The synonym of the underlined word \"fragile\" is .......... .",
+     "options": {
+      "a": "frail",
+      "b": "obvious",
+      "c": "delicate",
+      "d": "cowardly",
+      "e": "silly"
+     },
+     "answer": null,
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-d639a2",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 3,
+     "stem": "The new hospital is still under construction, with cranes and workers visible every day. The antonym of the underlined word \"construction\" is .......... .",
+     "options": {
+      "a": "destruction",
+      "b": "demolishing",
+      "c": "structure",
+      "d": "building",
+      "e": "process"
+     },
+     "answer": null,
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-97c8ef",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 4,
+     "stem": "The job was so repetitive that he performed the same task hundreds of times each day. The antonym of the underlined word \"repetitive\" is .......... .",
+     "options": {
+      "a": "boring",
+      "b": "varied",
+      "c": "monotonous",
+      "d": "frequent",
+      "e": "different"
+     },
+     "answer": null,
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-82f54f",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 5,
+     "stem": "She wasn't trying to be rude - she was simply ignorant of the local customs. The synonym of the underlined word \"ignorant\" is .......... .",
+     "options": {
+      "a": "known",
+      "b": "respected",
+      "c": "informed",
+      "d": "unaware",
+      "e": "unfamiliar"
+     },
+     "answer": null,
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-4c85e0",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "A 2 Vocabulary — Choose the correct answer from a, b, c, or d",
+   "kind": "mcq",
+   "printed_page": "391-392",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 6,
+     "stem": "The view from the mountain was so .......... that everyone stopped to take photos.",
+     "options": {
+      "a": "mortifying",
+      "b": "innovation",
+      "c": "repetitive",
+      "d": "breathtaking"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-5174c7",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 7,
+     "stem": "Cairo is known for its .......... nightlife, with music and dancing everywhere.",
+     "options": {
+      "a": "weeknight",
+      "b": "vibrant",
+      "c": "workshops",
+      "d": "dedicated"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-c1555f",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 8,
+     "stem": "Our city is very .......... , with people from many cultures living together.",
+     "options": {
+      "a": "diverse",
+      "b": "curious",
+      "c": "thrive",
+      "d": "disaster"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-0d3c7a",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 9,
+     "stem": "Be careful with that glass vase; it's .......... .",
+     "options": {
+      "a": "workshops",
+      "b": "capture",
+      "c": "fragile",
+      "d": "magic"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-e37b82",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 10,
+     "stem": "Before the exam, students should .......... revision to prepare well.",
+     "options": {
+      "a": "sing",
+      "b": "jump",
+      "c": "do",
+      "d": "walk"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-66886b",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 11,
+     "stem": "The painting was full of .......... colors that caught my eye.",
+     "options": {
+      "a": "figuratively",
+      "b": "vivid",
+      "c": "magnificent instead",
+      "d": "entertainment"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-820e5e",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 12,
+     "stem": "Don't .......... her abilities; she is very talented.",
+     "options": {
+      "a": "struggle",
+      "b": "flexibility",
+      "c": "clumsiness",
+      "d": "underestimate"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-46b86a",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 13,
+     "stem": "Coastal .......... is destroying the beaches year by year.",
+     "options": {
+      "a": "flexibility",
+      "b": "overestimate",
+      "c": "overrate",
+      "d": "erosion"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-47a030",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 14,
+     "stem": "Plants will .......... if they get enough sunlight and water.",
+     "options": {
+      "a": "struggle",
+      "b": "collaborate",
+      "c": "shake",
+      "d": "thrive"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-dd7ffa",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 15,
+     "stem": "The melody was so .......... that it stayed in my mind for days.",
+     "options": {
+      "a": "vibrant",
+      "b": "haunting",
+      "c": "curious",
+      "d": "capture"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-ad71ac",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 16,
+     "stem": "They had to .......... to carry the heavy box up the stairs.",
+     "options": {
+      "a": "declare",
+      "b": "fragile",
+      "c": "struggle",
+      "d": "agitate"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-be6779",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 17,
+     "stem": "The loud noise will .......... the meeting.",
+     "options": {
+      "a": "entangle",
+      "b": "ease",
+      "c": "distribute",
+      "d": "disrupt"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-099db1",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 18,
+     "stem": "She is .......... to helping the poor in her community.",
+     "options": {
+      "a": "dedicated",
+      "b": "repetitive",
+      "c": "vivid",
+      "d": "breathtaking"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-95bfeb",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 19,
+     "stem": "An ultrasound is a .......... medical test.",
+     "options": {
+      "a": "cruelly",
+      "b": "non-invasive",
+      "c": "tragically",
+      "d": "weeknight"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-931b79",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 20,
+     "stem": "Please pass me the .......... for my fries.",
+     "options": {
+      "a": "stakeholder",
+      "b": "haunting",
+      "c": "salt shaker",
+      "d": "captivity"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-f50a7e",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 21,
+     "stem": "Let's .......... at the new mall shop after class.",
+     "options": {
+      "a": "hang up",
+      "b": "hang out",
+      "c": "ensure",
+      "d": "happen"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-95efa9",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 22,
+     "stem": "The movie's special effects were .......... .",
+     "options": {
+      "a": "mind-blowing",
+      "b": "whispering",
+      "c": "disrupting",
+      "d": "overwhelming"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-b32bff",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 23,
+     "stem": "He explained the joke .......... , word for word.",
+     "options": {
+      "a": "literally",
+      "b": "fragilely",
+      "c": "vividly",
+      "d": "figuratively"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-8217a6",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 24,
+     "stem": "The word \"mortifying\" means .......... .",
+     "options": {
+      "a": "exciting",
+      "b": "embarrassing",
+      "c": "relaxing",
+      "d": "surprising"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-24a395",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 25,
+     "stem": "The opposite of \"boring\" is .......... .",
+     "options": {
+      "a": "lively",
+      "b": "dull",
+      "c": "quiet",
+      "d": "still"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-52f352",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 26,
+     "stem": "The synonym for \"mistake\" is .......... .",
+     "options": {
+      "a": "success",
+      "b": "plan",
+      "c": "error",
+      "d": "idea"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-d9ce02",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 27,
+     "stem": "The idiom \"hit the town\" means .......... .",
+     "options": {
+      "a": "visit a small village",
+      "b": "go out and enjoy in the city",
+      "c": "hit something physically",
+      "d": "work late"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-c0790e",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 28,
+     "stem": "Hossam went to the hospital to .......... his uncle after the surgery.",
+     "options": {
+      "a": "check on",
+      "b": "invest in",
+      "c": "wait in",
+      "d": "look up"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-068d0f",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 29,
+     "stem": "The word \"glamorous\" means .......... .",
+     "options": {
+      "a": "unattractive and boring",
+      "b": "dark and scary",
+      "c": "casual and plain",
+      "d": "stylish and exciting"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-d6a8ab",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "B 1 Language — Choose the correct answer from a, b, c, or d",
+   "kind": "mcq",
+   "printed_page": "392-394",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 30,
+     "stem": "The journey took ten hours. It was a .......... journey.",
+     "options": {
+      "a": "ten-hours",
+      "b": "ten-hour",
+      "c": "ten-hours-long",
+      "d": "ten-hour-long"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-a09068",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 31,
+     "stem": "Compound adjectives are often joined by a .......... when they appear before the noun they modify.",
+     "options": {
+      "a": "comma",
+      "b": "hyphen",
+      "c": "space",
+      "d": "dash"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-250911",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 32,
+     "stem": "He is a scientist who is known all over the world. He is a .......... scientist.",
+     "options": {
+      "a": "world-known",
+      "b": "known-world",
+      "c": "famous-world",
+      "d": "wide-famous"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-1e5313",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 33,
+     "stem": "My grandmother is nearly seventy years old. My .......... grandmother still loves hiking.",
+     "options": {
+      "a": "seventy-year-old",
+      "b": "seventy-years-old",
+      "c": "seventy-year-olds",
+      "d": "seventy-years-olds"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-c4b4d4",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 34,
+     "stem": "I took a photo of a turtle that moves slowly. I took a photo of a .......... turtle.",
+     "options": {
+      "a": "slowly-moving",
+      "b": "slow-moving",
+      "c": "move-slowly",
+      "d": "slow-move"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-ceb7c2",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 35,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "The movie was very bored.",
+      "b": "The movie was very boring.",
+      "c": "The movie was very bore.",
+      "d": "The movie was very boringly."
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-f90855",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 36,
+     "stem": "Which sentence is structurally correct ..........",
+     "options": {
+      "a": "The student were very tiring.",
+      "b": "The student was very tired.",
+      "c": "The student was very tire.",
+      "d": "The student were very tiredly."
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-fc9d2a",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 37,
+     "stem": "Today, many companies .......... repetitive tasks done by machines.",
+     "options": {
+      "a": "make",
+      "b": "do",
+      "c": "have",
+      "d": "allow"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-7c5848",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 38,
+     "stem": "Employers now have staff .......... skills like communication and critical thinking. Which option shows the correct form of the underlined verb after have?",
+     "options": {
+      "a": "develop",
+      "b": "developing",
+      "c": "developed",
+      "d": "to develop"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-6dd677",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 39,
+     "stem": "Governments and schools often .......... training programs developed to support workers.",
+     "options": {
+      "a": "let",
+      "b": "make",
+      "c": "have",
+      "d": "allow"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-9ad528",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 40,
+     "stem": "A friend is designing our website. We are .......... .",
+     "options": {
+      "a": "having our website designed",
+      "b": "getting our website designing",
+      "c": "having a friend designing our website",
+      "d": "get our website designed"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-a74439",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 41,
+     "stem": "He asked me where .......... to eat.",
+     "options": {
+      "a": "I want",
+      "b": "did I want",
+      "c": "I wanted",
+      "d": "do you want"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-858836",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 42,
+     "stem": "She asked .......... to go hiking.",
+     "options": {
+      "a": "if I want",
+      "b": "if I wanted",
+      "c": "if do you want",
+      "d": "do you want"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-ab5c1e",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 43,
+     "stem": "They asked if .......... meet earlier.",
+     "options": {
+      "a": "they can",
+      "b": "could we",
+      "c": "we can",
+      "d": "they could"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-7dbf80",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 44,
+     "stem": "She asked me why .......... to the party.",
+     "options": {
+      "a": "I haven't come",
+      "b": "I didn't come",
+      "c": "I hadn't come",
+      "d": "didn't I come"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-57640f",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 45,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "He admitted to break my favorite mug.",
+      "b": "He admitted that breaking my favorite mug.",
+      "c": "He admitted breaking my favorite mug.",
+      "d": "He admitted to have broken my favorite mug."
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-7a28ce",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 46,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "She suggested going bowling.",
+      "b": "She suggested to go bowling.",
+      "c": "She suggested that we going bowling.",
+      "d": "She suggested us to go bowling."
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-ffd8d0",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 47,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "He is a eight-year-old boy.",
+      "b": "He is an eight-years-old boy.",
+      "c": "He is an eight-year-old boy.",
+      "d": "He is a eight year old boy."
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-3f7066",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 48,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "We stayed in a five-star hotel.",
+      "b": "We stayed in a five stars hotel.",
+      "c": "We stayed in a five-stars hotel.",
+      "d": "We stayed in a five star hotel."
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-7577c5",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 49,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "He is a self made man.",
+      "b": "He is a self-made man.",
+      "c": "He is a self-making man.",
+      "d": "He is a self-make man."
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-ac3242",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 50,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "I had my car clean yesterday.",
+      "b": "I had my car cleaning yesterday.",
+      "c": "I had cleaned my car yesterday.",
+      "d": "I had my car cleaned yesterday."
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p391-22a041",
+     "bank_page": "391-393",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 51,
+     "stem": "Which sentence is structurally correct:",
+     "options": {
+      "a": "I will have my teeth check tomorrow.",
+      "b": "I will have checked my teeth tomorrow.",
+      "c": "I will have the dentist check my teeth tomorrow.",
+      "d": "I will have the dentist to check my teeth tomorrow."
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-0a2e5f",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "B 2 Language — Rewrite the following sentences using the word(s) in brackets to give the same meaning",
+   "kind": "rewrite",
+   "printed_page": "394",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 52,
+     "stem": "He drives a car with four doors.",
+     "cue": "(four-door)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 53,
+     "stem": "This is a machine that saves time.",
+     "cue": "(time-saving)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 54,
+     "stem": "She wore shoes with high heels.",
+     "cue": "(high-heeled)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 55,
+     "stem": "He is a person who thinks only about himself.",
+     "cue": "(self-centered)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 56,
+     "stem": "He is a boy with curly hair.",
+     "cue": "(curly-haired)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 57,
+     "stem": "A hairdresser cut my hair this morning.",
+     "cue": "(I got...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 58,
+     "stem": "Someone fixed their computer.",
+     "cue": "(They had...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 59,
+     "stem": "Someone washed my car yesterday.",
+     "cue": "(I got...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 60,
+     "stem": "A mechanic changed the tires.",
+     "cue": "(I had...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 61,
+     "stem": "A cleaner cleaned the office.",
+     "cue": "(We got...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 62,
+     "stem": "“Are you coming to the party?” he asked.",
+     "cue": "(He asked...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 63,
+     "stem": "“Where do you live?” the teacher asked me.",
+     "cue": "(The teacher asked...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 64,
+     "stem": "“Do you like Italian food?” she asked.",
+     "cue": "(She asked...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 65,
+     "stem": "“Did you watch the match yesterday?” he asked.",
+     "cue": "(He asked...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    },
+    {
+     "n": 66,
+     "stem": "“What are you doing now?” she asked me.",
+     "cue": "(She asked...)",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "394",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "C 1 Translation — Choose the correct Arabic translation from a, b, c or d",
+   "kind": "mcq",
+   "printed_page": "394",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 67,
+     "stem": "Coral reefs, often called \"colorful underwater cities,\" are a breathtaking, vibrant world teeming with thousands of diverse marine species.",
+     "options": {
+      "a": "الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن المائية الملونة\"، عالم خلاب نابض بالحياة، يزخر بملايين الأنواع البحرية المتنوعة.",
+      "b": "الشعاب الجبلية، التي تُعرف غالبًا باسم \"المدن الدفينة الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة.",
+      "c": "الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن المائية الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة.",
+      "d": "الشعاب المرجانية، التي تُعرف غالبًا باسم \"المدن الدفينة الملونة\"، عالم خلاب نابض بالحياة، يزخر بآلاف الأنواع البحرية المتنوعة."
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-7511a7",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 68,
+     "stem": "Entertainment offers a wide range of benefits, from helping us relax and de-stress to fostering creativity and social connection.",
+     "options": {
+      "a": "يوفر الترفيه مجموعة واسعة من العوائق، بدءًا من مساعدتنا على الاسترخاء وتخفيف التوتر، وصولًا إلى تعزيز الإبداع والتواصل الاجتماعي.",
+      "b": "يوفر الترفيه مجموعة واسعة من الفوائد، بدءًا من مساعدتنا على الاسترخاء وتخفيف التوتر، وصولًا إلى تعزيز الإبداع والتواصل الاجتماعي.",
+      "c": "يوفر الترفيه مجموعة واسعة من العراقيل، بدءًا من مساعدتنا على الاسترخاء وتخفيف التوتر، وصولًا إلى تعزيز الإبداع والتواصل الاجتماعي.",
+      "d": "يوفر الترفيه مجموعة واسعة من الفوائد، بدءًا من مساعدتنا على الاسترخاء وتخفيف التوتر، وصولًا إلى تقويض الإبداع والتواصل الاجتماعي."
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-b9c454",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "C 2 Translation — Choose the correct English translation from a, b, c or d",
+   "kind": "mcq",
+   "printed_page": "394-395",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 69,
+     "stem": "مع تطور الوظائف، يجب على العاملين الراغبين في البقاء في الطليعة تبنّي التعلم المستمر وتطوير عقلية النمو، حيث أصبح الإلمام بالمرونة أمرًا بالغ الأهمية للتكيف مع الأدوات والأدوار الجديدة.",
+     "options": {
+      "a": "As jobs revolve, workers who want to stay ahead of the curve must exclude continuous learning and develop a growth mindset.",
+      "b": "As jobs evolve, workers who want to stay ahead of the curve must embrace continual learning and develop a grow mindset.",
+      "c": "As jobs revolve, workers who want to stay ahead of the curve must embrace continuous learning and develop a growth mindset.",
+      "d": "As jobs evolve, workers who want to stay ahead of the curve must embrace continuous learning and develop a growth mindset."
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-da2212",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "D Reading Comprehension — Read the following passage, then answer the questions below",
+   "kind": "reading_mcq",
+   "printed_page": "395",
+   "sb": "96:104",
+   "passage": "As exams come to an end, students eagerly wait for fun summer camps to relax and enjoy their break. These camps, lasting four to five weeks, offer enjoyable activities like painting, origami, music, crafts, cooking, spoken English, and computer classes. They also keep children active with sports like yoga, cricket, tennis, and swimming. Parents today want their children to learn while having fun. Unlike in the past, playtime is now seen as a way to develop skills. Summer camps provide the perfect opportunity for kids to explore their interests and talents. Creative activities like art and crafts boost a child’s imagination and give them a sense of pride when they show their work to their parents. These camps help build confidence and independence in children. They are especially helpful for energetic or restless kids, as they direct their energy into positive activities. Camps also improve teamwork and understanding between teachers and students, creating a supportive environment. Overall, summer camps prepare children for a brighter, more confident future.",
+   "passage_already_live": false,
+   "items": [
+    {
+     "n": 1,
+     "stem": "According to the passage, the main purpose of summer camps is to .......... .",
+     "options": {
+      "a": "replace school education",
+      "b": "provide fun and learning opportunities",
+      "c": "keep children busy all day",
+      "d": "prepare children for exams"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-bb812e",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 2,
+     "stem": "Students eagerly wait for fun summer camps to relax and .......... their break.",
+     "options": {
+      "a": "extend",
+      "b": "maximize",
+      "c": "enjoy",
+      "d": "shorten"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-e19e4a",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 3,
+     "stem": ".......... is NOT mentioned as part of summer camps.",
+     "options": {
+      "a": "Swimming",
+      "b": "Dancing",
+      "c": "Origami",
+      "d": "Spoken English"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-09f0c0",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 4,
+     "stem": "Summer camps are especially helpful for .......... and restless kids.",
+     "options": {
+      "a": "lazy",
+      "b": "energetic",
+      "c": "shy",
+      "d": "sick"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-bc61e7",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 5,
+     "stem": "Parents prefer summer camps today compared to the past because .......... .",
+     "options": {
+      "a": "they are cheaper",
+      "b": "they combine play with skill development",
+      "c": "they focus only on sports",
+      "d": "schools force parents to send their children"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-90aa0d",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 6,
+     "stem": "Children feel .......... when they show their handmade creations to their parents.",
+     "options": {
+      "a": "afraid",
+      "b": "bored",
+      "c": "proud",
+      "d": "disappointed"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-93fe87",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 7,
+     "stem": "Summer camps promote .......... among children and teachers.",
+     "options": {
+      "a": "competition",
+      "b": "strict discipline",
+      "c": "isolation",
+      "d": "mutual understanding"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-56a77e",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 8,
+     "stem": "The camps also help improve teamwork and understanding between teachers and students, creating a .......... environment.",
+     "options": {
+      "a": "safe and secure",
+      "b": "nurturing",
+      "c": "cooperative",
+      "d": "supportive"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-772331",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "E 1 Writing — Choose the correct answer from a, b, c or d",
+   "kind": "mcq",
+   "printed_page": "395-396",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 1,
+     "stem": "When writing a review, phrases like \"I really enjoyed...\" or \"The best thing about...\" are used for .......... .",
+     "options": {
+      "a": "giving a negative opinion",
+      "b": "giving a balanced opinion",
+      "c": "stating a positive opinion",
+      "d": "making a recommendation"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-db8ac9",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 2,
+     "stem": "The phrase \"I wouldn't recommend it to...\" is used for .......... .",
+     "options": {
+      "a": "stating a positive opinion",
+      "b": "highlighting a positive point",
+      "c": "making a recommendation",
+      "d": "giving a rule"
+     },
+     "answer": "c",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-8db22f",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 3,
+     "stem": "An idiom is a group of words whose meaning is .......... .",
+     "options": {
+      "a": "the same as the individual words",
+      "b": "different from the individual words",
+      "c": "always literal",
+      "d": "always used in formal writing"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-ee1613",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 4,
+     "stem": "A well-written online review should include both positive and negative points to be .......... .",
+     "options": {
+      "a": "balanced",
+      "b": "biased",
+      "c": "short",
+      "d": "easy to read"
+     },
+     "answer": "a",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-126abe",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 5,
+     "stem": "When writing a story, the beginning should focus on .......... .",
+     "options": {
+      "a": "the climax",
+      "b": "setting the scene",
+      "c": "the resolution",
+      "d": "the ending"
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-a11cc8",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 6,
+     "stem": "Which phrase is a good way to start a sentence when giving a positive opinion in a review?",
+     "options": {
+      "a": "\"Although it was interesting, I thought...\"",
+      "b": "\"The best thing about... was...\"",
+      "c": "\"It was a bit disappointing because...\"",
+      "d": "\"I wouldn't recommend it to...\""
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-af2f1e",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 7,
+     "stem": "The resolution of a story is the part where the main .......... .",
+     "options": {
+      "a": "problem is introduced",
+      "b": "conflict is at its peak",
+      "c": "character is introduced",
+      "d": "problem is solved"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-7f04d7",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 8,
+     "stem": "Which of the following is an example of an idiom?",
+     "options": {
+      "a": "\"a brilliant idea\"",
+      "b": "\"a stitch in time saves nine\"",
+      "c": "\"a very beautiful sunset\"",
+      "d": "\"a strong wind\""
+     },
+     "answer": "b",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-706988",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    },
+    {
+     "n": 9,
+     "stem": "The main purpose of the beginning of a story is to .......... .",
+     "options": {
+      "a": "surprise the reader with a twist",
+      "b": "describe how the problem is solved",
+      "c": "explain what the character learned",
+      "d": "introduce characters, setting, and the initial situation"
+     },
+     "answer": "d",
+     "answer_source": "worked in the bank; the book prints no key for Review 2",
+     "bank_id": "u6-p394-f050d6",
+     "bank_page": "394-396",
+     "already_live": true,
+     "printed_page": "391-396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "E 2 Writing — Write about (180-200) words on one of the following",
+   "kind": "writing_task",
+   "printed_page": "396",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 1,
+     "stem": "A narrative essay about “An adventure with friends.”",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "396",
+     "sb": "96:104"
+    },
+    {
+     "n": 2,
+     "stem": "Review your favorite book or novel.",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "E 3 Writing — Write a paragraph of Six lines on the following",
+   "kind": "writing_task",
+   "printed_page": "396",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 1,
+     "stem": "A body paragraph evaluating the acting in a movie you recently watched.",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "396",
+     "sb": "96:104"
+    },
+    {
+     "n": 2,
+     "stem": "A hopeful ending to a story about overcoming a challenge.",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "396",
+     "sb": "96:104"
+    }
+   ]
+  },
+  {
+   "title": "F The Novel — Answer the following questions",
+   "kind": "open_questions",
+   "printed_page": "396",
+   "sb": "96:104",
+   "items": [
+    {
+     "n": 1,
+     "stem": "“Knowledge is power.” Do you agree with this idea? Explain with an example.",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "396",
+     "sb": "96:104"
+    },
+    {
+     "n": 2,
+     "stem": "How does Abbé Faria’s choice to teach and share his knowledge reveal his personality and values?",
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "printed_page": "396",
+     "sb": "96:104"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "items": 92,
+  "already_live": 71,
+  "new": 21
+ }
+}
