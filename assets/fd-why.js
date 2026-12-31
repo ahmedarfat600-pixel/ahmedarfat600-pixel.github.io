@@ -39,16 +39,25 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  /* Arabic sentence, Latin words kept in their own direction run */
+  /* Arabic sentence, Latin kept in one direction run of its own.
+     The run has to be the whole English stretch, not word by word: a paragraph's worth of
+     separate one-word runs inside an RTL sentence comes out in reverse order, which is how
+     «Healthy habits keep us strong» printed as «strong us keep habits Healthy». */
+  var AR = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
   function rtlHtml(s) {
-    var out = '', i = 0, t = String(s == null ? '' : s);
-    var re = /[A-Za-z][A-Za-z0-9'’.\-]*(?:[ \u00A0][A-Za-z0-9'’.\-]+)*/g, m;
-    while ((m = re.exec(t))) {
-      out += esc(t.slice(i, m.index));
-      out += '<bdi dir="ltr">' + esc(m[0]) + '</bdi>';
-      i = m.index + m[0].length;
+    var t = String(s == null ? '' : s), out = '', i = 0, n = t.length;
+    while (i < n) {
+      var isAr = AR.test(t.charAt(i)), j = i;
+      while (j < n && AR.test(t.charAt(j)) === isAr) j++;
+      var seg = t.slice(i, j);
+      if (isAr) out += esc(seg);
+      else {
+        var m = seg.match(/^(\s*)([\s\S]*?)(\s*)$/);
+        out += esc(m[1]) + (m[2] ? '<bdi dir="ltr">' + esc(m[2]) + '</bdi>' : '') + esc(m[3]);
+      }
+      i = j;
     }
-    return out + esc(t.slice(i));
+    return out;
   }
   function arDigits(n) {
     return String(n == null ? '' : n).replace(/[0-9]/g, function (d) {

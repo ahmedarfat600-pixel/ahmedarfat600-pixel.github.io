@@ -30,7 +30,7 @@
   (function ui(){
     try{
       if (isSec3()) document.body.classList.add('fd-s3');
-      var HREF='/assets/fd-s3-ui.css?v=35';
+      var HREF='/assets/fd-s3-ui.css?v=36';
       var l=document.getElementById('fd-s3-ui');
       if(!l){
         l=document.createElement('link');
