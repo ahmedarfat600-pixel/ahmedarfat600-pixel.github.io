@@ -714,7 +714,8 @@
     "Edmond",
     "sailors"
    ],
-   "file": "ch7-s01"
+   "file": "ch7-s01",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -725,7 +726,8 @@
     "Edmond",
     "smugglers"
    ],
-   "file": "ch7-s02"
+   "file": "ch7-s02",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -735,7 +737,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch7-s03"
+   "file": "ch7-s03",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -745,7 +748,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch7-s04"
+   "file": "ch7-s04",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -756,7 +760,8 @@
     "Edmond",
     "a neighbour"
    ],
-   "file": "ch7-s05"
+   "file": "ch7-s05",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -768,7 +773,8 @@
     "Morrel",
     "clerks"
    ],
-   "file": "ch7-s06"
+   "file": "ch7-s06",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -779,7 +785,8 @@
     "Edmond",
     "nobles"
    ],
-   "file": "ch7-s07"
+   "file": "ch7-s07",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -789,7 +796,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch7-s08"
+   "file": "ch7-s08",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -799,7 +807,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch7-s09"
+   "file": "ch7-s09",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 7,
@@ -809,7 +818,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch7-s10"
+   "file": "ch7-s10",
+   "chapter_title": "Escape to Freedom"
   },
   {
    "chapter": 8,
@@ -982,7 +992,8 @@
     "Danglars",
     "families"
    ],
-   "file": "ch10-s01"
+   "file": "ch10-s01",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -993,7 +1004,8 @@
     "the Count",
     "Caderousse"
    ],
-   "file": "ch10-s02"
+   "file": "ch10-s02",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1005,7 +1017,8 @@
     "Mercédès",
     "guests"
    ],
-   "file": "ch10-s03"
+   "file": "ch10-s03",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1015,7 +1028,8 @@
    "characters": [
     "Parisians"
    ],
-   "file": "ch10-s04"
+   "file": "ch10-s04",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1025,7 +1039,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch10-s05"
+   "file": "ch10-s05",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1036,7 +1051,8 @@
     "the Count",
     "Caderousse"
    ],
-   "file": "ch10-s06"
+   "file": "ch10-s06",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1048,7 +1064,8 @@
     "the Count",
     "guests"
    ],
-   "file": "ch10-s07"
+   "file": "ch10-s07",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1060,7 +1077,8 @@
     "Valentine",
     "his wife"
    ],
-   "file": "ch10-s08"
+   "file": "ch10-s08",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1074,7 +1092,8 @@
     "the Count",
     "officials"
    ],
-   "file": "ch10-s09"
+   "file": "ch10-s09",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1084,7 +1103,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch10-s10"
+   "file": "ch10-s10",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1096,7 +1116,8 @@
     "Valentine",
     "Maximilien"
    ],
-   "file": "ch10-s11"
+   "file": "ch10-s11",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 10,
@@ -1106,7 +1127,8 @@
    "characters": [
     "Parisians"
    ],
-   "file": "ch10-s12"
+   "file": "ch10-s12",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 11,
@@ -1119,7 +1141,7 @@
     "guards"
    ],
    "file": "ch11-s01",
-   "chapter_title": "Justice and Revenge"
+   "chapter_title": "The Fall of the Guilty"
   },
   {
    "chapter": 11,
@@ -1130,7 +1152,7 @@
     "Villefort"
    ],
    "file": "ch11-s02",
-   "chapter_title": "Justice and Revenge"
+   "chapter_title": "The Fall of the Guilty"
   },
   {
    "chapter": 11,
@@ -1142,7 +1164,7 @@
     "the Count"
    ],
    "file": "ch11-s03",
-   "chapter_title": "Justice and Revenge"
+   "chapter_title": "The Fall of the Guilty"
   },
   {
    "chapter": 11,
@@ -1155,7 +1177,7 @@
     "the Count"
    ],
    "file": "ch11-s04",
-   "chapter_title": "Justice and Revenge"
+   "chapter_title": "The Fall of the Guilty"
   },
   {
    "chapter": 11,
@@ -1168,7 +1190,7 @@
     "Albert"
    ],
    "file": "ch11-s05",
-   "chapter_title": "Justice and Revenge"
+   "chapter_title": "The Fall of the Guilty"
   },
   {
    "chapter": 12,
