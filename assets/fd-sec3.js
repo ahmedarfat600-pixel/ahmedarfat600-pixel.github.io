@@ -275,6 +275,7 @@
     ['moasser', '#/sec3/book', 'كتاب المعاصر'],
     ['passages', '#/sec3/passages', 'قطع'],
     ['words', '#/sec3/words', 'كلمات'],
+    ['grammar', '/grammar-sec3.html', 'القواعد'],
     ['games', '#/sec3/games', 'الألعاب'],
     /* the three-page run at the end of units 5 and 6 that the bank skips: a study page and two
        Review-through-the-Exam pages each. Rendered by /review.html from the scan's own JSON. */
