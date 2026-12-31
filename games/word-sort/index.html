@@ -333,7 +333,7 @@ function medalSvg(gold){
 }
 
 /* ---------------- data ---------------- */
-var DATA=[],GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي'};
+var DATA=[],GRADES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',sec3:'ثالثة ثانوي'};
 
 /* ---------------- shared chrome ---------------- */
 function topRow(showScore){
@@ -361,7 +361,7 @@ function menu(){
   var ds=el('div','tiny','هنعرض كلمة من كتابك، وانت اختار: اسم ولا فعل ولا صفة. ٢٠ كلمة في الجولة.');ds.style.textAlign='center';app.appendChild(ds);
   var pg=el('div','pick clay');pg.appendChild(el('div','lbl','أو اختار صفك'));
   var box=el('div','chipgrid');
-  [['prep1','أولى إعدادي'],['prep2','تانية إعدادي'],['prep3','تالتة إعدادي'],['prim6','سنة ستة ابتدائي'],['prim4','رابعة ابتدائي'],['prim5','خامسة ابتدائي']].forEach(function(x){
+  [['prep1','أولى إعدادي'],['prep2','تانية إعدادي'],['prep3','تالتة إعدادي'],['prim6','سنة ستة ابتدائي'],['prim4','رابعة ابتدائي'],['prim5','خامسة ابتدائي'],['sec3','ثالثة ثانوي']].forEach(function(x){
     var b=el('button','ghost',x[1]);b.type='button';
     b.addEventListener('click',function(){snd('tap',.5);pickGrade(x[0])});box.appendChild(b)});
   pg.appendChild(box);app.appendChild(pg);
