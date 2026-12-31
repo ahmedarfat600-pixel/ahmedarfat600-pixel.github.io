@@ -190,3 +190,10 @@ body.fd-s3 .hub-chip .fd-s3-chip-pg{font-size:13px;font-weight:700;color:#2f2a3d
 body.dark.fd-s3 .hub-chip .fd-s3-chip-pg{color:#ffffff}
 body.dark.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{color:#efe9ff}
 body.dark.fd-s3 .fd-s3-secp,body.dark.fd-s3 .fd-s3-rule-pg{color:#e4dcff}
+
+/* The page numbers are set in a face whose Arabic-Indic numerals are distinguishable. In the
+   display face the page uses, ٣ and ٢ are near-identical at 13px - two readers with the right
+   answer in front of them both read ٣٣٥ as ٢٢٠ - so the numerals alone take a plain UI face. */
+body.fd-s3 .fd-s3-chip-pg,body.fd-s3 .fd-s3-lesson-pg,body.fd-s3 .fd-s3-secp,
+body.fd-s3 .fd-s3-setpg,body.fd-s3 .fd-s3-rule-pg{
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;font-variant-numeric:normal}
