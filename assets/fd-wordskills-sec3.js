@@ -36,6 +36,7 @@
     if (!ROWS) { body.appendChild(el('p', 'note', 'بنحمّل…')); return; }
     var mine = ROWS.filter(function (r) { return +r.u === unit; });
     if (!mine.length) { body.appendChild(el('p', 'note', 'الوحدة دي لسه مش متاحة')); return; }
+    body.appendChild(affixBox(unit));
     var order = [], by = {};
     mine.forEach(function (r) { var k = grp(r); if (!by[k]) { by[k] = []; order.push(k); } by[k].push(r); });
     order.forEach(function (k) {
@@ -70,10 +71,48 @@
       body.appendChild(box);
     });
   }
+  /* The book prints a Prefixes & Suffixes table on its word-skills pages. Those tables are read off
+     the printed pages into wordskills-affixes-sec3.json - the book's own word, affix, Function column
+     and example. Nothing is added to them here, and a unit whose tables are not read yet says so
+     rather than showing an empty box. */
+  var AFF = null;
+  function affixBox(u) {
+    var box = el('div', 'sec');
+    var h = el('h2', null, 'السوابق واللواحق — جدول الكتاب');
+    box.appendChild(h);
+    var tables = AFF && AFF.units && AFF.units[String(u)];
+    if (!tables || !tables.length) {
+      box.appendChild(el('p', 'meta', 'جداول الوحدة دي لسه ما اتقرتش من صفحات الكتاب.'));
+      return box;
+    }
+    tables.forEach(function (t) {
+      var cap = el('p', 'meta', 'صفحة ' + ar(t.printed_page) + ' · ' + ar(t.rows.length) + ' كلمة');
+      box.appendChild(cap);
+      var tb = el('table', 'aff');
+      var hr = el('tr');
+      ['Word', 'Prefix / Suffix', 'Function', 'Example'].forEach(function (x) { hr.appendChild(el('th', null, x)); });
+      tb.appendChild(hr);
+      t.rows.forEach(function (r) {
+        var tr = el('tr');
+        var c1 = el('td'); c1.appendChild(ltr(el('span', 'w', r.word))); c1.appendChild(el('span', 'wa', r.word_ar || '')); tr.appendChild(c1);
+        var c2 = el('td'); c2.appendChild(ltr(el('span', 'af', r.affix))); tr.appendChild(c2);
+        var c3 = el('td'); c3.appendChild(el('span', 'fn', r.function_ar || '')); tr.appendChild(c3);
+        var c4 = el('td'); c4.appendChild(ltr(el('span', 'w', r.example))); c4.appendChild(el('span', 'wa', r.example_ar || '')); tr.appendChild(c4);
+        tb.appendChild(tr);
+      });
+      box.appendChild(tb);
+    });
+    return box;
+  }
+
   fetch('/elmoasser-questions-sec3.json?v=' + BUILD, { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       ROWS = (d || []).filter(function (r) { return WANT.test(r.section || ''); });
+      fetch('/wordskills-affixes-sec3.json?v=' + BUILD, { cache: 'force-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (a) { AFF = a; render(); })
+        .catch(function () { AFF = null; });
       if (!ROWS.length) { document.getElementById('body').appendChild(el('p', 'note', 'مفيش محتوى')); return; }
       var units = Object.keys(ROWS.reduce(function (m, r) { m[r.u] = 1; return m; }, {})).sort(function (a, b) { return +a - +b; });
       var row = document.getElementById('units'); row.innerHTML = '';
