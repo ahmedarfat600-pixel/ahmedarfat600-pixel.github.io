@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=5';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=6';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -515,23 +515,56 @@
             body.appendChild(none);
             return;
           }
-          var bySec = {}, sorder = [];
+          /* the book prints a unit lesson by lesson, and inside a lesson its own named tables:
+             Key Vocabulary, Accumulative Vocabulary, Synonyms, Antonyms, Derivatives,
+             Collocations, Verb + Prepositions, Clear the confusion, Definitions, Idioms. The
+             data carries all of it - the lesson in `l`, the table in `section` - so the screen
+             shows the book's own shape instead of one flat grid. */
+          function secName(k) {
+            return String(k || '').replace(/^\s*\d+\s+/, '').trim();
+          }
+          function lessonKey(r) { return String(r.l == null ? '' : r.l).trim(); }
+          var byLes = {}, lorder = [];
           rowsU.forEach(function (r) {
-            var k = String(r.section || '');
-            if (!bySec[k]) { bySec[k] = []; sorder.push(k); }
-            bySec[k].push(r);
+            var k = lessonKey(r);
+            if (!byLes[k]) { byLes[k] = []; lorder.push(k); }
+            byLes[k].push(r);
           });
-          sorder.forEach(function (k) {
-            var hd = el('div', 'hub-h', k);
-            hd.dir = 'auto';
-            body.appendChild(hd);
-            if (isP) {
-              bySec[k].forEach(function (r) { body.appendChild(passCard(r)); });
-            } else {
-              var grid = el('div', 'hub-cards');
-              bySec[k].forEach(function (r) { grid.appendChild(wordCard(r, page)); });
-              body.appendChild(grid);
+          lorder.sort(function (a, b) {
+            var x = parseInt(String(a).replace(/\D.*$/, ''), 10), y = parseInt(String(b).replace(/\D.*$/, ''), 10);
+            if (isNaN(x)) x = 999; if (isNaN(y)) y = 999;
+            return x - y || String(a).localeCompare(String(b));
+          });
+          lorder.forEach(function (lk) {
+            var rowsL = byLes[lk];
+            if (lk && lorder.length > 1) {
+              var lh = el('div', 'fd-s3-lesson');
+              lh.dir = 'rtl';
+              var lg = el('strong', null, 'الدرس ' + ar(String(lk).replace('-', '–')));
+              lh.appendChild(lg);
+              var pg = rowsL.map(function (r) { return r.sb; }).filter(Boolean)[0];
+              if (pg) lh.appendChild(el('span', 'fd-s3-lesson-pg', 'صفحة ' + ar(pg)));
+              body.appendChild(lh);
             }
+            var bySec = {}, sorder = [];
+            rowsL.forEach(function (r) {
+              var k = String(r.section || '');
+              if (!bySec[k]) { bySec[k] = []; sorder.push(k); }
+              bySec[k].push(r);
+            });
+            sorder.forEach(function (k) {
+              var hd = el('div', 'hub-h', secName(k));
+              hd.dir = 'auto';
+              if (bySec[k].length) hd.appendChild(el('span', 'fd-s3-secn', ar(bySec[k].length)));
+              body.appendChild(hd);
+              if (isP) {
+                bySec[k].forEach(function (r) { body.appendChild(passCard(r)); });
+              } else {
+                var grid = el('div', 'hub-cards');
+                bySec[k].forEach(function (r) { grid.appendChild(wordCard(r, page)); });
+                body.appendChild(grid);
+              }
+            });
           });
         }
         if (isP) wordsPromise().then(function () { drawGroup(order[0]); passageAudio(); });
