@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=14';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=15';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -420,8 +420,10 @@
 
     function qCard(r) {
       var wrap = el('div', 'fd-s3-bq');
+      /* the page number is the card's label; the exercise title is printed once, inside the
+         card face - it used to appear in both places and read as sloppy */
       var meta = el('div', 'fd-s3-bqmeta');
-      meta.textContent = [r.section || '', r.sb ? 'صفحة ' + ar(r.sb) : ''].filter(Boolean).join(' · ');
+      meta.textContent = r.sb ? 'صفحة ' + ar(r.sb) : '';
       wrap.appendChild(meta);
       var q = el('div', 'hub-q');
       var line = el('div', 'hub-qline');
