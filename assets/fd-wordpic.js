@@ -96,8 +96,24 @@
         if (!f && fromKey) f = slugKey(k).replace(/ /g, '-') + '.png';
         addPict(folder, k, f);
       });
-      fill();
+      upgrade();
     }).catch(function () {});
+  }
+  /* the manifests arrive after the first paint, so a card may already be showing its emoji
+     fallback by the time its pictogram is known. Drop those fallbacks and fill again. */
+  function upgrade() {
+    var ims = document.querySelectorAll('.hub-card img');
+    for (var i = 0; i < ims.length; i++) {
+      var s = ims[i].getAttribute('src') || '';
+      if (s.indexOf('/emoji/') === 0) {
+        ims[i].removeAttribute('src');
+        ims[i].dataset.fdwpTry = '0';
+        ims[i].dataset.fdwpfail = '';
+        var w = ims[i].closest && ims[i].closest('.hub-card');
+        if (w) { var el2 = w.querySelector('.hub-word'); if (el2) el2.dataset.fdwp = ''; }
+      }
+    }
+    fill();
   }
   function srcList(word) {
     var c = cands(word), out = [], i, k;
@@ -106,16 +122,6 @@
         k = c[i];
         if (k && photos[k] && photos[k].f) { out.push(photos[k].f); break; }
       }
-    }
-    for (i = 0; i < c.length && out.length < 6; i++) {
-      k = String(c[i] || '').trim();
-      if (!k || /[^a-z0-9' -]/i.test(k)) continue;
-      var slug = k.toLowerCase().replace(/\s+/g, '-');
-      for (var g = 0; g < PICT_GRADES.length; g++) {
-        var u = '/img/word-pict/' + PICT_GRADES[g] + '/' + slug + '.png';
-        if (out.indexOf(u) < 0) out.push(u);
-      }
-      if (out.length >= 6) break;
     }
     for (i = 0; i < c.length && out.length < 6; i++) {
       k = slugKey(c[i]);
