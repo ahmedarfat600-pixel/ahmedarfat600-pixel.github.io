@@ -1,8 +1,8 @@
 {
  "grade": "sec3",
  "kind": "illustrations",
- "note": "Licensed pictograms (ARASAAC) for words a photograph does not serve. One subject per pictogram, no text, legible at card size. Licence CC BY-NC-SA 4.0: free for a non-commercial platform, attribution required (Sergio Palao / ARASAAC, Government of Aragon).",
- "count": 76,
+ "note": "Licensed pictograms (ARASAAC) for words a photograph does not serve. Each pictogram checked by eye: one subject, no text, legible at card size. Licence CC BY-NC-SA 4.0 - free for a non-commercial platform, attribution required (Sergio Palao / ARASAAC, Government of Aragon).",
+ "count": 165,
  "entries": {
   "collapse": {
    "file": "collapse.png",
@@ -532,6 +532,629 @@
   "important": {
    "file": "important.png",
    "src": "https://api.arasaac.org/api/pictograms/11470",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "global": {
+   "file": "global.png",
+   "src": "https://api.arasaac.org/api/pictograms/8173",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "large": {
+   "file": "large.png",
+   "src": "https://api.arasaac.org/api/pictograms/4658",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "greenhouse": {
+   "file": "greenhouse.png",
+   "src": "https://api.arasaac.org/api/pictograms/7135",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "melt": {
+   "file": "melt.png",
+   "src": "https://api.arasaac.org/api/pictograms/7011",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "poverty": {
+   "file": "poverty.png",
+   "src": "https://api.arasaac.org/api/pictograms/15519",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "pose": {
+   "file": "pose.png",
+   "src": "https://api.arasaac.org/api/pictograms/25347",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "drones": {
+   "file": "drones.png",
+   "src": "https://api.arasaac.org/api/pictograms/39123",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "ban": {
+   "file": "ban.png",
+   "src": "https://api.arasaac.org/api/pictograms/9022",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "slow": {
+   "file": "slow.png",
+   "src": "https://api.arasaac.org/api/pictograms/4676",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "ice": {
+   "file": "ice.png",
+   "src": "https://api.arasaac.org/api/pictograms/7128",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "man": {
+   "file": "man.png",
+   "src": "https://api.arasaac.org/api/pictograms/4665",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "plastic": {
+   "file": "plastic.png",
+   "src": "https://api.arasaac.org/api/pictograms/10288",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "fast": {
+   "file": "fast.png",
+   "src": "https://api.arasaac.org/api/pictograms/5306",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "hatch": {
+   "file": "hatch.png",
+   "src": "https://api.arasaac.org/api/pictograms/21847",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "heart": {
+   "file": "heart.png",
+   "src": "https://api.arasaac.org/api/pictograms/2715",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "soft": {
+   "file": "soft.png",
+   "src": "https://api.arasaac.org/api/pictograms/4578",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "stormy": {
+   "file": "stormy.png",
+   "src": "https://api.arasaac.org/api/pictograms/2814",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "whisper": {
+   "file": "whisper.png",
+   "src": "https://api.arasaac.org/api/pictograms/9037",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "manufacturing": {
+   "file": "manufacturing.png",
+   "src": "https://api.arasaac.org/api/pictograms/17032",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "open": {
+   "file": "open.png",
+   "src": "https://api.arasaac.org/api/pictograms/4549",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "pocket": {
+   "file": "pocket.png",
+   "src": "https://api.arasaac.org/api/pictograms/6937",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "fields": {
+   "file": "fields.png",
+   "src": "https://api.arasaac.org/api/pictograms/2683",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "income": {
+   "file": "income.png",
+   "src": "https://api.arasaac.org/api/pictograms/36346",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "rainy": {
+   "file": "rainy.png",
+   "src": "https://api.arasaac.org/api/pictograms/2936",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "capture": {
+   "file": "capture.png",
+   "src": "https://api.arasaac.org/api/pictograms/8087",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "guides": {
+   "file": "guides.png",
+   "src": "https://api.arasaac.org/api/pictograms/8993",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "stroll": {
+   "file": "stroll.png",
+   "src": "https://api.arasaac.org/api/pictograms/8651",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "cheerful": {
+   "file": "cheerful.png",
+   "src": "https://api.arasaac.org/api/pictograms/3250",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "boring": {
+   "file": "boring.png",
+   "src": "https://api.arasaac.org/api/pictograms/2245",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "crowd": {
+   "file": "crowd.png",
+   "src": "https://api.arasaac.org/api/pictograms/38445",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "release": {
+   "file": "release.png",
+   "src": "https://api.arasaac.org/api/pictograms/11474",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "greet": {
+   "file": "greet.png",
+   "src": "https://api.arasaac.org/api/pictograms/6610",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "ordered": {
+   "file": "ordered.png",
+   "src": "https://api.arasaac.org/api/pictograms/4707",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "bleach": {
+   "file": "bleach.png",
+   "src": "https://api.arasaac.org/api/pictograms/2997",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "fragile": {
+   "file": "fragile.png",
+   "src": "https://api.arasaac.org/api/pictograms/24061",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "good": {
+   "file": "good.png",
+   "src": "https://api.arasaac.org/api/pictograms/4581",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "old": {
+   "file": "old.png",
+   "src": "https://api.arasaac.org/api/pictograms/4770",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "time": {
+   "file": "time.png",
+   "src": "https://api.arasaac.org/api/pictograms/22631",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "brilliant": {
+   "file": "brilliant.png",
+   "src": "https://api.arasaac.org/api/pictograms/6475",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "coral": {
+   "file": "coral.png",
+   "src": "https://api.arasaac.org/api/pictograms/35269",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "drone": {
+   "file": "drone.png",
+   "src": "https://api.arasaac.org/api/pictograms/39123",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "shelter": {
+   "file": "shelter.png",
+   "src": "https://api.arasaac.org/api/pictograms/11222",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "tasty": {
+   "file": "tasty.png",
+   "src": "https://api.arasaac.org/api/pictograms/32340",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "trap": {
+   "file": "trap.png",
+   "src": "https://api.arasaac.org/api/pictograms/8187",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "conflict": {
+   "file": "conflict.png",
+   "src": "https://api.arasaac.org/api/pictograms/37786",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "prey": {
+   "file": "prey.png",
+   "src": "https://api.arasaac.org/api/pictograms/39190",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "mark": {
+   "file": "mark.png",
+   "src": "https://api.arasaac.org/api/pictograms/5506",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "organ": {
+   "file": "organ.png",
+   "src": "https://api.arasaac.org/api/pictograms/24214",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "literacy": {
+   "file": "literacy.png",
+   "src": "https://api.arasaac.org/api/pictograms/22789",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "field": {
+   "file": "field.png",
+   "src": "https://api.arasaac.org/api/pictograms/2683",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "fix": {
+   "file": "fix.png",
+   "src": "https://api.arasaac.org/api/pictograms/6910",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "green": {
+   "file": "green.png",
+   "src": "https://api.arasaac.org/api/pictograms/4886",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "handle": {
+   "file": "handle.png",
+   "src": "https://api.arasaac.org/api/pictograms/5060",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "review": {
+   "file": "review.png",
+   "src": "https://api.arasaac.org/api/pictograms/19553",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "strength": {
+   "file": "strength.png",
+   "src": "https://api.arasaac.org/api/pictograms/25638",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "smartphone": {
+   "file": "smartphone.png",
+   "src": "https://api.arasaac.org/api/pictograms/25269",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "collect": {
+   "file": "collect.png",
+   "src": "https://api.arasaac.org/api/pictograms/26817",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "guide": {
+   "file": "guide.png",
+   "src": "https://api.arasaac.org/api/pictograms/8993",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "miss": {
+   "file": "miss.png",
+   "src": "https://api.arasaac.org/api/pictograms/22033",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "restore": {
+   "file": "restore.png",
+   "src": "https://api.arasaac.org/api/pictograms/38652",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "alone": {
+   "file": "alone.png",
+   "src": "https://api.arasaac.org/api/pictograms/7253",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "warm": {
+   "file": "warm.png",
+   "src": "https://api.arasaac.org/api/pictograms/8521",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "mess": {
+   "file": "mess.png",
+   "src": "https://api.arasaac.org/api/pictograms/8987",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "quiet": {
+   "file": "quiet.png",
+   "src": "https://api.arasaac.org/api/pictograms/38050",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "disaster": {
+   "file": "disaster.png",
+   "src": "https://api.arasaac.org/api/pictograms/25052",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "inquire": {
+   "file": "inquire.png",
+   "src": "https://api.arasaac.org/api/pictograms/9840",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "direct": {
+   "file": "direct.png",
+   "src": "https://api.arasaac.org/api/pictograms/8991",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "ghost": {
+   "file": "ghost.png",
+   "src": "https://api.arasaac.org/api/pictograms/5469",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "splash": {
+   "file": "splash.png",
+   "src": "https://api.arasaac.org/api/pictograms/26423",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "author": {
+   "file": "author.png",
+   "src": "https://api.arasaac.org/api/pictograms/8565",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "balanced": {
+   "file": "balanced.png",
+   "src": "https://api.arasaac.org/api/pictograms/26825",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "depressed": {
+   "file": "depressed.png",
+   "src": "https://api.arasaac.org/api/pictograms/2606",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "empathy": {
+   "file": "empathy.png",
+   "src": "https://api.arasaac.org/api/pictograms/37232",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "poor": {
+   "file": "poor.png",
+   "src": "https://api.arasaac.org/api/pictograms/4723",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "destroy": {
+   "file": "destroy.png",
+   "src": "https://api.arasaac.org/api/pictograms/25056",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "entertain": {
+   "file": "entertain.png",
+   "src": "https://api.arasaac.org/api/pictograms/8992",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "interact": {
+   "file": "interact.png",
+   "src": "https://api.arasaac.org/api/pictograms/37217",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "suggest": {
+   "file": "suggest.png",
+   "src": "https://api.arasaac.org/api/pictograms/11576",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "atmosphere": {
+   "file": "atmosphere.png",
+   "src": "https://api.arasaac.org/api/pictograms/10289",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "anxious": {
+   "file": "anxious.png",
+   "src": "https://api.arasaac.org/api/pictograms/30484",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "elderly": {
+   "file": "elderly.png",
+   "src": "https://api.arasaac.org/api/pictograms/25796",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "treatment": {
+   "file": "treatment.png",
+   "src": "https://api.arasaac.org/api/pictograms/8163",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "witness": {
+   "file": "witness.png",
+   "src": "https://api.arasaac.org/api/pictograms/12339",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "inattentive": {
+   "file": "inattentive.png",
+   "src": "https://api.arasaac.org/api/pictograms/8551",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "rise": {
+   "file": "rise.png",
+   "src": "https://api.arasaac.org/api/pictograms/6548",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "raise": {
+   "file": "raise.png",
+   "src": "https://api.arasaac.org/api/pictograms/24836",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "audience": {
+   "file": "audience.png",
+   "src": "https://api.arasaac.org/api/pictograms/24783",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "private": {
+   "file": "private.png",
+   "src": "https://api.arasaac.org/api/pictograms/22637",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration"
+  },
+  "balance": {
+   "file": "balance.png",
+   "src": "https://api.arasaac.org/api/pictograms/11256",
    "lic": "CC BY-NC-SA 4.0",
    "by": "Sergio Palao / ARASAAC",
    "kind": "illustration"
