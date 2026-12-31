@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=8';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=9';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -244,7 +244,10 @@
      grades draw it: same element, same classes, same place in the card. كتاب المعاصر is the book
      screen itself, so it is an ordinary link; the other three are routes this layer renders. */
   var SUBS = [['ministry', '#/sec3', 'كتاب الوزارة'],
-    ['moasser', '#/sec3/book', 'كتاب المعاصر'],
+    /* until the book screen is actually drawn inside the app at #/sec3/book, this pill goes to
+       the page that has the book on it: an empty room is worse for a pupil than a page he
+       dislikes. It flips to '#/sec3/book' the moment the in-app screen draws the questions. */
+    ['moasser', '/book.html?g=sec3', 'كتاب المعاصر'],
     ['passages', '#/sec3/passages', 'قطع'],
     ['words', '#/sec3/words', 'كلمات']];
   var TERM_KEY = 'faslna-s3-term';
