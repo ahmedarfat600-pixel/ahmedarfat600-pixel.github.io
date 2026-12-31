@@ -18,7 +18,7 @@
      of the three it is. Read the tail first, or every set collapses into Antonyms. */
   function grp(r) {
     var s = r.section || '';
-    var tail = (/\s[-–—]\s(.+)$/.exec(s) || [])[1] || '';
+    var tail = (/[-–—]\s*(.+)$/.exec(s) || [])[1] || '';
     if (/clear the confusion/i.test(s)) return 'Vocabulary Study — Clear the Confusion';
     if (/deriv/i.test(s)) return 'Vocabulary Study — Derivatives';
     if (/colloc/i.test(s)) return 'Vocabulary Study — Collocations';
@@ -27,7 +27,8 @@
     if (/antonym/i.test(tail)) return 'Definitions, Synonyms & Antonyms — Antonyms';
     if (/synonym/i.test(tail)) return 'Definitions, Synonyms & Antonyms — Synonyms';
     if (/definition/i.test(tail)) return 'Definitions, Synonyms & Antonyms — Definitions';
-    if (/antonym|synonym|definition/i.test(s)) return 'Definitions, Synonyms & Antonyms';
+    /* no tail: the heading is the book's heading, printed as it prints it */
+    if (/antonym|synonym|definition/i.test(s)) return s;
     return s || 'Vocabulary Study';
   }
   function render() {
