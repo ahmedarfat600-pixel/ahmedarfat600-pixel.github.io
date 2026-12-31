@@ -67,6 +67,8 @@
           var raw = String(row.q || row.prompt || '');
           var k = norm(raw);
           if (k && !map[k]) map[k] = why;
+          /* a short prefix key catches the screen's own trimming and punctuation differences */
+          if (k.length > 25 && !map['~' + k.slice(0, 25)]) map['~' + k.slice(0, 25)] = why;
           /* a block row is printed as one prompt but the screen splits it into its numbered
              lines, so each line is a key of its own: a True/False card taken out of a block
              still finds the block's reason. */
@@ -93,7 +95,7 @@
     var g = gradeNow();
     if (!g || !key) return;
     ensure(g).then(function (map) {
-      var why = map[key];
+      var why = map[key] || map['~' + key.slice(0, 25)];
       try { window.__fdWhyLast = { key: key, hit: !!why, size: Object.keys(map).length }; } catch (e) {}
       if (!why) return;
       if (box.querySelector('.fd-why')) return;
