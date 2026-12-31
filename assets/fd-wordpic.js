@@ -118,7 +118,13 @@
   document.addEventListener('click', run, true);
   var root = document.getElementById('root');
   if (root && window.MutationObserver) new MutationObserver(run).observe(root, { childList: true, subtree: true });
-  setTimeout(fill, 500); setTimeout(fill, 1800); setTimeout(fill, 3500); setTimeout(fill, 6000);
+  /* a cold first load draws the cards and then asks for two hundred small SVGs at once; on a
+     phone some of them come back late or as an error, and the card looked empty while the
+     picture was still on its way. Sweep repeatedly for the first few seconds instead of
+     trusting four fixed moments. */
+  setTimeout(fill, 60);
+  for (var k = 0; k < 45; k++) setTimeout(fill, 150 + k * 150);
+  setTimeout(fill, 8000);
   window.FDWordPicAudit = function () {
     var o = { cards: 0, pics: 0 };
     document.querySelectorAll('.hub-card').forEach(function (c) {
