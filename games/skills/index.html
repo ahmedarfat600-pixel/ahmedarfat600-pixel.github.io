@@ -114,7 +114,9 @@ button{font:inherit;color:inherit;cursor:pointer}
     if(mode==='bee') return bee();
     if(i>=TOTAL) return finish();
     i++; qno.textContent=ar(i);
-    var w=POOL[Math.floor(Math.random()*POOL.length)];
+    var src=POOL;
+    if(mode==='scr'){ var one=POOL.filter(function(x){var t=head(x.en);return /^[a-zA-Z]{3,12}$/.test(t)}); if(one.length>20) src=one; }
+    var w=src[Math.floor(Math.random()*src.length)];
     card.innerHTML='';
     var bar=el('div','bar'),fill=el('i');bar.appendChild(fill);card.appendChild(bar);
     var meta=el('div','meta');meta.appendChild(el('span',null,'السؤال '+ar(i)));meta.appendChild(el('span',null,'النقط: '+ar(score)));card.appendChild(meta);
