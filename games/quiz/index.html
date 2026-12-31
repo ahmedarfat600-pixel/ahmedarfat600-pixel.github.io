@@ -39,12 +39,19 @@ button{font:inherit;color:inherit;cursor:pointer}
 .why b{font-weight:800;color:var(--purple-d)}
 .meta{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--mut);font-weight:400}
 .end{text-align:center}
-.end .score{font-size:40px;color:var(--purple-d);line-height:1.1;margin:6px 0}
+.end .score{font-size:34px;color:var(--purple-d);line-height:1.1;margin:6px 0;direction:rtl}
+.wrongs-title{font-size:13.5px;color:var(--mut);font-weight:400;margin:14px 0 6px}
+.wrongs{display:grid;gap:7px;text-align:right}
+.wrong{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:2px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;font-size:15px;text-align:right;width:100%}
+.wrong b{font-family:'Baloo',system-ui,sans-serif;direction:ltr;color:var(--purple-d)}
+.wrong span{color:var(--ink);font-weight:400;font-size:14px}
+.wrong .spk{margin-inline-start:auto;font-size:16px}
+.wrong.has-audio:active{transform:translateY(1px)}
 </style></head><body><div id="app">
 <div class="hdr">
   <a class="iconbtn" href="/#/sec3/games" aria-label="رجوع">›</a>
   <div class="sp"></div>
-  <div class="tally"><span id="qno">١</span><span class="sep">/</span><b id="qtotal">١٠</b></div>
+  <div class="tally"><span id="qno">١</span><span class="sep">من</span><b id="qtotal">١٠</b></div>
 </div>
 <h1 class="title">كويز سريع (زي كاهوت)</h1>
 <p class="subtitle" id="sub">ثالثة ثانوي · كل الصف</p>
@@ -59,7 +66,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   var m=/[?&]g=([a-z0-9]+)/i.exec(location.search||'');
   var grade=(m&&NAMES[m[1].toLowerCase()])?m[1].toLowerCase():'sec3';
   document.getElementById('sub').textContent=NAMES[grade]+' · كل الصف';
-  var TOTAL=10, POOL=[], i=0, score=0, timer=null, left=0;
+  var TOTAL=10, POOL=[], i=0, score=0, timer=null, left=0, wrong=[], AUDIO={};
   var card=document.getElementById('card');
   var qno=document.getElementById('qno'), qtotal=document.getElementById('qtotal');
   qtotal.textContent=ar(TOTAL);
@@ -74,6 +81,11 @@ button{font:inherit;color:inherit;cursor:pointer}
     POOL=clean;
     render();
   }).catch(function(){ card.innerHTML=''; card.appendChild(el('p','subtitle','مش قادر أحمّل كلمات الصف.')); });
+  fetch('/words-audio-'+grade+'.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(m){
+    if(!m) return;
+    Object.keys(m).forEach(function(k){ AUDIO[String(k).toLowerCase()]=m[k]; });
+  }).catch(function(){});
+  function clipFor(en){ return AUDIO[String(en).toLowerCase()]||null }
 
   function buildQuestion(){
     var w=POOL[Math.floor(Math.random()*POOL.length)];
@@ -93,7 +105,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     meta.appendChild(el('span',null,'النقط: '+ar(score))); card.appendChild(meta);
     var stem=el('p','q',q.w.en); card.appendChild(stem);
     var opts=el('div','opts');
-    var letters=['a','b','c','d'];
+    var letters=['A','B','C','D'];
     q.opts.forEach(function(o,n){
       var b=el('button','opt'); b.type='button';
       var lt=el('span','lt',letters[n]); b.appendChild(lt);
@@ -120,7 +132,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       if(txt===q.right) b.className='opt ok';
       else if(b===btn) b.className='opt no';
     });
-    if(choice===q.right){right=true;score++}
+    if(choice===q.right){right=true;score++} else {wrong.push(q.w)}
     var why=el('div','why');
     var b1=el('b',null,q.w.en+' = '+q.right); why.appendChild(b1);
     why.appendChild(document.createTextNode(' — المعنى ده من قائمة كلمات الصف.'));
@@ -134,11 +146,26 @@ button{font:inherit;color:inherit;cursor:pointer}
     card.innerHTML='';
     var box=el('div','end');
     box.appendChild(el('p','subtitle','خلصت الكويز'));
-    box.appendChild(el('div','score',ar(score)+' / '+ar(TOTAL)));
+    box.appendChild(el('div','score',ar(score)+' من '+ar(TOTAL)));
     var msg=score>=8?'ممتاز':score>=5?'كويس، كمّل':'راجع الكلمات وجرب تاني';
     box.appendChild(el('p','subtitle',msg));
+    if(wrong.length){
+      box.appendChild(el('p','wrongs-title','الكلمات اللي غلطت فيها — دوس على أي كلمة تسمعها:'));
+      var list=el('div','wrongs');
+      wrong.forEach(function(w){
+        var clip=clipFor(w.en);
+        var row=el(clip?'wrong has-audio':'wrong');
+        row.appendChild(el('b',null,w.en));
+        row.appendChild(el('span',null,w.ar));
+        if(clip){ row.appendChild(el('span','spk','🔊')); row.addEventListener('click',function(){ try{ new Audio(clip).play() }catch(e){} }); }
+        list.appendChild(row);
+      });
+      box.appendChild(list);
+    } else {
+      box.appendChild(el('p','subtitle','ما فيش ولا كلمة غلط. تمام.'));
+    }
     var again=el('button','btn','جولة جديدة'); again.style.marginTop='12px';
-    again.addEventListener('click',function(){i=0;score=0;render()});
+    again.addEventListener('click',function(){i=0;score=0;wrong=[];render()});
     box.appendChild(again);
     card.appendChild(box);
   }
