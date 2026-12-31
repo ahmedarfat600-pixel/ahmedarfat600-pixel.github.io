@@ -67,7 +67,13 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
   function textFor(c,heading){
     if(!T||!T.items) return null;
     var h=norm(heading);
-    var hit=T.items.filter(function(it){return +it.lesson===+c && norm(it.prompt).indexOf(h)>=0});
+    /* strict: only a passage that IS this scene, i.e. one that opens with the scene's heading.
+       The platform holds one passage per chapter, so a loose "heading appears somewhere in the
+       passage" test would print the whole chapter under every scene - another scene's text. */
+    var hit=T.items.filter(function(it){
+      var p=norm(it.prompt);
+      return +it.lesson===+c && h && (p===h || p.indexOf(h+' ')===0 || p.indexOf(h+'\u2014')===0);
+    });
     if(!hit.length) return null;
     return hit[0];
   }
