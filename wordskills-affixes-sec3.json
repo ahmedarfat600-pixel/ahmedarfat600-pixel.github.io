@@ -1,7 +1,7 @@
 {
  "_source": "El-Moasser 3 Sec 2027 T1 — the book's own Prefixes & Suffixes tables, read off the printed pages",
  "_read": "pages read as images of the printed book; every row below is what the page prints, including the book's Function column in Arabic",
- "_note": "Units 1-3 done (U1 printed 32, 50, 58; U2 printed 81, 99, 107; U3 printed 145). Unit 4 started: printed 179 (Lessons 1 & 2) added from the page image; the rest of unit 4 and units 5-6 are still being read off the book and are not in this file yet - nothing here is inferred or filled in.",
+ "_note": "Units 1-3 done (U1 printed 32, 50, 58; U2 printed 81, 99, 107; U3 printed 145). Unit 4 complete: printed 179, 195, 201 (Lessons 1&2, Lesson 3, Lessons 5&6), read off the page images. Units 5-6 not in this file yet - their table pages are located (PDF 216, 232, 239) but not transcribed. Nothing here is inferred.",
  "units": {
   "1": [
    {
@@ -391,6 +391,72 @@
       "function_ar": "تحول الصفة إلى ظرف",
       "example": "carefully",
       "example_ar": "بحرص / بعناية"
+     }
+    ]
+   },
+   {
+    "printed_page": 195,
+    "rows": [
+     {
+      "word": "interview",
+      "word_ar": "يجري مقابلة",
+      "affix": "-er",
+      "function_ar": "تُضاف للفعل لتكوين اسم الفاعل",
+      "example": "interviewer",
+      "example_ar": "المحاور"
+     },
+     {
+      "word": "full",
+      "word_ar": "كامل",
+      "affix": "-y",
+      "function_ar": "تحول الصفة إلى حال",
+      "example": "fully",
+      "example_ar": "بالكامل"
+     },
+     {
+      "word": "train",
+      "word_ar": "يتدرب",
+      "affix": "-ing",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "training",
+      "example_ar": "تدريب"
+     },
+     {
+      "word": "injure",
+      "word_ar": "يصيب",
+      "affix": "-ed",
+      "function_ar": "تكون الصفة من الفعل",
+      "example": "injured",
+      "example_ar": "مصاب"
+     }
+    ]
+   },
+   {
+    "printed_page": 201,
+    "rows": [
+     {
+      "word": "effective",
+      "word_ar": "فعّال",
+      "affix": "-ly",
+      "function_ar": "تحويل الصفة إلى ظرف",
+      "example": "effectively",
+      "example_ar": "بفعالية"
+     },
+     {
+      "word": "worry",
+      "word_ar": "قلق / يقلق",
+      "affix": "-ed",
+      "function_ar": "تحول الفعل / الاسم إلى صفة",
+      "example": "worried",
+      "example_ar": "قلق"
+     },
+     {
+      "word": "stress",
+      "word_ar": "ضغط",
+      "affix": "-ed",
+      "function_ar": "تحول الفعل / الاسم إلى صفة",
+      "example": "stressed",
+      "example_ar": "متوتر / مشغوط"
      }
     ]
    }
