@@ -138,7 +138,7 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { photos = d; fill(); } })
     .catch(function () {});
-  fetch('/word-icons.json?v=6', { cache: 'force-cache' })
+  fetch('/word-icons.json?v=7', { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
     .catch(function () {});
