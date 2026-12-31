@@ -33,6 +33,10 @@
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
         l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=21';
+      } else if (l.getAttribute('href') !== '/assets/fd-s3-ui.css?v=21') {
+        /* a tab that has been open across a deploy keeps the sheet it first asked for, so a new
+           rule never reached it; point it at the current one */
+        l.setAttribute('href', '/assets/fd-s3-ui.css?v=21');
         document.head.appendChild(l);
       }
     }catch(e){}
