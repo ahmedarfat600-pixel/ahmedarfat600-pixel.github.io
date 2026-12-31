@@ -15,6 +15,22 @@
     prep1: '/words-prep1.json', prep2: '/words-prep2.json', prep3: '/words-prep3.json',
     sec3: '/elmoasser-words-sec3.json?v=7'
   };
+  function say(t) {
+    try { if (window.fdSay && window.fdSay(t)) return; } catch (e) {}
+    try { var u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; u.rate = 0.9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {}
+  }
+  function styles() {
+    if (document.getElementById('fdwf-css')) return;
+    var st = document.createElement('style'); st.id = 'fdwf-css';
+    st.textContent = '#fd-words-full{padding:6px 10px 90px}'
+      + '#fd-words-full .fdwf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}'
+      + '#fd-words-full .fdwf-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;'
+      + 'min-height:86px;padding:10px 8px;border-radius:16px;border:1px solid var(--fd-line-soft,rgba(108,75,216,.18));'
+      + 'background:var(--fd-card,#fff);box-shadow:0 3px 0 rgba(108,75,216,.10);font:inherit;cursor:pointer}'
+      + '#fd-words-full .fdwf-card b{font-size:15px;line-height:1.25;color:var(--fd-purple-d,#4B2E9B);word-break:break-word}'
+      + '#fd-words-full .fdwf-card span{font-size:13px;line-height:1.3;color:var(--fd-mut,#6b6480);text-align:center}';
+    document.head.appendChild(st);
+  }
   var CACHE = {}, BUILT = {};
   function route() { var m = /^#\/(prim[1-6]|prep[1-3]|sec3)\/words\/?$/.exec(location.hash || ''); return m ? m[1] : null; }
   function rowsOf(d) {
@@ -37,6 +53,7 @@
   function build(grade) {
     var host = document.getElementById('fd-words-full');
     if (!host) { host = document.createElement('section'); host.id = 'fd-words-full'; }
+    styles();
     var body = document.getElementById('root') || document.body;
     body.appendChild(host);
     var fileRows = CACHE[grade] || [];
@@ -56,17 +73,17 @@
     note.textContent = 'الفهرس الكامل: كلمات الكتاب كلها، ومعاها اللي ظاهر فوق. دوس على الوحدة تفلتر.';
     host.appendChild(note);
     var chips = document.createElement('div'); chips.className = 'hub-chips';
-    var grid = document.createElement('div'); grid.className = 'hub-cards';
+    var grid = document.createElement('div'); grid.className = 'fdwf-grid';
     var cur = '';
     function draw() {
       grid.innerHTML = '';
       all.filter(function (r) { return !cur || r.u === cur; }).forEach(function (r) {
-        var card = document.createElement('div'); card.className = 'hub-card hub-blue';
-        var face = document.createElement('div'); face.className = 'hub-card-face';
+        var card = document.createElement('button'); card.type = 'button'; card.className = 'fdwf-card';
         var b = document.createElement('b'); b.dir = 'ltr'; b.textContent = stripPos(r.w);
-        face.appendChild(b);
-        if (r.ar) { var m = document.createElement('span'); m.dir = 'auto'; m.textContent = r.ar; face.appendChild(m); }
-        card.appendChild(face); grid.appendChild(card);
+        card.appendChild(b);
+        if (r.ar) { var m = document.createElement('span'); m.dir = 'auto'; m.textContent = r.ar; card.appendChild(m); }
+        card.addEventListener('click', function () { say(stripPos(r.w)); });
+        grid.appendChild(card);
       });
     }
     function chip(label, val) {
