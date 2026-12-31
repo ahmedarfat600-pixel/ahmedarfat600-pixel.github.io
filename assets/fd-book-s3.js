@@ -23,11 +23,35 @@
       li.classList.add('fd-opt');
     }
   }
+  /* the platform writes its numbers in Arabic-Indic digits; this page printed them in Latin.
+     Only the page's own chrome is converted - the question stems and the options keep their
+     Latin digits, because they are English text. */
+  function digits() {
+    var sel = '.sum,.chips,.ctl,header,.tabs,.meta';
+    var nodes = document.querySelectorAll(sel);
+    for (var i = 0; i < nodes.length; i++) {
+      var w = document.createTreeWalker(nodes[i], NodeFilter.SHOW_TEXT, null);
+      var n;
+      while ((n = w.nextNode())) {
+        var t = n.nodeValue;
+        if (!t || !/[0-9]/.test(t)) continue;
+        var v = t.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+        if (v !== t) n.nodeValue = v;
+      }
+    }
+    var opts = document.querySelectorAll('#pgsel option');
+    for (var j = 0; j < opts.length; j++) {
+      var o = opts[j];
+      if (o.dataset.fdar) continue;
+      o.textContent = o.textContent.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+      o.dataset.fdar = '1';
+    }
+  }
   var t = null;
-  function run() { clearTimeout(t); t = setTimeout(tidy, 80); }
+  function run() { clearTimeout(t); t = setTimeout(function () { tidy(); digits(); }, 80); }
   document.addEventListener('DOMContentLoaded', run);
   window.addEventListener('hashchange', run);
   document.addEventListener('click', run, true);
   if (window.MutationObserver) new MutationObserver(run).observe(document.body, { childList: true, subtree: true });
-  setTimeout(run, 300); setTimeout(run, 1500); setTimeout(run, 4000);
+  setTimeout(run, 300); setTimeout(run, 1500); setTimeout(run, 4000); setTimeout(run, 8000);
 })();
