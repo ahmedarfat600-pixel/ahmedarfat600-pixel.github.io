@@ -1,0 +1,516 @@
+{
+ "novel": "The Count of Monte Cristo",
+ "chapters": 6,
+ "source": "ministry student book, English for Secondary Three (general) 2026/2027, Term 1, printed pages 5-40",
+ "note": "Text verbatim from the printed pages: running heads and page numbers removed, line breaks joined. Nothing summarised, shortened or corrected.",
+ "word_total": 6415,
+ "blocks": [
+  {
+   "id": "C1-01",
+   "chapter": 1,
+   "heading": "A Young Sailor’s Fortune",
+   "printed_pages": "5-9",
+   "words": 751,
+   "scene_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Edmond Dantès stood proudly at the front of the ship Pharaon as it entered the port of Marseille. The wind pushed the sails, the sea sparkled in the sunlight, and sailors hurried across the deck. For Edmond, this was not just another journey; it was the beginning of a new life. He was only nineteen years old, but already the first mate of one of the finest ships of his company. His heart was full of hope and dreams, for he carried good news for both his employer and his family. The Pharaon had sailed from Smyrna, then stopped in Naples, and was finally returning to Marseille. On the voyage, the ship’s captain had fallen gravely ill. Edmond, young and ambitious, had taken command. He navigated storms, negotiated with traders, and brought the ship safely home with its cargo untouched. His skill and bravery impressed everyone on board. Even the old sailors, who at first had doubted him, now spoke of him with respect. As the ship neared the dock, a small crowd gathered to welcome it. Merchants, port workers, and families waited impatiently. Edmond felt his heart beat faster, for among the crowd stood the two people he loved most: his father, an old man who had given everything for his son, and Mercédès, the beautiful young woman who was promised to him. The ship anchored, and Edmond gave sharp, confident orders. “Lower the sails! Prepare the ropes! Secure the cargo!” His voice carried across the deck, and the sailors obeyed with speed. When the gangplank was lowered, Edmond ran down, eager to embrace his father and Mercédès. His father held him tightly, tears in his eyes. Mercédès smiled, her dark hair shining in the sunlight, her eyes full of love. “Edmond,” she whispered, “you are safe. I prayed for you every day.” “I am safe, and more than that,” Edmond replied. “I bring good news. The captain has died, but the owner, Monsieur Morrel, has promised to make me captain of the Pharaon. At nineteen, I shall have my own command!” His father’s hands trembled as he held him. “Captain! My son, you make me proud. Your mother would have been proud too.” Mercédès lowered her eyes modestly, though joy filled her heart. To be the wife of a captain meant security and honor. She dreamed of a small home near the sea, children playing by the shore, and a future bright with happiness. Monsieur Morrel soon appeared, a wealthy merchant with a kind smile. He greeted Edmond warmly and confirmed the promise. “You have shown courage and wisdom beyond your years. The Pharaon is yours to command, Edmond. Serve me faithfully, and you shall rise even higher.” The crowd cheered, and Edmond felt as if the whole world celebrated with him. Yet, while most smiled, not every face was full of joy. Hidden among the crowd was Fernand Mondego, a fisherman from Catalonia. He stood silently, his fists clenched, his eyes burning with jealousy. For Fernand loved Mercédès too, and he had long dreamed of marrying her. But she had chosen Edmond, and Fernand’s heart was filled with anger and envy. Another man, Danglars, the ship’s purser, also looked at Edmond with bitterness. During the voyage, Edmond had been promoted above him, and Danglars could not forgive this humiliation. To see a nineteen-year-old boy given the command of the Pharaon was, for him, an insult. His lips curled into a thin smile as he muttered to himself, “Captain Dantès… we shall see how long that lasts.” Unaware of the hatred growing around him, Edmond walked proudly through the streets of Marseille with his father and Mercédès at his side. They visited his father’s small home, where Edmond discovered a painful truth: his father had lived in poverty while he was away. Out of duty, the old man had repaid a debt of money that Edmond owed to a neighbor, leaving himself almost nothing to eat. Edmond was heartbroken, but he quickly gave his father all the wages he had earned. “From now on, you will want for nothing,” he promised. The evening brought more joy. Edmond and Mercédès walked along the shore, speaking of their future. The sea breeze touched their faces, and the horizon seemed to promise endless possibilities. They planned to marry as soon as possible. Mercédès leaned on Edmond’s arm and whispered, “I wish this happiness could last forever.” “It will,” Edmond answered confidently. “Nothing can take it from us.” But fate had other plans."
+  },
+  {
+   "id": "C1-02",
+   "chapter": 1,
+   "heading": "The Seeds of Betrayal",
+   "printed_pages": "9-10",
+   "words": 233,
+   "scene_numbers": [
+    7,
+    8,
+    9
+   ],
+   "text": "While Edmond celebrated, Danglars and Fernand met secretly in a dark tavern. They spoke in low voices, their words heavy with malice. “Edmond has everything,” Fernand hissed. “Mercédès, success, the captaincy. While I—who has loved her since childhood—am left with nothing.” “And I,” said Danglars, “should be purser, second only to the captain. Instead, this boy takes the command, and I am forced to serve under him. His good fortune is insufferable.” The two men drank coffee, their eyes filled with hatred. It was then that Danglars suggested a plan. “What if Edmond were accused of being a traitor? What if someone wrote a letter to the authorities, claiming he carries messages from Napoleon’s supporters?” Fernand’s eyes lit with cruel hope. “If he is arrested, he will lose Mercédès. She will be mine.” “Exactly,” Danglars agreed. “And I shall have my revenge. He will never be captain if he is in prison.” That night, with careful handwriting, Danglars composed a letter. It accused Edmond Dantès of carrying a secret letter from Napoleon Bonaparte to his followers in Paris. The accusation was false, but it was dangerous. The government feared Napoleon, who had been exiled but still had many loyal supporters. To be suspected of helping him was enough to destroy a man’s life. When the letter was finished, Fernand delivered it to the local prosecutor. With that single act, Edmond’s future was poisoned."
+  },
+  {
+   "id": "C1-03",
+   "chapter": 1,
+   "heading": "Celebration and Shadows",
+   "printed_pages": "10-11",
+   "words": 152,
+   "scene_numbers": [
+    10,
+    11
+   ],
+   "text": "The next day, Edmond’s friends gathered for his betrothal feast. Laughter filled the air, music played, and tables were heavy with food and drinks. Mercédès wore a simple white dress, her face glowing with happiness. Cheers answered him, and for a moment, all seemed perfect. But outside, in the shadows, soldiers approached. At the height of the celebration, the door opened, and an officer entered with cold authority. “Edmond Dantès?” he asked. “Yes,” Edmond replied, surprised. “You are under arrest by order of the king’s prosecutor.” The room fell silent. Mercédès gasped, Edmond’s father trembled, and Edmond himself stood frozen with shock. He had done nothing wrong, yet strong hands seized him and led him away. The feast ended in confusion and sorrow. Mercédès cried out, “There must be a mistake! Edmond is innocent!” But her words were useless. The trap had closed, and Edmond’s bright future was already slipping into darkness."
+  },
+  {
+   "id": "C2-04",
+   "chapter": 2,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "12",
+   "words": 139,
+   "scene_numbers": [
+    1
+   ],
+   "text": "The celebration of Edmond Dantès’s betrothal had ended in shock and silence. The music had stopped, the sweets had turned bitter in the mouths of the guests, and Mercédès’s white dress, once a symbol of joy, now seemed like a garment of mourning. Edmond had been taken away by soldiers, accused of crimes he did not even understand. Mercédès clung to Edmond’s father, her face pale and wet with tears. “They cannot keep him,” she whispered. “Edmond is innocent. Everyone knows it.” The old man nodded, though his hands trembled. “Yes, child, but envy is a cruel enemy. I fear something dark has been planned.” Indeed, outside the walls of their humble home, two men congratulated themselves in secret: Danglars and Fernand. They had succeeded in their scheme, and now they waited for the storm to destroy their rival."
+  },
+  {
+   "id": "C2-05",
+   "chapter": 2,
+   "heading": "The Letter of Betrayal",
+   "printed_pages": "12-14",
+   "words": 132,
+   "scene_numbers": [
+    3
+   ],
+   "text": "The false letter, written by Danglars and delivered by Fernand, had been placed into the hands of Gérard de Ville fort, the deputy prosecutor of Marseille. Ville fort was a young man of ambition, eager to rise in government. He read the accusation carefully: Edmond Dantès, sailor of the ship Pharaon, carries a letter from Napoleon Bonaparte to his supporters in Paris. At once, Ville fort’s face darkened. Though many such letters had been rumored, this one carried danger. The country was ruled by King Louis XVIII, restored to the throne after Napoleon’s defeat. Any hint of Bonapartist activity was treated as treason. To protect the king, men had been executed for far less. “Bring this Edmond Dantès before me,” Ville fort ordered. “We shall see what truth lies behind his smile.”"
+  },
+  {
+   "id": "C2-06",
+   "chapter": 2,
+   "heading": "Interrogation",
+   "printed_pages": "14-15",
+   "words": 355,
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "text": "Edmond was taken into a cold, stone room. His hands were bound, but his spirit was unbroken. He stood tall before the deputy prosecutor, confused but not afraid. “Monsieur Dantès,” Ville fort began, “you are accused of carrying a letter from the exiled Emperor Napoleon to his supporters in Paris. What say you?” Edmond’s eyes widened with astonishment. “A letter? Yes, I was given a letter on the island of Elba by the dying captain of my ship. He begged me to deliver it, and I promised. I did not even read it. It was an act of duty, nothing more.” Ville fort leaned forward, his eyes sharp. “Do you know to whom this letter was addressed?” “No, monsieur,” Edmond said honestly. “I only know it was to be delivered in Paris. I wished only to keep my word to my captain. I am a sailor, not a politician.” The sincerity in Edmond’s voice would have touched any fairhearted judge. But Ville fort’s ambition clouded his sense of justice. For when he broke the seal and read the letter, he discovered a terrible truth: it was addressed to a Bonapartist leader—his own father. If the letter became public, Ville fort’s family name would be ruined, and his career destroyed. His heart pounded as he faced the young sailor. Here was a man innocent of plotting, yet carrying evidence that could bring shame upon him. “You admit to carrying this letter?” Ville fort demanded. “Yes,” Edmond replied. “But I swear to you, I had no idea of its contents. I would gladly burn it if it causes harm.” Ville fort studied Edmond for a long moment. He saw the honesty, the innocence, the youth. Part of him longed to release the boy and clear his name, but his ambition refused. Ville fort’s voice grew cold. “Edmond Dantès, you have confessed to carrying a letter from the enemy of the king. For this, you are guilty of treason. Guards, take him to the Château d’If.” “No!” Edmond cried. “I am innocent! Please, listen to me—” But his words were drowned by the clanging of the prison doors."
+  },
+  {
+   "id": "C2-07",
+   "chapter": 2,
+   "heading": "Reactions in Marseille",
+   "printed_pages": "15-17",
+   "words": 196,
+   "scene_numbers": [
+    9,
+    10
+   ],
+   "text": "When the news spread that Edmond had been imprisoned, shock and disbelief filled Marseille. Mercédès refused to believe it. She went from door to door, pleading with officials, crying out that Edmond was no traitor. “He knows only ships, sails, and the sea.” she said desperately. But her cries fell on deaf ears. The government was afraid of Napoleon’s return, and any man accused of serving him was guilty in their eyes. Edmond’s father grew weaker with grief. He had only his son in the world, and now even that comfort had been torn from him. He sat for hours by the window, staring at the sea, whispering Edmond’s name. Meanwhile, Danglars and Fernand celebrated quietly. Danglars smiled to himself, imagining the Pharaon under his influence now that Edmond was gone. Fernand, though, cared only for Mercédès. He visited her daily, pretending to comfort her, but secretly hoping her despair would push her into his arms. Yet each time, Mercédès turned away, her loyalty to Edmond unshaken. “I will wait for him,” she said firmly. “If he is in prison for a hundred years, still I will wait.” Her words cut Fernand’s heart like a knife."
+  },
+  {
+   "id": "C2-08",
+   "chapter": 2,
+   "heading": "Ville fort’s Secret",
+   "printed_pages": "17",
+   "words": 108,
+   "scene_numbers": [
+    6
+   ],
+   "text": "Late at night, Ville fort sat in his study, the letter spread before him. His hands shook as he read his father’s name once again. If the king discovered that Gérard de Ville fort’s father was a traitor, all his dreams of power would collapse. His fiancée’s family was royalist, his own career depended on loyalty to the crown. Everything he had worked for could vanish in an instant. “I must destroy this letter,” Ville fort muttered. With cold determination, he threw the letter into the fire. The flames consumed the paper, turning it into ash. Then he whispered, “Farewell, Edmond Dantès. You are sacrificed for my future.”"
+  },
+  {
+   "id": "C2-09",
+   "chapter": 2,
+   "heading": "The Journey to the Château d’If",
+   "printed_pages": "17-18",
+   "words": 167,
+   "scene_numbers": [
+    7,
+    8
+   ],
+   "text": "At dawn, soldiers dragged Edmond from his cell. Shackled and pale, he was pushed into a small boat that carried him across the waters of Marseille. He looked desperately at the city—the port where he had dreamed of being captain, the house where his father waited, the streets where he had walked with Mercédès. Every sight pierced his heart like a blade. “Where are you taking me?” he cried. “To the Château d’If,” one guard replied grimly. Edmond’s blood turned cold. The Château d’If was a fortressprison built on a rocky island, infamous for housing traitors and prisoners. Few who entered its gates ever returned. As the boat approached the dark stone walls rising from the sea, Edmond’s spirit sank. He stretched out his hands toward the city, shouting, “Mercédès! Father! Help me!” But no voice answered, only the crash of the waves against the rocks. As the iron doors shut, he felt the world of freedom and love slip away, leaving only hollow pain within him.”"
+  },
+  {
+   "id": "C2-10",
+   "chapter": 2,
+   "heading": "The Plot Completed",
+   "printed_pages": "18",
+   "words": 71,
+   "scene_numbers": [
+    11
+   ],
+   "text": "Back in Marseille, Fernand and Danglars exchanged satisfied glances. “Dantès is gone,” Danglars said quietly. “The sea has swallowed him, though he lives still.” Fernand nodded, his eyes fixed on Mercédès from a distance. “Yes, gone. And now she will be mine.” But deep in his heart, he knew the truth: though Edmond was imprisoned, his spirit lived on in the heart of Mercédès, and no chains could break that bond."
+  },
+  {
+   "id": "C3-11",
+   "chapter": 3,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "19",
+   "words": 78,
+   "scene_numbers": [
+    1
+   ],
+   "text": "The night of Edmond Dantès’s arrest remained etched in the memory of all who had gathered to celebrate his betrothal. What should have been the happiest evening of his young life had become a nightmare. The music had stopped, the laughter had died, and soldiers had led him away as though he were a criminal. The faces of his father and Mercédès, full of terror and disbelief, haunted him as he sat alone in his cold prison cell."
+  },
+  {
+   "id": "C3-12",
+   "chapter": 3,
+   "heading": "Shadows of Conspiracy",
+   "printed_pages": "19",
+   "words": 110,
+   "scene_numbers": [
+    2
+   ],
+   "text": "Long before the soldiers had arrived, betrayal had already taken root. Danglars, the purser of the Pharaon, and Fernand, the jealous fisherman who desired Mercédès, had finished their treacherous letter of denunciation. Together they accused Edmond of being a traitor, secretly plotting against the country. They had written with clever words, just enough truth to make the lie seem real. Edmond had indeed received a letter on the island of Elba, and he had promised his dying captain to deliver it. That innocent act of loyalty became twisted into proof of treason. When the soldiers entered the feast, Edmond had no idea of the invisible web already closing around him."
+  },
+  {
+   "id": "C3-13",
+   "chapter": 3,
+   "heading": "The Interrogation",
+   "printed_pages": "20",
+   "words": 183,
+   "scene_numbers": [
+    3,
+    4
+   ],
+   "text": "In the office of Gérard de Ville fort, deputy prosecutor of Marseille, Edmond tried to explain himself. His voice was steady at first, confident in his innocence. “I am loyal to the king,” he said. “I have never spoken with enemies”. I am a sailor, monsieur, nothing more. I only carried out the final wish of my captain.” Ville fort, however, was torn between duty and ambition. In his hand lay the very letter that condemned not only Edmond but also Ville fort’s own father. If the letter were revealed, his career would collapse, his future destroyed. “You admit to carrying this letter?” Ville fort pressed. “Yes,” Edmond answered honestly, “but I did not know what it contained. I swear it, monsieur.” Ville fort burned the letter in secret, protecting himself, but condemned Edmond aloud. “By your own confession, you carried a message from the enemy of the king. That is treason.” Edmond’s heart froze. “But I am innocent!” he cried. “Perhaps,” Ville fort replied coldly. “But the law does not ask for innocence. It asks for proof. And the proof condemns you.”"
+  },
+  {
+   "id": "C3-14",
+   "chapter": 3,
+   "heading": "The Arrest Confirmed",
+   "printed_pages": "20-21",
+   "words": 123,
+   "scene_numbers": [
+    5,
+    6
+   ],
+   "text": "Back in Marseille, word spread quickly that Edmond had been taken to the Château d’If. People whispered his name in markets and taverns. Some pitied him, but others shrugged, saying, “Where there is smoke, there is fire.” Only those who truly loved him—his father, Mercédès, and Monsieur Morrel—refused to believe the accusations. Mercédès, desperate, went to every official she could reach. “Edmond is no traitor,” she pleaded. “His only love is the sea.” But her words met closed doors and deaf ears. No one dared question the orders of the prosecutor. Morrel, Edmond’s employer, went personally to the authorities, offering his word as a man of honor that Edmond was loyal. Yet even his respected voice carried no weight against the written denunciation."
+  },
+  {
+   "id": "C3-15",
+   "chapter": 3,
+   "heading": "Enemies in the Shadows",
+   "printed_pages": "21",
+   "words": 144,
+   "scene_numbers": [
+    7
+   ],
+   "text": "While the innocent fought for Edmond, his enemies quietly rejoiced. Danglars, relieved to see the young sailor removed from command, already dreamed of power within the company. “With Dantès gone, I can shape the future of the Pharaon as I please,” he thought. Fernand, meanwhile, turned his eyes to Mercédès. He visited her often, pretending to be her comfort. “I know you suffer,” he told her softly. “But Edmond is gone. They will not free him. You must not waste your youth in waiting.” But Mercédès shook her head, her eyes filled with fire. “I belong to Edmond. Until the day he returns, I will not listen to another.” Her loyalty stabbed Fernand with pain, but also fed his anger. “Then let him rot in the Château d’If,” he muttered to himself. “One day you will have no choice but to turn to me.”"
+  },
+  {
+   "id": "C3-16",
+   "chapter": 3,
+   "heading": "Life Behind Bars",
+   "printed_pages": "21-22",
+   "words": 251,
+   "scene_numbers": [
+    8,
+    9
+   ],
+   "text": "In the Château d’If, Edmond experienced the slow death of hope. The prison was a fortress of stone, standing on a lonely island, its windows barred and its corridors damp with sea air. When Edmond first arrived, he begged for mercy. “There is a mistake,” he cried to the jailer. “I am innocent!” The jailer laughed cruelly. “All here say the same, young man. Yet they remain.” Edmond was dragged through a long corridor lit only by torches. The smell of salt and mildew clung to the air. Guards mocked him as they pushed him into a narrow cell with a straw bed, a broken jug for water, and walls damp with cold. “This is your palace, captain,” one guard sneered. Edmond’s heart sank. The word “captain,” once a promise of honor, now sounded like an insult. He collapsed on the straw, covering his face with his hands. In a single day he had lost his freedom, his father, his love, and his future. He cried out to the heavens, “Why am I here? What crime have I committed?” But the stones gave no answer. Days passed into weeks, weeks into months. Edmond’s youthful energy drained away, replaced by despair. He counted the stones in his cell, traced patterns in the cracks of the wall, and listened endlessly to the sea pounding against the rocks outside. At times he shouted his innocence into the darkness, but no one listened. His only visitors were the guards who brought him bread and water."
+  },
+  {
+   "id": "C3-17",
+   "chapter": 3,
+   "heading": "The Suffering of His Father",
+   "printed_pages": "22",
+   "words": 93,
+   "scene_numbers": [
+    10
+   ],
+   "text": "Back in Marseille, Edmond’s father grew weaker each day. Without his son’s support, the old man fell into poverty and despair. He refused food, his only comfort the memory of Edmond’s voice. Morrel, kind-hearted and loyal, tried to help him, but grief was stronger than charity. “Your son is innocent,” Morrel told him. “I swear to you, I will not abandon him.” The old man squeezed his hand weakly. “Tell him… tell my Edmond… that I loved him.” Soon after, his frail heart gave out, and he died alone, whispering his son’s name."
+  },
+  {
+   "id": "C3-18",
+   "chapter": 3,
+   "heading": "Mercédès’s Despair",
+   "printed_pages": "24",
+   "words": 72,
+   "scene_numbers": [
+    11
+   ],
+   "text": "For Mercédès, each day without Edmond was torture. She waited at the shore, gazing at the island prison across the water, as if her eyes could pierce the walls and reach him. She prayed constantly for his return, refusing every suggestion that she should forget him. Her beauty and loyalty only increased Fernand’s obsession. He promised himself that if Edmond never returned, Mercédès would one day be his, no matter the cost."
+  },
+  {
+   "id": "C3-19",
+   "chapter": 3,
+   "heading": "Ville fort’s Ambition",
+   "printed_pages": "24",
+   "words": 60,
+   "scene_numbers": [
+    12
+   ],
+   "text": "Meanwhile, Gérard de Ville fort enjoyed the rewards of his betrayal. By sending Edmond to prison and destroying the letter, he had secured his position with the royalists. He was praised for his vigilance, promoted for his loyalty, and prepared for marriage into a powerful family. Yet sometimes, late at night, he dreamed of Edmond’s face— honest, confused, and pleading."
+  },
+  {
+   "id": "C4-20",
+   "chapter": 4,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "25",
+   "words": 77,
+   "scene_numbers": [
+    1
+   ],
+   "text": "The Château d’If stood like a dark sentinel in the middle of the sea. Its heavy walls rose from the rocks, defying both waves and storms. To sailors it was a dreaded sight, for they knew it as a place of despair, where prisoners disappeared into silence and rarely returned. For Edmond Dantès, this fortress became his world. The iron gates had swallowed him, and now only damp stone and the sound of the sea surrounded him."
+  },
+  {
+   "id": "C4-21",
+   "chapter": 4,
+   "heading": "Days Without Hope",
+   "printed_pages": "25-26",
+   "words": 157,
+   "scene_numbers": [
+    2,
+    3
+   ],
+   "text": "Time lost its meaning inside the prison. Day and night blended together, marked only by the arrival of stale bread and dirty water. Edmond counted the stones in his cell, traced the cracks with his fingers, and tried to measure time by the thin ray of light that slipped through the tiny window high above. At first, he dreamed of rescue. He imagined that Monsieur Morrel would save him, that Mercédès would plead for him, that Ville fort would confess his mistake. But weeks turned into months, and no one came. The silence of the prison began to crush his spirit. He shouted his innocence until his voice broke, but the guards only laughed. Sometimes they answered with cruel jokes: “Yes, yes, everyone here is innocent!” Hunger gnawed at him, loneliness consumed him, and despair whispered dark thoughts into his ear. “Perhaps it is better to die,” he told himself. He considered starving himself, ending his pain."
+  },
+  {
+   "id": "C4-22",
+   "chapter": 4,
+   "heading": "A Flicker of Life",
+   "printed_pages": "26",
+   "words": 99,
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "text": "One evening, as Edmond lay in hopeless silence, he heard it again: a faint, steady scratching sound. It seemed to come from beneath the floor, like claws against stone. At first, he thought it was rats, but the rhythm was too deliberate. Edmond pressed his ear to the floor. The sound grew clearer. Someone was digging. His heart leapt. He tapped lightly on the stone with a piece of broken jug. The scratching stopped, then resumed more quickly, as if in answer. Edmond cried out with joy. He was not alone! From that moment, hope returned to his soul."
+  },
+  {
+   "id": "C4-23",
+   "chapter": 4,
+   "heading": "The Neighbor",
+   "printed_pages": "26",
+   "words": 116,
+   "scene_numbers": [
+    6,
+    7
+   ],
+   "text": "Night after night, Edmond listened to the mysterious digging. Slowly, patiently, he began to loosen the stones in his own cell to help. He tore at the walls with his bare hands, using iron nails from his bed as tools. His fingers bled, but he felt alive again. After weeks of effort, a small tunnel opened, and through the dust and darkness Edmond saw another human face. It was lined with age and wisdom, the eyes bright with intelligence. “Who are you?” Edmond whispered. “I am Abbé Faria,” the man replied in a low voice. “A prisoner, like you.” The two men reached out their hands and clasped them tightly. In that moment, Edmond felt reborn."
+  },
+  {
+   "id": "C4-24",
+   "chapter": 4,
+   "heading": "Abbé Faria",
+   "printed_pages": "28",
+   "words": 230,
+   "scene_numbers": [
+    8
+   ],
+   "text": "The old man explained how he had spent years trying to dig an escape tunnel. He had miscalculated and arrived at Edmond’s cell instead of the outer wall. Yet he did not regret it, for now he had a companion. Abbé Faria had been imprisoned for political reasons. He had served princes, kings, and ministers, but his intelligence made him dangerous to powerful enemies. Yet instead of losing hope, the priest had turned his prison into a school. He had written books in his memory, solved problems in his head, and taught himself new sciences by sheer thought. “You see, my son,” he told Edmond, “a man may lose his freedom, but he must never lose his mind. That is the true prison.” Edmond listened with awe. He had been a sailor, skilled at reading the winds and the waves, but untrained in books. Now, locked in darkness, he found a teacher who could open doors in his mind wider than the ocean itself. Edmond’s heart filled with gratitude. “I thought I would die alone. You have saved me.” The abbé smiled kindly. “No, my son. Perhaps it is you who will save me. Together, we may yet find freedom.” Day after day, the two prisoners widened the passage, crawling through to spend hours together. The guards suspected nothing, for Edmond and the abbé were careful to hide their work."
+  },
+  {
+   "id": "C4-25",
+   "chapter": 4,
+   "heading": "Lessons in the Darkness",
+   "printed_pages": "28-29",
+   "words": 119,
+   "scene_numbers": [
+    9
+   ],
+   "text": "More than freedom, Abbé Faria gave Edmond something greater: knowledge. The old man was a priest and a scholar, fluent in languages, skilled in mathematics, history, and philosophy. He had studied politics, science, and human nature. And now, in the silence of the prison, he shared his wisdom with Edmond. “Since we cannot live free,” the abbé said, “let us at least live usefully. Each day, I will teach, and you will learn.” So Edmond became his student. He learned Italian, English, and even some Arabic. He studied history and geography, science and strategy. His mind, once simple and youthful, grew sharp and disciplined. “I entered this prison a sailor,” Edmond thought, “but I will leave it a scholar.”"
+  },
+  {
+   "id": "C4-26",
+   "chapter": 4,
+   "heading": "The Story of the Treasure",
+   "printed_pages": "29",
+   "words": 152,
+   "scene_numbers": [
+    10
+   ],
+   "text": "One night, as the two men whispered in the tunnel, the abbé grew serious. “There is something more, Edmond, something I have never told another soul. If fate wills it, this secret may one day save you.” He leaned close and revealed the story of a vast treasure hidden on the island of Monte Cristo. He told of a map, of riches beyond imagination—gold, jewels, and priceless artifacts, concealed long ago by the Spada family. At first, Edmond thought it was a dream. “Such a fortune cannot be real.” The abbé smiled. “I assure you, it is real. And if ever you escape this prison, the treasure shall be yours. Promise me that you will use it wisely, not for greed, but for justice.” Edmond’s heart burned. For the first time since his arrest, he saw a future—not as a broken prisoner, but as a man with power to change his fate."
+  },
+  {
+   "id": "C4-27",
+   "chapter": 4,
+   "heading": "Sickness and Despair",
+   "printed_pages": "31",
+   "words": 79,
+   "scene_numbers": [
+    11
+   ],
+   "text": "The abbé suffered from terrible seizures, violent fits that shook his body and left him weak for days. He knew his time was short. “My dear Edmond,” he whispered during one of these attacks, “if I die before we escape, the secret of the treasure is yours. Here, I have drawn the map. Take it. Remember Monte Cristo.” Edmond held his hand firmly. “No, father. You will live. Together we shall escape.” But in his heart he feared otherwise."
+  },
+  {
+   "id": "C5-28",
+   "chapter": 5,
+   "heading": "Lessons in the Cell",
+   "printed_pages": "32",
+   "words": 157,
+   "scene_numbers": [
+    1
+   ],
+   "text": "The days passed quickly now. Each time the guards left, Edmond crawled through the hidden tunnel to the abbé’s cell, where the old priest gave him lessons. They began with languages. The abbé taught him Italian, English, and Spanish. He showed him how to read and write better French, and even taught him Latin. Edmond repeated words until he could speak with fluency. Then came history and geography. Faria traced maps of Europe on the dusty floor, explaining how nations rose and fell. He spoke of Rome, Greece, and the empires of the past. Edmond’s imagination soared; though his body was trapped, his mind traveled across continents and centuries. Mathematics followed—numbers, geometry, and astronomy. Edmond learned how to measure the stars, how to calculate distances, how to reason with logic. “You see,” said the abbé, “knowledge is power. If you escape this place, you will not be only a free man, but a man armed with wisdom.”"
+  },
+  {
+   "id": "C5-29",
+   "chapter": 5,
+   "heading": "The Father He Never Had",
+   "printed_pages": "32-33",
+   "words": 82,
+   "scene_numbers": [
+    2
+   ],
+   "text": "More than lessons, Abbé Faria gave Edmond something he had lost: a father. “My poor father died alone while I was imprisoned,” Edmond once said with sorrow. The abbé placed a hand on his shoulder. “Then let me be your father now. God has sent us to each other in this place. You will be my son, and I will be your teacher.” From that moment, their bond deepened. Edmond found in the abbé not only knowledge, but love, patience, and guidance."
+  },
+  {
+   "id": "C5-30",
+   "chapter": 5,
+   "heading": "The Mystery of His Betrayal",
+   "printed_pages": "33-34",
+   "words": 185,
+   "scene_numbers": [
+    3
+   ],
+   "text": "With Faria’s help, Edmond began to examine the events that had led to his imprisonment. The abbé listened carefully as Edmond recounted his arrest, Ville fort’s interrogation, and the mysterious letter. The old priest’s sharp mind connected the pieces. “Do you not see?” he said. “It was not chance. It was a plot. Danglars, who envied your promotion to captain, and Fernand, who desired Mercédès, worked together to destroy you. Ville fort, fearing the letter would expose his own father’s politics, silenced you. Each man had something to gain from your ruin.” Edmond’s eyes widened. Until now, he had thought it was just a mistake. But hearing the priest’s explanation, he understood the truth: he had been betrayed. His heart burned with anger, but the abbé placed a firm hand on his arm. “Do not let hatred consume you, my son. Knowledge and patience are stronger than rage. One day, justice will come, but it must be guided by wisdom.” The abbé smiled. “Because I see in you a good heart. You were betrayed, yet you remain noble. God has chosen you for this destiny.”"
+  },
+  {
+   "id": "C5-31",
+   "chapter": 5,
+   "heading": "The Priest’s Illness",
+   "printed_pages": "34",
+   "words": 110,
+   "scene_numbers": [
+    4
+   ],
+   "text": "But even as hope grew, Edmond noticed the abbé’s health fading. Terrible fits seized him, leaving him pale and trembling. His strength weakened, and though he smiled bravely, Edmond saw fear in his eyes. “Do not be afraid,” Edmond said. “I will care for you as you cared for me.” The priest shook his head gently. “No, my son. My time will soon end. But your life is just beginning. You must prepare for freedom, and for the treasure.” He gave Edmond a small piece of parchment, carefully hidden in the lining of his clothes. On it was the secret map of Monte Cristo. Edmond pressed it to his heart."
+  },
+  {
+   "id": "C5-32",
+   "chapter": 5,
+   "heading": "The Escape Plan",
+   "printed_pages": "34-35",
+   "words": 91,
+   "scene_numbers": [
+    5
+   ],
+   "text": "Together they continued to dig. The tunnel grew longer, reaching toward the sea. They planned to escape side by side, swimming to the shore, then sailing away. But one night, as they worked, the abbé collapsed, gasping for breath. Edmond lifted him in his arms, but the priest’s face was pale and his voice weak. “My dear Edmond,” he whispered, “if I die, promise me that you will not give in to despair. Live, escape, and use the treasure for justice, not for vengeance alone.” Edmond wept, but swore the promise."
+  },
+  {
+   "id": "C5-33",
+   "chapter": 5,
+   "heading": "Wisdom That Remains",
+   "printed_pages": "35",
+   "words": 84,
+   "scene_numbers": [
+    6
+   ],
+   "text": "The abbé knew the end was near. In his final days, he spoke not of riches, but of wisdom. “Remember, my son,” he said, “true greatness is not in wealth, but in how you use it. The world is full of men who destroy, but few who build. Be among the builders. Forgive when you can, but punish when you must. Above all, never lose your soul in the fire of revenge.” Edmond listened carefully, memorizing each word as if it were sacred scripture."
+  },
+  {
+   "id": "C5-34",
+   "chapter": 5,
+   "heading": "The Final Gift",
+   "printed_pages": "35",
+   "words": 91,
+   "scene_numbers": [
+    7
+   ],
+   "text": "At last, one quiet evening, Abbé Faria closed his eyes for the last time. His hand rested in Edmond’s, his face peaceful. Edmond knelt by his side, his heart breaking. “Father, teacher, friend—what will I do without you?” Yet even in death, the old priest’s presence remained. His lessons, his love, and his secret had transformed Edmond from a simple sailor into a man of learning, purpose, and destiny. Edmond wiped his tears, clutching the map of Monte Cristo. “I will escape. I will live. And I will honor your name.”"
+  },
+  {
+   "id": "C6-35",
+   "chapter": 6,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "36",
+   "words": 67,
+   "scene_numbers": [],
+   "text": "Edmond Dantès had lost his only friend. The death of Abbé Faria left him in deep sorrow. The priest had been his teacher, his father, and the light in his long years of darkness. But along with grief, Edmond felt a new power rising in his heart—a sense of duty, hope, and determination. The priest had given him more than knowledge; he had given him a future."
+  },
+  {
+   "id": "C6-36",
+   "chapter": 6,
+   "heading": "Alone with a Secret",
+   "printed_pages": "36",
+   "words": 159,
+   "scene_numbers": [],
+   "text": "For several days, Edmond sat in silence in his cell, holding the small parchment the abbé had left him. On it were strange symbols and words, which described the hiding place of a great treasure buried on the island of Monte Cristo. Each time he read the paper, his mind filled with visions: mountains of gold, bags of silver, boxes of jewels, rare statues, and crowns once worn by princes. The treasure of the Spada family was said to be beyond measure. At first, Edmond thought it was a dream, too fantastic to be real. But the abbé was never a liar or a fool. If he had spoken of the treasure, then it truly existed. And if it existed, Edmond swore he would find it. “This treasure,” he whispered to himself in the darkness, “is not for greed. It is the tool given to me by God. With it, I shall reward the good and punish the guilty.”"
+  },
+  {
+   "id": "C6-37",
+   "chapter": 6,
+   "heading": "The Priest’s Last Lesson",
+   "printed_pages": "37",
+   "words": 75,
+   "scene_numbers": [],
+   "text": "Edmond remembered the old priest’s final words: “Do not let hatred consume you. Use the treasure for justice, not for vengeance alone.” He repeated those words often, as if they were a prayer. Yet in his heart, anger burned like a hidden fire. Danglars, Fernand, Ville fort—those names echoed in his mind. Each man had stolen his youth, his love, and his freedom. But Edmond forced himself to wait. First escape. Then treasure. Then justice."
+  },
+  {
+   "id": "C6-38",
+   "chapter": 6,
+   "heading": "The Plan to Escape",
+   "printed_pages": "37",
+   "words": 176,
+   "scene_numbers": [],
+   "text": "The death of Abbé Faria gave Edmond an unexpected opportunity. One morning, as the guards carried food into his cell, he heard them speak in low voices. “The old priest is dead,” one said. “We’ll sew him into a sack tonight and throw him into the sea.” Edmond’s heart jumped. If the guards carried away a sack, perhaps he could take the abbé’s place. In the darkness of night, no one would notice until it was too late. That evening, when the guards left, Edmond acted quickly. He dug into the priest’s cell, found the body, and kissed his forehead one last time. Then, with trembling hands, Edmond laid the body in his own bed and covered it. Next, he slipped into the sack meant for the dead. He tied the rope from inside as best as he could, holding a sharp piece of iron in his hand to cut it later. His heart beat wildly. If the plan failed, he would be thrown alive into the sea and drowned. But if it succeeded, freedom awaited."
+  },
+  {
+   "id": "C6-39",
+   "chapter": 6,
+   "heading": "The Burial at Sea",
+   "printed_pages": "38",
+   "words": 145,
+   "scene_numbers": [
+    1,
+    2,
+    3
+   ],
+   "text": "Soon, two guards entered. Without checking, they lifted the heavy sack, carried it along the corridors, and climbed to the top of the fortress wall. Edmond felt the cold night air and heard the waves below. “Ready?” one guard asked. “Throw him!” said the other. The sack flew into the air, and Edmond plunged into the icy sea. The shock of water nearly made him scream, but he bit his lips. Weighted down by cannonballs tied to the sack, he began to sink fast. Desperate, he cut through the canvas with his iron piece, tore the rope, and swam upward with all his strength. At last, his head broke the surface. He filled his lungs with air and looked back. Behind him stood the black shadow of Château d’If, the prison of his nightmares. In front of him stretched the endless sea—his path to freedom."
+  },
+  {
+   "id": "C6-40",
+   "chapter": 6,
+   "heading": "A Sailor Once Again",
+   "printed_pages": "38",
+   "words": 110,
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "text": "Edmond swam all night, guided by the stars as he had done years before as a sailor. Exhausted, he reached a small deserted island. There he rested, half-dead but alive. The next morning, he saw a fishing boat passing. Using a piece of wood as a signal, he called out. The fishermen pulled him aboard. “Who are you?” they asked. “A poor sailor shipwrecked in the storm,” Edmond replied. It was not the full truth, but it saved him. From that day, Edmond returned to the sea under a false name. He worked with sailors, hiding his real identity, waiting for the chance to reach the island of Monte Cristo."
+  },
+  {
+   "id": "C6-41",
+   "chapter": 6,
+   "heading": "Dreams of Monte Cristo",
+   "printed_pages": "39",
+   "words": 66,
+   "scene_numbers": [
+    6
+   ],
+   "text": "As the days turned into weeks, Edmond’s mind returned again and again to the treasure. He studied maps whenever he could, searching for the location of the mysterious island. He remembered every detail of the abbé’s story: the rock formations, the hidden cave, the chest buried deep underground. At night, while the other sailors slept, Edmond whispered to himself: “Monte Cristo… the key to my destiny.”"
+  },
+  {
+   "id": "C6-42",
+   "chapter": 6,
+   "heading": "A Test of Patience",
+   "printed_pages": "39",
+   "words": 61,
+   "scene_numbers": [
+    7
+   ],
+   "text": "It was not easy to reach the island. Ships did not often pass there, and Edmond could not openly ask without raising suspicion. So he waited, sailing from port to port, gathering money and supplies. At last, luck came. A smuggler’s boat he had joined decided to land near Monte Cristo to hide goods. Edmond’s heart raced. The time had come."
+  },
+  {
+   "id": "C6-43",
+   "chapter": 6,
+   "heading": "The Island of Rocks",
+   "printed_pages": "39",
+   "words": 104,
+   "scene_numbers": [
+    8
+   ],
+   "text": "Monte Cristo appeared on the horizon like a sharp tooth rising from the sea. Its cliffs were dark and steep, and no one lived there. To the sailors, it was a lonely, useless rock. To Edmond, it was paradise. When the others were busy unloading goods, Edmond pretended to hunt for rabbits. Carrying a pickaxe and supplies, he climbed the rocks to the secret spot described in the abbé’s papers. He searched for hours, comparing the signs: a hollow rock shaped like a cross, a small stream that ran dry in summer, a fig tree growing from stone. At last, he found the place."
+  },
+  {
+   "id": "C6-44",
+   "chapter": 6,
+   "heading": "The Hidden Chamber",
+   "printed_pages": "40",
+   "words": 95,
+   "scene_numbers": [
+    9
+   ],
+   "text": "Edmond’s hands trembled as he dug. The ground was hard, but his strength was fueled by hope. Soon, his pickaxe struck something solid. A wooden chest, bound with iron. With a cry, Edmond pulled it free. He broke the lock, lifted the lid—and gasped. Inside lay mountains of gold coins, silver bars, diamonds that sparkled like stars, rubies red as fire, emeralds green as the sea. Statues carved in marble, crowns decorated with jewels, and weapons made of shining steel filled the chest. It was more than treasure. It was a kingdom in a box."
+  },
+  {
+   "id": "C6-45",
+   "chapter": 6,
+   "heading": "A New Man Is Born",
+   "printed_pages": "40",
+   "words": 110,
+   "scene_numbers": [
+    10
+   ],
+   "text": "For a long time, Edmond could only stare, blinded by the brightness of his fortune. Then he knelt and whispered: “Abbé Faria, your secret lives. I am free, and I will use this gift.” At that moment, Edmond Dantès the poor sailor died, and a new man was born—the Count of Monte Cristo. With this treasure, he would build a new identity, powerful and untouchable. He would reward those who had been kind, such as his faithful friend Morrel. And he would punish those who had destroyed his life. The sea had carried him from prison to freedom. The treasure of Monte Cristo would carry him from despair to destiny."
+  }
+ ]
+}

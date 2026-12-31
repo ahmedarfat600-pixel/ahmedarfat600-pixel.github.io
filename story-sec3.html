@@ -35,7 +35,15 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
 .bar button{border:0;border-radius:14px;padding:11px 16px;background:var(--purple);color:#fff;font-size:14px;box-shadow:0 4px 0 var(--purple-d)}
 .bar button[disabled]{opacity:.45;box-shadow:none}
 .bar .ctr{font-size:13px;color:var(--mut);font-weight:400}
-</style></head><body>
+</style><body><style>
+.shots{display:grid;gap:8px}
+.shots.n1{grid-template-columns:1fr}
+.shots.n2{grid-template-columns:1fr 1fr}
+.shots.n3{grid-template-columns:1fr 1fr 1fr}
+.shots.n4{grid-template-columns:1fr 1fr}
+.shots .shot{aspect-ratio:1/1;border-radius:14px}
+.shots.n1 .shot{aspect-ratio:4/3}
+</style></head>
 <div id="app">
   <div class="hdr">
     <a class="iconbtn" href="/#/sec3">›</a>
@@ -55,95 +63,93 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
 <script>
 (function(){
   'use strict';
-  var AR='٠١٢٣٤٥٦٧٨٩';
+  var AR='\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
   function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
-  var D=null, T=null, ch=1, sc=1;
+  var B=[], P={}, TITLE={}, i=0;
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-  function norm(s){return String(s||'').replace(/[\u2018\u2019\u201c\u201d]/g,"'").replace(/\s+/g,' ').trim().toLowerCase()}
-  var m=/[?&]c=(\d+)/.exec(location.search||''); if(m) ch=+m[1];
-  var s=/[?&]s=(\d+)/.exec(location.search||''); if(s) sc=+s[1];
-  function chapters(){var out={};D.scenes.forEach(function(x){(out[x.chapter]=out[x.chapter]||x.chapter_title)||0});return out}
-  function scenesOf(c){return D.scenes.filter(function(x){return +x.chapter===+c}).sort(function(a,b){return a.scene-b.scene})}
-  function textFor(c,heading){
-    if(!T||!T.items) return null;
-    var h=norm(heading);
-    /* strict: only a passage that IS this scene, i.e. one that opens with the scene's heading.
-       The platform holds one passage per chapter, so a loose "heading appears somewhere in the
-       passage" test would print the whole chapter under every scene - another scene's text. */
-    var hit=T.items.filter(function(it){
-      var p=norm(it.prompt);
-      return +it.lesson===+c && h && (p===h || p.indexOf(h+' ')===0 || p.indexOf(h+'\u2014')===0);
-    });
-    if(!hit.length) return null;
-    return hit[0];
+  /* the book agent's own beat labels ("(second beat)", "(opening)") are not the book's words:
+     they are never printed, and a block whose heading is nothing but a label gets no heading line. */
+  function cleanHeading(s){
+    return String(s||'').replace(/\s*\((?:[^()]*beat|opening|continued|cont\.)\)\s*/gi,' ').replace(/\s+/g,' ').trim();
   }
-  /* the nine character names main gave, transliterated; roles (guards, sailors, crowd...) stay in
-     English on purpose - they are roles, not characters, and translating them would put words in
-     the book's mouth. Villefort is فيلفور in Arabic; the English caption waits on the book's count. */
-  var NAME_AR={'edmond':'إدموند دانتيس','edmond dantès':'إدموند دانتيس','faria':'الأب فاريا','abbé faria':'الأب فاريا','mercédès':'ميرسيديس','fernand':'فرناند موندجو','fernand mondego':'فرناند موندجو','villefort':'فيلفور','gérard de villefort':'جيرار دو فيلفور','danglars':'دنجلار','morrel':'موريل','monsieur morrel':'موريل',"edmond's father":'والد إدموند','his father':'والد إدموند'};
-  function chipNames(list){
-    var box=el('div','chips');
-    (list||[]).forEach(function(n){
-      var nm=typeof n==='string'?n:(n.name||'');
-      var arn=typeof n==='string'?(NAME_AR[nm.toLowerCase()]||''):(n.name_ar||NAME_AR[String(n.name||'').toLowerCase()]||'');
-      var c=el('span','chip');
-      c.appendChild(el('b',null,nm));
-      if(arn)c.appendChild(el('span','ar',arn));
+  var NAME_AR={'edmond':'\u0625\u062f\u0645\u0648\u0646\u062f \u062f\u0627\u0646\u062a\u064a\u0633','edmond dant\u00e8s':'\u0625\u062f\u0645\u0648\u0646\u062f \u062f\u0627\u0646\u062a\u064a\u0633','faria':'\u0627\u0644\u0623\u0628 \u0641\u0627\u0631\u064a\u0627','abb\u00e9 faria':'\u0627\u0644\u0623\u0628 \u0641\u0627\u0631\u064a\u0627','merc\u00e9d\u00e8s':'\u0645\u064a\u0631\u0633\u064a\u062f\u064a\u0633','fernand':'\u0641\u0631\u0646\u0627\u0646\u062f \u0645\u0648\u0646\u062f\u062c\u0648','fernand mondego':'\u0641\u0631\u0646\u0627\u0646\u062f \u0645\u0648\u0646\u062f\u062c\u0648','villefort':'\u0641\u064a\u0644\u0641\u0648\u0631','ville fort':'\u0641\u064a\u0644\u0641\u0648\u0631','g\u00e9rard de villefort':'\u062c\u064a\u0631\u0627\u0631 \u062f\u0648 \u0641\u064a\u0644\u0641\u0648\u0631','danglars':'\u062f\u0646\u062c\u0644\u0627\u0631','morrel':'\u0645\u0648\u0631\u064a\u0644','monsieur morrel':'\u0645\u0648\u0631\u064a\u0644',"edmond's father":'\u0648\u0627\u0644\u062f \u0625\u062f\u0645\u0648\u0646\u062f','his father':'\u0648\u0627\u0644\u062f \u0625\u062f\u0645\u0648\u0646\u062f'};
+  function chips(list){
+    var box=el('div','chips'), seen={};
+    (list||[]).forEach(function(nm){
+      nm=String(nm||'').trim(); if(!nm||seen[nm.toLowerCase()])return; seen[nm.toLowerCase()]=1;
+      var c=el('span','chip'); c.appendChild(el('b',null,nm));
+      var a=NAME_AR[nm.toLowerCase()]; if(a)c.appendChild(el('span','ar',a));
       box.appendChild(c);
     });
     return box;
   }
-  function render(){
-    var list=scenesOf(ch);
-    if(sc<1)sc=1; if(sc>list.length)sc=list.length;
-    var s=list[sc-1];
-    document.getElementById('chlab').textContent='';
-    document.getElementById('novel').textContent=D.novel||'الرواية';
-    var cp=document.getElementById('chaps'); cp.innerHTML='';
-    Object.keys(chapters()).sort(function(a,b){return a-b}).forEach(function(c){
-      var b=el('button',+c===+ch?'on':'','فصل '+ar(c)); b.type='button';
-      b.addEventListener('click',function(){ch=+c;sc=1;history.replaceState(null,'','/story-sec3.html?c='+ch+'&s='+sc);render()});
-      cp.appendChild(b);
-    });
-    document.getElementById('chtitle').textContent=(s?s.chapter_title:('Chapter '+ch))||'';
-    var host=document.getElementById('scene'); host.innerHTML='';
-    if(!s){host.appendChild(el('p','miss','مفيش مشاهد للفصل ده.'));return}
-    var shot=el('div','shot');
+  function shot(ch,scn,desc){
+    var d=el('div','shot');
+    var nn=(scn<10?'0':'')+scn;
     var img=document.createElement('img');
-    img.alt=''; img.loading='lazy';
-    img.src='/story-img/ch'+ch+'-s'+(s.scene<10?'0'+s.scene:s.scene)+'.png';
-    img.addEventListener('error',function(){ img.remove(); shot.appendChild(el('p','ph','صورة المشهد جاية — الفصل '+ar(ch)+' · مشهد '+ar(s.scene))) });
-    shot.appendChild(img); host.appendChild(shot);
-    /* the book agent's own beat labels, not the book's words: "(second beat)", "(opening)" and the
-       like are never printed. If nothing but a label is left, no heading line is drawn at all. */
-    var head=String(s.heading||'').replace(/\s*\((?:[^()]*beat|opening|continued|cont\.)\)\s*/gi,' ').replace(/\s+/g,' ').trim();
-    if(head){
-      var h2=el('h2','',head);
-      h2.style.cssText='font-family:Baloo,system-ui,sans-serif;direction:ltr;text-align:left;font-size:17px;margin:0';
-      host.appendChild(h2);
-    }
-    host.appendChild(chipNames(s.characters));
-    var t=textFor(ch,s.heading);
-    if(t&&t.prompt){
-      var en=t.prompt;
-      var idx=norm(en).indexOf(norm(s.heading));
-      if(idx>0) en=en.slice(idx);
-      host.appendChild(el('p','en',en));
-      if(t.ar) host.appendChild(el('p','ar-box',t.ar));
-      else host.appendChild(el('p','miss','الترجمة العربية للمشهد ده مش موجودة في نص الكتاب اللي على المنصة.'));
-    } else {
-      host.appendChild(el('p','miss','نص المشهد الإنجليزي لسه مش موصول — الفصل '+ar(ch)+' · مشهد '+ar(s.scene)+'.'));
-    }
-    document.getElementById('ctr').textContent='مشهد '+ar(sc)+' من '+ar(list.length);
-    document.getElementById('prev').disabled=sc<=1;
-    document.getElementById('next').disabled=sc>=list.length;
+    img.src='/story-img/ch'+ch+'-s'+nn+'.png'; img.alt=''; img.loading='lazy';
+    img.onerror=function(){ d.removeChild(img); d.appendChild(el('div','ph','\u0627\u0644\u0635\u0648\u0631\u0629 \u0644\u0633\u0647 \u0645\u0634 \u0645\u0648\u0635\u0648\u0644\u0629'+(desc?'\n'+desc:''))); d.lastChild.style.whiteSpace='pre-line'; };
+    d.appendChild(img);
+    return d;
   }
-  document.getElementById('prev').addEventListener('click',function(){if(sc>1){sc--;history.replaceState(null,'','/story-sec3.html?c='+ch+'&s='+sc);render()}});
-  document.getElementById('next').addEventListener('click',function(){var n=scenesOf(ch).length;if(sc<n){sc++;history.replaceState(null,'','/story-sec3.html?c='+ch+'&s='+sc);render()}});
+  function shots(b){
+    var nums=b.scene_numbers||[], n=nums.length;
+    if(!n) return el('div','shot-ph-empty','');
+    var wrap=el('div','shots n'+Math.min(n,4));
+    nums.forEach(function(sn){
+      var sc=P[b.chapter+'|'+sn]||{};
+      wrap.appendChild(shot(b.chapter,sn,sc.picture||''));
+    });
+    return wrap;
+  }
+  function render(){
+    var b=B[i]; if(!b) return;
+    var host=document.getElementById('scene'); host.textContent='';
+    var h=cleanHeading(b.heading);
+    if(h){ var t=el('h2','',h); t.style.cssText='font-family:Baloo,system-ui,sans-serif;direction:ltr;text-align:left;font-size:17px;margin:0'; host.appendChild(t); }
+    if(b.printed_pages){ var pg=el('div','ctr','\u0635 \u0665-'.replace('\u0665-',ar(b.printed_pages).replace('-','\u2013'))); pg.style.cssText='font-size:11.5px;color:var(--mut);font-weight:400;text-align:left;direction:ltr'; host.appendChild(pg); }
+    host.appendChild(shots(b));
+    var chars=[]; (b.scene_numbers||[]).forEach(function(sn){var sc=P[b.chapter+'|'+sn]||{};(sc.characters||[]).forEach(function(c){chars.push(c)})});
+    if(chars.length) host.appendChild(chips(chars));
+    var en=el('div','en',b.text||''); en.setAttribute('data-fd-nolatin',''); host.appendChild(en);
+    var ab=el('div','ar-box');
+    ab.appendChild(el('div',null,'\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0633\u0647 \u0645\u0634 \u0645\u0648\u0635\u0648\u0644\u0629'));
+    host.appendChild(ab);
+    document.getElementById('ctr').textContent=ar(i+1)+' / '+ar(B.length);
+    document.getElementById('chtitle').textContent=TITLE[b.chapter]||('الفصل '+ar(b.chapter));
+    document.getElementById('chlab').textContent='\u0627\u0644\u0641\u0635\u0644 '+ar(b.chapter);
+    document.getElementById('prev').disabled=i===0;
+    document.getElementById('next').disabled=i===B.length-1;
+    var cb=document.querySelectorAll('.chaps button');
+    for(var k=0;k<cb.length;k++) cb[k].className=(+cb[k].getAttribute('data-c'))===+b.chapter?'on':'';
+    window.scrollTo(0,0);
+  }
+  function go(idx){ i=Math.max(0,Math.min(B.length-1,idx)); render(); }
+  function jumpTo(ch,scn){
+    for(var k=0;k<B.length;k++){
+      if(+B[k].chapter!==+ch) continue;
+      if(scn==null) return go(k);
+      if((B[k].scene_numbers||[]).indexOf(+scn)>=0) return go(k);
+    }
+    for(var k2=0;k2<B.length;k2++) if(+B[k2].chapter===+ch) return go(k2);
+    go(0);
+  }
   Promise.all([
-    fetch('/monte-cristo-scenes.json',{cache:'no-cache'}).then(function(r){return r.json()}),
-    fetch('/term1-novel.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null})
-  ]).then(function(r){ D=r[0]; T=r[1]; render(); })
-   .catch(function(){document.getElementById('scene').appendChild(el('p','miss','مش قادر أحمّل بيانات الرواية.'))});
+    fetch('/monte-cristo-scene-text.json',{cache:'no-cache'}).then(function(r){return r.json()}),
+    fetch('/monte-cristo-scenes.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return {scenes:[]}})
+  ]).then(function(res){
+    B=(res[0].blocks||[]).slice().sort(function(a,b){return a.chapter-b.chapter||String(a.id).localeCompare(String(b.id))});
+    (res[1].scenes||[]).forEach(function(s){P[s.chapter+'|'+s.scene]=s; if(s.chapter_title&&!TITLE[s.chapter])TITLE[s.chapter]=s.chapter_title});
+    var chs=[]; B.forEach(function(b){if(chs.indexOf(+b.chapter)<0)chs.push(+b.chapter)}); chs.sort(function(a,b){return a-b});
+    var box=document.getElementById('chaps');
+    chs.forEach(function(c){ var btn=el('button',null,'الفصل '+ar(c)); btn.setAttribute('data-c',c); btn.onclick=function(){jumpTo(c,null)}; box.appendChild(btn); });
+    var m=/[?&]b=([^&]+)/.exec(location.search||'');
+    if(m){ var id=decodeURIComponent(m[1]); var k=B.findIndex(function(b){return b.id===id}); if(k>=0)return go(k); }
+    var mc=/[?&]c=(\d+)/.exec(location.search||''), ms=/[?&]s=(\d+)/.exec(location.search||'');
+    jumpTo(mc?+mc[1]:1, ms?+ms[1]:null);
+    document.getElementById('prev').onclick=function(){go(i-1)};
+    document.getElementById('next').onclick=function(){go(i+1)};
+  }).catch(function(){ document.getElementById('scene').appendChild(el('div','miss','\u0645\u0634 \u0642\u062f\u0631\u0646\u0627 \u0646\u062d\u0645\u0644 \u0627\u0644\u0641\u0635\u0648\u0644')); });
 })();
-</script></body></html>
+</script>
+</body></html>
