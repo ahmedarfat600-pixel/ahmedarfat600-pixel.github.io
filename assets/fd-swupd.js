@@ -99,7 +99,9 @@
     };
     ask();
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { ask(); check(); } });
-    setInterval(function () { ask(); check(); }, 600000);
+    /* a tab that stays open all evening still has to notice a new build: check every two minutes,
+       and on every return to the tab */
+    setInterval(function () { ask(); check(); }, 120000);
   }
   /* a page restored from the back/forward cache never re-runs its scripts: check on that too */
   window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
