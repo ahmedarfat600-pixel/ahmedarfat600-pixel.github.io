@@ -128,9 +128,9 @@ html.rm .shake,html.rm .pop,html.rm .sheet,html.rm .sheet .inner,html.rm .car,ht
 .fly-play .flight{flex:1 0 auto}.fly-score b{display:block;direction:ltr}.fly-gain{position:absolute;color:#166534;font-size:20px;z-index:5;direction:ltr;pointer-events:none;text-shadow:0 1px 0 #fff}.word.expired{border-color:#EF4444;outline:3px solid rgba(239,68,68,.31)}.end .latin-num{direction:ltr;unicode-bidi:isolate}
 
 .wave-target .sub:last-child{font-size:14px;font-weight:800;color:#4f3d81}.wave-target .sub:last-child,.ring span,.cards3 .v,.note{font-variant-numeric:tabular-nums}.num-ui{font-family:system-ui,Tahoma,Arial,sans-serif;font-weight:750;white-space:nowrap}
-</style><link rel="stylesheet" href="/assets/fd-dark-games.css"><script src="/assets/fd-dark-games.js"></script>
+</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=656"><script src="/assets/fd-dark-games.js?v=656"></script>
 </head><body>
-<div id="app"></div><script src="/games/lesson-note.js"></script>
+<div id="app"></div><script src="/games/lesson-note.js?v=656"></script>
 <script>
 (function(){
 'use strict';
@@ -363,4 +363,4 @@ addEventListener('pagehide',()=>{if(G){G.live=false;cancelAnimationFrame(G.frame
 addEventListener('visibilitychange',()=>{if(document.hidden&&G?.live&&!G.paused)togglePause();});
 cachePage();loadWords().then(d=>{DATA=d;indexData();pickInitial();if(!SEL)throw Error('empty');renderStart();}).catch(()=>app.replaceChildren(el('p','note','مش قادرين نحمّل الكلمات دلوقتي. جرّب تاني لما الإنترنت يرجع.')));
 })();
-</script><script src="/assets/fd-grade.js?v=3" defer></script></body></html>
+</script><script src="/assets/fd-grade.js?v=656" defer></script></body></html>

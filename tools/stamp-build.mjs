@@ -6,7 +6,9 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 const check = process.argv.includes('--check');
 const build = String(JSON.parse(readFileSync('version.json', 'utf8')).build);
-const pages = readdirSync('.').filter(f => f.endsWith('.html'));
+const pages = readdirSync('.').filter(f => f.endsWith('.html'))
+  .concat(readdirSync('games', { withFileTypes: true }).filter(d => d.isDirectory())
+    .map(d => `games/${d.name}/index.html`).filter(f => { try { readFileSync(f); return true; } catch (e) { return false; } }));
 const RE = /((?:src|href)\s*=\s*["'])((?!https?:|\/\/|data:|mailto:|#)[^"'?#]*\.(?:js|css))(?:\?v=([^"'&]*))?(["'])/g;
 let changed = [], stale = [];
 for (const p of pages) {
