@@ -14,9 +14,10 @@
     a.href = '/timed.html?g=' + g;
     a.textContent = 'امتحان بوقت';
     a.setAttribute('data-fd-timed', '1');
-    var ref = null, kids = nav.children;
-    for (var i = 0; i < kids.length; i++) if (/امتحان/.test(kids[i].textContent)) { ref = kids[i]; break; }
-    if (ref && ref.nextSibling) nav.insertBefore(a, ref.nextSibling); else nav.appendChild(a);
+    /* the strip scrolls and a sixth pill at the far end is cut off at 390px, so this goes second,
+       right after the grade's own pill, where a pupil sees it without scrolling. */
+    var kids = nav.children;
+    if (kids.length > 1) nav.insertBefore(a, kids[1]); else nav.appendChild(a);
   }
   window.addEventListener('hashchange', function () { setTimeout(ensure, 400); });
   document.addEventListener('DOMContentLoaded', function () { setTimeout(ensure, 600); });
