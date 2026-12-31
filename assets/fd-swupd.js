@@ -45,9 +45,15 @@
   }
   function check() {
     fetch('/version.json?t=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (v) {
-        var live = v && String(v.build || '');
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (txt) {
+        /* the version file is JSON, but a cache or a fallback can hand back the shell instead -
+           read the build number out of whatever came back rather than trusting the content type */
+        var live = '';
+        if (txt) {
+          try { live = String((JSON.parse(txt) || {}).build || ''); } catch (e) {}
+          if (!live) { var mm = /"build"\s*:\s*"?([0-9]+)/.exec(txt); if (mm) live = mm[1]; }
+        }
         var here = runningBuild();
         if (live && here && live !== here) { reset(); return; }
         /* fallback for a page with no stamp: compare the version stamps of its own files */
@@ -81,5 +87,7 @@
   }
   /* a page restored from the back/forward cache never re-runs its scripts: check on that too */
   window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
+  /* a small handle so the update path can be exercised and watched from the page itself */
+  window.__fdUpd = { check: check, reset: reset, here: runningBuild };
   check();
 })();
