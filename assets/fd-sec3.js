@@ -908,7 +908,7 @@
               ['one', 'two', 'three'].forEach(function (k) {
                 var P = U[k];
                 if (!P) return;
-                out.push({ n: names[k], lessons: les[k], pages: P.pages || [0, 0],
+                out.push({ n: names[k], key: k, lessons: les[k], pages: P.pages || [0, 0],
                   kind: k === 'two' ? 'grammar' : 'words', data: P });
               });
               return out.length ? out : null;
