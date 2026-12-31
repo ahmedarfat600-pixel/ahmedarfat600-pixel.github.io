@@ -89,7 +89,7 @@
     if (!pict[k]) pict[k] = '/img/word-pict/' + folder + '/' + file;
   }
   function loadManifest(url, folder, fromKey) {
-    return fetch(url, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    return fetch(url, { cache: 'reload' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
       var e = (d && d.entries) || {};
       Object.keys(e).forEach(function (k) {
         var f = e[k] && e[k].file;
@@ -226,7 +226,7 @@
       el.dataset.fdwp = 'icon';
     }
   }
-  fetch('/word-photos.json?v=2', { cache: 'force-cache' })
+  fetch('/word-photos.json?v=2', { cache: 'reload' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { photos = d; fill(); } })
     .catch(function () {});
@@ -234,7 +234,7 @@
   loadManifest('/word-photos-manifest-sec3-phrases.json', 'phrases', true);
   loadManifest('/word-photos-manifest-prep1-illustrations.json', 'prep1', false);
   loadManifest('/word-photos-manifest-prep2-illustrations.json', 'prep2', false);
-  fetch('/word-icons.json?v=10', { cache: 'force-cache' })
+  fetch('/word-icons.json?v=10', { cache: 'reload' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
     .catch(function () {});
