@@ -148,3 +148,5 @@ body.fd-s3 .fd-s3-bookunits{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
 body.dark.fd-s3 .fd-s3-bsummary{background:#2a2140;border-color:rgba(139,107,255,.28);color:#f4efff}
 body.fd-s3 .fd-s3-secp{font-size:11px;color:#6b6480;margin:-2px 0 6px}
 body.dark.fd-s3 .fd-s3-secp{color:#c9c1e4}
+/* a word the picture map has no honest image for: a small neutral mark, not a tall empty frame */
+.hub-card img.fdwp-blank{width:26px !important;height:26px !important;min-width:26px !important;min-height:26px !important;opacity:.5 !important;margin:6px auto 2px !important}

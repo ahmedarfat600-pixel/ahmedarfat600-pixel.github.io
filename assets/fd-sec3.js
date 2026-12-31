@@ -905,10 +905,13 @@
                   host.appendChild(hd);
                   if (S.page) host.appendChild(el('div', 'fd-s3-secp', 'صفحة ' + ar(S.page) + (S.page2 ? '-' + ar(S.page2) : '')));
                   var grid = el('div', 'hub-cards');
+                  var secName = String(S.section || '');
+                  var mark = /antonym/i.test(secName) ? '≠' : (/synonym/i.test(secName) ? '≈' : '');
                   S.entries.forEach(function (e) {
                     var sp = splitPos(e[0]);
                     grid.appendChild(wordCard({ word: sp.word, pos: sp.pos, ar: e[1] || '', def: e[2] || '',
-                      alts: e[3] || '', altsAr: e[4] || '', sb: S.page || '' }, 'all'));
+                      alts: mark ? (e[3] || '') : '', altsMark: mark, altsAr: mark ? (e[4] || '') : '',
+                      sb: S.page || '' }, 'all'));
                   });
                   host.appendChild(grid);
                 });
@@ -1281,7 +1284,9 @@
          under the Arabic so it does not compete with the word itself */
       var alts = String(r.alts || '').trim();
       if (alts) {
-        var alt = el('span', 'hub-alts', '≈ ' + alts);
+        /* the book prints these under Synonyms or under Antonyms, and the two must not look
+           alike on the card: «≈» for a word that means the same, «≠» for its opposite */
+        var alt = el('span', 'hub-alts', (r.altsMark || '') + ' ' + alts);
         alt.dir = 'ltr';
         alt.style.cssText = 'display:block;margin-top:3px;font-size:11px;line-height:1.3;opacity:.62';
         front.appendChild(alt);
