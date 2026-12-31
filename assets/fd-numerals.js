@@ -35,4 +35,27 @@
     while (walker.nextNode()) hits.push(walker.currentNode);
     hits.forEach(wrap);
   };
+
+  /* App-wide enforcement: the app's screens are drawn by a prebuilt bundle we cannot edit, so the
+     rule is applied to the rendered DOM instead of to each string. Every numeral run that lands
+     in Playpen gets the numeral face, wherever it came from. Display only: no text is changed. */
+  var busy = false, timer = null;
+  function sweep() {
+    if (busy || !document.body) return;
+    busy = true;
+    try { window.FD_NUMS(document.body); } catch (e) {}
+    busy = false;
+  }
+  function later() { clearTimeout(timer); timer = setTimeout(sweep, 250); }
+  function boot() {
+    sweep();
+    setTimeout(sweep, 800); setTimeout(sweep, 2500);
+    if (window.MutationObserver) {
+      new MutationObserver(function (muts) {
+        for (var i = 0; i < muts.length; i++) { if (muts[i].addedNodes && muts[i].addedNodes.length) { later(); return; } }
+      }).observe(document.documentElement, { childList: true, subtree: true });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
 })();
