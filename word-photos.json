@@ -1,140 +1,146 @@
 {
- "panda": {
-  "f": "/img/word/panda.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "J. Patrick Fischer",
-  "src": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
- },
- "ostrich": {
-  "f": "/img/word/ostrich.jpg",
-  "lic": "CC BY-SA 4.0",
-  "by": "Yathin sk",
-  "src": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
- },
- "parrot": {
-  "f": "/img/word/parrot.jpg",
-  "lic": "CC BY-SA 4.0",
-  "by": "Wikimedia Commons contributor",
-  "src": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg"
- },
- "mango": {
-  "f": "/img/word/mango.jpg",
-  "lic": "CC BY-SA 4.0",
-  "by": "Iifar",
-  "src": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
- },
- "rabbit": {
-  "f": "/img/word/rabbit.jpg",
-  "lic": "CC BY 3.0",
-  "by": "JM Ligero Loarte",
-  "src": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg"
- },
- "whale": {
-  "f": "/img/word/whale.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "Michaël CATANZARITI",
-  "src": "https://commons.wikimedia.org/wiki/File:Southern_right_whale.jpg"
- },
- "jellyfish": {
-  "f": "/img/word/jellyfish.jpg",
-  "lic": "CC BY-SA 2.0",
-  "by": "Dan90266",
-  "src": "https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg"
- },
- "eggplant": {
-  "f": "/img/word/eggplant.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "Joydeep",
-  "src": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG"
- },
- "spoon": {
-  "f": "/img/word/spoon.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "Donovan Govan.",
-  "src": "https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg"
- },
- "rose": {
-  "f": "/img/word/rose.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "Stan Shebs",
-  "src": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg"
- },
- "axe": {
-  "f": "/img/word/axe.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "タクナワン",
-  "src": "https://commons.wikimedia.org/wiki/File:Felling_axe.jpg"
- },
- "cup": {
-  "f": "/img/word/cup.jpg",
-  "lic": "Public domain",
-  "by": "Vincennes Porcelain (France, circa 1739–1756), Francois Bin",
-  "src": "https://commons.wikimedia.org/wiki/File:Cup_and_Saucer_LACMA_47.35.6a-b_(1_of_3).jpg"
- },
- "fork": {
-  "f": "/img/word/fork.jpg",
-  "lic": "CC BY-SA 3.0 us",
-  "by": "Wikimedia Commons",
-  "src": "https://commons.wikimedia.org/wiki/File:Assorted_forks.jpg"
- },
- "bun": {
-  "f": "/img/word/bun.jpg",
-  "lic": "CC BY 2.0",
-  "by": "jeffreyw",
-  "src": "https://commons.wikimedia.org/wiki/File:Sesame_seed_hamburger_buns.jpg"
- },
- "ruler": {
-  "f": "/img/word/ruler.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "Geof",
-  "src": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be,15.365.jpg"
- },
- "cow": {
-  "f": "/img/word/cow.jpg",
-  "lic": "CC BY 4.0",
-  "by": "Hayden Soloviev",
-  "src": "https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee,_Quebec.jpg"
- },
- "grass": {
-  "f": "/img/word/grass.jpg",
-  "lic": "CC BY 2.0",
-  "by": "Berglund from Richardson, Texas, USA",
-  "src": "https://commons.wikimedia.org/wiki/File:The_Lawn_UVa_2007.jpg"
- },
- "jungle": {
-  "f": "/img/word/jungle.jpg",
-  "lic": "CC0",
-  "by": "Bild von bere von awstburg auf Pixabay\n\nhttps://pixabay.com/",
-  "src": "https://commons.wikimedia.org/wiki/File:Chiapas_Rainforest_crop.jpg"
- },
- "meat": {
-  "f": "/img/word/meat.jpg",
-  "lic": "Public domain",
-  "by": "Unknown photographer",
-  "src": "https://commons.wikimedia.org/wiki/File:FoodMeat.jpg"
- },
- "olive": {
-  "f": "/img/word/olive.jpg",
-  "lic": "CC BY-SA 3.0",
-  "by": "en:User:Nickfraser",
-  "src": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg"
- },
- "fan": {
-  "f": "/img/word/fan.jpg",
-  "lic": "Public domain",
-  "by": "Wikimedia Commons",
-  "src": "https://commons.wikimedia.org/wiki/File:Brise_Fan_LACMA_M.78.108.10.jpg"
- },
- "chest": {
-  "f": "/img/word/chest.jpg",
-  "lic": "CC BY-SA 2.5",
-  "by": "Anatomography Henry Vandyke Carter",
-  "src": "https://commons.wikimedia.org/wiki/File:Costal_cartilages.jpg"
- },
  "administer": {
+  "by": "Prefeitura de Olinda from Brasil",
   "f": "/img/word/administer.jpg",
   "lic": "CC BY 2.0",
-  "by": "Prefeitura de Olinda from Brasil",
   "src": "https://commons.wikimedia.org/wiki/File:13.09.17_Atendimento_Plocl%C3%ADnica_de_Ouro_Preto_(Sandro_Barros)_(36392809623).jpg"
+ },
+ "axe": {
+  "by": "タクナワン",
+  "f": "/img/word/axe.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Felling_axe.jpg"
+ },
+ "bun": {
+  "by": "jeffreyw",
+  "f": "/img/word/bun.jpg",
+  "lic": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Sesame_seed_hamburger_buns.jpg"
+ },
+ "chest": {
+  "by": "Anatomography Henry Vandyke Carter",
+  "f": "/img/word/chest.jpg",
+  "lic": "CC BY-SA 2.5",
+  "src": "https://commons.wikimedia.org/wiki/File:Costal_cartilages.jpg"
+ },
+ "cow": {
+  "by": "Hayden Soloviev",
+  "f": "/img/word/cow.jpg",
+  "lic": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee,_Quebec.jpg"
+ },
+ "cup": {
+  "by": "Vincennes Porcelain (France, circa 1739–1756), Francois Bin",
+  "f": "/img/word/cup.jpg",
+  "lic": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Cup_and_Saucer_LACMA_47.35.6a-b_(1_of_3).jpg"
+ },
+ "eggplant": {
+  "by": "Joydeep",
+  "f": "/img/word/eggplant.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG"
+ },
+ "fan": {
+  "by": "Wikimedia Commons",
+  "f": "/img/word/fan.jpg",
+  "lic": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Brise_Fan_LACMA_M.78.108.10.jpg"
+ },
+ "fork": {
+  "by": "Wikimedia Commons",
+  "f": "/img/word/fork.jpg",
+  "lic": "CC BY-SA 3.0 us",
+  "src": "https://commons.wikimedia.org/wiki/File:Assorted_forks.jpg"
+ },
+ "grass": {
+  "by": "Berglund from Richardson, Texas, USA",
+  "f": "/img/word/grass.jpg",
+  "lic": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:The_Lawn_UVa_2007.jpg"
+ },
+ "jellyfish": {
+  "by": "Dan90266",
+  "f": "/img/word/jellyfish.jpg",
+  "lic": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg"
+ },
+ "jungle": {
+  "by": "Bild von bere von awstburg auf Pixabay\n\nhttps://pixabay.com/",
+  "f": "/img/word/jungle.jpg",
+  "lic": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:Chiapas_Rainforest_crop.jpg"
+ },
+ "mango": {
+  "by": "Iifar",
+  "f": "/img/word/mango.jpg",
+  "lic": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+ },
+ "meat": {
+  "by": "Unknown photographer",
+  "f": "/img/word/meat.jpg",
+  "lic": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:FoodMeat.jpg"
+ },
+ "medication": {
+  "by": "Miyuki Meinaka",
+  "f": "/img/word/medication.jpg",
+  "lic": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Alinamin_A.jpg"
+ },
+ "olive": {
+  "by": "en:User:Nickfraser",
+  "f": "/img/word/olive.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg"
+ },
+ "ostrich": {
+  "by": "Yathin sk",
+  "f": "/img/word/ostrich.jpg",
+  "lic": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+ },
+ "panda": {
+  "by": "J. Patrick Fischer",
+  "f": "/img/word/panda.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+ },
+ "parrot": {
+  "by": "Wikimedia Commons contributor",
+  "f": "/img/word/parrot.jpg",
+  "lic": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg"
+ },
+ "rabbit": {
+  "by": "JM Ligero Loarte",
+  "f": "/img/word/rabbit.jpg",
+  "lic": "CC BY 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg"
+ },
+ "rose": {
+  "by": "Stan Shebs",
+  "f": "/img/word/rose.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg"
+ },
+ "ruler": {
+  "by": "Geof",
+  "f": "/img/word/ruler.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be,15.365.jpg"
+ },
+ "spoon": {
+  "by": "Donovan Govan.",
+  "f": "/img/word/spoon.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg"
+ },
+ "whale": {
+  "by": "Michaël CATANZARITI",
+  "f": "/img/word/whale.jpg",
+  "lic": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Southern_right_whale.jpg"
  }
 }
