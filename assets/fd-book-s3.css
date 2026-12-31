@@ -26,10 +26,12 @@ html.fd-s3book .ctl button,html.fd-s3book .ctl select{border-radius:999px !impor
 html.fd-s3book .sum{background:var(--s3-face) !important;border:2px solid var(--s3-line) !important;border-radius:16px !important;
   box-shadow:var(--s3-drop) !important;color:var(--s3-ink-soft) !important;margin:6px 12px !important;padding:12px 14px !important;
   font-size:13px !important;line-height:1.7 !important}
-html.fd-s3book .chips{display:flex !important;flex-wrap:wrap;gap:8px !important;padding:6px 12px 10px !important}
-html.fd-s3book .chips > *{border-radius:999px !important;border:2px solid var(--s3-line) !important;background:var(--s3-face) !important;
-  color:var(--s3-ink) !important;font:inherit !important;font-weight:700 !important;font-size:13px !important;
-  min-height:38px !important;display:inline-flex !important;align-items:center !important;padding:4px 14px !important}
+html.fd-s3book .chips{display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:center !important;
+  gap:8px !important;padding:6px 12px 10px !important}
+html.fd-s3book .chips > *{flex:0 0 auto !important;width:auto !important;border-radius:999px !important;border:2px solid var(--s3-line) !important;
+  background:var(--s3-face) !important;color:var(--s3-ink) !important;font:inherit !important;font-weight:700 !important;font-size:13px !important;
+  min-height:38px !important;display:inline-flex !important;align-items:center !important;justify-content:center !important;
+  padding:4px 14px !important;white-space:nowrap !important;box-shadow:none !important}
 html.fd-s3book .chips > .on,html.fd-s3book .chips > [aria-current]{border:2px solid var(--s3-ink) !important}
 /* the question card: the words card's surface, the stem on its own light face */
 html.fd-s3book .item{background:var(--s3-card) !important;border:2px solid var(--s3-line) !important;border-radius:16px !important;
