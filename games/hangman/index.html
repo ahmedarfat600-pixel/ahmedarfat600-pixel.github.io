@@ -166,7 +166,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     var box=el('div','end');
     var right=played.filter(function(x){return x.ok}).length;
     box.appendChild(el('p','subtitle','خلصت هانج مان'));
-    box.appendChild(el('div','score',right>=TOTAL?('الخمس كلمات كلهم صح'):(nw(right)+' من '+nw(TOTAL)+' كلمات صح')));
+    box.appendChild(el('div','score',right>=TOTAL?('الخمس كلمات كلها صح'):(nw(right)+' من '+nw(TOTAL)+' كلمات صح')));
     box.appendChild(el('p','subtitle',right>=4?'تمام، كمّل':'جرّب تاني وافتكر المعنى'));
     if(played.length){
       box.appendChild(el('p','words-title','الكلمات اللي لعبتها — دوس على أي كلمة تسمعها:'));

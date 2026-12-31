@@ -62,6 +62,8 @@ button{font:inherit;color:inherit;cursor:pointer}
   'use strict';
   var AR='٠١٢٣٤٥٦٧٨٩';
   function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
+  var NUMW=['صفر','واحدة','اتنين','تلاتة','أربعة','خمسة','ستة','سبعة','تمانية','تسعة','عشرة'];
+  function nw(n){return NUMW[n]!=null?NUMW[n]:ar(n)}
   var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سنة ستة ابتدائي',sec3:'ثالثة ثانوي'};
   var m=/[?&]g=([a-z0-9]+)/i.exec(location.search||'');
   var grade=(m&&NAMES[m[1].toLowerCase()])?m[1].toLowerCase():'sec3';
@@ -157,7 +159,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     card.innerHTML='';
     var box=el('div','end');
     box.appendChild(el('p','subtitle','خلصت الكويز'));
-    box.appendChild(el('div','score',ar(score)+' من '+ar(TOTAL)));
+    box.appendChild(el('div','score',nw(score)+' من '+ar(TOTAL)));
     var msg=score>=8?'ممتاز':score>=5?'كويس، كمّل':'راجع الكلمات وجرب تاني';
     box.appendChild(el('p','subtitle',msg));
     if(wrong.length){
