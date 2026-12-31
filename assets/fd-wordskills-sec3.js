@@ -76,11 +76,15 @@
      and example. Nothing is added to them here, and a unit whose tables are not read yet says so
      rather than showing an empty box. */
   var AFF = null;
+  /* Units 4-6 tables were read against the wrong PDF (a Grade 7 book), so their pages are unverified.
+     The rows stay in wordskills-affixes-sec3.json untouched; only the display is held back until they
+     are read again from the real 3rd-secondary book. */
+  var VERIFIED_AFFIX = [1, 2, 3];
   function affixBox(u) {
     var box = el('div', 'sec');
     var h = el('h2', null, 'السوابق واللواحق — جدول الكتاب');
     box.appendChild(h);
-    var tables = AFF && AFF.units && AFF.units[String(u)];
+    var tables = (VERIFIED_AFFIX.indexOf(+u) >= 0) ? (AFF && AFF.units && AFF.units[String(u)]) : null;
     if (!tables || !tables.length) {
       box.appendChild(el('p', 'meta', 'جداول الوحدة دي لسه ما اتقرتش من صفحات الكتاب.'));
       return box;
