@@ -465,4 +465,19 @@ loadJson('/games/word-sort/words.json').then(function(d){
   app.appendChild(el('div','pick clay','مش قادر أحمّل الكلمات دلوقتي. جرّب تاني بعد شوية.'));
 });
 })();
-</script><script src="/assets/fd-grade.js?v=3" defer></script></body></html>
+</script><script src="/assets/fd-grade.js?v=3" defer></script><script>
+/* honour the grade in the link, the way the other game tiles do: with ?g=sec3 a pupil lands
+   straight in their own grade instead of picking it twice. Additive; the picker stays. */
+(function(){try{
+  var m=/[?&]g=([a-z0-9]+)/.exec(location.search||''); if(!m)return;
+  var LAB={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',sec3:'ثالثة ثانوي'};
+  var want=LAB[m[1]]; if(!want)return;
+  var n=0, t=setInterval(function(){
+    n++;
+    var b=[].slice.call(document.querySelectorAll('button')).filter(function(x){return (x.textContent||'').trim()===want})[0];
+    if(b){clearInterval(t); b.click(); return;}
+    if(n>25)clearInterval(t);
+  },300);
+}catch(e){}})();
+</script>
+</body></html>
