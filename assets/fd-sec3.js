@@ -1484,5 +1484,19 @@
   window.addEventListener('hashchange', function () { soon(250); setTimeout(run, 900); });
   var root = document.getElementById('root');
   if (root && window.MutationObserver) new MutationObserver(function () { soon(600); }).observe(root, { childList: true, subtree: true });
+  /* A link sent to a pupil is often the first thing the browser loads: the app bundle answers an
+     unknown deep hash by drawing the home screen, and it can do that after our first two passes,
+     so the words screen was wiped and the pupil saw the hub under a #/sec3/... address. Keep
+     asking until our own screen is actually in the page. */
+  var coldTries = 0;
+  function cold() {
+    if (route()[0] !== 'sec3') return;
+    var mine = document.getElementById('fd-sec3');
+    if (mine && (mine.innerText || '').trim().length > 40) return;
+    run();
+    if (coldTries++ < 40) setTimeout(cold, 350);
+  }
   setTimeout(run, 600); setTimeout(run, 1600);
+  setTimeout(cold, 900);
+  document.addEventListener('DOMContentLoaded', function () { setTimeout(cold, 300); });
 })();
