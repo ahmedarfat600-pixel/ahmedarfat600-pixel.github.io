@@ -186,6 +186,14 @@
    "by": "Pmau",
    "crop": "cracked dry earth",
    "kind": "photo"
+  },
+  "collapse": {
+   "file": "collapse.jpg",
+   "src": "https://commons.wikimedia.org/wiki/File:2024_Building_collapse_accident_in_Tongling,_Anhui.png",
+   "lic": "CC BY 4.0",
+   "by": "中国新闻社",
+   "crop": "a collapsed building with rubble, single subject",
+   "kind": "photo"
   }
  },
  "flagged": {
@@ -225,14 +233,17 @@
   "revolutionized": "a battle painting",
   "meteorologist": "a storm scene, no meteorologist",
   "pessimistic": "a painting of two men",
-  "pessimism": "a painting of two men"
+  "pessimism": "a painting of two men",
+  "chaos": "only data plots and graphs - needs an illustration of disorder",
+  "beep": "no picture of a sound; the category holds keys, circuit boards and shop shelves",
+  "administrator": "group photos and an avatar, nothing that reads as one administrator at card size"
  },
  "head_words_status": {
-  "chaos": "no candidate yet",
-  "collapse": "no candidate yet",
-  "beep": "no candidate yet",
+  "chaos": "flagged",
+  "collapse": "entry",
+  "beep": "flagged",
   "administer": "already live (shipped earlier today, /img/word/administer.jpg)",
-  "administrator": "no candidate yet",
+  "administrator": "flagged",
   "attention": "flagged",
   "chest": "entry"
  },
