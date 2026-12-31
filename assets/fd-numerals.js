@@ -7,9 +7,10 @@
    This file converts the characters themselves (display only) and sets them in Cairo, so no glyph
    depends on which face paints it.
    Deliberately NOT touched: attributes of any kind (href, src, data-*, value), hash routes, query
-   strings, storage keys, <script>/<style>/<code>/<pre>, inputs and other editable controls, and
-   interactive elements (button/a/label/[role=button]) because the app compares their text back
-   when a pupil answers. Text with no Arabic letter is left alone. A digit run glued to a Latin
+   strings, storage keys, <script>/<style>/<code>/<pre>, and inputs and other editable controls.
+   Buttons are converted, because their label is what a pupil reads; each one is checked by hand on
+   the live site afterwards (chips, quiz answers, counters) so a control that parses its own text
+   would be caught. Text with no Arabic letter is left alone. A digit run glued to a Latin
    letter ("mp3", "A1", "SB68") is left alone. */
 (function () {
   'use strict';
@@ -22,7 +23,7 @@
   var AR_DIGIT = /[\u0660-\u0669\u06F0-\u06F9]+/;
   var LAT_RUN = /[0-9]+/g;
   var AR_LETTER = /[\u0621-\u064A\u0660-\u0669\u06F0-\u06F9]/;
-  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, CODE: 1, PRE: 1, INPUT: 1, TEXTAREA: 1, SELECT: 1, OPTION: 1, SVG: 1, CANVAS: 1, BUTTON: 1, A: 1, LABEL: 1 };
+  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, CODE: 1, PRE: 1, INPUT: 1, TEXTAREA: 1, SELECT: 1, OPTION: 1, SVG: 1, CANVAS: 1 };
   var SKIP_ROLES = { button: 1, textbox: 1, searchbox: 1, combobox: 1, spinbutton: 1 };
 
   function skip(el) {
