@@ -1,0 +1,548 @@
+{
+ "grade": "prim3",
+ "_source": "Ministry of Education and Technical Education, Primary 3 English, Term 1, 2026/2027 Student Book (image-only PDF; Scope and Sequence p.4 read visually, lesson titles from book/assessments OCR)",
+ "_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary3/Term1/StudentBook/English_language_prim3_t1.pdf",
+ "_completeness": "structure complete (6 units; prim2 24 lessons, prim3 23 lessons - unit 4 has 3); vocabulary = Scope and Sequence core lists only (Vocabulary + Phonics example words), lesson-level labelled words not extracted; Arabic meanings NOT in source, ar empty pending Step Ahead/El-Moasser sourcing",
+ "units": [
+  {
+   "u": 1,
+   "title": "Let's Learn Together!",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Greetings and Introductions"
+    },
+    {
+     "l": 2,
+     "title": "Classroom Rules"
+    },
+    {
+     "l": 3,
+     "title": "Describing People"
+    },
+    {
+     "l": 4,
+     "title": "Daily Routines"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "good morning",
+     "ar": ""
+    },
+    {
+     "en": "how are you?",
+     "ar": ""
+    },
+    {
+     "en": "see you later",
+     "ar": ""
+    },
+    {
+     "en": "nice to meet you",
+     "ar": ""
+    },
+    {
+     "en": "goodbye",
+     "ar": ""
+    },
+    {
+     "en": "hello",
+     "ar": ""
+    },
+    {
+     "en": "I'm fine",
+     "ar": ""
+    },
+    {
+     "en": "thank you",
+     "ar": ""
+    },
+    {
+     "en": "what",
+     "ar": ""
+    },
+    {
+     "en": "whale",
+     "ar": ""
+    },
+    {
+     "en": "white",
+     "ar": ""
+    },
+    {
+     "en": "get up",
+     "ar": ""
+    },
+    {
+     "en": "go",
+     "ar": ""
+    },
+    {
+     "en": "study",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 2,
+   "title": "My Family and I",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Meet My Family"
+    },
+    {
+     "l": 2,
+     "title": "Family Traditions and Celebrations"
+    },
+    {
+     "l": 3,
+     "title": "My Family Helps Me Grow"
+    },
+    {
+     "l": 4,
+     "title": "Jobs in My Family"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "father",
+     "ar": ""
+    },
+    {
+     "en": "mother",
+     "ar": ""
+    },
+    {
+     "en": "brother",
+     "ar": ""
+    },
+    {
+     "en": "sister",
+     "ar": ""
+    },
+    {
+     "en": "grandmother",
+     "ar": ""
+    },
+    {
+     "en": "grandfather",
+     "ar": ""
+    },
+    {
+     "en": "aunt",
+     "ar": ""
+    },
+    {
+     "en": "cousin",
+     "ar": ""
+    },
+    {
+     "en": "uncle",
+     "ar": ""
+    },
+    {
+     "en": "teacher",
+     "ar": ""
+    },
+    {
+     "en": "doctor",
+     "ar": ""
+    },
+    {
+     "en": "baker",
+     "ar": ""
+    },
+    {
+     "en": "farmer",
+     "ar": ""
+    },
+    {
+     "en": "pilot",
+     "ar": ""
+    },
+    {
+     "en": "phone",
+     "ar": ""
+    },
+    {
+     "en": "elephant",
+     "ar": ""
+    },
+    {
+     "en": "graph",
+     "ar": ""
+    },
+    {
+     "en": "exam",
+     "ar": ""
+    },
+    {
+     "en": "exit",
+     "ar": ""
+    },
+    {
+     "en": "example",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 3,
+   "title": "New Adventures",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Places Around Me"
+    },
+    {
+     "l": 2,
+     "title": "Egypt's Landmarks"
+    },
+    {
+     "l": 3,
+     "title": "Map It Out"
+    },
+    {
+     "l": 4,
+     "title": "A School Trip to the Zoo"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "house",
+     "ar": ""
+    },
+    {
+     "en": "museum",
+     "ar": ""
+    },
+    {
+     "en": "supermarket",
+     "ar": ""
+    },
+    {
+     "en": "park",
+     "ar": ""
+    },
+    {
+     "en": "library",
+     "ar": ""
+    },
+    {
+     "en": "train station",
+     "ar": ""
+    },
+    {
+     "en": "buzz",
+     "ar": ""
+    },
+    {
+     "en": "miss",
+     "ar": ""
+    },
+    {
+     "en": "bell",
+     "ar": ""
+    },
+    {
+     "en": "tell",
+     "ar": ""
+    },
+    {
+     "en": "duck",
+     "ar": ""
+    },
+    {
+     "en": "neck",
+     "ar": ""
+    },
+    {
+     "en": "truck",
+     "ar": ""
+    },
+    {
+     "en": "walked",
+     "ar": ""
+    },
+    {
+     "en": "played",
+     "ar": ""
+    },
+    {
+     "en": "jumped",
+     "ar": ""
+    },
+    {
+     "en": "kicked",
+     "ar": ""
+    },
+    {
+     "en": "pushed",
+     "ar": ""
+    },
+    {
+     "en": "clapped",
+     "ar": ""
+    },
+    {
+     "en": "cleaned",
+     "ar": ""
+    },
+    {
+     "en": "called",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 4,
+   "title": "Let's Tell Stories!",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "How We Feel"
+    },
+    {
+     "l": 2,
+     "title": "A Helping Hand"
+    },
+    {
+     "l": 3,
+     "title": "A Big Win"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "happy",
+     "ar": ""
+    },
+    {
+     "en": "scared",
+     "ar": ""
+    },
+    {
+     "en": "shy",
+     "ar": ""
+    },
+    {
+     "en": "sad",
+     "ar": ""
+    },
+    {
+     "en": "excited",
+     "ar": ""
+    },
+    {
+     "en": "angry",
+     "ar": ""
+    },
+    {
+     "en": "tired",
+     "ar": ""
+    },
+    {
+     "en": "bored",
+     "ar": ""
+    },
+    {
+     "en": "cat",
+     "ar": ""
+    },
+    {
+     "en": "cook",
+     "ar": ""
+    },
+    {
+     "en": "car",
+     "ar": ""
+    },
+    {
+     "en": "city",
+     "ar": ""
+    },
+    {
+     "en": "face",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 5,
+   "title": "Together Is Better",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Teamwork & Chores"
+    },
+    {
+     "l": 2,
+     "title": "Teamwork at School"
+    },
+    {
+     "l": 3,
+     "title": "Teamwork in Sports"
+    },
+    {
+     "l": 4,
+     "title": "I Help My Community!"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "chores",
+     "ar": ""
+    },
+    {
+     "en": "tidy up",
+     "ar": ""
+    },
+    {
+     "en": "share",
+     "ar": ""
+    },
+    {
+     "en": "care",
+     "ar": ""
+    },
+    {
+     "en": "win",
+     "ar": ""
+    },
+    {
+     "en": "cheer",
+     "ar": ""
+    },
+    {
+     "en": "plant",
+     "ar": ""
+    },
+    {
+     "en": "donate",
+     "ar": ""
+    },
+    {
+     "en": "gum",
+     "ar": ""
+    },
+    {
+     "en": "go",
+     "ar": ""
+    },
+    {
+     "en": "dog",
+     "ar": ""
+    },
+    {
+     "en": "giraffe",
+     "ar": ""
+    },
+    {
+     "en": "Egypt",
+     "ar": ""
+    },
+    {
+     "en": "page",
+     "ar": ""
+    },
+    {
+     "en": "help",
+     "ar": ""
+    },
+    {
+     "en": "plan",
+     "ar": ""
+    },
+    {
+     "en": "fix",
+     "ar": ""
+    },
+    {
+     "en": "agree",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 6,
+   "title": "Dare to Dream",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "My Goal, My Dream"
+    },
+    {
+     "l": 2,
+     "title": "A Day to Remember"
+    },
+    {
+     "l": 3,
+     "title": "I Did It!"
+    },
+    {
+     "l": 4,
+     "title": "Helping Others Succeed"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "goal",
+     "ar": ""
+    },
+    {
+     "en": "try",
+     "ar": ""
+    },
+    {
+     "en": "step",
+     "ar": ""
+    },
+    {
+     "en": "plan",
+     "ar": ""
+    },
+    {
+     "en": "practice",
+     "ar": ""
+    },
+    {
+     "en": "celebrate",
+     "ar": ""
+    },
+    {
+     "en": "success",
+     "ar": ""
+    },
+    {
+     "en": "achieve",
+     "ar": ""
+    },
+    {
+     "en": "spring",
+     "ar": ""
+    },
+    {
+     "en": "splash",
+     "ar": ""
+    },
+    {
+     "en": "screen",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  }
+ ]
+}

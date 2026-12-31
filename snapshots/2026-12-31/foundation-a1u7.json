@@ -1,0 +1,1461 @@
+{
+ "code": "A1-U07",
+ "level": "A1",
+ "unit": 7,
+ "title": "الأكل",
+ "titleEn": "Food and Drink",
+ "goal": "في آخر الوحدة تكون عرفت أسماء أكل وشرب كتير بالإنجليزي، وتقول بتحب إيه وما بتحبش إيه بـ like، وتطلب شوية من حاجة بـ some.",
+ "letters": [
+  {
+   "l": "b",
+   "name": "بي",
+   "sound": "ب",
+   "ex": "bread",
+   "exAr": "عيش",
+   "i": "1f35e",
+   "tip": "ب، زي أول bread وbanana."
+  },
+  {
+   "l": "r",
+   "name": "آر",
+   "sound": "ر",
+   "ex": "rice",
+   "exAr": "رز",
+   "i": "1f35a",
+   "tip": "ر خفيفة، زي أول rice."
+  },
+  {
+   "l": "m",
+   "name": "إم",
+   "sound": "م",
+   "ex": "milk",
+   "exAr": "لبن",
+   "i": "1f95b",
+   "tip": "م، زي أول milk وmango."
+  },
+  {
+   "l": "c",
+   "name": "سي",
+   "sound": "ك",
+   "ex": "cake",
+   "exAr": "كيكة",
+   "i": "1f370",
+   "tip": "هنا c بتتقال ك، زي cake وcarrot."
+  },
+  {
+   "l": "t",
+   "name": "تي",
+   "sound": "ت",
+   "ex": "tea",
+   "exAr": "شاي",
+   "i": "1f375",
+   "tip": "ت، مش «ط»، زي tea وtomato."
+  },
+  {
+   "l": "w",
+   "name": "دبليو",
+   "sound": "و",
+   "ex": "water",
+   "exAr": "مية",
+   "i": "1f4a7",
+   "tip": "و، زي أول water."
+  }
+ ],
+ "pairs": [
+  {
+   "a": "pear",
+   "b": "pair",
+   "ar": "بير / بير",
+   "note": "pear (كمثرى) وpair (جوز / اتنين) بيتنطقوا زي بعض تقريبًا."
+  },
+  {
+   "a": "flour",
+   "b": "flower",
+   "ar": "فلاور / فلاور",
+   "note": "flour (دقيق) وflower (وردة) بيتنطقوا زي بعض تقريبًا."
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "type": "كلمات 1",
+   "name": "أكل وشرب",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "أهم كلمات الأكل والشرب. دوس على أي كلمة تسمعها، وبعدين جاوب التمرين."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "bread",
+       "ar": "عيش / خبز",
+       "i": "1f35e"
+      },
+      {
+       "en": "rice",
+       "ar": "رز",
+       "i": "1f35a"
+      },
+      {
+       "en": "egg",
+       "ar": "بيضة",
+       "i": "1f95a"
+      },
+      {
+       "en": "cheese",
+       "ar": "جبنة",
+       "i": "1f9c0"
+      },
+      {
+       "en": "milk",
+       "ar": "لبن / حليب",
+       "i": "1f95b"
+      },
+      {
+       "en": "apple",
+       "ar": "تفاحة",
+       "i": "1f34e"
+      },
+      {
+       "en": "banana",
+       "ar": "موزة",
+       "i": "1f34c"
+      },
+      {
+       "en": "orange",
+       "ar": "برتقالة",
+       "i": "1f34a"
+      },
+      {
+       "en": "chicken",
+       "ar": "فراخ",
+       "i": "1f357"
+      },
+      {
+       "en": "fish",
+       "ar": "سمك",
+       "i": "1f41f"
+      },
+      {
+       "en": "meat",
+       "ar": "لحمة",
+       "i": "1f969"
+      },
+      {
+       "en": "cake",
+       "ar": "كيكة / تورتة",
+       "i": "1f370"
+      },
+      {
+       "en": "tea",
+       "ar": "شاي",
+       "i": "1f375"
+      },
+      {
+       "en": "water",
+       "ar": "مية",
+       "i": "1f4a7"
+      },
+      {
+       "en": "sugar",
+       "ar": "سكر",
+       "i": "1f36c"
+      },
+      {
+       "en": "salt",
+       "ar": "ملح",
+       "i": "1f9c2"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«عيش» بالإنجليزي:",
+       "o": [
+        "rice",
+        "bread",
+        "cake"
+       ],
+       "a": 1,
+       "why": "العيش = bread."
+      },
+      {
+       "q": "بنشرب إيه لما نعطش؟",
+       "o": [
+        "water",
+        "salt",
+        "cheese"
+       ],
+       "a": 0,
+       "why": "المية = water."
+      },
+      {
+       "q": "«جبنة» بالإنجليزي:",
+       "o": [
+        "egg",
+        "milk",
+        "cheese"
+       ],
+       "a": 2,
+       "why": "الجبنة = cheese."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «رز».",
+       "a": "rice",
+       "why": "Rice = رز."
+      },
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «تفاحة».",
+       "a": "apple",
+       "why": "Apple = تفاحة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "type": "كلمات 2",
+   "name": "وجبات وخضار وفاكهة",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "وجبات اليوم وخضار وفاكهة بناكلها كل يوم."
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "breakfast",
+       "ar": "فطار",
+       "i": "1f373"
+      },
+      {
+       "en": "lunch",
+       "ar": "غدا",
+       "i": "1f37d"
+      },
+      {
+       "en": "dinner",
+       "ar": "عشا",
+       "i": "1f37d"
+      },
+      {
+       "en": "soup",
+       "ar": "شوربة",
+       "i": "1f963"
+      },
+      {
+       "en": "salad",
+       "ar": "سلطة",
+       "i": "1f957"
+      },
+      {
+       "en": "pizza",
+       "ar": "بيتزا",
+       "i": "1f355"
+      },
+      {
+       "en": "sandwich",
+       "ar": "ساندويتش",
+       "i": "1f96a"
+      },
+      {
+       "en": "juice",
+       "ar": "عصير",
+       "i": "1f9c3"
+      },
+      {
+       "en": "butter",
+       "ar": "زبدة",
+       "i": "1f9c8"
+      },
+      {
+       "en": "honey",
+       "ar": "عسل",
+       "i": "1f36f"
+      },
+      {
+       "en": "potato",
+       "ar": "بطاطس",
+       "i": "1f954"
+      },
+      {
+       "en": "tomato",
+       "ar": "طماطم",
+       "i": "1f345"
+      },
+      {
+       "en": "carrot",
+       "ar": "جزر",
+       "i": "1f955"
+      },
+      {
+       "en": "lemon",
+       "ar": "ليمون",
+       "i": "1f34b"
+      },
+      {
+       "en": "mango",
+       "ar": "مانجو",
+       "i": "1f96d"
+      },
+      {
+       "en": "grapes",
+       "ar": "عنب",
+       "i": "1f347"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "أول وجبة في اليوم اسمها إيه؟",
+       "o": [
+        "dinner",
+        "lunch",
+        "breakfast"
+       ],
+       "a": 2,
+       "why": "الفطار = breakfast."
+      },
+      {
+       "q": "«عصير» بالإنجليزي:",
+       "o": [
+        "juice",
+        "soup",
+        "honey"
+       ],
+       "a": 0,
+       "why": "العصير = juice."
+      },
+      {
+       "q": "«بطاطس» بالإنجليزي:",
+       "o": [
+        "tomato",
+        "potato",
+        "carrot"
+       ],
+       "a": 1,
+       "why": "البطاطس = potato."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «غدا».",
+       "a": "lunch",
+       "why": "Lunch = غدا."
+      },
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «مانجو».",
+       "a": "mango",
+       "why": "Mango = مانجو."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "type": "صوتيات",
+   "name": "أصوات الأكل",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "أصوات كلمات الأكل: b زي bread، وm زي milk، وt زي tea."
+    },
+    {
+     "k": "abc"
+    },
+    {
+     "k": "pairs"
+    },
+    {
+     "k": "record",
+     "items": [
+      {
+       "en": "bread",
+       "ar": "عيش",
+       "i": "1f35e"
+      },
+      {
+       "en": "rice",
+       "ar": "رز",
+       "i": "1f35a"
+      },
+      {
+       "en": "milk",
+       "ar": "لبن",
+       "i": "1f95b"
+      },
+      {
+       "en": "cake",
+       "ar": "كيكة",
+       "i": "1f370"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "كلمة bread بتبدأ بصوت إيه؟",
+       "o": [
+        "b",
+        "d",
+        "p"
+       ],
+       "a": 0,
+       "why": "bread بتبدأ بـ b."
+      },
+      {
+       "q": "كلمة tea بتبدأ بحرف إيه؟",
+       "o": [
+        "d",
+        "t",
+        "s"
+       ],
+       "a": 1,
+       "why": "tea بتبدأ بـ t."
+      },
+      {
+       "q": "كلمة milk بتبدأ بصوت إيه؟",
+       "o": [
+        "n",
+        "m",
+        "l"
+       ],
+       "a": 1,
+       "why": "milk بتبدأ بـ m."
+      },
+      {
+       "q": "pear وpair بيتنطقوا إزاي؟",
+       "o": [
+        "مختلفين خالص",
+        "زي بعض تقريبًا",
+        "محدش بيقولهم"
+       ],
+       "a": 1,
+       "why": "الاتنين بيتنطقوا «بير» تقريبًا."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الحرف الأول في كلمة rice.",
+       "a": "r",
+       "why": "Rice بتبدأ بـ r."
+      },
+      {
+       "q": "اكتب الحرف الأول في كلمة water.",
+       "a": "w",
+       "why": "Water بتبدأ بـ w."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "type": "جرامر 1",
+   "name": "I like / I don't like",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "I like = أنا بحب. I don't like = أنا ما بحبش. والسؤال: Do you like ...؟"
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "I like rice and chicken.",
+       "ar": "أنا بحب الرز والفراخ."
+      },
+      {
+       "en": "I don't like fish.",
+       "ar": "أنا ما بحبش السمك."
+      },
+      {
+       "en": "She likes cake.",
+       "ar": "هي بتحب الكيكة."
+      },
+      {
+       "en": "Do you like tea? Yes, I do.",
+       "ar": "بتحب الشاي؟ أيوه بحبه."
+      },
+      {
+       "en": "He doesn't like milk.",
+       "ar": "هو ما بيحبش اللبن."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "I ___ apples. (بحب)",
+       "o": [
+        "like",
+        "likes",
+        "liking"
+       ],
+       "a": 0,
+       "why": "مع I بنقول like."
+      },
+      {
+       "q": "She ___ cake. (بتحب)",
+       "o": [
+        "like",
+        "likes",
+        "is like"
+       ],
+       "a": 1,
+       "why": "مع she بنزود s: likes."
+      },
+      {
+       "q": "I ___ like fish. (ما بحبش)",
+       "o": [
+        "don't",
+        "doesn't",
+        "am not"
+       ],
+       "a": 0,
+       "why": "مع I النفي don't like."
+      },
+      {
+       "q": "___ you like tea?",
+       "o": [
+        "Does",
+        "Do",
+        "Is"
+       ],
+       "a": 1,
+       "why": "السؤال مع you بيبدأ بـ Do."
+      },
+      {
+       "q": "He ___ like milk. (ما بيحبش)",
+       "o": [
+        "don't",
+        "doesn't",
+        "not"
+       ],
+       "a": 1,
+       "why": "مع he النفي doesn't like."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "I ___ rice. (بحب)",
+       "a": "like",
+       "why": "مع I: like."
+      },
+      {
+       "q": "She ___ bananas. (بتحب)",
+       "a": "likes",
+       "why": "مع she: likes."
+      },
+      {
+       "q": "___ you like pizza? (هل بتحب)",
+       "a": "Do",
+       "why": "السؤال بـ Do you like...؟"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "type": "جرامر 2",
+   "name": "some / any",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "some = شوية / بعض، بنقولها في الجملة العادية. any بنقولها في السؤال والنفي."
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "I want some water, please.",
+       "ar": "أنا عايز شوية مية لو سمحت."
+      },
+      {
+       "en": "We have got some bread.",
+       "ar": "عندنا شوية عيش."
+      },
+      {
+       "en": "Have you got any sugar?",
+       "ar": "عندك سكر؟"
+      },
+      {
+       "en": "I haven't got any milk.",
+       "ar": "ما عنديش لبن."
+      },
+      {
+       "en": "Can I have some cake?",
+       "ar": "ممكن آخد شوية كيكة؟"
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "I want ___ water. (شوية)",
+       "o": [
+        "some",
+        "any",
+        "a water"
+       ],
+       "a": 0,
+       "why": "في الطلب العادي بنقول some."
+      },
+      {
+       "q": "Have you got ___ eggs?",
+       "o": [
+        "some",
+        "any",
+        "an"
+       ],
+       "a": 1,
+       "why": "في السؤال بنقول any."
+      },
+      {
+       "q": "We haven't got ___ bread.",
+       "o": [
+        "some",
+        "any",
+        "the"
+       ],
+       "a": 1,
+       "why": "في النفي بنقول any."
+      },
+      {
+       "q": "She has got ___ cheese.",
+       "o": [
+        "some",
+        "any",
+        "a cheese"
+       ],
+       "a": 0,
+       "why": "في الجملة العادية some."
+      },
+      {
+       "q": "Can I have ___ juice, please?",
+       "o": [
+        "any",
+        "some",
+        "a juice"
+       ],
+       "a": 1,
+       "why": "الطلب المؤدب بياخد some."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "I want ___ tea. (شوية)",
+       "a": "some",
+       "why": "طلب عادي: some."
+      },
+      {
+       "q": "Have you got ___ salt?",
+       "a": "any",
+       "why": "سؤال: any."
+      },
+      {
+       "q": "I haven't got ___ sugar.",
+       "a": "any",
+       "why": "نفي: any."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "type": "استماع",
+   "name": "اسمع واختار",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "دوس على «اسمع» واختار اللي سمعته. تقدر تسمع أكتر من مرة."
+    },
+    {
+     "k": "listen",
+     "items": [
+      {
+       "en": "i like rice and chicken",
+       "o": [
+        "I like rice and chicken.",
+        "I don't like rice and chicken.",
+        "I like rice and fish."
+       ],
+       "a": 0,
+       "why": "سمعت like rice and chicken."
+      },
+      {
+       "en": "she does not like milk",
+       "o": [
+        "She likes milk.",
+        "She doesn't like milk.",
+        "He doesn't like milk."
+       ],
+       "a": 1,
+       "why": "she doesn't like milk."
+      },
+      {
+       "en": "we have got some bread and cheese",
+       "o": [
+        "We have got some bread and cheese.",
+        "We have got some cake and cheese.",
+        "They have got some bread and cheese."
+       ],
+       "a": 0,
+       "why": "bread and cheese."
+      },
+      {
+       "en": "do you like tea",
+       "o": [
+        "Do you like coffee?",
+        "Do you like tea?",
+        "Does she like tea?"
+       ],
+       "a": 1,
+       "why": "Do you like tea?"
+      },
+      {
+       "en": "i want some water please",
+       "o": [
+        "I want some juice, please.",
+        "I want some water, please.",
+        "She wants some water, please."
+       ],
+       "a": 1,
+       "why": "some water."
+      },
+      {
+       "en": "breakfast is bread egg and milk",
+       "o": [
+        "Breakfast is bread, egg and milk.",
+        "Breakfast is cake, egg and milk.",
+        "Dinner is bread, egg and milk."
+       ],
+       "a": 0,
+       "why": "bread, egg and milk."
+      }
+     ]
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«I am hungry» معناها إيه؟",
+       "o": [
+        "أنا عطشان",
+        "أنا جعان",
+        "أنا تعبان"
+       ],
+       "a": 1,
+       "why": "hungry = جعان."
+      },
+      {
+       "q": "بنحط السكر في إيه؟",
+       "o": [
+        "tea",
+        "soup",
+        "salad"
+       ],
+       "a": 0,
+       "why": "السكر في الشاي."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "type": "قراءة",
+   "name": "فطار علي",
+   "blocks": [
+    {
+     "k": "read",
+     "title": "فطار علي",
+     "lines": [
+      {
+       "en": "Ali gets up early every day.",
+       "ar": "علي بيصحى بدري كل يوم."
+      },
+      {
+       "en": "He eats bread, egg and cheese for breakfast.",
+       "ar": "هو بياكل عيش وبيض وجبنة في الفطار."
+      },
+      {
+       "en": "He drinks a glass of milk.",
+       "ar": "هو بيشرب كوباية لبن."
+      },
+      {
+       "en": "Ali likes apples and bananas.",
+       "ar": "علي بيحب التفاح والموز."
+      },
+      {
+       "en": "He doesn't like tea with sugar.",
+       "ar": "هو ما بيحبش الشاي بسكر."
+      },
+      {
+       "en": "At lunch, he eats rice and chicken.",
+       "ar": "في الغدا بياكل رز وفراخ."
+      },
+      {
+       "en": "His mother makes a big salad.",
+       "ar": "مامته بتعمل سلطة كبيرة."
+      },
+      {
+       "en": "Ali is happy and healthy.",
+       "ar": "علي مبسوط وصحته كويسة."
+      }
+     ],
+     "qs": [
+      {
+       "q": "علي بياكل إيه في الفطار؟",
+       "o": [
+        "Bread, egg and cheese",
+        "Rice and chicken",
+        "Cake and tea"
+       ],
+       "a": 0,
+       "why": "الفطار عيش وبيض وجبنة."
+      },
+      {
+       "q": "علي ما بيحبش إيه؟",
+       "o": [
+        "Apples",
+        "Tea with sugar",
+        "Bananas"
+       ],
+       "a": 1,
+       "why": "He doesn't like tea with sugar."
+      },
+      {
+       "q": "بياكل إيه في الغدا؟",
+       "o": [
+        "Soup and salad",
+        "Rice and chicken",
+        "Pizza"
+       ],
+       "a": 1,
+       "why": "الغدا رز وفراخ."
+      }
+     ]
+    },
+    {
+     "k": "words",
+     "items": [
+      {
+       "en": "eat",
+       "ar": "ياكل",
+       "i": "1f37d"
+      },
+      {
+       "en": "drink",
+       "ar": "يشرب",
+       "i": "1f964"
+      },
+      {
+       "en": "glass",
+       "ar": "كوباية",
+       "i": "1f95b"
+      },
+      {
+       "en": "early",
+       "ar": "بدري",
+       "i": "1f305"
+      },
+      {
+       "en": "make",
+       "ar": "يعمل / يجهّز",
+       "i": "1f528"
+      },
+      {
+       "en": "happy",
+       "ar": "مبسوط",
+       "i": "1f642"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «أنا بحب الرز.»",
+       "a": "I like rice",
+       "why": "I like rice."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا عايز شوية مية.»",
+       "a": "I want some water",
+       "why": "I want some water."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "type": "محادثة",
+   "name": "في المطعم",
+   "blocks": [
+    {
+     "k": "dlg",
+     "title": "في المطعم",
+     "lines": [
+      {
+       "who": "A",
+       "en": "Good afternoon. Can I help you?",
+       "ar": "مساء الخير. أقدر أساعدك؟"
+      },
+      {
+       "who": "B",
+       "en": "Yes, please. I want some rice and chicken.",
+       "ar": "أيوه لو سمحت. عايز رز وفراخ."
+      },
+      {
+       "who": "A",
+       "en": "Do you like salad?",
+       "ar": "بتحب السلطة؟"
+      },
+      {
+       "who": "B",
+       "en": "Yes, I do. And some juice, please.",
+       "ar": "أيوه بحبها. وشوية عصير لو سمحت."
+      },
+      {
+       "who": "A",
+       "en": "Orange juice or mango juice?",
+       "ar": "عصير برتقال ولا عصير مانجو؟"
+      },
+      {
+       "who": "B",
+       "en": "Mango juice, please.",
+       "ar": "عصير مانجو لو سمحت."
+      },
+      {
+       "who": "A",
+       "en": "Here you are. Enjoy your meal!",
+       "ar": "اتفضل. بالهنا والشفا!"
+      },
+      {
+       "who": "B",
+       "en": "Thank you very much.",
+       "ar": "شكرًا جدًا."
+      },
+      {
+       "who": "A",
+       "en": "You are welcome.",
+       "ar": "العفو."
+      }
+     ],
+     "qs": [
+      {
+       "q": "الزبون طلب إيه؟",
+       "o": [
+        "Rice and chicken",
+        "Fish and soup",
+        "Pizza"
+       ],
+       "a": 0,
+       "why": "طلب رز وفراخ."
+      },
+      {
+       "q": "اختار عصير إيه؟",
+       "o": [
+        "Orange juice",
+        "Mango juice",
+        "Apple juice"
+       ],
+       "a": 1,
+       "why": "اختار عصير مانجو."
+      }
+     ]
+    },
+    {
+     "k": "sents",
+     "items": [
+      {
+       "en": "Can I help you?",
+       "ar": "أقدر أساعدك؟"
+      },
+      {
+       "en": "I want some juice, please.",
+       "ar": "عايز شوية عصير لو سمحت."
+      },
+      {
+       "en": "Here you are.",
+       "ar": "اتفضل."
+      },
+      {
+       "en": "Enjoy your meal!",
+       "ar": "بالهنا والشفا!"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «عايز شوية عصير لو سمحت.»",
+       "a": "I want some juice please",
+       "why": "I want some juice, please."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا ما بحبش السمك.»",
+       "a": "I don't like fish",
+       "why": "I don't like fish."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "type": "كتابة",
+   "name": "اكتب عن أكلك",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "رتّب الكلمات، وبعدين اكتب الجملة بنفسك."
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "I",
+        "like",
+        "rice",
+        "and",
+        "chicken."
+       ],
+       "why": "الترتيب: I like rice and chicken.",
+       "ar": "أنا بحب الرز والفراخ."
+      },
+      {
+       "words": [
+        "She",
+        "likes",
+        "cake."
+       ],
+       "why": "الترتيب: She likes cake.",
+       "ar": "هي بتحب الكيكة."
+      },
+      {
+       "words": [
+        "I",
+        "want",
+        "some",
+        "water."
+       ],
+       "why": "الترتيب: I want some water.",
+       "ar": "أنا عايز شوية مية."
+      },
+      {
+       "words": [
+        "Do",
+        "you",
+        "like",
+        "tea?"
+       ],
+       "why": "الترتيب: Do you like tea?",
+       "ar": "بتحب الشاي؟"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب بالإنجليزي: «هي بتحب الموز.»",
+       "a": "She likes bananas",
+       "why": "She likes bananas."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «عندك سكر؟»",
+       "a": "Have you got any sugar",
+       "why": "Have you got any sugar?"
+      }
+     ]
+    },
+    {
+     "k": "write",
+     "items": [
+      {
+       "q": "اكتب جملتين عن أكل بتحبه وأكل ما بتحبوش.",
+       "model": "I like pizza. I don't like fish.",
+       "hint": "I like … وبعدين I don't like …"
+      },
+      {
+       "q": "اكتب إنت بتاكل إيه في الفطار.",
+       "model": "For breakfast, I eat bread and egg. I drink milk.",
+       "hint": "For breakfast, I eat …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "type": "لعبة ومشروع",
+   "name": "لعبة أول حرف",
+   "blocks": [
+    {
+     "k": "game",
+     "rounds": [
+      {
+       "en": "bread",
+       "o": [
+        "b",
+        "d",
+        "p"
+       ],
+       "ans": "b"
+      },
+      {
+       "en": "rice",
+       "o": [
+        "r",
+        "l",
+        "w"
+       ],
+       "ans": "r"
+      },
+      {
+       "en": "milk",
+       "o": [
+        "n",
+        "m",
+        "k"
+       ],
+       "ans": "m"
+      },
+      {
+       "en": "cake",
+       "o": [
+        "c",
+        "s",
+        "k"
+       ],
+       "ans": "c"
+      },
+      {
+       "en": "tea",
+       "o": [
+        "d",
+        "t",
+        "s"
+       ],
+       "ans": "t"
+      },
+      {
+       "en": "water",
+       "o": [
+        "w",
+        "v",
+        "m"
+       ],
+       "ans": "w"
+      },
+      {
+       "en": "apple",
+       "o": [
+        "a",
+        "e",
+        "o"
+       ],
+       "ans": "a"
+      },
+      {
+       "en": "fish",
+       "o": [
+        "f",
+        "v",
+        "s"
+       ],
+       "ans": "f"
+      }
+     ]
+    },
+    {
+     "k": "project",
+     "items": [
+      "قول أسماء ٥ حاجات في مطبخ بيتكم بالإنجليزي.",
+      "قول أكلة بتحبها وأكلة ما بتحبهاش: I like … / I don't like …",
+      "اعمل فطار بسيط وقول بالإنجليزي إنت بتاكل إيه.",
+      "علّم حد في البيت ٣ كلمات أكل من الوحدة."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "type": "مراجعة",
+   "name": "مراجعة الوحدة",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "مراجعة سريعة على كل حاجة في الوحدة."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«سمك» بالإنجليزي:",
+       "o": [
+        "chicken",
+        "fish",
+        "meat"
+       ],
+       "a": 1,
+       "why": "السمك = fish."
+      },
+      {
+       "q": "«عشا» بالإنجليزي:",
+       "o": [
+        "lunch",
+        "breakfast",
+        "dinner"
+       ],
+       "a": 2,
+       "why": "العشا = dinner."
+      },
+      {
+       "q": "She ___ bananas. (بتحب)",
+       "o": [
+        "like",
+        "likes",
+        "liking"
+       ],
+       "a": 1,
+       "why": "مع she: likes."
+      },
+      {
+       "q": "I ___ like soup. (ما بحبش)",
+       "o": [
+        "doesn't",
+        "don't",
+        "am not"
+       ],
+       "a": 1,
+       "why": "مع I: don't like."
+      },
+      {
+       "q": "Have you got ___ cheese?",
+       "o": [
+        "some",
+        "any",
+        "a"
+       ],
+       "a": 1,
+       "why": "سؤال: any."
+      },
+      {
+       "q": "I want ___ juice. (شوية)",
+       "o": [
+        "some",
+        "any",
+        "a juice"
+       ],
+       "a": 0,
+       "why": "طلب عادي: some."
+      },
+      {
+       "q": "«عسل» بالإنجليزي:",
+       "o": [
+        "sugar",
+        "honey",
+        "salt"
+       ],
+       "a": 1,
+       "why": "العسل = honey."
+      },
+      {
+       "q": "___ you like pizza?",
+       "o": [
+        "Does",
+        "Do",
+        "Is"
+       ],
+       "a": 1,
+       "why": "Do you like...؟"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «فراخ».",
+       "a": "chicken",
+       "why": "Chicken = فراخ."
+      },
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «شوربة».",
+       "a": "soup",
+       "why": "Soup = شوربة."
+      },
+      {
+       "q": "She ___ cake. (بتحب)",
+       "a": "likes",
+       "why": "مع she: likes."
+      }
+     ]
+    },
+    {
+     "k": "order",
+     "items": [
+      {
+       "words": [
+        "I",
+        "want",
+        "some",
+        "cake."
+       ],
+       "why": "الترتيب: I want some cake.",
+       "ar": "أنا عايز شوية كيكة."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "type": "اختبار إتقان",
+   "name": "اختبار إتقان",
+   "blocks": [
+    {
+     "k": "intro",
+     "t": "اختبار الوحدة: ١٠ أسئلة. لازم تجيب ٨ من ١٠ عشان الوحدة تتحسب خلصت."
+    },
+    {
+     "k": "mcq",
+     "items": [
+      {
+       "q": "«لبن» بالإنجليزي:",
+       "o": [
+        "milk",
+        "juice",
+        "tea"
+       ],
+       "a": 0,
+       "why": "اللبن = milk."
+      },
+      {
+       "q": "«برتقالة» بالإنجليزي:",
+       "o": [
+        "apple",
+        "orange",
+        "lemon"
+       ],
+       "a": 1,
+       "why": "البرتقالة = orange."
+      },
+      {
+       "q": "I ___ rice. (بحب)",
+       "o": [
+        "likes",
+        "like",
+        "liking"
+       ],
+       "a": 1,
+       "why": "مع I: like."
+      },
+      {
+       "q": "He ___ like fish. (ما بيحبش)",
+       "o": [
+        "don't",
+        "doesn't",
+        "not"
+       ],
+       "a": 1,
+       "why": "مع he: doesn't like."
+      },
+      {
+       "q": "We have got ___ bread.",
+       "o": [
+        "some",
+        "any",
+        "a bread"
+       ],
+       "a": 0,
+       "why": "جملة عادية: some."
+      },
+      {
+       "q": "I haven't got ___ sugar.",
+       "o": [
+        "some",
+        "any",
+        "a"
+       ],
+       "a": 1,
+       "why": "نفي: any."
+      },
+      {
+       "q": "«غدا» بالإنجليزي:",
+       "o": [
+        "dinner",
+        "lunch",
+        "breakfast"
+       ],
+       "a": 1,
+       "why": "الغدا = lunch."
+      },
+      {
+       "q": "«جزر» بالإنجليزي:",
+       "o": [
+        "potato",
+        "tomato",
+        "carrot"
+       ],
+       "a": 2,
+       "why": "الجزر = carrot."
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "items": [
+      {
+       "q": "اكتب الكلمة الإنجليزية اللي معناها «بيضة».",
+       "a": "egg",
+       "why": "Egg = بيضة."
+      },
+      {
+       "q": "اكتب بالإنجليزي: «أنا بحب العصير.»",
+       "a": "I like juice",
+       "why": "I like juice."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
