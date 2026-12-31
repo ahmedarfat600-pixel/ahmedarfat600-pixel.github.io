@@ -34,14 +34,6 @@ body.fd-s3 .hub-opt.is-wrong{background:#fcd3d6;border-color:#ed313e}
 body.fd-s3 .hub-opt.is-wrong .fd-let{background:#ed313e;color:#fff}
 /* the reason line reads in the same card language, under the options */
 body.fd-s3 .hub-why{border-radius:12px;padding:8px 10px;background:#f6f1ff;margin-top:8px}
-body.dark.fd-s3 .hub-q{background:#221a35;border-color:rgba(139,107,255,.28);box-shadow:0 3px 0 rgba(0,0,0,.35)}
-body.dark.fd-s3 .hub-opt{background:#2a2140;border-color:#4a3a72;color:#f2edff}
-body.dark.fd-s3 .hub-opt .fd-let{background:#3b2f57;color:#f2edff}
-body.dark.fd-s3 .hub-opt.is-right{background:#1f4634;border-color:#4ade80}
-body.dark.fd-s3 .hub-opt.is-right .fd-let{background:#4ade80;color:#12251b}
-body.dark.fd-s3 .hub-opt.is-wrong{background:#4a2026;border-color:#f87171}
-body.dark.fd-s3 .hub-opt.is-wrong .fd-let{background:#f87171;color:#2a0f12}
-body.dark.fd-s3 .hub-why{background:#2a2140}
 /* the exercise cards and the feedback panel were the cream blocks; in the words card's language
    they take the same soft surface, the same hairline and the same solid shadow as the cards. */
 body.fd-s3 .hub-sheet{
@@ -58,18 +50,12 @@ body.fd-s3 .hub-fb{
 }
 body.fd-s3 .hub-fb.ok{background:#e4f7ec;border-color:rgba(46,157,107,.35)}
 body.fd-s3 .hub-fb.no{background:#fdeef0;border-color:rgba(237,49,62,.30)}
-body.dark.fd-s3 .hub-sheet{background:#221a35;border-color:rgba(139,107,255,.28);box-shadow:0 3px 0 rgba(0,0,0,.35)}
-body.dark.fd-s3 .hub-fb{background:#2a2140;border-color:rgba(139,107,255,.24)}
-body.dark.fd-s3 .hub-fb.ok{background:#1f4634;border-color:#4ade80}
-body.dark.fd-s3 .hub-fb.no{background:#4a2026;border-color:#f87171}
 /* the cream block must not survive anywhere on this grade: the feedback panel and the exercise
    cards take the word card surface even where the app's own rule is more specific. */
 body.fd-s3 .hub-sheet, body.fd-s3 .hub-sec{background:#f7f3ff !important}
 body.fd-s3 .hub-fb{background:#f7f3ff !important;border:2px solid rgba(124,92,214,.16) !important;border-radius:14px !important}
 body.fd-s3 .hub-fb.ok{background:#e4f7ec !important}
 body.fd-s3 .hub-fb.no{background:#fdeef0 !important}
-body.dark.fd-s3 .hub-sheet, body.dark.fd-s3 .hub-sec{background:#221a35 !important}
-body.dark.fd-s3 .hub-fb{background:#2a2140 !important}
 
 /* The word card holds its picture slot and its listen pill whatever the picture does. A word
    whose emoji has not arrived yet - or that has no honest emoji - keeps the same card height as
@@ -90,9 +76,7 @@ body.fd-s3 .fd-s3-lesson strong{font-weight:800}
 body.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{flex:0 0 100%;margin-inline-start:0;font-size:13px;font-weight:600;opacity:1;color:#3b2f63}
 body.fd-s3 .hub-h{font-size:14px;font-weight:800;color:#5b5470;margin:14px 0 6px;display:flex;gap:8px;align-items:baseline}
 body.fd-s3 .hub-h .fd-s3-secn{display:inline-block;margin-inline-start:8px;font-size:11px;font-weight:700;opacity:.6}
-body.dark.fd-s3 .fd-s3-lesson{background:linear-gradient(180deg,rgba(139,107,255,.22),rgba(139,107,255,.08));
   border-color:rgba(139,107,255,.3);color:#e9e2ff}
-body.dark.fd-s3 .hub-h{color:#c9c1e4}
 /* the five lessons of a unit, and the grammar/writing panes the book puts on lessons 3 and 5 */
 body.fd-s3 .fd-s3-lessons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
 body.fd-s3 .fd-s3-unit-title{direction:ltr;text-align:left;font-weight:800;font-size:13px;color:#7c5cd6;margin:6px 0 0}
@@ -104,9 +88,6 @@ body.fd-s3 .fd-s3-rule-body p{margin:6px 0;font-size:13px;line-height:1.8;color:
 body.fd-s3 .fd-s3-ex{display:grid;gap:8px;margin:8px 0 0}
 body.fd-s3 .fd-s3-exrow{background:#fffc;border:2px solid rgba(124,92,214,.16);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.5;color:#251f21}
 body.fd-s3 .fd-s3-note{font-size:12px;color:#6b6480;margin:10px 0 0}
-body.dark.fd-s3 .fd-s3-rule,body.dark.fd-s3 .fd-s3-exrow{background:#2a2140;border-color:rgba(139,107,255,.28);box-shadow:0 3px 0 rgba(0,0,0,.35)}
-body.dark.fd-s3 .fd-s3-rule-h,body.dark.fd-s3 .fd-s3-rule-body p,body.dark.fd-s3 .fd-s3-exrow{color:#f4efff}
-body.dark.fd-s3 .fd-s3-note,body.dark.fd-s3 .fd-s3-rule-pg{color:#c9c1e4}
 /* the 3ث book, drawn inside the app */
 body.fd-s3 .fd-s3-booktabs,body.fd-s3 .fd-s3-bookpages{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
 body.fd-s3 .fd-s3-booktabs .hub-chip.is-on,body.fd-s3 .fd-s3-bookpages .hub-chip.is-on{border:2px solid #251f21}
@@ -122,9 +103,6 @@ body.fd-s3 .hub-opt{display:flex;align-items:center;gap:10px;background:#fffc;bo
   border-radius:12px;min-height:48px;padding:8px 12px;font-size:15px;margin:0}
 body.fd-s3 .hub-opt.ok{background:#e4f7ec;border-color:#4ade80}
 body.fd-s3 .hub-opt.no{background:#fdeef0;border-color:#f87171}
-body.dark.fd-s3 .fd-s3-bq{background:#221a35;border-color:rgba(139,107,255,.28)}
-body.dark.fd-s3 .hub-opt{background:#2a2140;border-color:rgba(139,107,255,.28);color:#f4efff}
-body.dark.fd-s3 .fd-s3-why,body.dark.fd-s3 .fd-s3-bstem{color:#f4efff}
 /* one marker per option row: the letter in its disc says which option it is, and the row's own
    colour says right or wrong. The app's tick/cross badge sits on top of that and made a graded
    row read as two badges, so it is switched off here - inside the 3ث book screen only. */
@@ -142,14 +120,11 @@ body.fd-s3 .fd-s3-bq .fd-s3-why{display:block !important;width:100% !important;f
 body.fd-s3 .fd-s3-exstem{direction:ltr;text-align:left;font-size:14px;line-height:1.6}
 body.fd-s3 .fd-s3-exin{display:block;width:100%;box-sizing:border-box;margin:8px 0 0;min-height:44px;
   border-radius:12px;border:2px solid rgba(124,92,214,.16);background:#fff;padding:8px 12px;font:inherit;font-size:14px}
-body.dark.fd-s3 .fd-s3-exin{background:#221a35;border-color:rgba(139,107,255,.28);color:#f4efff}
 /* the book's own summary line and unit chips, in the platform's digits */
 body.fd-s3 .fd-s3-bsummary{background:#fffc;border:2px solid rgba(124,92,214,.16);border-radius:16px;
   box-shadow:0 3px 0 rgba(124,92,214,.14);padding:12px 14px;margin:12px 0;font-size:13px;line-height:1.9;color:#2f2a3d}
 body.fd-s3 .fd-s3-bookunits{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
-body.dark.fd-s3 .fd-s3-bsummary{background:#2a2140;border-color:rgba(139,107,255,.28);color:#f4efff}
 body.fd-s3 .fd-s3-secp{font-size:13px;font-weight:600;color:#4a3d72;margin:-2px 0 6px}
-body.dark.fd-s3 .fd-s3-secp{color:#c9c1e4}
 /* a word with no honest picture: the picture block is gone, not empty - the card is as tall as
    its content and the row stretches the shorter card so the row still lines up */
 .hub-card img.fdwp-blank{display:none !important}
@@ -172,24 +147,14 @@ body.dark.fd-s3 .fd-s3-secp{color:#c9c1e4}
 .fd-s3-exfb.no{background:rgba(201,70,61,.09)}
 .fd-s3-exwhy{font-size:12.5px;line-height:1.5;margin-top:4px;opacity:.9}
 .fd-s3-exnote{font-size:11.5px;line-height:1.5;margin-top:6px;opacity:.7}
-body.dark.fd-s3 .fd-s3-set{background:rgba(139,107,255,.16)}
-body.dark.fd-s3 .fd-s3-set strong,body.dark.fd-s3 .fd-s3-setins,body.dark.fd-s3 .fd-s3-setpg{color:#f4efff}
-body.dark.fd-s3 .fd-s3-opt{background:#221a33;border-color:rgba(139,107,255,.4);color:#f4efff}
-body.dark.fd-s3 .fd-s3-opt.ok{background:rgba(47,163,107,.22)}
-body.dark.fd-s3 .fd-s3-opt.no{background:rgba(201,70,61,.22)}
 
 /* the grammar block: the book's section label, its English rule line and its examples */
 body.fd-s3 .fd-s3-rule-l{font-size:12px;font-weight:800;color:#4a3d72;margin:12px 0 2px}
 body.fd-s3 .fd-s3-rule-en{direction:ltr;text-align:left;font-size:13px;line-height:1.7;margin:2px 0}
 body.fd-s3 .fd-s3-rule-ex{direction:ltr;text-align:left;font-size:12px;line-height:1.6;opacity:.82;margin:1px 0}
-body.dark.fd-s3 .fd-s3-rule-l{color:#d9d2f2}
-body.dark.fd-s3 .fd-s3-rule-en,body.dark.fd-s3 .fd-s3-rule-ex{color:#efe9ff}
 
 /* the part chip's page range: big enough to read, and darker than the chip's own text */
 body.fd-s3 .hub-chip .fd-s3-chip-pg{font-size:13px;font-weight:700;color:#2f2a3d;letter-spacing:.2px}
-body.dark.fd-s3 .hub-chip .fd-s3-chip-pg{color:#ffffff}
-body.dark.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{color:#efe9ff}
-body.dark.fd-s3 .fd-s3-secp,body.dark.fd-s3 .fd-s3-rule-pg{color:#e4dcff}
 
 /* The page numbers are set in a face whose Arabic-Indic numerals are distinguishable. In the
    display face the page uses, ٣ and ٢ are near-identical at 13px - two readers with the right
