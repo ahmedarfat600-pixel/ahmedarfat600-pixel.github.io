@@ -6,6 +6,7 @@ if(window.__FDR2)return;window.__FDR2=1;
 var FILE='/elmoasser-review2-sec3.json';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function lat(x){var e=el('span',null,x);e.dir='ltr';e.setAttribute('data-fd-nolatin','1');e.style.unicodeBidi='isolate';return e}
 function host(){
   var h=document.getElementById('fd-r2');
   if(h)return h;
@@ -23,7 +24,7 @@ function pill(){
   tabs.appendChild(b);
 }
 function itemLi(it){
-  var li=el('li');li.style.direction='auto';
+  var li=el('li');li.style.direction='auto';li.style.listStyle='none';
   var num=el('b',null,ar(it.n)+'. ');li.appendChild(num);
   li.appendChild(document.createTextNode(it.stem||''));
   if(it.cue){li.appendChild(document.createTextNode('  '));li.appendChild(el('span','t',it.cue));}
@@ -33,7 +34,7 @@ function itemLi(it){
     li.appendChild(box);
   }
   var ans=el('div','key');
-  if(it.answer!=null&&String(it.answer)!=='') ans.textContent='إجابة مشتغلة من بنك الموقع: '+it.answer+' — الكتاب مابيعرضش مفتاح لمراجعة ٢';
+  if(it.answer!=null&&String(it.answer)!==''){ans.appendChild(document.createTextNode('إجابة مشتغلة من بنك الموقع: '));ans.appendChild(lat(String(it.answer)));ans.appendChild(document.createTextNode(' — الكتاب مابيعرضش مفتاح لمراجعة ٢'));}
   else ans.textContent='الكتاب مابيديش إجابة للبند ده';
   li.appendChild(ans);
   return li;
@@ -41,7 +42,11 @@ function itemLi(it){
 function setBlock(s){
   var sec=el('section');
   var h=el('h2',null,s.title||'');h.dir='auto';sec.appendChild(h);
-  sec.appendChild(el('p','note','SB pages '+String(s.sb||'').replace(':',' : ')+' · صفحة الكتاب المطبوعة '+ar(s.printed_page||'')));
+  var meta=el('p','note');
+  meta.appendChild(lat('SB pages '+String(s.sb||'').replace(':',' : ')));
+  meta.appendChild(document.createTextNode(' · صفحة الكتاب '));
+  meta.appendChild(lat(String(s.printed_page||'')));
+  sec.appendChild(meta);
   if(s.passage){
     var p=el('div');p.dir='ltr';
     p.style.cssText='font-size:.85rem;line-height:1.7;background:#1f1a2b;border-radius:12px;padding:10px;margin:0 0 10px;text-align:left';
@@ -53,9 +58,15 @@ function setBlock(s){
     var ol=el('ol');
     (s.items||[]).forEach(function(it){ol.appendChild(itemLi(it))});
     sec.appendChild(ol);
-    if(live.length) sec.appendChild(el('p','note',ar(live.length)+' من الأسئلة دي موجودة كمان في بنك الموقع (صفحة '+String(live[0].bank_page||'')+')، ومعروضة هنا مرة واحدة بس.'));
+    if(live.length){var lt=el('p','note',ar(live.length)+' من الأسئلة دي موجودة كمان في بنك الموقع (صفحة ');
+      lt.appendChild(lat(String(live[0].bank_page||'')));
+      lt.appendChild(document.createTextNode(')، ومعروضة هنا مرة واحدة بس.'));
+      sec.appendChild(lt);}
   } else {
-    sec.appendChild(el('p','note',ar((s.items||[]).length)+' سؤال من المجموعة دي موجود في بنك الموقع بإجاباته المشتغلة (مش إجابات الكتاب) — صفحة '+String((s.items[0]||{}).bank_page||'')+'.'));
+    var pt=el('p','note',ar((s.items||[]).length)+' سؤال من المجموعة دي موجود في بنك الموقع بإجاباته المشتغلة (مش إجابات الكتاب) — صفحة ');
+    pt.appendChild(lat(String((s.items[0]||{}).bank_page||'')));
+    pt.appendChild(document.createTextNode('.'));
+    sec.appendChild(pt);
     var a=el('a',null,'افتح بنك كتاب المعاصر ›');
     a.href='/#/sec3/book';a.style.color='#b9a8ff';a.style.fontSize='.8rem';sec.appendChild(a);
   }
@@ -64,9 +75,15 @@ function setBlock(s){
 function draw(d){
   var h=host();h.innerHTML='';
   var head=el('section');
-  head.appendChild(el('h2',null,'مراجعة ٢ — Review 2 (الوحدات ٤ و٥ و٦)'));
+  var t1=el('h2',null,'مراجعة ٢ — ');
+  t1.appendChild(lat('Review 2'));
+  t1.appendChild(document.createTextNode(' (الوحدات ٤ و٥ و٦)'));
+  head.appendChild(t1);
   var t=d.totals||{};
-  head.appendChild(el('p','note','SB pages '+String(d.sb||'').replace(':',' : ')+' · '+ar(t.items||0)+' بند في '+ar((d.sets||[]).length)+' مجموعة: '+ar(t.new||0)+' جديد معروض هنا، و'+ar(t.already_live||0)+' موجودين في بنك الموقع.'));
+  var hm=el('p','note');
+  hm.appendChild(lat('SB pages '+String(d.sb||'').replace(':',' : ')));
+  hm.appendChild(document.createTextNode(' · '+ar(t.items||0)+' بند في '+ar((d.sets||[]).length)+' مجموعة: '+ar(t.new||0)+' جديد معروض هنا، و'+ar(t.already_live||0)+' موجودين في بنك الموقع.'));
+  head.appendChild(hm);
   if(d.notice_ar) head.appendChild(el('p','note',d.notice_ar));
   h.appendChild(head);
   (d.sets||[]).forEach(function(s){h.appendChild(setBlock(s))});
