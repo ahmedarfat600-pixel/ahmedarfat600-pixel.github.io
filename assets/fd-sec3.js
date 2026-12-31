@@ -408,6 +408,11 @@
     ['survival', 'نجاة الكلمات'], ['boss-battle', 'معركة الزعيم'], ['millionaire', 'من سيربح المليون'],
     ['race', 'سباق ٦٠ ثانية'], ['word-order', 'رتّب الجملة'], ['listen-type', 'اسمع واكتب'],
     ['letters', 'تحدي الحروف'], ['3d', 'غرفة الكلمات 3D'],
+    ['skills', 'سبيلينج بي', '/games/skills/?g=sec3&m=bee'],
+    ['skills', 'اختار المعنى', '/games/skills/?g=sec3&m=enar'],
+    ['skills', 'مين التعريف ده؟', '/games/skills/?g=sec3&m=def'],
+    ['skills', 'صح ولا غلط', '/games/skills/?g=sec3&m=tf'],
+    ['skills', 'رتّب الحروف', '/games/skills/?g=sec3&m=scr'],
     /* the fifteenth game: the book's own reading passages, 28 of them long enough to run, as the
        interactive story. Nothing written for it - the lines are the passage's lines. */
     ['story', 'قصة تفاعلية']
@@ -427,7 +432,7 @@
     S3_GAMES.forEach(function (g, i) {
       var a = document.createElement('a');
       a.className = 'hub-tile ' + ['hub-teal', 'hub-orange', 'hub-purple', 'hub-blue'][i % 4];
-      a.href = '/games/' + g[0] + '/?g=sec3';
+      a.href = g[2] || ('/games/' + g[0] + '/?g=sec3');
       var st = el('strong', null, g[1]);
       var sp = el('span', null, 'ثالثة ثانوي');
       a.appendChild(st); a.appendChild(sp);

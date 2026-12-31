@@ -1,0 +1,266 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ألعاب الكلمات · فصلنا</title>
+<meta name="faslna-game" content="skills">
+<meta name="theme-color" content="#F4EFFE" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#141026" media="(prefers-color-scheme:dark)">
+<link rel="manifest" href="/manifest.webmanifest">
+<style>
+@font-face{font-family:'Baloo';src:url('/fonts/baloo-800.ttf') format('truetype');font-weight:800;font-display:swap}
+@font-face{font-family:'CairoAr';src:url('/assets/cairo-arabic.woff2') format('woff2');font-weight:200 900;font-display:swap}
+:root{--bg:#F4EFFE;--card:#FFFFFF;--purple:#6C4BD8;--purple-d:#5636BE;--gold:#FFC531;--green:#22C55E;--red:#EF4444;--ink:#2B2350;--mut:#7A739E;--line:#E7E0FB;--title:#3B2C8C;--chip:#EDE7FB;--soft:#F6F1FF;--okbg:#E8F9EE;--nobg:#FDEEF0}
+html[data-theme=dark],body.dark{--bg:#141026;--card:#1E1938;--purple:#8B6CF0;--purple-d:#B9A6FF;--gold:#FFC531;--green:#34D399;--red:#F87171;--ink:#EDE9FB;--mut:#A9A1CE;--line:#2E2652;--title:#CDBBFF;--chip:#2A2350;--soft:#241D44;--okbg:#14361F;--nobg:#3A1B22;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;font-weight:800}
+body{min-height:100dvh}
+#app{max-width:430px;margin:0 auto;padding:8px 12px 16px;display:flex;flex-direction:column;gap:10px;min-height:100dvh}
+button{font:inherit;color:inherit;cursor:pointer}
+.hdr{display:flex;align-items:center;gap:8px;min-height:42px}
+.hdr .sp{flex:1}
+.iconbtn{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:15px;background:var(--card);box-shadow:0 4px 0 rgba(108,75,216,.12);color:var(--purple);text-decoration:none;font-size:20px}
+.tally{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border-radius:999px;background:var(--card);box-shadow:0 4px 0 rgba(108,75,216,.12);font-size:13.5px}
+.tally b{font-size:15px;color:var(--purple-d)}
+.title{text-align:center;font-size:24px;line-height:1.2;color:var(--title);margin:2px 0 0}
+.subtitle{text-align:center;font-size:12.5px;color:var(--mut);font-weight:400;margin-top:-4px}
+.card{background:var(--card);border-radius:20px;padding:14px;box-shadow:0 6px 0 rgba(108,75,216,.10)}
+.btn{border:0;border-radius:16px;padding:14px;background:var(--purple);color:#fff;font-size:17px;box-shadow:0 5px 0 var(--purple-d)}
+.btn:active{transform:translateY(2px);box-shadow:0 3px 0 var(--purple-d)}
+.lt-btn{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:10px 14px;font-size:15px}
+.en{font-family:'Baloo',system-ui,sans-serif;direction:ltr;unicode-bidi:isolate}
+.q{font-family:'Baloo',system-ui,sans-serif;font-size:22px;line-height:1.4;text-align:center;margin:6px 0 12px;direction:ltr;unicode-bidi:isolate}
+.q.ar{direction:rtl;font-family:'CairoAr',system-ui,sans-serif;font-size:19px;line-height:1.6}
+.opts{display:grid;gap:9px}
+.opt{display:flex;align-items:center;gap:10px;border:2px solid var(--line);background:var(--card);border-radius:16px;padding:12px;font-size:16px;text-align:right;min-height:52px;font-weight:400}
+.opt.ltr{direction:ltr;text-align:left;font-family:'Baloo',system-ui,sans-serif;font-weight:800}
+.opt.ok{border-color:var(--green);background:var(--okbg)}
+.opt.no{border-color:var(--red);background:var(--nobg)}
+.bar{height:10px;border-radius:999px;background:var(--chip);overflow:hidden;margin-bottom:10px}
+.bar>i{display:block;height:100%;width:100%;background:var(--gold)}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);font-weight:400;margin-bottom:6px}
+.why{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--soft);font-size:14px;line-height:1.7;font-weight:400;text-align:right}
+.why b{font-weight:800;color:var(--purple-d)}
+.end{text-align:center}
+.end .score{font-size:34px;color:var(--purple-d);line-height:1.1;margin:6px 0}
+.wrongs{display:grid;gap:7px;text-align:right;margin-top:8px}
+.wrong{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:2px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;font-size:15px;text-align:right;width:100%}
+.wrong b{font-family:'Baloo',system-ui,sans-serif;direction:ltr;color:var(--purple-d)}
+.wrong span{color:var(--ink);font-weight:400;font-size:14px}
+.flip{width:100%;min-height:150px;border:2px solid var(--line);background:var(--soft);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px;font-size:26px}
+.flip .back{font-size:19px;font-weight:400;color:var(--ink);font-family:'CairoAr',system-ui,sans-serif}
+.flip small{font-size:13px;color:var(--mut);font-weight:400;direction:ltr}
+.acts{display:flex;gap:8px;margin-top:10px}
+.acts .btn{flex:1;padding:12px;font-size:15px}
+.slots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;min-height:52px;padding:8px;border:2px dashed var(--line);border-radius:14px;margin-bottom:10px}
+.slot{width:34px;height:42px;border-radius:10px;background:var(--chip);display:inline-flex;align-items:center;justify-content:center;font-family:'Baloo',system-ui,sans-serif;font-size:20px;color:var(--purple-d);direction:ltr}
+.pool{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.pool button{width:34px;height:42px;border-radius:10px;border:2px solid var(--line);background:var(--card);font-family:'Baloo',system-ui,sans-serif;font-size:20px;direction:ltr}
+.pool button[disabled]{opacity:.35}
+</style></head><body><div id="app">
+<div class="hdr">
+  <a class="iconbtn" href="/#/sec3/games" aria-label="رجوع">›</a>
+  <div class="sp"></div>
+  <div class="tally"><span id="qno">١</span><span class="sep">من</span><b id="qtotal">١٠</b></div>
+</div>
+<h1 class="title" id="title">ألعاب الكلمات</h1>
+<p class="subtitle" id="sub">ثالثة ثانوي · كل الصف</p>
+<div class="card" id="card"></div>
+</div>
+<script>
+(function(){
+  'use strict';
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
+  var NAMES={prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سنة ستة ابتدائي',sec3:'ثالثة ثانوي'};
+  var MODES={bee:{t:'سبيلينج بي',s:'بطاقات الكلمات: اقلب الكارت واسمع'},enar:{t:'اختار المعنى',s:'الكلمة بالإنجليزي واختار معناها'},def:{t:'مين التعريف ده؟',s:'المعنى بالعربي واختار الكلمة'},tf:{t:'صح ولا غلط',s:'الكلمة ومعناها — صح ولا غلط'},scr:{t:'رتّب الحروف',s:'رتّب حروف الكلمة'}};
+  var m=/[?&]g=([a-z0-9]+)/i.exec(location.search||'');
+  var grade=(m&&NAMES[m[1].toLowerCase()])?m[1].toLowerCase():'sec3';
+  var mm=/[?&]m=([a-z]+)/i.exec(location.search||'');
+  var mode=(mm&&MODES[mm[1]])?mm[1]:'bee';
+  document.getElementById('title').textContent=MODES[mode].t;
+  document.getElementById('sub').textContent=NAMES[grade]+' · '+MODES[mode].s;
+  var TOTAL=10, POOL=[], i=0, score=0, wrong=[], AUDIO={}, timer=null, left=0;
+  var card=document.getElementById('card'), qno=document.getElementById('qno'), qtotal=document.getElementById('qtotal');
+  qtotal.textContent=ar(mode==='bee'?20:TOTAL);
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=a[k];a[k]=a[j];a[j]=t}return a}
+  function pick(l,n){return shuffle(l.slice()).slice(0,n)}
+  function head(en){
+    var s=String(en||''),cut=-1,seps=[' = ',' \u271A ',' \u2260 ',' + '];
+    for(var k=0;k<seps.length;k++){var p=s.indexOf(seps[k]);if(p>0&&(cut<0||p<cut))cut=p}
+    if(cut>0)s=s.slice(0,cut);
+    s=s.replace(/\s*\((?:phr\.\s*v|phr\.?|n|v|adj|adv|prep|conj)[^)]*\)\s*$/i,'');
+    s=s.replace(/\(\s*(?:ed|ing|s|d)\s*\)\s*$/i,'').trim();
+    return s||String(en);
+  }
+  function clipFor(en){return AUDIO[String(en).toLowerCase()]||null}
+  function say(en){var c=clipFor(en);if(!c)return false;try{new Audio(c).play()}catch(e){}return true}
+  function load(){
+    fetch('/games/words-by-grade.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(all){
+      var words=(all&&all[grade])||[];
+      words=words.filter(function(w){return w&&w.en&&w.ar&&String(w.ar).length>1&&/[a-zA-Z]{3}/.test(String(w.en))});
+      var seen={},clean=[];
+      words.forEach(function(w){var k=String(w.en).toLowerCase();if(seen[k])return;seen[k]=1;clean.push(w)});
+      POOL=clean; render();
+    }).catch(function(){card.innerHTML='';card.appendChild(el('p','subtitle','مش قادر أحمّل كلمات الصف.'))});
+    fetch('/words-audio-'+grade+'.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(map){
+      if(!map)return;Object.keys(map).forEach(function(k){AUDIO[String(k).toLowerCase()]=map[k]});
+    }).catch(function(){});
+  }
+  function opts4(right,pool,isAr){
+    var others=pick(pool.filter(function(x){return (isAr?x.ar:x.en)!==right}),3).map(function(x){return isAr?x.ar:x.en});
+    return shuffle([right].concat(others));
+  }
+  function render(){
+    if(!POOL.length){card.innerHTML='';card.appendChild(el('p','subtitle','مفيش كلمات للصف ده.'));return}
+    if(mode==='bee') return bee();
+    if(i>=TOTAL) return finish();
+    i++; qno.textContent=ar(i);
+    var w=POOL[Math.floor(Math.random()*POOL.length)];
+    card.innerHTML='';
+    var bar=el('div','bar'),fill=el('i');bar.appendChild(fill);card.appendChild(bar);
+    var meta=el('div','meta');meta.appendChild(el('span',null,'السؤال '+ar(i)));meta.appendChild(el('span',null,'النقط: '+ar(score)));card.appendChild(meta);
+    if(mode==='enar'){
+      card.appendChild(el('p','q',head(w.en)));
+      ask(w,w.ar,opts4(w.ar,POOL,true),true,fill);
+    } else if(mode==='def'){
+      card.appendChild(el('p','q ar',w.ar));
+      ask(w,head(w.en),opts4(head(w.en),POOL.map(function(x){return{en:head(x.en),ar:x.ar}}),false),false,fill,true);
+    } else if(mode==='tf'){
+      var swap=Math.random()<0.5;
+      var other=POOL.filter(function(x){return x.ar!==w.ar})[Math.floor(Math.random()*Math.max(1,POOL.length-1))]||{ar:'—'};
+      var shown=swap?other.ar:w.ar;
+      var line=el('p','q');line.appendChild(el('span',null,head(w.en)));line.appendChild(document.createTextNode(' = '));line.appendChild(el('bdi',null,shown));
+      card.appendChild(line);
+      var box=el('div','opts');
+      ['صح','غلط'].forEach(function(lab,idx){
+        var b=el('button','opt',lab);b.type='button';
+        b.addEventListener('click',function(){
+          var isTrue=!swap, said=idx===0, ok=isTrue===said;
+          clearInterval(timer);
+          Array.prototype.forEach.call(box.children,function(x){x.disabled=true});
+          if(ok)score++;else wrong.push(w);
+          var why=el('div','why');why.appendChild(el('b',null,head(w.en)+' = '+w.ar));
+          why.appendChild(document.createTextNode(isTrue?' — المعنى اللي مكتوب صح.':' — المعنى اللي مكتوب مش معناه.'));
+          card.appendChild(why);nextBtn();
+        });
+        box.appendChild(b);
+      });
+      card.appendChild(box);
+      startTimer(fill);
+    } else if(mode==='scr'){
+      var word=head(w.en).replace(/[^a-zA-Z]/g,'');
+      card.appendChild(el('p','q ar',w.ar));
+      card.appendChild(el('p','q',word.replace(/[a-zA-Z]/g,'•')));
+      var slots=el('div','slots'),pool=el('div','pool');
+      var built=[];
+      var letters=shuffle(word.split(''));
+      letters.forEach(function(ch){
+        var b=el('button',null,ch);b.type='button';
+        b.addEventListener('click',function(){
+          if(b.disabled)return;
+          b.disabled=true;built.push({ch:ch,btn:b});
+          var s=el('span','slot',ch);slots.appendChild(s);slots._spans=slots._spans||[];slots._spans.push(s);
+          if(built.length===letters.length)checkScr(w,word,built,slots);
+        });
+        pool.appendChild(b);
+      });
+      card.appendChild(slots);card.appendChild(pool);
+      var undo=el('button','btn','امسح حرف');undo.style.marginTop='10px';
+      undo.addEventListener('click',function(){
+        var last=built.pop();if(!last)return;last.btn.disabled=false;
+        var sp=(slots._spans||[]).pop();if(sp)sp.remove();
+      });
+      card.appendChild(undo);
+      startTimer(fill);
+    }
+  }
+  function ask(w,right,opts,isAr,fill,ltr){
+    var box=el('div','opts');
+    var answered=false;
+    opts.forEach(function(o){
+      var b=el('button','opt'+(isAr?'':' ltr'),o);b.type='button';
+      b.addEventListener('click',function(){
+        if(answered)return;answered=true;clearInterval(timer);
+        Array.prototype.forEach.call(box.children,function(x){x.disabled=true;if(x.textContent===right)x.className='opt ok'+(isAr?'':' ltr');else if(x===b)x.className='opt no'+(isAr?'':' ltr')});
+        if(o===right)score++;else wrong.push(w);
+        var why=el('div','why');why.appendChild(el('b',null,head(w.en)+' = '+w.ar));
+        why.appendChild(document.createTextNode(' — من كلمات كتاب الوزارة.'));card.appendChild(why);nextBtn();
+      });
+      box.appendChild(b);
+    });
+    card.appendChild(box);startTimer(fill);
+  }
+  function checkScr(w,word,built,slots){
+    clearInterval(timer);
+    var got=built.map(function(x){return x.ch}).join('');
+    var ok=got.toLowerCase()===word.toLowerCase();
+    if(ok)score++;else wrong.push(w);
+    var why=el('div','why');why.appendChild(el('b',null,word));why.appendChild(document.createTextNode(' = '+w.ar));
+    card.appendChild(why);nextBtn();
+  }
+  function startTimer(fill){
+    clearInterval(timer);left=20000;
+    timer=setInterval(function(){left-=100;fill.style.width=Math.max(0,left/20000*100)+'%';if(left<=0){clearInterval(timer)}},100);
+  }
+  function nextBtn(){
+    var b=el('button','btn',i>=TOTAL?'شوف النتيجة':'السؤال اللي بعده');b.style.marginTop='10px';
+    b.addEventListener('click',render);card.appendChild(b);
+  }
+  function bee(){
+    var deck=pick(POOL,20),k=0,flipped=false;
+    function draw(){
+      qno.textContent=ar(k+1);
+      card.innerHTML='';
+      var w=deck[k];
+      card.appendChild(el('p','subtitle','كارت '+ar(k+1)+' من '+ar(deck.length)+'. دوس على الكارت عشان يتقلب.'));
+      var f=el('button','flip');
+      if(flipped){
+        f.appendChild(el('span','en',head(w.en)));
+        f.appendChild(el('span','back',w.ar));
+        if(w.def)f.appendChild(el('small',null,String(w.def).slice(0,120)));
+      } else {
+        f.appendChild(el('span','en',head(w.en)));
+        f.appendChild(el('small',null,'دوس تشوف المعنى'));
+      }
+      f.addEventListener('click',function(){ if(!flipped){flipped=true;say(w.en)} draw() });
+      card.appendChild(f);
+      var acts=el('div','acts');
+      var prev=el('button','btn','السابق');prev.disabled=k===0;
+      prev.addEventListener('click',function(){if(k>0){k--;flipped=false;draw()}});
+      var sp=el('button','btn','🔊 اسمع');
+      sp.addEventListener('click',function(){ if(!say(w.en)){} });
+      var nx=el('button','btn','التالي');
+      nx.addEventListener('click',function(){k=(k+1)%deck.length;flipped=false;draw()});
+      acts.appendChild(prev);acts.appendChild(sp);acts.appendChild(nx);
+      card.appendChild(acts);
+      var back=el('button','btn','رجع للألعاب');back.style.marginTop='10px';
+      back.addEventListener('click',function(){location.href='/games/skills/?g='+grade});
+      card.appendChild(back);
+    }
+    draw();
+  }
+  function finish(){
+    card.innerHTML='';
+    var box=el('div','end');
+    box.appendChild(el('p','subtitle','خلصت'));
+    box.appendChild(el('div','score',ar(score)+' من '+ar(TOTAL)));
+    box.appendChild(el('p','subtitle',score>=8?'ممتاز':score>=5?'كويس، كمّل':'راجع الكلمات وجرب تاني'));
+    if(wrong.length){
+      box.appendChild(el('p','subtitle','الكلمات اللي غلطت فيها — دوس تسمعها:'));
+      var list=el('div','wrongs');
+      wrong.forEach(function(w){
+        var clip=clipFor(w.en);
+        var row=el(clip?'button':'div','wrong');
+        if(clip){row.type='button';row.addEventListener('click',function(){say(w.en)})}
+        row.appendChild(el('b',null,head(w.en)));
+        row.appendChild(el('span',null,w.ar));
+        list.appendChild(row);
+      });
+      box.appendChild(list);
+    }
+    var again=el('button','btn','جولة جديدة');again.style.marginTop='12px';
+    again.addEventListener('click',function(){i=0;score=0;wrong=[];render()});
+    box.appendChild(again);card.appendChild(box);
+  }
+  load();
+})();
+</script></body></html>
