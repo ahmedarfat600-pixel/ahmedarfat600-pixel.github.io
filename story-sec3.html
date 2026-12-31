@@ -147,12 +147,16 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     if(!first||first.id!==b.id) return;
     var nn=(+b.chapter<10?'0':'')+b.chapter, base='/story-video/ch'+nn+'.mp4';
     fetch(base,{method:'HEAD',cache:'no-store'}).then(function(r){
-      if(!r||!r.ok) return;
+      /* the site answers an unknown path with the app shell, so a 200 does not mean the film is there:
+         only a video content type counts, and a player that still fails removes itself. */
+      var ct=(r&&r.ok&&r.headers&&r.headers.get)?String(r.headers.get('content-type')||''):'';
+      if(ct.indexOf('video/')!==0) return;
       var v=document.createElement('video');
       v.className='chapvid'; v.controls=true; v.preload='metadata'; v.playsInline=true;
       v.setAttribute('playsinline',''); v.setAttribute('muted','');
       var stem=(first.pictures&&first.pictures.length)?String(first.pictures[0]):null;
       if(stem) v.poster='/story-img/lite/'+stem+'.jpg'+(VER?'?v='+VER:'');
+      v.onerror=function(){ v.remove(); };
       v.src=base;
       box.appendChild(v);
     }).catch(function(){});
