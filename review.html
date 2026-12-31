@@ -128,6 +128,19 @@
         if(p.objectives_ar&&p.objectives_ar.length){
           var o=el('div','obj'); o.appendChild(el('b',null,'أهداف الوحدة')); o.appendChild(el('div',null,p.objectives_ar.join(' · '))); aside.appendChild(o);
         }
+        if(p.guidance_box){
+          var g=p.guidance_box, gb=el('div','obj');
+          gb.appendChild(el('b',null,g.label_ar||'توجيه:'));
+          gb.appendChild(el('div',null,g.text_ar||''));
+          if(g.sub_label_ar||(g.topics_en&&g.topics_en.length)){
+            var sub=el('div'); sub.style.marginTop='8px'; sub.style.fontWeight='800';
+            sub.textContent=g.sub_label_ar||''; gb.appendChild(sub);
+            var ul=el('ul'); ul.style.margin='6px 0 0'; ul.style.paddingInlineStart='18px';
+            (g.topics_en||[]).forEach(function(t){var li=el('li',null,t);li.dir='ltr';li.style.textAlign='left';li.style.fontSize='.78rem';ul.appendChild(li)});
+            gb.appendChild(ul);
+          }
+          aside.appendChild(gb);
+        }
         p.texts.forEach(function(t){
           var b=el('div','box');
           b.appendChild(el('span','tag',(t.lesson||'')+(t.sb_pages?' — SB '+t.sb_pages:'')));

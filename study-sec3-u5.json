@@ -12,44 +12,78 @@
    "printed_page": "318",
    "layout": "Each reading and listening text of the unit in a box: a green tag naming the lesson and its student-book pages, a title, then numbered points. A narrow Arabic column on the right carries the unit objectives.",
    "texts": [
-    {"lesson": "Lesson 1", "sb_pages": "68 & 70", "title": "The Changing Nature of Work", "points": [
+    {
+     "lesson": "Lesson 1",
+     "sb_pages": "68 & 70",
+     "title": "The Changing Nature of Work",
+     "points": [
       "The text contrasts past jobs, which depended on physical effort, with today's work environment.",
       "Modern workplaces increasingly use machines for repetitive tasks in industries like farming and manufacturing.",
       "As a result, employers now seek soft skills like critical thinking, creativity, and emotional intelligence, which cannot be replaced by machines.",
       "Organizations often hold workshops to improve collaboration and problem-solving skills among employees.",
       "To stay ahead, workers must be open to continuous learning and develop skills in digital literacy and data management, shifting focus from physical strength to mental agility."
-    ]},
-    {"lesson": "Lesson 2", "sb_pages": "72", "title": "The Future of the Workforce", "points": [
+     ]
+    },
+    {
+     "lesson": "Lesson 2",
+     "sb_pages": "72",
+     "title": "The Future of the Workforce",
+     "points": [
       "The text predicts that technology and artificial intelligence (AI) will take over many routine tasks in the future.",
       "This will require workers to focus on skills that machines cannot easily replicate, such as creativity, problem-solving, and emotional intelligence.",
       "To stay competitive, people will need to continuously learn new things and stay up-to-date.",
       "Backgrounds and places will work together.",
       "Digital literacy and technology will be an essential skill for everyone to work with both people and technology."
-    ]},
-    {"lesson": "Lesson 3", "sb_pages": "74", "title": "The Rapid Change in Technology", "points": [
+     ]
+    },
+    {
+     "lesson": "Lesson 3",
+     "sb_pages": "74",
+     "title": "The Rapid Change in Technology",
+     "points": [
       "Technology is changing faster than ever, with new devices constantly appearing and old ones becoming outdated.",
       "This change affects workplaces, as companies now use advanced machines, robots, and AI.",
       "While new technology can improve production and diagnose patients more accurately, it also causes some jobs to disappear.",
       "The text emphasizes that people must adapt by constantly learning new skills to manage risks like over-dependence and take advantage of new opportunities."
-    ]},
-    {"lesson": "Lesson 4", "sb_pages": "77 & 78", "title": "A Story of the Future", "points": [
+     ]
+    },
+    {
+     "lesson": "Lesson 4",
+     "sb_pages": "77 & 78",
+     "title": "A Story of the Future",
+     "points": [
       "Set in 2045, the story explores a world where technology has advanced significantly, but the human need for connection and storytelling remains.",
       "A café serves as a place of warmth and humanity, where an elderly woman named Anita tells stories that have a \"deep emotion\" AI cannot replicate.",
       "A young engineer, Dr. Sami, is impressed and realizes that while his creations can copy the words and plot of a story, they cannot capture its \"human spark\" and passion.",
       "The story concludes that the genuine emotion and creativity of a human storyteller cannot be replaced by machines."
-    ]},
-    {"lesson": "Lesson 5", "sb_pages": "80", "title": "Life with an AI Assistant", "points": [
+     ]
+    },
+    {
+     "lesson": "Lesson 5",
+     "sb_pages": "80",
+     "title": "Life with an AI Assistant",
+     "points": [
       "The narrator describes life in the year 2050, which feels completely different from today.",
       "His life is managed by an AI assistant named Noor, who wakes him up, prepares his breakfast, helps with homework, and reminds him to take vitamins.",
       "While everything is easier and more efficient, it is also more controlled.",
       "The narrator misses the feeling of doing things for himself, like cooking or getting lost in a real book, and worries that he might forget \"how to be human\"."
-    ]}
+     ]
+    }
    ],
    "marginal_notes_en": [
     "AI and its effect on the future of the workforce",
     "The requirements of new jobs nowadays"
    ],
-   "pending": "The Arabic objectives column on the right of this page has not been transcribed yet; it needs a cropped read."
+   "guidance_box": {
+    "label_ar": "توجيه:",
+    "text_ar": "الجمل السابقة ستساعدك على التعامل أو كتابة فقرة عن أهدافك",
+    "sub_label_ar": "فقرة إنشائية إضافية:",
+    "topics_en": [
+     "AI and its effect on the future of the workforce",
+     "The requirements of new jobs nowadays"
+    ]
+   },
+   "served": "YES - /study-sec3-u5.json is served and carries this page"
   }
  ]
 }
