@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=9';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=10';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -247,13 +247,14 @@
     /* until the book screen is actually drawn inside the app at #/sec3/book, this pill goes to
        the page that has the book on it: an empty room is worse for a pupil than a page he
        dislikes. It flips to '#/sec3/book' the moment the in-app screen draws the questions. */
-    ['moasser', '/book.html?g=sec3', 'كتاب المعاصر'],
+    ['moasser', '#/sec3/book', 'كتاب المعاصر'],
     ['passages', '#/sec3/passages', 'قطع'],
     ['words', '#/sec3/words', 'كلمات']];
   var TERM_KEY = 'faslna-s3-term';
 
   function subKey() {
     var r = route();
+    if (r[1] === 'book') return 'moasser';
     return (r[1] === 'passages' || r[1] === 'words') ? r[1] : 'ministry';
   }
 
@@ -295,6 +296,192 @@
     try { var t = +localStorage.getItem(TERM_KEY); return (t === 1 || t === 2) ? t : 1; } catch (e) { return 1; }
   }
 
+  /* ---- كتاب المعاصر inside the app ------------------------------------------------
+     The 3ث book used to open as its own page (/book.html?g=sec3), which is why it read as a
+     link outside the product. Here it is drawn on #/sec3/book, inside the app's own chrome and
+     under the same subnav as every other grade, from the same files that page reads:
+     elmoasser-questions-sec3.json for the multiple-choice questions, elmoasser-typed-sec3.json
+     for the written exercises. Nothing is graded against an answer the book did not print: a
+     question is marked against its own key (the Al-Moasser answer), and a written exercise
+     reveals the model answer the platform wrote, labelled as ours. */
+  function bookView(card) {
+    var old = document.getElementById('fd-sec3');
+    if (old && old.getAttribute('data-view') === 'book') return;
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    var sec = el('section', 'fgroup');
+    sec.id = 'fd-sec3';
+    sec.setAttribute('data-view', 'book');
+    sec.appendChild(el('div', 'fgroup-label', 'ثالثة ثانوي عام'));
+    sec.appendChild(el('h2', 'fd-clay fd-clay--grade', 'كتاب المعاصر — ثالثة ثانوي عام'));
+    var nav = card.querySelector('.hub-nav');
+    if (nav && nav.parentNode === card) card.insertBefore(sec, nav.nextSibling);
+    else card.appendChild(sec);
+    hideExtras(card, sec);
+
+    var tabs = el('div', 'fd-s3-booktabs');
+    var pages = el('div', 'fd-s3-bookpages');
+    var note = el('p', 'fpara', 'بنحمّل…');
+    var body = el('div');
+    [tabs, pages, note, body].forEach(function (x) { sec.appendChild(x); });
+
+    var DATA = { q: null, t: null }, CUR = 'q', PAGE = 'all';
+    function loadQ() {
+      if (DATA.q) return Promise.resolve(DATA.q);
+      return fetch('/elmoasser-questions-sec3.json?v=6', { cache: 'force-cache' })
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .then(function (d) { DATA.q = d || []; return DATA.q; });
+    }
+    function loadT() {
+      if (DATA.t) return Promise.resolve(DATA.t);
+      return fetch('/elmoasser-typed-sec3.json?v=6', { cache: 'force-cache' })
+        .then(function (r) { return r.ok ? r.json() : []; })
+        .then(function (d) { DATA.t = d || []; return DATA.t; });
+    }
+    function tabBtn(k, label) {
+      var b = el('button', 'hub-chip hub-purple', label);
+      b.type = 'button';
+      b.addEventListener('click', function () { CUR = k; PAGE = 'all'; draw(); });
+      tabs.appendChild(b);
+      return b;
+    }
+    tabBtn('q', 'أسئلة الاختيار');
+    tabBtn('t', 'تمارين مكتوبة');
+    var wa = document.createElement('a');
+    wa.className = 'hub-chip hub-teal'; wa.href = '#/sec3/words'; wa.textContent = 'كلمات';
+    tabs.appendChild(wa);
+    var pa = document.createElement('a');
+    pa.className = 'hub-chip hub-teal'; pa.href = '#/sec3/passages'; pa.textContent = 'قطع';
+    tabs.appendChild(pa);
+
+    function draw() {
+      [].slice.call(tabs.children).forEach(function (c, i) { if (i < 2) c.className = 'hub-chip ' + ((i === 0 ? 'q' : 't') === CUR ? 'hub-blue is-on' : 'hub-purple'); });
+      pages.innerHTML = ''; body.innerHTML = ''; note.textContent = 'بنحمّل…';
+      var loader = CUR === 'q' ? loadQ : loadT;
+      loader().then(function (rows) {
+        rows = (rows || []).filter(function (r) { return r && r.q; });
+        var pgAll = rows.map(function (r) { return String(r.sb || ''); }).filter(Boolean);
+        var uniq = pgAll.filter(function (v, i, a) { return a.indexOf(v) === i; })
+          .sort(function (a, b) { return (+a || 0) - (+b || 0); });
+        function pchip(label, val) {
+          var b = el('button', 'hub-chip ' + (PAGE === val ? 'hub-blue is-on' : 'hub-yellow'), label);
+          b.type = 'button';
+          b.addEventListener('click', function () { PAGE = val; draw(); });
+          pages.appendChild(b);
+        }
+        if (uniq.length) {
+          pchip('كل الصفحات', 'all');
+          uniq.slice(0, 40).forEach(function (n) { pchip('صفحة ' + ar(n), n); });
+        }
+        var list = PAGE === 'all' ? rows : rows.filter(function (r) { return String(r.sb || '') === PAGE; });
+        note.textContent = ar(list.length) + (CUR === 'q' ? ' سؤال اختيار من متعدد' : ' تمرين مكتوب') +
+          ' · من كتاب المعاصر' + (PAGE === 'all' ? '' : ' · صفحة ' + ar(PAGE));
+        list.slice(0, 400).forEach(function (r) { body.appendChild(CUR === 'q' ? qCard(r) : tCard(r)); });
+      });
+    }
+
+    function qCard(r) {
+      var wrap = el('div', 'fd-s3-bq');
+      var meta = el('div', 'fd-s3-bqmeta');
+      meta.textContent = [r.section || '', r.sb ? 'صفحة ' + ar(r.sb) : ''].filter(Boolean).join(' · ');
+      wrap.appendChild(meta);
+      var q = el('div', 'hub-q');
+      var line = el('div', 'hub-qline');
+      var sm = document.createElement('small');
+      sm.textContent = r.section || '';
+      line.appendChild(sm);
+      var stem = el('div', 'fd-s3-bstem');
+      stem.dir = 'ltr';
+      stem.textContent = String(r.q || '');
+      line.appendChild(stem);
+      q.appendChild(line);
+      wrap.appendChild(q);
+      var opts = el('div', 'hub-opts');
+      (r.o || []).forEach(function (txt, i) {
+        var b = el('button', 'hub-opt');
+        b.type = 'button';
+        var d = el('span', 'fd-disc', String.fromCharCode(65 + i));
+        var t = document.createElement('bdi');
+        t.dir = 'ltr';
+        t.textContent = String(txt);
+        b.appendChild(d); b.appendChild(t);
+        b.addEventListener('click', function () {
+          if (wrap.getAttribute('data-done')) return;
+          wrap.setAttribute('data-done', '1');
+          [].slice.call(opts.children).forEach(function (c, j) {
+            if (j === +r.a) c.className = 'hub-opt ok';
+            else if (j === i) c.className = 'hub-opt no';
+            c.disabled = true;
+          });
+          var fb = el('div', 'hub-fb ' + (i === +r.a ? 'ok' : 'no'));
+          var strong = el('strong', null, i === +r.a ? 'برافو عليك!' : 'قريب! حاول تاني في السؤال الجاي');
+          fb.appendChild(strong);
+          var x = el('div', 'hub-fbx', (i === +r.a ? 'إجابة صح.' : 'الإجابة الصح: ' + iso(String.fromCharCode(97 + (+r.a)) + '. ' + ((r.o || [])[+r.a] || ''))));
+          x.dir = 'auto';
+          fb.appendChild(x);
+          if (r.why) { var wy = el('div', 'fd-s3-why'); wy.dir = 'auto'; wy.innerHTML = whyHtml(r.why); fb.appendChild(wy); }
+          wrap.appendChild(fb);
+        });
+        opts.appendChild(b);
+      });
+      wrap.appendChild(opts);
+      return wrap;
+    }
+
+    function tCard(r) {
+      var wrap = el('div', 'fd-s3-bq');
+      var meta = el('div', 'fd-s3-bqmeta');
+      meta.textContent = [r.section || '', r.sb ? 'صفحة ' + ar(r.sb) : ''].filter(Boolean).join(' · ');
+      wrap.appendChild(meta);
+      var q = el('div', 'hub-q');
+      var line = el('div', 'hub-qline');
+      var stem = el('div', 'fd-s3-bstem');
+      stem.dir = 'ltr';
+      stem.textContent = String(r.q || '');
+      line.appendChild(stem);
+      q.appendChild(line);
+      wrap.appendChild(q);
+      if (r.a) {
+        var b = el('button', 'hub-listen fd-s3-reveal', 'شوف الإجابة');
+        b.type = 'button';
+        var out = el('div', 'hub-fb');
+        out.style.display = 'none';
+        var lab = el('strong', null, 'إجابة نموذجية من إعدادنا — الكتاب مابيعرضش إجابة للتمرين ده');
+        out.appendChild(lab);
+        var x = el('div', 'hub-fbx');
+        x.dir = 'auto';
+        x.textContent = String(r.a);
+        out.appendChild(x);
+        if (r.why) { var wy = el('div', 'fd-s3-why'); wy.dir = 'auto'; wy.textContent = String(r.why); out.appendChild(wy); }
+        b.addEventListener('click', function () {
+          var open = out.style.display === 'none';
+          out.style.display = open ? '' : 'none';
+          b.textContent = open ? 'إخفاء الإجابة' : 'شوف الإجابة';
+        });
+        wrap.appendChild(b);
+        wrap.appendChild(out);
+      }
+      return wrap;
+    }
+
+    draw();
+  }
+
+  function whyHtml(s) {
+    var out = '', i = 0, t = String(s == null ? '' : s);
+    var re = /[A-Za-z][A-Za-z0-9'’.\-]*(?:[ \u00A0][A-Za-z0-9'’.\-]+)*/g, m;
+    while ((m = re.exec(t))) {
+      out += esc(t.slice(i, m.index));
+      out += '<bdi dir="ltr">' + esc(m[0]) + '</bdi>';
+      i = m.index + m[0].length;
+    }
+    return out + esc(t.slice(i));
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
   function build() {
     /* the components are 3ث's for now: on every other grade the app's own card is untouched,
        so nothing changes there until the same components are rolled out deliberately. */
@@ -310,9 +497,9 @@
        this layer keeps its hands off, so the tab behaves exactly like the other grades' book
        tab instead of dropping the pupil onto a separate page. */
     if (route()[1] === 'book') {
-      if (old && old.parentNode) old.parentNode.removeChild(old);
       var card0 = host.querySelector('.fcard') || host;
       syncSubnav(card0);
+      bookView(card0);
       return;
     }
     if (old && old.getAttribute('data-view') === want) return;
