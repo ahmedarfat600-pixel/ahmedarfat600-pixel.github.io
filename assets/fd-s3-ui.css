@@ -76,7 +76,6 @@ body.fd-s3 .fd-s3-lesson strong{font-weight:800}
 body.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{flex:0 0 100%;margin-inline-start:0;font-size:13px;font-weight:600;opacity:1;color:#3b2f63}
 body.fd-s3 .hub-h{font-size:14px;font-weight:800;color:#5b5470;margin:14px 0 6px;display:flex;gap:8px;align-items:baseline}
 body.fd-s3 .hub-h .fd-s3-secn{display:inline-block;margin-inline-start:8px;font-size:11px;font-weight:700;opacity:.6}
-  border-color:rgba(139,107,255,.3);color:#e9e2ff}
 /* the five lessons of a unit, and the grammar/writing panes the book puts on lessons 3 and 5 */
 body.fd-s3 .fd-s3-lessons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
 body.fd-s3 .fd-s3-unit-title{direction:ltr;text-align:left;font-weight:800;font-size:13px;color:#7c5cd6;margin:6px 0 0}
