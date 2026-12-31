@@ -17,6 +17,19 @@
   var T2 = 'term2.json';
   var DATA = {}, CUR = { term: 1 };
 
+  /* the shared components live in one stylesheet, scoped to html.fd-s3, so the question card,
+     the option row and the pills read like the words card this grade already uses. */
+  (function ui(){
+    try{
+      document.documentElement.classList.add('fd-s3');
+      if(!document.getElementById('fd-s3-ui')){
+        var l=document.createElement('link');
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=1';
+        document.head.appendChild(l);
+      }
+    }catch(e){}
+  })();
+
   function route() { return (location.hash || '#/').replace(/^#\/?/, '').split('?')[0].split('/').filter(Boolean); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   /* the platform's own listen convention (fd-prep2-passages.js): a slug for the clip, the book's
@@ -687,8 +700,12 @@
         var list = el('div', 'hub-opts');
         list.dir = 'ltr';
         opts.forEach(function (o, j) {
-          var b = el('button', 'hub-opt', o);
-          b.type = 'button'; b.dir = 'auto';
+          var b = el('button', 'hub-opt');
+          b.type = 'button';
+          var let_ = el('span', 'fd-let', String.fromCharCode(65 + j));
+          var tx = el('span', 'fd-otext', o);
+          tx.dir = 'auto';
+          b.appendChild(let_); b.appendChild(tx);
           b.addEventListener('click', function () {
             if (done) return;
             done = true;
