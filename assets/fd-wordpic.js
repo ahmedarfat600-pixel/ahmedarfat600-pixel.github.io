@@ -95,8 +95,12 @@
     im.dataset.fdwpblank = '1';
     im.onerror = null;
     im.src = BLANK;
-    im.style.width = '26px'; im.style.height = '26px';
-    im.style.opacity = '.5'; im.style.visibility = '';
+    /* the card's own stylesheet pins the picture slot at 64px with !important, so the small
+       slot has to be set the same way - an ordinary inline style loses to it */
+    ['width', 'height', 'min-width', 'min-height'].forEach(function (k) { im.style.setProperty(k, '26px', 'important'); });
+    im.style.setProperty('opacity', '.5', 'important');
+    im.style.visibility = '';
+    im.setAttribute('width', '26'); im.setAttribute('height', '26');
     im.classList.add('fdwp-blank');
   }
   function fill() {
