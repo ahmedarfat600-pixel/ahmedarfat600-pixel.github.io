@@ -78,6 +78,17 @@ button{font:inherit;color:inherit;cursor:pointer}
   fetch('/words-audio-'+grade+'.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(m){
     if(!m) return; Object.keys(m).forEach(function(k){ AUDIO[String(k).toLowerCase()]=m[k] });
   }).catch(function(){});
+  function head(en){
+    var s=String(en||''), cut=-1, seps=[' = ',' \u271A ',' \u2260 ',' + '];
+    for(var k=0;k<seps.length;k++){ var i=s.indexOf(seps[k]); if(i>0 && (cut<0 || i<cut)) cut=i; }
+    if(cut>0) s=s.slice(0,cut);
+    s=s.replace(/\s*\((?:phr\.\s*v|phr\.?|n|v|adj|adv|prep|conj)[^)]*\)\s*$/i,'');
+    s=s.replace(/\(\s*(?:ed|ing|s|d)\s*\)\s*$/i,'');
+    s=s.trim();
+    if(!s){ window.__fdFallbacks=(window.__fdFallbacks||0)+1; return String(en) }
+    return s;
+  }
+  window.__fdHead=head;
   function clipFor(en){ return AUDIO[String(en).toLowerCase()]||null }
   function play(en){ var c=clipFor(en); if(!c) return; try{ new Audio(c).play() }catch(e){} }
 
@@ -88,7 +99,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     lastRound=round;
     var deck=[];
     round.forEach(function(w,n){
-      deck.push({id:n,kind:'en',face:w.en,word:w});
+      deck.push({id:n,kind:'en',face:head(w.en),word:w});
       deck.push({id:n,kind:'ar',face:w.ar,word:w});
     });
     shuffle(deck);
@@ -146,7 +157,7 @@ button{font:inherit;color:inherit;cursor:pointer}
         var clip=clipFor(w.en);
         var row=el(clip?'button':'div', clip?'word has-audio':'word');
         if(clip) row.type='button';
-        row.appendChild(el('b',null,w.en));
+        row.appendChild(el('b',null,head(w.en)));
         row.appendChild(el('span',null,w.ar));
         if(clip){ row.appendChild(el('span','spk','🔊')); row.addEventListener('click',function(){ play(w.en) }); }
         list.appendChild(row);

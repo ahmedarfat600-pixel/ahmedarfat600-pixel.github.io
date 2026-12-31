@@ -85,6 +85,17 @@ button{font:inherit;color:inherit;cursor:pointer}
     if(!m) return;
     Object.keys(m).forEach(function(k){ AUDIO[String(k).toLowerCase()]=m[k]; });
   }).catch(function(){});
+  function head(en){
+    var s=String(en||''), cut=-1, seps=[' = ',' \u271A ',' \u2260 ',' + '];
+    for(var k=0;k<seps.length;k++){ var i=s.indexOf(seps[k]); if(i>0 && (cut<0 || i<cut)) cut=i; }
+    if(cut>0) s=s.slice(0,cut);
+    s=s.replace(/\s*\((?:phr\.\s*v|phr\.?|n|v|adj|adv|prep|conj)[^)]*\)\s*$/i,'');
+    s=s.replace(/\(\s*(?:ed|ing|s|d)\s*\)\s*$/i,'');
+    s=s.trim();
+    if(!s){ window.__fdFallbacks=(window.__fdFallbacks||0)+1; return String(en) }
+    return s;
+  }
+  window.__fdHead=head;
   function clipFor(en){ return AUDIO[String(en).toLowerCase()]||null }
 
   function buildQuestion(){
@@ -103,7 +114,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     card.appendChild(bar);
     var meta=el('div','meta'); meta.appendChild(el('span',null,'السؤال '+ar(i)));
     meta.appendChild(el('span',null,'النقط: '+ar(score))); card.appendChild(meta);
-    var stem=el('p','q',q.w.en); card.appendChild(stem);
+    var stem=el('p','q',head(q.w.en)); card.appendChild(stem);
     var opts=el('div','opts');
     var letters=['A','B','C','D'];
     q.opts.forEach(function(o,n){
@@ -134,7 +145,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     });
     if(choice===q.right){right=true;score++} else {wrong.push(q.w)}
     var why=el('div','why');
-    var b1=el('b',null,q.w.en+' = '+q.right); why.appendChild(b1);
+    var b1=el('b',null,head(q.w.en)+' = '+q.right); why.appendChild(b1);
     why.appendChild(document.createTextNode(' — المعنى ده من قائمة كلمات الصف.'));
     card.appendChild(why);
     var next=el('button','btn',i>=TOTAL?'شوف النتيجة':'السؤال اللي بعده');
@@ -156,7 +167,7 @@ button{font:inherit;color:inherit;cursor:pointer}
         var clip=clipFor(w.en);
         var row=el(clip?'button':'div', clip?'wrong has-audio':'wrong');
         if(clip) row.type='button';
-        row.appendChild(el('b',null,w.en));
+        row.appendChild(el('b',null,head(w.en)));
         row.appendChild(el('span',null,w.ar));
         if(clip){ row.appendChild(el('span','spk','🔊')); row.addEventListener('click',function(){ try{ new Audio(clip).play() }catch(e){} }); }
         list.appendChild(row);
