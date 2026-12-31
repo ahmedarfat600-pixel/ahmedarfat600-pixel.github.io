@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=19';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=20';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -875,7 +875,12 @@
                 /* the rebuilt part: the book's sections in the book's order, each with its own
                    printed page and its own rows */
                 P.data.sections.forEach(function (S) {
-                  var hd = el('div', 'hub-h', String(S.section || '').replace(/^\s*\d+\s+/, ''));
+                  /* the book groups its sections I, II, III, IV with numbered tables under each;
+                     the group is kept in the file but a pupil reads the table's own name, not
+                     «II 1 Definitions» in front of him */
+                  var hd = el('div', 'hub-h', String(S.section || '')
+                    .replace(/^\s*(?:[IVX]+\s+)?\d+\s+/, '')
+                    .replace(/^\s*[IVX]+\s+/, ''));
                   hd.dir = 'auto';
                   hd.appendChild(el('span', 'fd-s3-secn', ar(S.entries.length)));
                   host.appendChild(hd);
