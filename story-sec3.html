@@ -107,7 +107,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     var host=document.getElementById('scene'); host.textContent='';
     var h=cleanHeading(b.heading);
     if(h){ var t=el('h2','',h); t.style.cssText='font-family:Baloo,system-ui,sans-serif;direction:ltr;text-align:left;font-size:17px;margin:0'; host.appendChild(t); }
-    if(b.printed_pages){ var pg=el('div','ctr','\u0635 \u0665-'.replace('\u0665-',ar(b.printed_pages).replace('-','\u2013'))); pg.style.cssText='font-size:11.5px;color:var(--mut);font-weight:400;text-align:left;direction:ltr'; host.appendChild(pg); }
+    if(b.printed_pages){ var pg=el('div','','\u0635 '+ar(b.printed_pages).replace('-','\u2013')); pg.setAttribute('dir','ltr'); pg.style.cssText='font-size:11.5px;color:var(--mut);font-weight:400;text-align:left'; host.appendChild(pg); }
     host.appendChild(shots(b));
     var chars=[]; (b.scene_numbers||[]).forEach(function(sn){var sc=P[b.chapter+'|'+sn]||{};(sc.characters||[]).forEach(function(c){chars.push(c)})});
     if(chars.length) host.appendChild(chips(chars));
