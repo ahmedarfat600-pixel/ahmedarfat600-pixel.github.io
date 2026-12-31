@@ -820,7 +820,8 @@
     "Edmond",
     "sailors"
    ],
-   "file": "ch8-s01"
+   "file": "ch8-s01",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -830,7 +831,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch8-s02"
+   "file": "ch8-s02",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -840,7 +842,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch8-s03"
+   "file": "ch8-s03",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -850,7 +853,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch8-s04"
+   "file": "ch8-s04",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -860,7 +864,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch8-s05"
+   "file": "ch8-s05",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -872,7 +877,8 @@
     "nobles",
     "politicians"
    ],
-   "file": "ch8-s06"
+   "file": "ch8-s06",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -882,7 +888,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch8-s07"
+   "file": "ch8-s07",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -892,7 +899,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch8-s08"
+   "file": "ch8-s08",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -902,7 +910,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch8-s09"
+   "file": "ch8-s09",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 8,
@@ -913,7 +922,8 @@
     "Edmond",
     "crew"
    ],
-   "file": "ch8-s10"
+   "file": "ch8-s10",
+   "chapter_title": "The Island of Monte Cristo"
   },
   {
    "chapter": 9,
@@ -924,7 +934,8 @@
     "the Count",
     "Parisians"
    ],
-   "file": "ch9-s01"
+   "file": "ch9-s01",
+   "chapter_title": "A New Identity"
   },
   {
    "chapter": 9,
@@ -934,7 +945,8 @@
    "characters": [
     "Edmond in his three identities"
    ],
-   "file": "ch9-s02"
+   "file": "ch9-s02",
+   "chapter_title": "A New Identity"
   },
   {
    "chapter": 9,
@@ -944,7 +956,8 @@
    "characters": [
     "the Count"
    ],
-   "file": "ch9-s03"
+   "file": "ch9-s03",
+   "chapter_title": "A New Identity"
   },
   {
    "chapter": 9,
@@ -956,7 +969,8 @@
     "servants",
     "guests"
    ],
-   "file": "ch9-s04"
+   "file": "ch9-s04",
+   "chapter_title": "A New Identity"
   },
   {
    "chapter": 10,
@@ -1104,7 +1118,8 @@
     "the Count",
     "guards"
    ],
-   "file": "ch11-s01"
+   "file": "ch11-s01",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 11,
@@ -1114,7 +1129,8 @@
    "characters": [
     "Villefort"
    ],
-   "file": "ch11-s02"
+   "file": "ch11-s02",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 11,
@@ -1125,7 +1141,8 @@
     "Mercédès",
     "the Count"
    ],
-   "file": "ch11-s03"
+   "file": "ch11-s03",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 11,
@@ -1137,7 +1154,8 @@
     "Valentine",
     "the Count"
    ],
-   "file": "ch11-s04"
+   "file": "ch11-s04",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 11,
@@ -1149,7 +1167,8 @@
     "Mercédès",
     "Albert"
    ],
-   "file": "ch11-s05"
+   "file": "ch11-s05",
+   "chapter_title": "Justice and Revenge"
   },
   {
    "chapter": 12,
@@ -1159,7 +1178,8 @@
    "characters": [
     "Edmond"
    ],
-   "file": "ch12-s01"
+   "file": "ch12-s01",
+   "chapter_title": "A New Dawn"
   },
   {
    "chapter": 12,
@@ -1171,7 +1191,8 @@
     "Mercédès",
     "Albert"
    ],
-   "file": "ch12-s02"
+   "file": "ch12-s02",
+   "chapter_title": "A New Dawn"
   },
   {
    "chapter": 12,
@@ -1183,7 +1204,8 @@
     "Albert",
     "Mercédès"
    ],
-   "file": "ch12-s03"
+   "file": "ch12-s03",
+   "chapter_title": "A New Dawn"
   },
   {
    "chapter": 12,
@@ -1195,7 +1217,8 @@
     "Maximilien",
     "Valentine"
    ],
-   "file": "ch12-s04"
+   "file": "ch12-s04",
+   "chapter_title": "A New Dawn"
   },
   {
    "chapter": 12,
@@ -1207,7 +1230,8 @@
     "Haydée",
     "crew"
    ],
-   "file": "ch12-s05"
+   "file": "ch12-s05",
+   "chapter_title": "A New Dawn"
   }
  ],
  "characters": [
