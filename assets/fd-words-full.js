@@ -101,13 +101,8 @@
       });
       chips.appendChild(c);
     }
-    var c0 = chip('الكل · ', '');
-    if (c0) {
-      var cn = document.createElement('span');
-      cn.style.fontFamily = '"Cairo", "Cairo Variable", system-ui, sans-serif';
-      cn.textContent = ar(all.length);
-      c0.appendChild(cn);
-    }
+    chip('الكل · ' + ar(all.length), '');
+    if (chips.lastChild) chips.lastChild.style.fontFamily = '"Cairo", "Cairo Variable", system-ui, sans-serif';
     units.forEach(function (u) { chip('وحدة ' + ar(u), u); });
     host.appendChild(chips); host.appendChild(grid);
     draw();
