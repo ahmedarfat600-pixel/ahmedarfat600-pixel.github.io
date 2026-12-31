@@ -102,6 +102,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     deck.forEach(function(c){
       var b=el('button','tile '+c.kind); b.type='button';
       b.setAttribute('aria-label','كارت');
+      b.setAttribute('data-pair',c.id); b.setAttribute('data-face',c.kind);
       var inn=el('span','in');
       var back=el('span','f back','؟');
       var front=el('span','f front',c.face);
