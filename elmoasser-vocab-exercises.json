@@ -1657,7 +1657,7 @@
    "unit": 1,
    "unit_title": "Inside the World of Care",
    "part": "Part Three (Lessons 4 & 5)",
-   "printed_pages": "57-70",
+   "printed_pages": "57-68",
    "sb_pages": "20:23",
    "sets": [
     {
@@ -2778,7 +2778,7 @@
    "unit": 2,
    "unit_title": "The Power of Machines",
    "part": "Part One (Lessons 1 & 2)",
-   "printed_pages": "89-100",
+   "printed_pages": "90-100",
    "sb_pages": "25:28",
    "sets": [
     {
@@ -4310,7 +4310,7 @@
    "unit": 2,
    "unit_title": "The Power of Machines",
    "part": "Part Three (Lessons 4 & 5)",
-   "printed_pages": "116-130",
+   "printed_pages": "116-129",
    "sb_pages": "32:35",
    "sets": [
     {
@@ -7223,7 +7223,7 @@
    "unit": 3,
    "unit_title": "Protect Nature, Protect Future",
    "part": "Part Three (Lessons 4 & 5)",
-   "printed_pages": "176-186",
+   "printed_pages": "176-190",
    "sb_pages": "44:46",
    "sets": [
     {
@@ -8515,7 +8515,7 @@
    "unit": 4,
    "unit_title": "Marine Life",
    "part": "Part Three (Lessons 4 & 5)",
-   "printed_pages": "245-257",
+   "printed_pages": "245-256",
    "sb_pages": "63:67",
    "sets": [
     {
@@ -9730,7 +9730,7 @@
    "unit": 5,
    "unit_title": "From Muscles to Mindset",
    "part": "Part One",
-   "printed_pages": "279-287",
+   "printed_pages": "278-288",
    "sb_pages": "71:76",
    "sets": [
     {
@@ -11117,7 +11117,7 @@
    "unit": 5,
    "unit_title": "From Muscles to Mindset",
    "part": "Part Three",
-   "printed_pages": "298-307",
+   "printed_pages": "298-312",
    "sb_pages": "77:81",
    "sets": [
     {
@@ -12449,7 +12449,7 @@
    "unit": 6,
    "unit_title": "Let's Hang Out!",
    "part": "Part One",
-   "printed_pages": "336-346",
+   "printed_pages": "335-347",
    "sb_pages": "83:87",
    "sets": [
     {
@@ -14253,7 +14253,7 @@
    "unit": 6,
    "unit_title": "Let's Hang Out!",
    "part": "Part Three",
-   "printed_pages": "357-365",
+   "printed_pages": "357-370",
    "sb_pages": "90:95",
    "sets": [
     {
@@ -15635,6 +15635,75 @@
    ]
   }
  ],
+ "part_spans": [
+  {
+   "part": "U1P1",
+   "span": "28-40",
+   "first_printed_page": 28,
+   "last_printed_page": 40
+  },
+  {
+   "part": "U1P3",
+   "span": "57-68",
+   "first_printed_page": 57,
+   "last_printed_page": 68
+  },
+  {
+   "part": "U2P1",
+   "span": "90-100",
+   "first_printed_page": 90,
+   "last_printed_page": 100
+  },
+  {
+   "part": "U2P3",
+   "span": "116-129",
+   "first_printed_page": 116,
+   "last_printed_page": 129
+  },
+  {
+   "part": "U3P1",
+   "span": "153-165",
+   "first_printed_page": 153,
+   "last_printed_page": 165
+  },
+  {
+   "part": "U3P3",
+   "span": "176-190",
+   "first_printed_page": 176,
+   "last_printed_page": 190
+  },
+  {
+   "part": "U4P3",
+   "span": "245-256",
+   "first_printed_page": 245,
+   "last_printed_page": 256
+  },
+  {
+   "part": "U5P1",
+   "span": "278-288",
+   "first_printed_page": 278,
+   "last_printed_page": 288
+  },
+  {
+   "part": "U5P3",
+   "span": "298-312",
+   "first_printed_page": 298,
+   "last_printed_page": 312
+  },
+  {
+   "part": "U6P1",
+   "span": "335-347",
+   "first_printed_page": 335,
+   "last_printed_page": 347
+  },
+  {
+   "part": "U6P3",
+   "span": "357-370",
+   "first_printed_page": 357,
+   "last_printed_page": 370
+  }
+ ],
+ "part_spans_note": "Authoritative part spans, read from the printed page footers in the scan. A part runs from its divider page (which also carries I Vocabulary / Key Vocabulary) to the last page before the next part's divider or the unit's General Exercises section. This is the same table as elmoasser-words-sec3-note.md; section-level pages (each set's printed_page) are unchanged.",
  "totals": {
   "parts": 11,
   "sets": 33,
