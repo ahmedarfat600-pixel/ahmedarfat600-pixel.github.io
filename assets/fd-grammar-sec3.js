@@ -46,7 +46,7 @@
     card.appendChild(h2);
     var bits = ['الوحدة ' + ar(unit)];
     if (u.printed_pages) bits.push('صفحات المعاصر ' + ar(u.printed_pages));
-    if (u.sb_pages) bits.push('كتاب الوزارة ' + ar(u.sb_pages));
+    if (u.sb_pages) bits.push('كتاب الوزارة ' + ar(String(u.sb_pages).replace(/\s*[:–—]\s*/g, ' - ').replace(/\s*-\s*/g, '-')));
     card.appendChild(el('p', 'meta', bits.join(' · ')));
 
     /* the mind map: the book's own topic headings for this unit, nothing added to them */
