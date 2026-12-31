@@ -7,9 +7,10 @@
 <style>
 @font-face{font-family:'Baloo';src:url('/fonts/baloo-800.ttf') format('truetype');font-weight:800;font-display:swap}
 @font-face{font-family:'Baloo';src:url('/fonts/baloo-400.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'CairoAr';src:url('/assets/cairo-arabic.woff2') format('woff2');font-weight:200 900;font-display:swap}
 :root{--bg:#F4EFFE;--card:#FFFFFF;--purple:#6C4BD8;--purple-d:#5636BE;--gold:#FFC531;--green:#22C55E;--green-d:#16803C;--red:#EF4444;--ink:#2B2350;--mut:#7A739E;--line:#E7E0FB}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Baloo','Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;font-weight:800}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'CairoAr','Baloo','Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;font-weight:800}
 body{min-height:100dvh}
 #app{max-width:430px;margin:0 auto;padding:8px 12px 16px;display:flex;flex-direction:column;gap:10px;min-height:100dvh}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -121,7 +122,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     if(choice===q.right){right=true;score++}
     var why=el('div','why');
     var b1=el('b',null,q.w.en+' = '+q.right); why.appendChild(b1);
-    why.appendChild(document.createTextNode(' — الإجابة الصح اتحددت من معنى الكلمة في الكتاب.'));
+    why.appendChild(document.createTextNode(' — المعنى ده من قائمة كلمات الصف.'));
     card.appendChild(why);
     var next=el('button','btn',i>=TOTAL?'شوف النتيجة':'السؤال اللي بعده');
     next.style.marginTop='10px';
