@@ -197,6 +197,17 @@
   /* answers can carry "3ث" inside an English sentence; without an isolate the Arabic run and
      the digits either side of it swap places. */
   function iso(x) { return String(x == null ? '' : x).replace(/3ث/g, '\u2066$&\u2069'); }
+  /* one printed range - page numbers or lesson numbers - in Arabic-Indic digits, lowest first,
+     inside a bidi isolate. The page runs right-to-left, so a bare "28-40" printed as 40-28. */
+  function nums(x) { var m = String(x == null ? '' : x).match(/[0-9]+/g); return m ? m.map(Number) : []; }
+  function rng(a, b) {
+    var v = nums(a).concat(nums(b));
+    if (!v.length) return '';
+    var lo = Math.min.apply(null, v), hi = Math.max.apply(null, v);
+    return '\u2066' + ar(lo) + (hi > lo ? '-' + ar(hi) : '') + '\u2069';
+  }
+  /* a section heading's count with its noun after it: at 11px a bare ١٩ read as "19" */
+  function secCount(n, noun) { return ' · ' + ar(n) + ' ' + noun; }
   /* the data files are replaced in place, so they carry their own version: without it a pupil
      who has loaded the page once keeps the old JSON forever behind force-cache. Bump this line
      whenever a file is swapped. */
@@ -835,8 +846,8 @@
                 exBtn.addEventListener('click', function () { drawVocabEx(u); });
                 box.appendChild(exBtn);
                 MAP.forEach(function (P, i) {
-                  var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
-                    ' · ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1]);
+                  var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + rng(P.lessons[0], P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
+                    ' · ص ' + rng(P.pages[0], P.pages[1]);
                   var b = chip(lbl, COLORS[i % COLORS.length]);
                   b.addEventListener('click', function () { drawPart(P, i); });
                   box.appendChild(b);
@@ -883,8 +894,7 @@
               head.dir = 'rtl';
               head.appendChild(el('strong', null, 'الدرس ' + ar(L.n) + (L.title ? ' · ' + L.title : '')));
               if (L.pages && L.pages.length) {
-                head.appendChild(el('span', 'fd-s3-lesson-pg', 'صفحة ' + ar(L.pages[0]) +
-                  (L.pages.length > 1 ? '–' + ar(L.pages[L.pages.length - 1]) : '')));
+                head.appendChild(el('span', 'fd-s3-lesson-pg', 'صفحة ' + rng(L.pages[0], L.pages[L.pages.length - 1])));
               }
               host.appendChild(head);
               if (n === 3) { drawGrammar(host, u, L); return; }
@@ -920,7 +930,7 @@
                 if (!mine.length) { host.appendChild(el('p', 'fpara', 'مفيش تمارين للوحدة دي')); return; }
                 var note = D.answer_note_ar || 'إجابة من إعدادنا، الكتاب مابيعرضش مفتاح';
                 mine.forEach(function (P) {
-                  var ph = el('div', 'hub-h', String(P.part || '') + (P.printed_pages ? ' · ص ' + String(P.printed_pages).replace(/-/g, '-') : ''));
+                  var ph = el('div', 'hub-h', String(P.part || '') + (P.printed_pages ? ' · ص ' + rng(P.printed_pages) : ''));
                   ph.dir = 'auto';
                   host.appendChild(ph);
                   (P.sets || []).forEach(function (S) {
@@ -978,8 +988,8 @@
               var head = el('div', 'fd-s3-lesson');
               head.dir = 'rtl';
               head.appendChild(el('strong', null, P.n + ' · ' +
-                (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0]))));
-              head.appendChild(el('span', 'fd-s3-lesson-pg', 'ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1])));
+                (P.lessons.length > 1 ? 'دروس ' + rng(P.lessons[0], P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0]))));
+              head.appendChild(el('span', 'fd-s3-lesson-pg', 'ص ' + rng(P.pages[0], P.pages[1])));
               host.appendChild(head);
               /* Part Two is grammar-led, but the book still opens it with a listening text and
                  its glossary, so its own tables are drawn first and the rule boxes follow. */
@@ -995,9 +1005,9 @@
                     .replace(/^\s*(?:[IVX]+\s+)?\d+\s+/, '')
                     .replace(/^\s*[IVX]+\s+/, ''));
                   hd.dir = 'auto';
-                  hd.appendChild(el('span', 'fd-s3-secn', ar(S.entries.length)));
+                  hd.appendChild(el('span', 'fd-s3-secn', secCount(S.entries.length, 'كلمة')));
                   host.appendChild(hd);
-                  if (S.page) host.appendChild(el('div', 'fd-s3-secp', 'صفحة ' + ar(S.page) + (S.page2 ? '-' + ar(S.page2) : '')));
+                  if (S.page) host.appendChild(el('div', 'fd-s3-secp', 'صفحة ' + rng(S.page, S.page2 || S.page)));
                   var grid = el('div', 'hub-cards');
                   var secName = String(S.section || '');
                   var mark = /antonym/i.test(secName) ? '≠' : (/synonym/i.test(secName) ? '≈' : '');
@@ -1032,7 +1042,7 @@
               sorder.forEach(function (k) {
                 var hd = el('div', 'hub-h', String(k).replace(/^\s*\d+\s+/, ''));
                 hd.dir = 'auto';
-                hd.appendChild(el('span', 'fd-s3-secn', ar(bySec[k].length)));
+                hd.appendChild(el('span', 'fd-s3-secn', secCount(bySec[k].length, 'كلمة')));
                 host.appendChild(hd);
                 var grid = el('div', 'hub-cards');
                 bySec[k].forEach(function (r) { grid.appendChild(wordCard(r, 'all')); });
@@ -1065,7 +1075,7 @@
               sorder.forEach(function (k) {
                 var hd = el('div', 'hub-h', String(k).replace(/^\s*\d+\s+/, ''));
                 hd.dir = 'auto';
-                hd.appendChild(el('span', 'fd-s3-secn', ar(bySec[k].length)));
+                hd.appendChild(el('span', 'fd-s3-secn', secCount(bySec[k].length, 'كلمة')));
                 host.appendChild(hd);
                 var grid = el('div', 'hub-cards');
                 bySec[k].forEach(function (r) { grid.appendChild(wordCard(r, 'all')); });
@@ -1085,7 +1095,7 @@
                 function ruleBox(title, text, pages) {
                   var box = el('div', 'fd-s3-rule');
                   box.appendChild(el('strong', 'fd-s3-rule-h', 'القواعد · ' + title));
-                  if (pages && pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + ar(pages[0]) + '–' + ar(pages[pages.length - 1])));
+                  if (pages && pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + rng(pages[0], pages[pages.length - 1])));
                   var b2 = el('div', 'fd-s3-rule-body');
                   b2.dir = 'auto';
                   String(text || '').split(/\n+/).forEach(function (line) {
@@ -1103,7 +1113,7 @@
                 }
                 var ex = (G.exercise_items || []);
                 if (ex.length) {
-                  host.appendChild(el('div', 'hub-h', 'تدريبات الكتاب · ' + ar(ex.length)));
+                  host.appendChild(el('div', 'hub-h', 'تدريبات الكتاب · ' + ar(ex.length) + ' تمرين'));
                   var ol = el('div', 'fd-s3-ex');
                   ex.forEach(function (t) {
                     var row = el('div', 'fd-s3-exrow');
@@ -1149,7 +1159,7 @@
             function drawWriting(host, L) {
               var box = el('div', 'fd-s3-rule');
               box.appendChild(el('strong', 'fd-s3-rule-h', 'الكتابة · ' + (L.title || '')));
-              if (L.pages && L.pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + ar(L.pages[0]) + '–' + ar(L.pages[L.pages.length - 1])));
+              if (L.pages && L.pages.length) box.appendChild(el('span', 'fd-s3-rule-pg', 'صفحة ' + rng(L.pages[0], L.pages[L.pages.length - 1])));
               var b2 = el('div', 'fd-s3-rule-body');
               b2.dir = 'auto';
               b2.appendChild(el('p', null, 'مهمة الكتابة مطبوعة في الكتاب على الصفحة دي، والكتاب مابيعرضش نموذج إجابة ليها. اكتب في الكشكول وبعته للمدرس.'));
@@ -1228,7 +1238,7 @@
             if (lk && lorder.length > 1) {
               var lh = el('div', 'fd-s3-lesson');
               lh.dir = 'rtl';
-              var lg = el('strong', null, 'الدرس ' + ar(String(lk).replace('-', '–')));
+              var lg = el('strong', null, 'الدرس ' + rng(lk));
               lh.appendChild(lg);
               var pg = rowsL.map(function (r) { return r.sb; }).filter(Boolean)[0];
               if (pg) lh.appendChild(el('span', 'fd-s3-lesson-pg', 'صفحة ' + ar(pg)));
@@ -1243,7 +1253,7 @@
             sorder.forEach(function (k) {
               var hd = el('div', 'hub-h', secName(k));
               hd.dir = 'auto';
-              if (bySec[k].length) hd.appendChild(el('span', 'fd-s3-secn', ar(bySec[k].length)));
+              if (bySec[k].length) hd.appendChild(el('span', 'fd-s3-secn', secCount(bySec[k].length, 'كلمة')));
               body.appendChild(hd);
               if (isP) {
                 bySec[k].forEach(function (r) { body.appendChild(passCard(r)); });
