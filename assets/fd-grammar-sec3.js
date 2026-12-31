@@ -69,9 +69,23 @@
       if (leaves.children.length) br.appendChild(leaves);
       list.appendChild(br);
     });
+    /* A topic counts as covered when its words are the heading's words. The book prints the two
+       slightly differently ("The difference between the present perfect simple and the present
+       perfect continuous" as a topic, "4 The difference between the present perfect simple and
+       continuous" as a heading), so exact string matching drew the same branch twice. */
+    function words(x) {
+      return String(x).toLowerCase().replace(/[^a-z\s]/g, ' ').split(/\s+/).filter(function (w) {
+        return w && ['the', 'a', 'an', 'and', 'of', 'to', 'in', 'on', 'for', 'with'].indexOf(w) < 0;
+      });
+    }
     (u.topics || []).forEach(function (t) {
-      var tl = String(t).toLowerCase();
-      var covered = heads.some(function (h) { return h && (h.indexOf(tl) > -1 || tl.indexOf(h) > -1); });
+      var tw = words(t);
+      var covered = heads.some(function (h) {
+        var hw = words(h);
+        if (!hw.length || !tw.length) return false;
+        var hit = tw.filter(function (w) { return hw.indexOf(w) > -1; }).length;
+        return hit / tw.length >= 0.85;
+      });
       if (covered) return;
       var br = el('div', 'gmap-br gmap-br--topic');
       var head = el('div', 'gmap-bh');
