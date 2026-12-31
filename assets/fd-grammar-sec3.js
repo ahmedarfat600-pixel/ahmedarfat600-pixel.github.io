@@ -34,6 +34,55 @@
     return box;
   }
 
+
+  /* خريطة القواعد: a drawn map of the unit's grammar, built only from what the book already gave us -
+     the headings of its explanation sections, the printed page each sits on, and the first lines of
+     each rule box. Any topic the book lists that has no section of its own gets its own branch with
+     no page, so no heading of the book is dropped to make the map look tidy. */
+  function mapNode(unit, u) {
+    var box = el('div', 'gmap');
+    var root = el('div', 'gmap-root');
+    root.appendChild(ltr(el('div', 'gmap-ut', u.unit_title || '')));
+    root.appendChild(el('div', 'gmap-sub', 'القواعد · الوحدة ' + ar(unit) + ' · ' + ar((u.explanation || []).length) + ' قاعدة'));
+    box.appendChild(root);
+    var list = el('div', 'gmap-branches');
+    var heads = [];
+    (u.explanation || []).forEach(function (sec) {
+      heads.push(String(sec.heading || '').toLowerCase());
+      var br = el('div', 'gmap-br');
+      var head = el('div', 'gmap-bh');
+      head.appendChild(el('span', 'gmap-dot'));
+      head.appendChild(ltr(el('span', 'gmap-h', sec.heading || '')));
+      if (sec.printed_page) head.appendChild(el('span', 'pg', 'ص ' + ar(sec.printed_page)));
+      br.appendChild(head);
+      var leaves = el('div', 'gmap-leaves');
+      (sec.blocks || []).slice(0, 4).forEach(function (b) {
+        var txt = b.label || b.rule_en || b.rule_ar || '';
+        txt = String(txt).replace(/\s+/g, ' ').slice(0, 96);
+        if (!txt) return;
+        var lf = el('div', 'gmap-lf');
+        if (b.label || b.rule_en) { lf.dir = 'ltr'; lf.style.textAlign = 'left'; lf.setAttribute('data-fd-nolatin', ''); }
+        lf.textContent = txt;
+        leaves.appendChild(lf);
+      });
+      if (leaves.children.length) br.appendChild(leaves);
+      list.appendChild(br);
+    });
+    (u.topics || []).forEach(function (t) {
+      var tl = String(t).toLowerCase();
+      var covered = heads.some(function (h) { return h && (h.indexOf(tl) > -1 || tl.indexOf(h) > -1); });
+      if (covered) return;
+      var br = el('div', 'gmap-br gmap-br--topic');
+      var head = el('div', 'gmap-bh');
+      head.appendChild(el('span', 'gmap-dot'));
+      head.appendChild(ltr(el('span', 'gmap-h', t)));
+      br.appendChild(head);
+      list.appendChild(br);
+    });
+    box.appendChild(list);
+    return box;
+  }
+
   function render() {
     var body = document.getElementById('body');
     body.innerHTML = '';
@@ -49,11 +98,7 @@
     if (u.sb_pages) bits.push('كتاب الوزارة ' + ar(String(u.sb_pages).replace(/\s*[:–—]\s*/g, ' - ').replace(/\s*-\s*/g, '-')));
     card.appendChild(el('p', 'meta', bits.join(' · ')));
 
-    /* the mind map: the book's own topic headings for this unit, nothing added to them */
-    var map = el('div', 'map');
-    map.appendChild(ltr(el('div', 'root', (u.unit_title || '') + ' — ' + (GR.units[String(unit)].topics || []).length + ' topics')));
-    (u.topics || []).forEach(function (t) { var br = el('div', 'br', t); br.setAttribute('data-fd-nolatin', ''); map.appendChild(br); });
-    card.appendChild(map);
+    card.appendChild(mapNode(unit, u));
 
     (u.explanation || []).forEach(function (s) {
       var sec = el('div', 'sec');
