@@ -274,7 +274,11 @@ function snd(name,vol){if(!fxOn)return;try{var a=SND[name]||(SND[name]=new Audio
 
 /* ---------------- scoring ---------------- */
 function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
-function speak(t){if(!fxOn)return;try{var u=new Audio('/words/'+slug(t)+'.mp3');var p=u.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+function tts(t){try{if(!window.speechSynthesis)return;var u=new SpeechSynthesisUtterance(String(t||''));u.lang='en-GB';u.rate=0.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch(e){}}
+/* the /words/ set is single words, so a sentence has no recording of its own and the old code
+   played silence. Fall back to the device's own English voice, which costs nothing and works
+   offline: a dictation round a pupil cannot hear is not a dictation round. */
+function speak(t){if(!fxOn)return;var s=String(t||'');var done=false;function fb(){if(done)return;done=true;tts(s)}try{var u=new Audio('/words/'+slug(s)+'.mp3');u.addEventListener('error',fb);var p=u.play();if(p&&p.catch)p.catch(fb);}catch(e){fb()}}
 
 /* ---------------- icons ---------------- */
 function svgIcon(name){
