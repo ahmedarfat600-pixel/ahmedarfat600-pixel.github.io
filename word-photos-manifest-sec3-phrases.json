@@ -1,0 +1,144 @@
+{
+ "grade": "sec3",
+ "kind": "illustrations-phrases",
+ "note": "Pictograms drawn for the whole phrase, used instead of a head-word symbol. Licence CC BY-NC-SA 4.0, attribution Sergio Palao / ARASAAC (Government of Aragon).",
+ "count": 15,
+ "entries": {
+  "fill ... with": {
+   "src": "https://api.arasaac.org/api/pictograms/7146",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "bottle pouring liquid into a glass",
+   "key": "phrase"
+  },
+  "thank ... for": {
+   "src": "https://api.arasaac.org/api/pictograms/38783",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "person with hand on chest, grateful",
+   "key": "phrase"
+  },
+  "keep ... updated": {
+   "src": "https://api.arasaac.org/api/pictograms/17050",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "hands holding a clock with a refresh arrow",
+   "key": "phrase"
+  },
+  "blend ... with": {
+   "src": "https://api.arasaac.org/api/pictograms/5515",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "two funnels pouring colours that mix",
+   "key": "phrase"
+  },
+  "drive ... forward": {
+   "src": "https://api.arasaac.org/api/pictograms/2712",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "hands on a steering wheel",
+   "key": "phrase"
+  },
+  "import ... from": {
+   "src": "https://api.arasaac.org/api/pictograms/21927",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "boxes moving across a map with arrows",
+   "key": "phrase"
+  },
+  "replace ... with": {
+   "src": "https://api.arasaac.org/api/pictograms/39930",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "two figures with green and red swap arrows",
+   "key": "phrase"
+  },
+  "report ... to": {
+   "src": "https://api.arasaac.org/api/pictograms/14006",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "judge at a desk holding a document",
+   "key": "phrase"
+  },
+  "warn ... not to": {
+   "src": "https://api.arasaac.org/api/pictograms/14008",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "hand holding a warning sign",
+   "key": "phrase"
+  },
+  "serve us, not rule us": {
+   "src": "https://api.arasaac.org/api/pictograms/7247",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "tray with a drink being served",
+   "key": "phrase"
+  },
+  "distract ... from": {
+   "src": "https://api.arasaac.org/api/pictograms/8552",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "person distracted by flies while eating",
+   "key": "phrase"
+  },
+  "pose ... to / for": {
+   "src": "https://api.arasaac.org/api/pictograms/25347",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "person posing for a portrait",
+   "key": "phrase"
+  },
+  "protect ... from/against": {
+   "src": "https://api.arasaac.org/api/pictograms/6192",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "people inside a protective circle",
+   "key": "phrase"
+  },
+  "rescue ... from": {
+   "src": "https://api.arasaac.org/api/pictograms/9046",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "lifeguard throwing a ring to a swimmer",
+   "key": "phrase"
+  },
+  "put ... at risk": {
+   "src": "https://api.arasaac.org/api/pictograms/5447",
+   "lic": "CC BY-NC-SA 4.0",
+   "by": "Sergio Palao / ARASAAC",
+   "kind": "illustration",
+   "shows": "hand placing a ball on the edge of a plate",
+   "key": "phrase"
+  }
+ },
+ "rejected": [
+  {
+   "phrase": "no pain, no gain",
+   "reason": "only a head with arrows, says nothing about the idiom"
+  },
+  {
+   "phrase": "bring ... to life",
+   "reason": "shows a person carrying a ball, wrong meaning"
+  }
+ ],
+ "no_pictogram": [
+  "compare ... to",
+  "preserve ... from",
+  "prevent ... from",
+  "refer to ... as"
+ ]
+}
