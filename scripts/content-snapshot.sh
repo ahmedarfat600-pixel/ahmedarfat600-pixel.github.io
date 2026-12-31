@@ -13,6 +13,13 @@ WT=${SNAP_DIR:-/tmp/faslna-snap}
 DATE=${1:-$(date +%F)}
 DEST="snapshots/$DATE"
 
+# the repo's own copy of the branch must be the tip that is really on the remote before we
+# build on it. Without this the new commit is based on whatever the repo last saw, the push is
+# rejected as non-fast-forward, and the snapshot has to be rebased by hand afterwards.
+if git -C "$REPO" fetch -q --depth 50 origin "$BRANCH" 2>/dev/null; then
+  git -C "$REPO" branch -f "$BRANCH" FETCH_HEAD 2>/dev/null || true
+fi
+
 # a shallow working copy that holds only the snapshot branch
 if [ ! -d "$WT/.git" ]; then
   git clone -q --depth 1 "file://$REPO" "$WT"
@@ -70,6 +77,12 @@ push=1
 if git push -q "$REPO" "$BRANCH" 2>/dev/null; then
   git -C "$REPO" push -q origin "$BRANCH"
 else
-  echo "snapshot committed but not pushed" >&2; push=0
+  # something moved under us: take the branch tip again, put our commit on top of it, retry once
+  git -C "$REPO" fetch -q --depth 50 origin "$BRANCH" 2>/dev/null && git -C "$REPO" branch -f "$BRANCH" FETCH_HEAD 2>/dev/null || true
+  if git fetch -q "$REPO" "$BRANCH" && git rebase -q FETCH_HEAD && git push -q "$REPO" "$BRANCH" 2>/dev/null; then
+    git -C "$REPO" push -q origin "$BRANCH"
+  else
+    echo "snapshot committed but not pushed" >&2; push=0
+  fi
 fi
 echo "snapshot $DATE: $FILES files, $BYTES bytes"
