@@ -81,11 +81,13 @@
     var g = r[0];
     var old = document.getElementById('fd-more-games-screen');
     if (r.length !== 2 || r[1] !== 'games' || !GRADES[g]) { if (old && old.parentNode) old.parentNode.removeChild(old); return; }
-    if (old) return;
+    if (old && old.getAttribute('data-grade') === g) return;
+    if (old && old.parentNode) old.parentNode.removeChild(old);
     var root = document.querySelector('main') || document.getElementById('root');
     if (!root) return;
     var sec = document.createElement('section');
     sec.id = 'fd-more-games-screen';
+    sec.setAttribute('data-grade', g);
     sec.setAttribute('dir', 'rtl');
     var h = document.createElement('h2');
     h.textContent = 'ألعاب ' + GRADES[g];
