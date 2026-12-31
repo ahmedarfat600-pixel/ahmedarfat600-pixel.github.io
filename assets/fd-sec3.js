@@ -297,6 +297,35 @@
       .catch(function () { return {}; });
     return PARTDATA;
   }
+  /* The book's own first and last printed page for every vocabulary part, read from the part
+     dividers and from the page before the next divider. The exercise file carries that table as
+     `part_spans`, and the screens take their part range from there, so no screen can drift from
+     the book. Part Two is the grammar part and takes its range from the grammar file. */
+  var SPANS = null, SPANC = {};
+  function spansData() {
+    if (!SPANS) {
+      SPANS = fetch('/elmoasser-vocab-exercises.json?v=' + BUILD, { cache: 'force-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (D) {
+          var m = {}, keys = { '1': 'one', '2': 'two', '3': 'three' };
+          ((D && D.part_spans) || []).forEach(function (x) {
+            var k = String(x.part || '').match(/^U(\d)P(\d)$/);
+            if (!k || !keys[k[2]]) return;
+            m[k[1]] = m[k[1]] || {};
+            m[k[1]][keys[k[2]]] = [+x.first_printed_page, +x.last_printed_page];
+          });
+          SPANC = m;
+          return m;
+        })
+        .catch(function () { return {}; });
+    }
+    return SPANS;
+  }
+  function spanOf(u, key, fb) {
+    var s = SPANC[String(u)] && SPANC[String(u)][key];
+    if (s && s.length === 2 && s[1] >= s[0]) return s;
+    return fb;
+  }
   function splitPos(w) {
     var m = /\s*\(([^)]*)\)\s*$/.exec(String(w || ''));
     if (!m) return { word: String(w || '').trim(), pos: '' };
@@ -835,10 +864,22 @@
             /* the book's own three parts for every unit, read from the part data itself:
                Part One is Lessons 1-2, Part Two is Lesson 3 (the divider prints LESSON 3),
                Part Three is Lessons 4-5. A unit with no part data keeps the plain lesson tabs. */
-            partsData().then(function (D) {
+            Promise.all([partsData(), spansData(), grammarData()]).then(function (R) {
+              var D = R[0], GR = R[2];
               var U = D && D[String(u)];
               var MAP = partsOf(U) || PARTS[String(u)];
               if (MAP) {
+                MAP.forEach(function (P, i) { if (!P.key) P.key = ['one', 'two', 'three'][i]; P.u = u; });
+                var GU = GR && GR.units && (GR.units[String(u)] || GR.units[u]);
+                if (GU && !MAP.some(function (P) { return P.key === 'two'; })) {
+                  var gp = String(GU.printed_pages || '').split('-');
+                  var gs = gp.length === 2 ? [parseInt(gp[0], 10), parseInt(gp[1], 10)] : null;
+                  if (gs && gs[0]) {
+                    var at = -1;
+                    MAP.forEach(function (P, i) { if (P.key === 'three') at = i; });
+                    MAP.splice(at < 0 ? MAP.length : at, 0, { n: 'الجزء الثاني', lessons: [3], pages: gs, key: 'two', kind: 'grammar', data: null, u: u });
+                  }
+                }
                 /* the Al-Moasser vocabulary exercises for this unit, before the word tables:
                    every answer in them is ours (the book prints no key), and each item says so
                    when it reveals, after the pupil has picked */
@@ -846,8 +887,9 @@
                 exBtn.addEventListener('click', function () { drawVocabEx(u); });
                 box.appendChild(exBtn);
                 MAP.forEach(function (P, i) {
+                  var sp = spanOf(u, P.key, P.pages);
                   var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + rng(P.lessons[0], P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
-                    ' · ص ' + rng(P.pages[0], P.pages[1]);
+                    ' · ص ' + rng(sp[0], sp[1]);
                   var b = chip(lbl, COLORS[i % COLORS.length]);
                   b.addEventListener('click', function () { drawPart(P, i); });
                   box.appendChild(b);
@@ -989,7 +1031,8 @@
               head.dir = 'rtl';
               head.appendChild(el('strong', null, P.n + ' · ' +
                 (P.lessons.length > 1 ? 'دروس ' + rng(P.lessons[0], P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0]))));
-              head.appendChild(el('span', 'fd-s3-lesson-pg', 'ص ' + rng(P.pages[0], P.pages[1])));
+              var sp2 = spanOf(P.u, P.key, P.pages);
+              head.appendChild(el('span', 'fd-s3-lesson-pg', 'ص ' + rng(sp2[0], sp2[1])));
               host.appendChild(head);
               /* Part Two is grammar-led, but the book still opens it with a listening text and
                  its glossary, so its own tables are drawn first and the rule boxes follow. */
