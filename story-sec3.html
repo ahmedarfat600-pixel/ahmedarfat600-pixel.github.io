@@ -232,10 +232,6 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     var chs=[]; B.forEach(function(b){if(chs.indexOf(+b.chapter)<0)chs.push(+b.chapter)}); chs.sort(function(a,b){return a-b});
     var box=document.getElementById('chaps');
     chs.forEach(function(c){ var btn=el('button',null,'الفصل '+ar(c)); btn.setAttribute('data-c',c); btn.onclick=function(){jumpTo(c,null)}; box.appendChild(btn); });
-    var m=/[?&]b=([^&]+)/.exec(location.search||'');
-    if(m){ var id=decodeURIComponent(m[1]); var k=B.findIndex(function(b){return b.id===id}); if(k>=0)return go(k); }
-    var mc=/[?&]c=(\d+)/.exec(location.search||''), ms=/[?&]s=(\d+)/.exec(location.search||'');
-    jumpTo(mc?+mc[1]:1, ms?+ms[1]:null);
     var sw=document.getElementById('regsw');
     [].slice.call(sw.querySelectorAll('button')).forEach(function(btn){
       btn.onclick=function(){ var r=btn.getAttribute('data-r'); if(r===REG) return; REG=r; try{localStorage.setItem('fd_story_reg',REG)}catch(e){} paintReg(); render(); };
@@ -243,6 +239,12 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     paintReg();
     document.getElementById('prev').onclick=function(){go(i-1)};
     document.getElementById('next').onclick=function(){go(i+1)};
+    /* the deep-link return below used to skip all of the wiring above it, so on a shared
+       ?b= link the switch and the two buttons were dead. Wire first, then jump. */
+    var m=/[?&]b=([^&]+)/.exec(location.search||'');
+    if(m){ var id=decodeURIComponent(m[1]); var k=B.findIndex(function(b){return b.id===id}); if(k>=0)return go(k); }
+    var mc=/[?&]c=(\d+)/.exec(location.search||''), ms=/[?&]s=(\d+)/.exec(location.search||'');
+    jumpTo(mc?+mc[1]:1, ms?+ms[1]:null);
   }).catch(function(){ document.getElementById('scene').appendChild(el('div','miss','\u0645\u0634 \u0642\u062f\u0631\u0646\u0627 \u0646\u062d\u0645\u0644 \u0627\u0644\u0641\u0635\u0648\u0644')); });
 })();
 </script>
