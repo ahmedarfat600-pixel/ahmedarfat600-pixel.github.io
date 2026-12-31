@@ -5,6 +5,7 @@
 if(window.__FDS14)return;window.__FDS14=1;
 var FILE='/elmoasser-sample14-sec3.json';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
+function dirOf(t){return /[\u0600-\u06FF]/.test(String(t||''))?'rtl':'ltr'}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function lat(x){var e=el('span',null,x);e.dir='ltr';e.setAttribute('data-fd-nolatin','1');e.style.unicodeBidi='isolate';return e}
 function route(){return (location.hash||'#/').replace(/^#\/?/,'').split('?')[0].split('/').filter(Boolean)}
@@ -15,7 +16,7 @@ function host(){
   return h;
 }
 function itemLi(it){
-  var li=el('li');li.style.direction='auto';li.style.listStyle='none';li.style.margin='0 0 12px';
+  var li=el('li');li.dir=dirOf((it.stem||'')+(it.cue||''));li.style.direction=li.dir;li.style.textAlign=li.dir==='ltr'?'left':'right';li.style.listStyle='none';li.style.margin='0 0 12px';
   var num=el('b');num.appendChild(lat(String(it.n)+'. '));li.appendChild(num);
   li.appendChild(document.createTextNode(it.stem||''));
   if(it.options&&typeof it.options==='object'){

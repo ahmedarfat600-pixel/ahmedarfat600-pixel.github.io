@@ -5,6 +5,7 @@
 if(window.__FDGR)return;window.__FDGR=1;
 var FILE='/elmoasser-gaps-review-sec3.json';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
+function dirOf(t){return /[\u0600-\u06FF]/.test(String(t||''))?'rtl':'ltr'}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function lat(x){var e=el('span',null,x);e.dir='ltr';e.setAttribute('data-fd-nolatin','1');e.style.unicodeBidi='isolate';return e}
 function host(){
@@ -16,7 +17,7 @@ function host(){
 }
 function meta(p){var d=el('div');d.style.cssText='font-size:11.5px;opacity:.7;margin:0 0 8px';d.appendChild(document.createTextNode('صفحة الكتاب '));d.appendChild(lat(String(p||'')));return d}
 function stemLine(it){
-  var li=el('li');li.style.cssText='direction:auto;list-style:none;margin:0 0 10px';
+  var li=el('li');li.dir=dirOf(it.stem||'');li.style.cssText='direction:'+li.dir+';text-align:'+(li.dir==='ltr'?'left':'right')+';list-style:none;margin:0 0 10px';
   var n=el('b');n.appendChild(lat(String(it.n)+'. '));li.appendChild(n);
   var s=String(it.stem||''), tg=String(it.target||'');
   var idx=tg?s.toLowerCase().indexOf(tg.toLowerCase()):-1;
