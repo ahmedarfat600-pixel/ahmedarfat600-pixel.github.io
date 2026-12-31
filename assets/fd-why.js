@@ -79,6 +79,7 @@
         });
       });
       CACHE[g] = map;
+      try { window.__fdWhyMap = map; } catch (e) {}
       return map;
     });
     return PENDING[g];
@@ -93,6 +94,7 @@
     if (!g || !key) return;
     ensure(g).then(function (map) {
       var why = map[key];
+      try { window.__fdWhyLast = { key: key, hit: !!why, size: Object.keys(map).length }; } catch (e) {}
       if (!why) return;
       if (box.querySelector('.fd-why')) return;
       var d = document.createElement('div');
