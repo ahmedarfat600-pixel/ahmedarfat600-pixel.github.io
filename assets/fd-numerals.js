@@ -47,9 +47,15 @@
       var pt = node.parentNode ? (node.parentNode.textContent || '') : '';
       if (!AR_LETTER.test(pt.replace(/[0-9]/g, ''))) return;
     }
+    /* A lone 0 is a dot and a lone 5 is a ring at screen size: unreadable where a pupil reads a
+       score, a count or a mark. Those two are written as words. A 0 or 5 inside a longer number
+       (10, 1451) or beside a time/percent mark (5:30, 5%) is left as a digit. */
     var out = text.replace(LAT_RUN, function (run, idx) {
       var before = text.charAt(idx - 1), after = text.charAt(idx + run.length);
       if (/[A-Za-z0-9]/.test(before) || /[A-Za-z]/.test(after)) return run;
+      if (/[:\/.,\-\u2013%+]/.test(before) || /[:\/.,\-\u2013%+]/.test(after)) return arabicIndic(run);
+      if (run === '0') return '\u0635\u0641\u0631';        /* صفر */
+      if (run === '5') return '\u062e\u0645\u0633\u0629';  /* خمسة */
       return arabicIndic(run);
     });
     if (out === text) return;
