@@ -1,0 +1,26 @@
+{
+ "nurse": {
+  "file": "nurse.jpg",
+  "src": "https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg",
+  "lic": "Public domain",
+  "by": "Linda Bartlett (Photographer)",
+  "crop": "square, single subject, no text",
+  "wikipedia_lead": true
+ },
+ "agriculture": {
+  "file": "agriculture.jpg",
+  "src": "https://commons.wikimedia.org/wiki/File:PivotWithDrops.JPG",
+  "lic": "Public domain",
+  "by": "Laura Wilson farm , USDA Natural Resources Conservation Service",
+  "crop": "square, single subject, no text",
+  "wikipedia_lead": true
+ },
+ "technician": {
+  "file": "technician.jpg",
+  "src": "https://commons.wikimedia.org/wiki/File:Technician_checks_circuit_card.jpg",
+  "lic": "Public domain",
+  "by": "Bill Branson (Photographer)",
+  "crop": "square, single subject, no text",
+  "wikipedia_lead": true
+ }
+}
