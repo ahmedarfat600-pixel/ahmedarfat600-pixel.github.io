@@ -11,11 +11,19 @@
    A pupil sees the newest build on the next open, and at most one reload. */
 (function () {
   var K = 'fd-hard-reload';
-  function once() {
-    try { if (sessionStorage.getItem(K)) return false; sessionStorage.setItem(K, '1'); return true; } catch (e) { return true; }
+  /* the guard remembers WHICH build we last reset for, not just that we reset once: a tab that
+     reset earlier in the session must still reset again when the build moves on, and must not
+     loop when the same build keeps being served. */
+  function once(build) {
+    var tag = String(build || 'x');
+    try {
+      if (sessionStorage.getItem(K) === tag) return false;
+      sessionStorage.setItem(K, tag);
+      return true;
+    } catch (e) { return true; }
   }
-  function reset() {
-    if (!once()) return;
+  function reset(build) {
+    if (!once(build)) return;
     /* Reload as soon as the worker is unregistered. Waiting for the caches to be deleted was the
        bug: the worker caches thousands of audio files, so the delete ran for minutes and the
        page never reloaded. The caches are dropped in the background - once the worker is gone
@@ -63,7 +71,7 @@
           if (!live) { var mm = /"build"\s*:\s*"?([0-9]+)/.exec(txt); if (mm) live = mm[1]; }
         }
         var here = runningBuild();
-        if (live && here && live !== here) { reset(); return; }
+        if (live && here && live !== here) { reset(live); return; }
         /* fallback for a page with no stamp: compare the version stamps of its own files */
         return fetch('/index.html?fdv=' + Date.now(), { cache: 'no-store' })
           .then(function (r) { return r.ok ? r.text() : null; })
@@ -73,7 +81,7 @@
             while ((m = re.exec(html))) { if (!want[m[1]] || +m[2] > want[m[1]]) want[m[1]] = +m[2]; }
             var have = running(), stale = false;
             for (var k in want) { if (have[k] && want[k] > have[k]) { stale = true; break; } }
-            if (stale) reset();
+            if (stale) reset('stamp');
           });
       })
       .catch(function () {});
