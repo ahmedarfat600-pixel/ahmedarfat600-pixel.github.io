@@ -1,8 +1,16 @@
+# The shell must never come from a cache we do not control. The service worker and the version
+# file are the two things that decide whether a phone can move to a new build, so they are
+# served no-store; the HTML follows them.
 /sw.js
-  Cache-Control: no-cache, must-revalidate
+  Cache-Control: no-store, no-cache, must-revalidate
+  Pragma: no-cache
 
 /index.html
-  Cache-Control: no-cache
+  Cache-Control: no-store, no-cache, must-revalidate
+  Pragma: no-cache
 
 /
-  Cache-Control: no-cache
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/version.json
+  Cache-Control: no-store, no-cache, must-revalidate

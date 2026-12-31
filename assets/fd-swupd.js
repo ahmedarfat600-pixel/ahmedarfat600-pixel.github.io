@@ -38,16 +38,29 @@
     });
     return m;
   }
+  /* the running build, stamped into the page by index.html */
+  function runningBuild() {
+    var m = document.querySelector('meta[name="fd-build"]');
+    return m ? String(m.getAttribute('content') || '') : '';
+  }
   function check() {
-    fetch('/index.html?fdv=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.text() : null; })
-      .then(function (html) {
-        if (!html) return;
-        var want = {}, re = /([^"'\/?#]+)\?v=(\d+)/g, m;
-        while ((m = re.exec(html))) { if (!want[m[1]] || +m[2] > want[m[1]]) want[m[1]] = +m[2]; }
-        var have = running(), stale = false;
-        for (var k in want) { if (have[k] && want[k] > have[k]) { stale = true; break; } }
-        if (stale) reset();
+    fetch('/version.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (v) {
+        var live = v && String(v.build || '');
+        var here = runningBuild();
+        if (live && here && live !== here) { reset(); return; }
+        /* fallback for a page with no stamp: compare the version stamps of its own files */
+        return fetch('/index.html?fdv=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.text() : null; })
+          .then(function (html) {
+            if (!html) return;
+            var want = {}, re = /([^"'\/?#]+)\?v=(\d+)/g, m;
+            while ((m = re.exec(html))) { if (!want[m[1]] || +m[2] > want[m[1]]) want[m[1]] = +m[2]; }
+            var have = running(), stale = false;
+            for (var k in want) { if (have[k] && want[k] > have[k]) { stale = true; break; } }
+            if (stale) reset();
+          });
       })
       .catch(function () {});
   }
