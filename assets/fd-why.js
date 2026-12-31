@@ -86,6 +86,18 @@
     });
     return PENDING[g];
   }
+  /* the screen trims, re-punctuates and sometimes re-splits a printed question, so an exact key
+     is not always there; this walks the map once and takes the first key that starts the same
+     way, which is cheap at a few thousand rows and only runs on a card that was just graded. */
+  function scan(map, key) {
+    var p = key.slice(0, 22);
+    if (p.length < 12) return '';
+    for (var k in map) {
+      if (k.charAt(0) === '~') continue;
+      if (k.indexOf(p) === 0 || key.indexOf(k.slice(0, 22)) === 0) return map[k];
+    }
+    return '';
+  }
   function attach(fb) {
     var box = fb.closest ? fb.closest('.hub-q') : null;
     if (!box || box.getAttribute('data-fdwhy')) return;
@@ -95,7 +107,7 @@
     var g = gradeNow();
     if (!g || !key) return;
     ensure(g).then(function (map) {
-      var why = map[key] || map['~' + key.slice(0, 25)];
+      var why = map[key] || map['~' + key.slice(0, 25)] || scan(map, key);
       try { window.__fdWhyLast = { key: key, hit: !!why, size: Object.keys(map).length }; } catch (e) {}
       if (!why) return;
       if (box.querySelector('.fd-why')) return;
