@@ -1,0 +1,108 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خرائط ذهنية — قواعد ثالثة ثانوي</title>
+<meta name="theme-color" content="#F4EFFE">
+<style>
+:root{--bg:#F4EFFE;--ink:#241a45;--mut:#6b5f8a;--card:#fff;--line:#c9bdf0;--accent:#7c5cd6;--accent2:#efe9ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,-apple-system,"Segoe UI",sans-serif;padding:16px 12px 40px}
+h1{font-size:20px;margin:4px 0 6px;text-align:center}
+p.lead{font-size:13px;color:var(--mut);text-align:center;margin:0 0 14px;line-height:1.7}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+.chip{border:0;background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;box-shadow:0 1px 3px rgba(40,20,80,.12)}
+.chip[aria-pressed="true"]{background:var(--accent);color:#fff}
+.unit-title{text-align:center;font-size:15px;margin:0 0 4px}
+.unit-sub{text-align:center;font-size:12px;color:var(--mut);margin:0 0 12px}
+#map{position:relative;background:var(--card);border-radius:18px;padding:14px 10px;box-shadow:0 2px 10px rgba(40,20,80,.08)}
+#wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hub{position:relative;z-index:2;margin:6px auto 16px;max-width:270px;text-align:center;background:var(--accent);color:#fff;border-radius:16px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.5;box-shadow:0 4px 14px rgba(124,92,214,.35)}
+.hub small{display:block;font-weight:400;font-size:11px;opacity:.85;margin-top:4px}
+.branch{position:relative;z-index:2;background:var(--accent2);border-radius:14px;padding:10px 12px;margin:10px 0}
+.branch h3{margin:0 0 6px;font-size:14px;line-height:1.5}
+.branch h3 span{color:var(--mut);font-weight:400;font-size:11px}
+.leaves{display:flex;flex-wrap:wrap;gap:6px}
+.leaf{background:#fff;border-radius:999px;padding:4px 10px;font-size:12px;color:var(--ink);box-shadow:0 1px 2px rgba(40,20,80,.1)}
+.empty{text-align:center;color:var(--mut);font-size:13px;padding:18px}
+html.dark{--bg:#151022;--ink:#efe9ff;--mut:#a99ecb;--card:#1f1733;--line:#3b2f5e;--accent2:#2a2044}
+html.dark .chip{background:#241a3a;color:var(--ink)}
+html.dark .leaf{background:#2a2044;color:var(--ink)}
+</style>
+</head><body>
+<h1>خرائط ذهنية — قواعد ثالثة ثانوي</h1>
+<p class="lead">كل خريطة مربوطة بقاعدة الوحدة زي ما الكتاب بيعرضها: عنوان القاعدة وصفحتها المطبوعة، وتحت كل فرع عناوين أجزائها اللي في الكتاب. مفيش حاجة مكتوبة من عندنا.</p>
+<div class="chips" id="chips"></div>
+<p class="unit-title" id="ut"></p>
+<p class="unit-sub" id="us"></p>
+<div id="map"><svg id="wires" aria-hidden="true"></svg><div id="body"></div></div>
+<script>
+(function(){
+  var build='';
+  function num(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]})}
+  var UNITS=['1','2','3','4','5','6'];
+  var G=null,T=null,cur='3';
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function chips(){
+    var box=document.getElementById('chips');box.innerHTML='';
+    UNITS.forEach(function(u){
+      var b=document.createElement('button');b.className='chip';b.type='button';
+      b.textContent='وحدة '+num(u);b.setAttribute('aria-pressed',String(u===cur));
+      b.onclick=function(){cur=u;draw()};box.appendChild(b);
+    });
+  }
+  function draw(){
+    chips();
+    var u=(G&&G.units&&G.units[cur])||null;
+    var t=(T&&T[cur])||null;
+    document.getElementById('ut').textContent=(t&&t.title)?('وحدة '+num(cur)+' · '+t.title):('وحدة '+num(cur));
+    var gname=(t&&t.grammar)?t.grammar:((u&&u.topics&&u.topics[0])||'');
+    document.getElementById('us').textContent=gname?('القاعدة: '+gname+(u&&u.printed_pages?(' · صفحات المعاصر '+u.printed_pages):'')):'';
+    var body=document.getElementById('body');body.innerHTML='';
+    if(!u||!u.topics||!u.topics.length){body.innerHTML='<div class="empty">مفيش قواعد مسجلة للوحدة دي.</div>';wire();return}
+    var hub=document.createElement('div');hub.className='hub';hub.id='hub';
+    hub.innerHTML=esc(gname||'قواعد الوحدة')+'<small>'+num(u.topics.length)+' فرع · وحدة '+num(cur)+'</small>';
+    body.appendChild(hub);
+    var ex=(u.explanation||[]);
+    u.topics.forEach(function(tp,i){
+      var sec=ex[i]||null;
+      var d=document.createElement('div');d.className='branch';d.id='b'+i;
+      var page=(sec&&sec.printed_page)?('<span> · ص '+num(sec.printed_page)+'</span>'):'';
+      var labels=[];
+      if(sec&&sec.blocks)sec.blocks.forEach(function(bl){if(bl&&bl.label&&labels.indexOf(bl.label)<0)labels.push(bl.label)});
+      d.innerHTML='<h3>'+esc(tp)+page+'</h3><div class="leaves">'+(labels.length?labels.map(function(l){return '<span class="leaf">'+esc(l)+'</span>'}).join(''):'<span class="leaf">'+esc(gname||'')+'</span>')+'</div>';
+      body.appendChild(d);
+    });
+    wire();
+  }
+  function wire(){
+    var map=document.getElementById('map'),svg=document.getElementById('wires'),hub=document.getElementById('hub');
+    if(!hub){svg.innerHTML='';return}
+    var mb=map.getBoundingClientRect(),hb=hub.getBoundingClientRect();
+    var hx=hb.left-mb.left+hb.width/2, hy=hb.bottom-mb.top;
+    var w=mb.width,h=mb.height;
+    svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.setAttribute('width',w);svg.setAttribute('height',h);
+    var out='';
+    [].slice.call(document.querySelectorAll('.branch')).forEach(function(b){
+      var r=b.getBoundingClientRect();
+      var bx=r.left-mb.left+r.width/2, by=r.top-mb.top;
+      var my=(hy+by)/2;
+      out+='<path d="M'+hx+','+hy+' C'+hx+','+my+' '+bx+','+my+' '+bx+','+by+'" fill="none" stroke="#c9bdf0" stroke-width="2"/>';
+      out+='<circle cx="'+bx+'" cy="'+by+'" r="3.5" fill="#7c5cd6"/>';
+    });
+    svg.innerHTML=out;
+  }
+  function boot(){
+    try{if(localStorage.getItem('faslna-dark')==='1')document.documentElement.classList.add('dark')}catch(e){}
+    fetch('/version.json',{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}).then(function(v){
+      build=String((v&&v.build)||'');
+      return Promise.all([
+        fetch('/elmoasser-grammar-sec3.json?v='+build,{cache:'reload'}).then(function(r){return r.json()}),
+        fetch('/sec3-term1-grammar.json?v='+build,{cache:'reload'}).then(function(r){return r.json()})
+      ]);
+    }).then(function(a){G=a[0];T=a[1];draw()}).catch(function(){document.getElementById('body').innerHTML='<div class="empty">مش قادر أحمّل بيانات القواعد دلوقتي.</div>'});
+    window.addEventListener('resize',function(){wire()});
+  }
+  boot();
+})();
+</script>
+<script src="/assets/fd-numerals.js?v=663"></script>
+</body></html>
