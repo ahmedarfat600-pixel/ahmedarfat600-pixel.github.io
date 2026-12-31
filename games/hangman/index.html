@@ -66,7 +66,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   document.getElementById('sub').textContent=NAMES[grade]+' · كل الصف';
   var TOTAL=5, MAXW=6, POOL=[], AUDIO={}, i=0, wrongs=0, cur=null, played=[], letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
   var card=document.getElementById('card'), wno=document.getElementById('wno');
-  document.getElementById('wtotal').textContent=ar(TOTAL);
+  document.getElementById('wtotal').textContent=nw(TOTAL);
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
   function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=a[k];a[k]=a[j];a[j]=t}return a}
   function head(en){
