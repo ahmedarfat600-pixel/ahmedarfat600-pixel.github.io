@@ -168,7 +168,7 @@
     if (WORDSBUF && WORDSBUF.byUnit) return Promise.resolve(WORDSBUF);
     if (!WORDSBUF) WORDSBUF = {};
     if (!WORDSBUF.p) {
-      WORDSBUF.p = fetch('/elmoasser-words-sec3.json?v=5', { cache: 'force-cache' })
+      WORDSBUF.p = fetch('/elmoasser-words-sec3.json?v=6', { cache: 'force-cache' })
         .then(function (r) { return r.ok ? r.json() : []; })
         .then(function (rows) {
           var by = {};
@@ -760,7 +760,7 @@
       tChips.style.display = 'none';
       h2.textContent = (isP ? 'قطع' : 'كلمات') + ' — ثالثة ثانوي عام';
       para.textContent = 'بنحمّل…';
-      var file = isP ? '/elmoasser-passages-sec3.json?v=5' : '/elmoasser-words-sec3.json?v=5';
+      var file = isP ? '/elmoasser-passages-sec3.json?v=5' : '/elmoasser-words-sec3.json?v=6';
       fetch(file, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (rows) {
         rows = (rows || []).filter(Boolean);
         if (!rows.length) { para.textContent = 'مفيش محتوى على الصفحة دي'; return; }
@@ -811,29 +811,41 @@
             var lessons = (unit && unit.lessons) || [];
             if (!lessons.length) { pane.appendChild(el('p', 'fpara', 'الوحدة دي لسه مش متاحة')); return; }
             if (unit.title) { var ti = el('div', 'fd-s3-unit-title', unit.title); ti.dir = 'ltr'; pane.appendChild(ti); }
-            var MAP = PARTS[String(u)];
-            if (MAP) {
-              partsData().then(function (D) {
-                var U = D && D[String(u)];
-                if (!U) return;
-                MAP.forEach(function (P) {
-                  var key = P.kind === 'grammar' ? null : (P.n === 'الجزء الأول' ? 'one' : 'three');
-                  if (key && U[key]) { P.data = U[key]; if (U[key].pages) P.pages = U[key].pages; }
+            /* the book's own three parts for every unit, read from the part data itself:
+               Part One is Lessons 1-2, Part Two is Lesson 3 (the divider prints LESSON 3),
+               Part Three is Lessons 4-5. A unit with no part data keeps the plain lesson tabs. */
+            partsData().then(function (D) {
+              var U = D && D[String(u)];
+              var MAP = partsOf(U) || PARTS[String(u)];
+              if (MAP) {
+                MAP.forEach(function (P, i) {
+                  var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
+                    ' · ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1]);
+                  var b = chip(lbl, COLORS[i % COLORS.length]);
+                  b.addEventListener('click', function () { drawPart(P, i); });
+                  box.appendChild(b);
                 });
-                /* redraw with the data in place */
-                [].slice.call(box.children).forEach(function (x, i) { if (i === 0) drawPart(MAP[0], 0); });
+                drawPart(MAP[0], 0);
+                return;
+              }
+              plainLessons();
+            });
+
+            function partsOf(U) {
+              if (!U) return null;
+              var names = { one: 'الجزء الأول', two: 'الجزء الثاني', three: 'الجزء الثالث' };
+              var les = { one: [1, 2], two: [3], three: [4, 5] };
+              var out = [];
+              ['one', 'two', 'three'].forEach(function (k) {
+                var P = U[k];
+                if (!P) return;
+                out.push({ n: names[k], lessons: les[k], pages: P.pages || [0, 0],
+                  kind: k === 'two' ? 'grammar' : 'words', data: P });
               });
-              /* the book's own parts, with their lessons and their printed page range */
-              MAP.forEach(function (P, i) {
-                var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
-                  ' · ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1]);
-                var b = chip(lbl, COLORS[i % COLORS.length]);
-                b.addEventListener('click', function () { drawPart(P, i); });
-                box.appendChild(b);
-              });
-              drawPart(MAP[0], 0);
-              return;
+              return out.length ? out : null;
             }
+
+            function plainLessons() {
             lessons.forEach(function (L) {
               var b = chip('الدرس ' + ar(L.n), COLORS[(L.n - 1) % COLORS.length]);
               b.addEventListener('click', function () { drawLesson(L.n); });
@@ -842,6 +854,7 @@
             var lastWordLesson = lessons.filter(function (x) { return x.n !== 3 && x.n !== 5; })
               .map(function (x) { return x.n; }).pop() || 4;
             drawLesson(lessons[0].n);
+            }
 
             function drawLesson(n) {
               [].slice.call(box.children).forEach(function (c, i) { on(c, lessons[i].n === n); });
@@ -874,7 +887,9 @@
                 (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0]))));
               head.appendChild(el('span', 'fd-s3-lesson-pg', 'ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1])));
               host.appendChild(head);
-              if (P.kind === 'grammar') { drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {}); return; }
+              /* Part Two is grammar-led, but the book still opens it with a listening text and
+                 its glossary, so its own tables are drawn first and the rule boxes follow. */
+              var grammarAfter = P.kind === 'grammar';
               if (P.data && P.data.sections && P.data.sections.length) {
                 /* the rebuilt part: the book's sections in the book's order, each with its own
                    printed page and its own rows */
@@ -888,16 +903,18 @@
                   hd.dir = 'auto';
                   hd.appendChild(el('span', 'fd-s3-secn', ar(S.entries.length)));
                   host.appendChild(hd);
-                  if (S.page) host.appendChild(el('div', 'fd-s3-secp', 'صفحة ' + ar(S.page)));
+                  if (S.page) host.appendChild(el('div', 'fd-s3-secp', 'صفحة ' + ar(S.page) + (S.page2 ? '-' + ar(S.page2) : '')));
                   var grid = el('div', 'hub-cards');
                   S.entries.forEach(function (e) {
                     var sp = splitPos(e[0]);
-                    grid.appendChild(wordCard({ word: sp.word, pos: sp.pos, ar: e[1] || '', sb: S.page || '' }, 'all'));
+                    grid.appendChild(wordCard({ word: sp.word, pos: sp.pos, ar: e[1] || '', def: e[2] || '', sb: S.page || '' }, 'all'));
                   });
                   host.appendChild(grid);
                 });
+                if (grammarAfter) drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {});
                 return;
               }
+              if (grammarAfter) { drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {}); return; }
               var rows = [], seen = {};
               lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; }).forEach(function (L) {
                 (L.lesson_words || []).forEach(function (w) {
