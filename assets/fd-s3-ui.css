@@ -123,3 +123,16 @@ body.fd-s3 .hub-opt.no{background:#fdeef0;border-color:#f87171}
 body.dark.fd-s3 .fd-s3-bq{background:#221a35;border-color:rgba(139,107,255,.28)}
 body.dark.fd-s3 .hub-opt{background:#2a2140;border-color:rgba(139,107,255,.28);color:#f4efff}
 body.dark.fd-s3 .fd-s3-why,body.dark.fd-s3 .fd-s3-bstem{color:#f4efff}
+/* one marker per option row: the letter in its disc says which option it is, and the row's own
+   colour says right or wrong. The app's tick/cross badge sits on top of that and made a graded
+   row read as two badges, so it is switched off here - inside the 3ث book screen only. */
+body.fd-s3 .fd-s3-bq .hub-opt::before,
+body.fd-s3 .fd-s3-bq .hub-opt::after{content:none !important;display:none !important}
+/* the feedback panel takes the full width of the card; the mascot sits above the words instead
+   of taking half the row and squeezing the reason into a column of a few characters */
+body.fd-s3 .fd-s3-bq .hub-fb{display:flex !important;flex-direction:column !important;align-items:stretch !important;
+  gap:8px !important;width:100% !important;box-sizing:border-box !important;padding:12px !important}
+body.fd-s3 .fd-s3-bq .hub-fb .hub-mascot{width:40px !important;height:40px !important;align-self:flex-start !important;flex:0 0 auto !important}
+body.fd-s3 .fd-s3-bq .hub-fb strong{display:block !important;font-size:14px !important;line-height:1.6 !important}
+body.fd-s3 .fd-s3-bq .hub-fbx{display:block !important;width:100% !important;font-size:14px !important;line-height:1.9 !important;margin-top:2px !important}
+body.fd-s3 .fd-s3-bq .fd-s3-why{display:block !important;width:100% !important;font-size:13px !important;line-height:1.9 !important;margin-top:6px !important}
