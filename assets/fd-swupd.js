@@ -16,18 +16,26 @@
   }
   function reset() {
     if (!once()) return;
-    var jobs = [];
+    /* Reload as soon as the worker is unregistered. Waiting for the caches to be deleted was the
+       bug: the worker caches thousands of audio files, so the delete ran for minutes and the
+       page never reloaded. The caches are dropped in the background - once the worker is gone
+       they cannot affect what the page fetches, and the next worker's install prunes them. */
+    var reloaded = false;
+    function go() { if (reloaded) return; reloaded = true; location.reload(); }
     try {
-      if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
-        return Promise.all(rs.map(function (r) { return r.unregister(); }));
-      }));
+      if (window.caches) caches.keys().then(function (ks) {
+        ks.forEach(function (k) { try { caches.delete(k); } catch (e) {} });
+      }).catch(function () {});
     } catch (e) {}
     try {
-      if (window.caches) jobs.push(caches.keys().then(function (ks) {
-        return Promise.all(ks.map(function (k) { return caches.delete(k); }));
-      }));
-    } catch (e) {}
-    Promise.all(jobs).then(function () { location.reload(); }).catch(function () { location.reload(); });
+      if (navigator.serviceWorker) {
+        navigator.serviceWorker.getRegistrations().then(function (rs) {
+          return Promise.all(rs.map(function (r) { try { return r.unregister(); } catch (e) { return null; } }));
+        }).then(go).catch(go);
+      } else go();
+    } catch (e) { go(); }
+    /* a stuck unregister must not keep a pupil on an old build */
+    setTimeout(go, 1500);
   }
   /* every version stamp the page is running, keyed by file */
   function running() {
