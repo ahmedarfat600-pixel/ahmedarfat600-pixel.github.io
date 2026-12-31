@@ -1756,7 +1756,10 @@
       t.setAttribute('data-fd-sec3-tile', '1');
       var s = document.createElement('strong'); s.textContent = 'ثالثة ثانوي عام';
       var d = document.createElement('span');
-      d.textContent = 'الترم الأول والتاني: ١٥٩ قسمًا، ٢٨٤٦ سؤال اختيار و٣٦٧ مكتوب، مراجعات ورواية';
+      /* every item in elmoasser-questions-sec3.json and elmoasser-typed-sec3.json carries
+       src 'El-Moasser 3 Sec - 2027 T1' - the whole bank is Term 1. The card must not claim a
+       term the page has nothing from. */
+    d.textContent = 'الترم الأول: ١٥٩ قسمًا، ٢٨٤٦ سؤال اختيار و٣٦٧ مكتوب، مراجعات ورواية';
     if (window.FD_NUMS) FD_NUMS(d);
       t.appendChild(s); t.appendChild(d);
       grid.insertBefore(t, ref.nextSibling);
