@@ -154,7 +154,8 @@ button{font:inherit;color:inherit;cursor:pointer}
       var list=el('div','wrongs');
       wrong.forEach(function(w){
         var clip=clipFor(w.en);
-        var row=el(clip?'wrong has-audio':'wrong');
+        var row=el(clip?'button':'div', clip?'wrong has-audio':'wrong');
+        if(clip) row.type='button';
         row.appendChild(el('b',null,w.en));
         row.appendChild(el('span',null,w.ar));
         if(clip){ row.appendChild(el('span','spk','🔊')); row.addEventListener('click',function(){ try{ new Audio(clip).play() }catch(e){} }); }
