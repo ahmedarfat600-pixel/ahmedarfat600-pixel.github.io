@@ -8,6 +8,10 @@
    never published - and each of those says which it is. */
 (function () {
   'use strict';
+  /* a flag the page can check: if this file fails to arrive - which happens for a moment right
+     after a deploy, while the new build is still spreading - the page reloads it rather than
+     leaving the pupil on the app's loading line */
+  window.__FDS3 = 1;
   if (window.__fdSec3) return;
   window.__fdSec3 = 1;
 
