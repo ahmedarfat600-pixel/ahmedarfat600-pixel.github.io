@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=18';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=19';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -262,6 +262,21 @@
       { n: 'الجزء الثالث', lessons: [4, 5], pages: [57, 67], kind: 'words' }
     ]
   };
+  /* the rebuilt vocabulary, part by part, with the book's own sections in the book's own order.
+     Loaded from /sec3-parts.json; a unit without an entry falls back to the lesson tabs. */
+  var PARTDATA = null;
+  function partsData() {
+    if (PARTDATA) return PARTDATA;
+    PARTDATA = fetch('/sec3-parts.json?v=1', { cache: 'force-cache' })
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { return {}; });
+    return PARTDATA;
+  }
+  function splitPos(w) {
+    var m = /\s*\(([^)]*)\)\s*$/.exec(String(w || ''));
+    if (!m) return { word: String(w || '').trim(), pos: '' };
+    return { word: String(w || '').replace(/\([^)]*\)\s*$/, '').trim(), pos: '(' + m[1] + ')' };
+  }
   var TERM_KEY = 'faslna-s3-term';
 
   function subKey() {
@@ -794,6 +809,16 @@
             if (unit.title) { var ti = el('div', 'fd-s3-unit-title', unit.title); ti.dir = 'ltr'; pane.appendChild(ti); }
             var MAP = PARTS[String(u)];
             if (MAP) {
+              partsData().then(function (D) {
+                var U = D && D[String(u)];
+                if (!U) return;
+                MAP.forEach(function (P) {
+                  var key = P.kind === 'grammar' ? null : (P.n === 'الجزء الأول' ? 'one' : 'three');
+                  if (key && U[key]) { P.data = U[key]; if (U[key].pages) P.pages = U[key].pages; }
+                });
+                /* redraw with the data in place */
+                [].slice.call(box.children).forEach(function (x, i) { if (i === 0) drawPart(MAP[0], 0); });
+              });
               /* the book's own parts, with their lessons and their printed page range */
               MAP.forEach(function (P, i) {
                 var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + ar(P.lessons[0]) + '-' + ar(P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
@@ -846,6 +871,24 @@
               head.appendChild(el('span', 'fd-s3-lesson-pg', 'ص ' + ar(P.pages[0]) + '-' + ar(P.pages[1])));
               host.appendChild(head);
               if (P.kind === 'grammar') { drawGrammar(host, u, lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; })[0] || {}); return; }
+              if (P.data && P.data.sections && P.data.sections.length) {
+                /* the rebuilt part: the book's sections in the book's order, each with its own
+                   printed page and its own rows */
+                P.data.sections.forEach(function (S) {
+                  var hd = el('div', 'hub-h', String(S.section || '').replace(/^\s*\d+\s+/, ''));
+                  hd.dir = 'auto';
+                  hd.appendChild(el('span', 'fd-s3-secn', ar(S.entries.length)));
+                  host.appendChild(hd);
+                  if (S.page) host.appendChild(el('div', 'fd-s3-secp', 'صفحة ' + ar(S.page)));
+                  var grid = el('div', 'hub-cards');
+                  S.entries.forEach(function (e) {
+                    var sp = splitPos(e[0]);
+                    grid.appendChild(wordCard({ word: sp.word, pos: sp.pos, ar: e[1] || '', sb: S.page || '' }, 'all'));
+                  });
+                  host.appendChild(grid);
+                });
+                return;
+              }
               var rows = [], seen = {};
               lessons.filter(function (x) { return P.lessons.indexOf(x.n) > -1; }).forEach(function (L) {
                 (L.lesson_words || []).forEach(function (w) {
