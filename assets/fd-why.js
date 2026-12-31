@@ -105,6 +105,10 @@
     box.setAttribute('data-fdwhy', '1');
     var line = box.querySelector('.hub-qline');
     var key = norm(line ? line.textContent : '');
+    /* the card prints its own label («فهم · صفحة ١٠») inside the same line as the stem, so the
+       key starts at the first Latin letter - the printed stem is English on every grade. */
+    var first = key.search(/[a-z]/);
+    if (first > 0) key = key.slice(first);
     var g = gradeNow();
     if (!g || !key) return;
     ensure(g).then(function (map) {
