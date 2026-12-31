@@ -81,11 +81,13 @@ body.fd-s3 .hub-card .hub-em{width:64px !important;height:64px !important;min-wi
 body.fd-s3 .hub-card .hub-em:not([src]){visibility:hidden !important}
 body.fd-s3 .hub-card .hub-listen{flex:0 0 auto !important;margin-top:auto !important;width:100% !important;min-height:40px !important}
 /* the book's own shape on the words screen: a lesson band, then the lesson's named tables */
-body.fd-s3 .fd-s3-lesson{display:flex;align-items:center;gap:10px;margin:18px 0 6px;padding:10px 14px;
+body.fd-s3 .fd-s3-lesson{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:18px 0 6px;padding:10px 14px;
   border-radius:14px;background:linear-gradient(180deg,rgba(124,92,214,.12),rgba(124,92,214,.05));
   border:2px solid rgba(124,92,214,.16);color:#3b2f63;font-size:15px}
 body.fd-s3 .fd-s3-lesson strong{font-weight:800}
-body.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{margin-inline-start:auto;font-size:12px;opacity:.75}
+/* the page line always gets its own row: on the same row as a long title it crowded the
+   title, so it is a full-width flex item under it and nothing shares that row */
+body.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{flex:0 0 100%;margin-inline-start:0;font-size:12px;opacity:.75}
 body.fd-s3 .hub-h{font-size:14px;font-weight:800;color:#5b5470;margin:14px 0 6px;display:flex;gap:8px;align-items:baseline}
 body.fd-s3 .hub-h .fd-s3-secn{display:inline-block;margin-inline-start:8px;font-size:11px;font-weight:700;opacity:.6}
 body.dark.fd-s3 .fd-s3-lesson{background:linear-gradient(180deg,rgba(139,107,255,.22),rgba(139,107,255,.08));
@@ -154,9 +156,11 @@ body.dark.fd-s3 .fd-s3-secp{color:#c9c1e4}
 .hub-card.fdwp-nopic .hub-card-face{justify-content:flex-start}
 /* the vocabulary exercises: four option cards under the stem, a reveal only after a tap */
 .fd-s3-set{margin:14px 0 6px;padding:10px 12px;border-radius:14px;background:rgba(124,92,214,.08)}
+.fd-s3-set{display:flex;flex-direction:column;align-items:stretch}
 .fd-s3-set strong{display:block;font-size:13px;line-height:1.5;color:#3b2f5e}
-.fd-s3-setins{font-size:12px;opacity:.75;margin-top:3px;color:#3b2f5e}
-.fd-s3-setpg{display:inline-block;margin-top:4px;font-size:11px;opacity:.6;color:#3b2f5e}
+.fd-s3-setins{display:block;font-size:12px;opacity:.75;margin-top:3px;color:#3b2f5e}
+/* its own row, full width, and it never overlaps the title or the instruction above it */
+.fd-s3-setpg{display:block;flex:0 0 auto;margin-top:6px;font-size:11px;opacity:.6;color:#3b2f5e}
 .fd-s3-opts{direction:ltr;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}
 .fd-s3-opt{font:inherit;font-size:13px;line-height:1.4;text-align:start;padding:10px 12px;border-radius:12px;
   border:1.5px solid rgba(124,92,214,.35);background:#fff;color:#2f2a3d;cursor:pointer}
