@@ -105,10 +105,16 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       var d=el('div','shot');
       var nn=(sn<10?'0':'')+sn;
       var img=document.createElement('img');
-      img.alt=''; img.loading='lazy';
-      img.onload=function(){ live.push(d); settle(); };
-      img.onerror=function(){ d.remove(); settle(); };
-      img.src='/story-img/ch'+b.chapter+'-s'+nn+'.png';
+      img.alt=''; img.loading='lazy'; img.decoding='async';
+      var ok=false;
+      img.onload=function(){ if(ok) return; ok=true; live.push(d); settle(); };
+      /* the pictures are named ch<c>-s<nn> and may be .jpg or .png: try .jpg first, then .png,
+         and only then fall back to the placeholder. */
+      img.onerror=function(){
+        if(!img.dataset.alt){ img.dataset.alt='1'; img.src='/story-img/ch'+b.chapter+'-s'+nn+'.png'; }
+        else if(!ok){ d.remove(); settle(); }
+      };
+      img.src='/story-img/ch'+b.chapter+'-s'+nn+'.jpg';
       d.appendChild(img); wrap.appendChild(d);
     });
     return wrap;
