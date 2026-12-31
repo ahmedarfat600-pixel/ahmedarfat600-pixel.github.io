@@ -87,7 +87,7 @@ body.fd-s3 .fd-s3-lesson{display:flex;align-items:center;gap:10px;margin:18px 0 
 body.fd-s3 .fd-s3-lesson strong{font-weight:800}
 body.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{margin-inline-start:auto;font-size:12px;opacity:.75}
 body.fd-s3 .hub-h{font-size:14px;font-weight:800;color:#5b5470;margin:14px 0 6px;display:flex;gap:8px;align-items:baseline}
-body.fd-s3 .hub-h .fd-s3-secn{font-size:11px;font-weight:700;opacity:.6}
+body.fd-s3 .hub-h .fd-s3-secn{display:inline-block;margin-inline-start:8px;font-size:11px;font-weight:700;opacity:.6}
 body.dark.fd-s3 .fd-s3-lesson{background:linear-gradient(180deg,rgba(139,107,255,.22),rgba(139,107,255,.08));
   border-color:rgba(139,107,255,.3);color:#e9e2ff}
 body.dark.fd-s3 .hub-h{color:#c9c1e4}
