@@ -1,25 +1,72 @@
-/* fd-swupd.js — make a new build land without the pupil doing anything.
-   The worker already calls skipWaiting() on install and clients.claim() on activate,
-   so a new version takes over at once; this only makes the browser ASK for the new
-   worker on every load, and reloads the page once when the new worker takes control. */
+/* fd-swupd.js — a new build lands without the pupil doing anything.
+   Two things keep a phone on yesterday's code: a service worker that never asks for a new
+   worker, and a shell already in a cache. This does both:
+     1. registers the worker with updateViaCache:'none' and asks it to update on every load,
+        on every return to the tab, and every ten minutes; the worker calls skipWaiting() and
+        clients.claim(), so a new version takes over at once;
+     2. compares the build this page is running against the build the server is serving now,
+        by reading the version stamps out of /index.html past every cache. If the server is
+        ahead, it unregisters the worker, drops the caches and reloads once - so an old worker
+        can never hold the shell hostage.
+   A pupil sees the newest build on the next open, and at most one reload. */
 (function () {
-  if (!('serviceWorker' in navigator)) return;
-  var KEY = 'fd-swupd-reloaded';
-  navigator.serviceWorker.addEventListener('controllerchange', function () {
-    try {
-      if (sessionStorage.getItem(KEY)) return;
-      sessionStorage.setItem(KEY, '1');
-    } catch (e) {}
-    location.reload();
-  });
-  function ask() {
-    navigator.serviceWorker.getRegistration().then(function (r) {
-      if (r) { try { r.update(); } catch (e) {} }
-    }).catch(function () {});
+  var K = 'fd-hard-reload';
+  function once() {
+    try { if (sessionStorage.getItem(K)) return false; sessionStorage.setItem(K, '1'); return true; } catch (e) { return true; }
   }
-  ask();
-  document.addEventListener('visibilitychange', function () {
-    if (!document.hidden) ask();
-  });
-  setInterval(ask, 1800000);
+  function reset() {
+    if (!once()) return;
+    var jobs = [];
+    try {
+      if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+        return Promise.all(rs.map(function (r) { return r.unregister(); }));
+      }));
+    } catch (e) {}
+    try {
+      if (window.caches) jobs.push(caches.keys().then(function (ks) {
+        return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+      }));
+    } catch (e) {}
+    Promise.all(jobs).then(function () { location.reload(); }).catch(function () { location.reload(); });
+  }
+  /* every version stamp the page is running, keyed by file */
+  function running() {
+    var m = {}, els = [].slice.call(document.scripts).concat([].slice.call(document.querySelectorAll('link[href]')));
+    els.forEach(function (el) {
+      var u = el.src || el.href || '', x = /([^\/?#]+)\?v=(\d+)/.exec(u);
+      if (x) m[x[1]] = +x[2];
+    });
+    return m;
+  }
+  function check() {
+    fetch('/index.html?fdv=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : null; })
+      .then(function (html) {
+        if (!html) return;
+        var want = {}, re = /([^"'\/?#]+)\?v=(\d+)/g, m;
+        while ((m = re.exec(html))) { if (!want[m[1]] || +m[2] > want[m[1]]) want[m[1]] = +m[2]; }
+        var have = running(), stale = false;
+        for (var k in want) { if (have[k] && want[k] > have[k]) { stale = true; break; } }
+        if (stale) reset();
+      })
+      .catch(function () {});
+  }
+  if ('serviceWorker' in navigator) {
+    try {
+      navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(function () {});
+    } catch (e) {}
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      /* a new worker took over: if the page is still on the old shell, take the new one */
+      check();
+    });
+    var ask = function () {
+      navigator.serviceWorker.getRegistration().then(function (r) { if (r) { try { r.update(); } catch (e) {} } }).catch(function () {});
+    };
+    ask();
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) { ask(); check(); } });
+    setInterval(function () { ask(); check(); }, 600000);
+  }
+  /* a page restored from the back/forward cache never re-runs its scripts: check on that too */
+  window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
+  check();
 })();
