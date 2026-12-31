@@ -128,9 +128,9 @@ html.rm .shake,html.rm .pop,html.rm .sheet,html.rm .sheet .inner,html.rm .car,ht
 .fly-play .flight{flex:1 0 auto}.fly-score b{display:block;direction:ltr}.fly-gain{position:absolute;color:#166534;font-size:20px;z-index:5;direction:ltr;pointer-events:none;text-shadow:0 1px 0 #fff}.word.expired{border-color:#EF4444;outline:3px solid rgba(239,68,68,.31)}.end .latin-num{direction:ltr;unicode-bidi:isolate}
 
 .wave-target .sub:last-child{font-size:14px;font-weight:800;color:#4f3d81}.wave-target .sub:last-child,.ring span,.cards3 .v,.note{font-variant-numeric:tabular-nums}.num-ui{font-family:system-ui,Tahoma,Arial,sans-serif;font-weight:750;white-space:nowrap}
-</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=657"><script src="/assets/fd-dark-games.js?v=657"></script>
+</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=658"><script src="/assets/fd-dark-games.js?v=658"></script><script src="/assets/fd-tts.js?v=658"></script>
 </head><body>
-<div id="app"></div><script src="/games/lesson-note.js?v=657"></script>
+<div id="app"></div><script src="/games/lesson-note.js?v=658"></script>
 <script>
 (function(){
 'use strict';
@@ -306,7 +306,7 @@ function unlock(){if(!fxOn)return;try{ctx ||= new AudioContext();ctx.resume().ca
 function tone(a,b,t,volume=.14,delay=0){if(!ctx||!fxOn)return;const ts=ctx.currentTime+delay,o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(a,ts);o.frequency.exponentialRampToValueAtTime(b,ts+t);g.gain.setValueAtTime(.001,ts);g.gain.linearRampToValueAtTime(volume,ts+.02);g.gain.exponentialRampToValueAtTime(.001,ts+t);o.connect(g).connect(ctx.destination);o.start(ts);o.stop(ts+t);}
 function hush(){if(activeAudio){activeAudio.pause();activeAudio=null;}window.speechSynthesis?.cancel();}
 function speak(text){if(!fxOn)return;hush();const slug=text.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120),a=new Audio('/words/'+slug+'.mp3');activeAudio=a;
- a.play().catch(()=>{if(a!==activeAudio||!fxOn)return;const voice=window.speechSynthesis?.getVoices().find(v=>v.localService&&/^en[-_]/i.test(v.lang));if(voice){const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;window.speechSynthesis.speak(u);}else if(G?.live)message('النطق مش متاح للكلمة دي دلوقتي.');});}
+ a.play().catch(()=>{if(a!==activeAudio||!fxOn)return;if(window.fdSay&&window.fdSay(text))return;const voice=window.speechSynthesis?.getVoices().find(v=>v.localService&&/^en[-_]/i.test(v.lang));if(voice){const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;window.speechSynthesis.speak(u);}else if(G?.live)message('النطق مش متاح للكلمة دي دلوقتي.');});}
 function soundBtn(){const b=button(fxOn?'🔊':'🔇','iconbtn',()=>{fxOn=!fxOn;set('fd-fx',fxOn?'1':'0');if(!fxOn)hush();else unlock();b.textContent=fxOn?'🔊':'🔇';b.setAttribute('aria-pressed',String(fxOn));if(G?.audio)G.audio.disabled=!fxOn;});b.setAttribute('aria-pressed',String(fxOn));b.setAttribute('aria-label','الصوت');return b;}
 function topRow(){const h=el('header','hdr'),a=el('a','iconbtn','›');a.href='/#/games';a.setAttribute('aria-label','ارجع للألعاب');h.append(a,el('div','sp'),soundBtn());return h;}
 function unitBestKey(){return turnKey+SEL.g+'-'+SEL.u;}
@@ -363,4 +363,4 @@ addEventListener('pagehide',()=>{if(G){G.live=false;cancelAnimationFrame(G.frame
 addEventListener('visibilitychange',()=>{if(document.hidden&&G?.live&&!G.paused)togglePause();});
 cachePage();loadWords().then(d=>{DATA=d;indexData();pickInitial();if(!SEL)throw Error('empty');renderStart();}).catch(()=>app.replaceChildren(el('p','note','مش قادرين نحمّل الكلمات دلوقتي. جرّب تاني لما الإنترنت يرجع.')));
 })();
-</script><script src="/assets/fd-grade.js?v=657" defer></script></body></html>
+</script><script src="/assets/fd-grade.js?v=658" defer></script></body></html>
