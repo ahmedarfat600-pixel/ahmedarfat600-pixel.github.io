@@ -1,7 +1,7 @@
 {
  "_source": "El-Moasser 3 Sec 2027 T1 — the book's own Prefixes & Suffixes tables, read off the printed pages",
  "_read": "pages read as images of the printed book; every row below is what the page prints, including the book's Function column in Arabic",
- "_note": "Units 1 and 2 done (U1 printed 32, 50, 58; U2 printed 81, 99, 107). Units 3-6 have their own tables and are not in this file yet — nothing here is inferred or filled in.",
+ "_note": "Units 1-3 done (U1 printed 32, 50, 58; U2 printed 81, 99, 107; U3 printed 145). Units 4-6 have their own tables and are not in this file yet — nothing here is inferred or filled in.",
  "units": {
   "1": [
    {
@@ -265,6 +265,93 @@
       "function_ar": "تحول الفعل لاسم",
       "example": "communication",
       "example_ar": "تواصل"
+     }
+    ]
+   }
+  ],
+  "3": [
+   {
+    "printed_page": 145,
+    "rows": [
+     {
+      "word": "power",
+      "word_ar": "قوة",
+      "affix": "–ful",
+      "function_ar": "تكون الصفة من الاسم",
+      "example": "powerful",
+      "example_ar": "قوي"
+     },
+     {
+      "word": "science",
+      "word_ar": "علوم",
+      "affix": "–ist",
+      "function_ar": "تكون الاسم أو الوظيفة",
+      "example": "scientist",
+      "example_ar": "عالم"
+     },
+     {
+      "word": "tour",
+      "word_ar": "جولة",
+      "affix": "–ist",
+      "function_ar": "تكون الاسم أو الوظيفة",
+      "example": "tourist",
+      "example_ar": "سائح"
+     },
+     {
+      "word": "agree",
+      "word_ar": "يتفق",
+      "affix": "–ment",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "agreement",
+      "example_ar": "اتفاق"
+     },
+     {
+      "word": "pay",
+      "word_ar": "يدفع",
+      "affix": "–ment",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "payment",
+      "example_ar": "دفع - تسديد"
+     },
+     {
+      "word": "usual",
+      "word_ar": "عادي",
+      "affix": "un–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "unusual",
+      "example_ar": "غير عادي"
+     },
+     {
+      "word": "happy",
+      "word_ar": "سعيد",
+      "affix": "un–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "unhappy",
+      "example_ar": "غير سعيد"
+     },
+     {
+      "word": "regular",
+      "word_ar": "منتظم",
+      "affix": "ir–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "irregular",
+      "example_ar": "غير منتظم"
+     },
+     {
+      "word": "responsible",
+      "word_ar": "مسؤول",
+      "affix": "ir–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "irresponsible",
+      "example_ar": "غير مسؤول"
+     },
+     {
+      "word": "like",
+      "word_ar": "يحب",
+      "affix": "dis–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "dislike",
+      "example_ar": "يكره"
      }
     ]
    }
