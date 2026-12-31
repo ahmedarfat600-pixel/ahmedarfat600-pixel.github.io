@@ -3,7 +3,7 @@ function fix(n){var v=n.nodeValue;if(!v)return;var o=v.replace(RE,function(m){re
 function walk(r){if(r.nodeType===3){fix(r);return}var t=document.createTreeWalker(r,4,null),a=[],q;while(q=t.nextNode())a.push(q);a.forEach(fix)}
 function go(){walk(document.body);new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="characterData")fix(m.target);else m.addedNodes.forEach(function(a){if(a.nodeType===1||a.nodeType===3)walk(a)})})}).observe(document.body,{childList:true,subtree:true,characterData:true})}
 if(document.body)go();else document.addEventListener("DOMContentLoaded",go)}catch(e){}})();</script>
-<script defer src="/assets/fd-wordpic.js?v=669"></script>
+<script defer src="/assets/fd-wordpic.js?v=670"></script>
 <script defer src="/assets/fd-wordpic2.js?v=667"></script>
 <script defer src="/wordcard.js?v=667"></script><script src="/assets/fd-dataver.js?v=667"></script>
 <script type="module" crossorigin src="/assets/main-f95f9ec6-519.js?v=667"></script><script defer src="/assets/fd-title.js?v=667"></script><script defer src="/assets/fd-games-art.js?v=667"></script>
