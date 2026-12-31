@@ -73,7 +73,14 @@
         (rows || []).forEach(function (row) {
           var why = String(row && row.why || '').trim();
           if (!why) return;
-          var val = { w: why, p: String(row.sb == null ? '' : row.sb).trim() };
+          var oo = row.o || [];
+          var aa = row.a;
+          var atxt = '';
+          if (aa != null) {
+            var as = String(aa).trim();
+            atxt = (/^[0-9]+$/.test(as) && +as < oo.length) ? String(oo[+as]) : as;
+          }
+          var val = { w: why, p: String(row.sb == null ? '' : row.sb).trim(), a: atxt };
           var raw = String(row.q || row.prompt || '');
           var k = norm(raw);
           if (k && !map[k]) map[k] = val;
@@ -131,6 +138,20 @@
       try { window.__fdWhyLast = { key: key, hit: !!why, size: Object.keys(map).length, grade: g }; } catch (e) {}
       if (!why) return;
       if (box.querySelector('.fd-why')) return;
+      /* رابعة's questions live baked inside the built app and, on a handful of items, that copy
+         keys a different option than the source we hold. A reason printed under a screen that
+         just marked the wrong option right would be worse than no reason, so the line appears
+         only where the marked answer is the one the reason explains. */
+      if (g === 'prim4') {
+        var right = box.querySelector('.hub-opt.is-right');
+        if (right && norm(right.textContent) !== norm(hit.a)) {
+          try {
+            window.__fdWhySkip = (window.__fdWhySkip || 0) + 1;
+            window.__fdWhySkipLast = { key: key, marked: norm(right.textContent), source: norm(hit.a) };
+          } catch (e) {}
+          return;
+        }
+      }
       var d = document.createElement('div');
       d.className = 'fd-why';
       d.dir = 'rtl';
