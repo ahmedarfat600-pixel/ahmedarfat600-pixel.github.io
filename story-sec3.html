@@ -46,6 +46,8 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
 .endcard{background:var(--tint);border:2px dashed var(--line);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center}
 .endcard b{font-family:'CairoAr',system-ui,sans-serif;font-size:24px;color:var(--purple-d)}
 .endcard span{font-size:12.5px;color:var(--mut);font-weight:400;line-height:1.75}
+#vid:empty{display:none}
+.chapvid{display:block;width:100%;border-radius:16px;background:#000;aspect-ratio:16/9}
 </style></head>
 <div id="app">
   <div class="hdr">
@@ -56,6 +58,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
   <div class="pill" id="novel">الرواية</div>
   <div class="chaps" id="chaps"></div>
   <h1 id="chtitle"></h1>
+  <div id="vid"></div>
   <div class="scene" id="scene"></div>
 </div>
 <div class="bar">
@@ -135,6 +138,25 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     if(!pending){ wrap.className='shots n1'; wrap.appendChild(ph()); }
     return wrap;
   }
+  /* one silent chapter film, /story-video/chNN.mp4, above that chapter's first block. The slot exists
+     only once the file answers: with no file nothing is inserted at all, so the page is unchanged. */
+  function videoSlot(b){
+    var box=document.getElementById('vid'); box.textContent='';
+    var first=null;
+    for(var k=0;k<B.length;k++){ if(+B[k].chapter===+b.chapter){ first=B[k]; break; } }
+    if(!first||first.id!==b.id) return;
+    var nn=(+b.chapter<10?'0':'')+b.chapter, base='/story-video/ch'+nn+'.mp4';
+    fetch(base,{method:'HEAD',cache:'no-store'}).then(function(r){
+      if(!r||!r.ok) return;
+      var v=document.createElement('video');
+      v.className='chapvid'; v.controls=true; v.preload='metadata'; v.playsInline=true;
+      v.setAttribute('playsinline',''); v.setAttribute('muted','');
+      var stem=(first.pictures&&first.pictures.length)?String(first.pictures[0]):null;
+      if(stem) v.poster='/story-img/lite/'+stem+'.jpg'+(VER?'?v='+VER:'');
+      v.src=base;
+      box.appendChild(v);
+    }).catch(function(){});
+  }
   function render(){
     var b=B[i]; if(!b) return;
     var host=document.getElementById('scene'); host.textContent='';
@@ -157,6 +179,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       ec.appendChild(el('span',null,ar(B.length)+' \u0642\u0637\u0639\u0629 \u0641\u064a '+ar(chs2.length)+' \u0641\u0635\u0644'));
       host.appendChild(ec);
     }
+    videoSlot(b);
     document.getElementById('ctr').textContent='قطعة '+ar(i+1)+' من '+ar(B.length);
     document.getElementById('chtitle').textContent=TITLE[b.chapter]||('الفصل '+ar(b.chapter));
     document.getElementById('chlab').textContent='\u0627\u0644\u0641\u0635\u0644 '+ar(b.chapter);
