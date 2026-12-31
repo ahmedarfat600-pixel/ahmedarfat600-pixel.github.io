@@ -79,6 +79,26 @@
      and only then the old emoji map. The pictograms are walked as candidate URLs and an image that
      does not exist simply falls through to the next one, so a word with no PNG keeps its emoji. */
   var PICT_GRADES = ['sec3', 'phrases', 'prep1'];
+  /* the manifests name the file for each word key, so the layer never guesses a slug: sec3 and
+     prep1 carry "file", the phrase manifest carries the key only and its files are the key with
+     the dots and spaces turned into dashes ("fill ... with" -> fill-with.png). */
+  var pict = {};
+  function slugKey(k) { return String(k || '').toLowerCase().replace(/\.{2,}/g, ' ').replace(/[^a-z0-9'\/ ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function addPict(folder, key, file) {
+    var k = slugKey(key); if (!k || !file) return;
+    if (!pict[k]) pict[k] = '/img/word-pict/' + folder + '/' + file;
+  }
+  function loadManifest(url, folder, fromKey) {
+    return fetch(url, { cache: 'force-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var e = (d && d.entries) || {};
+      Object.keys(e).forEach(function (k) {
+        var f = e[k] && e[k].file;
+        if (!f && fromKey) f = slugKey(k).replace(/ /g, '-') + '.png';
+        addPict(folder, k, f);
+      });
+      fill();
+    }).catch(function () {});
+  }
   function srcList(word) {
     var c = cands(word), out = [], i, k;
     if (photos) {
@@ -96,6 +116,10 @@
         if (out.indexOf(u) < 0) out.push(u);
       }
       if (out.length >= 6) break;
+    }
+    for (i = 0; i < c.length && out.length < 6; i++) {
+      k = slugKey(c[i]);
+      if (k && pict[k] && out.indexOf(pict[k]) < 0) { out.push(pict[k]); break; }
     }
     if (icons) {
       for (i = 0; i < c.length; i++) {
@@ -181,6 +205,9 @@
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { photos = d; fill(); } })
     .catch(function () {});
+  loadManifest('/word-photos-manifest-sec3-illustrations.json', 'sec3', false);
+  loadManifest('/word-photos-manifest-sec3-phrases.json', 'phrases', true);
+  loadManifest('/word-photos-manifest-prep1-illustrations.json', 'prep1', false);
   fetch('/word-icons.json?v=10', { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
