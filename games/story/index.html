@@ -34,6 +34,8 @@ main{flex:1;padding:6px 12px 20px}
 (function(){
 try{if(localStorage.getItem('faslna-rm')==='1'||(localStorage.getItem('faslna-rm')===null&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('rm')}catch(e){}
 var app=document.getElementById('app'),hud=document.getElementById('hud');
+var ARD='\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
+function ar(n){return String(n).replace(/[0-9]/g,function(d){return ARD[+d]})}
 var S=[],GN={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',prim6:'سنة ستة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',sec3:'ثالثة ثانوي'},MAX=6;
 var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
 function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
@@ -64,7 +66,7 @@ function start(g){
   draw();
 }
 function draw(){
-  hud.textContent=st.shown+' من '+st.sents.length+' · '+st.score+' نقطة';
+  hud.textContent=ar(st.shown)+' من '+ar(st.sents.length)+' · '+(st.score?ar(st.score):'صفر')+' نقطة';
   app.textContent='';
   var c=mk('section','card');
   c.appendChild(mk('div','title',st.story.t));
