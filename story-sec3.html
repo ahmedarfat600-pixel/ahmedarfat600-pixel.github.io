@@ -155,6 +155,17 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
   }
   /* one silent chapter film, /story-video/chNN.mp4, above that chapter's first block. The slot exists
      only once the file answers: with no file nothing is inserted at all, so the page is unchanged. */
+  /* the chapter's own first picture, from the same mapping the blocks use: chapters 1-6 carry no
+     pictures array, their stems come from scene_numbers through pic(). Used as the film's poster. */
+  function chapStem(ch){
+    for(var k=0;k<B.length;k++){
+      var x=B[k]; if(+x.chapter!==+ch) continue;
+      if(x.pictures&&x.pictures.length){ var t=String(x.pictures[0]||'').trim(); if(t) return t; }
+      var sn=x.scene_numbers||[];
+      for(var j=0;j<sn.length;j++){ var pi=pic(sn[j],x.chapter); if(pi) return 'ch'+pi.ch+'-s'+((pi.sc<10?'0':'')+pi.sc); }
+    }
+    return null;
+  }
   function videoSlot(b){
     var box=document.getElementById('vid'); box.textContent='';
     var first=null;
@@ -171,7 +182,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
       v.setAttribute('playsinline','');
       var lb=el('div','vidlbl','فيديو الفصل '+ar(+b.chapter));
       box.appendChild(lb);
-      var stem=(first.pictures&&first.pictures.length)?String(first.pictures[0]):null;
+      var stem=chapStem(b.chapter);
       if(stem) v.poster='/story-img/lite/'+stem+'.jpg'+(VER?'?v='+VER:'');
       v.onerror=function(){ v.remove(); };
       v.src=base;
