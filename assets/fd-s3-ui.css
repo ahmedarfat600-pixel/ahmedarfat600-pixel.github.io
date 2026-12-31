@@ -62,3 +62,11 @@ body.dark.fd-s3 .hub-sheet{background:#221a35;border-color:rgba(139,107,255,.28)
 body.dark.fd-s3 .hub-fb{background:#2a2140;border-color:rgba(139,107,255,.24)}
 body.dark.fd-s3 .hub-fb.ok{background:#1f4634;border-color:#4ade80}
 body.dark.fd-s3 .hub-fb.no{background:#4a2026;border-color:#f87171}
+/* the cream block must not survive anywhere on this grade: the feedback panel and the exercise
+   cards take the word card surface even where the app's own rule is more specific. */
+body.fd-s3 .hub-sheet, body.fd-s3 .hub-sec{background:#f7f3ff !important}
+body.fd-s3 .hub-fb{background:#f7f3ff !important;border:2px solid rgba(124,92,214,.16) !important;border-radius:14px !important}
+body.fd-s3 .hub-fb.ok{background:#e4f7ec !important}
+body.fd-s3 .hub-fb.no{background:#fdeef0 !important}
+body.dark.fd-s3 .hub-sheet, body.dark.fd-s3 .hub-sec{background:#221a35 !important}
+body.dark.fd-s3 .hub-fb{background:#2a2140 !important}

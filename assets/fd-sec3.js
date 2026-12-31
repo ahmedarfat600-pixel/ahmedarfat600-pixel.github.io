@@ -24,7 +24,7 @@
       document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=2';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=3';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -688,7 +688,14 @@
       var done = false;
 
       var q = el('div', 'hub-qline');
-      q.dir = 'auto';
+      /* an English stem is its own direction block: read as RTL it puts the number at one end
+         and the full stop at the other, which makes the question unreadable. */
+      var stem = String(it.prompt || '');
+      var latin = (stem.match(/[A-Za-z]/g) || []).length;
+      var arabic = (stem.match(/[\u0600-\u06FF]/g) || []).length;
+      var isLatin = latin > arabic;
+      q.dir = isLatin ? 'ltr' : 'rtl';
+      q.style.textAlign = isLatin ? 'left' : 'right';
       if (it.page) {
         var pg = el('small', null, kindLabel(kind) + ' · صفحة ' + ar(it.page));
         pg.style.cssText = 'display:block;opacity:.6;font-weight:400;margin-bottom:4px';
@@ -704,7 +711,10 @@
           var b = el('button', 'hub-opt');
           b.type = 'button';
           var let_ = el('span', 'fd-let', String.fromCharCode(65 + j));
-          var tx = el('span', 'fd-otext', o);
+          /* the app prints the option with its own letter («a. view»); the disc already says
+             the letter, so the printed one is dropped here rather than shown twice. */
+          var clean = String(o).replace(/^\s*[a-eA-E]\s*[).]\s*/, '');
+          var tx = el('span', 'fd-otext', clean);
           tx.dir = 'auto';
           b.appendChild(let_); b.appendChild(tx);
           b.addEventListener('click', function () {

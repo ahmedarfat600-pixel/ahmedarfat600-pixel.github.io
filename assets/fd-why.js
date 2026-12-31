@@ -23,6 +23,7 @@
   function norm(s) {
     return String(s == null ? '' : s)
       .replace(/[\u064B-\u0652\u0670\u0640]/g, '')      /* Arabic diacritics + tatweel */
+      .replace(/[\u201C\u201D\u2018\u2019"']/g, ' ')       /* quotes around a gap or a word */
       .replace(/^\s*[0-9\u0660-\u0669]+\s*[.)\-:]?\s*/, '')  /* leading numbering */
       .replace(/[.…]+/g, ' ')                            /* dotted gaps and ellipses */
       .replace(/[\u061F?]/g, '')
