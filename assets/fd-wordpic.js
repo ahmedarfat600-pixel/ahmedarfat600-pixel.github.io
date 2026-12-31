@@ -214,6 +214,7 @@
   loadManifest('/word-photos-manifest-sec3-illustrations.json', 'sec3', false);
   loadManifest('/word-photos-manifest-sec3-phrases.json', 'phrases', true);
   loadManifest('/word-photos-manifest-prep1-illustrations.json', 'prep1', false);
+  loadManifest('/word-photos-manifest-prep2-illustrations.json', 'prep2', false);
   fetch('/word-icons.json?v=10', { cache: 'force-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })

@@ -1,18 +1,7 @@
-Pictures for the word cards
-===========================
+Faslna picture packs - batch 4 (تانية إعدادي / prep2)
 
-Folders and where they go on the site:
+Folder mapping: put the folder img/word-pict/prep2/ at the same path in the repo, i.e. the 210 PNGs land in img/word-pict/prep2/.
+Mapping file: word-photos-manifest-prep2-illustrations.json (already committed to main, commit 965c0ee8). Keys are the word exactly as it appears in the card list; each entry names its PNG file.
 
-  img/word-pict/sec3/    186 pictograms for ثالثة ثانوي   (files named <word>.png)
-  img/word-pict/phrases/  15 pictograms for the phrase cards of ثالثة ثانوي
-  img/word-pict/prep1/   377 pictograms for أولى إعدادي
-  img/word/chest-xray.jpg  chest X-ray photo (replaces the anatomical plate on img/word/chest.jpg)
-
-Each PNG is the ARASAAC pictogram named in the matching manifest entry
-(word-photos-manifest-sec3-illustrations.json, ...-sec3-phrases.json,
-...-prep1-illustrations.json), downloaded from the api.arasaac.org id in that entry.
-
-Licence: CC BY-NC-SA 4.0 - free for a non-commercial platform, attribution required.
-Author: Sergio Palao / ARASAAC (Government of Aragon). https://arasaac.org
-
-chest-xray.jpg: Wikimedia Commons, CC BY-SA 3.0 (see word-photos-manifest-sec3.json).
+These are ARASAAC pictograms. Licence: CC BY-NC-SA 4.0. Author: Sergio Palao / ARASAAC (Government of Aragon). Source page: https://arasaac.org/pictograms/<id>, id in the manifest src field. Attribution line to keep with the site: 'Pictogramas: Sergio Palao / ARASAAC (CC BY-NC-SA 4.0)'.
+Non-commercial use only, share-alike: fine for Faslna as it stands today; flag it if the site ever takes ads or paid tiers.
