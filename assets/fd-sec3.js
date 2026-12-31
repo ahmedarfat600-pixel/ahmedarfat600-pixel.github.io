@@ -165,7 +165,10 @@
         au.addEventListener('ended', function () { b.textContent = 'اسمع'; });
         au.addEventListener('error', function () { b.disabled = true; b.hidden = true; b.textContent = 'اسمع'; });
       }
-      if (au.paused) { au.play().catch(function () { b.disabled = true; b.hidden = true; b.textContent = 'اسمع'; }); b.textContent = 'إيقاف'; }
+      /* a refused play is not a missing clip: the browser can refuse to start because the tap did
+         not count as a gesture, and the old code hid the button for good. The button stays, the
+         file wiring stays, and the next real tap plays it. Only a load error still hides it. */
+      if (au.paused) { au.play().catch(function () { b.textContent = 'اسمع'; b.disabled = false; b.hidden = false; }); b.textContent = 'إيقاف'; }
       else { au.pause(); au.currentTime = 0; b.textContent = 'اسمع'; }
     });
     return b;
