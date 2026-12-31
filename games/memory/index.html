@@ -38,6 +38,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tile.done{pointer-events:none}
 .end{text-align:center}
 .end .score{font-size:30px;color:var(--purple-d);line-height:1.25;margin:6px 0;direction:rtl}
+.words-title{font-size:13.5px;color:var(--mut);font-weight:400;margin:14px 0 6px}
+.words{display:grid;gap:7px;text-align:right}
+.word{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:2px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;font-size:15px;text-align:right;width:100%}
+.word b{font-family:'Baloo',system-ui,sans-serif;direction:ltr;color:var(--purple-d)}
+.word span{color:var(--ink);font-weight:400;font-size:14px}
+.word .spk{margin-inline-start:auto;font-size:16px}
 </style></head><body><div id="app">
 <div class="hdr">
   <a class="iconbtn" href="/#/sec3/games" aria-label="رجوع">›</a>
@@ -57,7 +63,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   var m=/[?&]g=([a-z0-9]+)/i.exec(location.search||'');
   var grade=(m&&NAMES[m[1].toLowerCase()])?m[1].toLowerCase():'sec3';
   document.getElementById('sub').textContent=NAMES[grade]+' · كل الصف';
-  var PAIRS=6, POOL=[], AUDIO={}, found=0, moves=0, first=null, busy=false;
+  var PAIRS=6, POOL=[], AUDIO={}, found=0, moves=0, first=null, busy=false, lastRound=[];
   var card=document.getElementById('card');
   var pno=document.getElementById('pno'), ptotal=document.getElementById('ptotal');
   ptotal.textContent=ar(PAIRS);
@@ -79,6 +85,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     if(!POOL.length){card.innerHTML='';card.appendChild(el('p','subtitle','مفيش كلمات للصف ده.'));return}
     found=0; moves=0; first=null; busy=false; pno.textContent=ar(0);
     var round=shuffle(POOL.slice()).slice(0,PAIRS);
+    lastRound=round;
     var deck=[];
     round.forEach(function(w,n){
       deck.push({id:n,kind:'en',face:w.en,word:w});
@@ -131,6 +138,20 @@ button{font:inherit;color:inherit;cursor:pointer}
     box.appendChild(el('div','score','كل ال'+ar(PAIRS)+' أزواج في '+ar(moves)+' محاولة'));
     var msg=moves<=PAIRS+3?'ذاكرة حديدية':moves<=PAIRS*2?'تمام، جرّب أسرع':'ركّز في الكلمة ومعناها';
     box.appendChild(el('p','subtitle',msg));
+    if(lastRound.length){
+      box.appendChild(el('p','words-title','الكلمات اللي لعبتها — دوس على أي كلمة تسمعها:'));
+      var list=el('div','words');
+      lastRound.forEach(function(w){
+        var clip=clipFor(w.en);
+        var row=el(clip?'button':'div', clip?'word has-audio':'word');
+        if(clip) row.type='button';
+        row.appendChild(el('b',null,w.en));
+        row.appendChild(el('span',null,w.ar));
+        if(clip){ row.appendChild(el('span','spk','🔊')); row.addEventListener('click',function(){ play(w.en) }); }
+        list.appendChild(row);
+      });
+      box.appendChild(list);
+    }
     var again=el('button','btn','جولة جديدة'); again.style.marginTop='12px';
     again.addEventListener('click',render);
     box.appendChild(again);
