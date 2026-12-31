@@ -127,6 +127,11 @@ function menu(){
 fetch('/games/story/stories.json').then(function(r){return r.json()}).then(function(d){
   S=(d||[]).filter(function(x){return x.s&&x.s.length>=3});
   if(S.length<5)throw 0;
+  /* A tile in a grade's games row carries ?g=<grade>; without this the pupil lands on the grade
+     menu and has to find their grade again. Only a grade that actually has stories jumps straight
+     in - a grade with none still gets the menu, and start() says so instead of opening empty. */
+  var want=(location.search.match(/[?&]g=([a-z0-9]+)/i)||[])[1];
+  if(want&&S.some(function(x){return x.g===want})){start(want);return}
   menu();
 }).catch(function(){app.textContent='';app.appendChild(mk('section','card','مش قادر أحمّل القصص دلوقتي. جرّب تاني بعد شوية.'))});
 })();

@@ -407,7 +407,10 @@
     ['word-sort', 'صنّف الكلمة'], ['match-pairs', 'وصل الكلمتين'], ['flying-words', 'بالونات الكلمات'],
     ['survival', 'نجاة الكلمات'], ['boss-battle', 'معركة الزعيم'], ['millionaire', 'من سيربح المليون'],
     ['race', 'سباق ٦٠ ثانية'], ['word-order', 'رتّب الجملة'], ['listen-type', 'اسمع واكتب'],
-    ['letters', 'تحدي الحروف'], ['3d', 'غرفة الكلمات 3D']
+    ['letters', 'تحدي الحروف'], ['3d', 'غرفة الكلمات 3D'],
+    /* the fifteenth game: the book's own reading passages, 28 of them long enough to run, as the
+       interactive story. Nothing written for it - the lines are the passage's lines. */
+    ['story', 'قصة تفاعلية']
   ];
   function gamesView(card) {
     var old = document.getElementById('fd-sec3');
