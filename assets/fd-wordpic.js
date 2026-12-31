@@ -94,14 +94,14 @@
     if (im.dataset.fdwpblank === '1') return;
     im.dataset.fdwpblank = '1';
     im.onerror = null;
-    im.src = BLANK;
-    /* the card's own stylesheet pins the picture slot at 64px with !important, so the small
-       slot has to be set the same way - an ordinary inline style loses to it */
-    ['width', 'height', 'min-width', 'min-height'].forEach(function (k) { im.style.setProperty(k, '26px', 'important'); });
-    im.style.setProperty('opacity', '.5', 'important');
-    im.style.visibility = '';
-    im.setAttribute('width', '26'); im.setAttribute('height', '26');
+    im.removeAttribute('src');
+    /* a card with no picture must not reserve the picture's height: the block collapses and the
+       word, the Arabic and the button move up, so the card ends where its content ends. The row
+       stays level because the grid stretches the shorter card to the tallest in that row. */
+    im.style.setProperty('display', 'none', 'important');
     im.classList.add('fdwp-blank');
+    var card = im.closest ? im.closest('.hub-card') : null;
+    if (card) card.classList.add('fdwp-nopic');
   }
   function fill() {
     if (!icons) return;
