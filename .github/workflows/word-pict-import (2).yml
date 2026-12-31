@@ -1,0 +1,38 @@
+name: word-pict import
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download the pictograms the manifests name
+        run: |
+          for m in word-photos-manifest-*-illustrations.json; do
+            grade=$(basename "$m" | sed -E 's/^word-photos-manifest-(.+)-illustrations\.json$/\1/')
+            mkdir -p "img/word-pict/$grade"
+            jq -r '.entries | to_entries[] | "\(.value.file)\t\(.value.src)"' "$m" | while IFS=$'\t' read -r file src; do
+              [ -n "$file" ] || continue
+              if [ -s "img/word-pict/$grade/$file" ]; then continue; fi
+              id=$(basename "$src")
+              if curl -sf -o "img/word-pict/$grade/$file" "https://api.arasaac.org/api/pictograms/$id?download=false"; then
+                echo "got $grade/$file"
+              else
+                echo "failed $grade/$file"
+              fi
+            done
+          done
+      - name: commit what is new
+        run: |
+          git config user.name "word-pict bot"
+          git config user.email "word-pict@faslna"
+          git add -A img/word-pict
+          if git diff --cached --quiet; then
+            echo "nothing new"
+          else
+            git commit -m "word-pict: download the pictograms the manifests name (bot)"
+            git pull --rebase --autostash origin main
+            git push
+          fi
