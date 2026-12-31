@@ -275,7 +275,10 @@
     ['moasser', '#/sec3/book', 'كتاب المعاصر'],
     ['passages', '#/sec3/passages', 'قطع'],
     ['words', '#/sec3/words', 'كلمات'],
-    ['games', '#/sec3/games', 'الألعاب']];
+    ['games', '#/sec3/games', 'الألعاب'],
+    /* the three-page run at the end of units 5 and 6 that the bank skips: a study page and two
+       Review-through-the-Exam pages each. Rendered by /review.html from the scan's own JSON. */
+    ['review', '/review.html', 'مراجعة الامتحان']];
   /* How Al-Moasser splits a unit into parts. Only Unit 1 has been mapped so far - Part One is
      Lessons 1-2 (pp. 28-40, vocabulary), Part Two is Lesson 3 (pp. 41-56, grammar only, no
      vocabulary tables), Part Three is Lessons 4-5 (pp. 57-67, vocabulary). A unit with no map

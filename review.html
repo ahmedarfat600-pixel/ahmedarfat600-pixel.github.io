@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مراجعة الوحدتين ٥ و٦ — ثالثة ثانوي</title>
+<link rel="stylesheet" href="/assets/prim123.css?v=1">
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;background:#0d0b12;color:#f4f1ea;font-family:"Cairo","Cairo Variable",system-ui,sans-serif;padding:14px 12px 60px}
+  h1{font-size:1.05rem;margin:6px 0 2px}
+  .sub{opacity:.7;font-size:.8rem;margin:0 0 12px}
+  .tabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
+  .tab{border:0;border-radius:999px;padding:9px 16px;background:#221d2e;color:#f4f1ea;font:inherit;font-size:.9rem}
+  .tab.on{background:#7c5cff;color:#fff}
+  section{margin:0 0 18px;background:#171320;border:1px solid #2a2438;border-radius:16px;padding:12px}
+  h2{font-size:.98rem;margin:2px 0 4px}
+  .note{font-size:.78rem;opacity:.72;margin:0 0 10px;line-height:1.5}
+  .words{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .w{background:#1f1a2b;border-radius:12px;padding:9px 10px;text-align:center}
+  .w b{display:block;font-size:.95rem;color:#fff;direction:ltr}
+  .w span{font-size:.82rem;opacity:.85}
+  ol{margin:0;padding-inline-start:20px}
+  li{margin:0 0 9px;font-size:.86rem;line-height:1.65;direction:ltr;text-align:left}
+  li .ar{direction:rtl;text-align:right;display:block;font-size:.8rem;opacity:.8}
+  .t{background:rgba(124,92,255,.22);border-bottom:2px solid #7c5cff;padding:0 3px;border-radius:4px;font-weight:700}
+  table{width:100%;border-collapse:collapse;font-size:.82rem}
+  th,td{padding:7px 6px;border-bottom:1px solid #2a2438;text-align:right;vertical-align:top}
+  th{font-size:.76rem;opacity:.75;font-weight:600}
+  td.en{direction:ltr;text-align:left}
+  .key{margin-top:10px;font-size:.75rem;opacity:.65}
+  a.back{display:inline-block;margin-top:8px;color:#b9a8ff;font-size:.82rem;text-decoration:none}
+</style>
+</head>
+<body>
+<h1>مراجعة الامتحان — الوحدتان ٥ و٦</h1>
+<p class="sub">من كتاب المعاصر ٣ ث، الصفحات المطبوعة ٣١٩-٣٢٠ و٣٧٧-٣٧٨. الكتاب ما فيهوش مفتاح إجابة، فالكلمة المطلوبة معلَّمة ومش محلولة.</p>
+<div class="tabs" id="tabs"></div>
+<div id="body"></div>
+<a class="back" href="/#/sec3/book">رجوع لكتاب المعاصر</a>
+<script src="/assets/fd-numerals.js?v=1" defer></script>
+<script>
+(function(){
+  var DATA=null;
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function num(t){var s=el('span','fd-num',t);s.style.fontFamily='"Cairo","Cairo Variable",system-ui,sans-serif';return s;}
+  function examList(items){
+    var ol=el('ol');
+    items.forEach(function(it){
+      var li=el('li');
+      var stem=String(it.stem||'');
+      var target=it.target||'';
+      var idx=target?stem.toLowerCase().indexOf(target.toLowerCase()):-1;
+      if(idx>=0){li.appendChild(document.createTextNode(stem.slice(0,idx)));li.appendChild(el('span','t',stem.slice(idx,idx+target.length)));li.appendChild(document.createTextNode(stem.slice(idx+target.length)));}
+      else li.appendChild(document.createTextNode(stem));
+      if(it.ar) li.appendChild(el('span','ar',it.ar));
+      ol.appendChild(li);
+    });
+    return ol;
+  }
+  function block(b){
+    var s=el('section');
+    s.appendChild(el('h2',null,b.title||''));
+    if(b.note_ar) s.appendChild(el('p','note',b.note_ar));
+    if(b.instruction) s.appendChild(el('p','note',b.instruction));
+    if(b.note) s.appendChild(el('p','note',b.note));
+    if(b.type==='vocabulary_list'){
+      var g=el('div','words');
+      (b.entries||[]).forEach(function(e){
+        var w=el('div','w'); w.appendChild(el('b',null,e.word)); w.appendChild(el('span',null,e.ar||'')); g.appendChild(w);
+      });
+      s.appendChild(g);
+    } else if(b.type==='vocabulary_through_the_exam'||b.type==='language_through_the_exam'){
+      s.appendChild(examList(b.items||[]));
+      s.appendChild(el('p','key','الكلمة اللي تحتها خط هي المطلوبة؛ الكتاب مش بينشر إجاباتها.'));
+    } else if(b.type==='writing_terminology'){
+      var t=el('table');
+      var tr=el('tr'); (b.columns&&b.columns.length?b.columns:['Term','Definition']).forEach(function(c){tr.appendChild(el('th',null,c))}); t.appendChild(tr);
+      (b.items||[]).forEach(function(it){
+        var r=el('tr');
+        var c1=el('td','en'); c1.appendChild(el('b',null,it.term||it.en||'')); r.appendChild(c1);
+        var c2=el('td');
+        if(it.definition) c2.appendChild(el('div','en',it.definition));
+        if(it.ar) c2.appendChild(el('div',null,it.ar));
+        r.appendChild(c2); t.appendChild(r);
+      });
+      s.appendChild(t);
+    }
+    return s;
+  }
+  function draw(u){
+    var host=document.getElementById('body'); host.innerHTML='';
+    var pages=(DATA.blocks||[]).filter(function(p){return String(p.unit)===String(u)&&p.blocks&&p.blocks.length;});
+    if(!pages.length){host.appendChild(el('p','note','مفيش محتوى محفوظ للوحدة دي.'));return;}
+    pages.forEach(function(p){
+      host.appendChild(el('p','note','صفحة الكتاب المطبوعة '+p.printed_page+' — '+(p.section||'')));
+      p.blocks.forEach(function(b){host.appendChild(block(b));});
+    });
+    if(window.FD_NUMS) FD_NUMS(host);
+  }
+  function tabs(){
+    var t=document.getElementById('tabs'); t.innerHTML='';
+    [5,6].forEach(function(u){
+      var b=el('button','tab'+(String(u)===String(cur)?' on':''),'الوحدة '+u);
+      b.onclick=function(){cur=u;history.replaceState(null,'','/review.html?u='+u);tabs();draw(u);};
+      t.appendChild(b);
+    });
+  }
+  var cur=parseInt((location.search.match(/[?&]u=(\d)/)||[])[1]||'5',10);
+  fetch('/review-sec3-u5u6.json',{cache:'force-cache'}).then(function(r){return r.json()}).then(function(d){DATA=d;tabs();draw(cur);})
+    .catch(function(){document.getElementById('body').appendChild(el('p','note','المحتوى مش محمّل.'));});
+})();
+</script>
+</body>
+</html>
