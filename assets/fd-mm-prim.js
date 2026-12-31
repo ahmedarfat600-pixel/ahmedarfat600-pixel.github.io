@@ -6,7 +6,7 @@
 if(window.__FDMMP)return;window.__FDMMP=1;
 var G=[['prim1','أولى ابتدائي'],['prim2','تانية ابتدائي'],['prim3','تالتة ابتدائي'],['prim4','رابعة ابتدائي'],['prim5','خامسة ابتدائي'],['prim6','سادسة ابتدائي']];
 var FILE={prim6:'p6'};
-var D={},state={g:'',u:''},box=null,last='';
+var D={},state={g:'',u:''},box=null,last='',lastHash='';
 function route(){return (location.hash||'#/').replace(/^#\/?/,'').split('?')[0].split('/').filter(Boolean)}
 function param(k){var m=new RegExp('[?&]'+k+'=([^&]*)').exec(location.hash||'');try{return m?decodeURIComponent(m[1]):''}catch(e){return ''}}
 function data(k){if(D[k])return D[k];D[k]=fetch('/mindmaps-'+(FILE[k]||k)+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null});return D[k]}
@@ -25,8 +25,7 @@ function draw(){
   var r=route();
   if(r[0]!=='mindmaps'){var old=document.getElementById('fd-mmp');if(old)old.remove();box=null;return}
   var b=host();if(!b)return;
-  var q=param('g');
-  for(var i=0;i<G.length;i++)if(G[i][0]===q)state.g=q;
+  if((location.hash||'')!==lastHash){lastHash=location.hash||'';var q=param('g');for(var i=0;i<G.length;i++)if(G[i][0]===q){state.g=q;state.u=''}}
   if(!state.g)state.g=G[0][0];
   var sec=el('section','fgroup');
   sec.appendChild(el('h3','hub-h','خرائط ذهنية — المرحلة الابتدائية'));
@@ -67,7 +66,21 @@ function draw(){
     body.appendChild(card);
   });
 }
-function run(){try{var k=(location.hash||'')+'|'+(document.getElementById('fd-mmp')?1:0);if(k===last)return;last=k;draw()}catch(e){}}
-window.addEventListener('hashchange',function(){last='';setTimeout(run,300);setTimeout(run,1300)});
+function tabs(){
+  var r=route(),g=r[0];
+  if(!/^prim[1-6]$/.test(g)||r.length>1)return;
+  var sub=document.querySelector('.hub-subnav');
+  if(!sub||sub.getAttribute('data-fdmmp')==='1')return;
+  var tpl=sub.children[sub.children.length-1];
+  if(!tpl)return;
+  sub.setAttribute('data-fdmmp','1');
+  var a=document.createElement(tpl.tagName.toLowerCase()==='a'?'a':'button');
+  a.className=String(tpl.className||'');
+  if(a.tagName==='A'){a.href='#/mindmaps?g='+g}else{a.type='button';a.onclick=function(){location.hash='#/mindmaps?g='+g}}
+  a.textContent='خريطة المنهج';
+  sub.insertBefore(a,sub.children[1]||null);
+}
+function run(){try{var k=(location.hash||'')+'|'+(document.getElementById('fd-mmp')?1:0);if(k!==last){last=k;draw()}}catch(e){}try{tabs()}catch(e){}}
+window.addEventListener('hashchange',function(){last='';lastHash='';setTimeout(run,300);setTimeout(run,1300)});
 setTimeout(run,900);setInterval(run,2500);
 }catch(e){}})();
