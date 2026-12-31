@@ -30,7 +30,7 @@
   (function ui(){
     try{
       if (isSec3()) document.body.classList.add('fd-s3');
-      var HREF='/assets/fd-s3-ui.css?v=29';
+      var HREF='/assets/fd-s3-ui.css?v=30';
       var l=document.getElementById('fd-s3-ui');
       if(!l){
         l=document.createElement('link');
@@ -898,8 +898,11 @@
                 MAP.forEach(function (P, i) {
                   var sp = spanOf(u, P.key, P.pages);
                   var lbl = P.n + ' · ' + (P.lessons.length > 1 ? 'دروس ' + rng(P.lessons[0], P.lessons[P.lessons.length - 1]) : 'درس ' + ar(P.lessons[0])) +
-                    ' · ص ' + rng(sp[0], sp[1]);
+                    ' · ص ';
+                  /* the range gets its own span: the chip's own text is small, and the range is
+                     the one thing that tells a pupil where he is in the book */
                   var b = chip(lbl, COLORS[i % COLORS.length]);
+                  b.appendChild(el('span', 'fd-s3-chip-pg', rng(sp[0], sp[1])));
                   b.dataset.key = P.key || '';
                   b.dataset.unit = String(u);
                   b.addEventListener('click', function () { drawPart(P, i); });

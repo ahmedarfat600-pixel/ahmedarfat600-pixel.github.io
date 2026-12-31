@@ -87,7 +87,7 @@ body.fd-s3 .fd-s3-lesson{display:flex;flex-wrap:wrap;align-items:center;gap:4px 
 body.fd-s3 .fd-s3-lesson strong{font-weight:800}
 /* the page line always gets its own row: on the same row as a long title it crowded the
    title, so it is a full-width flex item under it and nothing shares that row */
-body.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{flex:0 0 100%;margin-inline-start:0;font-size:12px;opacity:.75}
+body.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{flex:0 0 100%;margin-inline-start:0;font-size:13px;font-weight:600;opacity:1;color:#3b2f63}
 body.fd-s3 .hub-h{font-size:14px;font-weight:800;color:#5b5470;margin:14px 0 6px;display:flex;gap:8px;align-items:baseline}
 body.fd-s3 .hub-h .fd-s3-secn{display:inline-block;margin-inline-start:8px;font-size:11px;font-weight:700;opacity:.6}
 body.dark.fd-s3 .fd-s3-lesson{background:linear-gradient(180deg,rgba(139,107,255,.22),rgba(139,107,255,.08));
@@ -99,7 +99,7 @@ body.fd-s3 .fd-s3-unit-title{direction:ltr;text-align:left;font-weight:800;font-
 body.fd-s3 .fd-s3-rule{background:#fffc;border:2px solid rgba(124,92,214,.16);border-radius:16px;
   box-shadow:0 3px 0 rgba(124,92,214,.14);padding:12px 14px;margin:12px 0}
 body.fd-s3 .fd-s3-rule-h{display:block;font-size:15px;font-weight:800;color:#3b2f63;margin-bottom:4px}
-body.fd-s3 .fd-s3-rule-pg{display:block;font-size:11px;color:#6b6480;margin-bottom:8px}
+body.fd-s3 .fd-s3-rule-pg{display:block;font-size:13px;font-weight:600;color:#4a3d72;margin-bottom:8px}
 body.fd-s3 .fd-s3-rule-body p{margin:6px 0;font-size:13px;line-height:1.8;color:#2f2a3d}
 body.fd-s3 .fd-s3-ex{display:grid;gap:8px;margin:8px 0 0}
 body.fd-s3 .fd-s3-exrow{background:#fffc;border:2px solid rgba(124,92,214,.16);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.5;color:#251f21}
@@ -148,7 +148,7 @@ body.fd-s3 .fd-s3-bsummary{background:#fffc;border:2px solid rgba(124,92,214,.16
   box-shadow:0 3px 0 rgba(124,92,214,.14);padding:12px 14px;margin:12px 0;font-size:13px;line-height:1.9;color:#2f2a3d}
 body.fd-s3 .fd-s3-bookunits{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
 body.dark.fd-s3 .fd-s3-bsummary{background:#2a2140;border-color:rgba(139,107,255,.28);color:#f4efff}
-body.fd-s3 .fd-s3-secp{font-size:11px;color:#6b6480;margin:-2px 0 6px}
+body.fd-s3 .fd-s3-secp{font-size:13px;font-weight:600;color:#4a3d72;margin:-2px 0 6px}
 body.dark.fd-s3 .fd-s3-secp{color:#c9c1e4}
 /* a word with no honest picture: the picture block is gone, not empty - the card is as tall as
    its content and the row stretches the shorter card so the row still lines up */
@@ -160,7 +160,7 @@ body.dark.fd-s3 .fd-s3-secp{color:#c9c1e4}
 .fd-s3-set strong{display:block;font-size:13px;line-height:1.5;color:#3b2f5e}
 .fd-s3-setins{display:block;font-size:12px;opacity:.75;margin-top:3px;color:#3b2f5e}
 /* its own row, full width, and it never overlaps the title or the instruction above it */
-.fd-s3-setpg{display:block;flex:0 0 auto;margin-top:6px;font-size:11px;opacity:.6;color:#3b2f5e}
+.fd-s3-setpg{display:block;flex:0 0 auto;margin-top:6px;font-size:13px;font-weight:600;opacity:1;color:#3b2f5e}
 .fd-s3-opts{direction:ltr;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}
 .fd-s3-opt{font:inherit;font-size:13px;line-height:1.4;text-align:start;padding:10px 12px;border-radius:12px;
   border:1.5px solid rgba(124,92,214,.35);background:#fff;color:#2f2a3d;cursor:pointer}
@@ -184,3 +184,9 @@ body.fd-s3 .fd-s3-rule-en{direction:ltr;text-align:left;font-size:13px;line-heig
 body.fd-s3 .fd-s3-rule-ex{direction:ltr;text-align:left;font-size:12px;line-height:1.6;opacity:.82;margin:1px 0}
 body.dark.fd-s3 .fd-s3-rule-l{color:#d9d2f2}
 body.dark.fd-s3 .fd-s3-rule-en,body.dark.fd-s3 .fd-s3-rule-ex{color:#efe9ff}
+
+/* the part chip's page range: big enough to read, and darker than the chip's own text */
+body.fd-s3 .hub-chip .fd-s3-chip-pg{font-size:13px;font-weight:700;color:#2f2a3d;letter-spacing:.2px}
+body.dark.fd-s3 .hub-chip .fd-s3-chip-pg{color:#ffffff}
+body.dark.fd-s3 .fd-s3-lesson .fd-s3-lesson-pg{color:#efe9ff}
+body.dark.fd-s3 .fd-s3-secp,body.dark.fd-s3 .fd-s3-rule-pg{color:#e4dcff}
