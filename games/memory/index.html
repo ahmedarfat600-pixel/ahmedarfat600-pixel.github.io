@@ -109,7 +109,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     var meta=el('div','meta');
     meta.appendChild(el('span',null,'المحاولات: '));
     var mv=el('b',null,ar(0)); mv.style.color='var(--purple-d)'; meta.appendChild(mv);
-    meta.appendChild(el('span',null,'الأزواج: '+ar(found)+' من '+ar(PAIRS)));
+    meta.appendChild(el('span',null,'الأزواج: '+nw(found)+' من '+ar(PAIRS)));
     card.appendChild(meta);
     var grid=el('div','grid');
     deck.forEach(function(c){
@@ -135,7 +135,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     if(a.c.id===c.id && a.c.kind!==c.kind){
       a.b.classList.add('done'); b.classList.add('done');
       found++; pno.textContent=nw(found);
-      meta.lastChild.textContent='الأزواج: '+ar(found)+' من '+ar(PAIRS);
+      meta.lastChild.textContent='الأزواج: '+nw(found)+' من '+ar(PAIRS);
       play(c.word.en);
       if(found>=PAIRS) setTimeout(finish,520);
     } else {
