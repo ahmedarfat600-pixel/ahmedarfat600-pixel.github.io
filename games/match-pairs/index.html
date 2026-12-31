@@ -225,9 +225,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 html.rm .qcard::after{animation:none;opacity:.4}
 html.rm .shake,html.rm .pop,html.rm .glow,html.rm .sheet,html.rm .sheet .inner,html.rm .bubble,html.rm .bar{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){.qcard::after{animation:none}}
-</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=656"><script src="/assets/fd-dark-games.js?v=656"></script>
+</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=657"><script src="/assets/fd-dark-games.js?v=657"></script><script src="/assets/fd-tts.js?v=657"></script>
 </head><body>
-<div id="app"></div><script src="/games/lesson-note.js?v=656"></script>
+<div id="app"></div><script src="/games/lesson-note.js?v=657"></script>
 <script>
 (function(){
 'use strict';
@@ -254,7 +254,7 @@ var BESTK='fas-match-best',LASTK='fas-match-last';
 function best(){var v=parseInt(get(BESTK)||'0',10);return v||0}
 function rankOf(p){if(p>=150)return 'وصّال محترف';if(p>=100)return 'وصّال شاطر';if(p>=50)return 'وصّال ماهر';if(p>0)return 'بداية حلوة';return 'لسه بتبدأ'}
 function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
-function speak(t){if(!fxOn)return;try{var u=new Audio('/words/'+slug(t)+'.mp3');var p=u.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+function speak(t){if(!fxOn)return;var said=false;function fb(){if(said)return;said=true;try{if(window.fdSay)window.fdSay(t)}catch(e){}}try{var u=new Audio('/words/'+slug(t)+'.mp3');u.onerror=fb;var p=u.play();if(p&&p.catch)p.catch(fb)}catch(e){fb()}}
 
 /* ---------------- icons ---------------- */
 function svgIcon(name){
@@ -631,4 +631,4 @@ function boot(){
 }
 boot();
 })();
-</script><script src="/assets/fd-grade.js?v=656" defer></script></body></html>
+</script><script src="/assets/fd-grade.js?v=657" defer></script></body></html>

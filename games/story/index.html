@@ -26,7 +26,7 @@ main{flex:1;padding:6px 12px 20px}
 .fb.ok{color:#1f8a57}.fb.no{color:#b0124a}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .chip{min-height:44px;padding:6px 12px;border-radius:14px;border:2px solid #d9cdf5;background:#fff;font:inherit;font-weight:800;font-size:14px;color:#4b2e8f;cursor:pointer}
-</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=656"><script src="/assets/fd-dark-games.js?v=656"></script>
+</style><link rel="stylesheet" href="/assets/fd-dark-games.css?v=657"><script src="/assets/fd-dark-games.js?v=657"></script><script src="/assets/fd-tts.js?v=657"></script>
 </head><body>
 <div id="top"><a id="back" href="/#/games" aria-label="رجوع">›</a><span id="hud"></span></div>
 <main id="app"></main>
@@ -40,7 +40,7 @@ var S=[],GN={prep2:'تانية إعدادي',prep3:'تالتة إعدادي',pri
 var A={},cur=null,on=true;try{on=localStorage.getItem('fd-fx')!=='0'}catch(e){}
 function snd(n){if(!on)return;try{if(cur&&!cur.paused){cur.pause();cur.currentTime=0}var a=A[n]||(A[n]=new Audio('/fx/'+n+'.mp3'));a.volume=n==='wrong'?.35:n==='tap'?.3:.55;a.currentTime=0;var p=a.play();if(p&&p.catch)p.catch(function(){});cur=a}catch(e){}}
 function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120)}
-function speak(t){try{var a=new Audio('/words/'+slug(t)+'.mp3');var p=a.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
+function speak(t){var said=false;function fb(){if(said)return;said=true;try{if(window.fdSay)window.fdSay(t)}catch(e){}}try{var u=new Audio('/words/'+slug(t)+'.mp3');u.onerror=fb;var p=u.play();if(p&&p.catch)p.catch(fb)}catch(e){fb()}}
 function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 var st=null;
