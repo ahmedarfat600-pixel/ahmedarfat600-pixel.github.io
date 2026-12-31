@@ -109,7 +109,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   function render(){
     if(!POOL.length){card.innerHTML='';card.appendChild(el('p','subtitle','مفيش كلمات للصف ده.'));return}
     if(i>=TOTAL) return finish();
-    i++; qno.textContent=ar(i);
+    i++; qno.textContent=nw(i);
     var q=buildQuestion();
     card.innerHTML='';
     var bar=el('div','bar'); var fill=el('i'); bar.appendChild(fill);
