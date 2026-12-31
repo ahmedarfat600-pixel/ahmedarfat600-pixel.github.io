@@ -272,6 +272,7 @@
     /* القواعد goes second in the row on purpose: the strip scrolls sideways at 390px and a pill
        parked at the far end is cut off, which is how the امتحان بوقت pill was lost before. */
     ['grammar', '/grammar-sec3.html', 'القواعد'],
+    ['skills', '/wordskills-sec3.html', 'مهارات الكلمات'],
     /* until the book screen is actually drawn inside the app at #/sec3/book, this pill goes to
        the page that has the book on it: an empty room is worse for a pupil than a page he
        dislikes. It flips to '#/sec3/book' the moment the in-app screen draws the questions. */

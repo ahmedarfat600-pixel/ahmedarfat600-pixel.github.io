@@ -1,0 +1,87 @@
+/* مهارات الكلمات — ثالثة ثانوي. The book groups its word work under its own exercise headings
+   (Definitions/Synonyms & Antonyms, Derivatives, Collocations, Expressions, Prepositions, Clear the
+   Confusion, Vocabulary Study). Those 580 items already sit in the sec3 bank; this page gives them
+   the section they never had. Section names, pages and keys are the book's; the Arabic why-line is
+   ours and says so. */
+(function () {
+  'use strict';
+  if (window.__fdWSsec3) return;
+  window.__fdWSsec3 = 1;
+  var BUILD = (document.currentScript && /[?&]v=([^&]+)/.exec(document.currentScript.src) || [])[1] || '1';
+  var ROWS = null, unit = 1;
+  var WANT = /synonym|antonym|definition|deriv|vocabulary study|collocation|expression|preposition|clear the confusion/i;
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  function ltr(e) { e.dir = 'ltr'; e.style.textAlign = 'left'; e.setAttribute('data-fd-nolatin', ''); return e; }
+  function grp(r) {
+    var s = r.section || '';
+    if (/clear the confusion/i.test(s)) return 'Vocabulary Study — Clear the Confusion';
+    if (/deriv/i.test(s)) return 'Vocabulary Study — Derivatives';
+    if (/colloc/i.test(s)) return 'Vocabulary Study — Collocations';
+    if (/expression/i.test(s)) return 'Vocabulary Study — Expressions';
+    if (/preposition/i.test(s)) return 'Vocabulary Study — Prepositions';
+    if (/antonym/i.test(s)) return 'Definitions, Synonyms & Antonyms — Antonyms';
+    if (/synonym/i.test(s)) return 'Definitions, Synonyms & Antonyms — Synonyms';
+    if (/definition/i.test(s)) return 'Definitions, Synonyms & Antonyms — Definitions';
+    return s || 'Vocabulary Study';
+  }
+  function render() {
+    var body = document.getElementById('body'); body.innerHTML = '';
+    if (!ROWS) { body.appendChild(el('p', 'note', 'بنحمّل…')); return; }
+    var mine = ROWS.filter(function (r) { return +r.u === unit; });
+    if (!mine.length) { body.appendChild(el('p', 'note', 'الوحدة دي لسه مش متاحة')); return; }
+    var order = [], by = {};
+    mine.forEach(function (r) { var k = grp(r); if (!by[k]) { by[k] = []; order.push(k); } by[k].push(r); });
+    order.forEach(function (k) {
+      var list = by[k], pages = {};
+      list.forEach(function (r) { if (r.sb) pages[r.sb] = 1; });
+      var box = el('div', 'sec');
+      var h = ltr(el('h2', null, k));
+      h.appendChild(el('span', 'pg', 'ص ' + ar(Object.keys(pages).join('، '))));
+      box.appendChild(h);
+      box.appendChild(el('p', 'meta', ar(list.length) + ' سؤال · وحدة ' + ar(unit) + ' · ' + (list[0].l ? 'الدرس ' + ar(list[0].l) : '')));
+      list.forEach(function (r, i) {
+        var q = el('div', 'q');
+        q.appendChild(el('span', 'qn', ar(i + 1)));
+        q.appendChild(ltr(el('div', 'stem', r.q || '')));
+        var why = el('p', 'why', ''), picked = false;
+        (r.o || []).forEach(function (opt, j) {
+          var b = el('button', 'opt', String.fromCharCode(97 + j) + ') ' + opt);
+          b.type = 'button';
+          b.addEventListener('click', function () {
+            if (picked) return;
+            picked = true;
+            var ok = j === r.a;
+            b.classList.add(ok ? 'right' : 'wrong');
+            if (!ok) [].slice.call(q.querySelectorAll('.opt')).forEach(function (o, k2) { if (k2 === r.a) o.classList.add('right'); });
+            why.textContent = 'الإجابة: ' + (r.o[r.a] || '') + (r.why ? ' — ' + r.why : '');
+          });
+          q.appendChild(b);
+        });
+        q.appendChild(why);
+        box.appendChild(q);
+      });
+      body.appendChild(box);
+    });
+  }
+  fetch('/elmoasser-questions-sec3.json?v=' + BUILD, { cache: 'force-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      ROWS = (d || []).filter(function (r) { return WANT.test(r.section || ''); });
+      if (!ROWS.length) { document.getElementById('body').appendChild(el('p', 'note', 'مفيش محتوى')); return; }
+      var units = Object.keys(ROWS.reduce(function (m, r) { m[r.u] = 1; return m; })).sort(function (a, b) { return +a - +b; });
+      var row = document.getElementById('units'); row.innerHTML = '';
+      units.forEach(function (u, i) {
+        var b = el('button', 'chip' + (+u === unit ? ' on' : ''), 'وحدة ' + ar(u));
+        b.type = 'button';
+        b.addEventListener('click', function () {
+          unit = +u;
+          [].slice.call(row.children).forEach(function (c) { c.classList.remove('on'); });
+          b.classList.add('on'); render(); window.scrollTo(0, 0);
+        });
+        row.appendChild(b);
+      });
+      render();
+    })
+    .catch(function () { document.getElementById('body').appendChild(el('p', 'note', 'مش قدرنا نحمّل التمارين')); });
+})();
