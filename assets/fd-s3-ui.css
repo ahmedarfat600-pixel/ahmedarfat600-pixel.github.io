@@ -1,8 +1,8 @@
 /* The three shared components, in the language of the ثالثة ثانوي words card: a soft pale
    surface, a 16px radius, the 2px violet hairline and the 3px solid shadow the word cards
-   carry, and the dark rounded pill for an action. Scoped to html.fd-s3 so nothing here can
+   carry, and the dark rounded pill for an action. Scoped to body.fd-s3 so nothing here can
    touch another grade until the same components are rolled out there deliberately. */
-html.fd-s3 .hub-q{
+body.fd-s3 .hub-q{
   background:#fff;
   border:2px solid rgba(124,92,214,.16);
   border-inline-start:2px solid rgba(124,92,214,.16);
@@ -11,34 +11,34 @@ html.fd-s3 .hub-q{
   padding:12px;
   margin-bottom:12px;
 }
-html.fd-s3 .hub-qline{font-size:16px;font-weight:600;line-height:1.55;margin-bottom:10px}
+body.fd-s3 .hub-qline{font-size:16px;font-weight:600;line-height:1.55;margin-bottom:10px}
 /* an option is a row, not a bare pill: the letter sits in its own pastel disc at the start of
    the row, exactly as the platform's exercise card draws it. */
-html.fd-s3 .hub-opts{display:flex;flex-direction:column;gap:8px}
-html.fd-s3 .hub-opt{
+body.fd-s3 .hub-opts{display:flex;flex-direction:column;gap:8px}
+body.fd-s3 .hub-opt{
   display:flex;align-items:center;gap:10px;
   width:100%;min-height:48px;padding:8px 12px;
   border:2px solid #d9cdf5;border-radius:14px;background:#fff;
   font:inherit;font-size:15.5px;color:#251f21;text-align:start;cursor:pointer;
 }
-html.fd-s3 .hub-opt .fd-let{
+body.fd-s3 .hub-opt .fd-let{
   flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
   width:28px;height:28px;border-radius:999px;background:#e9defc;
   font-size:14px;font-weight:700;color:#251f21;line-height:1;
 }
-html.fd-s3 .hub-opt .fd-otext{flex:1 1 auto;min-width:0}
-html.fd-s3 .hub-opt:disabled{cursor:default}
-html.fd-s3 .hub-opt.is-right{background:#c9efdc;border-color:#2e9d6b}
-html.fd-s3 .hub-opt.is-right .fd-let{background:#2e9d6b;color:#fff}
-html.fd-s3 .hub-opt.is-wrong{background:#fcd3d6;border-color:#ed313e}
-html.fd-s3 .hub-opt.is-wrong .fd-let{background:#ed313e;color:#fff}
+body.fd-s3 .hub-opt .fd-otext{flex:1 1 auto;min-width:0}
+body.fd-s3 .hub-opt:disabled{cursor:default}
+body.fd-s3 .hub-opt.is-right{background:#c9efdc;border-color:#2e9d6b}
+body.fd-s3 .hub-opt.is-right .fd-let{background:#2e9d6b;color:#fff}
+body.fd-s3 .hub-opt.is-wrong{background:#fcd3d6;border-color:#ed313e}
+body.fd-s3 .hub-opt.is-wrong .fd-let{background:#ed313e;color:#fff}
 /* the reason line reads in the same card language, under the options */
-html.fd-s3 .hub-why{border-radius:12px;padding:8px 10px;background:#f6f1ff;margin-top:8px}
-html.dark.fd-s3 .hub-q{background:#221a35;border-color:rgba(139,107,255,.28);box-shadow:0 3px 0 rgba(0,0,0,.35)}
-html.dark.fd-s3 .hub-opt{background:#2a2140;border-color:#4a3a72;color:#f2edff}
-html.dark.fd-s3 .hub-opt .fd-let{background:#3b2f57;color:#f2edff}
-html.dark.fd-s3 .hub-opt.is-right{background:#1f4634;border-color:#4ade80}
-html.dark.fd-s3 .hub-opt.is-right .fd-let{background:#4ade80;color:#12251b}
-html.dark.fd-s3 .hub-opt.is-wrong{background:#4a2026;border-color:#f87171}
-html.dark.fd-s3 .hub-opt.is-wrong .fd-let{background:#f87171;color:#2a0f12}
-html.dark.fd-s3 .hub-why{background:#2a2140}
+body.fd-s3 .hub-why{border-radius:12px;padding:8px 10px;background:#f6f1ff;margin-top:8px}
+body.dark.fd-s3 .hub-q{background:#221a35;border-color:rgba(139,107,255,.28);box-shadow:0 3px 0 rgba(0,0,0,.35)}
+body.dark.fd-s3 .hub-opt{background:#2a2140;border-color:#4a3a72;color:#f2edff}
+body.dark.fd-s3 .hub-opt .fd-let{background:#3b2f57;color:#f2edff}
+body.dark.fd-s3 .hub-opt.is-right{background:#1f4634;border-color:#4ade80}
+body.dark.fd-s3 .hub-opt.is-right .fd-let{background:#4ade80;color:#12251b}
+body.dark.fd-s3 .hub-opt.is-wrong{background:#4a2026;border-color:#f87171}
+body.dark.fd-s3 .hub-opt.is-wrong .fd-let{background:#f87171;color:#2a0f12}
+body.dark.fd-s3 .hub-why{background:#2a2140}
