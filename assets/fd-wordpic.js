@@ -71,7 +71,7 @@
   function setSrc(im, src) {
     im.onerror = function () {
       var n = +(im.dataset.fdwpTry || 0);
-      if (n < 2) {
+      if (n < 3) {
         im.dataset.fdwpTry = String(n + 1);
         var again = src + (n ? '?r=' + (n + 1) : '');
         setTimeout(function () { try { im.src = again; } catch (e) {} }, 500 * (n + 1));
@@ -79,7 +79,10 @@
       }
       im.onerror = null;
       im.removeAttribute('src');
-      im.style.display = 'none';
+      /* the box stays: hiding the image outright collapsed the card and pulled the listen pill
+         out past its lower edge, so a word without a picture now keeps the same slot as one
+         with a picture and the row's cards stay level */
+      im.style.visibility = 'hidden';
       im.dataset.fdwpfail = '1';
     };
     if (!im.dataset.fdwpTry) im.dataset.fdwpTry = '0';

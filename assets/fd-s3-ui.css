@@ -70,3 +70,13 @@ body.fd-s3 .hub-fb.ok{background:#e4f7ec !important}
 body.fd-s3 .hub-fb.no{background:#fdeef0 !important}
 body.dark.fd-s3 .hub-sheet, body.dark.fd-s3 .hub-sec{background:#221a35 !important}
 body.dark.fd-s3 .hub-fb{background:#2a2140 !important}
+
+/* The word card holds its picture slot and its listen pill whatever the picture does. A word
+   whose emoji has not arrived yet - or that has no honest emoji - keeps the same card height as
+   the card beside it, and the pill stays inside the card instead of crossing its lower edge. */
+body.fd-s3 .hub-cards{grid-template-columns:repeat(2,minmax(0,1fr)) !important;align-items:stretch !important}
+body.fd-s3 .hub-card{display:flex !important;flex-direction:column !important;height:auto !important;overflow:visible !important;gap:6px !important}
+body.fd-s3 .hub-card-face{flex:1 1 auto !important;height:auto !important;display:flex !important;flex-direction:column !important;align-items:center !important;justify-content:center !important}
+body.fd-s3 .hub-card .hub-em{width:64px !important;height:64px !important;min-width:64px !important;min-height:64px !important;object-fit:contain !important;flex:0 0 auto !important;margin:0 auto 4px !important}
+body.fd-s3 .hub-card .hub-em:not([src]){visibility:hidden !important}
+body.fd-s3 .hub-card .hub-listen{flex:0 0 auto !important;margin-top:auto !important;width:100% !important;min-height:40px !important}

@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=3';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=5';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -119,12 +119,17 @@
         b.textContent = 'اسمع';
         return;
       }
-      if (url) { b.disabled = false; b.textContent = 'اسمع'; }
-      else { b.disabled = true; b.textContent = 'قيد التسجيل'; }
+      /* a word either has its recorded clip or shows no control at all - the old placeholder
+         said «قيد التسجيل», which reads as if the card were recording, and a pupil pressed it
+         and got nothing. Never a dead button, never a recording label on a card. */
+      if (url) { b.disabled = false; b.hidden = false; b.textContent = 'اسمع'; }
+      else { b.disabled = true; b.hidden = true; b.textContent = 'اسمع'; }
     });
   }
   function listenBtn(kind, slug, word) {
-    var b = el('button', 'hub-listen fd-sec3-listen', kind === 'passage' ? 'اسمع' : 'قيد التسجيل');
+    var b = el('button', 'hub-listen fd-sec3-listen', 'اسمع');
+    /* until the index says otherwise there is no clip, so the pill stays out of sight */
+    if (kind === 'word') { b.hidden = true; }
     b.type = 'button';
     b.setAttribute('data-kind', kind);
     b.setAttribute('data-slug', slug);
@@ -143,14 +148,14 @@
     b.addEventListener('click', function () {
       if (b.disabled) return;
       var use = pickUrl(b, kind === 'word' ? WAUD : PAUD);
-      if (!use) { b.disabled = true; b.textContent = 'قيد التسجيل'; return; }
+      if (!use) { b.disabled = true; b.hidden = true; b.textContent = 'اسمع'; return; }
       if (!au || b.getAttribute('data-playing') !== use) {
         b.setAttribute('data-playing', use);
         au = new Audio(use);
         au.addEventListener('ended', function () { b.textContent = 'اسمع'; });
-        au.addEventListener('error', function () { b.disabled = true; b.textContent = 'قيد التسجيل'; });
+        au.addEventListener('error', function () { b.disabled = true; b.hidden = true; b.textContent = 'اسمع'; });
       }
-      if (au.paused) { au.play().catch(function () { b.disabled = true; b.textContent = 'قيد التسجيل'; }); b.textContent = 'إيقاف'; }
+      if (au.paused) { au.play().catch(function () { b.disabled = true; b.hidden = true; b.textContent = 'اسمع'; }); b.textContent = 'إيقاف'; }
       else { au.pause(); au.currentTime = 0; b.textContent = 'اسمع'; }
     });
     return b;
@@ -627,6 +632,9 @@
       var front = el('span');
       var im = document.createElement('img');
       im.className = 'hub-em'; im.alt = ''; im.draggable = false;
+      /* the picture slot exists before the emoji does, so a card whose emoji is still
+         loading (or has none) keeps the same height as the card beside it */
+      im.width = 64; im.height = 64;
       front.appendChild(im);
       front.appendChild(document.createElement('br'));
       var w = document.createElement('bdi');
