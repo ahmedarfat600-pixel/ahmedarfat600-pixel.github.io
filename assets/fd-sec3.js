@@ -30,7 +30,7 @@
   (function ui(){
     try{
       if (isSec3()) document.body.classList.add('fd-s3');
-      var HREF='/assets/fd-s3-ui.css?v=26';
+      var HREF='/assets/fd-s3-ui.css?v=27';
       var l=document.getElementById('fd-s3-ui');
       if(!l){
         l=document.createElement('link');
@@ -937,6 +937,7 @@
                       stem.dir = 'ltr';
                       row.appendChild(stem);
                       var opts = el('div', 'fd-s3-opts');
+                      opts.dir = 'ltr';   /* a, b, c, d read in the book's order, not mirrored */
                       ['a', 'b', 'c', 'd'].forEach(function (k) {
                         var v = it.options && it.options[k];
                         if (v == null || v === '') return;
