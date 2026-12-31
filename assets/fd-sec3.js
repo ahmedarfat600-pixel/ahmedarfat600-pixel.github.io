@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=12';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=13';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -249,13 +249,14 @@
        dislikes. It flips to '#/sec3/book' the moment the in-app screen draws the questions. */
     ['moasser', '#/sec3/book', 'كتاب المعاصر'],
     ['passages', '#/sec3/passages', 'قطع'],
-    ['words', '#/sec3/words', 'كلمات']];
+    ['words', '#/sec3/words', 'كلمات'],
+    ['games', '#/sec3/games', 'الألعاب']];
   var TERM_KEY = 'faslna-s3-term';
 
   function subKey() {
     var r = route();
     if (r[1] === 'book') return 'moasser';
-    return (r[1] === 'passages' || r[1] === 'words') ? r[1] : 'ministry';
+    return (r[1] === 'passages' || r[1] === 'words' || r[1] === 'games') ? r[1] : 'ministry';
   }
 
   /* kept in step with the route on every pass; the anchors are the app's own subnav markup, so
@@ -304,6 +305,44 @@
      for the written exercises. Nothing is graded against an answer the book did not print: a
      question is marked against its own key (the Al-Moasser answer), and a written exercise
      reveals the model answer the platform wrote, labelled as ours. */
+  /* ---- ألعاب ثالثة ثانوي ---------------------------------------------------------------
+     The same eleven games the other grades open, with 3ث's own words behind them: each tile is
+     a plain link into the game with ?g=sec3, which is the same door أولى إعدادي uses. Nothing
+     in a game is restyled or rebuilt here. */
+  var S3_GAMES = [
+    ['word-sort', 'صنّف الكلمة'], ['match-pairs', 'وصل الكلمتين'], ['flying-words', 'كلمات بتطير'],
+    ['survival', 'نجاة الكلمات'], ['boss-battle', 'معركة الزعيم'], ['millionaire', 'من سيربح المليون'],
+    ['race', 'سباق العربيات'], ['word-order', 'رتّب الجملة'], ['listen-type', 'اسمع واكتب'],
+    ['letters', 'تحدي الحروف'], ['3d', 'غرفة الكلمات 3D']
+  ];
+  function gamesView(card) {
+    var old = document.getElementById('fd-sec3');
+    if (old && old.getAttribute('data-view') === 'games') return;
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    var sec = el('section', 'fgroup');
+    sec.id = 'fd-sec3';
+    sec.setAttribute('data-view', 'games');
+    sec.appendChild(el('div', 'fgroup-label', 'ثالثة ثانوي عام'));
+    sec.appendChild(el('h2', 'fd-clay fd-clay--grade', 'الألعاب — ثالثة ثانوي عام'));
+    var para = el('p', 'fpara', 'كل ألعاب المنصة بكلمات ثالثة ثانوي: ' + ar(S3_GAMES.length) + ' لعبة');
+    sec.appendChild(para);
+    var tiles = el('div', 'hub-tiles');
+    S3_GAMES.forEach(function (g, i) {
+      var a = document.createElement('a');
+      a.className = 'hub-tile ' + ['hub-teal', 'hub-orange', 'hub-purple', 'hub-blue'][i % 4];
+      a.href = '/games/' + g[0] + '/?g=sec3';
+      var st = el('strong', null, g[1]);
+      var sp = el('span', null, 'ثالثة ثانوي');
+      a.appendChild(st); a.appendChild(sp);
+      tiles.appendChild(a);
+    });
+    sec.appendChild(tiles);
+    var nav = card.querySelector('.hub-nav');
+    if (nav && nav.parentNode === card) card.insertBefore(sec, nav.nextSibling);
+    else card.appendChild(sec);
+    hideExtras(card, sec);
+  }
+
   function bookView(card) {
     var old = document.getElementById('fd-sec3');
     if (old && old.getAttribute('data-view') === 'book') return;
@@ -499,6 +538,12 @@
     /* the book is the app's own screen, inside the app: on #/sec3/book the app draws it and
        this layer keeps its hands off, so the tab behaves exactly like the other grades' book
        tab instead of dropping the pupil onto a separate page. */
+    if (route()[1] === 'games') {
+      var cardG = host.querySelector('.fcard') || host;
+      syncSubnav(cardG);
+      gamesView(cardG);
+      return;
+    }
     if (route()[1] === 'book') {
       var card0 = host.querySelector('.fcard') || host;
       syncSubnav(card0);

@@ -11,7 +11,7 @@
   var m = /[?&]g=([a-z0-9]+)/i.exec(location.search || '');
   if (!m) return;                       // no grade asked for: nothing happens at all
   var want = m[1].toLowerCase();
-  var NAMES = {prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سنة ستة ابتدائي',prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي'};
+  var NAMES = {prim1:'أولى ابتدائي',prim2:'تانية ابتدائي',prim3:'تالتة ابتدائي',prim4:'رابعة ابتدائي',prim5:'خامسة ابتدائي',prim6:'سنة ستة ابتدائي',prep1:'أولى إعدادي',prep2:'تانية إعدادي',prep3:'تالتة إعدادي',sec3:'ثالثة ثانوي'};
   var label = NAMES[want];
   if (!label) return;
   var step = 0, tries = 0;
