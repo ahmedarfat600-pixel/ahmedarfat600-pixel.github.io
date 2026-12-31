@@ -28,7 +28,7 @@
       if (isSec3()) document.body.classList.add('fd-s3');
       if(!document.getElementById('fd-s3-ui')){
         var l=document.createElement('link');
-        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=10';
+        l.id='fd-s3-ui'; l.rel='stylesheet'; l.href='/assets/fd-s3-ui.css?v=11';
         document.head.appendChild(l);
       }
     }catch(e){}
@@ -399,17 +399,20 @@
       (r.o || []).forEach(function (txt, i) {
         var b = el('button', 'hub-opt');
         b.type = 'button';
-        var d = el('span', 'fd-disc', String.fromCharCode(65 + i));
+        /* the letter lives in the row's own disc (.fd-let), the same one the ministry screen
+           uses - one letter, once, never a second copy beside the text */
+        b.appendChild(el('span', 'fd-let', String.fromCharCode(65 + i)));
         var t = document.createElement('bdi');
         t.dir = 'ltr';
+        t.className = 'fd-otext';
         t.textContent = String(txt);
-        b.appendChild(d); b.appendChild(t);
+        b.appendChild(t);
         b.addEventListener('click', function () {
           if (wrap.getAttribute('data-done')) return;
           wrap.setAttribute('data-done', '1');
           [].slice.call(opts.children).forEach(function (c, j) {
-            if (j === +r.a) c.className = 'hub-opt ok';
-            else if (j === i) c.className = 'hub-opt no';
+            if (j === +r.a) c.className = 'hub-opt is-right';
+            else if (j === i) c.className = 'hub-opt is-wrong';
             c.disabled = true;
           });
           var fb = el('div', 'hub-fb ' + (i === +r.a ? 'ok' : 'no'));
