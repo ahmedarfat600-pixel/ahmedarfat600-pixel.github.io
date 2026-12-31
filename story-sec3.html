@@ -16,6 +16,9 @@ body{min-height:100dvh}
 .hdr .sp{flex:1}
 .iconbtn{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:15px;background:var(--card);box-shadow:0 4px 0 rgba(108,75,216,.12);color:var(--purple);text-decoration:none;font-size:20px}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--purple);color:#fff;font-size:14px;align-self:center;box-shadow:0 4px 0 var(--purple-d)}
+.regsw{display:flex;justify-content:center;gap:6px;padding:2px 0 4px}
+.regsw button{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 18px;font-size:13px;font-family:'CairoAr',system-ui,sans-serif}
+.regsw button.on{background:var(--purple);border-color:var(--purple);color:#fff}
 .chaps{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
 .chaps::-webkit-scrollbar{display:none}
 .chaps button{flex:0 0 auto;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:800}
@@ -56,6 +59,9 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     <span class="ctr" id="chlab"></span>
   </div>
   <div class="pill" id="novel">الرواية</div>
+  <div class="regsw" id="regsw" role="group" aria-label="نوع العربية">
+    <button type="button" data-r="ar">فصحى</button><button type="button" data-r="eg">عامية</button>
+  </div>
   <div class="chaps" id="chaps"></div>
   <h1 id="chtitle"></h1>
   <div id="vid"></div>
@@ -72,6 +78,14 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
   var AR='\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669';
   function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]})}
   var B=[], P={}, TITLE={}, TR={}, VER='', i=0;
+  /* two Arabic registers on the same blocks: فصحى from the translation file, عامية from ar_eg
+     on the block itself. Only the Arabic changes; English, pictures, counters and video never do. */
+  var REG=(function(){try{return localStorage.getItem('fd_story_reg')==='eg'?'eg':'ar'}catch(e){return 'ar'}})();
+  function regAr(b){ var eg=b&&b.ar_eg; return (REG==='eg'&&eg)?eg:(TR[b.id]||''); }
+  function paintReg(){
+    var bs=document.querySelectorAll('#regsw button');
+    for(var k=0;k<bs.length;k++) bs[k].className=(bs[k].getAttribute('data-r')===REG)?'on':'';
+  }
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
   /* the book agent's own beat labels ("(second beat)", "(opening)") are not the book's words:
      they are never printed, and a block whose heading is nothing but a label gets no heading line. */
@@ -172,7 +186,7 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     if(chars.length) host.appendChild(chips(chars));
     var en=el('div','en',b.text||''); en.setAttribute('data-fd-nolatin',''); host.appendChild(en);
     var ab=el('div','ar-box');
-    if(TR[b.id]) ab.textContent=TR[b.id];
+    if(regAr(b)) ab.textContent=regAr(b);
     else ab.appendChild(el('div',null,'\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0633\u0647 \u0645\u0634 \u0645\u0648\u0635\u0648\u0644\u0629'));
     host.appendChild(ab);
     if(i===B.length-1){
@@ -222,6 +236,11 @@ h1{font-size:19px;line-height:1.3;margin:2px 0 0;color:var(--title);text-align:c
     if(m){ var id=decodeURIComponent(m[1]); var k=B.findIndex(function(b){return b.id===id}); if(k>=0)return go(k); }
     var mc=/[?&]c=(\d+)/.exec(location.search||''), ms=/[?&]s=(\d+)/.exec(location.search||'');
     jumpTo(mc?+mc[1]:1, ms?+ms[1]:null);
+    var sw=document.getElementById('regsw');
+    [].slice.call(sw.querySelectorAll('button')).forEach(function(btn){
+      btn.onclick=function(){ var r=btn.getAttribute('data-r'); if(r===REG) return; REG=r; try{localStorage.setItem('fd_story_reg',REG)}catch(e){} paintReg(); render(); };
+    });
+    paintReg();
     document.getElementById('prev').onclick=function(){go(i-1)};
     document.getElementById('next').onclick=function(){go(i+1)};
   }).catch(function(){ document.getElementById('scene').appendChild(el('div','miss','\u0645\u0634 \u0642\u062f\u0631\u0646\u0627 \u0646\u062d\u0645\u0644 \u0627\u0644\u0641\u0635\u0648\u0644')); });
