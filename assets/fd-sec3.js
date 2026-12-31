@@ -907,7 +907,8 @@
                   var grid = el('div', 'hub-cards');
                   S.entries.forEach(function (e) {
                     var sp = splitPos(e[0]);
-                    grid.appendChild(wordCard({ word: sp.word, pos: sp.pos, ar: e[1] || '', def: e[2] || '', sb: S.page || '' }, 'all'));
+                    grid.appendChild(wordCard({ word: sp.word, pos: sp.pos, ar: e[1] || '', def: e[2] || '',
+                      alts: e[3] || '', altsAr: e[4] || '', sb: S.page || '' }, 'all'));
                   });
                   host.appendChild(grid);
                 });
@@ -1275,6 +1276,22 @@
         mean.dir = 'rtl';
         mean.style.cssText = 'display:inline-block;margin-top:2px;font-size:12px;opacity:.85';
         front.appendChild(mean);
+      }
+      /* what the book prints beside the word - its synonyms or its opposite - kept quiet
+         under the Arabic so it does not compete with the word itself */
+      var alts = String(r.alts || '').trim();
+      if (alts) {
+        var alt = el('span', 'hub-alts', '≈ ' + alts);
+        alt.dir = 'ltr';
+        alt.style.cssText = 'display:block;margin-top:3px;font-size:11px;line-height:1.3;opacity:.62';
+        front.appendChild(alt);
+        var aar = String(r.altsAr || '').trim();
+        if (aar) {
+          var aa = el('span', 'hub-alts-ar', aar);
+          aa.dir = 'rtl';
+          aa.style.cssText = 'display:block;font-size:11px;line-height:1.3;opacity:.5';
+          front.appendChild(aa);
+        }
       }
       var back = el('span');
       back.textContent = r.def || r.ar || String(r.word || '');

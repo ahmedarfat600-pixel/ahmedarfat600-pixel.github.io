@@ -78,15 +78,26 @@
         return;
       }
       im.onerror = null;
-      im.removeAttribute('src');
-      /* the box stays: hiding the image outright collapsed the card and pulled the listen pill
-         out past its lower edge, so a word without a picture now keeps the same slot as one
-         with a picture and the row's cards stay level */
-      im.style.visibility = 'hidden';
       im.dataset.fdwpfail = '1';
+      blank(im);
     };
     if (!im.dataset.fdwpTry) im.dataset.fdwpTry = '0';
     im.src = src;
+  }
+  /* a word the map has no honest picture for gets a small neutral glyph instead of a tall empty
+     frame: a deliberate mark reads better than a hole, and a wrong picture would teach a wrong
+     meaning. The slot shrinks, so the card does not reserve space for a picture that is not
+     coming. */
+  var BLANK = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="3" fill="none" stroke="#8b93a7" stroke-width="1.4"/><path d="M8 10h8M8 14h5" stroke="#8b93a7" stroke-width="1.4" stroke-linecap="round"/></svg>');
+  function blank(im) {
+    if (im.dataset.fdwpblank === '1') return;
+    im.dataset.fdwpblank = '1';
+    im.onerror = null;
+    im.src = BLANK;
+    im.style.width = '26px'; im.style.height = '26px';
+    im.style.opacity = '.5'; im.style.visibility = '';
+    im.classList.add('fdwp-blank');
   }
   function fill() {
     if (!icons) return;
@@ -101,7 +112,7 @@
       if (el.dataset.fdwp === 'none') continue;
       if (im.dataset.fdwpfail) { im.dataset.fdwpfail = ''; im.dataset.fdwpTry = '0'; }
       var src = srcFor(String(el.textContent || '').trim());
-      if (!src) { el.dataset.fdwp = 'none'; continue; }
+      if (!src) { el.dataset.fdwp = 'none'; blank(im); continue; }
       setSrc(im, src);
       im.style.removeProperty('display');
       im.classList.add('fdwp-img');
