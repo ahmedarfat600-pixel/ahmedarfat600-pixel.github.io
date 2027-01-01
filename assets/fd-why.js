@@ -39,7 +39,10 @@
   function optSig(list) {
     if (!list || !list.length) return '';
     return list.map(function (o) {
-      return norm(String(o == null ? '' : o)).replace(/^[a-e]\s+/, '');
+      /* the screen prints each option with its own letter («c. -er»); the file holds the text
+         alone. The letter goes before norm(), because norm() strips a leading dash but not a
+         leading "c." - and the dash has to survive on both sides to compare equal. */
+      return norm(String(o == null ? '' : o).replace(/^\s*[a-eA-E]\s*[).]\s+/, ''));
     }).filter(Boolean).sort().join('|');
   }
   /* a printed page number as plain Latin digits: the file holds "37", the card prints «صفحة ٣٧» */
@@ -90,7 +93,7 @@
     if (PENDING[g]) return PENDING[g];
     var map = {}, files = FILES[g] || [];
     PENDING[g] = Promise.all(files.map(function (f) {
-      return fetch('/' + f + '?v=why8', { cache: 'force-cache' })
+      return fetch('/' + f + '?v=why9', { cache: 'force-cache' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     })).then(function (list) {
