@@ -57,7 +57,7 @@
       }
       i = j;
     }
-    return out;
+    return out.replace(/\n/g, '<br>');
   }
   function arDigits(n) {
     return String(n == null ? '' : n).replace(/[0-9]/g, function (d) {
@@ -164,7 +164,7 @@
       var d = document.createElement('div');
       d.className = 'fd-why';
       d.dir = 'rtl';
-      d.style.cssText = 'margin-top:8px;padding:8px 10px;border-radius:12px;background:#f6f1ff;font-size:14px;line-height:1.7;text-align:right';
+      d.style.cssText = 'margin-top:8px;padding:8px 10px;border-radius:12px;background:#f6f1ff;font-size:14px;line-height:1.7;text-align:right;word-break:normal;overflow-wrap:break-word;hyphens:none;unicode-bidi:isolate';
       /* On رابعة the answer is the book's own key, so the answer is not ours to label - the
          explanation is. The label sits above the reason and carries the printed page. */
       if (g === 'prim4') {
