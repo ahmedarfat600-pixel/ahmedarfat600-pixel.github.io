@@ -260,6 +260,7 @@
   loadManifest('/word-photos-manifest-prep3-illustrations.json', 'prep3', false);
   loadManifest('/word-photos-manifest-prim6-illustrations.json', 'prim6', false);
   loadManifest('/word-photos-manifest-prim4-illustrations.json', 'prim4', false);
+  loadManifest('/word-photos-manifest-prim5-illustrations.json', 'prim5', false);
   fetch('/word-icons.json?v=10', { cache: 'reload' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
