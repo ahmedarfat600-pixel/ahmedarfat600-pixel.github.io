@@ -20,14 +20,42 @@ self.skipWaiting()})())});
    update, and a failure here costs nothing because every play caches what it fetched */
 function warmAudio(){return (async()=>{await SYNC;const c=await caches.open(C);
 try{const list=await (await fetch('/audio-list.json',{cache:'reload'})).json();await addAllF(c,list.map(u=>'/audio/'+u))}catch(_){}
-try{const list=await (await fetch('/words-list.json',{cache:'reload'})).json();await addAllF(c,list.map(u=>'/words/'+u+'.mp3'))}catch(_){}})()}
+try{await addAllF(c,['/assets/word-sprites/words-index.json','/assets/word-sprites/peer-index.json'])}catch(_){}})()}
 async function warmVideos(){await SYNC;const c=await caches.open(C);for(const v of VIDS){for(const ext of ['jpg','mp4']){const u='/videos/'+v+'.'+ext;if(!(await caches.match(u))){try{const r=await fetch(u);if(r.status===200)await c.put(u,r)}catch(_){}}}}}
 async function prune(){await SYNC;try{const ks=await caches.keys();const nc=await caches.open(C);const have=new Set((await nc.keys()).map(r=>new URL(r.url).pathname));for(const k of ks){if(k===C||k==='fasluna-peer')continue;if(!/^fasluna-v\d+$/.test(k)){await caches.delete(k);continue}const oc=await caches.open(k);const rs=await oc.keys();let keep=0;for(const r of rs){const p=new URL(r.url).pathname;if(!have.has(p)&&!/^\/assets\/main-/.test(p)&&p!=='/'&&p!=='/index.html')keep++;else await oc.delete(r)}if(!keep)await caches.delete(k)}}catch(_){}}
 self.addEventListener('activate',e=>{e.waitUntil(prune().then(()=>self.clients.claim()).then(()=>warmVideos()).then(()=>{setTimeout(()=>{warmAudio()},4000)}))});
 async function vid(r,u){const m=await caches.match(u);if(!m)return fetch(r);const b=await m.blob();const h=r.headers.get('range');if(!h)return new Response(b,{status:200,headers:{'Content-Type':'video/mp4','Content-Length':b.size,'Accept-Ranges':'bytes'}});const x=/bytes=(\d*)-(\d*)/.exec(h);const s=x[1]?+x[1]:0;let en=x[2]?+x[2]:b.size-1;if(en>=b.size)en=b.size-1;return new Response(b.slice(s,en+1),{status:206,headers:{'Content-Type':'video/mp4','Content-Range':'bytes '+s+'-'+en+'/'+b.size,'Content-Length':en-s+1,'Accept-Ranges':'bytes'}})}
+
+/* v695: word and peer recordings live packed in sprite files (assets/word-sprites) instead of one
+   mp3 per word, so the deploy stays under the host's file limit. This handler answers the same
+   /words/<slug>.mp3 URLs the app already asks for by cutting the clip out of its sprite, so no
+   page or bundle has to change. Missing clips fall back to the old file path, then to TTS. */
+const WIDX={};
+function wjson(u){return fetch(u,{cache:'force-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)}
+async function sliceClip(path,idxUrl){
+  const base='/assets/word-sprites/';
+  const slug=decodeURIComponent(path.replace(/^\/[a-z-]+\//,'').replace(/\.mp3$/,''));
+  try{
+    const idx=WIDX[idxUrl]||(WIDX[idxUrl]=await wjson(idxUrl));
+    const sp=idx&&idx[slug];
+    if(!sp)return fetch(path);
+    const murl=base+sp.replace(/\.mp3$/,'.json');
+    const man=WIDX[murl]||(WIDX[murl]=await wjson(murl));
+    const c=man&&man.clips&&man.clips[slug];
+    if(!c)return fetch(path);
+    const r=await fetch(base+sp,{headers:{Range:'bytes='+c[0]+'-'+(c[1]-1)}});
+    let blob;
+    if(r.status===206){blob=await r.blob()}
+    else{const ab=await r.arrayBuffer();blob=new Blob([ab.slice(c[0],c[1])],{type:'audio/mpeg'})}
+    return new Response(blob,{status:200,headers:{'Content-Type':'audio/mpeg','Content-Length':String(blob.size),'Accept-Ranges':'bytes'}});
+  }catch(_){return fetch(path)}
+}
+
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.location.origin))return;
 const u=new URL(r.url);if(u.pathname.startsWith('/__/'))return;
 if(u.pathname.startsWith('/videos/')&&u.pathname.endsWith('.mp4')){e.respondWith(vid(r,u.pathname));return}
+if(u.pathname.startsWith('/words/')&&u.pathname.endsWith('.mp3')){e.respondWith(sliceClip(u.pathname,'/assets/word-sprites/words-index.json'));return}
+if(u.pathname.startsWith('/peer-audio/')&&u.pathname.endsWith('.mp3')){e.respondWith(sliceClip(u.pathname,'/assets/word-sprites/peer-index.json'));return}
 if(u.pathname.startsWith('/peer-audio/')||u.pathname.startsWith('/peer/')){e.respondWith(caches.open('fasluna-peer').then(c=>c.match(u.pathname)).then(m=>m||fetch(r)));return}
 if(u.pathname.startsWith('/audio/')||u.pathname.startsWith('/words/')||u.pathname.startsWith('/assets/')||u.pathname.startsWith('/videos/')){const k=u.pathname.startsWith('/assets/')?u.pathname+u.search:u.pathname;e.respondWith((async()=>{await SYNC;const c=await caches.open(C);const m=await c.match(k)||await c.match(u.pathname);if(m)return m;try{const res=await fetch(r);if(res.status===200)c.put(k,res.clone());return res}catch(err){const any=await caches.match(k)||await caches.match(u.pathname);if(any)return any;throw err}})());return}
 /* a page is fetched past the HTTP cache, so a pupil never runs yesterday's HTML after a deploy;
