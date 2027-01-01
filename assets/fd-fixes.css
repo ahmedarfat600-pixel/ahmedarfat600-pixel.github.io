@@ -29,3 +29,5 @@ html:not(.dark) .fclosing *{color:#453c52!important}
 .fd-unit-w .fd-fix-btn{margin:0;padding:6px 12px}
 .fd-unit-why{margin-top:6px;font-size:14px}
 #fd-unit-panel h4{margin:12px 0 4px}
+/* v707: the parent card sits above the app's sticky top bar; give it room so its title is not clipped */
+#fd-parent-card{margin-top:56px}
