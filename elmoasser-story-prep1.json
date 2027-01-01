@@ -1,0 +1,33 @@
+{
+  "_source": "El-Moasser Prep 1 - 2027 T1, the book's own 'Text of chapter N' pages",
+  "_note": "The story text exactly as the book prints it. Footnote superscripts (1)(2)... and the small question markers 1 2 are glossary/question references, not story words, so they are not carried into the text. Chapters are added one at a time as their printed pages are read; a chapter that is not read yet is absent here rather than guessed.",
+  "book": "El-Moasser Prep 1 - 2027 T1",
+  "story": "The Magic Classroom",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "The First Challenge",
+      "printed_page": 315,
+      "sb_pages": "20 & 21",
+      "source_page_kind": "Text of chapter 1",
+      "paragraphs": [
+        "In a cheerful village school, the children loved discovering new things. One day, their teacher, Mr. Adam, made an exciting announcement. \"Next week, we will enter the Magic Classroom,\" he said. \"To succeed, you need to show responsibility and work together.\"",
+        "The children were curious and excited. When the day came, they walked through a glowing door and found themselves in a room filled with floating puzzles, shining books, and magical clues. On the wall, a message read: \"Only those who collaborate and stay curious can unlock the mysteries.\"",
+        "Sara, who was always eager to learn, said, \"Let's think carefully and help each other.\" Omar, who sometimes felt shy, looked nervous. Zain, calm and kind, encouraged him, \"We'll do it together.\"",
+        "Their first challenge was a locked box. They shared ideas and solved the challenge by working as a team. As the box clicked open, a bright light appeared, and a new challenge was waiting. They smiled, ready for whatever came next."
+      ],
+      "glossary": [
+        { "word": "announcement", "ar": "إعلان" },
+        { "word": "responsibility", "ar": "مسؤولية" },
+        { "word": "puzzles", "ar": "ألغاز" },
+        { "word": "clues", "ar": "أدلة" },
+        { "word": "mysteries", "ar": "مجهولة/أسرار" },
+        { "word": "encouraged", "ar": "شجع" }
+      ],
+      "suggested_questions": [
+        "What announcement did Mr. Adam make?",
+        "What helped the children solve the first challenge?"
+      ]
+    }
+  ]
+}
