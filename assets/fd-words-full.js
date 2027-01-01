@@ -7,12 +7,12 @@
   'use strict';
   var AR = '٠١٢٣٤٥٦٧٨٩';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
-  function stripPos(w) { return String(w || '').replace(/\s*\([^)]*\)\s*$/, '').trim(); }
+  function stripPos(w) { return String(w || '').replace(/\s*\([^)]*\)\s*$/, '').replace(/\s*=\s*.*$/, '').trim(); }
   function key(w) { return stripPos(w).toLowerCase(); }
   var FILES = {
     prim1: '/words-prim1.json', prim2: '/words-prim2.json', prim3: '/words-prim3.json',
     prim4: '/words-prim4.json', prim5: '/words-prim5.json', prim6: '/words-prim6.json',
-    prep1: '/words-prep1.json', prep2: '/words-prep2.json', prep3: '/words-prep3.json',
+    prep1: '/words-prep1.json?v=686', prep2: '/words-prep2.json?v=686', prep3: '/words-prep3.json?v=686',
     sec3: '/elmoasser-words-sec3.json?v=7'
   };
   function say(t) {
