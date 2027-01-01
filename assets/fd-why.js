@@ -74,7 +74,7 @@
     if (PENDING[g]) return PENDING[g];
     var map = {}, files = FILES[g] || [];
     PENDING[g] = Promise.all(files.map(function (f) {
-      return fetch('/' + f + '?v=why6', { cache: 'force-cache' })
+      return fetch('/' + f + '?v=why7', { cache: 'force-cache' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     })).then(function (list) {
