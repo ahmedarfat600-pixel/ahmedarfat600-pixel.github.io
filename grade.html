@@ -19,8 +19,8 @@ header a{font-size:13px;font-weight:700;text-decoration:none;color:var(--acc);wh
 .card span{display:block;color:var(--mut);font-size:14px;margin-top:2px}
 .note{color:var(--mut);font-size:13px;margin-top:14px}
 </style>
-<link rel="stylesheet" href="/assets/fd-modern.css?v=697">
-<script src="/assets/fd-tts.js?v=697"></script><script src="/assets/fd-modern.js?v=697" defer></script>
+<link rel="stylesheet" href="/assets/fd-modern.css?v=698">
+<script src="/assets/fd-tts.js?v=698"></script><script src="/assets/fd-modern.js?v=698" defer></script>
 </head><body>
 <header><h1 id="t">كلمات الصف</h1><a href="/index.html#/hub">كل الصفوف</a></header>
 <div class="sum" id="sum">بيحمّل…</div>
@@ -35,7 +35,7 @@ document.title='كلمات '+NAMES[G]+' · فصلنا';
 document.getElementById('t').textContent='كلمات '+NAMES[G];
 function speak(t){if(window.fdSay&&window.fdSay(t))return;try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 var rows=[],unit='all';
-fetch('/words-'+G+'.json?v=697').then(function(r){return r.json()}).then(function(d){
+fetch('/words-'+G+'.json?v=698').then(function(r){return r.json()}).then(function(d){
   rows=(Array.isArray(d)?d:(d.words||[])).filter(function(w){return w&&w.en});var _k={};rows=rows.filter(function(w){var k=String(w.en).replace(/\s*\([^)]*\)\s*/g,'').replace(/\s*=\s*.*$/,'').trim().toLowerCase();if(!k||_k[k])return false;_k[k]=1;return true});
   var per={};rows.forEach(function(w){var u=String(w.u==null?'0':w.u);per[u]=(per[u]||0)+1});
   var units=Object.keys(per).filter(function(u){return u!=='0'&&u!=='null'}).sort(function(a,b){return a-b});
