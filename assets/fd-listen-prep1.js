@@ -3,10 +3,13 @@
    إضافة فقط — مفيش أي حاجة بتتشال. */
 (function () {
   var NOTE = 'سؤال سماعي — الصوت مش متاح لسه';
+  var KEYS = null;
+  function norm(s) { return (s || '').replace(/\s+/g, ' ').trim().slice(0, 80); }
   function isListen(item) {
+    if (!KEYS) return false;
     var b = item.querySelector('.q bdi');
     var t = b ? b.textContent : item.textContent;
-    return /^\s*Listen\b/i.test(t);
+    return KEYS.indexOf(norm(t)) !== -1;
   }
   function ungraded(item) {
     var badge = item.querySelector('.badge');
@@ -31,6 +34,15 @@
       else it.appendChild(note);
     }
   }
+  function loadKeys(cb) {
+    var m = /[?&]g=([^&]+)/.exec(location.search || '');
+    if (!m || m[1] !== 'prep1') return;
+    var v = (window.__BUILD__ || (document.querySelector('script[src*="fd-listen-prep1"]') || {}).src || '').replace(/.*[?&]v=/, '') || Date.now();
+    fetch('/elmoasser-listen-prep1.json?v=' + v, { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { KEYS = (d && d.keys) || []; cb(); })
+      .catch(function () { KEYS = []; });
+  }
   function boot() {
     paint();
     var out = document.getElementById('out');
@@ -38,6 +50,7 @@
       new MutationObserver(function () { paint(); }).observe(out, { childList: true, subtree: true });
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
-  else boot();
+  function start() { loadKeys(boot); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
 })();
