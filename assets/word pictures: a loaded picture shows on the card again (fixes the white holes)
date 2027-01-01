@@ -206,6 +206,27 @@
     var card = im.closest ? im.closest('.hub-card') : null;
     if (card) card.classList.add('fdwp-nopic');
   }
+  /* A card draws its picture hidden: the element that asked for the image shows it again on the
+     image's load event. When the file is already in the browser cache that event can fire before
+     the handler is attached, and the card stays a white hole with only the word under it. So any
+     picture that really is there gets shown here, whatever put it in the card. */
+  function revealOne(im) {
+    if (!im || im.dataset.fdwpblank === '1') return;
+    if (im.complete && im.naturalWidth > 0) { im.style.removeProperty('display'); return; }
+    if (im.dataset.fdwpwatch === '1') return;
+    im.dataset.fdwpwatch = '1';
+    im.addEventListener('load', function () {
+      if (im.dataset.fdwpblank !== '1' && im.naturalWidth > 0) im.style.removeProperty('display');
+    });
+  }
+  function revealAll() {
+    var ims = document.querySelectorAll('.hub-card img');
+    for (var i = 0; i < ims.length; i++) revealOne(ims[i]);
+  }
+  function scheduleReveal() {
+    var t = [0, 300, 900, 1800, 3500, 6000, 10000], i;
+    for (i = 0; i < t.length; i++) setTimeout(revealAll, t[i]);
+  }
   function fill() {
     if (!icons) return;
     var words = document.querySelectorAll('.hub-card .hub-word');
@@ -215,16 +236,18 @@
       if (!card) continue;
       var im = card.querySelector('img');
       if (!im) continue;
-      if (im.getAttribute('src')) { el.dataset.fdwp = 'have'; continue; }
+      if (im.getAttribute('src')) { el.dataset.fdwp = 'have'; revealOne(im); continue; }
       if (el.dataset.fdwp === 'none') continue;
       if (im.dataset.fdwpfail) { im.dataset.fdwpfail = ''; im.dataset.fdwpTry = '0'; }
       var list = srcList(String(el.textContent || '').trim());
       if (!list.length) { el.dataset.fdwp = 'none'; blank(im); continue; }
       setList(im, list);
       im.style.removeProperty('display');
+      revealOne(im);
       im.classList.add('fdwp-img');
       el.dataset.fdwp = 'icon';
     }
+    scheduleReveal();
   }
   fetch('/word-photos.json?v=2', { cache: 'reload' })
     .then(function (r) { return r.ok ? r.json() : null; })
@@ -237,7 +260,6 @@
   loadManifest('/word-photos-manifest-prep3-illustrations.json', 'prep3', false);
   loadManifest('/word-photos-manifest-prim6-illustrations.json', 'prim6', false);
   loadManifest('/word-photos-manifest-prim4-illustrations.json', 'prim4', false);
-  loadManifest('/word-photos-manifest-prim5-illustrations.json', 'prim5', false);
   fetch('/word-icons.json?v=10', { cache: 'reload' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) { icons = d; fill(); } })
