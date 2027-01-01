@@ -1,16 +1,13 @@
 /* Faslna — أولى إعدادي: أسئلة الاستماع اللي مالها إجابة من الكتاب
-   بتفضل ظاهرة، وعليها ملاحظة واضحة، وبدون تصحيح.
+   تفضل ظاهرة، وعليها ملاحظة واضحة، وبدون تصحيح.
    إضافة فقط — مفيش أي حاجة بتتشال. */
 (function () {
   var NOTE = 'سؤال سماعي — الصوت مش متاح لسه';
-  var KEYS = null;
-  function norm(s) { return (s || '').replace(/\s+/g, ' ').trim().slice(0, 80); }
-  function isListen(item) {
-    if (!KEYS) return false;
+  function qText(item) {
     var b = item.querySelector('.q bdi');
-    var t = b ? b.textContent : item.textContent;
-    return KEYS.indexOf(norm(t)) !== -1;
+    return (b ? b.textContent : item.textContent) || '';
   }
+  function isListen(item) { return /listen/i.test(qText(item)); }
   function ungraded(item) {
     var badge = item.querySelector('.badge');
     return !!badge && /مش\s*متصحح/.test(badge.textContent);
@@ -20,8 +17,7 @@
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
       if (it.getAttribute('data-fd-listen') === '1') continue;
-      if (!isListen(it)) continue;
-      if (!ungraded(it)) continue;
+      if (!isListen(it) || !ungraded(it)) continue;
       it.setAttribute('data-fd-listen', '1');
       var note = document.createElement('div');
       note.className = 'fd-listen-note';
@@ -34,15 +30,6 @@
       else it.appendChild(note);
     }
   }
-  function loadKeys(cb) {
-    var m = /[?&]g=([^&]+)/.exec(location.search || '');
-    if (!m || m[1] !== 'prep1') return;
-    var v = (window.__BUILD__ || (document.querySelector('script[src*="fd-listen-prep1"]') || {}).src || '').replace(/.*[?&]v=/, '') || Date.now();
-    fetch('/elmoasser-listen-prep1.json?v=' + v, { cache: 'no-store' })
-      .then(function (r) { return r.json(); })
-      .then(function (d) { KEYS = (d && d.keys) || []; cb(); })
-      .catch(function () { KEYS = []; });
-  }
   function boot() {
     paint();
     var out = document.getElementById('out');
@@ -50,7 +37,6 @@
       new MutationObserver(function () { paint(); }).observe(out, { childList: true, subtree: true });
     }
   }
-  function start() { loadKeys(boot); }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
-  else start();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
 })();

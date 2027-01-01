@@ -36,7 +36,7 @@ h1{font-size:18px;margin:0}
 <p class="note">دوس على الكارت تسمع النطق. في وضع التمرين المعنى بالإنجليزي مخفي، دوس تظهره.</p>
 <div id="app"></div>
 <div class="bar"><button id="bq" class="alt">وضع التمرين: مقفول</button><button id="bs" class="alt">اخلط الكروت</button></div>
-<script src="/assets/fd-tts.js?v=680"></script><script>
+<script src="/assets/fd-tts.js?v=681"></script><script>
 var D,bk=(new URLSearchParams(location.search)).get('b')||'gem',un=+((new URLSearchParams(location.search)).get('u'))||1,quiz=false,shuf=false,cur=null;
 var BN={gem:'كتاب جيم',moasser:'كتاب المعاصر'};
 function speak(w){try{var sl=String(w.s||w.en).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,120);var a=new Audio('/words/'+sl+'.mp3');a.onerror=function(){tts(w)};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){tts(w)});return}catch(e){}tts(w)}
