@@ -1192,11 +1192,12 @@
    "Speak",
    "Listen"
   ],
-  "a": 0,
+  "a": 1,
   "section": "Sample Test 1 - On Unit 1",
   "block": "2. Choose the correct answer",
   "sb": "71",
-  "src": "El-Moasser Prep 1 - 2027 T1"
+  "src": "El-Moasser Prep 1 - 2027 T1",
+  "why": "عكس learn (يتعلّم) هو forget (ينسى)، أما Educate فمعناها «يُعلِّم» وSpeak «يتكلم» وListen «يستمع» — كلها مش عكس learn."
  },
  {
   "u": 1,
@@ -2871,11 +2872,12 @@
    "-er",
    "-less"
   ],
-  "a": 0,
+  "a": 2,
   "section": "Sample Test 3 - On Unit 2",
   "block": "2. Choose the correct answer from a, b, c or d",
   "sb": "118",
-  "src": "El-Moasser Prep 1 - 2027 T1"
+  "src": "El-Moasser Prep 1 - 2027 T1",
+  "why": "الاسم من learn هو learner بإضافة -er اللي بتعمل اسم الفاعل من الفعل، أما -ment فبتجي مع أفعال تانية زي develop ← development، و-ous و-less بيجوا مع الصفات مش الأفعال."
  },
  {
   "u": 2,
