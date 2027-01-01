@@ -186,7 +186,18 @@ button{font:inherit;color:inherit;cursor:pointer}
       if(clipFor(w.en)){var sp=el('button','btn','🔊 اسمع الكلمة');sp.style.marginTop='8px';sp.addEventListener('click',function(){say(w.en)});card.appendChild(sp)}
       var done=false;
       function check(){
-        if(done)return;done=true;clearInterval(timer);
+        if(done)return;
+        /* v700: an empty box is not a wrong answer. Before this, pressing تحقق with nothing typed
+           scored the question as wrong, closed it and moved on, so a pupil who tapped by mistake
+           lost the question. Now it asks for the answer and leaves the question open and the
+           timer running. */
+        if(!String(inp.value||'').trim()){
+          var hintEl=document.getElementById('fdEmptyHint');
+          if(!hintEl){hintEl=el('p','subtitle','اكتب إجابتك الأول، وبعدين دوس تحقق.');hintEl.id='fdEmptyHint';card.appendChild(hintEl)}
+          try{inp.focus()}catch(e){}
+          return;
+        }
+        done=true;clearInterval(timer);
         var target=head(w.en).replace(/[^a-zA-Z]/g,'').toLowerCase();
         var got=String(inp.value||'').replace(/[^a-zA-Z]/g,'').toLowerCase();
         var ok=got===target;
