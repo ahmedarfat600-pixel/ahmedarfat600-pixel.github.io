@@ -31,7 +31,27 @@ async function vid(r,u){const m=await caches.match(u);if(!m)return fetch(r);cons
    /words/<slug>.mp3 URLs the app already asks for by cutting the clip out of its sprite, so no
    page or bundle has to change. Missing clips fall back to the old file path, then to TTS. */
 const WIDX={};
+const WCACHE='fasluna-wordsprites';
+const WMAX=60;
 function wjson(u){return fetch(u,{cache:'force-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)}
+/* one sprite file holds many clips, so the whole file is fetched once and kept on the device;
+   every later clip from it costs nothing. 60 sprites is about 30MB and is trimmed oldest-first. */
+async function spriteBytes(url){
+  try{
+    const c=await caches.open(WCACHE);
+    const m=await c.match(url);
+    if(m)return await m.arrayBuffer();
+    const r=await fetch(url,{cache:'force-cache'});
+    if(!r.ok)return null;
+    const buf=await r.arrayBuffer();
+    try{
+      await c.put(url,new Response(buf,{headers:{'Content-Type':'audio/mpeg'}}));
+      const ks=await c.keys();
+      if(ks.length>WMAX){for(let i=0;i<ks.length-WMAX;i++){await c.delete(ks[i])}}
+    }catch(_){}
+    return buf;
+  }catch(_){return null}
+}
 async function sliceClip(path,idxUrl){
   const base='/assets/word-sprites/';
   const slug=decodeURIComponent(path.replace(/^\/[a-z-]+\//,'').replace(/\.mp3$/,''));
@@ -43,14 +63,12 @@ async function sliceClip(path,idxUrl){
     const man=WIDX[murl]||(WIDX[murl]=await wjson(murl));
     const c=man&&man.clips&&man.clips[slug];
     if(!c)return fetch(path);
-    const r=await fetch(base+sp,{headers:{Range:'bytes='+c[0]+'-'+(c[1]-1)}});
-    let blob;
-    if(r.status===206){blob=await r.blob()}
-    else{const ab=await r.arrayBuffer();blob=new Blob([ab.slice(c[0],c[1])],{type:'audio/mpeg'})}
-    return new Response(blob,{status:200,headers:{'Content-Type':'audio/mpeg','Content-Length':String(blob.size),'Accept-Ranges':'bytes'}});
+    const buf=await spriteBytes(base+sp);
+    if(!buf)return fetch(path);
+    const body=buf.slice(c[0],c[1]);
+    return new Response(body,{status:200,headers:{'Content-Type':'audio/mpeg','Content-Length':String(body.byteLength)}});
   }catch(_){return fetch(path)}
 }
-
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.location.origin))return;
 const u=new URL(r.url);if(u.pathname.startsWith('/__/'))return;
 if(u.pathname.startsWith('/videos/')&&u.pathname.endsWith('.mp4')){e.respondWith(vid(r,u.pathname));return}
