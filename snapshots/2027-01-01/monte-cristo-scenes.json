@@ -1,0 +1,1297 @@
+{
+ "novel": "The Count of Monte Cristo",
+ "chapters": 12,
+ "source": "ministry student book 2026/2027, Term 1, pages 106-152",
+ "scenes": [
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 1,
+   "heading": "A Young Sailor's Fortune",
+   "picture": "The ship Pharaon entering the port of Marseille under full sail, Edmond standing proudly at the front, sailors working the deck, a crowd gathering on the quay",
+   "characters": [
+    "Edmond",
+    "sailors",
+    "dock crowd"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 2,
+   "heading": "A Young Sailor's Fortune (second beat)",
+   "picture": "Edmond running down the gangplank into the arms of his old father, Mercédès beside them smiling",
+   "characters": [
+    "Edmond",
+    "his father",
+    "Mercédès"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 3,
+   "heading": "A Young Sailor's Fortune (third beat)",
+   "picture": "Monsieur Morrel greeting Edmond warmly on the quay, confirming the captaincy, the crowd cheering",
+   "characters": [
+    "Morrel",
+    "Edmond",
+    "crowd"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 4,
+   "heading": "A Young Sailor's Fortune (fourth beat)",
+   "picture": "Two faces in the crowd that are not smiling: Fernand with clenched fists, Danglars with a thin smile",
+   "characters": [
+    "Fernand",
+    "Danglars"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 5,
+   "heading": "A Young Sailor's Fortune (fifth beat)",
+   "picture": "Edmond in his father's poor room, pressing his wages into the old man's hands",
+   "characters": [
+    "Edmond",
+    "his father"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 6,
+   "heading": "A Young Sailor's Fortune (sixth beat)",
+   "picture": "Edmond and Mercédès walking along the shore at dusk, sea breeze, the horizon ahead",
+   "characters": [
+    "Edmond",
+    "Mercédès"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 7,
+   "heading": "The Seeds of Betrayal",
+   "picture": "Danglars and Fernand huddled at a table in a dark tavern, coffee cups between them, speaking in low voices",
+   "characters": [
+    "Danglars",
+    "Fernand"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 8,
+   "heading": "The Seeds of Betrayal (second beat)",
+   "picture": "Danglars writing the false letter by candlelight, Fernand watching",
+   "characters": [
+    "Danglars",
+    "Fernand"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 9,
+   "heading": "The Seeds of Betrayal (third beat)",
+   "picture": "Fernand handing the letter to an official at the prosecutor's office",
+   "characters": [
+    "Fernand",
+    "an official"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 10,
+   "heading": "Celebration and Shadows",
+   "picture": "The betrothal feast: long tables of food, music, Mercédès in a simple white dress, Edmond happy",
+   "characters": [
+    "Edmond",
+    "Mercédès",
+    "his father",
+    "guests"
+   ]
+  },
+  {
+   "chapter": 1,
+   "chapter_title": "The Arrival at Marseilles",
+   "scene": 11,
+   "heading": "Celebration and Shadows (second beat)",
+   "picture": "The door opening, an officer with soldiers behind him, the room gone silent, Edmond seized",
+   "characters": [
+    "Edmond",
+    "the officer",
+    "soldiers",
+    "Mercédès",
+    "his father",
+    "guests"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 1,
+   "heading": "(opening)",
+   "picture": "The feast room emptied and silent, Mercédès clinging to Edmond's father, her face wet with tears",
+   "characters": [
+    "Mercédès",
+    "Edmond's father"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 2,
+   "heading": "(opening, second beat)",
+   "picture": "Danglars and Fernand outside, exchanging satisfied glances",
+   "characters": [
+    "Danglars",
+    "Fernand"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 3,
+   "heading": "The Letter of Betrayal",
+   "picture": "Villefort at his desk reading the denunciation, his face darkening",
+   "characters": [
+    "Villefort"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 4,
+   "heading": "Interrogation",
+   "picture": "Edmond standing bound but upright in a cold stone room, facing Villefort across a table",
+   "characters": [
+    "Edmond",
+    "Villefort"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 5,
+   "heading": "Interrogation (second beat)",
+   "picture": "Villefort breaking the seal and recognising his own father's name on the letter",
+   "characters": [
+    "Villefort"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 6,
+   "heading": "Villefort's Secret",
+   "picture": "Villefort throwing the letter into the fire, watching it burn",
+   "characters": [
+    "Villefort"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 7,
+   "heading": "The Journey to the Château d'If",
+   "picture": "Edmond shackled in a small boat at dawn, looking back at the city he is leaving",
+   "characters": [
+    "Edmond",
+    "guards",
+    "boatman"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 8,
+   "heading": "The Journey to the Château d'If (second beat)",
+   "picture": "The dark fortress rising from the sea ahead of the boat, its iron doors",
+   "characters": [
+    "Edmond",
+    "guards"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 9,
+   "heading": "Reactions in Marseille",
+   "picture": "Mercédès pleading at an official's door, refused",
+   "characters": [
+    "Mercédès",
+    "officials"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 10,
+   "heading": "Reactions in Marseille (second beat)",
+   "picture": "Edmond's father alone at the window, staring at the sea",
+   "characters": [
+    "Edmond's father"
+   ]
+  },
+  {
+   "chapter": 2,
+   "chapter_title": "A Treacherous Plot",
+   "scene": 11,
+   "heading": "The Plot Completed",
+   "picture": "Fernand and Danglars in the street, Danglars speaking quietly, Fernand watching Mercédès from a distance",
+   "characters": [
+    "Fernand",
+    "Danglars"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 1,
+   "heading": "(opening)",
+   "picture": "Edmond alone on the straw of a cold cell, remembering the feast",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 2,
+   "heading": "Shadows of Conspiracy",
+   "picture": "Danglars and Fernand finishing the letter of denunciation together",
+   "characters": [
+    "Danglars",
+    "Fernand"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 3,
+   "heading": "The Interrogation",
+   "picture": "Edmond protesting his loyalty while Villefort holds the letter",
+   "characters": [
+    "Edmond",
+    "Villefort"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 4,
+   "heading": "The Interrogation (second beat)",
+   "picture": "Villefort condemning Edmond aloud, the burnt letter hidden behind him",
+   "characters": [
+    "Villefort",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 5,
+   "heading": "The Arrest Confirmed",
+   "picture": "People whispering Edmond's name in a market and a tavern",
+   "characters": [
+    "townspeople"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 6,
+   "heading": "The Arrest Confirmed (second beat)",
+   "picture": "Morrel before the authorities, offering his word as a man of honour",
+   "characters": [
+    "Morrel",
+    "officials"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 7,
+   "heading": "Enemies in the Shadows",
+   "picture": "Fernand visiting Mercédès, reaching out, and Mercédès turning her face away",
+   "characters": [
+    "Fernand",
+    "Mercédès"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 8,
+   "heading": "Life Behind Bars",
+   "picture": "Edmond pushed along a torchlit corridor and into a narrow cell with a straw bed and a broken water jug",
+   "characters": [
+    "Edmond",
+    "jailer",
+    "guards"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 9,
+   "heading": "Life Behind Bars (second beat)",
+   "picture": "Edmond collapsed on the straw, hands over his face",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 10,
+   "heading": "The Suffering of His Father",
+   "picture": "The old man dying in his chair, Morrel holding his hand",
+   "characters": [
+    "Edmond's father",
+    "Morrel"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 11,
+   "heading": "Mercédès's Despair",
+   "picture": "Mercédès alone on the shore at dusk, looking across the water at the island prison",
+   "characters": [
+    "Mercédès"
+   ]
+  },
+  {
+   "chapter": 3,
+   "chapter_title": "Betrayal and Arrest",
+   "scene": 12,
+   "heading": "Villefort's Ambition",
+   "picture": "Villefort praised among notables by day, and at night sitting up in bed troubled by Edmond's face",
+   "characters": [
+    "Villefort",
+    "notables"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 1,
+   "heading": "(opening)",
+   "picture": "The Château d'If standing alone in the sea, heavy walls rising out of the rocks",
+   "characters": [
+    "nobody"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 2,
+   "heading": "Days Without Hope",
+   "picture": "Edmond counting the stones of his cell, a thin ray of light falling from the high window",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 3,
+   "heading": "Days Without Hope (second beat)",
+   "picture": "Guards laughing at him through the bars",
+   "characters": [
+    "Edmond",
+    "guards"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 4,
+   "heading": "A Flicker of Life",
+   "picture": "Edmond on the floor with his ear pressed to the stone, listening",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 5,
+   "heading": "A Flicker of Life (second beat)",
+   "picture": "Edmond tapping the stone with a piece of broken jug, the sound answered",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 6,
+   "heading": "The Neighbor",
+   "picture": "Edmond tearing at the wall with an iron nail, fingers bleeding",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 7,
+   "heading": "The Neighbor (second beat)",
+   "picture": "A small tunnel open in the dust, two faces meeting, two hands clasped",
+   "characters": [
+    "Edmond",
+    "Faria"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 8,
+   "heading": "Abbé Faria",
+   "picture": "The old priest in his cell, face lined with age, eyes bright",
+   "characters": [
+    "Faria"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 9,
+   "heading": "Lessons in the Darkness",
+   "picture": "Faria drawing maps of Europe on the dusty floor while Edmond watches",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 10,
+   "heading": "The Story of the Treasure",
+   "picture": "The two men whispering close together in the tunnel, the priest serious",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_title": "The Prison of Château d'If",
+   "scene": 11,
+   "heading": "Sickness and Despair",
+   "picture": "Faria in the grip of a seizure, Edmond holding him",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 1,
+   "heading": "Lessons in the Cell",
+   "picture": "A lesson by lamplight: books written from memory, numbers, a map of the stars",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 2,
+   "heading": "The Father He Never Had",
+   "picture": "The abbé's hand resting on Edmond's shoulder",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 3,
+   "heading": "The Mystery of His Betrayal",
+   "picture": "Faria laying out the plot, Edmond's face hardening as he understands",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 4,
+   "heading": "The Priest's Illness",
+   "picture": "Faria pale and trembling after a fit, Edmond at his side",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 5,
+   "heading": "The Escape Plan",
+   "picture": "The two prisoners widening the tunnel, a pick and a lamp between them",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 6,
+   "heading": "Wisdom That Remains",
+   "picture": "The dying abbé speaking his last counsel, Edmond listening as if to scripture",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 7,
+   "heading": "The Final Gift",
+   "picture": "Faria's last moment, his hand in Edmond's, Edmond kneeling by him",
+   "characters": [
+    "Faria",
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 8,
+   "heading": "Alone with a Secret",
+   "picture": "Edmond alone in his cell holding the small parchment map",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 9,
+   "heading": "The Plan to Escape",
+   "picture": "Edmond laying the abbé's body in his own bed, then slipping into the sack meant for the dead",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_title": "A Ray of Hope",
+   "scene": 10,
+   "heading": "The Plan to Escape (second beat)",
+   "picture": "Two guards carrying the heavy sack along the corridor and up to the top of the wall",
+   "characters": [
+    "guards"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 1,
+   "heading": "The Burial at Sea",
+   "picture": "The sack thrown from the top of the fortress wall into the night sea",
+   "characters": [
+    "guards"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 2,
+   "heading": "The Burial at Sea (second beat)",
+   "picture": "Edmond underwater cutting through the canvas, cannonballs pulling the sack down",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 3,
+   "heading": "The Burial at Sea (third beat)",
+   "picture": "Edmond breaking the surface, the black shape of the prison behind him",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 4,
+   "heading": "A Sailor Once Again",
+   "picture": "Edmond swimming under the stars, then lying half-dead on a small deserted island",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 5,
+   "heading": "A Sailor Once Again (second beat)",
+   "picture": "Fishermen pulling him aboard their boat",
+   "characters": [
+    "Edmond",
+    "fishermen"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 6,
+   "heading": "Dreams of Monte Cristo",
+   "picture": "Edmond among sleeping sailors at night, studying a map by a lantern",
+   "characters": [
+    "Edmond",
+    "sailors"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 7,
+   "heading": "A Test of Patience",
+   "picture": "A smuggler's boat anchored near the island, men unloading goods",
+   "characters": [
+    "Edmond",
+    "smugglers"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 8,
+   "heading": "The Island of Rocks",
+   "picture": "The cliffs of Monte Cristo, Edmond climbing with a pickaxe, searching for the signs",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 9,
+   "heading": "The Hidden Chamber",
+   "picture": "Edmond breaking the lock of a wooden chest bound with iron, gold and jewels inside",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_title": "The Secret of the Treasure",
+   "scene": 10,
+   "heading": "A New Man Is Born",
+   "picture": "Edmond kneeling before the open chest, the poor sailor gone",
+   "characters": [
+    "Edmond"
+   ]
+  },
+  {
+   "chapter": 7,
+   "scene": 1,
+   "heading": "A New Sailor",
+   "picture": "Edmond hauling rope on a ship under a false name, quiet among the crew, watching everything",
+   "characters": [
+    "Edmond",
+    "sailors"
+   ],
+   "file": "ch7-s01",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 2,
+   "heading": "The Smugglers",
+   "picture": "A smuggler's boat at night between Italy and Corsica, crates of secret goods on deck, Edmond at the rail",
+   "characters": [
+    "Edmond",
+    "smugglers"
+   ],
+   "file": "ch7-s02",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 3,
+   "heading": "The Treasure Transforms Him",
+   "picture": "Edmond alone in the cavern before an open chest of gold and jewels, the light on his face",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s03",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 4,
+   "heading": "Returning to Marseille",
+   "picture": "Edmond in a simple sailor's dress standing in the street before his father's closed, empty house",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s04",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 5,
+   "heading": "Returning to Marseille (second beat)",
+   "picture": "A neighbour in a doorway telling him what happened; Edmond's hands clenching",
+   "characters": [
+    "Edmond",
+    "a neighbour"
+   ],
+   "file": "ch7-s05",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 6,
+   "heading": "The Friend Who Remained Loyal",
+   "picture": "Edmond in disguise at Morrel's shipping office, quietly arranging for the old man's debts to be paid",
+   "characters": [
+    "Edmond",
+    "Morrel",
+    "clerks"
+   ],
+   "file": "ch7-s06",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 7,
+   "heading": "Building His New Identity",
+   "picture": "Edmond among nobles in Rome or Paris, dressed as a gentleman, a different name in every port",
+   "characters": [
+    "Edmond",
+    "nobles"
+   ],
+   "file": "ch7-s07",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 8,
+   "heading": "Preparing for Justice",
+   "picture": "Edmond at a desk by candlelight with three names written on a list",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s08",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 9,
+   "heading": "A Heart Full of Conflicts",
+   "picture": "Edmond alone at night, torn between justice and revenge, Faria's warning in his mind",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s09",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 7,
+   "scene": 10,
+   "heading": "The Mask of the Count",
+   "picture": "Edmond transformed: rich but elegant clothes, refined manners, a face no one can read",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch7-s10",
+   "chapter_title": "Escape to Freedom"
+  },
+  {
+   "chapter": 8,
+   "scene": 1,
+   "heading": "A Return with Purpose",
+   "picture": "A boat at the island, hired sailors unloading chests of tools and supplies",
+   "characters": [
+    "Edmond",
+    "sailors"
+   ],
+   "file": "ch8-s01",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 2,
+   "heading": "The Secret Caverns",
+   "picture": "The cavern lit by torches, mountains of coins, diamonds, rubies and pearls",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s02",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 3,
+   "heading": "Building a Base",
+   "picture": "Hidden storerooms, secret locks, a hidden dock where a small boat can land unseen",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s03",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 4,
+   "heading": "The Transformation of Edmond",
+   "picture": "Edmond practising noble manners in the cavern, calm and controlled",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s04",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 5,
+   "heading": "Memories of Pain",
+   "picture": "Edmond on the cliffs at dusk, staring at the endless sea",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s05",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 6,
+   "heading": "Experiments with Power",
+   "picture": "Edmond as a rich banker in a Roman salon, then as a foreign aristocrat in Paris",
+   "characters": [
+    "Edmond",
+    "nobles",
+    "politicians"
+   ],
+   "file": "ch8-s06",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 7,
+   "heading": "Experiments with Power (second beat)",
+   "picture": "Edmond on a high rock at sunset letting a handful of gold coins fall into the waves, swearing his oath",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s07",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 8,
+   "heading": "Preparing the Future",
+   "picture": "Documents, ledgers and bank papers spread out; Edmond dividing the treasure across Europe",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s08",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 9,
+   "heading": "Shadows of Doubt",
+   "picture": "Edmond alone, Faria's last warning returning to him",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch8-s09",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 8,
+   "scene": 10,
+   "heading": "Leaving the Island",
+   "picture": "The yacht sailing away, the island standing behind like a silent guardian",
+   "characters": [
+    "Edmond",
+    "crew"
+   ],
+   "file": "ch8-s10",
+   "chapter_title": "The Island of Monte Cristo"
+  },
+  {
+   "chapter": 9,
+   "scene": 1,
+   "heading": "Arrival in Paris",
+   "picture": "The Count's luxurious carriage rolling through Paris, people turning their heads",
+   "characters": [
+    "the Count",
+    "Parisians"
+   ],
+   "file": "ch9-s01",
+   "chapter_title": "A New Identity"
+  },
+  {
+   "chapter": 9,
+   "scene": 2,
+   "heading": "Masks and Disguises",
+   "picture": "One man, three faces: the Count, the Italian priest Abbé Busoni, the Englishman Lord Wilmore",
+   "characters": [
+    "Edmond in his three identities"
+   ],
+   "file": "ch9-s02",
+   "chapter_title": "A New Identity"
+  },
+  {
+   "chapter": 9,
+   "scene": 3,
+   "heading": "Meeting Old Names",
+   "picture": "The Count reading a list of four names and what each of them has become",
+   "characters": [
+    "the Count"
+   ],
+   "file": "ch9-s03",
+   "chapter_title": "A New Identity"
+  },
+  {
+   "chapter": 9,
+   "scene": 4,
+   "heading": "First Impressions in Society",
+   "picture": "His house on the Champs-Élysées, rare paintings, servants in uniform, guests arriving",
+   "characters": [
+    "the Count",
+    "servants",
+    "guests"
+   ],
+   "file": "ch9-s04",
+   "chapter_title": "A New Identity"
+  },
+  {
+   "chapter": 10,
+   "scene": 1,
+   "heading": "The Power of Wealth",
+   "picture": "The Count lending huge sums to Danglars, and giving rich gifts to influential families",
+   "characters": [
+    "the Count",
+    "Danglars",
+    "families"
+   ],
+   "file": "ch10-s01",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 2,
+   "heading": "The Visit to Caderousse",
+   "picture": "The Count disguised as Abbé Busoni standing in Caderousse's poor inn",
+   "characters": [
+    "the Count",
+    "Caderousse"
+   ],
+   "file": "ch10-s02",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 3,
+   "heading": "A Cold Heart",
+   "picture": "Edmond among admirers at a gathering, then catching sight of Mercédès across the room",
+   "characters": [
+    "Edmond",
+    "Mercédès",
+    "guests"
+   ],
+   "file": "ch10-s03",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 4,
+   "heading": "The Count's Reputation",
+   "picture": "A Paris salon buzzing with talk of the Count's generosity and his cold power",
+   "characters": [
+    "Parisians"
+   ],
+   "file": "ch10-s04",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 5,
+   "heading": "A Silent Oath",
+   "picture": "The Count standing before a mirror late at night, the shadow of Edmond Dantès behind him",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch10-s05",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 6,
+   "heading": "The First Blow: Caderousse",
+   "picture": "A stormy night, the dying Caderousse on the ground, the Abbé beside him, the diamond and the jeweller's shop behind",
+   "characters": [
+    "the Count",
+    "Caderousse"
+   ],
+   "file": "ch10-s06",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 7,
+   "heading": "Danglars the Banker",
+   "picture": "Danglars at his bank surrounded by debts, while the Count praises his wisdom at dinner",
+   "characters": [
+    "Danglars",
+    "the Count",
+    "guests"
+   ],
+   "file": "ch10-s07",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 8,
+   "heading": "Villefort the Prosecutor",
+   "picture": "Villefort's proud house falling apart: newspapers, his daughter carried out, his wife in disgrace",
+   "characters": [
+    "Villefort",
+    "Valentine",
+    "his wife"
+   ],
+   "file": "ch10-s08",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 9,
+   "heading": "Fernand the Traitor",
+   "picture": "The courtroom: Fernand branded a traitor, Mercédès pale, Albert on his feet, the Count watching",
+   "characters": [
+    "Fernand",
+    "Mercédès",
+    "Albert",
+    "the Count",
+    "officials"
+   ],
+   "file": "ch10-s09",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 10,
+   "heading": "The Weight of Revenge",
+   "picture": "Edmond alone at night, the victory turning to emptiness",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch10-s10",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 11,
+   "heading": "A Ray of Light",
+   "picture": "Edmond secretly giving Valentine the medicine, Maximilien kneeling by her",
+   "characters": [
+    "Edmond",
+    "Valentine",
+    "Maximilien"
+   ],
+   "file": "ch10-s11",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 10,
+   "scene": 12,
+   "heading": "The World Whispers",
+   "picture": "Paris street talk: an angel to some, a devil to others",
+   "characters": [
+    "Parisians"
+   ],
+   "file": "ch10-s12",
+   "chapter_title": "Justice and Revenge"
+  },
+  {
+   "chapter": 11,
+   "scene": 1,
+   "heading": "Danglars: Prisoner of Greed",
+   "picture": "Danglars starved and broken in a cell, the Count standing over him",
+   "characters": [
+    "Danglars",
+    "the Count",
+    "guards"
+   ],
+   "file": "ch11-s01",
+   "chapter_title": "The Fall of the Guilty"
+  },
+  {
+   "chapter": 11,
+   "scene": 2,
+   "heading": "Villefort: Madness and Despair",
+   "picture": "Villefort wandering his ruined house, speaking to ghosts",
+   "characters": [
+    "Villefort"
+   ],
+   "file": "ch11-s02",
+   "chapter_title": "The Fall of the Guilty"
+  },
+  {
+   "chapter": 11,
+   "scene": 3,
+   "heading": "Mercédès",
+   "picture": "Mercédès visiting the Count in secret, pleading with him for mercy",
+   "characters": [
+    "Mercédès",
+    "the Count"
+   ],
+   "file": "ch11-s03",
+   "chapter_title": "The Fall of the Guilty"
+  },
+  {
+   "chapter": 11,
+   "scene": 4,
+   "heading": "Maximilien and Valentine: A Different Justice",
+   "picture": "Maximilien on his knees before Valentine, alive; the Count watching, smiling warmly for the first time",
+   "characters": [
+    "Maximilien",
+    "Valentine",
+    "the Count"
+   ],
+   "file": "ch11-s04",
+   "chapter_title": "The Fall of the Guilty"
+  },
+  {
+   "chapter": 11,
+   "scene": 5,
+   "heading": "The Last Visit",
+   "picture": "Edmond at Mercédès's poor home, Albert beside her, offering back Fernand's fortune",
+   "characters": [
+    "Edmond",
+    "Mercédès",
+    "Albert"
+   ],
+   "file": "ch11-s05",
+   "chapter_title": "The Fall of the Guilty"
+  },
+  {
+   "chapter": 12,
+   "scene": 1,
+   "heading": "The Empty Victory",
+   "picture": "Edmond alone in his luxurious house among treasures, all of it lifeless",
+   "characters": [
+    "Edmond"
+   ],
+   "file": "ch12-s01",
+   "chapter_title": "A New Dawn"
+  },
+  {
+   "chapter": 12,
+   "scene": 2,
+   "heading": "A Farewell to Mercédès",
+   "picture": "A small house by the sea; Mercédès and Albert; Edmond taking his leave",
+   "characters": [
+    "Edmond",
+    "Mercédès",
+    "Albert"
+   ],
+   "file": "ch12-s02",
+   "chapter_title": "A New Dawn"
+  },
+  {
+   "chapter": 12,
+   "scene": 3,
+   "heading": "A Gift of Love",
+   "picture": "Edmond giving Albert his father's fortune; Mercédès in silent tears",
+   "characters": [
+    "Edmond",
+    "Albert",
+    "Mercédès"
+   ],
+   "file": "ch12-s03",
+   "chapter_title": "A New Dawn"
+  },
+  {
+   "chapter": 12,
+   "scene": 4,
+   "heading": "The Lovers' Reward",
+   "picture": "The sunlit gardens of Monte Cristo; Maximilien and Valentine; Edmond telling them the fortune is theirs",
+   "characters": [
+    "Edmond",
+    "Maximilien",
+    "Valentine"
+   ],
+   "file": "ch12-s04",
+   "chapter_title": "A New Dawn"
+  },
+  {
+   "chapter": 12,
+   "scene": 5,
+   "heading": "Sailing into the Unknown",
+   "picture": "The yacht of Monte Cristo sailing into the sunrise, Edmond and Haydée at the rail",
+   "characters": [
+    "Edmond",
+    "Haydée",
+    "crew"
+   ],
+   "file": "ch12-s05",
+   "chapter_title": "A New Dawn"
+  }
+ ],
+ "characters": [
+  {
+   "name": "Edmond Dantès",
+   "book_says": "Nineteen years old, first mate of the Pharaon and made its captain at the start. No height, build, hair or eye colour is given anywhere. He wears a sailor's clothes at the beginning; nothing is said about his dress after prison. Later he becomes the Count of Monte Cristo."
+  },
+  {
+   "name": "Mercédès",
+   "book_says": "A young woman promised to Edmond, described as beautiful, with dark hair that shines in the sunlight. At the betrothal she wears a simple white dress. Nothing else is described."
+  },
+  {
+   "name": "Edmond's father",
+   "book_says": "An old man who has given everything for his son and lives in poverty. His hands tremble. No further appearance is given; he is never named."
+  },
+  {
+   "name": "Monsieur Morrel",
+   "book_says": "The owner of the Pharaon, a wealthy merchant with a kind smile. No other description."
+  },
+  {
+   "name": "Fernand Mondego",
+   "book_says": "A fisherman from Catalonia who loves Mercédès. His fists clench and his eyes burn with jealousy. No physical description is given."
+  },
+  {
+   "name": "Danglars",
+   "book_says": "The ship's purser, envious of Edmond's promotion. He has a thin smile. No physical description is given."
+  },
+  {
+   "name": "Gérard de Villefort",
+   "book_says": "The deputy prosecutor of Marseille, a young man of ambition with a royalist fiancée. No physical description is given. The text prints his name as \"Villefort\" and also as \"Ville fort\" in several places; the printed book's spelling should be settled before it is set in a caption."
+  },
+  {
+   "name": "Abbé Faria",
+   "book_says": "An old priest and scholar, his face lined with age and wisdom, his eyes bright with intelligence. He suffers violent seizures. No clothing is described."
+  },
+  {
+   "name": "Unnamed",
+   "book_says": "The Pharaon's dying captain (spoken of, never seen), the jailer, the guards, the fishermen, the smugglers, the officials and the townspeople."
+  }
+ ]
+}

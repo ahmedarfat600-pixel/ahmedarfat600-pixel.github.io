@@ -1,0 +1,1159 @@
+{
+ "level": "B2",
+ "type": "clinic",
+ "schema": "same keys as the archive clinic: options, answer, explanation; plus wrong and ar",
+ "units": [
+  {
+   "unit": 1,
+   "title": "مجتمع",
+   "items": [
+    {
+     "wrong": "The city has been grow quickly for a decade.",
+     "options": [
+      "The city has been grow quickly for a decade.",
+      "The city has been growing quickly for a decade.",
+      "The city have been growing quickly for a decade."
+     ],
+     "answer": "The city has been growing quickly for a decade.",
+     "explanation": "المضارع التام المستمر: has been + الفعل + ing.",
+     "ar": "المدينة تنمو بسرعة منذ عقد."
+    },
+    {
+     "wrong": "They have been working here since five years.",
+     "options": [
+      "They have been working here since five years.",
+      "They have been working here for five years.",
+      "They have working here for five years."
+     ],
+     "answer": "They have been working here for five years.",
+     "explanation": "for مع طول المدة، وsince مع نقطة بداية.",
+     "ar": "يعملون هنا منذ خمس سنوات."
+    },
+    {
+     "wrong": "She has been volunteer at the centre since January.",
+     "options": [
+      "She has been volunteer at the centre since January.",
+      "She has been volunteering at the centre since January.",
+      "She has volunteering at the centre since January."
+     ],
+     "answer": "She has been volunteering at the centre since January.",
+     "explanation": "بعد has been الفعل + ing: volunteering.",
+     "ar": "تتطوع في المركز منذ يناير."
+    },
+    {
+     "wrong": "I have been read about charities lately.",
+     "options": [
+      "I have been read about charities lately.",
+      "I have been reading about charities lately.",
+      "I have read been about charities lately."
+     ],
+     "answer": "I have been reading about charities lately.",
+     "explanation": "المضارع التام المستمر: have been + الفعل + ing.",
+     "ar": "أقرأ عن الجمعيات في الآونة الأخيرة."
+    },
+    {
+     "wrong": "We have been waiting for two hours ago.",
+     "options": [
+      "We have been waiting for two hours ago.",
+      "We have been waiting for two hours.",
+      "We have been waited for two hours."
+     ],
+     "answer": "We have been waiting for two hours.",
+     "explanation": "ago لا تجتمع مع المضارع التام، وfor تكفي هنا.",
+     "ar": "ننتظر منذ ساعتين."
+    },
+    {
+     "wrong": "He has been talk about the issue recently.",
+     "options": [
+      "He has been talk about the issue recently.",
+      "He has been talking about the issue recently.",
+      "He have been talking about the issue recently."
+     ],
+     "answer": "He has been talking about the issue recently.",
+     "explanation": "مع he نستخدم has been + الفعل + ing.",
+     "ar": "يتحدث عن المسألة في الآونة الأخيرة."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "علم",
+   "items": [
+    {
+     "wrong": "The results have be published.",
+     "options": [
+      "The results have be published.",
+      "The results have been published.",
+      "The results have being published."
+     ],
+     "answer": "The results have been published.",
+     "explanation": "التام المبني للمجهول: have been + التصريف الثالث.",
+     "ar": "نُشرت النتائج."
+    },
+    {
+     "wrong": "The samples will been tested tomorrow.",
+     "options": [
+      "The samples will been tested tomorrow.",
+      "The samples will be tested tomorrow.",
+      "The samples will being tested tomorrow."
+     ],
+     "answer": "The samples will be tested tomorrow.",
+     "explanation": "المستقبل المبني للمجهول: will be + التصريف الثالث.",
+     "ar": "ستُختبر العينات غدًا."
+    },
+    {
+     "wrong": "The experiment must been repeated.",
+     "options": [
+      "The experiment must been repeated.",
+      "The experiment must be repeated.",
+      "The experiment must repeated be."
+     ],
+     "answer": "The experiment must be repeated.",
+     "explanation": "بعد must: be + التصريف الثالث.",
+     "ar": "يجب إعادة التجربة."
+    },
+    {
+     "wrong": "The theory had been reject before new data appeared.",
+     "options": [
+      "The theory had been reject before new data appeared.",
+      "The theory had been rejected before new data appeared.",
+      "The theory had rejected before new data appeared."
+     ],
+     "answer": "The theory had been rejected before new data appeared.",
+     "explanation": "بعد had been التصريف الثالث: rejected.",
+     "ar": "كانت النظرية قد رُفضت قبل ظهور بيانات جديدة."
+    },
+    {
+     "wrong": "A new vaccine is being develop by the team.",
+     "options": [
+      "A new vaccine is being develop by the team.",
+      "A new vaccine is being developed by the team.",
+      "A new vaccine is be developed by the team."
+     ],
+     "answer": "A new vaccine is being developed by the team.",
+     "explanation": "المضارع المستمر المبني للمجهول: is being + التصريف الثالث.",
+     "ar": "يجري الفريق تطوير لقاح جديد."
+    },
+    {
+     "wrong": "The data has been collected since March.",
+     "options": [
+      "The data has been collected since March.",
+      "The data have been collected since March.",
+      "The data have being collected since March."
+     ],
+     "answer": "The data have been collected since March.",
+     "explanation": "data جمع في الاستخدام العلمي، فيأخذ have been.",
+     "ar": "جُمعت البيانات منذ مارس."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "اقتصاد",
+   "items": [
+    {
+     "wrong": "He asked me where did I work.",
+     "options": [
+      "He asked me where did I work.",
+      "He asked me where I worked.",
+      "He asked me where I did work."
+     ],
+     "answer": "He asked me where I worked.",
+     "explanation": "في نقل الأسئلة نستخدم ترتيب الجملة الخبرية ونحذف did.",
+     "ar": "سألني أين أعمل."
+    },
+    {
+     "wrong": "She asked that I was ready.",
+     "options": [
+      "She asked that I was ready.",
+      "She asked if I was ready.",
+      "She asked what I was ready."
+     ],
+     "answer": "She asked if I was ready.",
+     "explanation": "نقل سؤال نعم أو لا يبدأ بـ if.",
+     "ar": "سألت إن كنت مستعدًا."
+    },
+    {
+     "wrong": "They asked how much did the project cost.",
+     "options": [
+      "They asked how much did the project cost.",
+      "They asked how much the project cost.",
+      "They asked how much the project did cost."
+     ],
+     "answer": "They asked how much the project cost.",
+     "explanation": "نحذف did ونرجع ترتيب الجملة الخبرية.",
+     "ar": "سألوا كم كلّف المشروع."
+    },
+    {
+     "wrong": "The reporter asked why exports did fell.",
+     "options": [
+      "The reporter asked why exports did fell.",
+      "The reporter asked why exports had fallen.",
+      "The reporter asked why did exports fall."
+     ],
+     "answer": "The reporter asked why exports had fallen.",
+     "explanation": "ننقل الماضي إلى الماضي التام: had fallen.",
+     "ar": "سأل المراسل لماذا انخفضت الصادرات."
+    },
+    {
+     "wrong": "He asked me whether had I paid the bill.",
+     "options": [
+      "He asked me whether had I paid the bill.",
+      "He asked me whether I had paid the bill.",
+      "He asked me whether did I pay the bill."
+     ],
+     "answer": "He asked me whether I had paid the bill.",
+     "explanation": "ترتيب الجملة الخبرية بعد whether.",
+     "ar": "سألني إن كنت قد دفعت الفاتورة."
+    },
+    {
+     "wrong": "She asked when the meeting starts.",
+     "options": [
+      "She asked when the meeting starts.",
+      "She asked when the meeting started.",
+      "She asked when did the meeting start."
+     ],
+     "answer": "She asked when the meeting started.",
+     "explanation": "نرجع المضارع إلى الماضي في نقل الأسئلة.",
+     "ar": "سألت متى يبدأ الاجتماع."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "بيئة ومناخ",
+   "items": [
+    {
+     "wrong": "If we had acted earlier, we would saved the forest.",
+     "options": [
+      "If we had acted earlier, we would saved the forest.",
+      "If we had acted earlier, we would have saved the forest.",
+      "If we acted earlier, we would have saved the forest."
+     ],
+     "answer": "If we had acted earlier, we would have saved the forest.",
+     "explanation": "الشرط الثالث: would have + التصريف الثالث.",
+     "ar": "لو تصرفنا مبكرًا لأنقذنا الغابة."
+    },
+    {
+     "wrong": "If the law has been enforced, waste would have fallen.",
+     "options": [
+      "If the law has been enforced, waste would have fallen.",
+      "If the law had been enforced, waste would have fallen.",
+      "If the law was enforced, waste would have fallen."
+     ],
+     "answer": "If the law had been enforced, waste would have fallen.",
+     "explanation": "الشرط الثالث: if + had been + التصريف الثالث.",
+     "ar": "لو طُبق القانون لانخفضت المخلفات."
+    },
+    {
+     "wrong": "She would have come if she knew about the meeting.",
+     "options": [
+      "She would have come if she knew about the meeting.",
+      "She would have come if she had known about the meeting.",
+      "She would come if she had known about the meeting."
+     ],
+     "answer": "She would have come if she had known about the meeting.",
+     "explanation": "الشرط والنتيجة كلاهما في الماضي: had known وwould have come.",
+     "ar": "كانت ستأتي لو علمت بالاجتماع."
+    },
+    {
+     "wrong": "If I had known, I would warn them.",
+     "options": [
+      "If I had known, I would warn them.",
+      "If I had known, I would have warned them.",
+      "If I knew, I would have warned them."
+     ],
+     "answer": "If I had known, I would have warned them.",
+     "explanation": "جواب الشرط الثالث: would have + التصريف الثالث.",
+     "ar": "لو علمت لأنذرتهم."
+    },
+    {
+     "wrong": "We wouldn't have lost the harvest if the rain came earlier.",
+     "options": [
+      "We wouldn't have lost the harvest if the rain came earlier.",
+      "We wouldn't have lost the harvest if the rain had come earlier.",
+      "We wouldn't lose the harvest if the rain had come earlier."
+     ],
+     "answer": "We wouldn't have lost the harvest if the rain had come earlier.",
+     "explanation": "الشرط الثالث يحتاج had + التصريف الثالث.",
+     "ar": "لم نكن لنخسر المحصول لو جاء المطر مبكرًا."
+    },
+    {
+     "wrong": "If they had planted more trees, the air would be cooler now.",
+     "options": [
+      "If they had planted more trees, the air would be cooler now.",
+      "If they had planted more trees, the air would have been cooler now.",
+      "If they planted more trees, the air would have been cooler now."
+     ],
+     "answer": "If they had planted more trees, the air would have been cooler now.",
+     "explanation": "الشرط الثالث الكامل: had planted مع would have been.",
+     "ar": "لو زرعوا أشجارًا أكثر لكان الهواء أبرد الآن."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "ذكاء اصطناعي",
+   "items": [
+    {
+     "wrong": "At nine the system will been processing the data.",
+     "options": [
+      "At nine the system will been processing the data.",
+      "At nine the system will be processing the data.",
+      "At nine the system will processing the data."
+     ],
+     "answer": "At nine the system will be processing the data.",
+     "explanation": "المستقبل المستمر: will be + الفعل + ing.",
+     "ar": "في التاسعة سيكون النظام يعالج البيانات."
+    },
+    {
+     "wrong": "By next year they will have train a new model.",
+     "options": [
+      "By next year they will have train a new model.",
+      "By next year they will have trained a new model.",
+      "By next year they will trained a new model."
+     ],
+     "answer": "By next year they will have trained a new model.",
+     "explanation": "المستقبل التام: will have + التصريف الثالث.",
+     "ar": "بحلول العام القادم سيكونون قد درّبوا نموذجًا جديدًا."
+    },
+    {
+     "wrong": "We will be test the software all afternoon.",
+     "options": [
+      "We will be test the software all afternoon.",
+      "We will be testing the software all afternoon.",
+      "We will testing the software all afternoon."
+     ],
+     "answer": "We will be testing the software all afternoon.",
+     "explanation": "بعد will be الفعل + ing: testing.",
+     "ar": "سنختبر البرنامج طوال العصر."
+    },
+    {
+     "wrong": "By 2030 the technology will have change completely.",
+     "options": [
+      "By 2030 the technology will have change completely.",
+      "By 2030 the technology will have changed completely.",
+      "By 2030 the technology will changed completely."
+     ],
+     "answer": "By 2030 the technology will have changed completely.",
+     "explanation": "بعد will have التصريف الثالث: changed.",
+     "ar": "بحلول 2030 ستكون التقنية قد تغيرت تمامًا."
+    },
+    {
+     "wrong": "They will be discuss the results when we arrive.",
+     "options": [
+      "They will be discuss the results when we arrive.",
+      "They will be discussing the results when we arrive.",
+      "They will discussing the results when we arrive."
+     ],
+     "answer": "They will be discussing the results when we arrive.",
+     "explanation": "بعد will be الفعل + ing: discussing.",
+     "ar": "سيكونون يناقشون النتائج عندما نصل."
+    },
+    {
+     "wrong": "By 2035 researchers will solve the problem.",
+     "options": [
+      "By 2035 researchers will solve the problem.",
+      "By 2035 researchers will have solved the problem.",
+      "By 2035 researchers have solved the problem."
+     ],
+     "answer": "By 2035 researchers will have solved the problem.",
+     "explanation": "مع By + وقت مستقبلي نستخدم المستقبل التام.",
+     "ar": "بحلول 2035 سيكون الباحثون قد حلوا المشكلة."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "صحة نفسية",
+   "items": [
+    {
+     "wrong": "I wish I have more time.",
+     "options": [
+      "I wish I have more time.",
+      "I wish I had more time.",
+      "I wish I will have more time."
+     ],
+     "answer": "I wish I had more time.",
+     "explanation": "بعد wish نستخدم الماضي البسيط للتمني في الحاضر.",
+     "ar": "أتمنى لو كان عندي وقت أكثر."
+    },
+    {
+     "wrong": "She wishes she is less anxious.",
+     "options": [
+      "She wishes she is less anxious.",
+      "She wishes she were less anxious.",
+      "She wishes she will be less anxious."
+     ],
+     "answer": "She wishes she were less anxious.",
+     "explanation": "بعد wish نستخدم were مع كل الضمائر.",
+     "ar": "تتمنى لو كانت أقل قلقًا."
+    },
+    {
+     "wrong": "I wish I slept earlier last night.",
+     "options": [
+      "I wish I slept earlier last night.",
+      "I wish I had slept earlier last night.",
+      "I wish I have slept earlier last night."
+     ],
+     "answer": "I wish I had slept earlier last night.",
+     "explanation": "للتمني عن الماضي: wish + had + التصريف الثالث.",
+     "ar": "أتمنى لو كنت قد نمت أبكر ليلة أمس."
+    },
+    {
+     "wrong": "He wishes his workload will get lighter.",
+     "options": [
+      "He wishes his workload will get lighter.",
+      "He wishes his workload would get lighter.",
+      "He wishes his workload gets lighter."
+     ],
+     "answer": "He wishes his workload would get lighter.",
+     "explanation": "للشكوى من الحاضر: wish + would.",
+     "ar": "يتمنى لو خفّ عبء عمله."
+    },
+    {
+     "wrong": "We wish we live closer to the sea.",
+     "options": [
+      "We wish we live closer to the sea.",
+      "We wish we lived closer to the sea.",
+      "We wish we are living closer to the sea."
+     ],
+     "answer": "We wish we lived closer to the sea.",
+     "explanation": "بعد wish الماضي البسيط: lived.",
+     "ar": "نتمنى لو كنا نعيش أقرب إلى البحر."
+    },
+    {
+     "wrong": "I wish I can sleep better.",
+     "options": [
+      "I wish I can sleep better.",
+      "I wish I could sleep better.",
+      "I wish I will sleep better."
+     ],
+     "answer": "I wish I could sleep better.",
+     "explanation": "can تصبح could بعد wish.",
+     "ar": "أتمنى لو كنت أستطيع النوم أفضل."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "تعليم جامعي",
+   "items": [
+    {
+     "wrong": "He stopped to take notes during the lecture.",
+     "options": [
+      "He stopped to take notes during the lecture.",
+      "He stopped taking notes during the lecture.",
+      "He stopped take notes during the lecture."
+     ],
+     "answer": "He stopped taking notes during the lecture.",
+     "explanation": "المعنى هنا التوقف عن النشاط نفسه، فنستخدم stop doing.",
+     "ar": "توقف عن تدوين الملاحظات أثناء المحاضرة."
+    },
+    {
+     "wrong": "She stopped checking her phone.",
+     "options": [
+      "She stopped checking her phone.",
+      "She stopped to check her phone.",
+      "She stopped check her phone."
+     ],
+     "answer": "She stopped to check her phone.",
+     "explanation": "المعنى التوقف كي تتفقد هاتفها، فنستخدم stop to do.",
+     "ar": "توقفت لتتفقد هاتفها."
+    },
+    {
+     "wrong": "I remember to submit the assignment last week.",
+     "options": [
+      "I remember to submit the assignment last week.",
+      "I remember submitting the assignment last week.",
+      "I remember submit the assignment last week."
+     ],
+     "answer": "I remember submitting the assignment last week.",
+     "explanation": "تذكر فعل ماضٍ يأخذ remember doing.",
+     "ar": "أتذكر أنني سلّمت الواجب الأسبوع الماضي."
+    },
+    {
+     "wrong": "Remember registering for the course before Friday.",
+     "options": [
+      "Remember registering for the course before Friday.",
+      "Remember to register for the course before Friday.",
+      "Remember register for the course before Friday."
+     ],
+     "answer": "Remember to register for the course before Friday.",
+     "explanation": "تذكر واجبًا مستقبلًا يأخذ remember to do.",
+     "ar": "تذكّر أن تسجّل في المقرر قبل الجمعة."
+    },
+    {
+     "wrong": "Try to read the chapter; it may help you understand.",
+     "options": [
+      "Try to read the chapter; it may help you understand.",
+      "Try reading the chapter; it may help you understand.",
+      "Try read the chapter; it may help you understand."
+     ],
+     "answer": "Try reading the chapter; it may help you understand.",
+     "explanation": "تجربة طريقة لفهم أفضل تأخذ try doing.",
+     "ar": "جرّب قراءة الفصل؛ قد يساعدك على الفهم."
+    },
+    {
+     "wrong": "He stopped smoke last year.",
+     "options": [
+      "He stopped smoke last year.",
+      "He stopped smoking last year.",
+      "He stopped to smoking last year."
+     ],
+     "answer": "He stopped smoking last year.",
+     "explanation": "stop doing: التوقف عن النشاط.",
+     "ar": "توقف عن التدخين العام الماضي."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "عمل وقيادة",
+   "items": [
+    {
+     "wrong": "She must have leave early; her desk is empty.",
+     "options": [
+      "She must have leave early; her desk is empty.",
+      "She must have left early; her desk is empty.",
+      "She must left early; her desk is empty."
+     ],
+     "answer": "She must have left early; her desk is empty.",
+     "explanation": "الاستنتاج المؤكد: must have + التصريف الثالث.",
+     "ar": "لا بد أنها غادرت مبكرًا؛ مكتبها خالٍ."
+    },
+    {
+     "wrong": "They must have finished so quickly; it is impossible.",
+     "options": [
+      "They must have finished so quickly; it is impossible.",
+      "They can't have finished so quickly; it is impossible.",
+      "They shouldn't have finished so quickly; it is impossible."
+     ],
+     "answer": "They can't have finished so quickly; it is impossible.",
+     "explanation": "الاستنتاج المستحيل يأخذ can't have.",
+     "ar": "لا يمكن أن يكونوا أنهوا بهذه السرعة."
+    },
+    {
+     "wrong": "He must have forget the meeting; I am not sure.",
+     "options": [
+      "He must have forget the meeting; I am not sure.",
+      "He might have forgotten the meeting; I am not sure.",
+      "He can't have forgotten the meeting; I am not sure."
+     ],
+     "answer": "He might have forgotten the meeting; I am not sure.",
+     "explanation": "عدم التأكد يحتاج might have + التصريف الثالث.",
+     "ar": "قد يكون نسي الاجتماع؛ لست متأكدًا."
+    },
+    {
+     "wrong": "The manager must have approve the plan.",
+     "options": [
+      "The manager must have approve the plan.",
+      "The manager must have approved the plan.",
+      "The manager must approved the plan."
+     ],
+     "answer": "The manager must have approved the plan.",
+     "explanation": "بعد must have التصريف الثالث: approved.",
+     "ar": "لا بد أن المدير وافق على الخطة."
+    },
+    {
+     "wrong": "She could have miss the email.",
+     "options": [
+      "She could have miss the email.",
+      "She could have missed the email.",
+      "She could missed the email."
+     ],
+     "answer": "She could have missed the email.",
+     "explanation": "بعد could have التصريف الثالث: missed.",
+     "ar": "قد تكون فوّتت البريد."
+    },
+    {
+     "wrong": "He can't have saw us; he was too far.",
+     "options": [
+      "He can't have saw us; he was too far.",
+      "He can't have seen us; he was too far.",
+      "He can't seen us; he was too far."
+     ],
+     "answer": "He can't have seen us; he was too far.",
+     "explanation": "التصريف الثالث من see هو seen.",
+     "ar": "لا يمكن أنه رآنا؛ كان بعيدًا جدًا."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "إعلام وسياسة",
+   "items": [
+    {
+     "wrong": "It are said that the talks have failed.",
+     "options": [
+      "It are said that the talks have failed.",
+      "It is said that the talks have failed.",
+      "It is say that the talks have failed."
+     ],
+     "answer": "It is said that the talks have failed.",
+     "explanation": "الصيغة الثابتة: It is said that.",
+     "ar": "يُقال إن المحادثات قد فشلت."
+    },
+    {
+     "wrong": "The minister is believe to be in Cairo.",
+     "options": [
+      "The minister is believe to be in Cairo.",
+      "The minister is believed to be in Cairo.",
+      "The minister is believing to be in Cairo."
+     ],
+     "answer": "The minister is believed to be in Cairo.",
+     "explanation": "is believed to + فعل مجرد.",
+     "ar": "يُعتقد أن الوزير في القاهرة."
+    },
+    {
+     "wrong": "It is reported what prices will rise.",
+     "options": [
+      "It is reported what prices will rise.",
+      "It is reported that prices will rise.",
+      "It is reported which prices will rise."
+     ],
+     "answer": "It is reported that prices will rise.",
+     "explanation": "الصيغة: It is reported that.",
+     "ar": "يُذكر أن الأسعار سترتفع."
+    },
+    {
+     "wrong": "The law is expected passing next month.",
+     "options": [
+      "The law is expected passing next month.",
+      "The law is expected to pass next month.",
+      "The law is expected pass next month."
+     ],
+     "answer": "The law is expected to pass next month.",
+     "explanation": "is expected to + فعل مجرد.",
+     "ar": "يُتوقع أن يُقر القانون الشهر القادم."
+    },
+    {
+     "wrong": "It is think that the vote was close.",
+     "options": [
+      "It is think that the vote was close.",
+      "It is thought that the vote was close.",
+      "It is thinking that the vote was close."
+     ],
+     "answer": "It is thought that the vote was close.",
+     "explanation": "It is thought that.",
+     "ar": "يُظن أن التصويت كان متقاربًا."
+    },
+    {
+     "wrong": "The report is believed be accurate.",
+     "options": [
+      "The report is believed be accurate.",
+      "The report is believed to be accurate.",
+      "The report is believed being accurate."
+     ],
+     "answer": "The report is believed to be accurate.",
+     "explanation": "is believed to be.",
+     "ar": "يُعتقد أن التقرير دقيق."
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "تاريخ",
+   "items": [
+    {
+     "wrong": "The city had been grow for centuries before the war.",
+     "options": [
+      "The city had been grow for centuries before the war.",
+      "The city had been growing for centuries before the war.",
+      "The city has been growing for centuries before the war."
+     ],
+     "answer": "The city had been growing for centuries before the war.",
+     "explanation": "الماضي التام المستمر: had been + الفعل + ing.",
+     "ar": "كانت المدينة تنمو منذ قرون قبل الحرب."
+    },
+    {
+     "wrong": "They had been trading for ancient times.",
+     "options": [
+      "They had been trading for ancient times.",
+      "They had been trading since ancient times.",
+      "They were trading since ancient times."
+     ],
+     "answer": "They had been trading since ancient times.",
+     "explanation": "since مع نقطة بداية.",
+     "ar": "كانوا يتاجرون منذ العصور القديمة."
+    },
+    {
+     "wrong": "She had been study the archives for years.",
+     "options": [
+      "She had been study the archives for years.",
+      "She had been studying the archives for years.",
+      "She had studying the archives for years."
+     ],
+     "answer": "She had been studying the archives for years.",
+     "explanation": "بعد had been الفعل + ing.",
+     "ar": "كانت تدرس الأرشيف لسنوات."
+    },
+    {
+     "wrong": "We had been wait for hours when the news arrived.",
+     "options": [
+      "We had been wait for hours when the news arrived.",
+      "We had been waiting for hours when the news arrived.",
+      "We have been waiting for hours when the news arrived."
+     ],
+     "answer": "We had been waiting for hours when the news arrived.",
+     "explanation": "الحدث الأسبق في الماضي: had been waiting.",
+     "ar": "كنا ننتظر ساعات عندما وصل الخبر."
+    },
+    {
+     "wrong": "The empire had been decline for decades.",
+     "options": [
+      "The empire had been decline for decades.",
+      "The empire had been declining for decades.",
+      "The empire had declining for decades."
+     ],
+     "answer": "The empire had been declining for decades.",
+     "explanation": "had been + الفعل + ing.",
+     "ar": "كانت الإمبراطورية تتراجع منذ عقود."
+    },
+    {
+     "wrong": "They had been fight for years before the treaty.",
+     "options": [
+      "They had been fight for years before the treaty.",
+      "They had been fighting for years before the treaty.",
+      "They had fought been for years before the treaty."
+     ],
+     "answer": "They had been fighting for years before the treaty.",
+     "explanation": "had been + الفعل + ing.",
+     "ar": "كانوا يقاتلون لسنوات قبل المعاهدة."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "أدب",
+   "items": [
+    {
+     "wrong": "The woman sits by the window is the narrator.",
+     "options": [
+      "The woman sits by the window is the narrator.",
+      "The woman sitting by the window is the narrator.",
+      "The woman sit by the window is the narrator."
+     ],
+     "answer": "The woman sitting by the window is the narrator.",
+     "explanation": "عبارة المشاركة تحل محل who is sitting: sitting.",
+     "ar": "المرأة الجالسة بجانب النافذة هي الراوية."
+    },
+    {
+     "wrong": "Have finished the letter, she left the room.",
+     "options": [
+      "Have finished the letter, she left the room.",
+      "Having finished the letter, she left the room.",
+      "Had finished the letter, she left the room."
+     ],
+     "answer": "Having finished the letter, she left the room.",
+     "explanation": "عبارة المشاركة التامة: Having + التصريف الثالث.",
+     "ar": "بعد أن أنهت الخطاب غادرت الغرفة."
+    },
+    {
+     "wrong": "The book writing in 1920 is still popular.",
+     "options": [
+      "The book writing in 1920 is still popular.",
+      "The book written in 1920 is still popular.",
+      "The book wrote in 1920 is still popular."
+     ],
+     "answer": "The book written in 1920 is still popular.",
+     "explanation": "المعنى مبني للمجهول، فنستخدم التصريف الثالث written.",
+     "ar": "الكتاب المكتوب في 1920 لا يزال مقروءًا."
+    },
+    {
+     "wrong": "Walk through the market, he remembered his childhood.",
+     "options": [
+      "Walk through the market, he remembered his childhood.",
+      "Walking through the market, he remembered his childhood.",
+      "Walked through the market, he remembered his childhood."
+     ],
+     "answer": "Walking through the market, he remembered his childhood.",
+     "explanation": "عبارة المشاركة في المضارع: Walking.",
+     "ar": "أثناء مشيه في السوق تذكر طفولته."
+    },
+    {
+     "wrong": "The poems collecting in this volume were never published.",
+     "options": [
+      "The poems collecting in this volume were never published.",
+      "The poems collected in this volume were never published.",
+      "The poems collect in this volume were never published."
+     ],
+     "answer": "The poems collected in this volume were never published.",
+     "explanation": "المعنى مبني للمجهول: collected.",
+     "ar": "القصائد المجموعة في هذا المجلد لم تُنشر قط."
+    },
+    {
+     "wrong": "The man stand near the door is the poet.",
+     "options": [
+      "The man stand near the door is the poet.",
+      "The man standing near the door is the poet.",
+      "The man stood near the door is the poet."
+     ],
+     "answer": "The man standing near the door is the poet.",
+     "explanation": "عبارة المشاركة: standing.",
+     "ar": "الرجل الواقف قرب الباب هو الشاعر."
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "سينما",
+   "items": [
+    {
+     "wrong": "The director, that was born in Cairo, studied law.",
+     "options": [
+      "The director, that was born in Cairo, studied law.",
+      "The director, who was born in Cairo, studied law.",
+      "The director who was born in Cairo studied law."
+     ],
+     "answer": "The director, who was born in Cairo, studied law.",
+     "explanation": "الجملة غير المحددة تأخذ who بفواصل، ولا تأخذ that.",
+     "ar": "المخرج، المولود في القاهرة، درس القانون."
+    },
+    {
+     "wrong": "This cinema, that opened in 1930, still shows old films.",
+     "options": [
+      "This cinema, that opened in 1930, still shows old films.",
+      "This cinema, which opened in 1930, still shows old films.",
+      "This cinema which opened in 1930 still shows old films."
+     ],
+     "answer": "This cinema, which opened in 1930, still shows old films.",
+     "explanation": "غير محددة لغير الأشخاص: which بفواصل.",
+     "ar": "هذه السينما، التي افتُتحت في 1930، لا تزال تعرض أفلامًا قديمة."
+    },
+    {
+     "wrong": "The actress who performance impressed us is only twenty.",
+     "options": [
+      "The actress who performance impressed us is only twenty.",
+      "The actress whose performance impressed us is only twenty.",
+      "The actress which performance impressed us is only twenty."
+     ],
+     "answer": "The actress whose performance impressed us is only twenty.",
+     "explanation": "الملكية: whose.",
+     "ar": "الممثلة التي أثار أداؤها إعجابنا عمرها عشرون فقط."
+    },
+    {
+     "wrong": "The scene which they meet was shot in Alexandria.",
+     "options": [
+      "The scene which they meet was shot in Alexandria.",
+      "The scene where they meet was shot in Alexandria.",
+      "The scene who they meet was shot in Alexandria."
+     ],
+     "answer": "The scene where they meet was shot in Alexandria.",
+     "explanation": "للمكان: where.",
+     "ar": "المشهد الذي يلتقيان فيه صُوّر في الإسكندرية."
+    },
+    {
+     "wrong": "The actor which plays the father is Egyptian.",
+     "options": [
+      "The actor which plays the father is Egyptian.",
+      "The actor who plays the father is Egyptian.",
+      "The actor whose plays the father is Egyptian."
+     ],
+     "answer": "The actor who plays the father is Egyptian.",
+     "explanation": "للأشخاص: who.",
+     "ar": "الممثل الذي يؤدي دور الأب مصري."
+    },
+    {
+     "wrong": "The film that we watched it was three hours long.",
+     "options": [
+      "The film that we watched it was three hours long.",
+      "The film that we watched was three hours long.",
+      "The film that we watched was it three hours long."
+     ],
+     "answer": "The film that we watched was three hours long.",
+     "explanation": "الضمير الذي تعود عليه that لا يُكرر بعده: نحذف it، والجملة الوصفية المحددة تبقى بلا فواصل.",
+     "ar": "الفيلم الذي شاهدناه كان مدته ثلاث ساعات."
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "title": "أخلاق",
+   "items": [
+    {
+     "wrong": "You should have tell the truth.",
+     "options": [
+      "You should have tell the truth.",
+      "You should have told the truth.",
+      "You should told the truth."
+     ],
+     "answer": "You should have told the truth.",
+     "explanation": "بعد should have التصريف الثالث: told.",
+     "ar": "كان ينبغي أن تقول الحقيقة."
+    },
+    {
+     "wrong": "He shouldn't have share the message.",
+     "options": [
+      "He shouldn't have share the message.",
+      "He shouldn't have shared the message.",
+      "He shouldn't shared the message."
+     ],
+     "answer": "He shouldn't have shared the message.",
+     "explanation": "بعد shouldn't have التصريف الثالث: shared.",
+     "ar": "ما كان ينبغي أن يشارك الرسالة."
+    },
+    {
+     "wrong": "We should asked for permission.",
+     "options": [
+      "We should asked for permission.",
+      "We should have asked for permission.",
+      "We should have ask for permission."
+     ],
+     "answer": "We should have asked for permission.",
+     "explanation": "الصيغة: should have + التصريف الثالث.",
+     "ar": "كان ينبغي أن نطلب الإذن."
+    },
+    {
+     "wrong": "She ought to has refused the offer.",
+     "options": [
+      "She ought to has refused the offer.",
+      "She ought to have refused the offer.",
+      "She ought have refused the offer."
+     ],
+     "answer": "She ought to have refused the offer.",
+     "explanation": "ought to have + التصريف الثالث.",
+     "ar": "كان ينبغي أن ترفض العرض."
+    },
+    {
+     "wrong": "They shouldn't published the photo without consent.",
+     "options": [
+      "They shouldn't published the photo without consent.",
+      "They shouldn't have published the photo without consent.",
+      "They shouldn't have publish the photo without consent."
+     ],
+     "answer": "They shouldn't have published the photo without consent.",
+     "explanation": "النقد على فعل وقع: shouldn't have + التصريف الثالث.",
+     "ar": "ما كان ينبغي أن ينشروا الصورة دون موافقة."
+    },
+    {
+     "wrong": "You should have asked me before you decide.",
+     "options": [
+      "You should have asked me before you decide.",
+      "You should have asked me before you decided.",
+      "You should asked me before you decided."
+     ],
+     "answer": "You should have asked me before you decided.",
+     "explanation": "السياق كله ماضٍ، فالفعل الثاني يأخذ الماضي البسيط decided.",
+     "ar": "كان ينبغي أن تسألني قبل أن تقرر."
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "title": "ابتكار",
+   "items": [
+    {
+     "wrong": "I had my laptop repair last week.",
+     "options": [
+      "I had my laptop repair last week.",
+      "I had my laptop repaired last week.",
+      "I had repaired my laptop last week."
+     ],
+     "answer": "I had my laptop repaired last week.",
+     "explanation": "have + المفعول + التصريف الثالث للخدمة التي يقوم بها غيرك.",
+     "ar": "أصلحت حاسوبي الأسبوع الماضي (عند فني)."
+    },
+    {
+     "wrong": "They are having a new app build.",
+     "options": [
+      "They are having a new app build.",
+      "They are having a new app built.",
+      "They are having built a new app."
+     ],
+     "answer": "They are having a new app built.",
+     "explanation": "have + المفعول + التصريف الثالث: built.",
+     "ar": "يجرى بناء تطبيق جديد لهم."
+    },
+    {
+     "wrong": "She get her website redesigned.",
+     "options": [
+      "She get her website redesigned.",
+      "She got her website redesigned.",
+      "She got her website redesign."
+     ],
+     "answer": "She got her website redesigned.",
+     "explanation": "الزمن يتغير على get، والفعل الثاني يبقى في التصريف الثالث.",
+     "ar": "أعادت تصميم موقعها."
+    },
+    {
+     "wrong": "He had his idea steal by a competitor.",
+     "options": [
+      "He had his idea steal by a competitor.",
+      "He had his idea stolen by a competitor.",
+      "He had stolen his idea by a competitor."
+     ],
+     "answer": "He had his idea stolen by a competitor.",
+     "explanation": "التصريف الثالث من steal هو stolen.",
+     "ar": "سُرقت فكرته بواسطة منافس."
+    },
+    {
+     "wrong": "We will have the prototype test before launch.",
+     "options": [
+      "We will have the prototype test before launch.",
+      "We will have the prototype tested before launch.",
+      "We will tested the prototype before launch."
+     ],
+     "answer": "We will have the prototype tested before launch.",
+     "explanation": "have + المفعول + التصريف الثالث: tested.",
+     "ar": "سنختبر النموذج الأولي قبل الإطلاق."
+    },
+    {
+     "wrong": "I had my car fix yesterday.",
+     "options": [
+      "I had my car fix yesterday.",
+      "I had my car fixed yesterday.",
+      "I had fixed my car yesterday."
+     ],
+     "answer": "I had my car fixed yesterday.",
+     "explanation": "have + المفعول + التصريف الثالث: fixed.",
+     "ar": "أصلحت سيارتي أمس."
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "title": "مناظرات",
+   "items": [
+    {
+     "wrong": "We will not win if we don't prepare well.",
+     "options": [
+      "We will not win if we don't prepare well.",
+      "We will not win unless we prepare well.",
+      "We will not win unless we don't prepare well."
+     ],
+     "answer": "We will not win unless we prepare well.",
+     "explanation": "unless تعني if not، فلا نضيف not بعدها، وهذه الصيغة هي الأدق في المناظرة.",
+     "ar": "لن نفوز إلا إذا استعددنا جيدًا."
+    },
+    {
+     "wrong": "You may speak provided that you will stay calm.",
+     "options": [
+      "You may speak provided that you will stay calm.",
+      "You may speak provided that you stay calm.",
+      "You may speak provided that you stayed calm."
+     ],
+     "answer": "You may speak provided that you stay calm.",
+     "explanation": "بعد provided that مضارع بسيط لا will.",
+     "ar": "يمكنك أن تتحدث بشرط أن تبقى هادئًا."
+    },
+    {
+     "wrong": "Unless the evidence is not strong, the argument will fail.",
+     "options": [
+      "Unless the evidence is not strong, the argument will fail.",
+      "Unless the evidence is strong, the argument will fail.",
+      "If the evidence is strong, the argument will fail."
+     ],
+     "answer": "Unless the evidence is strong, the argument will fail.",
+     "explanation": "unless تحمل النفي في معناها، فلا نضيف not.",
+     "ar": "إلا إذا كانت الأدلة قوية فستفشل الحجة."
+    },
+    {
+     "wrong": "The motion will pass as long as the majority will agree.",
+     "options": [
+      "The motion will pass as long as the majority will agree.",
+      "The motion will pass as long as the majority agrees.",
+      "The motion will pass as long as the majority agreed."
+     ],
+     "answer": "The motion will pass as long as the majority agrees.",
+     "explanation": "بعد as long as مضارع بسيط، والمفرد يأخذ s.",
+     "ar": "سيُقر الاقتراح ما دامت الأغلبية توافق."
+    },
+    {
+     "wrong": "We can reach a deal unless both sides compromise.",
+     "options": [
+      "We can reach a deal unless both sides compromise.",
+      "We can reach a deal provided that both sides compromise.",
+      "We can reach a deal provided that both sides will compromise."
+     ],
+     "answer": "We can reach a deal provided that both sides compromise.",
+     "explanation": "المعنى شرط لا استثناء، فالصحيح provided that.",
+     "ar": "يمكننا التوصل إلى اتفاق بشرط أن يتنازل الطرفان."
+    },
+    {
+     "wrong": "Unless it will rain, we will meet outside.",
+     "options": [
+      "Unless it will rain, we will meet outside.",
+      "Unless it rains, we will meet outside.",
+      "Unless it rained, we will meet outside."
+     ],
+     "answer": "Unless it rains, we will meet outside.",
+     "explanation": "بعد unless مضارع بسيط لا will.",
+     "ar": "إلا إذا أمطرت فسنلتقي في الخارج."
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "title": "بحث ومشاريع",
+   "items": [
+    {
+     "wrong": "We collected the data for to test the hypothesis.",
+     "options": [
+      "We collected the data for to test the hypothesis.",
+      "We collected the data in order to test the hypothesis.",
+      "We collected the data in order test the hypothesis."
+     ],
+     "answer": "We collected the data in order to test the hypothesis.",
+     "explanation": "الغرض: in order to + فعل مجرد، أو to وحدها.",
+     "ar": "جمعنا البيانات لاختبار الفرضية."
+    },
+    {
+     "wrong": "She saved the file so that the team can read it yesterday.",
+     "options": [
+      "She saved the file so that the team can read it yesterday.",
+      "She saved the file so that the team could read it.",
+      "She saved the file so that the team reads it."
+     ],
+     "answer": "She saved the file so that the team could read it.",
+     "explanation": "so that + جملة كاملة، وفي الماضي نستخدم could.",
+     "ar": "حفظت الملف حتى يستطيع الفريق قراءته."
+    },
+    {
+     "wrong": "I noted the date so as not miss the deadline.",
+     "options": [
+      "I noted the date so as not miss the deadline.",
+      "I noted the date so as not to miss the deadline.",
+      "I noted the date so as to not missing the deadline."
+     ],
+     "answer": "I noted the date so as not to miss the deadline.",
+     "explanation": "الصيغة: so as not to + فعل مجرد.",
+     "ar": "سجلت التاريخ حتى لا أفوّت الموعد النهائي."
+    },
+    {
+     "wrong": "The first study was small; therefore, the results were clear.",
+     "options": [
+      "The first study was small; therefore, the results were clear.",
+      "The first study was small; however, the results were clear.",
+      "The first study was small; moreover, the results were clear."
+     ],
+     "answer": "The first study was small; however, the results were clear.",
+     "explanation": "المعنى تناقضي، فيلزم however لا therefore.",
+     "ar": "كانت الدراسة الأولى صغيرة؛ لكن النتائج كانت واضحة."
+    },
+    {
+     "wrong": "The sample was small; however, the findings are limited.",
+     "options": [
+      "The sample was small; however, the findings are limited.",
+      "The sample was small; therefore, the findings are limited.",
+      "The sample was small; whereas, the findings are limited."
+     ],
+     "answer": "The sample was small; therefore, the findings are limited.",
+     "explanation": "العلاقة سببية، فيلزم therefore.",
+     "ar": "كانت العينة صغيرة؛ لذلك النتائج محدودة."
+    },
+    {
+     "wrong": "We wrote the plan in order explain the method.",
+     "options": [
+      "We wrote the plan in order explain the method.",
+      "We wrote the plan in order to explain the method.",
+      "We wrote the plan in order explaining the method."
+     ],
+     "answer": "We wrote the plan in order to explain the method.",
+     "explanation": "in order to + فعل مجرد.",
+     "ar": "كتبنا الخطة لشرح الطريقة."
+    }
+   ]
+  }
+ ]
+}

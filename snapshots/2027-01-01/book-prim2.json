@@ -1,0 +1,572 @@
+{
+ "grade": "prim2",
+ "_source": "Ministry of Education and Technical Education, Primary 2 English, Term 1, 2026/2027 Student Book (image-only PDF; Scope and Sequence p.4 read visually, lesson titles from book/assessments OCR)",
+ "_url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/English_language_prim2_t1.pdf",
+ "_completeness": "structure complete (6 units x 4 lessons); vocabulary = Scope and Sequence core lists only (Vocabulary + Phonics example words), lesson-level labelled words not extracted; Arabic meanings NOT in source, ar empty pending Step Ahead/El-Moasser sourcing",
+ "units": [
+  {
+   "u": 1,
+   "title": "Let's Get Started",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Classroom Greetings"
+    },
+    {
+     "l": 2,
+     "title": "Around the Classroom"
+    },
+    {
+     "l": 3,
+     "title": "Our Classroom Objects"
+    },
+    {
+     "l": 4,
+     "title": "Let's Write Together!"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "hello",
+     "ar": ""
+    },
+    {
+     "en": "goodbye",
+     "ar": ""
+    },
+    {
+     "en": "teacher",
+     "ar": ""
+    },
+    {
+     "en": "chair",
+     "ar": ""
+    },
+    {
+     "en": "desk",
+     "ar": ""
+    },
+    {
+     "en": "eraser",
+     "ar": ""
+    },
+    {
+     "en": "book",
+     "ar": ""
+    },
+    {
+     "en": "ruler",
+     "ar": ""
+    },
+    {
+     "en": "bag",
+     "ar": ""
+    },
+    {
+     "en": "window",
+     "ar": ""
+    },
+    {
+     "en": "door",
+     "ar": ""
+    },
+    {
+     "en": "board",
+     "ar": ""
+    },
+    {
+     "en": "pencil case",
+     "ar": ""
+    },
+    {
+     "en": "cat",
+     "ar": ""
+    },
+    {
+     "en": "hat",
+     "ar": ""
+    },
+    {
+     "en": "cap",
+     "ar": ""
+    },
+    {
+     "en": "pen",
+     "ar": ""
+    },
+    {
+     "en": "ten",
+     "ar": ""
+    },
+    {
+     "en": "red",
+     "ar": ""
+    },
+    {
+     "en": "zip",
+     "ar": ""
+    },
+    {
+     "en": "big",
+     "ar": ""
+    },
+    {
+     "en": "pin",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 2,
+   "title": "Colors, Shapes, and Numbers",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Colors and Shapes"
+    },
+    {
+     "l": 2,
+     "title": "Shapes and Colors Around Us"
+    },
+    {
+     "l": 3,
+     "title": "Numbers and Counting"
+    },
+    {
+     "l": 4,
+     "title": "Let's Count Together"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "red",
+     "ar": ""
+    },
+    {
+     "en": "blue",
+     "ar": ""
+    },
+    {
+     "en": "green",
+     "ar": ""
+    },
+    {
+     "en": "yellow",
+     "ar": ""
+    },
+    {
+     "en": "circle",
+     "ar": ""
+    },
+    {
+     "en": "square",
+     "ar": ""
+    },
+    {
+     "en": "triangle",
+     "ar": ""
+    },
+    {
+     "en": "dog",
+     "ar": ""
+    },
+    {
+     "en": "box",
+     "ar": ""
+    },
+    {
+     "en": "fox",
+     "ar": ""
+    },
+    {
+     "en": "sun",
+     "ar": ""
+    },
+    {
+     "en": "cup",
+     "ar": ""
+    },
+    {
+     "en": "bun",
+     "ar": ""
+    },
+    {
+     "en": "cake",
+     "ar": ""
+    },
+    {
+     "en": "lake",
+     "ar": ""
+    },
+    {
+     "en": "snake",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 3,
+   "title": "Classroom Actions & Routines",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Classroom Actions"
+    },
+    {
+     "l": 2,
+     "title": "Let's Talk about Class Routines"
+    },
+    {
+     "l": 3,
+     "title": "All About Our Classroom"
+    },
+    {
+     "l": 4,
+     "title": "Writing About Our Class"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "write",
+     "ar": ""
+    },
+    {
+     "en": "draw",
+     "ar": ""
+    },
+    {
+     "en": "read",
+     "ar": ""
+    },
+    {
+     "en": "color",
+     "ar": ""
+    },
+    {
+     "en": "clean",
+     "ar": ""
+    },
+    {
+     "en": "play",
+     "ar": ""
+    },
+    {
+     "en": "sit",
+     "ar": ""
+    },
+    {
+     "en": "stand",
+     "ar": ""
+    },
+    {
+     "en": "raise",
+     "ar": ""
+    },
+    {
+     "en": "open",
+     "ar": ""
+    },
+    {
+     "en": "close",
+     "ar": ""
+    },
+    {
+     "en": "sing",
+     "ar": ""
+    },
+    {
+     "en": "clap",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 4,
+   "title": "Everyday Life",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "My Family"
+    },
+    {
+     "l": 2,
+     "title": "All About Me"
+    },
+    {
+     "l": 3,
+     "title": "My Life at Home"
+    },
+    {
+     "l": 4,
+     "title": "Me and My Family"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "mother",
+     "ar": ""
+    },
+    {
+     "en": "father",
+     "ar": ""
+    },
+    {
+     "en": "sister",
+     "ar": ""
+    },
+    {
+     "en": "brother",
+     "ar": ""
+    },
+    {
+     "en": "grandmother",
+     "ar": ""
+    },
+    {
+     "en": "grandfather",
+     "ar": ""
+    },
+    {
+     "en": "nose",
+     "ar": ""
+    },
+    {
+     "en": "rose",
+     "ar": ""
+    },
+    {
+     "en": "glue",
+     "ar": ""
+    },
+    {
+     "en": "cube",
+     "ar": ""
+    },
+    {
+     "en": "thin",
+     "ar": ""
+    },
+    {
+     "en": "thumb",
+     "ar": ""
+    },
+    {
+     "en": "teeth",
+     "ar": ""
+    },
+    {
+     "en": "thick",
+     "ar": ""
+    },
+    {
+     "en": "thunder",
+     "ar": ""
+    },
+    {
+     "en": "math",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 5,
+   "title": "My Home",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "Inside My Home"
+    },
+    {
+     "l": 2,
+     "title": "What's in My Home?"
+    },
+    {
+     "l": 3,
+     "title": "My Favorite Room"
+    },
+    {
+     "l": 4,
+     "title": "Actions at Home"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "table",
+     "ar": ""
+    },
+    {
+     "en": "chair",
+     "ar": ""
+    },
+    {
+     "en": "bed",
+     "ar": ""
+    },
+    {
+     "en": "door",
+     "ar": ""
+    },
+    {
+     "en": "window",
+     "ar": ""
+    },
+    {
+     "en": "lamp",
+     "ar": ""
+    },
+    {
+     "en": "cup",
+     "ar": ""
+    },
+    {
+     "en": "plate",
+     "ar": ""
+    },
+    {
+     "en": "cook",
+     "ar": ""
+    },
+    {
+     "en": "clean",
+     "ar": ""
+    },
+    {
+     "en": "help",
+     "ar": ""
+    },
+    {
+     "en": "watch",
+     "ar": ""
+    },
+    {
+     "en": "eat",
+     "ar": ""
+    },
+    {
+     "en": "play",
+     "ar": ""
+    },
+    {
+     "en": "sleep",
+     "ar": ""
+    },
+    {
+     "en": "brush",
+     "ar": ""
+    },
+    {
+     "en": "read",
+     "ar": ""
+    },
+    {
+     "en": "sit",
+     "ar": ""
+    },
+    {
+     "en": "ship",
+     "ar": ""
+    },
+    {
+     "en": "shop",
+     "ar": ""
+    },
+    {
+     "en": "fish",
+     "ar": ""
+    },
+    {
+     "en": "mother",
+     "ar": ""
+    },
+    {
+     "en": "father",
+     "ar": ""
+    },
+    {
+     "en": "that",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  },
+  {
+   "u": 6,
+   "title": "Rooms at Home",
+   "lessons": [
+    {
+     "l": 1,
+     "title": "My Home"
+    },
+    {
+     "l": 2,
+     "title": "Let's Talk About Our Home"
+    },
+    {
+     "l": 3,
+     "title": "Where Things Are in My Home!"
+    },
+    {
+     "l": 4,
+     "title": "I Can Read and Write About My Home!"
+    }
+   ],
+   "vocab": [
+    {
+     "en": "kitchen",
+     "ar": ""
+    },
+    {
+     "en": "living room",
+     "ar": ""
+    },
+    {
+     "en": "bedroom",
+     "ar": ""
+    },
+    {
+     "en": "bathroom",
+     "ar": ""
+    },
+    {
+     "en": "dining room",
+     "ar": ""
+    },
+    {
+     "en": "garden",
+     "ar": ""
+    },
+    {
+     "en": "hall",
+     "ar": ""
+    },
+    {
+     "en": "balcony",
+     "ar": ""
+    },
+    {
+     "en": "chair",
+     "ar": ""
+    },
+    {
+     "en": "chin",
+     "ar": ""
+    },
+    {
+     "en": "lunch",
+     "ar": ""
+    }
+   ],
+   "expressions": [],
+   "passages": []
+  }
+ ]
+}

@@ -1,0 +1,756 @@
+{
+ "book": "El-Moasser 3 Sec - 2027 T1",
+ "kind": "gaps",
+ "blocks": [
+  {
+   "id": "76",
+   "unit": "الوحدة ١",
+   "pill": "مراجعة الوحدة ١",
+   "printed_pages": "76",
+   "notice_ar": "الكتاب مابيديش إجابة: الصفحة دي ملهاش أسئلة بمفتاح؛ المصطلحات والجمل مطبوعة زي ما هي.",
+   "sets": [
+    {
+     "title": "Writing through the Exam - Blog post terminology",
+     "kind": "terminology_table",
+     "printed_page": "76",
+     "columns": [
+      "Term",
+      "Definition"
+     ],
+     "note": null,
+     "items": [
+      {
+       "n": 1,
+       "term": "Audience",
+       "definition": "The readers the post is intended for (e.g. teenagers, students, general public)",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 2,
+       "term": "Blog",
+       "definition": "A regularly updated website or journal that contains individual entries called blog posts",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 3,
+       "term": "Blog Post",
+       "definition": "A single article or entry published on a blog",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 4,
+       "term": "Call to Action (CTA)",
+       "definition": "A sentence encouraging the reader to take an action (e.g., comment, share, subscribe)",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 5,
+       "term": "Catchy Title",
+       "definition": "A headline designed to attract clicks and grab the reader's attention",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 6,
+       "term": "Hook",
+       "definition": "An engaging opening that grabs the reader's attention (a question, quote, fact, or anecdote)",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 7,
+       "term": "Subheading",
+       "definition": "A smaller heading used to divide sections of a blog post for easier reading",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 8,
+       "term": "Title",
+       "definition": "A catchy and clear headline that summarizes the blog post's content",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 9,
+       "term": "Tone",
+       "definition": "The style or attitude of the writer, such as formal, informal, humorous, or serious",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 10,
+       "term": "Topic",
+       "definition": "The subject or theme of the blog post",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      },
+      {
+       "n": 11,
+       "term": "Transition Words",
+       "definition": "Words like first, next, however, finally that help connect ideas smoothly",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null
+      }
+     ]
+    },
+    {
+     "title": "10 Language through the Exam",
+     "kind": "language_in_context",
+     "printed_page": "76",
+     "columns": null,
+     "note": "The book prints these as example sentences with the grammar point in colour; there is no blank and no question. None of the ten is in the app - this is the gap on this page.",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Some flour has been bought.",
+       "target": "has been bought",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 2,
+       "stem": "The babies have been fed.",
+       "target": "have been fed",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 3,
+       "stem": "The train hasn't arrived yet. We're still waiting.",
+       "target": "hasn't arrived yet",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 4,
+       "stem": "Mum has prepared lunch. I can smell her delicious food.",
+       "target": "has prepared",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 5,
+       "stem": "I have sent three emails this morning. I'll send two more.",
+       "target": "have sent",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 6,
+       "stem": "I have never played squash. I don't even know its rules.",
+       "target": "have never played",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 7,
+       "stem": "He has just arrived home. Let him relax for a few minutes.",
+       "target": "has just arrived",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 8,
+       "stem": "I haven't heard from her for ages. I hope she is better.",
+       "target": "haven't heard ... for ages",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 9,
+       "stem": "Rokaya has done the housework, so she can watch TV now.",
+       "target": "has done",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 10,
+       "stem": "Rokaya has been doing the housework, so she looks very tired.",
+       "target": "has been doing",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      }
+     ]
+    }
+   ],
+   "new_items": 21,
+   "live_items": 0
+  },
+  {
+   "id": "138",
+   "unit": "الوحدة ٢",
+   "pill": "مراجعة الوحدة ٢",
+   "printed_pages": "138",
+   "notice_ar": "الكتاب مابيديش إجابة: الصفحة دي ملهاش أسئلة بمفتاح؛ المصطلحات والجمل مطبوعة زي ما هي.",
+   "sets": [
+    {
+     "title": "Writing through the Exam - Argumentative essay terminology",
+     "kind": "terminology_table",
+     "printed_page": "138",
+     "columns": [
+      "Term",
+      "Definition"
+     ],
+     "note": null,
+     "items": [
+      {
+       "n": 1,
+       "term": "Essay",
+       "definition": "A piece of writing about one topic. It has an introduction, body, and conclusion.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "مقالة تتناول موضوعا محددا وتتكون من مقدمة وجسم وخاتمة."
+      },
+      {
+       "n": 2,
+       "term": "Argumentative essay",
+       "definition": "An essay that gives an opinion and supports it with reasons.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "مقالة تقدم رأيا وتدعمه بالأسباب والأدلة."
+      },
+      {
+       "n": 3,
+       "term": "Opinion",
+       "definition": "What you believe or think.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "الرأي الشخصي أو ما تعتقده."
+      },
+      {
+       "n": 4,
+       "term": "Reason",
+       "definition": "Why you think your opinion is right.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "السبب الذي يجعلك ترى أن رأيك صحيح."
+      },
+      {
+       "n": 5,
+       "term": "Evidence",
+       "definition": "A fact or example that supports your reason.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "دليل مثل حقيقة أو مثال يدعم السبب."
+      },
+      {
+       "n": 6,
+       "term": "Introduction",
+       "definition": "The beginning of the essay that tells the topic and your opinion.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "مقدمة المقال وتعرض الموضوع ورأيك."
+      },
+      {
+       "n": 7,
+       "term": "Body paragraph",
+       "definition": "A paragraph in the middle that gives reasons and examples.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "فقرة في وسط المقال تقدم الأسباب والأمثلة."
+      },
+      {
+       "n": 8,
+       "term": "Supporting paragraph",
+       "definition": "A body paragraph that explains your opinion.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": null,
+       "ar": "فقرة تدعم رأيك وتوضح الأسباب."
+      }
+     ]
+    },
+    {
+     "title": "10 Language through the Exam",
+     "kind": "language_in_context",
+     "printed_page": "138",
+     "columns": null,
+     "note": "The book prints these as example sentences with the grammar point in colour; there is no blank and no question. None of the ten is in the app - this is the gap on this page.",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Mr Ayman said that Mostafa was polite.",
+       "target": "said",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 2,
+       "stem": "Noha said that she was in grade three secondary.",
+       "target": "she",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 3,
+       "stem": "I told Ashraf that house was mine.",
+       "target": "mine",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 4,
+       "stem": "Ayman said that he would like to borrow my bike.",
+       "target": "my",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 5,
+       "stem": "Ahmed told Rodayna the red book was not hers.",
+       "target": "hers",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 6,
+       "stem": "Omar said they were leaving then.",
+       "target": "then",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 7,
+       "stem": "Mum said that I had refused to help her.",
+       "target": "I",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 8,
+       "stem": "Ali said that he was doing his homework then.",
+       "target": "then",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 9,
+       "stem": "Last Monday, Amira said she would visit us the day after.",
+       "target": "the day after",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 10,
+       "stem": "Rami promised me that he would buy me a bike the following week.",
+       "target": "would",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      }
+     ]
+    }
+   ],
+   "new_items": 18,
+   "live_items": 0
+  },
+  {
+   "id": "198",
+   "unit": "الوحدة ٣",
+   "pill": "مراجعة الوحدة ٣ — أولى",
+   "printed_pages": "198",
+   "notice_ar": "الكتاب مابيديش إجابة: الصفحة دي ملهاش أسئلة بمفتاح؛ الكلمات وجمل الأمثلة مطبوعة زي ما هي.",
+   "sets": [
+    {
+     "title": "10 Vocabulary through the Exam",
+     "kind": "vocab_in_context",
+     "printed_page": "198",
+     "columns": null,
+     "note": "The book prints these as example sentences with the target word in colour; there is no blank and no question. None of the ten is in the app - this is the gap on this page.",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Educational projects often support marginalized groups who lack equal opportunities.",
+       "target": "marginalized",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 2,
+       "stem": "In recent decades, severe climate changes have had profound effects on coastal areas.",
+       "target": "profound",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 3,
+       "stem": "After the flood, the villagers showed great resilience by rebuilding their homes and continuing their lives with hope.",
+       "target": "resilience",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 4,
+       "stem": "The meteorologist predicted thunderstorms across the northern region.",
+       "target": "meteorologist",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 5,
+       "stem": "The country experienced a deadly heat wave that lasted for two weeks.",
+       "target": "heat wave",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 6,
+       "stem": "The long lack of rain caused a drought in the village.",
+       "target": "drought",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 7,
+       "stem": "After many floods, the city improved its climate resilience by building stronger drainage systems.",
+       "target": "climate resilience",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 8,
+       "stem": "To protect the environment, I ride my bike to reduce my carbon footprint.",
+       "target": "carbon footprint",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 9,
+       "stem": "The marketing team had to bear the brunt of workload after two members resigned.",
+       "target": "bear the brunt",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      },
+      {
+       "n": 10,
+       "stem": "Solar energy is a sustainable solution for the future.",
+       "target": "sustainable",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the word in it",
+       "already_live": false
+      }
+     ]
+    }
+   ],
+   "new_items": 10,
+   "live_items": 25
+  },
+  {
+   "id": "199",
+   "unit": "الوحدة ٣",
+   "pill": "مراجعة الوحدة ٣ — ثانية",
+   "printed_pages": "199",
+   "notice_ar": "الكتاب مابيديش إجابة: الصفحة دي ملهاش أسئلة بمفتاح؛ الكلمات وجمل الأمثلة مطبوعة زي ما هي.",
+   "sets": [
+    {
+     "title": "Writing through the Exam - Persuasive writing terminology",
+     "kind": "terminology_table",
+     "printed_page": "199",
+     "columns": [
+      "Term",
+      "Definition"
+     ],
+     "note": "Terms already exercised in the bank are flagged; the table itself is not printed in the app. \"hook = attention grabber\" is the one the bank does not carry.",
+     "items": [
+      {
+       "n": 4,
+       "term": "hook = attention grabber",
+       "ar": "جملة جذب الانتباه",
+       "definition": "The first sentence to catch the reader's attention.",
+       "definition_ar": "الجملة الافتتاحية الجذابة.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the term and its definition",
+       "already_live": false,
+       "app_where": null
+      }
+     ]
+    },
+    {
+     "title": "10 Language through the Exam",
+     "kind": "language_in_context",
+     "printed_page": "199",
+     "columns": null,
+     "note": "The book prints these as example sentences with the grammar point in colour; there is no blank and no question. None of the ten is in the app - this is the gap on this page.",
+     "items": [
+      {
+       "n": 1,
+       "stem": "He must be a doctor. I feel sure.",
+       "target": "must",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 2,
+       "stem": "He might be a doctor. I have no idea.",
+       "target": "might",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 3,
+       "stem": "Rodayna always comes first. She must be clever.",
+       "target": "must",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 4,
+       "stem": "Rodayna always comes first. She can't be lazy.",
+       "target": "can't",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 5,
+       "stem": "I can smell my mother's delicious food. She must be preparing lunch.",
+       "target": "must be preparing",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 6,
+       "stem": "Leen looked happy. She must have heard some good news.",
+       "target": "must have heard",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 7,
+       "stem": "Leen was absent when the good news was announced. She can't have heard it.",
+       "target": "can't have heard",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 8,
+       "stem": "The car no longer breaks down. It must have been fixed by the mechanic.",
+       "target": "must have been fixed",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 9,
+       "stem": "You should do what is right and fair.",
+       "target": "should",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      },
+      {
+       "n": 10,
+       "stem": "He missed the train. He should have got up earlier.",
+       "target": "should have got up",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the grammar point in it",
+       "already_live": false
+      }
+     ]
+    }
+   ],
+   "new_items": 11,
+   "live_items": 7
+  },
+  {
+   "id": "264",
+   "unit": "الوحدة ٤",
+   "pill": "مراجعة الوحدة ٤",
+   "printed_pages": "264",
+   "notice_ar": "الكتاب مابيديش إجابة: الصفحة دي شرح مكتوب وجمل أمثلة، مفيش أسئلة بمفتاح.",
+   "sets": [
+    {
+     "title": "Writing through the Exam - What is a Short Story ?",
+     "kind": "teaching_block",
+     "printed_page": "264",
+     "columns": null,
+     "note": null,
+     "items": [
+      {
+       "n": 1,
+       "part": "Beginning (Introduction)",
+       "part_ar": "البداية",
+       "text": "Introduces characters, setting, and sometimes hints at the conflict.",
+       "text_ar": "تقدم الشخصيات، والإطار الزماني والمكاني، وأحيانا تلمح إلى الصراع.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the teaching text",
+       "already_live": false
+      },
+      {
+       "n": 2,
+       "part": "Middle (Development)",
+       "part_ar": "الوسط",
+       "text": "Shows the main events, builds tension, and develops the conflict.",
+       "text_ar": "تظهر الأحداث الرئيسية، وترفع التوتر، وتطور الصراع.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the teaching text",
+       "already_live": false
+      },
+      {
+       "n": 3,
+       "part": "End (Resolution)",
+       "part_ar": "النهاية",
+       "text": "Resolves the conflict and shows the outcome.",
+       "text_ar": "تحل المشاكل وتعرض النتيجة.",
+       "answer": null,
+       "answer_source": "not a question - the book prints the teaching text",
+       "already_live": false
+      }
+     ]
+    },
+    {
+     "title": "10 Language through the Exam",
+     "kind": "language_in_context",
+     "printed_page": "264",
+     "columns": null,
+     "note": "The book prints these as example sentences with the compound adjective in colour; there is no blank and no question. None of the ten is in the app.",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Asia is described as one of the densely populated continents.",
+       "target": "densely populated",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 2,
+       "stem": "The children at the party were very well-behaved and listened to the rules.",
+       "target": "well-behaved",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 3,
+       "stem": "My grandma loves to wear old-fashioned dresses from the 1970s.",
+       "target": "old-fashioned",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 4,
+       "stem": "Writing a research paper is a time-consuming task that takes a lot of time and effort.",
+       "target": "time-consuming",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 5,
+       "stem": "We bought a brand-new car that had a unique color.",
+       "target": "brand-new",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 6,
+       "stem": "The battery in my phone is long-lasting, so it rarely needs to be charged.",
+       "target": "long-lasting",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 7,
+       "stem": "Being short-sighted, she didn't expect the results of her decision.",
+       "target": "short-sighted",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 8,
+       "stem": "Malak looked calm and self-confident during her speech in front of the class.",
+       "target": "self-confident",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 9,
+       "stem": "The turtle is a slow-moving animal, so it cannot move quickly.",
+       "target": "slow-moving",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      },
+      {
+       "n": 10,
+       "stem": "Your opinion is crystal-clear; you needn't explain it.",
+       "target": "crystal-clear",
+       "answer": null,
+       "answer_source": "not a question - the book prints the sentence with the compound adjective in it",
+       "already_live": false
+      }
+     ]
+    }
+   ],
+   "new_items": 13,
+   "live_items": 0
+  }
+ ],
+ "totals": {
+  "new_items": 73,
+  "blocks": 5
+ }
+}

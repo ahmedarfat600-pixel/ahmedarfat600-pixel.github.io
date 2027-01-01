@@ -1,0 +1,90 @@
+{
+ "book": "El-Moasser 3 Sec - 2027 T1",
+ "kind": "study page the site has nothing from",
+ "note": "Transcribed from the scan; printed page number read from the footer.",
+ "blocks": [
+  {
+   "book": "El-Moasser 3 Sec - 2027 T1",
+   "kind": "study page the site has nothing from",
+   "pdf_page": 372,
+   "printed_page": "376",
+   "unit": 6,
+   "unit_title": "Let's Hang Out!",
+   "section": "Reading & Listening Texts in points",
+   "layout": "Each reading and listening text of the unit in a box: a green tag naming the lesson and its student-book pages, a title, then numbered points. A narrow column on the right carries the book's guidance box for the page.",
+   "texts": [
+    {
+     "lesson": "Lesson 1",
+     "sb_pages": "83",
+     "title": "An Embarrassing Moment",
+     "points": [
+      "The text is a personal story about attending a celebration for a friend's promotion at a downtown restaurant.",
+      "The narrator was feeling confident and sociable until they accidentally knocked over the salt, splashing it all over their friend Sarah's dress.",
+      "The moment was mortifying, and the narrator felt helpless and embarrassed.",
+      "Sarah reacted with kindness, went to clean her dress, and reassured the narrator, telling them that such accidents happen.",
+      "The experience taught the narrator the importance of having true friends who stand by you during difficult moments."
+     ]
+    },
+    {
+     "lesson": "Lesson 2",
+     "sb_pages": "84",
+     "title": "The Benefits of Socializing",
+     "points": [
+      "The text explains why hanging out with friends makes people feel good.",
+      "When we spend time with others, our bodies release hormones that reduce stress and boost our mood.",
+      "Regular social interaction can strengthen our immune system and help us live longer.",
+      "Socializing also helps us develop better communication skills, increases confidence, and connects us to our community.",
+      "The text emphasizes that quality matters more than quantity, and having a few close friends is more beneficial than many superficial connections."
+     ]
+    },
+    {
+     "lesson": "Lesson 3",
+     "sb_pages": "88",
+     "title": "A Beautiful Day with Friends",
+     "points": [
+      "The text describes a wonderful day Hend spent with her friends at the park.",
+      "They had a picnic with sandwiches, fruit, and juice, and played football and took funny photos.",
+      "Later, they walked by the lake, enjoying the peaceful breeze, and had ice cream at a small café.",
+      "Hind felt grateful for her caring friends and thought it was the happiest day she had experienced.",
+      "The story highlights the simple joy and shared memories that come from spending time with friends."
+     ]
+    },
+    {
+     "lesson": "Lesson 4",
+     "sb_pages": "90 & 91",
+     "title": "The Importance of Friendship",
+     "points": [
+      "Spending time with friends offers more than just fun; it provides essential health benefits for both mind and body.",
+      "Socializing helps us learn important skills like communication, compromise, and empathy.",
+      "The text acknowledges that modern life, with its packed schedules, can make it a struggle to find time for friends.",
+      "Despite these challenges, making an effort to maintain friendships is an important investment in your health and well-being."
+     ]
+    },
+    {
+     "lesson": "Lesson 5",
+     "sb_pages": "94",
+     "title": "The Olive Tree-Great food, Poor service",
+     "points": [
+      "This text is a review of a restaurant called The Olive Tree.",
+      "The writer praises the food, describing it as excellent, hot, and delicious.",
+      "However, the service was disappointing, as the waiter was very busy, took a long time to arrive at their table, and did not check on them during the meal.",
+      "The overall conclusion is that while the food is enjoyable, the poor service is a significant drawback.",
+      "The writer recommends the restaurant only for a special occasion if you are not in a hurry."
+     ]
+    }
+   ],
+   "guidance_box": {
+    "label_ar": "توجيه:",
+    "text_ar": "الجمل السابقة ستساعدك على التعامل أو كتابة فقرة عن أصدقائك",
+    "sub_label_ar": "فقرة إنشائية إضافية:",
+    "topics_en": [
+     "How to spend time with friends",
+     "the advantages of socializing",
+     "The importance of friendship"
+    ]
+   },
+   "served": "NO - /study-sec3-u6.json returns the app shell, not data, so the review page for Unit 6 has nothing to render for this page",
+   "note": "Transcribed from the scan; printed page number read from the footer."
+  }
+ ]
+}

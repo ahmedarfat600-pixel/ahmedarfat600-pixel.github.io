@@ -1,0 +1,255 @@
+{
+ "grade": "prep1",
+ "bookUnits": 6,
+ "builtFrom": {
+  "words": "words-prep1.json",
+  "questions": "elmoasser-questions-prep1.json"
+ },
+ "units": {
+  "1": {
+   "u": 1,
+   "lessons": {
+    "none": {
+     "words": 14,
+     "questions": 36
+    },
+    "1": {
+     "words": 32,
+     "questions": 0
+    },
+    "2": {
+     "words": 40,
+     "questions": 0
+    },
+    "3": {
+     "words": 55,
+     "questions": 22
+    },
+    "4": {
+     "words": 42,
+     "questions": 0
+    },
+    "5": {
+     "words": 41,
+     "questions": 0
+    },
+    "1-2": {
+     "words": 26,
+     "questions": 26
+    },
+    "5-6": {
+     "words": 20,
+     "questions": 22
+    }
+   }
+  },
+  "2": {
+   "u": 2,
+   "lessons": {
+    "none": {
+     "words": 10,
+     "questions": 29
+    },
+    "1": {
+     "words": 24,
+     "questions": 0
+    },
+    "2": {
+     "words": 39,
+     "questions": 0
+    },
+    "3": {
+     "words": 55,
+     "questions": 24
+    },
+    "4": {
+     "words": 36,
+     "questions": 0
+    },
+    "5": {
+     "words": 37,
+     "questions": 0
+    },
+    "1-2": {
+     "words": 29,
+     "questions": 26
+    },
+    "5-6": {
+     "words": 11,
+     "questions": 22
+    },
+    "R": {
+     "words": 2,
+     "questions": 0
+    }
+   }
+  },
+  "3": {
+   "u": 3,
+   "lessons": {
+    "none": {
+     "words": 11,
+     "questions": 39
+    },
+    "1": {
+     "words": 24,
+     "questions": 0
+    },
+    "2": {
+     "words": 36,
+     "questions": 0
+    },
+    "3": {
+     "words": 61,
+     "questions": 22
+    },
+    "4": {
+     "words": 23,
+     "questions": 0
+    },
+    "5": {
+     "words": 42,
+     "questions": 0
+    },
+    "1-2": {
+     "words": 28,
+     "questions": 26
+    },
+    "5-6": {
+     "words": 8,
+     "questions": 22
+    }
+   }
+  },
+  "4": {
+   "u": 4,
+   "lessons": {
+    "none": {
+     "words": 18,
+     "questions": 37
+    },
+    "1": {
+     "words": 16,
+     "questions": 0
+    },
+    "2": {
+     "words": 19,
+     "questions": 0
+    },
+    "3": {
+     "words": 39,
+     "questions": 22
+    },
+    "4": {
+     "words": 38,
+     "questions": 0
+    },
+    "5": {
+     "words": 15,
+     "questions": 0
+    },
+    "1-2": {
+     "words": 23,
+     "questions": 26
+    },
+    "5-6": {
+     "words": 9,
+     "questions": 17
+    }
+   }
+  },
+  "5": {
+   "u": 5,
+   "lessons": {
+    "none": {
+     "words": 20,
+     "questions": 32
+    },
+    "1": {
+     "words": 21,
+     "questions": 0
+    },
+    "2": {
+     "words": 38,
+     "questions": 0
+    },
+    "3": {
+     "words": 31,
+     "questions": 22
+    },
+    "4": {
+     "words": 19,
+     "questions": 0
+    },
+    "5": {
+     "words": 30,
+     "questions": 0
+    },
+    "1-2": {
+     "words": 36,
+     "questions": 26
+    },
+    "5-6": {
+     "words": 6,
+     "questions": 22
+    }
+   }
+  },
+  "6": {
+   "u": 6,
+   "lessons": {
+    "none": {
+     "words": 16,
+     "questions": 28
+    },
+    "1": {
+     "words": 17,
+     "questions": 2
+    },
+    "2": {
+     "words": 36,
+     "questions": 0
+    },
+    "3": {
+     "words": 69,
+     "questions": 26
+    },
+    "4": {
+     "words": 19,
+     "questions": 0
+    },
+    "5": {
+     "words": 19,
+     "questions": 0
+    },
+    "1-2": {
+     "words": 24,
+     "questions": 29
+    },
+    "5-6": {
+     "words": 9,
+     "questions": 12
+    },
+    "Q": {
+     "words": 14,
+     "questions": 0
+    }
+   }
+  }
+ },
+ "kinds": {
+  "review": [],
+  "home": []
+ },
+ "counts": {
+  "words": {
+   "total": 1347,
+   "inUnits": 1347
+  },
+  "questions": {
+   "total": 1106,
+   "inUnits": 617,
+   "review": 489
+  }
+ }
+}

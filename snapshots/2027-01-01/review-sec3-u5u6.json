@@ -1,0 +1,585 @@
+{
+ "book": "El-Moasser 3 Sec - 2027 T1",
+ "source_pdf": "/downloads/almoasser_sec3_full.pdf",
+ "note": "Pages the site has nothing from, read from the scan. Printed numbers taken from each page footer.",
+ "blocks": [
+  {
+   "id": "U5-P317-TRANSLATION",
+   "unit": 5,
+   "section": "IV TRANSLATION (General Exercises)",
+   "pdf_page": 313,
+   "printed_page": "317",
+   "status": "in the site bank in full",
+   "items_in_site_bank": [
+    1,
+    2
+   ],
+   "items_missing": [],
+   "note": "Checked against the site bank: items 1-2 (Arabic translation) and items 3-4 (English translation) are all present under sb 316-317. Nothing missing here."
+  },
+  {
+   "id": "U5-P318-STUDY",
+   "unit": 5,
+   "section": "Reading & Listening Texts in points",
+   "pdf_page": 314,
+   "printed_page": "318",
+   "status": "absent from the site",
+   "note": "Study page: unit objectives in Arabic, then each reading/listening text of Unit 5 with its student-book page and a numbered Arabic summary (Lessons 1, 2, 3 on this page). No questions."
+  },
+  {
+   "id": "U5-P319-REVIEW",
+   "unit": 5,
+   "section": "Review through the Exam on Unit 5",
+   "pdf_page": 315,
+   "printed_page": "319",
+   "status": "absent from the site",
+   "blocks": [
+    {
+     "type": "vocabulary_list",
+     "title": "25 Vocabulary",
+     "note_ar": "أهم ٢٥ مفردة وردت في كتاب الطالب والنماذج الاسترشادية",
+     "entries": [
+      {
+       "word": "repetitive",
+       "ar": "متكرر"
+      },
+      {
+       "word": "growth mindset",
+       "ar": "عقلية النمو"
+      },
+      {
+       "word": "emotional",
+       "ar": "عاطفي"
+      },
+      {
+       "word": "human insight",
+       "ar": "بصيرة إنسانية"
+      },
+      {
+       "word": "transformation",
+       "ar": "تحول"
+      },
+      {
+       "word": "insight",
+       "ar": "بصيرة / فهم عميق"
+      },
+      {
+       "word": "emotional intelligence",
+       "ar": "الذكاء العاطفي"
+      },
+      {
+       "word": "literacy",
+       "ar": "إلمام بالقراءة والكتابة"
+      },
+      {
+       "word": "climb the career ladder",
+       "ar": "يتدرج في السلم الوظيفي"
+      },
+      {
+       "word": "think outside the box",
+       "ar": "يفكر بطريقة مبتكرة"
+      },
+      {
+       "word": "stay ahead of the curve",
+       "ar": "يسبق التطورات"
+      },
+      {
+       "word": "competitive",
+       "ar": "تنافسي"
+      },
+      {
+       "word": "rapid",
+       "ar": "سريع"
+      },
+      {
+       "word": "digital",
+       "ar": "رقمي"
+      },
+      {
+       "word": "judgment",
+       "ar": "حكم / تقدير"
+      },
+      {
+       "word": "strength",
+       "ar": "قوة"
+      },
+      {
+       "word": "handle",
+       "ar": "يتعامل مع"
+      },
+      {
+       "word": "management",
+       "ar": "إدارة"
+      },
+      {
+       "word": "employee",
+       "ar": "موظف"
+      },
+      {
+       "word": "mindset",
+       "ar": "عقلية"
+      },
+      {
+       "word": "digital literacy",
+       "ar": "الثقافة الرقمية"
+      },
+      {
+       "word": "digital transformation",
+       "ar": "التحول الرقمي"
+      },
+      {
+       "word": "construction",
+       "ar": "بناء / إنشاء"
+      },
+      {
+       "word": "flexibility",
+       "ar": "مرونة"
+      },
+      {
+       "word": "collaboration",
+       "ar": "تعاون"
+      }
+     ]
+    },
+    {
+     "type": "vocabulary_through_the_exam",
+     "title": "10 Vocabulary through the Exam",
+     "instruction": "جمل مختارة على المفردات اللغوية من الأسئلة الأكثر شيوعا في كتاب الطالب والنماذج الاسترشادية واختبارات الثانوية العامة",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She left the job because the work was too repetitive; she used to do the same tasks every day.",
+       "target": "repetitive"
+      },
+      {
+       "n": 2,
+       "stem": "A person with a growth mindset is someone who welcomes learning and improvement.",
+       "target": "growth mindset"
+      },
+      {
+       "n": 3,
+       "stem": "After losing the match, he needed emotional support from his family, not advice about training.",
+       "target": "emotional"
+      },
+      {
+       "n": 4,
+       "stem": "Ali understood that his friend was hiding something; this shows he has good human insight.",
+       "target": "human insight"
+      },
+      {
+       "n": 5,
+       "stem": "Aya is no longer afraid of speaking in public. The course led to a major transformation in her character.",
+       "target": "transformation"
+      },
+      {
+       "n": 6,
+       "stem": "By studying the students' answers carefully, I gained insight into their real needs.",
+       "target": "insight"
+      },
+      {
+       "n": 7,
+       "stem": "During the disagreement, she stayed calm and spoke with care. Her reaction reflected strong emotional intelligence.",
+       "target": "emotional intelligence"
+      },
+      {
+       "n": 8,
+       "stem": "Reem can search online, evaluate websites, and use learning platforms effectively. She has good digital literacy.",
+       "target": "digital literacy"
+      },
+      {
+       "n": 9,
+       "stem": "The company moved from paper records to cloud systems and online services. This change is part of digital transformation.",
+       "target": "digital transformation"
+      },
+      {
+       "n": 10,
+       "stem": "Working in pairs helped Sama and me finish the task faster. Our good collaboration made the project successful.",
+       "target": "collaboration"
+      }
+     ],
+     "note": "The book prints each sentence with the target word underlined and gives no answer line: the underlined word is the point of the item."
+    }
+   ]
+  },
+  {
+   "id": "U5-P320-REVIEW",
+   "unit": 5,
+   "section": "Review through the Exam on Unit 5 (continued)",
+   "pdf_page": 316,
+   "printed_page": "320",
+   "status": "absent from the site",
+   "blocks": [
+    {
+     "type": "writing_terminology",
+     "title": "Writing through the Exam - Main elements of narrative writing",
+     "items": [
+      {
+       "n": 1,
+       "en": "Characters (the people or beings in the story).",
+       "ar": "الشخصيات (الأشخاص أو الكائنات في القصة)."
+      },
+      {
+       "n": 2,
+       "en": "Setting (time and place).",
+       "ar": "الزمان والمكان."
+      },
+      {
+       "n": 3,
+       "en": "Plot (events in order).",
+       "ar": "الحبكة (تسلسل الأحداث)."
+      },
+      {
+       "n": 4,
+       "en": "Point of View (first or third person).",
+       "ar": "وجهة النظر (بضمير المتكلم أو الغائب)."
+      },
+      {
+       "n": 5,
+       "en": "Dialog and Description.",
+       "ar": "الحوار والوصف."
+      },
+      {
+       "n": 6,
+       "en": "Theme or Message (central idea or message).",
+       "ar": "الفكرة المحورية (الفكرة أو الرسالة الرئيسية)."
+      },
+      {
+       "n": 7,
+       "en": "Emotion and Voice.",
+       "ar": "المشاعر والتعبير عن الرأي."
+      }
+     ]
+    },
+    {
+     "type": "language_through_the_exam",
+     "title": "Language through the Exam",
+     "instruction": "جمل مختارة على القواعد اللغوية من الأسئلة الأكثر شيوعا في كتاب الطالب والنماذج الاسترشادية واختبارات الثانوية العامة",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The teacher made us clean the classroom.",
+       "target": "clean"
+      },
+      {
+       "n": 2,
+       "stem": "My parents make me finish my project before they let me watch a movie.",
+       "target": "make"
+      },
+      {
+       "n": 3,
+       "stem": "My father always makes us sleep early when we have exams. We have to obey his order!",
+       "target": "makes"
+      }
+     ],
+     "note": "Printed as examples with the target form underlined; the book gives no answer line."
+    }
+   ]
+  },
+  {
+   "id": "U6-P376-STUDY",
+   "unit": 6,
+   "section": "Reading & Listening Texts in points",
+   "pdf_page": 372,
+   "printed_page": "376",
+   "status": "absent from the site",
+   "note": "Study page: Unit 6 objectives in Arabic, then each reading/listening text with its student-book page and a numbered Arabic summary (Lessons 1, 2, 3). No questions."
+  },
+  {
+   "id": "U6-P377-REVIEW",
+   "unit": 6,
+   "section": "Review through the Exam on Unit 6",
+   "pdf_page": 373,
+   "printed_page": "377",
+   "status": "absent from the site",
+   "blocks": [
+    {
+     "type": "vocabulary_list",
+     "title": "25 Vocabulary",
+     "entries": [
+      {
+       "word": "weeknight",
+       "ar": "ليلة من أيام الأسبوع"
+      },
+      {
+       "word": "mortifying",
+       "ar": "محرج جدًا"
+      },
+      {
+       "word": "salt shaker",
+       "ar": "ملاحة"
+      },
+      {
+       "word": "hang out",
+       "ar": "يقضي وقتًا مع الأصدقاء"
+      },
+      {
+       "word": "promotion",
+       "ar": "ترقية"
+      },
+      {
+       "word": "dull",
+       "ar": "ممل"
+      },
+      {
+       "word": "disaster",
+       "ar": "كارثة"
+      },
+      {
+       "word": "unaware",
+       "ar": "غير مدرك"
+      },
+      {
+       "word": "hormones",
+       "ar": "هرمونات"
+      },
+      {
+       "word": "immune",
+       "ar": "مناعي"
+      },
+      {
+       "word": "brand-new",
+       "ar": "جديد تمامًا"
+      },
+      {
+       "word": "clumsiness",
+       "ar": "الخرق / قلة الرشاقة"
+      },
+      {
+       "word": "well-being",
+       "ar": "الرفاهية / العافية"
+      },
+      {
+       "word": "strengthen",
+       "ar": "يقوي"
+      },
+      {
+       "word": "superficial",
+       "ar": "سطحي"
+      },
+      {
+       "word": "hit the town",
+       "ar": "يخرج للاستمتاع في المدينة"
+      },
+      {
+       "word": "through thick and thin",
+       "ar": "في السراء والضراء"
+      },
+      {
+       "word": "beneficial",
+       "ar": "مفيد"
+      },
+      {
+       "word": "clumsy",
+       "ar": "أخرق / غير رشيق"
+      },
+      {
+       "word": "glamorous",
+       "ar": "ساحر / متألق"
+      },
+      {
+       "word": "maintain",
+       "ar": "يحافظ على"
+      },
+      {
+       "word": "superficially",
+       "ar": "بشكل سطحي"
+      },
+      {
+       "word": "socializing",
+       "ar": "التواصل الاجتماعي"
+      },
+      {
+       "word": "anxiety",
+       "ar": "قلق"
+      },
+      {
+       "word": "depression",
+       "ar": "اكتئاب"
+      }
+     ]
+    },
+    {
+     "type": "vocabulary_through_the_exam",
+     "title": "10 Vocabulary through the Exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The restaurant is less crowded on a weeknight than on a weekend.",
+       "target": "weeknight"
+      },
+      {
+       "n": 2,
+       "stem": "Falling in the street was the most mortifying situation I have faced.",
+       "target": "mortifying"
+      },
+      {
+       "n": 3,
+       "stem": "Please, pass me the salt shaker for my fries.",
+       "target": "salt shaker"
+      },
+      {
+       "n": 4,
+       "stem": "Let's hang out at the new mall after class.",
+       "target": "hang out"
+      },
+      {
+       "n": 5,
+       "stem": "The manager congratulated Yara on her well-deserved promotion to team leader.",
+       "target": "promotion"
+      },
+      {
+       "n": 6,
+       "stem": "The lecture was so dull that several students nearly fell asleep.",
+       "target": "dull"
+      },
+      {
+       "n": 7,
+       "stem": "The flood was a terrible disaster for the small village.",
+       "target": "disaster"
+      },
+      {
+       "n": 8,
+       "stem": "He was completely unaware of the danger ahead and kept walking.",
+       "target": "unaware"
+      },
+      {
+       "n": 9,
+       "stem": "The little boy dropped the plate because he was clumsy.",
+       "target": "clumsy"
+      },
+      {
+       "n": 10,
+       "stem": "The actress looked absolutely glamorous in her red evening gown.",
+       "target": "glamorous"
+      }
+     ],
+     "note": "The book underlines the target word; no answer line is printed."
+    }
+   ]
+  },
+  {
+   "id": "U6-P378-REVIEW",
+   "unit": 6,
+   "section": "Review through the Exam on Unit 6 (continued)",
+   "pdf_page": 374,
+   "printed_page": "378",
+   "status": "absent from the site",
+   "blocks": [
+    {
+     "type": "writing_terminology",
+     "title": "Writing through the Exam",
+     "columns": [
+      "Term",
+      "Definition"
+     ],
+     "note": "The book prints the term with its Arabic gloss and an English definition.",
+     "items": [
+      {
+       "term": "atmosphere (n)",
+       "ar": "التوجه العام",
+       "definition": "Feeling or mood of a place"
+      },
+      {
+       "term": "cons (n)",
+       "ar": "عيوب",
+       "definition": "Disadvantages or negative points"
+      },
+      {
+       "term": "descriptive adjectives (n)",
+       "ar": "صفات وصفية",
+       "definition": "Words that describe qualities"
+      },
+      {
+       "term": "feature (n)",
+       "ar": "ميزة - سمة",
+       "definition": "A distinctive quality or characteristic"
+      },
+      {
+       "term": "inform (v)",
+       "ar": "يعطى معلومة",
+       "definition": "Provide facts or details"
+      },
+      {
+       "term": "opinion (n)",
+       "ar": "رأي",
+       "definition": "Personal view or judgement"
+      },
+      {
+       "term": "overall impression (n)",
+       "ar": "انطباع عام",
+       "definition": "General feeling or opinion"
+      },
+      {
+       "term": "pros (n)",
+       "ar": "مزايا",
+       "definition": "Advantages or positive points"
+      },
+      {
+       "term": "recommendation (n)",
+       "ar": "توصية",
+       "definition": "Advice on whether to try something"
+      }
+     ]
+    },
+    {
+     "type": "language_through_the_exam",
+     "title": "Language through the Exam",
+     "instruction": "جمل مختارة على القواعد اللغوية من الأسئلة الأكثر شيوعا في كتاب الطالب والنماذج الاسترشادية واختبارات الثانوية العامة",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She wanted to know what I was doing.",
+       "target": "what I was doing"
+      },
+      {
+       "n": 2,
+       "stem": "She wanted to know if / whether I was doing anything.",
+       "target": "if / whether I was doing anything"
+      },
+      {
+       "n": 3,
+       "stem": "My father asked where I had been.",
+       "target": "where I had been"
+      },
+      {
+       "n": 4,
+       "stem": "My father asked if I had been busy or not.",
+       "target": "if I had been busy"
+      },
+      {
+       "n": 5,
+       "stem": "My father asked who I had been visiting.",
+       "target": "who I had been visiting"
+      },
+      {
+       "n": 6,
+       "stem": "Menna asked Bassert how she would travel to Cairo.",
+       "target": "she would travel"
+      },
+      {
+       "n": 7,
+       "stem": "I asked Mai what she was doing.",
+       "target": "she was doing"
+      },
+      {
+       "n": 8,
+       "stem": "I wondered when he got up every morning.",
+       "target": "he got up"
+      },
+      {
+       "n": 9,
+       "stem": "Rodayna wanted to know whether mum had bought her a present.",
+       "target": "whether mum had bought"
+      },
+      {
+       "n": 10,
+       "stem": "I asked him when he had returned home the night before.",
+       "target": "he had returned"
+      }
+     ],
+     "note": "Printed as examples with the reported part underlined; no answer line is printed."
+    }
+   ]
+  }
+ ]
+}

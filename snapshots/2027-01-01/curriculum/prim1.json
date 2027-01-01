@@ -1,0 +1,141 @@
+{
+ "grade": "prim1",
+ "bookUnits": 6,
+ "builtFrom": {
+  "words": "words-prim1.json",
+  "questions": null
+ },
+ "units": {
+  "1": {
+   "u": 1,
+   "lessons": {
+    "1": {
+     "words": 5,
+     "questions": 0
+    },
+    "2": {
+     "words": 4,
+     "questions": 0
+    },
+    "3": {
+     "words": 9,
+     "questions": 0
+    },
+    "4": {
+     "words": 4,
+     "questions": 0
+    }
+   }
+  },
+  "2": {
+   "u": 2,
+   "lessons": {
+    "1": {
+     "words": 7,
+     "questions": 0
+    },
+    "2": {
+     "words": 5,
+     "questions": 0
+    },
+    "3": {
+     "words": 8,
+     "questions": 0
+    },
+    "4": {
+     "words": 4,
+     "questions": 0
+    }
+   }
+  },
+  "3": {
+   "u": 3,
+   "lessons": {
+    "1": {
+     "words": 7,
+     "questions": 0
+    },
+    "2": {
+     "words": 10,
+     "questions": 0
+    },
+    "4": {
+     "words": 10,
+     "questions": 0
+    }
+   }
+  },
+  "4": {
+   "u": 4,
+   "lessons": {
+    "1": {
+     "words": 12,
+     "questions": 0
+    },
+    "2": {
+     "words": 10,
+     "questions": 0
+    },
+    "3": {
+     "words": 5,
+     "questions": 0
+    },
+    "4": {
+     "words": 10,
+     "questions": 0
+    }
+   }
+  },
+  "5": {
+   "u": 5,
+   "lessons": {
+    "1": {
+     "words": 11,
+     "questions": 0
+    },
+    "2": {
+     "words": 9,
+     "questions": 0
+    },
+    "4": {
+     "words": 9,
+     "questions": 0
+    }
+   }
+  },
+  "6": {
+   "u": 6,
+   "lessons": {
+    "1": {
+     "words": 7,
+     "questions": 0
+    },
+    "2": {
+     "words": 10,
+     "questions": 0
+    },
+    "3": {
+     "words": 8,
+     "questions": 0
+    },
+    "4": {
+     "words": 9,
+     "questions": 0
+    }
+   }
+  }
+ },
+ "kinds": {
+  "review": [],
+  "home": []
+ },
+ "counts": {
+  "words": {
+   "total": 173,
+   "inUnits": 173
+  },
+  "questions": {
+   "total": 0
+  }
+ }
+}

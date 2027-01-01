@@ -1,0 +1,455 @@
+{
+ "prep2": {
+  "lessons": 42,
+  "units": {
+   "1": {
+    "lessons": 7,
+    "words": 38,
+    "sentences": 31
+   },
+   "2": {
+    "lessons": 7,
+    "words": 26,
+    "sentences": 52
+   },
+   "3": {
+    "lessons": 6,
+    "words": 42,
+    "sentences": 40
+   },
+   "4": {
+    "lessons": 6,
+    "words": 32,
+    "sentences": 39
+   },
+   "5": {
+    "lessons": 7,
+    "words": 24,
+    "sentences": 51
+   },
+   "6": {
+    "lessons": 6,
+    "words": 43,
+    "sentences": 28
+   },
+   "U-R1": {
+    "lessons": 1,
+    "words": 5,
+    "sentences": 1
+   },
+   "U-R2": {
+    "lessons": 2,
+    "words": 11,
+    "sentences": 2
+   }
+  },
+  "words": 446,
+  "wordsFileTotal": 602,
+  "wordsFileByUnit": {
+   "1": 60,
+   "2": 45,
+   "3": 58,
+   "4": 47,
+   "5": 41,
+   "6": 58,
+   "7": 51,
+   "8": 52,
+   "None": 190
+  }
+ },
+ "prep3": {
+  "lessons": 42,
+  "units": {
+   "1": {
+    "lessons": 7,
+    "words": 50,
+    "sentences": 55
+   },
+   "2": {
+    "lessons": 6,
+    "words": 44,
+    "sentences": 40
+   },
+   "3": {
+    "lessons": 7,
+    "words": 39,
+    "sentences": 53
+   },
+   "4": {
+    "lessons": 6,
+    "words": 37,
+    "sentences": 31
+   },
+   "5": {
+    "lessons": 6,
+    "words": 35,
+    "sentences": 43
+   },
+   "6": {
+    "lessons": 6,
+    "words": 22,
+    "sentences": 29
+   },
+   "U-R1": {
+    "lessons": 1,
+    "words": 6,
+    "sentences": 6
+   },
+   "U-R2": {
+    "lessons": 3,
+    "words": 13,
+    "sentences": 6
+   }
+  },
+  "words": 489,
+  "wordsFileTotal": 616,
+  "wordsFileByUnit": {
+   "1": 56,
+   "2": 59,
+   "3": 53,
+   "4": 56,
+   "5": 54,
+   "6": 41,
+   "7": 81,
+   "None": 216
+  }
+ },
+ "prim6": {
+  "lessons": 230,
+  "units": {
+   "1": {
+    "lessons": 55,
+    "words": 134,
+    "sentences": 121
+   },
+   "2": {
+    "lessons": 54,
+    "words": 99,
+    "sentences": 115
+   },
+   "3": {
+    "lessons": 36,
+    "words": 82,
+    "sentences": 99
+   },
+   "4": {
+    "lessons": 34,
+    "words": 66,
+    "sentences": 73
+   },
+   "5": {
+    "lessons": 36,
+    "words": 90,
+    "sentences": 63
+   },
+   "6": {
+    "lessons": 15,
+    "words": 43,
+    "sentences": 39
+   }
+  },
+  "words": 713,
+  "wordsFileTotal": 781,
+  "wordsFileByUnit": {
+   "1": 132,
+   "2": 115,
+   "3": 102,
+   "4": 84,
+   "5": 98,
+   "6": 57,
+   "None": 193
+  }
+ },
+ "prep1": {
+  "units": {
+   "1": {
+    "title": "Life in a Digital World",
+    "titleAr": "الحياة في العالم الرقمي",
+    "words": 14,
+    "quiz": 5,
+    "order": 2
+   },
+   "2": {
+    "title": "Learning to Learn",
+    "titleAr": "تعلّم كيف تتعلم",
+    "words": 10,
+    "quiz": 5,
+    "order": 2
+   },
+   "3": {
+    "title": "Role Models",
+    "titleAr": "القدوة",
+    "words": 11,
+    "quiz": 5,
+    "order": 2
+   },
+   "4": {
+    "title": "Smart Choices",
+    "titleAr": "اختيارات ذكية",
+    "words": 18,
+    "quiz": 5,
+    "order": 2
+   },
+   "5": {
+    "title": "Future Dreams",
+    "titleAr": "أحلام المستقبل",
+    "words": 20,
+    "quiz": 5,
+    "order": 2
+   },
+   "6": {
+    "title": "Global Citizens",
+    "titleAr": "مواطنون عالميون",
+    "words": 16,
+    "quiz": 5,
+    "order": 2
+   }
+  },
+  "words": 84,
+  "lessons": null,
+  "wordsFileTotal": 1396,
+  "wordsFileByUnit": {
+   "1": 274,
+   "2": 254,
+   "3": 243,
+   "4": 184,
+   "5": 205,
+   "6": 236
+  }
+ },
+ "prim4": {
+  "lessons": 22,
+  "units": {
+   "1": {
+    "lessons": 3,
+    "words": 15,
+    "sentences": 50
+   },
+   "2": {
+    "lessons": 4,
+    "words": 20,
+    "sentences": 40
+   },
+   "3": {
+    "lessons": 5,
+    "words": 23,
+    "sentences": 57
+   },
+   "4": {
+    "lessons": 5,
+    "words": 22,
+    "sentences": 38
+   },
+   "5": {
+    "lessons": 4,
+    "words": 25,
+    "sentences": 49
+   },
+   "6": {
+    "lessons": 1,
+    "words": 19,
+    "sentences": 16
+   }
+  },
+  "words": 124,
+  "wordsFileTotal": 215,
+  "wordsFileByUnit": {
+   "0": 56,
+   "1": 27,
+   "2": 37,
+   "3": 29,
+   "4": 22,
+   "5": 25,
+   "6": 19
+  }
+ },
+ "prim5": {
+  "lessons": 28,
+  "units": {
+   "1": {
+    "lessons": 5,
+    "words": 20,
+    "sentences": 4
+   },
+   "2": {
+    "lessons": 5,
+    "words": 10,
+    "sentences": 4
+   },
+   "3": {
+    "lessons": 5,
+    "words": 15,
+    "sentences": 4
+   },
+   "4": {
+    "lessons": 4,
+    "words": 15,
+    "sentences": 3
+   },
+   "5": {
+    "lessons": 5,
+    "words": 18,
+    "sentences": 5
+   },
+   "6": {
+    "lessons": 4,
+    "words": 22,
+    "sentences": 1
+   }
+  },
+  "words": 100,
+  "wordsFileTotal": 717,
+  "wordsFileByUnit": {
+   "1": 137,
+   "2": 155,
+   "3": 158,
+   "4": 76,
+   "5": 146,
+   "6": 45
+  }
+ },
+ "prim1": {
+  "lessons": 24,
+  "units": {
+   "1": {
+    "title": "Welcome to My School",
+    "lessons": 4,
+    "words": 22
+   },
+   "2": {
+    "title": "The Garden of Colors and Shapes",
+    "lessons": 4,
+    "words": 23
+   },
+   "3": {
+    "title": "I Love My Family",
+    "lessons": 4,
+    "words": 27
+   },
+   "4": {
+    "title": "My Body and My Senses",
+    "lessons": 4,
+    "words": 37
+   },
+   "5": {
+    "title": "On the Farm",
+    "lessons": 4,
+    "words": 28
+   },
+   "6": {
+    "title": "Animals Around Me",
+    "lessons": 4,
+    "words": 31
+   }
+  },
+  "words": 173,
+  "_completeness": "structure complete (6 units x 4 lessons); vocabulary = book's labelled/listen-and-repeat words only; Arabic meanings NOT in source, ar empty pending Step Ahead/El-Moasser sourcing; numbers lessons teach digits, no number words printed",
+  "_assessments": "assess-prim1.json (OCR-derived structure+text, picture items incomplete)",
+  "_ui": "data ready only; app bundle routes are fixed to prim4-6/prep1-3, UI wiring needs a bundle change",
+  "wordsFileTotal": 173,
+  "wordsFileByUnit": {
+   "1": 22,
+   "2": 24,
+   "3": 27,
+   "4": 37,
+   "5": 29,
+   "6": 34
+  }
+ },
+ "prim2": {
+  "lessons": 24,
+  "units": {
+   "1": {
+    "title": "Let's Get Started",
+    "lessons": 4,
+    "words": 22
+   },
+   "2": {
+    "title": "Colors, Shapes, and Numbers",
+    "lessons": 4,
+    "words": 16
+   },
+   "3": {
+    "title": "Classroom Actions & Routines",
+    "lessons": 4,
+    "words": 13
+   },
+   "4": {
+    "title": "Everyday Life",
+    "lessons": 4,
+    "words": 16
+   },
+   "5": {
+    "title": "My Home",
+    "lessons": 4,
+    "words": 24
+   },
+   "6": {
+    "title": "Rooms at Home",
+    "lessons": 4,
+    "words": 11
+   }
+  },
+  "words": 102,
+  "_completeness": "structure complete (6 units x 4 lessons); vocabulary = Scope and Sequence core lists only (Vocabulary + Phonics example words), lesson-level labelled words not extracted; Arabic meanings NOT in source, ar empty pending Step Ahead/El-Moasser sourcing",
+  "_assessments": "assess-prim2.json (text layer, full)",
+  "_ui": "data ready only; app bundle routes are fixed to prim4-6/prep1-3, UI wiring needs a bundle change",
+  "wordsFileTotal": 102,
+  "wordsFileByUnit": {
+   "1": 22,
+   "2": 16,
+   "3": 13,
+   "4": 16,
+   "5": 24,
+   "6": 11
+  }
+ },
+ "prim3": {
+  "lessons": 23,
+  "units": {
+   "1": {
+    "title": "Let's Learn Together!",
+    "lessons": 4,
+    "words": 14
+   },
+   "2": {
+    "title": "My Family and I",
+    "lessons": 4,
+    "words": 20
+   },
+   "3": {
+    "title": "New Adventures",
+    "lessons": 4,
+    "words": 21
+   },
+   "4": {
+    "title": "Let's Tell Stories!",
+    "lessons": 3,
+    "words": 13
+   },
+   "5": {
+    "title": "Together Is Better",
+    "lessons": 4,
+    "words": 18
+   },
+   "6": {
+    "title": "Dare to Dream",
+    "lessons": 4,
+    "words": 11
+   }
+  },
+  "words": 97,
+  "_completeness": "structure complete (6 units; prim2 24 lessons, prim3 23 lessons - unit 4 has 3); vocabulary = Scope and Sequence core lists only (Vocabulary + Phonics example words), lesson-level labelled words not extracted; Arabic meanings NOT in source, ar empty pending Step Ahead/El-Moasser sourcing",
+  "_assessments": "none - ministry assessments PDF 404 at official pattern (checked 2026-12-27)",
+  "_ui": "data ready only; app bundle routes are fixed to prim4-6/prep1-3, UI wiring needs a bundle change",
+  "wordsFileTotal": 97,
+  "wordsFileByUnit": {
+   "1": 14,
+   "2": 20,
+   "3": 21,
+   "4": 13,
+   "5": 18,
+   "6": 11
+  }
+ }
+}

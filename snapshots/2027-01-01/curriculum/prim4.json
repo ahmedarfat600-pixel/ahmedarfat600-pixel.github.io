@@ -1,0 +1,677 @@
+{
+ "grade": "prim4",
+ "bookUnits": 6,
+ "builtFrom": {
+  "words": "words-prim4.json",
+  "questions": "elmoasser-questions-prim4.json"
+ },
+ "units": {
+  "1": {
+   "u": 1,
+   "lessons": {
+    "none": {
+     "words": 15,
+     "questions": 0
+    },
+    "2": {
+     "words": 8,
+     "questions": 65
+    },
+    "1": {
+     "words": 3,
+     "questions": 50
+    },
+    "3": {
+     "words": 0,
+     "questions": 48
+    },
+    "4-5": {
+     "words": 0,
+     "questions": 22
+    },
+    "review": {
+     "words": 0,
+     "questions": 37
+    },
+    "4": {
+     "words": 0,
+     "questions": 23
+    },
+    "0": {
+     "words": 0,
+     "questions": 37
+    },
+    "5": {
+     "words": 0,
+     "questions": 11
+    },
+    "6": {
+     "words": 0,
+     "questions": 2
+    },
+    "7": {
+     "words": 0,
+     "questions": 1
+    },
+    "Review": {
+     "words": 0,
+     "questions": 10
+    }
+   }
+  },
+  "2": {
+   "u": 2,
+   "lessons": {
+    "none": {
+     "words": 20,
+     "questions": 0
+    },
+    "1": {
+     "words": 2,
+     "questions": 47
+    },
+    "3": {
+     "words": 7,
+     "questions": 61
+    },
+    "2": {
+     "words": 5,
+     "questions": 58
+    },
+    "4-5": {
+     "words": 0,
+     "questions": 27
+    },
+    "review": {
+     "words": 0,
+     "questions": 88
+    },
+    "3&4&5": {
+     "words": 0,
+     "questions": 4
+    },
+    "4": {
+     "words": 0,
+     "questions": 13
+    },
+    "5": {
+     "words": 0,
+     "questions": 17
+    },
+    "0": {
+     "words": 0,
+     "questions": 19
+    },
+    "6": {
+     "words": 0,
+     "questions": 4
+    },
+    "Review": {
+     "words": 0,
+     "questions": 16
+    }
+   }
+  },
+  "3": {
+   "u": 3,
+   "lessons": {
+    "none": {
+     "words": 23,
+     "questions": 0
+    },
+    "1": {
+     "words": 4,
+     "questions": 35
+    },
+    "2": {
+     "words": 0,
+     "questions": 45
+    },
+    "3": {
+     "words": 0,
+     "questions": 36
+    },
+    "4-5": {
+     "words": 0,
+     "questions": 20
+    },
+    "skills": {
+     "words": 0,
+     "questions": 3
+    },
+    "0": {
+     "words": 0,
+     "questions": 65
+    },
+    "4": {
+     "words": 0,
+     "questions": 6
+    },
+    "5": {
+     "words": 0,
+     "questions": 23
+    },
+    "6": {
+     "words": 0,
+     "questions": 10
+    },
+    "7": {
+     "words": 0,
+     "questions": 7
+    },
+    "Review": {
+     "words": 0,
+     "questions": 39
+    }
+   }
+  },
+  "4": {
+   "u": 4,
+   "lessons": {
+    "none": {
+     "words": 22,
+     "questions": 0
+    },
+    "1": {
+     "words": 0,
+     "questions": 44
+    },
+    "2": {
+     "words": 0,
+     "questions": 65
+    },
+    "3": {
+     "words": 0,
+     "questions": 16
+    },
+    "4-5": {
+     "words": 0,
+     "questions": 23
+    },
+    "0": {
+     "words": 0,
+     "questions": 52
+    },
+    "review": {
+     "words": 0,
+     "questions": 26
+    },
+    "4": {
+     "words": 0,
+     "questions": 10
+    },
+    "5": {
+     "words": 0,
+     "questions": 15
+    },
+    "Review": {
+     "words": 0,
+     "questions": 10
+    },
+    "6": {
+     "words": 0,
+     "questions": 1
+    }
+   }
+  },
+  "5": {
+   "u": 5,
+   "lessons": {
+    "none": {
+     "words": 25,
+     "questions": 0
+    },
+    "1": {
+     "words": 0,
+     "questions": 30
+    },
+    "2": {
+     "words": 0,
+     "questions": 51
+    },
+    "0": {
+     "words": 0,
+     "questions": 22
+    },
+    "3": {
+     "words": 0,
+     "questions": 45
+    },
+    "4-5": {
+     "words": 0,
+     "questions": 21
+    },
+    "skills": {
+     "words": 0,
+     "questions": 2
+    },
+    "review": {
+     "words": 0,
+     "questions": 50
+    },
+    "4": {
+     "words": 0,
+     "questions": 7
+    },
+    "5": {
+     "words": 0,
+     "questions": 24
+    },
+    "6": {
+     "words": 0,
+     "questions": 3
+    },
+    "7": {
+     "words": 0,
+     "questions": 11
+    },
+    "8": {
+     "words": 0,
+     "questions": 1
+    },
+    "Review": {
+     "words": 0,
+     "questions": 11
+    }
+   }
+  },
+  "6": {
+   "u": 6,
+   "lessons": {
+    "none": {
+     "words": 19,
+     "questions": 0
+    },
+    "story": {
+     "words": 0,
+     "questions": 8
+    },
+    "0": {
+     "words": 0,
+     "questions": 4
+    },
+    "3": {
+     "words": 0,
+     "questions": 9
+    },
+    "4": {
+     "words": 0,
+     "questions": 21
+    },
+    "2": {
+     "words": 0,
+     "questions": 6
+    },
+    "5": {
+     "words": 0,
+     "questions": 7
+    },
+    "6": {
+     "words": 0,
+     "questions": 17
+    },
+    "Review": {
+     "words": 0,
+     "questions": 29
+    },
+    "Review 2": {
+     "words": 0,
+     "questions": 4
+    }
+   }
+  }
+ },
+ "kinds": {
+  "review": [],
+  "home": [
+   {
+    "id": "prim4:home:run",
+    "en": "Run",
+    "ar": "يجري",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:draw",
+    "en": "Draw",
+    "ar": "يرسم",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:exercise",
+    "en": "Exercise",
+    "ar": "يتمرن",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:lion",
+    "en": "Lion",
+    "ar": "أسد",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:neighbor",
+    "en": "Neighbor",
+    "ar": "جار",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:trees",
+    "en": "Trees",
+    "ar": "أشجار",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:street",
+    "en": "Street",
+    "ar": "شارع",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:factory",
+    "en": "Factory",
+    "ar": "مصنع",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:flag",
+    "en": "Flag",
+    "ar": "علم",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:tradition",
+    "en": "Tradition",
+    "ar": "تقليد",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:hello",
+    "en": "Hello",
+    "ar": "مرحبًا",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:water",
+    "en": "Water",
+    "ar": "ماء",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:fruit",
+    "en": "Fruit",
+    "ar": "فاكهة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:vegetable",
+    "en": "Vegetable",
+    "ar": "خضروات",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:sleep",
+    "en": "Sleep",
+    "ar": "نوم",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:hundred",
+    "en": "Hundred",
+    "ar": "مئة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:gift",
+    "en": "Gift",
+    "ar": "هدية",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:uniform",
+    "en": "Uniform",
+    "ar": "زي رسمي",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:furniture",
+    "en": "Furniture",
+    "ar": "أثاث",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:plane",
+    "en": "Plane",
+    "ar": "طائرة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:plate",
+    "en": "Plate",
+    "ar": "طبق",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:home",
+    "en": "Home",
+    "ar": "منزل",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:rope",
+    "en": "Rope",
+    "ar": "حبل",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:hat",
+    "en": "Hat",
+    "ar": "قبعة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:pen",
+    "en": "Pen",
+    "ar": "قلم",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:pot",
+    "en": "Pot",
+    "ar": "وعاء",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:bat",
+    "en": "Bat",
+    "ar": "خفاش / مضرب",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:pan",
+    "en": "Pan",
+    "ar": "مقلاة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:school",
+    "en": "School",
+    "ar": "مدرسة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:in",
+    "en": "In",
+    "ar": "في",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:on",
+    "en": "On",
+    "ar": "على",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:behind",
+    "en": "Behind",
+    "ar": "خلف",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:in front of",
+    "en": "In front of",
+    "ar": "أمام",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:next to",
+    "en": "Next to",
+    "ar": "بجوار",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:between",
+    "en": "between",
+    "ar": "بين",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:setting",
+    "en": "Setting",
+    "ar": "المكان والزمان",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:characters",
+    "en": "Characters",
+    "ar": "الشخصيات",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:plot",
+    "en": "Plot",
+    "ar": "الأحداث الرئيسية",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:first",
+    "en": "First",
+    "ar": "أولاً",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:then",
+    "en": "Then",
+    "ar": "ثم",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:after that",
+    "en": "After that",
+    "ar": "بعد ذلك",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:finally",
+    "en": "Finally",
+    "ar": "أخيرًا",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:ladder",
+    "en": "Ladder",
+    "ar": "سلم",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:water hose",
+    "en": "Water hose",
+    "ar": "خرطوم مياه",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:tools",
+    "en": "Tools",
+    "ar": "أدوات",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:blog",
+    "en": "Blog",
+    "ar": "مدونة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:heading",
+    "en": "Heading",
+    "ar": "عنوان رئيسي",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:image",
+    "en": "Image",
+    "ar": "صورة",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:look at the",
+    "en": "Look at the",
+    "ar": "انظر إلى",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:it is big",
+    "en": "It is big",
+    "ar": "إنه كبير",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:title",
+    "en": "Title",
+    "ar": "عنوان",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:date",
+    "en": "Date",
+    "ar": "تاريخ",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:writer's name",
+    "en": "Writer's name",
+    "ar": "اسم الكاتب",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:sub-heading",
+    "en": "Sub-heading",
+    "ar": "عنوان فرعي",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:call to action",
+    "en": "Call to action",
+    "ar": "دعوة لاتخاذ إجراء",
+    "l": "glossary"
+   },
+   {
+    "id": "prim4:home:descriptive words",
+    "en": "Descriptive words",
+    "ar": "كلمات وصفية",
+    "l": "glossary"
+   }
+  ]
+ },
+ "counts": {
+  "words": {
+   "total": 209,
+   "inUnits": 153,
+   "home": 56
+  },
+  "questions": {
+   "total": 1600,
+   "inUnits": 1594,
+   "home": 6
+  }
+ }
+}

@@ -1,0 +1,731 @@
+{
+ "_source": "El-Moasser 3 Sec 2027 T1 — the book's own Prefixes & Suffixes tables, read off the printed pages",
+ "_read": "pages read as images of the printed book; every row below is what the page prints, including the book's Function column in Arabic",
+ "_note": "Units 1-6 complete, every row read off the printed page images: U1 printed 32, 50, 58; U2 81, 99, 107; U3 145; U4 179, 195, 201; U5 222, 238, 245; U6 266, 282, 289. Nothing here is inferred or filled in.",
+ "units": {
+  "1": [
+   {
+    "printed_page": 32,
+    "rows": [
+     {
+      "word": "digit",
+      "word_ar": "رقم",
+      "affix": "-al",
+      "function_ar": "تكون الصفة من الاسم",
+      "example": "digital",
+      "example_ar": "رقمي"
+     },
+     {
+      "word": "teach",
+      "word_ar": "يدرس",
+      "affix": "-ing",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "teaching",
+      "example_ar": "التدريس"
+     },
+     {
+      "word": "use",
+      "word_ar": "يستخدم / استخدام",
+      "affix": "-ful",
+      "function_ar": "تحول الاسم / الفعل إلى صفة",
+      "example": "useful",
+      "example_ar": "مفيد"
+     },
+     {
+      "word": "wise",
+      "word_ar": "حكيم",
+      "affix": "-ly",
+      "function_ar": "تحول الصفة إلى ظرف",
+      "example": "wisely",
+      "example_ar": "بحكمة"
+     },
+     {
+      "word": "navigate",
+      "word_ar": "يوجه",
+      "affix": "-ion",
+      "function_ar": "يحول الفعل لاسم",
+      "example": "navigation",
+      "example_ar": "التوجيه / الملاحة"
+     },
+     {
+      "word": "pollute",
+      "word_ar": "يلوث",
+      "affix": "-ion",
+      "function_ar": "يحول الفعل لاسم",
+      "example": "pollution",
+      "example_ar": "التلوث"
+     },
+     {
+      "word": "electric",
+      "word_ar": "كهربائي",
+      "affix": "-ity",
+      "function_ar": "يحول الصفة لاسم",
+      "example": "electricity",
+      "example_ar": "كهرباء"
+     }
+    ]
+   },
+   {
+    "printed_page": 50,
+    "rows": [
+     {
+      "word": "record",
+      "word_ar": "يسجل",
+      "affix": "-er",
+      "function_ar": "تحول الفعل إلى اسم فاعل",
+      "example": "recorder",
+      "example_ar": "مسجل"
+     },
+     {
+      "word": "print",
+      "word_ar": "يطبع",
+      "affix": "-er",
+      "function_ar": "تحول الفعل إلى اسم فاعل",
+      "example": "printer",
+      "example_ar": "طابعة"
+     },
+     {
+      "word": "work",
+      "word_ar": "يعمل",
+      "affix": "-er",
+      "function_ar": "تحول الفعل إلى اسم فاعل",
+      "example": "worker",
+      "example_ar": "عامل"
+     },
+     {
+      "word": "present",
+      "word_ar": "يقدم",
+      "affix": "-ation",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "presentation",
+      "example_ar": "عرض تقديمي"
+     },
+     {
+      "word": "assign",
+      "word_ar": "يكلف",
+      "affix": "-ment",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "assignment",
+      "example_ar": "واجب / مهمة دراسية"
+     }
+    ]
+   },
+   {
+    "printed_page": 58,
+    "rows": [
+     {
+      "word": "perform",
+      "word_ar": "يعرض / يؤدي",
+      "affix": "-ance",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "performance",
+      "example_ar": "عرض / أداء"
+     },
+     {
+      "word": "speak",
+      "word_ar": "يتحدث",
+      "affix": "-er",
+      "function_ar": "تحول الفعل إلى اسم فاعل",
+      "example": "speaker",
+      "example_ar": "متحدث / مكبر صوت"
+     },
+     {
+      "word": "respect",
+      "word_ar": "احترام",
+      "affix": "-ful",
+      "function_ar": "تكون صفة من الاسم",
+      "example": "respectful",
+      "example_ar": "محترم"
+     },
+     {
+      "word": "safe",
+      "word_ar": "آمن",
+      "affix": "-ty",
+      "function_ar": "تحول الصفة إلى اسم",
+      "example": "safety",
+      "example_ar": "أمن / سلامة"
+     },
+     {
+      "word": "catch",
+      "word_ar": "يجذب",
+      "affix": "-y",
+      "function_ar": "تحول الفعل إلى صفة",
+      "example": "catchy",
+      "example_ar": "جذاب / سهل التذكر"
+     }
+    ]
+   }
+  ],
+  "2": [
+   {
+    "printed_page": 81,
+    "rows": [
+     {
+      "word": "forgettable",
+      "word_ar": "سهل النسيان",
+      "affix": "un-",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "unforgettable",
+      "example_ar": "لا ينسى"
+     },
+     {
+      "word": "success",
+      "word_ar": "نجاح",
+      "affix": "-ful",
+      "function_ar": "تحول الاسم لصفة",
+      "example": "successful",
+      "example_ar": "ناجح"
+     },
+     {
+      "word": "learn",
+      "word_ar": "يتعلم",
+      "affix": "-er",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "learner",
+      "example_ar": "متعلم"
+     },
+     {
+      "word": "enjoy",
+      "word_ar": "يستمتع",
+      "affix": "-able",
+      "function_ar": "تحول الفعل لصفة",
+      "example": "enjoyable",
+      "example_ar": "ممتع"
+     },
+     {
+      "word": "distract",
+      "word_ar": "يشتت",
+      "affix": "-ion",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "distraction",
+      "example_ar": "تشتيت"
+     }
+    ]
+   },
+   {
+    "printed_page": 99,
+    "rows": [
+     {
+      "word": "create",
+      "word_ar": "يبدع",
+      "affix": "-ive",
+      "function_ar": "تحول الفعل لصفة",
+      "example": "creative",
+      "example_ar": "مبدع"
+     },
+     {
+      "word": "communicate",
+      "word_ar": "يتواصل",
+      "affix": "-ion",
+      "function_ar": "يحول الفعل لاسم",
+      "example": "communication",
+      "example_ar": "التواصل"
+     },
+     {
+      "word": "cooperate",
+      "word_ar": "يتعاون",
+      "affix": "-ion",
+      "function_ar": "يحول الفعل لاسم",
+      "example": "cooperation",
+      "example_ar": "التعاون"
+     },
+     {
+      "word": "power",
+      "word_ar": "قوة",
+      "affix": "-ful",
+      "function_ar": "تحول الاسم لصفة",
+      "example": "powerful",
+      "example_ar": "قوي / ذو نفوذ"
+     }
+    ]
+   },
+   {
+    "printed_page": 107,
+    "rows": [
+     {
+      "word": "teach",
+      "word_ar": "يدرس",
+      "affix": "-ing",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "teaching",
+      "example_ar": "التدريس"
+     },
+     {
+      "word": "clear",
+      "word_ar": "واضح",
+      "affix": "-ly",
+      "function_ar": "تحول الصفة إلى ظرف",
+      "example": "clearly",
+      "example_ar": "بوضوح"
+     },
+     {
+      "word": "communicate",
+      "word_ar": "تواصل",
+      "affix": "-ion",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "communication",
+      "example_ar": "تواصل"
+     }
+    ]
+   }
+  ],
+  "3": [
+   {
+    "printed_page": 145,
+    "rows": [
+     {
+      "word": "power",
+      "word_ar": "قوة",
+      "affix": "–ful",
+      "function_ar": "تكون الصفة من الاسم",
+      "example": "powerful",
+      "example_ar": "قوي"
+     },
+     {
+      "word": "science",
+      "word_ar": "علوم",
+      "affix": "–ist",
+      "function_ar": "تكون الاسم أو الوظيفة",
+      "example": "scientist",
+      "example_ar": "عالم"
+     },
+     {
+      "word": "tour",
+      "word_ar": "جولة",
+      "affix": "–ist",
+      "function_ar": "تكون الاسم أو الوظيفة",
+      "example": "tourist",
+      "example_ar": "سائح"
+     },
+     {
+      "word": "agree",
+      "word_ar": "يتفق",
+      "affix": "–ment",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "agreement",
+      "example_ar": "اتفاق"
+     },
+     {
+      "word": "pay",
+      "word_ar": "يدفع",
+      "affix": "–ment",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "payment",
+      "example_ar": "دفع - تسديد"
+     },
+     {
+      "word": "usual",
+      "word_ar": "عادي",
+      "affix": "un–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "unusual",
+      "example_ar": "غير عادي"
+     },
+     {
+      "word": "happy",
+      "word_ar": "سعيد",
+      "affix": "un–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "unhappy",
+      "example_ar": "غير سعيد"
+     },
+     {
+      "word": "regular",
+      "word_ar": "منتظم",
+      "affix": "ir–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "irregular",
+      "example_ar": "غير منتظم"
+     },
+     {
+      "word": "responsible",
+      "word_ar": "مسؤول",
+      "affix": "ir–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "irresponsible",
+      "example_ar": "غير مسؤول"
+     },
+     {
+      "word": "like",
+      "word_ar": "يحب",
+      "affix": "dis–",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "dislike",
+      "example_ar": "يكره"
+     }
+    ]
+   }
+  ],
+  "4": [
+   {
+    "printed_page": 179,
+    "rows": [
+     {
+      "word": "comfortable",
+      "word_ar": "مريح",
+      "affix": "un-",
+      "function_ar": "تعطي عكس الكلمة",
+      "example": "uncomfortable",
+      "example_ar": "غير مريح"
+     },
+     {
+      "word": "care",
+      "word_ar": "اهتمام",
+      "affix": "-less",
+      "function_ar": "تعطي معنى بدون",
+      "example": "careless",
+      "example_ar": "مهمل"
+     },
+     {
+      "word": "compete",
+      "word_ar": "يتنافس",
+      "affix": "-tion",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "competition",
+      "example_ar": "منافسة - مسابقة"
+     },
+     {
+      "word": "careful",
+      "word_ar": "حريص",
+      "affix": "-ly",
+      "function_ar": "تحول الصفة إلى ظرف",
+      "example": "carefully",
+      "example_ar": "بحرص / بعناية"
+     }
+    ]
+   },
+   {
+    "printed_page": 195,
+    "rows": [
+     {
+      "word": "interview",
+      "word_ar": "يجري مقابلة",
+      "affix": "-er",
+      "function_ar": "تُضاف للفعل لتكوين اسم الفاعل",
+      "example": "interviewer",
+      "example_ar": "المحاور"
+     },
+     {
+      "word": "full",
+      "word_ar": "كامل",
+      "affix": "-y",
+      "function_ar": "تحول الصفة إلى حال",
+      "example": "fully",
+      "example_ar": "بالكامل"
+     },
+     {
+      "word": "train",
+      "word_ar": "يتدرب",
+      "affix": "-ing",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "training",
+      "example_ar": "تدريب"
+     },
+     {
+      "word": "injure",
+      "word_ar": "يصيب",
+      "affix": "-ed",
+      "function_ar": "تكون الصفة من الفعل",
+      "example": "injured",
+      "example_ar": "مصاب"
+     }
+    ]
+   },
+   {
+    "printed_page": 201,
+    "rows": [
+     {
+      "word": "effective",
+      "word_ar": "فعّال",
+      "affix": "-ly",
+      "function_ar": "تحويل الصفة إلى ظرف",
+      "example": "effectively",
+      "example_ar": "بفعالية"
+     },
+     {
+      "word": "worry",
+      "word_ar": "قلق / يقلق",
+      "affix": "-ed",
+      "function_ar": "تحول الفعل / الاسم إلى صفة",
+      "example": "worried",
+      "example_ar": "قلق"
+     },
+     {
+      "word": "stress",
+      "word_ar": "ضغط",
+      "affix": "-ed",
+      "function_ar": "تحول الفعل / الاسم إلى صفة",
+      "example": "stressed",
+      "example_ar": "متوتر / مشغوط"
+     }
+    ]
+   }
+  ],
+  "5": [
+   {
+    "printed_page": 222,
+    "rows": [
+     {
+      "word": "disappoint",
+      "word_ar": "يحبط",
+      "affix": "-ed",
+      "function_ar": "تحول الفعل إلى صفة",
+      "example": "disappointed",
+      "example_ar": "محبَط"
+     },
+     {
+      "word": "design",
+      "word_ar": "يصمم",
+      "affix": "-er",
+      "function_ar": "تحول الفعل إلى اسم فاعل",
+      "example": "designer",
+      "example_ar": "مصمم"
+     },
+     {
+      "word": "sure",
+      "word_ar": "متأكد",
+      "affix": "un-",
+      "function_ar": "يعطي عكس المعنى",
+      "example": "unsure",
+      "example_ar": "غير متأكد"
+     },
+     {
+      "word": "skill",
+      "word_ar": "مهارة",
+      "affix": "-ful",
+      "function_ar": "تحول الاسم إلى صفة بمعنى مليء بـ",
+      "example": "skillful",
+      "example_ar": "ماهر"
+     },
+     {
+      "word": "real",
+      "word_ar": "حقيقي",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة إلى اسم",
+      "example": "reality",
+      "example_ar": "حقيقة - واقعية"
+     },
+     {
+      "word": "able",
+      "word_ar": "قادر",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة إلى اسم",
+      "example": "ability",
+      "example_ar": "قدرة"
+     },
+     {
+      "word": "excite",
+      "word_ar": "يحمس",
+      "affix": "-ment",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "excitement",
+      "example_ar": "حماس"
+     },
+     {
+      "word": "achieve",
+      "word_ar": "يحقق - ينجز",
+      "affix": "-ment",
+      "function_ar": "تحول الفعل إلى اسم",
+      "example": "achievement",
+      "example_ar": "إنجاز"
+     }
+    ]
+   },
+   {
+    "printed_page": 238,
+    "rows": [
+     {
+      "word": "train",
+      "word_ar": "يتدرب",
+      "affix": "-ing",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "training",
+      "example_ar": "تدريب"
+     },
+     {
+      "word": "regular",
+      "word_ar": "منتظم",
+      "affix": "-ly",
+      "function_ar": "تحول الصفة إلى ظرف",
+      "example": "regularly",
+      "example_ar": "بطريقة منتظمة"
+     },
+     {
+      "word": "educate",
+      "word_ar": "يعلم",
+      "affix": "-ion",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "education",
+      "example_ar": "التعليم"
+     },
+     {
+      "word": "nature",
+      "word_ar": "الطبيعة",
+      "affix": "-al",
+      "function_ar": "تحول الاسم لصفة",
+      "example": "natural",
+      "example_ar": "طبيعي"
+     }
+    ]
+   },
+   {
+    "printed_page": 245,
+    "rows": [
+     {
+      "word": "own",
+      "word_ar": "يملك",
+      "affix": "-er",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "owner",
+      "example_ar": "صاحب / مالك"
+     },
+     {
+      "word": "differ",
+      "word_ar": "يختلف",
+      "affix": "-ence",
+      "function_ar": "يحول الفعل إلى اسم",
+      "example": "difference",
+      "example_ar": "اختلاف / فارق"
+     },
+     {
+      "word": "success",
+      "word_ar": "نجاح",
+      "affix": "-ful",
+      "function_ar": "تحول الاسم إلى صفة",
+      "example": "successful",
+      "example_ar": "ناجح"
+     },
+     {
+      "word": "predict",
+      "word_ar": "يتنبأ",
+      "affix": "-ion",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "prediction",
+      "example_ar": "تنبؤ"
+     },
+     {
+      "word": "create",
+      "word_ar": "يبدع - يصنع",
+      "affix": "-ive",
+      "function_ar": "تحول الفعل لصفة",
+      "example": "creative",
+      "example_ar": "مبدع"
+     },
+     {
+      "word": "assess",
+      "word_ar": "يقيم",
+      "affix": "-ment",
+      "function_ar": "تحول الفعل لاسم",
+      "example": "assessment",
+      "example_ar": "تقييم"
+     }
+    ]
+   }
+  ],
+  "6": [
+   {
+    "printed_page": 266,
+    "rows": [
+     {
+      "word": "courage",
+      "word_ar": "شجاعة",
+      "affix": "en-",
+      "function_ar": "تحول الاسم إلى فعل",
+      "example": "encourage",
+      "example_ar": "يشجع"
+     },
+     {
+      "word": "fair",
+      "word_ar": "عادل",
+      "affix": "un-",
+      "function_ar": "تعطي عكس المعنى",
+      "example": "unfair",
+      "example_ar": "غير عادل"
+     },
+     {
+      "word": "responsible",
+      "word_ar": "مسئول",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة إلى اسم",
+      "example": "responsibility",
+      "example_ar": "مسئولية"
+     },
+     {
+      "word": "globe",
+      "word_ar": "العالم",
+      "affix": "-al",
+      "function_ar": "تحول الاسم إلى صفة",
+      "example": "global",
+      "example_ar": "عالمي"
+     }
+    ]
+   },
+   {
+    "printed_page": 282,
+    "rows": [
+     {
+      "word": "usable",
+      "word_ar": "صالح للاستخدام",
+      "affix": "re-",
+      "function_ar": "تعطي معنى إعادة الفعل مرة أخرى",
+      "example": "reusable",
+      "example_ar": "يمكن إعادة استخدامه"
+     },
+     {
+      "word": "beauty",
+      "word_ar": "جمال",
+      "affix": "-ful",
+      "function_ar": "تكون الصفة من الاسم",
+      "example": "beautiful",
+      "example_ar": "جميل"
+     },
+     {
+      "word": "pollute",
+      "word_ar": "يلوث",
+      "affix": "-tion",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "pollution",
+      "example_ar": "تلوث"
+     },
+     {
+      "word": "reuse",
+      "word_ar": "يعيد الاستخدام",
+      "affix": "-able",
+      "function_ar": "تحول الفعل إلى صفة",
+      "example": "reusable",
+      "example_ar": "قابل لإعادة الاستخدام"
+     },
+     {
+      "word": "diverse",
+      "word_ar": "متنوع",
+      "affix": "-ity",
+      "function_ar": "تحول الصفة لاسم",
+      "example": "diversity",
+      "example_ar": "تنوع"
+     }
+    ]
+   },
+   {
+    "printed_page": 289,
+    "rows": [
+     {
+      "word": "include",
+      "word_ar": "يتضمن",
+      "affix": "-ed",
+      "function_ar": "تكون الصفة من الفعل",
+      "example": "included",
+      "example_ar": "مندمج - متضمن"
+     },
+     {
+      "word": "recycle",
+      "word_ar": "يعيد تدوير",
+      "affix": "-ing",
+      "function_ar": "تكون الاسم من الفعل",
+      "example": "recycling",
+      "example_ar": "إعادة التدوير"
+     }
+    ]
+   }
+  ]
+ }
+}

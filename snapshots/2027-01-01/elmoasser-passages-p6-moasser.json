@@ -1,0 +1,1888 @@
+{
+ "meta": {
+  "grade": "6",
+  "term": 1,
+  "title": "El-Moasser Passages - Grade 6 (الصف السادس الابتدائي), Term 1",
+  "edition": "El-Moasser English guide for Primary 6, Term 1 - the book's own footer prints «المعاصر لغة إنجليزية / ٦ ب / ترم ١ (٢٠٢٦)»",
+  "source_pdf": "Google Drive id 1etNdx2pLHqCMP7HFGfOi0464asXQbXFA (276-page scan); every page read as an image by eye, zero-based image index = printed page number",
+  "note": "Transcribed by eye from the guide's own scans. Every passage carries its printed page. tr is filled only where the page prints Arabic under the text; where it prints none the passage is left English-only. Where the printed Arabic was not clean at reading resolution the row is flagged in tr_source rather than guessed.",
+  "method_limit": "Page location was done by opening pages by eye, not from an automated heading index: an OCR pass over Unit 1 found the Listening and Reading heading on only 27, 30, 31, 46 and 54, while the unit actually prints lesson texts on 27, 31, 41 and 47 as well, so no page count taken from a heading scan may be treated as complete. Section pages are not evenly spaced and one lesson prints its text where the next prints a Main points table, so pages are opened rather than inferred from their neighbours.",
+  "shape": {
+   "passages[]": "{u, l, t (title), sb (printed page), section, source, x [the printed text, line by line], tr [the Arabic the page prints, if it prints one], tr_source (where that Arabic comes from)}"
+  },
+  "rules": [
+   "Every passage carries its printed page.",
+   "Where the page prints Arabic under the text, the Arabic is kept in tr, as the page prints it; where it prints none, the passage is English-only.",
+   "A whole-text Arabic block is kept whole in tr, not split sentence by sentence.",
+   "A text reprinted on a later page is recorded again at that page, with its section naming the page it first appears on.",
+   "Gap-fill exercise texts (blanks inside the text, answers in a word box) are not passages: their blanks are carried as questions in the unit question files.",
+   "Model paragraphs printed for the writing tasks (Unit 1 printed 58, Important Topics) are recorded in the writing-models file, not here.",
+   "Nothing is invented and no text is reconstructed from OCR."
+  ],
+  "coverage": "Units 1-6. Unit 1 printed 24-66: all 43 pages opened by eye and checked for a text a pupil reads or hears. Pages that print one: 26, 27, 28, 30, 31, 32, 37, 40, 41, 42, 43, 46, 47, 52, 54, 60, 61, 63, 65, 66. Pages opened and found to hold no reading or listening text: 24 (unit opener and Learning Outcomes table), 25 (Lesson 1 vocabulary), 29 (gap-fill, reorder, punctuate, writing task), 33 and 34 and 35 (present simple, adverbs of frequency, exercises), 36 (listening T/F and gap-fill), 38 (cumulative dictation), 39 (Lesson 3 vocabulary), 44 (listening T/F, gap-fill, reorder, punctuate, writing task), 45 (Lessons 4&5 vocabulary), 48 (Writing Skill), 49 (writing task), 50 (Think and Create), 51 (exercises), 53 (cumulative dictation), 55 (Review, Practice & Master), 56 (Sentence Building), 57 (Build Your Topic), 58 (Important Topics, four writing models - they are in the writing-models file), 59 (Review vocabulary), 62 and 64 (sample test items other than the reading text), and 60, 61, 63, 65, 66 for their non-reading items only. Nothing in 24-66 was left unopened. Units 2-6 were read page by page across the pages the unit files cover; the Main points tables outside Unit 1 have not yet been swept for this file.",
+  "main_points_tables": {
+   "unit_1": [
+    26,
+    30,
+    40,
+    46
+   ],
+   "note": "Unit 1 prints four Main points on listening and reading texts tables, one per lesson block: 26 for A day in Egypt, 30 for The Beauty of Ras Mohamed National Park, 40 for Around Egypt, 46 for A day in my school. They are rows here, in the order the page prints them, with the guiding words before the colon. The same tables for Units 2-6 are recorded in the unit files and are not yet copied into this one."
+  },
+  "listening_scripts": "Sexta prints its listening scripts. Printed 269 opens a section headed Listening Texts, with the Arabic «نصوص الاستماع الخاصة بكتب الشرح» under the heading, and the block runs 269-271. It prints 23 scripts: Unit 1 - GE Lessons 1, 2, 3 and Sample Tests 1, 2; Unit 2 - GE Lessons 1, 2 and Sample Tests 3, 4; Unit 3 - GE Lesson 1 and Sample Tests 5, 6; Unit 4 - GE Lessons 1, 2, 3 and Sample Tests 7, 8; Unit 5 - GE Lessons 1, 2, 3, Lessons 4&5, and Sample Tests 9, 10. Unit 6 prints no script. All 23 are rows in this file, English only, with no Arabic on the page. A listening item on a unit page is therefore the question only, and its other half is here at the back.",
+  "end_of_book_structure": {
+   "printed_247_265": "Homework Notebook - read and mapped; it holds the homework writing tasks, no listening scripts and no models.",
+   "printed_266_268": "the last of the Homework Notebook: writing-task tables, a paragraph of five to seven sentences on a named topic with a checklist of what the paragraph is about.",
+   "printed_269_271": "Listening Texts - the 23 scripts above.",
+   "printed_272": "Answers of Topics title page, then Unit 1: GE Lessons 1, 2, 3 models and Sample Tests 1 and 2 on Unit 1 (Sample Test 1 is the email to amir@gmail.com from ahmed@gmail.com, Sample Test 2 is A day at your school).",
+   "printed_273": "Answers of Topics, Unit 1 continued (Sample Test 1 for Al-Azhar students on unit 1, Khan El Khalili; Sample Test 2 for Al-Azhar students on unit 1, Daily life in Beni Suef), then Unit 2: GE Lessons 1, 2, 3, Lessons 4&5 and Sample Test 3 on Unit 2.",
+   "printed_274": "Answers of Topics, Unit 2 continued (Sample Test 4 on Unit 2, Sample Tests 1 and 2 for Al-Azhar students on Unit 2) and Unit 3: GE Lessons 1, 2.",
+   "printed_275": "the back cover. The book ends here.",
+   "note": "The models block stops inside Unit 3. Units 4, 5 and 6 print no writing models at the back, whatever their unit pages say about answers at the end of the book."
+  },
+  "pages_unreadable": [],
+  "counts_from_rows": {
+   "passages": 98,
+   "sentences": 244,
+   "starting_pages": 65,
+   "with_printed_arabic": 31,
+   "english_only": 67,
+   "per_unit": {
+    "0": 13,
+    "1": 26,
+    "2": 11,
+    "3": 9,
+    "4": 17,
+    "5": 19,
+    "6": 3
+   },
+   "note": "every count in this meta is computed from the rows when the file is written, not typed by hand."
+  }
+ },
+ "passages": [
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Water Savers - 1. The beginning: Small actions make a big difference",
+   "sb": "243",
+   "section": "Unit Six - the story, part 1 (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 243",
+   "x": [
+    "In a bright and busy school, three friends - Noor, Ahmed, and Farida - were always looking for ways to help. One sunny morning, they noticed something that made them stop. A tap in the school bathroom kept dripping[1], even when no one used it. In the garden, water overflowed[2] from a broken pipe and formed little puddles[3] near the walkway.",
+    "\"We waste too much water,\" Noor said, shaking her head. She watched the drops fall one after another, knowing they were too precious[4] to waste. Ahmed said. \"We need to take better care of our resources,[5] he agreed. We can't afford to be careless.\"",
+    "Farida, always full of ideas, snapped her fingers. \"Let's do something about it! We can be Water Savers! We can show everyone that small actions matter.\"",
+    "They went to their teacher's office and explained their plan. \"We want to do a project to help our school use water wisely[6],\" Noor explained. Their teacher smiled brightly. \"That's a wonderful idea. Go for it - and let me know how I can help.\""
+   ],
+   "tr": [
+    "في مدرسة مشرقة ومزدحمة، كان هناك ثلاثة أصدقاء - «Farida ، Ahmed ، Noor» - دائمًا يبحثون عن طرق للمساعدة. في صباح مشمس، لاحظوا شيئًا جعلهم يتوقفون. كان هناك صنبور في دورة المياه بالمدرسة يقطر باستمرار، حتى عندما لا يستخدمه أحد. وفي الحديقة، فاض الماء من أنبوب مكسور وشكّل بركة صغيرة بالقرب من الممر.",
+    "قالت «Noor» وهي تهز رأسها: «نحن نهدر الكثير من الماء»، كانت تراقب القطرات تتساقط واحدة تلو الأخرى، مدركة أنها ثمينة جدًا لا تُهدر. قال «Ahmed»: «يجب أن نعتني بمواردنا بشكل أفضل»، موافقًا: «لا يمكننا أن نكون مهملين».",
+    "كانت «Farida» دائمًا لديها الكثير من الأفكار، فصققت بأصابعها وقالت: «دعونا نفعل شيئًا! يمكننا أن نكون حماة للمياه! يمكننا أن نوضح للجميع أن الأفعال الصغيرة لها قيمة».",
+    "ذهبوا إلى مكتب معلمتهم وشرحوا لها خطتهم، قالت «Noor»: «نريد أن نقوم بمشروع لمساعدة مدرستنا على استخدام الماء بحكمة». ابتسمت المعلمة بفرح وقالت: «هذه فكرة رائعة. انطلقوا، وأخبروني كيف يمكنني المساعدة»."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page, and the numbered glosses at the foot: [1] يقطر, [2] يفيض, [3] برك مياه, [4] ثمن, [5] موارد, [6] بحكمة"
+  },
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Water Savers - 2. The Middle: It is our responsibility to protect water",
+   "sb": "244",
+   "section": "Unit Six - the story, part 2 (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 244",
+   "x": [
+    "The next day, the three friends got to work. They started by walking around the school with a notebook, a camera, and curious[1] eyes. Noor wrote down everything she noticed: leaky taps, students leaving water running while washing their hands, and hoses[2] left on too long in the garden.",
+    "Ahmed used his tablet to take photos of the problems so they could show them later in their presentations[3].",
+    "Farida, the artist, brought out her colored markers and made bright, cheerful posters[4]. One read: \"Turn off the tap while brushing!\" Another said: \"Every drop counts. Fix leaks fast!\"",
+    "They also spoke to the school cleaner, Mr. Youssef, who was surprised but pleased[5] to see the students taking action. \"I'd love your help,\" he said as they watched him fix a leaking sink. He explained how a small drip could waste liters of water each day.",
+    "The kids listened carefully and learned a lot. But not everyone understood their role. One afternoon, a classmate said to them unkindly near the hallway. \"Why do you care about water so much? It's just a few drops\". Noor looked him in the eye. \"Because water is life,\" she said firmly. \"We all need it, and we all need to protect it.\" Her friends stood beside her, proud and quiet. They didn't let the bullying[6] stop them. They believed in what they were doing."
+   ],
+   "tr": [
+    "في اليوم التالي، بدأ الأصدقاء الثلاثة العمل، بدأوا بدراسة المكان حول المدرسة، وهم يحملون دفاتر ملاحظات وكاميرا ويملأون الفضول، بدأت «Noor» بكتابة كل شيء لاحظته: الصنابير المتسرية، والطلاب الذين يغسلون أيديهم ويتركون الصنبور مفتوحًا، والخراطيم المتروكة مفتوحة لفترة طويلة في الحديقة.",
+    "استخدم «Ahmed» الجهاز اللوحي الخاص به لالتقاط الصور للمشكلة، لكي يستطيعوا عرضها في العرض التقديمي الخاص بهم.",
+    "أحضرت «Farida» الفنانة أقلام التلوين الخاصة بها وقامت بعمل ملصقات ملونة ومبهجة، واحدة منها تقول «أغلق الصنبور أثناء غسل الأسنان»، والأخرى تقول «كل قطرة مهمة. أصلح التسريبات سريعًا».",
+    "تحدثوا مع عامل النظافة بالمدرسة، «Mr Youssef»، الذي كان مندهشًا ولكن سعيدًا أن يرى التلاميذ يتحركون: «سأكون سعيدًا بمساعدتكم» قال، وأوضح لهم كيف أن قطرة صغيرة يمكن أن تُهدر لترات من الماء كل يوم.",
+    "استمع الأطفال بعناية وتعلموا الكثير، لكن لم يفهم الجميع دورهم. في أحد الأيام، قال زميل ساخرًا وهم يمرون في الردهة: «لماذا تهتمون بالماء لهذه الدرجة؟ إنها فقط بضع قطرات». نظرت له «Noor» بثقة وقالت بحزم: «لأن الماء عصب الحياة. ونحن جميعًا نحتاجه، وعلينا أن نحميه». وقف أصدقاؤها بجوارها فخورين وهادئين. لم يسمحوا لأي تنمر أن يوقفهم. كانوا يؤمنون بما يفعلونه."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page, and the numbered glosses at the foot: [1] فضولي, [2] خراطيم المياه, [3] عروض تقديمية, [4] ملصقات, [5] مسرور, [6] تنمر"
+  },
+  {
+   "u": 6,
+   "l": "story",
+   "t": "The Water Savers - 3. The End: We are all water savers",
+   "sb": "245",
+   "section": "Unit Six - the story, part 3 (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 245",
+   "x": [
+    "Soon their message began to spread[1]. The school hung their posters in bathrooms, classrooms, and near garden taps. Teachers took a few minutes each day to talk about how to save water. Some classes even had mini-challenges[2] to see who could save the most!",
+    "One morning, the head teacher gave the children, Noor, Ahmed, and Farida certificates[3] of achievement[4] for their hard work. From that day on, everyone at the school became a Water Saver[5]."
+   ],
+   "tr": [
+    "سرعان ما بدأت رسالتهم تنتشر. علّق طلاب المدرسة ملصقاتهم في دورات المياه، الصفوف الدراسية، وبالقرب من صنابير الماء بالحديقة.",
+    "كان المعلمون يستغرقون بضع دقائق كل يوم للحديث عن كيفية توفير المياه. حتى أن بعض الصفوف الدراسية نظمت تحديات مصغرة لنرى من يمكنه توفير أكبر قدر من الماء!",
+    "ذات صباح، قدّم المدير شهادات تقدير للأطفال، «Noor» و«Ahmed» و«Farida» تقديرًا لجهودهم وعملهم الجاد. ومنذ ذلك الوقت أصبح كل شخص في المدرسة «حماية للمياه»."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page, and the numbered glosses at the foot: [1] ينتشر, [2] تحديات مصغرة, [3] شهادات تقدير, [4] إنجاز, [5] حماية المياه"
+  },
+  {
+   "u": 5,
+   "l": "1",
+   "t": "The Grand Egyptian Museum",
+   "sb": "200",
+   "section": "Unit Five - Lesson 1, II Listening and Reading (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 200",
+   "x": [
+    "Egypt is one of the oldest countries in the world. It has pyramids, ancient temples, strong pharaohs, and amazing stories from history. Each year, tourists from many countries come to explore the wonders of this unusual land. In Egypt, history lives in every corner.",
+    "One of the newest and most exciting places to visit is the Grand Egyptian Museum [GEM]. Work on the museum took almost 20 years to finish. It stands near the Pyramids in Giza. The museum was built in this spot so visitors can enjoy both ancient and modern Egypt in one trip.",
+    "Visitors can see statues, golden jewelry, tools, real mummies, and even the Solar Boat that belonged to King Khufu. The objects are shown in a special way that tells the story of Egypt from the beginning to the end of the time of the pharaohs.",
+    "At the entrance, there is an information desk where visitors can ask questions or get help. The museum also uses modern technology, like smart screens and amazing shows, to help people learn in a fun way.",
+    "The Grand Egyptian Museum is not just a building; it is a place where Egypt's story comes alive."
+   ],
+   "tr": [
+    "مصر واحدة من أقدم دول العالم. لديها أهرامات، معابد قديمة، فراعنة أقوياء وقصص مدهشة من التاريخ. كل عام، يأتي السياح من دول عديدة لاستكشاف عجائب هذه الأرض الفريدة. في مصر، التاريخ يعيش في كل ركن.",
+    "من أحدث وأكثر الأماكن تشويقًا والتى يمكن زيارتها هو المتحف المصري الكبير. استغرق العمل على بناء المتحف حوالي ٢٠ سنة. يقع المتحف بالقرب من الأهرامات في الجيزة. تم بناء المتحف في هذا الموقع حتى يتمكن الزوار من الاستمتاع بمصر القديمة والحديثة في زيارة واحدة.",
+    "يمكن للزوار رؤية تماثيل، ومجوهرات ذهبية، وأدوات، ومومياوات حقيقية، وحتى قارب الشمس الذي يخص الملك خوفو. يتم عرض الأشياء بطريقة خاصة تروي قصة مصر من البداية وحتى نهاية عصر الفراعنة.",
+    "يوجد عند مدخل المتحف مكتب استعلامات حيث يستطيع الزوار طرح الأسئلة أو طلب المساعدة. كما يستخدم المتحف التكنولوجيا الحديثة مثل الشاشات الذكية والعروض المذهلة لمساعدة الناس على التعلم بطريقة ممتعة.",
+    "المتحف المصري الكبير ليس مجرد مبنى، إنه مكان تعاد فيه قصة مصر للحياة."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 5,
+   "l": "2",
+   "t": "Al Galala : Egypt's City Above The Clouds",
+   "sb": "205",
+   "section": "Unit Five - Lesson 2, II Listening and Reading (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 205",
+   "x": [
+    "Al Galala City is a modern city in Egypt, built on the Al Galala Plateau near Ain Sokhna. It was part of a national plan devised in 2015 to reduce crowding in older cities. Today, it is one of Egypt's leading smart cities with clean air and sea views.",
+    "The city has luxury hotels, beaches, a water park, and a famous cable car that offers great views from the mountain to the sea. Al Galala is also a center for education and science. Galala University welcomes students from Egypt and abroad to study medicine, engineering, and more.",
+    "In the past, the area was empty, but now it is full of life. People work in hotels, teach, or run businesses. More families are moving in to enjoy its peaceful environment.",
+    "The government plans to build more homes, parks, and transportation links. Al Galala is a great example of 'Egypt's vision for smart, sustainable cities."
+   ],
+   "tr": [
+    "مدينة الجلالة هي مدينة حديثة في مصر، تم بناؤها على هضبة الجلالة بالقرب من العين السخنة. كانت جزءًا من خطة وطنية وُضعت في عام ٢٠١٥ لتقليل الازدحام في المدن القديمة. اليوم، هي واحدة من المدن الذكية الرائدة في مصر بهوائها النقي وإطلالاتها على البحر.",
+    "تحتوي المدينة على فنادق فاخرة وشواطئ وحدائق مائية وتلفريك شهير يوفر إطلالات رائعة من الجبل إلى البحر. الجلالة هي أيضًا مركز للتعليم والعلوم، ترحب جامعة الجلالة بالطلاب من مصر والخارج لدراسة الطب والهندسة والمزيد من التخصصات.",
+    "في الماضي، كانت المنطقة خالية، لكنها الآن مليئة بالحياة. يعمل الناس في الفنادق، أو يدرّسون، أو يديرون أعمالًا تجارية. ينتقل المزيد من العائلات إلى مدينة الجلالة للاستمتاع ببيئتها الهادئة.",
+    "تخطط الحكومة لبناء المزيد من المنازل والحدائق وخطوط النقل. مدينة الجلالة هي مثال رائع لرؤية مصر للمدن الذكية والمستدامة."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 5,
+   "l": "3",
+   "t": "The Bundle of Sticks (The Beginning and The Middle)",
+   "sb": "214",
+   "section": "Unit Five - Lesson 3, II Listening and Reading, part 1; the page also prints the Main points table for the story",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 214",
+   "x": [
+    "A long time ago, in a small village along the Nile River, there lived an old man with his three sons. The old man was a farmer who worked hard growing crops on his land. The farm was big and gave them plenty of food, but the three sons were always fighting. They argued about who would water the crops, feed the animals, and who worked the hardest. This made their father very worried.",
+    "As the old man grew weaker, he became more worried about his sons. \"My sons,\" he said, \"you should stop fighting and work together. If you all unite, you will be strong\". The three sons did not listen to their father."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this part of the story; the guide prints the Arabic for the whole story on printed 215"
+  },
+  {
+   "u": 5,
+   "l": "3",
+   "t": "The Bundle of Sticks (continued, and The End)",
+   "sb": "215",
+   "section": "Unit Five - Lesson 3, II Listening and Reading, part 2 (English printed with the Arabic translation of the whole story beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 215",
+   "x": [
+    "One day, the father called his sons and showed them a bundle of sticks tied together. He asked each son to break the bundle. Each one tried hard, but they failed.",
+    "Then, the father untied the bundle and gave them single sticks. The sons broke them easily.",
+    "\"You see,\" said the father, \"these sticks are just like you. Together, you are strong. But alone, you can be broken easily.\" The father went on saying, \"Unity gives strength.\" From that day on, the sons understood their father's wisdom. They stopped fighting and worked together."
+   ],
+   "tr": [
+    "منذ زمن بعيد، في قرية صغيرة على ضفاف نهر النيل عاش رجل عجوز مع أبنائه الثلاثة. كان الرجل مزارعًا يعمل باجتهاد في زراعة المحاصيل في أرضه. كانت المزرعة كبيرة وكانت توفر لهم الكثير من الطعام، لكن الأبناء الثلاثة كانوا دائمًا يتشاجرون. كانوا يتجادلون حول من سوف يسقي المحاصيل، ويطعم الحيوانات ومن يعمل بجهد أكبر. وهذا جعل الأب يشعر بالقلق الشديد.",
+    "عندما أصبح الرجل العجوز أضعف، ازداد قلقه على أبنائه. فقال لهم: «يا أبنائي، يجب أن تتوقفوا عن الشجار وتعاونوا معًا. إذا اتحدتم جميعًا سوف تصبحون أقوياء». لكن الأبناء الثلاثة لم يستمعوا إلى والدهم.",
+    "في أحد الأيام، نادى الأب أبناءه وأراهم حزمة من العصى المربوطة معًا. طلب من كل واحد من أبنائه أن يكسر الحزمة. حاول كل واحد منهم بجهد، لكنهم فشلوا.",
+    "ثم فك الأب الحزمة وأعطاهم عصى مفردة. فتمكن الأبناء من كسرها بسهولة.",
+    "قال الأب «أرأيتم، هذه العصى مثلتم تمامًا. عندما تكونوا معًا تكونوا أقوياء، لكن عندما يعمل أحدكم بمفرده يمكن كسره بسهولة». واصل الأب كلامه قائلًا: «الاتحاد يعطى القوة». منذ ذلك اليوم، فهم الأبناء حكمة والدهم، وتوقفوا عن الشجار وبدأوا يعملون معًا."
+   ],
+   "tr_source": "the guide prints the Arabic for the whole story under the English on printed 215"
+  },
+  {
+   "u": 5,
+   "l": "4-5",
+   "t": "EcoNews Egypt - Why I Think Benban Is Important (by Mariam Mahmoud)",
+   "sb": "221",
+   "section": "Unit Five - Lessons 4&5, II Listening and Reading; the page also prints the Main points table for Benban Solar Park",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 221",
+   "x": [
+    "Posted on: April 12     Category: Energy & Environment",
+    "Egypt is a sunny country, making it ideal for solar energy. One important project is Benban Solar Park near Aswan, one of the world's largest solar stations. Built between 2018 and 2019, it has over 6 million panels and provides electricity to homes, schools, hospitals, and factories.",
+    "Benban uses clean, sustainable energy, reducing pollution and keeping the air safe. It also creates thousands of jobs for engineers, builders, and people from nearby villages, helping them support their families.",
+    "The project is important because it saves money by using sunlight instead of expensive fuel, protects the environment, and brings jobs to Upper Egypt. Although some workers need training, it helps them learn new skills and improves local communities.",
+    "Benban Solar Park is a smart and valuable project for Egypt. It benefits people, protects nature, and supports development. It's a proud step toward a cleaner, better future."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this article; its only Arabic is inside the Main points table above it"
+  },
+  {
+   "u": 5,
+   "l": "4-5",
+   "t": "Lotus Chalice",
+   "sb": "222",
+   "section": "Unit Five - Lessons 4&5, II Listening and Reading (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 222",
+   "x": [
+    "This chalice is made of alabaster. It looks like a white lotus flower with two handles. It was found in King Tutankhamun's tomb. Now, it is in the Grand Egyptian Museum. It was used in special ceremonies like funeral rituals. It is a symbol of eternal life and beauty. People believed it helped the king live forever in the afterlife."
+   ],
+   "tr": [
+    "هذا الكأس مصنوع من المرمر. يبدو كزهرة لوتس بيضاء بمقبضين. تم العثور عليه في مقبرة الملك توت عنخ آمون. الآن، هو في المتحف المصري الكبير. كان يُستخدم في الاحتفالات الخاصة مثل الطقوس الجنائزية. إنه رمز للحياة الأبدية والجمال. اعتقد الناس أنه ساعد الملك على العيش إلى الأبد في الحياة الآخرة."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 5,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: the Grand Egyptian Museum text (Learn)",
+   "sb": "227",
+   "section": "Unit Five - Skills 1, Reading Comprehension, the Learn text (reprinted from printed 200 for comprehension practice)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 227",
+   "x": [
+    "Egypt is one of the oldest countries in the world. It has pyramids, ancient temples, strong pharaohs, and amazing stories from history. Each year, tourists from many countries come to explore the wonders of this unusual land. In Egypt, history lives in every corner.",
+    "One of the newest and most exciting places to visit is the Grand Egyptian Museum [GEM]. Work on the museum took almost 20 years to finish. It stands near the Pyramids in Giza. The museum was built in this spot so visitors can enjoy both ancient and modern Egypt in one trip."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 5,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: the Al Galala text (Master)",
+   "sb": "227",
+   "section": "Unit Five - Skills 1, Reading Comprehension, the Master text (reprinted from printed 205 for comprehension practice)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 227",
+   "x": [
+    "Al Galala City is a modern city in Egypt, built on the Galala Plateau near Ain Sokhna. It was part of a national plan devised in 2015 to reduce crowding in older cities. Today, it is one of Egypt's leading smart cities with clean air and sea views.",
+    "The city has luxury hotels, beaches, a water park, and a famous cable car that offers great views from the mountain to the sea. Galala is also a center for education and science. Galala University welcomes students from Egypt and abroad to study medicine, engineering, and more."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 5,
+   "l": "review",
+   "t": "Benban Solar Park (Reading & Writing through the Exam - 1. Read and write)",
+   "sb": "233",
+   "section": "Unit Five - Review through the Exam on Unit 5, Reading & Writing through the Exam",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 233",
+   "x": [
+    "Benban Solar Park is one of the world's largest stations. It provides electricity to homes, schools and factories. Benban uses clean and sustainable energy. It creates a lot of jobs for engineers and builders. It is a smart project. It benefits people and protects nature."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 5,
+   "l": "test",
+   "t": "The Grand Egyptian Museum (Sample Test 9 on Unit 5 - 4. Read the text and answer the questions)",
+   "sb": "234",
+   "section": "Unit Five - Sample Test 9 on Unit 5, item 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 234",
+   "x": [
+    "The Grand Egyptian Museum [GEM] is a very exciting place to visit. It is located near the Pyramids in Giza. Visitors can see many amazing objects from ancient Egypt, like statues, golden jewelry, and tools. You can even see the famous Solar Boat that belonged to King Khufu. At the entrance, there is an information desk where visitors can ask questions. The museum also uses modern technology, like smart screens, to help people learn in a fun way."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 5,
+   "l": "test",
+   "t": "Mona and her family went to Giza (Sample Test 10 on Unit 5 - 4. Read the text and answer the questions)",
+   "sb": "236",
+   "section": "Unit Five - Sample Test 10 on Unit 5, item 4 AB Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 236",
+   "x": [
+    "Mona and her family went to Giza last week. They went in her father's car. They arrived at Giza at nine in the morning. They had breakfast, then they visited the Pyramids and the Sphinx. There were a lot of people there. Mona and her father rode on camels. It was amazing. They saw the three great Pyramids. They enjoyed there. They came back home in the evening."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 5,
+   "l": "test",
+   "t": "Al Galala City (Sample Test 1 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "238",
+   "section": "Unit Five - Sample Test 1 for Al-Azhar students, item 5 Read the following passage, then answer the questions (page printed landscape)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 238",
+   "x": [
+    "Al Galala City is a modern city in Egypt, built on a high plateau near Ain Sokhna. In the past, the area was almost empty, but now it is full of life. There are hotels, clear beaches, and a famous cable car that moves from the mountain to the other side. Galala University welcomes students from Egypt and other countries. The government plans to build more homes and parks to make the city a smart, sustainable place."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 5,
+   "l": "test",
+   "t": "Benban Solar Park (Sample Test 2 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "239",
+   "section": "Unit Five - Sample Test 2 for Al-Azhar students, item 5 Read the following passage, then answer the questions (page printed landscape)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 239",
+   "x": [
+    "Egypt is a sunny country, making it ideal for solar energy. One major project is Benban Solar Park near Aswan. The project is expensive but it saves money by using sunlight instead of expensive fuel. It protects the environment. The project brings jobs to Upper Egypt. Benban Solar Park is a smart and valuable project for Egypt."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 4,
+   "l": "1",
+   "t": "Nour and Omar - a dialogue about the materials the Ancient Egyptians used",
+   "sb": "159",
+   "section": "Unit Four - Lesson 1, the Nour and Omar dialogue (each English line printed with its Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 159",
+   "x": [
+    "Nour : That's amazing! I saw a picture of a papyrus scroll in a museum. It's unbelievable how long that material could survive.",
+    "Omar : I know ! And some materials are still used today. Stone is used in modern buildings - just like they used it for pyramids and temples.",
+    "Nour : And statues! I love how they carved huge statues from granite. We still use stone today for sculptures and buildings.",
+    "Omar : And linen! It's made from flax. Ancient Egyptians wore it every day - and even wrapped mummies in it.",
+    "Nour : My grandma has a linen dress. It's soft, cool, and simple.",
+    "Omar : Clay is another interesting one. They made pots, jars, bricks - and small statues and amulets too!",
+    "Nour : Amulets? You mean, like small objects people believed could protect them ?",
+    "Omar : Exactly! Some were shaped like animals. They used gold and small colorful stones to make jewelry.",
+    "Nour : These materials are natural, strong, and useful. That's why they lasted thousands of years. Ancient Egyptian culture is really fascinating."
+   ],
+   "tr": [
+    "نور: هذا مدهش! رأيت صورة لمخطوطة بردى في متحف. من غير المعقول كم من الوقت يمكن أن تصمد فيه هذه المادة.",
+    "عمر: أعلم! وبعض المواد ما زالت تُستخدم حتى اليوم. يتم استخدام الحجر في المباني الحديثة - تمامًا كما استخدموه في الأهرامات والمعابد.",
+    "نور: والتماثيل أيضًا! أحب الطريقة التي نحتوا بها تماثيل ضخمة من الجرانيت. ما زلنا نستخدم الحجر اليوم للمنحوتات والمباني.",
+    "عمر: والكتان أيضًا! إنه مصنوع من نبات الكتان. كان المصريون القدماء يرتدونه كل يوم - وكانوا يلفون به المومياوات أيضًا.",
+    "نور: جدتي لديها فستان من الكتان. إنه ناعم ورائع وبسيط.",
+    "عمر: الطين أيضًا شيء آخر مثير للاهتمام. لقد صنعوا به الأواني والبرطمانات والطوب - وكذلك تماثيل صغيرة وتمائم!",
+    "نور: تمائم؟ تقصد أشياء صغيرة كان الناس يعتقدون أنها تحميهم؟",
+    "عمر: بالضبط! بعضها كان على شكل حيوانات. كانوا يستخدمون الذهب وأحجارًا صغيرة ملونة لصنع الحلي.",
+    "نور: هذه المواد طبيعية وقوية ومفيدة. لهذا السبب بقيت لآلاف السنين. إن الثقافة المصرية القديمة حقًا رائعة."
+   ],
+   "tr_source": "the guide prints the Arabic translation of each line under the English line on the same page"
+  },
+  {
+   "u": 4,
+   "l": "2",
+   "t": "What are some ways we can save electricity at home ?",
+   "sb": "164",
+   "section": "Unit Four - Lesson 2, II Listening and Reading (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 164",
+   "x": [
+    "Energy is something we all need every day - to light our homes, cook, watch TV, and charge our phones. In Egypt, we use electricity, gas, and solar power. But energy is not endless, so we must use it wisely. Some energy comes from nature, like the sun and wind, which are clean and don't pollute. Egypt has lots of sunshine, so using more solar panels saves money and helps the planet.",
+    "Other energy types, like oil and gas, can harm the Earth. We should save energy by turning off lights and devices when not in use, closing the fridge door quickly, and using the right size pot for cooking. Cars and buses use fuel which pollutes the air. Walking or biking short distances also saves energy and keeps us healthy.",
+    "Wasting energy causes climate change, which affects animals and their homes. Small daily actions can make a big difference. Together, we can protect our country and planet - we should all be Energy Heroes!"
+   ],
+   "tr": [
+    "الطاقة هي شيء نحتاجه جميعًا كل يوم - لإضاءة منازلنا، والطهي، ومشاهدة التلفزيون، وشحن هواتفنا. في مصر، نستخدم الكهرباء، الغاز والطاقة الشمسية. لكن الطاقة ليست دائمة، لذلك يجب علينا استخدامها بحكمة. تأتي بعض أنواع الطاقة من الطبيعة مثل الشمس والرياح، وهي طاقة نظيفة ولا تسبب تلوث البيئة. تتمتع مصر بالكثير من أشعة الشمس، لذا فإن استخدام المزيد من الألواح الشمسية يوفر المال ويساعد الكوكب.",
+    "أنواع الطاقة الأخرى، مثل النفط والغاز، يمكن أن تضر بكوكب الأرض. يجب علينا توفير الطاقة عن طريق إطفاء الأنوار والأجهزة عند عدم استخدامها، وإغلاق باب الثلاجة بسرعة، واستخدام الوعاء المناسب للطهي. السيارات والحافلات تستخدم وقودًا يلوث الهواء. المشي أو ركوب الدراجات لمسافات قصيرة يوفر أيضًا الطاقة ويحافظ على صحتنا.",
+    "إهدار الطاقة يسبب تغير المناخ، مما يؤثر على الحيوانات ومواطنها. يمكن للأفعال اليومية الصغيرة أن تحدث فرقًا كبيرًا. معًا يمكننا حماية بلدنا وكوكبنا - يجب أن نكون جميعًا أبطال الطاقة!"
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 4,
+   "l": "3",
+   "t": "Gifts from under the ground",
+   "sb": "172",
+   "section": "Unit Four - Lesson 3, II Listening and Reading (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 172",
+   "x": [
+    "Egypt has many valuable things under the ground. We call these things minerals. They are very important for our country.",
+    "Egypt has a lot of oil, rocks, and metals. We find oil deep under the ground, especially in the Western Desert and Sinai. Oil is a black liquid. Egypt sells oil to other countries. This brings money to Egypt. Egypt also has a lot of natural gas that we can use for cooking, heating, and making electricity for lights and TVs.",
+    "Gold is a beautiful, yellow, shiny metal. Long ago, Ancient Egyptians used gold to make beautiful jewelry for kings and queens. Today, Egypt still finds gold in the Eastern Desert. Also, Egypt has iron in the Eastern Desert. Iron is a strong metal. We use iron to make steel. We use it to build big buildings and cars.",
+    "The soil in Egypt contains different kinds of minerals which help plants grow big and strong.",
+    "These natural resources help Egypt grow and develop. By using these minerals wisely, Egypt can build a strong future for everyone."
+   ],
+   "tr": [
+    "تمتلك مصر العديد من الأشياء القيمة تحت الأرض. نسمي هذه الأشياء المعادن. إنها مهمة جدًا لبلدنا.",
+    "تمتلك مصر الكثير من النفط والصخور والمعادن. نجد النفط في أعماق الأرض، خاصة في الصحراء الغربية وسيناء. النفط سائل أسود يبيع مصر النفط لدول أخرى، وهذا يجلب المال لمصر. لدى مصر أيضًا الكثير من الغاز الطبيعي الذي يمكننا استخدامه للطهي والتدفئة وتوليد الكهرباء للأنوار وأجهزة التلفزيون.",
+    "الذهب معدن جميل، أصفر ولامع. منذ زمن بعيد، استخدم المصريون القدماء الذهب لصنع مجوهرات جميلة للملوك والملكات. لا تزال مصر اليوم تجد الذهب في الصحراء الشرقية. كذلك، لدى مصر حديد في الصحراء الشرقية. الحديد معدن قوي. نستخدم الحديد لصنع الصلب، الذي نستخدمه لبناء المباني الكبيرة والسيارات.",
+    "تحتوي التربة في مصر على أنواع مختلفة من المعادن التي تساعد النباتات على النمو لتصبح كبيرة وقوية.",
+    "تساعد هذه الموارد الطبيعية مصر على النمو والتطور. باستخدام هذه المعادن بحكمة، يمكن لمصر بناء مستقبل قوي للجميع."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 4,
+   "l": "4-5",
+   "t": "Man-Made Resources",
+   "sb": "178",
+   "section": "Unit Four - Lessons 4&5, II Listening and Reading (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 178",
+   "x": [
+    "Hi! I'm Omar, and I'm doing a research project about man-made resources for my English class. I started by reading a book and searching the internet with my dad. I wrote facts in my notebook and printed pictures to help explain.",
+    "Man-made resources are things people create using natural materials. For example, plastic is made from oil and used for bottles, toys, and school supplies. Glass is made from sand and used in windows, mirrors, and cups. One interesting resource I learned about is bricks, made by mixing clay and water, then dried or baked. They are used to build houses, schools and walls. Paper is made from trees and processed in factories for writing and reading. People also recycle paper to make notebooks and newspapers.",
+    "To complete my project, I drew pictures of each resource and shared helpful tips, such as recycling plastic, reusing paper, and using cloth bags instead of plastic ones. Doing research was an important part of my work because it helped me understand new ideas, find accurate information, and learn more about the world around me."
+   ],
+   "tr": [
+    "مرحبًا أنا عمر، وأقوم بمشروع بحثي عن الموارد الصناعية التي من صنع الإنسان لحصة اللغة الإنجليزية. بدأت العمل بقراءة كتاب والبحث عبر الإنترنت مع والدي. كتبت الحقائق في مفكرتي وطبعت صورةً للمساعدة في الشرح.",
+    "الموارد الصناعية هي أشياء يصنعها الناس باستخدام المواد الطبيعية. على سبيل المثال، يصنع البلاستيك من النفط ويستخدم في صناعة الزجاجات والألعاب والأدوات المدرسية. يصنع الزجاج من الرمل ويستخدم في صنع النوافذ والمرايا والأكواب. من المواد المثيرة لاهتمام التي تعلمت عنها هي الطوب، المصنوع من خلط الطين بالماء، ثم يجفف أو يخبز. يستخدم الطوب لبناء المنازل والمدارس والجدران. يصنع الورق من الأشجار ويعالج في المصانع للكتابة والقراءة. كما يقوم الناس بإعادة تدوير الورق لصنع المفكرات والصحف.",
+    "لإكمال مشروعي، رسمت صورًا لكل مورد وشاركت نصائح مفيدة، مثل إعادة تدوير البلاستيك، وإعادة استخدام الورق، واستخدام الحقائب القماش بدلاً من الأكياس البلاستيكية. كان إجراء البحث جزءًا مهما من عملي لأنه ساعدني على فهم أفكار جديدة، والعثور على معلومات دقيقة وتعلم المزيد عن العالم من حولي."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 4,
+   "l": "4-5",
+   "t": "The High Dam",
+   "sb": "179",
+   "section": "Unit Four - Lessons 4&5, II Listening and Reading (three question columns and a box, each with the Arabic beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 179",
+   "x": [
+    "What is the High Dam ? The High Dam is a huge wall that crosses the Nile River in Aswan, Egypt. It holds a large lake called Lake Nasser. The dam stops the river from flooding and keeps water for people to use during the year.",
+    "Why did Egyptians build it ? They built the High Dam to solve problems with flooding and drought. They also wanted to give people clean electricity and help farmers grow more crops with regular water.",
+    "When did Egyptians build it ? Egyptians built the High Dam in Aswan between 1960 and 1970. It was officially completed and opened in 1970. It took around ten years to build. Now, it helps Egypt with water and electricity every day.",
+    "\"How does The High Dam help people?\" The High Dam helps people in many ways. Farmers use the water for irrigation, to grow vegetables, fruits, and grains all year. The dam also sends electricity to houses, schools, hospitals, and factories across Egypt. It protects cities from dangerous floods, and it makes sure people have water even when the river is low."
+   ],
+   "tr": [
+    "ما هو السد العالي؟ السد العالي هو جدار ضخم يعبر نهر النيل في أسوان بمصر، يحتجز بحيرة كبيرة تسمى بحيرة ناصر. يمنع السد النهر من الفيضان ويحتفظ بالمياه ليستخدمها الناس خلال العام.",
+    "لماذا بناه المصريون؟ لقد بنوا السد العالي لحل مشاكل الفيضانات والجفاف. كما أرادوا إعطاء الناس كهرباء نظيفة ومساعدة المزارعين على زراعة المزيد من المحاصيل بمياه منتظمة.",
+    "متى قام المصريون ببنائه؟ بنى المصريون السد العالي في أسوان بين عامي ١٩٦٠ و ١٩٧٠. وقد اكتمل بناؤه رسميًا وافتتح في عام ١٩٧٠. استغرق بناؤه حوالي عشر سنوات. الآن، يساعد مصر في الحصول على الماء والكهرباء يوميًا.",
+    "كيف يساعد السد العالي الناس؟ يساعد السد العالي الناس بطرق عديدة. يستخدم المزارعون المياه للري، لزراعة الخضروات والفواكه والحبوب على مدار العام. يرسل السد أيضًا الكهرباء إلى المنازل والمدارس والمستشفيات والمصانع في جميع أنحاء مصر. إنه يحمي المدن من الفيضانات الخطيرة، ويضمن توفر المياه للناس حتى عندما يكون منسوب النهر منخفضًا."
+   ],
+   "tr_source": "the guide prints the Arabic under each block on the same page"
+  },
+  {
+   "u": 4,
+   "l": "4-5",
+   "t": "The High Dam (General Exercises on Lessons 4&5 - 3. Read the text and answer the questions)",
+   "sb": "181",
+   "section": "Unit Four - General Exercises on Lessons 4&5, item 3 Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 181",
+   "x": [
+    "The High Dam is a huge wall that crosses the Nile River in Aswan, Egypt. It holds a large lake called Lake Nasser. The dam stops the river from flooding and keeps water for people to use during the year.",
+    "Egyptians built the High Dam to solve problems with flooding and drought. They also wanted to give people clean electricity and help farmers grow more crops with regular water.",
+    "Egyptians built the High Dam in Aswan between 1960 and 1970. It was officially completed and opened in 1970. It took around ten years to build. Now, it helps Egypt with water and electricity every day."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 4,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: the man-made resources text (Learn)",
+   "sb": "184",
+   "section": "Unit Four - Skills 1, Reading Comprehension, the Learn text",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 184",
+   "x": [
+    "Man-made resources are things people create using natural materials. For example, plastic is made from oil and used for bottles, toys, and school supplies. Glass is made from sand and used in windows, mirrors, and cups.",
+    "Why can we say that plastic and glass are all \"man-made resources ? - Because people have to make or change them from natural materials.",
+    "Why do you think sand is an important natural resource ? - Because we use it to make glass."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 4,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: I am Adam - visiting the desert (Master)",
+   "sb": "184",
+   "section": "Unit Four - Skills 1, Reading Comprehension, the Master text",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 184",
+   "x": [
+    "I'm Adam. I love visiting the desert with my family. We went last year. In the evenings, we saw lots of wildlife. More animals live on the sand than you might think. This year we'll stay outside and cook meals under the stars, so we must bring a tent. Then we'll walk in small groups to see the wildlife around us."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 4,
+   "l": "test",
+   "t": "My name is Omar - a research project on man-made resources (Sample Test 7 on Unit 4 - 4. Read the text)",
+   "sb": "191",
+   "section": "Unit Four - Sample Test 7 on Unit 4, item 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 191",
+   "x": [
+    "My name is Omar, and I did a research project on man-made resources. I learned that many things we use every day are man-made. For example, plastic bottles, shopping bags and school supplies.",
+    "People make plastic from oil. We use plastic to make many things like bags. I also learned that bricks are made by mixing clay with water. We use bricks to build houses and schools. Paper is another common resource. It is made from trees. I feel proud because I learned so much."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 4,
+   "l": "test",
+   "t": "Egypt has many valuable things under the ground called minerals (Sample Test 8 on Unit 4 - 4. Read the text)",
+   "sb": "193",
+   "section": "Unit Four - Sample Test 8 on Unit 4, item 4 AB Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 193",
+   "x": [
+    "Egypt has many valuable things under the ground called minerals. They are very important for our country. Egypt has oil, natural gas, gold, and iron. Oil and gas are used for cooking, heating, and making electricity. Gold is a shiny yellow metal used to make jewelry. Iron is a strong metal used to build buildings and cars. These natural resources help Egypt grow and have a better future for everyone."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 4,
+   "l": "test",
+   "t": "Minerals deep under the ground (Sample Test 1 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "195",
+   "section": "Unit Four - Sample Test 1 for Al-Azhar students, item 5 Read the following passage (page printed landscape)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 195",
+   "x": [
+    "Egypt has many important valuable things deep under the ground. We call these things minerals. They are very important for our country. One important resource is oil. It is a black liquid found in the Western Desert and Sinai. Egypt sells this oil to other countries to get money. Egypt also uses natural gas for cooking and for making electricity for our homes and TVs. Egypt also finds a beautiful yellow metal called gold in the Eastern Desert. Long ago, kings and queens wore jewelry made of this gold. Another strong metal is iron. We use iron to make steel for building big buildings and making cars. Using these natural resources wisely helps Egypt grow and develop for a strong future."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 4,
+   "l": "test",
+   "t": "The High Dam helps people in many ways (Sample Test 2 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "196",
+   "section": "Unit Four - Sample Test 2 for Al-Azhar students, item 5 Read the following passage (page printed landscape)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 196",
+   "x": [
+    "The High Dam helps people in many ways. Farmers use the water for irrigation to grow vegetables, fruits, and grains all year. The dam also sends electricity to houses, schools, hospitals, and factories across Egypt. The High Dam protects cities from dangerous floods, and it makes sure people have food even when the river is low."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 2,
+   "l": "2",
+   "t": "Laila and Grandpa - a dialogue in the garden",
+   "sb": "71",
+   "section": "Unit Two - Lesson 2, the Laila and Grandpa dialogue (each English line printed with its Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 71",
+   "x": [
+    "Laila : Oh. Dad drinks mint tea every evening on the balcony. It helps him relax.",
+    "Grandpa : Yes, it tastes good. I also grow hibiscus and jasmine. They smell lovely, and we use hibiscus to make a tasty drink.",
+    "Laila : Mom makes hibiscus tea all the time! And jasmine smells amazing at night.",
+    "Grandpa : I have guava and fig trees, too. Their fruit is sweet and healthy. Over there are the olive trees.",
+    "Laila : Wow! Do Egyptians really grow olives ?",
+    "Grandpa : Yes. Olives take time to grow, but they are full of oil. People grew olive trees in Egypt many years ago - and they still do.",
+    "Laila : That's cool! How do you care for all these plants ?",
+    "Grandpa : I water them early in the morning, pull out weeds, and check for insects. Sometimes, I use natural fertilizer.",
+    "Laila : It sounds like hard work."
+   ],
+   "tr": [
+    "ليلى: أوه، أبي يشرب شاي النعناع كل مساء في الشرفة. إنه يساعده على الاسترخاء.",
+    "الجد: نعم، طعمه لذيذ. أزرع أيضًا الكركدية والياسمين. رائحتها جميلة، ونستخدم الكركدية لصنع مشروب لذيذ.",
+    "ليلى: أمي تُحضر مشروب الكركدية طوال الوقت! ورائحة الياسمين رائعة في الليل.",
+    "الجد: لدي أشجار جوافة وتين أيضًا. ثمارها حلوة وصحية. هناك أشجار زيتون.",
+    "ليلى: واو! هل يزرع المصريون الزيتون حقًا؟",
+    "الجد: نعم. يستغرق الزيتون وقتًا لينمو، لكنه مليء بالزيت. كان الناس يزرعون أشجار الزيتون في مصر منذ سنوات عديدة، وما زالوا يفعلون ذلك.",
+    "ليلى: هذا رائع! كيف تعتني بكل هذه النباتات؟",
+    "الجد: أسقيها في الصباح الباكر وأنزع الأعشاب الضارة وأتحقق من وجود حشرات. أحيانًا أستخدم سمادًا طبيعيًا.",
+    "ليلى: يبدو وكأنه عمل شاق."
+   ],
+   "tr_source": "the guide prints the Arabic translation of each line under the English line on the same page"
+  },
+  {
+   "u": 2,
+   "l": "3",
+   "t": "The Wonderful Nile River",
+   "sb": "85",
+   "section": "Unit Two - Lesson 3, II Listening and Reading (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 85",
+   "x": [
+    "The Nile is the longest river in the world. It is about 6,650 kilometers long. The Nile flows through Egypt from south to north. It goes through the desert and brings life to the country.",
+    "Many animals live in and near the Nile. Big fish like Nile perch and tilapia swim in the water. Crocodiles live in the river too. They are dangerous animals. Many birds come to the river to drink and find food. You can see kingfishers, herons, and ducks near the Nile.",
+    "The Nile is very important for Egyptian people. In the past, the river flooded and brought good soil. Farmers used this soil to grow food like wheat and vegetables. The Nile provides people and animals with water to drink. People also use the river to travel in boats.",
+    "The Ancient Egyptians thought the Nile was special. They built temples near the river. Today, many people still depend on the Nile for their jobs and food."
+   ],
+   "tr": [
+    "النيل هو أطول نهر في العالم. يبلغ طوله حوالي ٦٦٥٠ كيلومترًا. يتدفق النيل عبر مصر من الجنوب إلى الشمال. يمر عبر الصحراء ويجلب الحياة إلى البلاد.",
+    "تعيش العديد من الحيوانات في النيل وبالقرب منه. تسبح أسماك كبيرة مثل البلطي وسمك النيل في الماء. تعيش التماسيح في النهر أيضًا. إنها حيوانات خطيرة. تأتي العديد من الطيور إلى النهر للشرب والعثور على الطعام. يمكنك رؤية رفراف النهر وطائر البلشون والبط بالقرب من النيل.",
+    "النيل مهم جدًا للشعب المصري. في الماضي، كان النهر يفيض ويجلب التربة الخصبة. استخدم المزارعون هذه التربة لزراعة الطعام مثل القمح والخضروات. يوفر النيل للناس والحيوانات مياه الشرب. يستخدم الناس النهر أيضًا للسفر بالقوارب.",
+    "اعتقد المصريون القدماء أن النيل مميز. بنوا المعابد بالقرب من النهر. اليوم، ما زال الكثير من الناس يعتمدون على النيل في أعمالهم وطعامهم."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 2,
+   "l": "3",
+   "t": "Unforgettable Trip to Wadi El Rayan",
+   "sb": "91",
+   "section": "Unit Two - Lesson 3, II Listening and Reading, Look and read (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 91",
+   "x": [
+    "Last Thursday, our school organized a trip to Wadi El Rayan National Park in Fayoum. Our class teacher, Miss Salma, and science teacher, Mr. Ahmed, came with us. We left school early and rode the bus for two hours.",
+    "On the way, we saw green farms, sand dunes, and camels walking in the distance. When we arrived, a kind guide named Mr. Tarek showed us the lakes, the waterfalls, and the palm trees. He explained that Wadi El Rayan is not only beautiful, but it also protects rare animals and plants. After lunch, we took another short trip into the desert - to a place called Wadi El-Hitan, or Valley of the Whales. This place was covered by sea. Scientists found the skeletons of ancient whales there. We saw real whale bones in the sand and even a fossil museum!",
+    "I wanted to take a picture of the skeletons with my camera when I realized that it wasn't with me. I looked everywhere with no luck. Thankfully, Mr. Ahmed found it tucked under a wooden bench outside the exhibit just before we left that area. That trip was full of nature, history, and fun with friends."
+   ],
+   "tr": [
+    "نظمت مدرستنا الخميس الماضي رحلة إلى محمية وادي الريان الوطنية بالفيوم. رافقتنا معلمة الصف، الأستاذة سلمى، ومعلم العلوم، الأستاذ أحمد. غادرنا المدرسة مبكرًا وركبنا الحافلة لمدة ساعتين.",
+    "في الطريق، رأينا مزارع خضراء وكثبانًا رملية وجمالًا تمشي من مكان بعيد. عندما وصلنا أرانا مرشد سياحي لطيف يدعى الأستاذ طارق البحيرات والشلالات وأشجار النخيل. شرح لنا أن وادي الريان ليس جميلًا فحسب، بل إنه يحمي أيضًا الحيوانات والنباتات النادرة. بعد الغداء، قمنا برحلة قصيرة أخرى في الصحراء - إلى مكان يدعى وادي الحيتان، كان هذا المكان مغطى بالبحر. عثر العلماء هناك على هياكل عظمية لحيتان قديمة. رأينا عظام حيتان حقيقية في الرمال، وحتى متحفًا للتحفريات! أرادت التقاط صورة للهياكل العظمية بكاميرتي عندما أدركت أنها ليست معي. بحثت في كل مكان دون جدوى. لحسن الحظ، وجدها الأستاذ أحمد مخبأة تحت مقعد خشبي خارج المعرض قبل مغادرتنا تلك المنطقة. كانت تلك الرحلة مليئة بالطبيعة والتاريخ والمرح مع الأصدقاء."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 2,
+   "l": "test",
+   "t": "The Nile is the longest river in the world (Sample Test 3 on Unit 2 - 4. Read the text and answer the questions)",
+   "sb": "104",
+   "section": "Unit Two - Sample Test 3 on Unit 2, item 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 104",
+   "x": [
+    "The Nile is the longest river in the world. It is about 6,650 kilometers long. The Nile flows through Egypt from south to north. It goes through the desert and brings life to the country.",
+    "Many animals live in and near the Nile. Big fish like Nile perch and tilapia swim in the water. Crocodiles live in the river too. They are dangerous animals. Many birds come to the river to drink and find food. You can see kingfishers, herons and ducks near the Nile."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 2,
+   "l": "test",
+   "t": "We all live in a community (Sample Test 4 on Unit 2 - 4. Read the text and answer the questions)",
+   "sb": "106",
+   "section": "Unit Two - Sample Test 4 on Unit 2, item 4 AB Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 106",
+   "x": [
+    "We all live in a community and we should all help the people who live in it. When you help as a volunteer, it's a great way to help your community. You can learn new skills, make new friends, and make your neighborhood a better place. We spoke to people in our neighborhood about different ways people can make our community stronger. We can pick up garbage with cousins. Garbage is really annoying. We can use gloves, bags and special sticks to pick up the garbage. The park is a good place to play, so we should keep it clean."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 2,
+   "l": "test",
+   "t": "My name is Eman - a trip to Wadi El Rayan (Sample Test 1 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "108",
+   "section": "Unit Two - Sample Test 1 for Al-Azhar students, item 5 Read the following passage, then answer the questions (page printed landscape)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 108",
+   "x": [
+    "My name is Eman. I am in primary six. Last Friday, we went by bus. We went to Wadi El Rayan in Fayoum. We went there by bus. We saw farms and camels walking in the distance. When we arrived, a kind guide named Ahmed showed us the waterfalls and lakes. We took another short trip into the desert to a place called Wadi El-Hitan. This place was covered by sea. I took some pictures. I was happy. I went home at nine p.m. We were very happy. It was a nice trip. I will visit Fayoum again next year."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 2,
+   "l": "test",
+   "t": "The Nile is very important for Egyptian people (Sample Test 2 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "109",
+   "section": "Unit Two - Sample Test 2 for Al-Azhar students, item 5 Read the following passage, then answer the questions (page printed landscape)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 109",
+   "x": [
+    "The Nile is very important for Egyptian people. In the past, the river flooded and brought good soil. Farmers used this soil to grow food like wheat and vegetables. The Nile also provides people and animals with water to drink. People also use the river to travel in boats. The Ancient Egyptians thought the Nile was special. They built temples near the river."
+   ],
+   "tr": null,
+   "tr_source": "the page prints no Arabic under this text"
+  },
+  {
+   "u": 3,
+   "l": "3",
+   "t": "Omar, Youssef, and Salma are talking about different jobs in their community - part 1",
+   "sb": "113",
+   "section": "Unit Three - Lesson 3, II Listening and Reading, Listen and read (part 1; English with the Arabic of each line printed beside it)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 113",
+   "x": [
+    "Omar : Hi, Youssef! Hi, Salma!",
+    "Youssef : Hey, Omar! What are you doing?",
+    "Omar : I'm doing research about jobs that help our community."
+   ],
+   "tr": [
+    "عمر: مرحبًا يا يوسف! مرحبًا يا سلمى!",
+    "يوسف: أهلًا يا عمر! ماذا تفعل؟",
+    "عمر: أقوم بالبحث عن الوظائف التي تساعد مجتمعنا."
+   ],
+   "tr_source": "the guide prints the Arabic translation of each line on the same line, to the right of the English"
+  },
+  {
+   "u": 3,
+   "l": "3",
+   "t": "Omar, Youssef, and Salma are talking about different jobs in their community - part 2",
+   "sb": "114",
+   "section": "Unit Three - Lesson 3, II Listening and Reading, Listen and read (part 2; English with the Arabic of each line printed beside it)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 114",
+   "x": [
+    "Salma : That sounds fun! Can we help?",
+    "Omar : Sure! I want to make a list of jobs and how they help the community.",
+    "Youssef : Great idea. I want to be a mechanic.",
+    "Salma : Why a mechanic?",
+    "Youssef : Because mechanics fix vehicles, and I like fixing things.",
+    "Omar : That's cool! I want to be a water resources engineer.",
+    "Salma : What do water resources engineers do?",
+    "Omar : They make sure we get clean water in our homes and schools.",
+    "Youssef : That's a very important job!",
+    "Salma : I want to be a paramedic. They help people in emergencies.",
+    "Omar : That's a brave job. You'll help save lives.",
+    "Youssef : I also like the job of a traffic officer.",
+    "Salma : Me too. They help people cross the road and control cars.",
+    "Omar : What about a street cleaner?",
+    "Salma : They clean the streets and help keep the city beautiful."
+   ],
+   "tr": [
+    "سلمى: يبدو ذلك ممتعًا! هل يمكننا المساعدة؟",
+    "عمر: بالتأكيد! أريد أن أعد قائمة بالوظائف وكيف تساعد المجتمع.",
+    "يوسف: فكرة رائعة. أريد أن أصبح ميكانيكيًا.",
+    "سلمى: لماذا ميكانيكيًا؟",
+    "يوسف: لأن الميكانيكيين يصلحون المركبات، وأنا أحب إصلاح الأشياء.",
+    "عمر: هذا رائع! أريد أن أصبح مهندس موارد مائية.",
+    "سلمى: ماذا يفعل مهندسو الموارد المائية؟",
+    "عمر: هم يتأكدون من أننا نحصل على المياه النظيفة في منازلنا ومدارسنا.",
+    "يوسف: هذه وظيفة مهمة جدًا!",
+    "سلمى: أريد أن أكون مسعفًا. هم يساعدون الناس في حالات الطوارئ.",
+    "عمر: إنها وظيفة شجاعة. ستساعدين في إنقاذ الأرواح.",
+    "يوسف: أنا أيضًا أحب وظيفة شرطي المرور.",
+    "سلمى: وأنا كذلك. هم يساعدون الناس في عبور الطريق وينظمون حركة السيارات.",
+    "عمر: وماذا عن عامل النظافة؟",
+    "سلمى: هم ينظفون الشوارع ويساعدون في إبقاء المدينة جميلة."
+   ],
+   "tr_source": "the guide prints the Arabic translation of each line on the same line, to the right of the English"
+  },
+  {
+   "u": 3,
+   "l": "4",
+   "t": "Let's Help our Community - part 1",
+   "sb": "118",
+   "section": "Unit Three - Lesson 4, II Listening and Reading, Listen and read (part 1; English with the Arabic of each line printed beside it)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 118",
+   "x": [
+    "Mariam : Look at the garbage near the park. It looks terrible[1].",
+    "Hadi : I know. People throw garbage[2] everywhere. That's not okay.",
+    "Nour : We need to do something. It's bad for the environment[3].",
+    "Mariam : You're right[4]. We can clean it this weekend.",
+    "Hadi : Yes, I can bring some garbage bags."
+   ],
+   "tr": [
+    "انظروا إلى كل هذه القمامة قرب الحديقة. منظرها مزعج.",
+    "أعلم. الناس يرمون القمامة في كل مكان، هذا ليس مقبولًا.",
+    "علينا أن نفعل شيئًا. هذا مضر للبيئة.",
+    "معك حق. يمكننا تنظيفه في نهاية هذا الأسبوع.",
+    "نعم، يمكنني إحضار بعض أكياس القمامة."
+   ],
+   "tr_source": "the guide prints the Arabic translation of each line on the same line, to the right of the English, plus the numbered glosses at the side: [1] مزعج, [2] قمامة, [3] البيئة, [4] انت على حق"
+  },
+  {
+   "u": 3,
+   "l": "4",
+   "t": "Let's Help our Community - part 2",
+   "sb": "119",
+   "section": "Unit Three - Lesson 4, II Listening and Reading, Listen and read (part 2; English with the Arabic of each line printed beside it)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 119",
+   "x": [
+    "Nour : I can ask my teacher to let us make posters[5] to hang around the park.",
+    "Mariam : That's a great idea! I'll write, \"Please use the bin[6]\".",
+    "Hadi : Can we ask other students to join us?",
+    "Nour : Yes, we can. I'm sure[7] our classmates will be able to help too.",
+    "Mariam : But there's another problem - traffic[8] near the school.",
+    "Hadi : It's very noisy and dangerous.",
+    "Nour : We can't cross the road safely in the morning.",
+    "Mariam : Maybe we can ask our principal[9] to help.",
+    "Hadi : Can she talk to someone about it?",
+    "Nour : Yes! She may be able to speak with the traffic officer[10].",
+    "Nour : I think we should make signs[11] that say \"Drive Slowly!\"",
+    "Mariam : Can we give the signs to parents and drivers[12]?",
+    "Hadi : Yes, we can, and we should also walk or ride bikes when we can.",
+    "Nour : That's better[13] for our health, too.",
+    "Mariam : My little brother can't ride a bike yet, but he walks.",
+    "Hadi : My sister is young, but she's able to ride with me.",
+    "Nour : When we all help, things get better."
+   ],
+   "tr": [
+    "يمكنني أن أطلب من معلمتي أن نصمم لنا ملصقات لتعليقها في الحديقة.",
+    "هذه فكرة رائعة. سأكتب \"من فضلك استخدم سلة المهملات\".",
+    "هل يمكننا دعوة طلاب آخرين للانضمام إلينا؟",
+    "نعم، يمكننا. أنا متأكدة من أن زملائنا في الصف سيتمكنون من المساعدة أيضًا.",
+    "لكن هناك مشكلة أخرى - حركة المرور بالقرب من المدرسة.",
+    "إنها صاخبة وخطيرة جدًا.",
+    "لا يمكننا عبور الطريق بأمان في الصباح.",
+    "ربما يمكننا طلب المساعدة من مديرة المدرسة.",
+    "هل يمكنها التحدث مع أحد ما بشأن هذا الأمر؟",
+    "نعم! قد تتمكن من التحدث مع ضابط المرور.",
+    "أعتقد أنه يجب علينا وضع لافتات تقول \"قد ببطء!\"",
+    "هل يمكننا إعطاء الإشارات للآباء والسائقين؟",
+    "نعم، يمكننا، ويجب علينا أيضًا المشي أو ركوب الدراجات كلما أمكن.",
+    "هذا أفضل لصحتنا أيضًا.",
+    "أخي الصغير لا يستطيع ركوب الدراجة بعد، لكنه يمشي.",
+    "أختي صغيرة، لكنها تستطيع الركوب معي.",
+    "عندما نساعد جميعًا، تتحسن الأمور."
+   ],
+   "tr_source": "the guide prints the Arabic translation of each line on the same line, to the right of the English, plus the numbered glosses at the side: [5] ملصقات, [6] سلة مهملات, [7] أنا متأكد, [8] حركة المرور, [9] المدير, [10] ضابط المرور, [11] يصنع لافتات, [12] سائقين, [13] افضل"
+  },
+  {
+   "u": 3,
+   "l": "5",
+   "t": "The Proud Rose",
+   "sb": "128",
+   "section": "Unit Three - Lesson 5, II Listening and Reading, Listen and read (The Beginning / The Middle / The End)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 128",
+   "x": [
+    "Once upon a time, in a dry desert far away, there lived a beautiful rose. She had soft red petals that sparkled in the sunlight and gave off a sweet, lovely smell. Every creature in the desert admired her beauty, and the rose knew it. She was very proud of how she looked and believed she was the most special plant in the desert.",
+    "Growing next to the rose was an old, rough cactus. He was covered in long, sharp thorns and didn't have any flowers or bright colors. The rose didn't like the cactus at all. She looked at him every day and thought he was unpleasant to look at. \"Why do you have so many thorns?\" she would ask. \"You're so rough and unpleasant to look at\". Even though the cactus never said anything mean back, the rose kept making fun of him.",
+    "Seasons passed, and one year, the summer was much hotter than usual. The sun shone, and the desert grew even drier. All the small plants began to dry up. Soon, the beautiful rose started to lose her color. Her petals became dry and weak. She was very thirsty, but there was no water anywhere. One day, the rose saw a small bird fly down and gently peck at the cactus. The bird drank some water from inside the cactus and flew away, happy and refreshed.",
+    "The rose was surprised. She didn't know the cactus had water inside. Feeling embarrassed, the rose spoke to the cactus. \"I'm sorry for the way I treated you,\" she said. \"I didn't know you were so strong and helpful. Could you please give me some water?\" The kind cactus smiled and shared his water with the rose.",
+    "Slowly, the rose came back to life. From that day on, she never judged anyone by how they looked again."
+   ],
+   "tr": [
+    "في قديم الزمان، في صحراء جافة بعيدة كانت تعيش وردة جميلة، كانت بتلاتها الحمراء الناعمة تلمع تحت ضوء الشمس وتُصدر رائحة عطرة جميلة. كل المخلوقات في الصحراء كانت تُعجب بجمالها، وكانت الوردة تعرف ذلك. كانت فخورة جدًا بمظهرها وتعتقد أنها أجمل زهرة في الصحراء.",
+    "بجانب الوردة كان هناك نبات صبار عجوز وخشن، مغطى بالأشواك الطويلة الحادة، ولم يكن به أي أزهار أو ألوان زاهية. لم تُحب الوردة الصبار على الإطلاق. كانت تنظر إليه كل يوم وتفكر كم هو قبيح. كانت تقول له: \"لماذا لديك كل هذه الأشواك؟\" \"أنت خشن وقبيح الشكل\". ورغم أن الصبار لم يقل شيئًا سيئًا لها أبدًا، استمرت الوردة في السخرية منه.",
+    "مرت الفصول، وذات عام، كان الصيف أشد حرارة من المعتاد. وسطعث الشمس، وأصبحت الصحراء أكثر جفافًا. بدأت النباتات الصغيرة بالجفاف، وسرعان ما بدأت الوردة الجميلة تفقد لونها، وأصبحت بتلاتها جافة وضعيفة. شعرت بعطش شديد، لكن لم يكن هناك ماء في أي مكان. في يوم من الأيام، رأت الوردة طائرًا صغيرًا يهبط ويبدأ في نقر الصبار برفق، شرب الطائر بعض الماء من داخل الصبار وطار وهو سعيدًا ومنتعشًا.",
+    "تفاجأت الوردة. لم تكن تعلم أن بداخل الصبار هناك ماء. شعرت الوردة بالإحراج، وتحدثت إلى الصبار: \"أنا آسفة على الطريقة التي عاملتك بها. لم أكن أعلم أنك قوي جدًا ومفيد. هل يمكنك أن تعطيني بعض الماء؟\" ابتسم الصبار الطيب وشارك ماء من داخله مع الوردة.",
+    "ببطء، بدأت الوردة تعود إلى الحياة. منذ ذلك اليوم، لم تحكم أبدًا على أحد من شكله الخارجي مرة أخرى."
+   ],
+   "tr_source": "page 128 prints Arabic only under the first paragraph; the full Arabic translation of the story is printed on the facing page 129, and the five paragraphs above follow that order"
+  },
+  {
+   "u": 3,
+   "l": "5",
+   "t": "Dr. Mostafa El Sayed : Science with a Golden Touch",
+   "sb": "135",
+   "section": "Unit Three - Lesson 5, II Listening and Reading, Read and learn (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 135",
+   "x": [
+    "Dr. Mostafa El-Sayed is a brilliant Egyptian scientist! He was born in Egypt in 1933 and had a great love for learning from a young age. He studied at Ain Shams University in Cairo before going to the United States to continue his scientific research.",
+    "Dr. El-Sayed became a global expert in chemistry and nanoscience. Nanoscience is the study of very tiny things-much smaller than a human hair. One of his most important discoveries is called El-Sayed's Rule, a scientific idea that was named after him.",
+    "One of his biggest achievements is his work with tiny gold particles. He found out how these \"gold nanoparticles\" can be used to help doctors detect and treat some types of cancer.",
+    "Because of his important discoveries, Dr. El-Sayed has received many major awards, including the U.S. National Medal of Science. He's a true hero of science and a source of pride for Egypt!"
+   ],
+   "tr": [
+    "الدكتور مصطفى السيد عالم مصري عبقري! ولد في عام ١٩٣٣ وكان لديه حب كبير للتعلم من عمر صغير. درس في جامعة عين شمس بالقاهرة قبل أن يذهب إلى الولايات المتحدة لمواصلة إبحاثه العلمية.",
+    "أصبح دكتور السيد خبيرًا عالميًا في الكيمياء وعلوم النانو. علم النانو هو دراسة أشياء صغيرة جدًا، أصغر بكثير من شعرة البشر! «قاعدة السيد» هي واحدة من أهم اكتشافات دكتور السيد التي سميت باسمه.",
+    "أحد أكبر إنجازاته هو عمله مع جسيمات الذهب الدقيقة. اكتشف كيف يمكن استخدام هذه «الجسيمات النانوية الذهبية» لمساعدة الأطباء في اكتشاف بعض أنواع السرطان وعلاجها.",
+    "بسبب اكتشافاته المهمة، حصل الدكتور السيد على العديد من الجوائز المهمة، بما في ذلك قلادة العلوم الوطنية الأمريكية. إنه بطل حقيقي في مجال العلوم ومصدر للفخر لمصر!"
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "A Day in Egypt",
+   "sb": "27",
+   "section": "Unit One - Lesson 1, II Listening and Reading (English printed with the Arabic translation beneath the text)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 27",
+   "x": [
+    "It is a great day in Cairo. Maged visits Khan El Khalili with his family. It is very exciting!",
+    "In the old streets, they can do many activities. First, they buy souvenirs from the market. There are many beautiful things like bags, lamps, and bracelets. His sister chooses a colorful necklace.",
+    "Then, they walk through the old streets and watch people baking bread. The smell is amazing! They also see shops where workers make furniture by hand. It is interesting to watch them work.",
+    "They take more photos in the old streets. There are many beautiful doors and buildings with Arabic designs. Maged stands near a big wooden gate and smiles for the camera. Then, they walk to a small museum. It has old coins, clothes, and tools from the past. They learn many new things about Egyptian history.",
+    "They also see some children playing with small drums in the street. They laugh and enjoy the music. Maged's brother joins them for a few minutes. It is fun to play and enjoy the sounds of Old Cairo.",
+    "In the evening, they visit ancient sites near the area. They are big and beautiful! They take many photos of them. It is a fun day. He loves spending time in Egypt and learning about its culture."
+   ],
+   "tr": [
+    "إنه يوم رائع في القاهرة. يزور ماجد خان الخليلي مع عائلته. إنه يوم ممتع للغاية!",
+    "في الشوارع القديمة، يمكنهم القيام بالعديد من الأنشطة. في البداية يشترون الهدايا التذكارية من السوق. هناك العديد من الأشياء الجميلة مثل الحقائب والمصابيح والأساور. تختار أخت ماجد عقدًا ملونًا.",
+    "ثم يتجولون في الشوارع القديمة ويشاهدون الناس يخبزون الخبز. رائحة الخبز جميلة! كما يرون متاجر حيث يصنع العمال الأثاث يدويًا. من الممتع مشاهدتهم يعملون.",
+    "يلتقطون المزيد من الصور في الشوارع القديمة. هناك العديد من الأبواب الجميلة والمباني ذات التصاميم العربية. يقف ماجد بجوار بوابة خشبية ويبتسم للكاميرا. ثم يمشون إلى متحف صغير يحتوي على عملات قديمة وملابس وأدوات من الماضي. يتعلمون كثير من الأشياء الجديدة عن تاريخ مصر.",
+    "كما يرون بعض الأطفال يلعبون على طبول صغيرة في الشارع. يضحكون ويستمتعون بالموسيقى. ينضم إليهم شقيق ماجد لبضع دقائق. من الممتع اللعب والاستماع إلى أصوات القاهرة القديمة.",
+    "في المساء، يزورون مواقع أثرية قريبة من المنطقة. إنها كبيرة وجميلة! يلتقطون الكثير من الصور لها. إنه يوم ممتع. يحب ماجد قضاء الوقت في مصر وتعلم ثقافتها."
+   ],
+   "tr_source": "the guide prints this Arabic translation under the English text on the same page"
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "What do you know about Ras Mohamed ?",
+   "sb": "31",
+   "section": "Unit One - Lesson 2, II Listening and Reading (English printed with the Arabic translation beneath each paragraph)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 31",
+   "x": [
+    "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People from all over the world visit Ras Mohamed to swim, snorkel, and dive.",
+    "The nature in Ras Mohamed National Park is amazing. The park is home to many kinds of animals and plants. You can see sea turtles, dolphins, and many types of birds. There are also mountains and mangrove trees near the beach."
+   ],
+   "tr": [
+    "رأس محمد هي محمية طبيعية مشهورة تقع في جنوب سيناء بمصر. تشتهر بشعابها المرجانية الجميلة وأسماكها الملونة وبحرها الأزرق الصافي. يزور الناس من جميع أنحاء العالم رأس محمد للسباحة والغطس باستخدام أنبوب التنفس والغوص.",
+    "الطبيعة في محمية رأس محمد الوطنية مذهلة. تعتبر المحمية موطن لألوان عديدة من الحيوانات والنباتات. يمكنك رؤية السلاحف البحرية والدلافين وأنواع كثيرة من الطيور. يوجد أيضًا جبال وأشجار المانجروف بالقرب من الشاطئ."
+   ],
+   "tr_source": "the guide prints this Arabic translation under each English paragraph on the same page"
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "Around Egypt - four voice recordings from four students",
+   "sb": "41",
+   "section": "Unit One - Lesson 3, II Listening and Reading, Listen and read (English printed with the Arabic translation beneath each speaker)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 41",
+   "x": [
+    "Mr. Nader: As part of our \"Know Egypt\" project, we'll listen to four voice recordings from four students. They'll describe life, work, and daily responsibilities in their villages.",
+    "Amina: Hello! I'm Amina from Ezbet El Borg in Damietta. People here are fishermen. I accompany my father to catch fish early in the morning. Some villagers work in fish factories or repair boats. We eat fish almost every day and enjoy the cool sea breeze.",
+    "Omar: My name is Omar. I live in Shakhlouba in Kafr El Sheikh near Lake Manzala. People fish using small wooden boats. I help my uncle clean the fishing nets. Some women also help catch fish. In the evening, we sit together and drink hot tea outside.",
+    "Salma: Hi! I'm Salma from Qutur in Gharbia. My family grows fruits and vegetables. We water the plants, harvest the crops, and feed our animals. On Fridays, we go to the market to sell food. Life is quiet, but we are always busy.",
+    "Hassan: Hi! I'm Hassan from Bashandi, a village in the Dakhla Oasis in the Western Desert. People in my village make carpets, rugs, and crafts. My family spins wool and weaves it on looms. I help my mother dye the wool with natural colors. Some visitors come to buy rugs from the village shops."
+   ],
+   "tr": [
+    "الأستاذ نادر: كجزء من مشروع \"اعرف مصر\"، سنستمع إلى أربعة تسجيلات صوتية لأربعة طلاب. سوف يصفون الحياة، والعمل، والمسؤوليات اليومية في قريتهم.",
+    "أمينة: مرحبًا! أنا أمينة من قرية عزبة البرج في دمياط. يعمل الناس هنا كصيادين. أرافق والدي لصيد الأسماك في الصباح الباكر. بعض القرويين يعملون في مصانع الأسماك أو في تصليح القوارب. نأكل السمك تقريبًا كل يوم ونستمتع بنسيم البحر الرائع.",
+    "عمر: اسمي عمر. أعيش في قرية شخلوبة في محافظة كفر الشيخ بالقرب من بحيرة المنزلة. الناس يصطادون باستخدام قوارب خشبية صغيرة. أساعد عمي في تنظيف شباك الصيد. بعض النساء يساعدن أيضًا في صيد الأسماك. في المساء، نجلس معًا ونشرب الشاي الساخن في الخارج.",
+    "سلمى: مرحبًا! أنا سلمى من قرية قطور في محافظة الغربية. تزرع عائلتي الفواكه والخضروات. نحن نسقي النباتات، ونحصد المحاصيل، ونطعم الحيوانات. نذهب إلى السوق لبيع الطعام في أيام الجمعة. الحياة هادئة، لكننا دائمًا مشغولون.",
+    "حسن: مرحبًا! أنا حسن من قرية بشندي، وهي قرية في واحة الداخلة في الصحراء الغربية. الناس في قريتي يصنعون السجاد الكبير والصغير والحرف اليدوية. عائلتي تغزل الصوف وتنسجه على النول. أساعد أمي في صبغ الصوف بالألوان الطبيعية. يأتي بعض الزوار لشراء السجاد من متاجر القرية."
+   ],
+   "tr_source": "the guide prints this Arabic translation under each speaker's English lines on the same page"
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "My name is Amina - life in Shakhlouba village",
+   "sb": "43",
+   "section": "Unit One - General Exercises on Lesson 3, item 2 Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 43",
+   "x": [
+    "My name is Amina and I live in a beautiful village called Shakhlouba. It is near a large lake, so many people here work as fishermen. Every morning, the men go out on their small wooden boats. They use strong fishing nets, which they often repair themselves. The women in my village have a different job. They are very good at weaving. They use looms to make colorful carpets from wool. My mother says our community works together like a big family. The men bring fish, and the women create beautiful things. We are all proud of our village."
+   ],
+   "tr": null,
+   "tr_source": null
+  },
+  {
+   "u": 1,
+   "l": "4-5",
+   "t": "Daily School Life in Egypt - Fady's email to Mark",
+   "sb": "47",
+   "section": "Unit One - Lessons 4&5, II Listening and Reading, Listen and read (English printed with the Arabic translation beneath each paragraph)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 47",
+   "x": [
+    "Hi Mark, How are you ? I hope you're doing well. I want to tell you about a typical day at my school here in Egypt.",
+    "My day starts early. I wake up around 6:30 a.m., get dressed, and have a quick breakfast-usually bread, cheese, and fruit.",
+    "The school day begins at 7:30. We start it by standing in line, saluting the flag, and singing the national anthem. Then we go to our classrooms and begin our lessons. Our first subject is usually Arabic.",
+    "Next, we have subjects like math, English, and science. Some topics are a bit tricky, but I try my best. At around 10:15, we have a short break. I usually eat a sandwich, play with my friends, chat and laugh.",
+    "Later, we have more lessons like social studies, religion, or computer. I enjoy learning how to use the computer in class. However, my favorite subject is P.E.",
+    "The school day ends at 1:30 p.m. I usually feel a bit tired, but I'm happy after a good day. I go home, eat lunch, rest a little, and then do my homework.",
+    "That's what a school day looks like for me. What about you? Bye for now, Fady"
+   ],
+   "tr": [
+    "مرحبا يا مارك، كيف حالك؟ أتمنى أن تكون بخير. أريد أن أخبرك عن يوم عادي في مدرستي هنا في مصر.",
+    "يومي يبدأ مبكرا. أستيقظ حوالي الساعة ٦:٣٠ صباحا، وأرتدي ملابسي، وأتناول فطورا سريعا، وعادة ما يكون خبزا وجبنا وفاكهة.",
+    "يبدأ اليوم الدراسي في الساعة ٧:٣٠. نبدأه بالوقوف في طابور، نحيي العلم ونغني النشيد الوطني. ثم نذهب إلى فصولنا ونبدأ دروسنا. أول مادة لدينا عادة ما تكون اللغة العربية.",
+    "بعد ذلك، لدينا مواد أخرى مثل الرياضيات واللغة الإنجليزية والعلوم. بعض الموضوعات صعبة قليلاً، ولكنني أبذل قصارى جهدي. في حوالي الساعة ١٠:١٥ نحصل على استراحة قصيرة. عادة ما أتناول ساندويتش وألعب مع أصدقائي، نتحدث ونضحك.",
+    "بعد ذلك، ندرس حصص أكثر مثل الدراسات الاجتماعية والدين أو الحاسب الآلي. أنا أستمتع بتعلم كيفية استخدام الكمبيوتر في الفصل. على الرغم من ذلك مادتي المفضلة هي التربية البدنية.",
+    "ينتهي اليوم الدراسي في الساعة ١:٣٠ ظهرا. عادة ما أشعر ببعض التعب، لكنني أكون سعيدًا بعد يوم جيد. أعود إلى المنزل، وأتناول الغداء، وأرتاح قليلا، ثم أقوم بعمل واجبي المدرسي.",
+    "هكذا يبدو اليوم الدراسي بالنسبة لي. ماذا عنك؟ وداعا الآن، فادي."
+   ],
+   "tr_source": "the guide prints this Arabic under each English paragraph on the same page; the page sets the greeting line with the first Arabic block and the closing lines with the last, so the two lists are kept the same length"
+  },
+  {
+   "u": 1,
+   "l": "4-5",
+   "t": "Hi Mark - a typical day at my school in Egypt (shortened reprint in the exercises)",
+   "sb": "52",
+   "section": "Unit One - General Exercises on Lessons 4&5, SB, AB & Previous Exams, item 1 SB Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 52",
+   "x": [
+    "Hi Mark, I want to tell you about a typical day at my school here in Egypt. My day starts early. The school day begins at 7:30. Our first subject is usually Arabic. I really enjoy it because we learn, and sometimes work in groups. Next, we have subjects like math, English, and science. Some topics are a bit tricky, but I try my best. At around 10:15, we have a short break. I usually eat a snack and play with my friends. We chat and laugh. Later, we have more lessons like social studies and computer. I enjoy learning how to use the computer. My favorite subject is P.E.",
+    "Bye for now, Fady"
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic"
+  },
+  {
+   "u": 1,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: the Ras Mohamed text (Learn)",
+   "sb": "54",
+   "section": "Unit One - Skills 1, Reading Comprehension, the Learn text (a shortened reprint of the Lesson 2 text on 31, printed here without the Arabic)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 54",
+   "x": [
+    "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People from all over the world visit Ras Mohamed to swim, snorkel, and dive.",
+    "The nature in Ras Mohamed National Park is amazing. The park is home to many kinds of animals and plants. You can see sea turtles, dolphins, and many types of birds. There are also mountains and mangrove trees near the beach."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic"
+  },
+  {
+   "u": 1,
+   "l": "skills",
+   "t": "Skills 1 - Reading Comprehension: the A Day in Egypt text (Master)",
+   "sb": "54",
+   "section": "Unit One - Skills 1, Reading Comprehension, the Master text (a shortened reprint of the Lesson 1 text on 27, printed here without the Arabic)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 54",
+   "x": [
+    "It is a great day in Cairo. Maged visits Khan El Khalili with his family. It is very exciting! In the old streets, they can do many activities. First, they buy souvenirs from the market. There are many beautiful things like bags, lamps, and bracelets. His sister chooses a colorful necklace. Then, they walk through the old streets and watch people baking bread. The smell is amazing! They also see shops where workers make furniture by hand. It is interesting to watch them work."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic"
+  },
+  {
+   "u": 1,
+   "l": "review",
+   "t": "Ras Mohamed (Reading & Writing through the Exam - 1. Read and write)",
+   "sb": "60",
+   "section": "Unit One - Review through the Exam on Unit 1, Reading & Writing through the Exam, item 1 Read and write",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 60",
+   "x": [
+    "Ras Mohamed is a famous national park. It is known for its beautiful coral reefs and colorful fish. It's home to many kinds of animals and plants. Ras Mohamed is a protected area. It is important to follow the rules to keep the park clean and safe."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic; the Vocabulary column beside it lists five Arabic meanings with blank lines for the pupil to extract the English, and items 2-3 are reorder and write tasks"
+  },
+  {
+   "u": 1,
+   "l": "test",
+   "t": "Alexandria (Sample Test 1 on Unit 1 - 4. Read the text and answer the questions)",
+   "sb": "61",
+   "section": "Unit One - Sample Test 1 on Unit 1, item 4 Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 61",
+   "x": [
+    "Alexandria is a beautiful city on the Mediterranean coast. It contains a mix of ancient history and modern life. People wake up early, and many go to work in offices or shops. In the morning, you can visit the Library of Alexandria or the Citadel of Qaitbay. Locals often enjoy walking along the Corniche, especially in the evening, watching the sunset over the sea. The city markets are full of people selling fresh seafood, spices, and interesting crafts. Families often eat lunch together. They enjoy traditional Egyptian meals. Children play in parks after school. Alexandria is an amazing place where you can see Egyptian culture and beautiful sea views."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic"
+  },
+  {
+   "u": 1,
+   "l": "test",
+   "t": "Healthy habits (Sample Test 2 on Unit 1 - 4. Read the text and answer the questions)",
+   "sb": "63",
+   "section": "Unit One - Sample Test 2 on Unit 1, item 4 AB Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 63",
+   "x": [
+    "It's very important to have healthy habits. It's a good way to enjoy your life. Try to find a healthy balance of play and exercise, healthy food, water, social time, and good sleep. When you put together all these things, you can do your best and achieve everything you want. Put your phone away when you enjoy the outside world with your family and friends. If you have healthy habits, you feel strong, happy and have good relationships. We should learn these things from the early beginning."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic"
+  },
+  {
+   "u": 1,
+   "l": "test",
+   "t": "Ras Mohamed (Sample Test 1 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "65",
+   "section": "Unit One - Sample Test 1 for Al-Azhar students, item 5 Read the following passage, then answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 65",
+   "x": [
+    "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People visit Ras Mohamed to swim, snorkel, and dive.",
+    "The nature in Ras Mohamed National Park is amazing. You can see sea turtles, dolphins, and many types of birds. Ras Mohamed is a protected area. We must take care of the land, sea, and animals. It is important to follow the rules to keep the park clean and safe."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic; the page is printed sideways in the scan and was read turned a quarter turn"
+  },
+  {
+   "u": 1,
+   "l": "test",
+   "t": "A visit to the museum (Sample Test 2 for Al-Azhar students - 5. Read the following passage)",
+   "sb": "66",
+   "section": "Unit One - Sample Test 2 for Al-Azhar students, item 5 Read the following passage, then answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 66",
+   "x": [
+    "In Omar, Last week, I went to the museum with my family. There were lots of things to see at it. We visited a room with lots of jewelry. There were bracelets, necklaces and rings from Ancient Egypt. After the jewelry, we saw tools and artifacts. The museum was amazing. I like history. We went back home at twelve o'clock."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic; it opens with the words \"In Omar,\" as printed, and the page is printed sideways in the scan and was read turned a quarter turn"
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "People can enjoy many activities in one day in Egypt",
+   "sb": "28",
+   "section": "Unit One - General Exercises on Lesson 1, item 3 Read the text and answer the questions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 28",
+   "x": [
+    "People can enjoy many activities in one day in Egypt. In the morning, tourists visit ancient sites like the pyramids. Then, they walk to a small museum to learn more about history. After that, they go to Khan El Khalili to buy souvenirs such as handmade gifts. Some people like to take photos in beautiful places. At night, people can relax and listen to music. Egypt is a great place to visit and have fun."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, with no Arabic"
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "The Beauty of Ras Mohamed National Park - continued (printed 32)",
+   "sb": "32",
+   "section": "Unit One - Lesson 2, II Listening and Reading, continued from printed 31 (English printed with the Arabic translation beneath each paragraph)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 32",
+   "x": [
+    "Ras Mohamed is a protected area. This means that people must take care of the land, sea, and animals. It is important to follow the rules to keep the park clean and safe.",
+    "In the park, visitors learn about nature, marine life, and how to protect the environment. They also learn about the culture of the local Bedouins who live nearby.",
+    "Ras Mohamed is a great place for anyone who loves the sea, animals, and peaceful landscapes."
+   ],
+   "tr": [
+    "رأس محمد منطقة محمية. هذا يعني أنه يجب على الناس الاهتمام بالأرض والبحر والحيوانات. من المهم اتباع القواعد للحفاظ على المحمية نظيفة وآمنة.",
+    "في المحمية، يتعلم الزوار عن الطبيعة والحياة البحرية وكيفية حماية البيئة. كما يتعلمون عن ثقافة البدو المحليين الذين يعيشون بالقرب منها.",
+    "رأس محمد مكان رائع لكل من يحب البحر والحيوانات والمناظر الطبيعية الهادئة."
+   ],
+   "tr_source": "the guide prints this Arabic translation under each English paragraph on the same page; the Lesson 2 text runs from printed 31 onto printed 32"
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "Ras Mohamed - the Lesson 2 text reprinted in the exercises",
+   "sb": "37",
+   "section": "Unit One - General Exercises on Lesson 2, SB, AB & Previous Exams, item 2 Read the text and answer the questions (a reprint of the text on 31, credited on the page to Kafr El-Sheikh, Desouk 2026)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 37",
+   "x": [
+    "Ras Mohamed is a famous national park in the south of Sinai, Egypt. It is known for its beautiful coral reefs, colorful fish, and clear blue sea. People from all over the world visit Ras Mohamed to swim, snorkel, and dive. The nature in Ras Mohamed National Park is amazing. The park is home to many kinds of animals and plants. You can see sea turtles, dolphins, and many types of birds. There are also mountains and mangrove trees near the beach."
+   ],
+   "tr": null,
+   "tr_source": "the page prints this text in English only, as one paragraph, with no Arabic; it is the text first printed on 31-32"
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "Around Egypt - Mr. Nader's closing line (printed 42)",
+   "sb": "42",
+   "section": "Unit One - Lesson 3, II Listening and Reading, the closing line of the Around Egypt text on printed 42 (English printed with the Arabic translation beneath)",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 42",
+   "x": [
+    "Mr. Nader: Thank you! These villages show how people in Egypt live, work, and support their families every day. Great job!"
+   ],
+   "tr": [
+    "الأستاذ نادر: شكرًا لكم! هذه القرى تُظهر كيف يعيش الناس في مصر ويعملون ويدعمون عائلاتهم كل يوم. هذا عمل رائع!"
+   ],
+   "tr_source": "the guide prints this Arabic translation under the line on the same page; the Around Egypt text runs from printed 41 onto printed 42"
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Main points on listening and reading texts - A day in Egypt",
+   "sb": "26",
+   "section": "Unit One - Lesson 1, the Main points on listening and reading texts table printed above the Pop Quiz",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 26",
+   "x": [
+    "visit - family: Maged visits Khan El Khalili with his family.",
+    "activities - streets: They can do many activities in the old streets.",
+    "souvenirs - market: They buy souvenirs from the market.",
+    "people - baking: They watch people baking bread.",
+    "workers - furniture: They see workers making furniture by hand.",
+    "take - photos: They take many photos.",
+    "walk - museum: They walk to a small museum.",
+    "learn - history: They learn many things about Egyptian history.",
+    "visit - sites: They visit ancient sites.",
+    "spend - time: Maged loves spending time in Egypt."
+   ],
+   "tr": [
+    "يزور ماجد خان الخليلي مع عائلته.",
+    "يمكنهم القيام بالعديد من الأنشطة في الشوارع القديمة.",
+    "يشترون هدايا تذكارية من السوق.",
+    "يشاهدون الناس وهم يخبزون.",
+    "يرون العمال يصنعون الأثاث يدويًا.",
+    "يلتقطون العديد من الصور.",
+    "يمشون إلى متحف صغير.",
+    "يتعلمون أشياء كثيرة عن التاريخ المصري.",
+    "يزورون المواقع الأثرية.",
+    "يحب ماجد قضاء الوقت في مصر."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it; both are kept here, the guiding words before the colon"
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "Main points on listening and reading texts - The Beauty of Ras Mohamed National Park",
+   "sb": "30",
+   "section": "Unit One - Lesson 2, the Main points on listening and reading texts table printed below Important expressions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 30",
+   "x": [
+    "famous - park: Ras Mohamed is a famous national park in the south of Sinai.",
+    "known - coral reefs: Ras Mohamed is known for its beautiful coral reefs, colorful fish, and clear blue sea.",
+    "snorkel - dive: People from all over the world visit Ras Mohamed to swim, snorkel, and dive.",
+    "nature - amazing: The nature in Ras Mohamed National Park is amazing.",
+    "rules - keep: It is important to follow the rules to keep the park clean and safe.",
+    "learn - marine: Visitors learn about marine life and the culture of the local Bedouins."
+   ],
+   "tr": [
+    "رأس محمد حديقة وطنية مشهورة في جنوب سيناء.",
+    "تشتهر رأس محمد بشعابها المرجانية الجميلة وأسماكها الملونة وبحرها الأزرق الصافي.",
+    "يزور الناس من جميع أنحاء العالم رأس محمد للسباحة والغطس والغوص.",
+    "الطبيعة في حديقة رأس محمد الوطنية مذهلة.",
+    "من المهم اتباع القواعد للحفاظ على نظافة الحديقة وسلامتها.",
+    "يتعرف الزوار على الحياة البحرية وثقافة البدو المحليين."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it; both are kept here, the guiding words before the colon"
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "Main points on listening and reading texts - Around Egypt",
+   "sb": "40",
+   "section": "Unit One - Lesson 3, the Main points on listening and reading texts table printed below Study these definitions",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 40",
+   "x": [
+    "accompany - catch: Amina accompanies her father to catch fish early in the morning.",
+    "fish - village: In Omar's village, people fish using small wooden boats.",
+    "family - harvest: Salma's family waters the plants and harvests the crops.",
+    "spin - wool: Hassan's family spins wool and weaves it on looms."
+   ],
+   "tr": [
+    "ترافق أمينة والدها لصيد السمك في الصباح الباكر.",
+    "في قرية عمر يصطاد الناس السمك باستخدام قوارب خشبية صغيرة.",
+    "عائلة سلمى تروي النباتات وتحصد المحاصيل.",
+    "تغزل عائلة حسن الصوف وتنسجه على الأنوال."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it; both are kept here, the guiding words before the colon"
+  },
+  {
+   "u": 1,
+   "l": "4-5",
+   "t": "Main points on listening and reading texts - A day in my school",
+   "sb": "46",
+   "section": "Unit One - Lessons 4&5, the Main points on listening and reading texts table printed above the Pop Quiz",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 46",
+   "x": [
+    "school day: The school day begins at 7:30.",
+    "salute - anthem: We start it by standing in line, saluting the flag and singing the national anthem.",
+    "classrooms - lessons: We go to our classrooms and begin our lessons.",
+    "end at: The school day ends at 1:30 p.m."
+   ],
+   "tr": [
+    "يبدأ اليوم الدراسي في الساعة السابعة ونصف.",
+    "نبدأه بالوقوف في الصف وتحيه العلم وغناء النشيد الوطني.",
+    "نذهب إلى فصولنا الدراسية ونبدأ دروسنا.",
+    "ينتهي اليوم الدراسي الساعة الواحدة ونصف مساءً."
+   ],
+   "tr_source": "the table prints a guiding-words column and a sentence column with the Arabic of each sentence beneath it; both are kept here, the guiding words before the colon"
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "269",
+   "section": "General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Maged and his family had a wonderful day in Cairo. In the morning, they visited Khan El Khalili. Maged bought some beautiful souvenirs for his friends. His sister learned about ancient Egyptian history and saw many old statues. Maged's father enjoyed taking photos of everything. In the evening, the family had dinner together and talked about their amazing day."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 1,
+    "l": "1",
+    "test": null,
+    "section": "General Exercises on Lesson 1"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 1,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2",
+   "sb": "269",
+   "section": "General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Ras Mohamed National Park is a beautiful place in South Sinai, Egypt. It is famous for its amazing coral reefs and clear blue sea. Many visitors come to swim and snorkel there, enjoying the colorful fish. It's a protected area which means we must keep it clean and safe for all the animals and plants. You can see sea turtles and many kinds of birds in the park."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 1,
+    "l": "2",
+    "test": null,
+    "section": "General Exercises on Lesson 2"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 1,
+   "l": "3",
+   "t": "Listening script - General Exercises on Lesson 3",
+   "sb": "269",
+   "section": "General Exercises on Lesson 3",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "I'm Amina from Ezbet El Borg in Damietta. People here are fishermen. I accompany my father to catch fish early in the morning. Some villagers work in fish factories or repair boats. We eat fish almost every day and enjoy the cool breeze."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 1,
+    "l": "3",
+    "test": null,
+    "section": "General Exercises on Lesson 3"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Listening script - Sample Test 1 on Unit 1",
+   "sb": "269",
+   "section": "Sample Test 1 on Unit 1",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Fady has a typical school day in Egypt. He wakes up early and gets ready. At school, he salutes the flag and then has his first lesson. He enjoys playing with friends during break. In the afternoon, Fady often helps his family. Sometimes, they visit a local market to buy fresh fruits and vegetables. His sister loves choosing colorful things. It's a busy day for Fady!"
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 1,
+    "l": "1",
+    "test": "Sample Test 1 on Unit 1",
+    "section": "Sample Test 1 on Unit 1"
+   },
+   "test": "Sample Test 1 on Unit 1",
+   "end_of_book": true
+  },
+  {
+   "u": 1,
+   "l": "1",
+   "t": "Listening script - Sample Test 2 on Unit 1",
+   "sb": "269",
+   "section": "Sample Test 2 on Unit 1",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "I wake up around 6:30 a.m. and have a quick breakfast. At 7:00, I leave the house. My dad drives me to school. We start the day by standing in line and saluting the flag. Then we go to our classrooms and begin our lessons. Our first subject is usually Arabic. I really enjoy it because we learn and we sometimes work in pairs."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 1,
+    "l": "1",
+    "test": "Sample Test 2 on Unit 1",
+    "section": "Sample Test 2 on Unit 1"
+   },
+   "test": "Sample Test 2 on Unit 1",
+   "end_of_book": true
+  },
+  {
+   "u": 2,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "269",
+   "section": "General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 269",
+   "x": [
+    "Laila is visiting her grandpa's garden. It looks incredible. Grandpa tells her that plants need water and sunlight to grow well. He grows herbs like basil and mint. He also grows hibiscus to make a tasty drink. Laila's dad drinks mint tea every evening on the balcony because it helps him relax."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 2,
+    "l": "1",
+    "test": null,
+    "section": "General Exercises on Lesson 1"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 2,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2 (printed 269 and 270)",
+   "sb": "270",
+   "section": "General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "The weather in Egypt is different from one place to another. In Luxor, it is hot and sunny, so people are staying indoors or finding shade. In Alexandria, it is windy and cloudy. People are staying indoors because it is cold. In Cairo, the weather is warm and sunny. Children are playing in the parks."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 2,
+    "l": "2",
+    "test": null,
+    "section": "General Exercises on Lesson 2"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 2,
+   "l": "1",
+   "t": "Listening script - Sample Test 3 on Unit 2",
+   "sb": "270",
+   "section": "Sample Test 3 on Unit 2",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Last week, our class went on an amazing trip to a beautiful national park. It was a sunny day. The weather was perfect for being outdoors. We saw many different plants and our guide explained how to care for them. There were also many kinds of birds near a small lake. We learned about the importance of protecting nature and its rare animals. It was a wonderful experience."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 2,
+    "l": "1",
+    "test": "Sample Test 3 on Unit 2",
+    "section": "Sample Test 3 on Unit 2"
+   },
+   "test": "Sample Test 3 on Unit 2",
+   "end_of_book": true
+  },
+  {
+   "u": 2,
+   "l": "1",
+   "t": "Listening script - Sample Test 4 on Unit 2",
+   "sb": "270",
+   "section": "Sample Test 4 on Unit 2",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "In Aswan, it is hot. The sun is very strong and the sky is clear. Farmers water their plants early in the morning. People drink lots of water. They wear hats and sunglasses. They sit in the shade to protect themselves from the sun."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 2,
+    "l": "1",
+    "test": "Sample Test 4 on Unit 2",
+    "section": "Sample Test 4 on Unit 2"
+   },
+   "test": "Sample Test 4 on Unit 2",
+   "end_of_book": true
+  },
+  {
+   "u": 3,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "270",
+   "section": "General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Omar and his friends are doing research about jobs that help our community. Youssef wants to be a mechanic because he likes fixing vehicles. Omar wants to be a water resources engineer to make sure we get clean water. Salma wants to be a paramedic. Paramedics help people in emergencies. They all agree that every job is important."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 3,
+    "l": "1",
+    "test": null,
+    "section": "General Exercises on Lesson 1"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 3,
+   "l": "1",
+   "t": "Listening script - Sample Test 5 on Unit 3",
+   "sb": "270",
+   "section": "Sample Test 5 on Unit 3",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Food waste is a big problem in Egypt. People make more food than they eat. Restaurants throw leftover food. To solve this problem, we should plan meals. We can store food properly and support food banks. We can also feed animals leftovers."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 3,
+    "l": "1",
+    "test": "Sample Test 5 on Unit 3",
+    "section": "Sample Test 5 on Unit 3"
+   },
+   "test": "Sample Test 5 on Unit 3",
+   "end_of_book": true
+  },
+  {
+   "u": 3,
+   "l": "1",
+   "t": "Listening script - Sample Test 6 on Unit 3",
+   "sb": "270",
+   "section": "Sample Test 6 on Unit 3",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Dr. Mostafa El-Sayed is a brilliant Egyptian scientist. He became a global expert in chemistry and nanoscience. He has received many major awards. He is a true hero of science. He studied in Cairo before going to England."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 3,
+    "l": "1",
+    "test": "Sample Test 6 on Unit 3",
+    "section": "Sample Test 6 on Unit 3"
+   },
+   "test": "Sample Test 6 on Unit 3",
+   "end_of_book": true
+  },
+  {
+   "u": 4,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "270",
+   "section": "General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "My name is Nour. I am working on a history project with my friend Omar. We are learning about ancient Egyptian materials. They used stone to build the pyramids and temples. They used clay to make pots and jars. They also used gold to make beautiful jewelry. It's amazing that some of these materials, like stone, are still used in modern buildings today."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 4,
+    "l": "1",
+    "test": null,
+    "section": "General Exercises on Lesson 1"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 4,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2",
+   "sb": "270",
+   "section": "General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "We all need to save energy. Some energy, like oil and gas, can harm the Earth. We shouldn't waste energy. We must turn off lights and fans when we don't need them. At home, we should close the fridge door quickly. When we cook, we should use the right size pot to save gas. These small actions help protect our planet."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 4,
+    "l": "2",
+    "test": null,
+    "section": "General Exercises on Lesson 2"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 4,
+   "l": "3",
+   "t": "Listening script - General Exercises on Lesson 3",
+   "sb": "270",
+   "section": "General Exercises on Lesson 3",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 270",
+   "x": [
+    "Egypt is rich in natural resources. Under the ground, we find important minerals like gold and iron. Gold is a shiny yellow metal used to make beautiful jewelry. Iron is a strong metal used to build buildings and cars. We can find gold and iron in different parts of Egypt, like the Eastern Desert. Using these gifts from under the ground wisely helps our country grow strong."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 4,
+    "l": "3",
+    "test": null,
+    "section": "General Exercises on Lesson 3"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 4,
+   "l": "1",
+   "t": "Listening script - Sample Test 7 on Unit 4",
+   "sb": "271",
+   "section": "Sample Test 7 on Unit 4",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "To save energy, we must be careful at home. We should turn off the lights when we leave a room. We shouldn't leave the TV on when no one is watching. Solar energy is a clean energy that comes from the sun. Using solar panels is a great idea because it saves money and helps protect the planet from pollution."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 4,
+    "l": "1",
+    "test": "Sample Test 7 on Unit 4",
+    "section": "Sample Test 7 on Unit 4"
+   },
+   "test": "Sample Test 7 on Unit 4",
+   "end_of_book": true
+  },
+  {
+   "u": 4,
+   "l": "1",
+   "t": "Listening script - Sample Test 8 on Unit 4",
+   "sb": "271",
+   "section": "Sample Test 8 on Unit 4",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "The High Dam helps people in many ways. Farmers use the water for irrigation to grow vegetables, fruits, and grains all year. The dam also sends electricity to houses, schools, hospitals, and factories across Egypt. It makes sure people have water even when the river is low."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 4,
+    "l": "1",
+    "test": "Sample Test 8 on Unit 4",
+    "section": "Sample Test 8 on Unit 4"
+   },
+   "test": "Sample Test 8 on Unit 4",
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "1",
+   "t": "Listening script - General Exercises on Lesson 1",
+   "sb": "271",
+   "section": "General Exercises on Lesson 1",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "My family is planning a trip to Egypt. First, we need to get our passports ready. Then, my father will book a hotel room. We will pack our luggage with clothes and other things we need. We will buy souvenirs to remember our visit. We will also buy a map to learn about the different places to visit there."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 5,
+    "l": "1",
+    "test": null,
+    "section": "General Exercises on Lesson 1"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "2",
+   "t": "Listening script - General Exercises on Lesson 2",
+   "sb": "271",
+   "section": "General Exercises on Lesson 2",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Al Galala is a modern city on the Red Sea Coast. The government started building it in 2015 on top of the Galala Plateau. This is a high area with fresh air and sea views. The city is part of a plan to create new communities outside overcrowded cities. Today, it is one of Egypt's most important smart cities."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 5,
+    "l": "2",
+    "test": null,
+    "section": "General Exercises on Lesson 2"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "3",
+   "t": "Listening script - General Exercises on Lesson 3",
+   "sb": "271",
+   "section": "General Exercises on Lesson 3",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "A long time ago, a wise old farmer lived with his three sons in a small village. He was very worried because his sons always argued and fought with each other. They argued about who would water the crops and who worked the hardest. The father knew they were weak when they were alone but strong if they worked together. He wanted to teach them an important lesson about unity."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 5,
+    "l": "3",
+    "test": null,
+    "section": "General Exercises on Lesson 3"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "4-5",
+   "t": "Listening script - General Exercises on Lessons 4 & 5",
+   "sb": "271",
+   "section": "General Exercises on Lessons 4 & 5",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Benban Solar Park is a very important project for Egypt. It is located near Aswan, where the sun is very strong. The park uses millions of solar panels to create clean and sustainable energy from the sun. This amazing project helps reduce pollution and keeps our air healthy. It also creates thousands of jobs for engineers and builders."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 5,
+    "l": "4-5",
+    "test": null,
+    "section": "General Exercises on Lessons 4 & 5"
+   },
+   "test": null,
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "1",
+   "t": "Listening script - Sample Test 9 on Unit 5",
+   "sb": "271",
+   "section": "Sample Test 9 on Unit 5",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "Al Galala is a new city near the Red Sea. It helps people move away from big and overcrowded cities. There are comfortable hotels and clean beaches for visitors. From the center, people can see a great view of the sea and mountains. The city is also a center for education and learning. Many families are moving to Al Galala to enjoy a better life."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 5,
+    "l": "1",
+    "test": "Sample Test 9 on Unit 5",
+    "section": "Sample Test 9 on Unit 5"
+   },
+   "test": "Sample Test 9 on Unit 5",
+   "end_of_book": true
+  },
+  {
+   "u": 5,
+   "l": "1",
+   "t": "Listening script - Sample Test 10 on Unit 5",
+   "sb": "271",
+   "section": "Sample Test 10 on Unit 5",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 271",
+   "x": [
+    "The Grand Egyptian Museum is a wonderful place to learn about Egypt's history. It took almost 20 years to finish. It is located near the Pyramids of Giza. Visitors can see real mummies, golden jewelry, statues, and King Khufu's Solar Boat. The museum uses smart screens and amazing shows to make learning fun."
+   ],
+   "tr": null,
+   "tr_source": "English only: the page prints the script with no Arabic and no questions. Link to its items by unit plus lesson for General Exercises, or by unit plus sample-test section for the tests.",
+   "link": {
+    "u": 5,
+    "l": "1",
+    "test": "Sample Test 10 on Unit 5",
+    "section": "Sample Test 10 on Unit 5"
+   },
+   "test": "Sample Test 10 on Unit 5",
+   "end_of_book": true
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "Al Galala City",
+   "sb": "260",
+   "section": "2. Demonstrate understanding of specific details",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "Al Galala City is a modern city near Ain Sokhna. It has luxury hotels, beaches, and a famous cable car that offers great views from the mountain to the sea. It's also a center for education and science."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "2. Demonstrate understanding of specific details"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "The Ancient Egyptians",
+   "sb": "260",
+   "section": "2. Demonstrate understanding of specific details",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "The Ancient Egyptians were very clever. They used clay to make pots. They used linen, made from the flax plant, to make cool clothes for the hot weather. They also used it to wrap mummies."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "2. Demonstrate understanding of specific details"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "I am a paramedic",
+   "sb": "260",
+   "section": "2. Demonstrate understanding of specific details",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "I am a paramedic. My job is to help people in emergencies. I drive a special vehicle called an ambulance to get to people quickly. I have to be brave and calm."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "2. Demonstrate understanding of specific details"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "The High Dam in Aswan",
+   "sb": "260",
+   "section": "3. Determine the meaning of words and phrases",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 260",
+   "x": [
+    "The High Dam in Aswan is a huge project. It helps people in many ways. It protects cities from dangerous floods, and it makes sure people have water even when the river is low."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "3. Determine the meaning of words and phrases"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "The old farmer had three sons",
+   "sb": "261",
+   "section": "3. Determine the meaning of words and phrases",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "The old farmer had three sons. They were strong, but they were always fighting. They never worked together. This made their father very worried about their future."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "3. Determine the meaning of words and phrases"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "The Proud Rose",
+   "sb": "261",
+   "section": "4. Describe the relationship between two people, events or ideas",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "In the story of \"The Proud Rose,\" the rose was very thirsty during a hot summer. It saw a bird drinking water from a cactus. The kind cactus shared its water with the rose."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "4. Describe the relationship between two people, events or ideas"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "Benban Solar Park",
+   "sb": "261",
+   "section": "4. Describe the relationship between two people, events or ideas",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "Benban Solar Park uses energy from the sun. This is a clean type of energy. It reduces pollution and helps keep the air safe."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "4. Describe the relationship between two people, events or ideas"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "A mechanic",
+   "sb": "261",
+   "section": "4. Describe the relationship between two people, events or ideas",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "A mechanic is a very helpful person in the community. When a car or a bus has a problem and stops working, the mechanic can fix it, so people can travel safely again."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "4. Describe the relationship between two people, events or ideas"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "The weather in Aswan",
+   "sb": "261",
+   "section": "5. Make logical inferences from the text",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 261",
+   "x": [
+    "The weather in Aswan is often very hot and sunny. The sun is very strong. Farmers water their plants early in the morning, and people wear hats and drink lots of water during the day."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "5. Make logical inferences from the text"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "The three sons and the bundle of sticks",
+   "sb": "262",
+   "section": "5. Make logical inferences from the text",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "The three sons tried to break the bundle of sticks together, but they could not. It was too strong. Then, their father gave each of them one stick, and they broke it easily."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "5. Make logical inferences from the text"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "The High Dam was built in Aswan",
+   "sb": "262",
+   "section": "6. Summarize the key supporting details and ideas",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "The High Dam was built in Aswan to control the Nile's floods. It also stores water for farming all year. The dam sends electricity to houses, schools and factories."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "6. Summarize the key supporting details and ideas"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "My friend Ahmed",
+   "sb": "262",
+   "section": "6. Summarize the key supporting details and ideas",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "My friend Ahmed was new to our school. He was very shy. I showed him the classrooms and the library. During the break, I sat with him and we talked. Now, we are good friends."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "6. Summarize the key supporting details and ideas"
+  },
+  {
+   "u": 0,
+   "l": "end",
+   "t": "To save water",
+   "sb": "262",
+   "section": "6. Summarize the key supporting details and ideas",
+   "source": "El-Moasser Grade 6, Term 1 (2026/2027) guide, printed 262",
+   "x": [
+    "To save water, you can take shorter showers. You can also turn off the tap when you brush your teeth. If you see a leaky pipe, you should tell an adult to fix it right away."
+   ],
+   "tr": null,
+   "tr_source": "English only, with the page's questions under it. Printed in Part 2, 1 Master your skills, in the Homework Notebook; the page prints the text inside a dotted box above its question.",
+   "end_of_book": true,
+   "skill": "6. Summarize the key supporting details and ideas"
+  }
+ ]
+}
