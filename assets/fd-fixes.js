@@ -182,7 +182,10 @@ function computedCounts(){var r=route();
   fetch('/wordcard-dict.json',{cache:'force-cache'}).then(function(x){return x.json()}).then(function(d){
    var root=document.getElementById('root');if(!root||document.getElementById('fd-dict-count'))return;
    var card=document.createElement('section');card.className='fd-fix-card';card.id='fd-dict-count';
-   card.innerHTML='<h3>القاموس الكامل</h3><p>عدد كلمات القاموس المحسوب من ملف البيانات: <b>'+Object.keys(d).length+' كلمة</b>.</p><p style="opacity:.75;font-size:13px">ده رقم القاموس الكامل اللي بيدوّر فيه البحث. تحت في قسم البحث رقم تاني: كلمات المنهج اللي ليها معنى محفوظ وبتشتغل أوفلاين. الرقمين مقاييس مختلفة مش تناقض.</p>';
+   card.innerHTML='<h3>القاموس — الرقمين ومعنى كل واحد</h3>'+
+  '<p><b>'+Object.keys(d).length+' كلمة</b> = <b>القاموس الكامل</b> (كل الكلمات اللي البحث بيدوّر فيها، من ملف البيانات).</p>'+
+  '<p><b>الرقم التاني اللي فوق في قسم البحث</b> = <b>كلمات المنهج اللي ليها معنى محفوظ</b> وبتشتغل أوفلاين. ده مش عدد القاموس.</p>'+
+  '<p style="opacity:.75;font-size:13px">الرقمين مقاييس مختلفة، مش تناقض.</p>';
    root.insertBefore(card,root.firstChild)}).catch(function(){})}
  if(r[0]==='prep1'&&(r.length===1||r[1]==='book'||r[1]==='words')&&!countsDone.prep1){countsDone.prep1=1;
   fetch('/words-prep1.json',{cache:'force-cache'}).then(function(x){return x.json()}).then(function(rows){
@@ -194,6 +197,9 @@ function computedCounts(){var r=route();
    root.appendChild(card)}).catch(function(){})}}
 function pruneStale(){
  var r=route(),slug=r[0]||'';
+ /* v704: the parent card is only for #/me and #/report. It used to stay in the DOM after the
+    route changed, so the home page opened with the parent code card on top of it. */
+ if(slug!=='me'&&slug!=='report'){var pc=document.getElementById('fd-parent-card');if(pc&&pc.parentNode)pc.parentNode.removeChild(pc)}
  function kill(el,reset){if(el&&el.parentNode){el.parentNode.removeChild(el)}if(reset)reset()}
  if(slug!=='prep1') kill(document.getElementById('fd-prep1-counts'),function(){countsDone.prep1=0});
  if(slug!=='dictionary') kill(document.getElementById('fd-dict-count'),function(){countsDone.dict=0});
@@ -201,13 +207,20 @@ function pruneStale(){
  for(var i=0;i<pb.length;i++){ if(pb[i].getAttribute('data-g')!==slug) pb[i].parentNode.removeChild(pb[i]) }
  if(slug!=='prep2') kill(document.getElementById('fd-p2-passages'));
 }
-function run(){if(prep1RouteFix())return;
+var lastHash=null;
+function run(force){
+ var h=location.hash;
+ /* v704: was running every 1.5s on every page even when nothing changed. Now it runs on a route
+    change, on a real DOM change, and on a slow 5s safety tick only if the route moved. */
+ if(!force&&h===lastHash)return;
+ lastHash=h;
+ if(prep1RouteFix())return;
  pruneStale();
  prep1Subnav();prep1Page(route()[1]);capWords();prim5Cards();watchAnswers();
  parentCard();hidePassageless();dedupMemory();fixSpacing();computedCounts()}
-window.addEventListener('hashchange',function(){setTimeout(run,300)});
+window.addEventListener('hashchange',function(){setTimeout(function(){run(true)},300)});
 var rootEl=document.getElementById('root');
 if(rootEl&&window.MutationObserver){var t=0;
- new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,350)}).observe(rootEl,{childList:true,subtree:true})}
-setInterval(run,1500);setTimeout(run,600);
+ new MutationObserver(function(){clearTimeout(t);t=setTimeout(function(){run(true)},600)}).observe(rootEl,{childList:true,subtree:true})}
+setInterval(function(){run(false)},5000);setTimeout(function(){run(true)},600);
 }catch(e){}})();
