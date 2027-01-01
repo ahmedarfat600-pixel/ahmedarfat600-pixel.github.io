@@ -106,21 +106,24 @@ function prim5Cards(){var r=route();
   after.parentNode.insertBefore(a,after.nextSibling)}
  if(r.length===0)addTile('#/prim4','#/prim5','خامسة ابتدائي','٦ وحدات: كلمات وقطع وألعاب وامتحانات');
  if(r[0]==='games')addTile('#/prim4/games','#/prim5/games','ألعاب خامسة ابتدائي','ألعاب من كلمات وأسئلة الوحدات')}
-/* ---- 4. progress recording (same fd-log shape the report reads) + parent code ---- */
-function dayKey(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
-function record(kind,ok){try{
- var L=JSON.parse(localStorage.getItem('fd-log')||'null')||{d:{},xp:0,t:{},b:[]};
- if(!L.d)L={d:{},xp:0,t:{},b:[]};
- var dk=dayKey(),D=L.d[dk]||(L.d[dk]={});
- D[kind]=(D[kind]||0)+1;L.t[kind]=(L.t[kind]||0)+1;
- if(kind==='q'&&ok){D.qc=(D.qc||0)+1;L.t.qc=(L.t.qc||0)+1}
- L.xp=(L.xp||0)+(kind==='q'?(ok?3:1):({ex:30,pl:20,c:2,pr:3,h:5,p:20}[kind]||0));
- localStorage.setItem('fd-log',JSON.stringify(L));
- localStorage.setItem('fd-points',JSON.stringify(L.xp));
- var act=JSON.parse(localStorage.getItem('fd-activity')||'[]');
- act.push({ts:Date.now(),kind:kind,ok:!!ok,route:location.hash});
- localStorage.setItem('fd-activity',JSON.stringify(act.slice(-200)));
-}catch(e){}}
+/* ---- 4. progress recording -> the platform's own counter (single source) ---- */
+function platCtx(){
+ var root=document.getElementById('root');if(!root)return null;
+ var keys=Object.keys(root),k=null;
+ for(var i=0;i<keys.length;i++){if(keys[i].indexOf('__reactContainer')===0){k=keys[i];break}}
+ if(!k)return null;
+ var seen=[],stack=[root[k],root[k].alternate],n=0;
+ while(stack.length&&n<6000){var x=stack.pop();if(!x||seen.indexOf(x)>=0)continue;seen.push(x);n++;
+  try{var v=x.memoizedProps&&x.memoizedProps.value;if(v&&typeof v==='object'&&typeof v.award==='function')return v}catch(e){}
+  if(x.child)stack.push(x.child);if(x.sibling)stack.push(x.sibling)}
+ return null}
+function record(kind,ok){
+ var c=platCtx();if(!c||!c.profile||!c.profile.confirmed)return false;
+ var pts=1,corr=0,play=false;
+ if(kind==='q'){pts=ok?3:1;corr=ok?1:0}
+ else if(kind==='ex'){pts=30;play=true}
+ else if(kind==='c'){pts=2}else if(kind==='pr'){pts=3}else if(kind==='h'){pts=5}else if(kind==='p'){pts=20}
+ try{c.award({points:pts,correct:corr,play:play});return true}catch(e){return false}}
 var seenAnswer=new WeakSet();
 function watchAnswers(){var root=document.getElementById('root');if(!root||root.__fdWatch)return;root.__fdWatch=1;
  new MutationObserver(function(ms){ms.forEach(function(m){
@@ -130,10 +133,6 @@ function watchAnswers(){var root=document.getElementById('root');if(!root||root.
    if((right||wrong)&&el.closest&&el.closest('.hub-opts,.hub-q,.fd-fix-q')){
     if(el.closest('.fd-fix-q'))return; /* timed page records itself */
     seenAnswer.add(el);record('q',right)}}
-  if(m.type==='childList'){m.addedNodes.forEach(function(n){
-   if(n.nodeType===1&&n.classList&&n.classList.contains('hub-score')&&!seenAnswer.has(n)){
-    seenAnswer.add(n);record('pl',true);
-    if(/exam|timed/.test(location.hash))record('ex',true)}})}
  })}).observe(root,{subtree:true,childList:true,attributes:true,attributeFilter:['class']})}
 function parentCode(){var seed='';
  try{var s=JSON.parse(localStorage.getItem('loc:session')||'null');
@@ -150,13 +149,17 @@ function parentCard(){var r=route();if(r[0]!=='me'&&r[0]!=='report')return;
  /* replace any placeholder code text wherever it was rendered */
  var walker=document.createTreeWalker(root,4,null),n;
  while(n=walker.nextNode()){if(/LOCAL[-_][\w-]*/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/LOCAL[-_][\w-]*/g,code)}
- if(document.getElementById('fd-parent-card'))return;
- var L={xp:0,t:{}};try{L=JSON.parse(localStorage.getItem('fd-log')||'{}')||L}catch(e){}
- var q=(L.t&&L.t.q)||0,qc=(L.t&&L.t.qc)||0;
- var card=document.createElement('section');card.className='fd-fix-card';card.id='fd-parent-card';
- card.innerHTML='<h3>كود ولي الأمر</h3><div class="fd-fix-code">'+code+'</div>'+
-  '<p>النقاط المسجلة على الجهاز: <b>'+(L.xp||0)+'</b> · أسئلة مجاوبة: <b>'+q+'</b> (صح: '+qc+') · امتحانات: <b>'+((L.t&&L.t.ex)||0)+'</b> · ألعاب منتهية: <b>'+((L.t&&L.t.pl)||0)+'</b></p>';
- root.insertBefore(card,root.firstChild)}
+ var c=platCtx(),p=(c&&c.profile)||null;
+ var sig=p?[p.points||0,p.correct||0,p.plays||0,p.streak||0].join('|'):'none';
+ var card=document.getElementById('fd-parent-card');
+ if(!card){
+  card=document.createElement('section');card.className='fd-fix-card';card.id='fd-parent-card';
+  card.innerHTML='<h3>كود ولي الأمر</h3><div class="fd-fix-code">'+code+'</div><p id="fd-parent-stats"></p>';
+  root.insertBefore(card,root.firstChild)}
+ if(card.getAttribute('data-sig')===sig)return;
+ card.setAttribute('data-sig',sig);
+ var st=card.querySelector('#fd-parent-stats');
+ if(st)st.innerHTML=p?('النقاط: <b>'+(p.points||0)+'</b> · إجابات صح: <b>'+(p.correct||0)+'</b> · ألعاب: <b>'+(p.plays||0)+'</b> · أيام ورا بعض: <b>'+(p.streak||0)+'</b>'):'لسه مفيش حساب متأكد.'}
 /* ---- 5b. hide passage-less question blocks already rendered without a passage ---- */
 function hidePassageless(){if(document.querySelector('.hub-passage,.pp-card'))return;
  document.querySelectorAll('.hub-q').forEach(function(q){
@@ -195,6 +198,51 @@ function computedCounts(){var r=route();
    card.innerHTML='<h3>كلمات أولى إعدادي (محسوبة من ملف الكلمات)</h3><p>الإجمالي: <b>'+rows.length+' كلمة</b> · '+
     Object.keys(per).sort().map(function(u){return 'وحدة '+u+': '+per[u]+' كلمة'}).join(' · ')+'</p>';
    root.appendChild(card)}).catch(function(){})}}
+
+/* ---- 9. prep1 unit cards open the unit's own words + questions in the same page ---- */
+var p1Cache=null;
+function p1Content(){if(p1Cache)return Promise.resolve(p1Cache);
+ return Promise.all([fetch('/words-prep1.json',{cache:'force-cache'}).then(function(r){return r.json()}),
+  loadPrep1Q()]).then(function(res){p1Cache={w:res[0]||[],q:res[1]||[]};return p1Cache}).catch(function(){return{w:[],q:[]}})}
+function say(t){try{if(window.speechSynthesis){speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.85;speechSynthesis.speak(u);return}}catch(e){}}
+function openUnit(u,card,host){
+ var old=document.getElementById('fd-unit-panel');if(old&&old.parentNode)old.parentNode.removeChild(old);
+ var sec=document.createElement('section');sec.className='fd-fix-card';sec.id='fd-unit-panel';
+ sec.innerHTML='<h3>وحدة '+u+'</h3><p>بنجهّز محتوى الوحدة…</p>';
+ host.parentNode.insertBefore(sec,host.nextSibling);
+ p1Content().then(function(d){
+  if(!document.body.contains(sec))return;
+  var ws=d.w.filter(function(w){return +w.u===u}),qs=d.q.filter(function(x){return +x.u===u});
+  var tt=card.querySelector('.hub-en'),title=tt?tt.textContent:'';
+  var h='<h3>وحدة '+u+(title?' — '+esc(title):'')+'</h3><p>'+ws.length+' كلمة · '+qs.length+' سؤال</p>';
+  h+='<h4>كلمات الوحدة</h4><div class="fd-unit-words">'+ws.map(function(w,i){
+   return '<div class="fd-unit-w"><bdi dir="ltr"><b>'+esc(w.en)+'</b></bdi> <span>'+esc(w.ar)+'</span> <button type="button" class="fd-fix-btn alt" data-say="'+i+'">اسمع</button></div>'}).join('')+'</div>';
+  h+='<h4>أسئلة الوحدة</h4>'+(qs.length?qs.slice(0,20).map(function(x,i){
+   return '<div class="fd-fix-q" data-i="'+i+'"><div dir="ltr"><b>'+(i+1)+'.</b> '+esc(x.q)+'</div>'+
+    x.o.map(function(o,j){return '<button type="button" dir="ltr" class="fd-fix-opt" data-j="'+j+'">'+esc(o)+'</button>'}).join('')+
+    '<div class="fd-unit-why" hidden></div></div>'}).join(''):'<p>مفيش أسئلة للوحدة دي لسه.</p>');
+  if(qs.length>20)h+='<p>وباقي '+qs.length+' سؤال في قسم الامتحان.</p>';
+  h+='<button type="button" class="fd-fix-btn" id="fd-unit-close">اقفل</button>';
+  sec.innerHTML=h;
+  sec.querySelectorAll('[data-say]').forEach(function(b){b.onclick=function(){var w=ws[+b.getAttribute('data-say')];if(w)say(w.en)}});
+  sec.querySelectorAll('.fd-fix-q').forEach(function(qbox){
+   var x=qs[+qbox.getAttribute('data-i')],done=false;
+   qbox.querySelectorAll('.fd-fix-opt').forEach(function(b){b.onclick=function(){
+    if(done)return;done=true;var j=+b.getAttribute('data-j'),ok=j===x.a;
+    qbox.querySelectorAll('.fd-fix-opt').forEach(function(bb,k){bb.disabled=true;if(k===x.a)bb.classList.add('is-right');else if(k===j)bb.classList.add('is-wrong')});
+    var wy=qbox.querySelector('.fd-unit-why');wy.hidden=false;wy.textContent=(ok?'صح! ':'غلط. ')+(x.why||('الإجابة: '+x.o[x.a]));
+    record('q',ok)}})});
+  var cl=sec.querySelector('#fd-unit-close');if(cl)cl.onclick=function(){if(sec.parentNode)sec.parentNode.removeChild(sec)};
+ });
+}
+function prep1Units(){var r=route();if(r[0]!=='prep1'||r.length!==1)return;
+ var host=document.querySelector('.hub-lessons');if(!host||host.getAttribute('data-fd-click'))return;
+ host.setAttribute('data-fd-click','1');
+ host.addEventListener('click',function(e){
+  var card=e.target&&e.target.closest?e.target.closest('.hub-lesson'):null;if(!card)return;
+  var b=card.querySelector('.hub-badge');var u=b?parseInt((b.textContent||'').trim(),10):0;if(!u)return;
+  openUnit(u,card,host)})}
+
 function pruneStale(){
  var r=route(),slug=r[0]||'';
  /* v704: the parent card is only for #/me and #/report. It used to stay in the DOM after the
@@ -206,6 +254,7 @@ function pruneStale(){
  var pb=document.querySelectorAll('[id^="fd-passbook-"]');
  for(var i=0;i<pb.length;i++){ if(pb[i].getAttribute('data-g')!==slug) pb[i].parentNode.removeChild(pb[i]) }
  if(slug!=='prep2') kill(document.getElementById('fd-p2-passages'));
+ if(slug!=='prep1') kill(document.getElementById('fd-unit-panel'));
 }
 var lastHash=null;
 function run(force){
@@ -216,7 +265,7 @@ function run(force){
  lastHash=h;
  if(prep1RouteFix())return;
  pruneStale();
- prep1Subnav();prep1Page(route()[1]);capWords();prim5Cards();watchAnswers();
+ prep1Subnav();prep1Units();prep1Page(route()[1]);capWords();prim5Cards();watchAnswers();
  parentCard();hidePassageless();dedupMemory();fixSpacing();computedCounts()}
 window.addEventListener('hashchange',function(){setTimeout(function(){run(true)},300)});
 var rootEl=document.getElementById('root');

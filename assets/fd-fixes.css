@@ -22,3 +22,10 @@ html.dark .fd-fix-btn.alt{background:#3d3260;color:#d9ccff}
    Darker neutral for light theme only; dark theme untouched. */
 html:not(.dark) .fclosing,
 html:not(.dark) .fclosing *{color:#453c52!important}
+/* v706: prep1 unit panel (words + questions opened in the same page) */
+.fd-unit-words{display:grid;gap:6px;margin:8px 0 14px}
+.fd-unit-w{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 8px;border:1px solid #e3dcf6;border-radius:10px}
+.fd-unit-w span{opacity:.85}
+.fd-unit-w .fd-fix-btn{margin:0;padding:6px 12px}
+.fd-unit-why{margin-top:6px;font-size:14px}
+#fd-unit-panel h4{margin:12px 0 4px}
