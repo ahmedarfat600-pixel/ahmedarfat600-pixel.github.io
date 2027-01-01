@@ -3,7 +3,7 @@
    These pages carry no questions and no answers; nothing is summarised and nothing is invented. */
 (function(){try{
 if(window.__FDREF)return;window.__FDREF=1;
-var FILE='/elmoasser-teaching-pages-sec3.json';
+var FILE='/elmoasser-teaching-pages-sec3.json?v=684';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function lat(x){var e=el('span',null,x);e.dir='ltr';e.setAttribute('data-fd-nolatin','1');e.style.unicodeBidi='isolate';return e}
