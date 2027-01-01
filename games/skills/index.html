@@ -193,7 +193,15 @@ button{font:inherit;color:inherit;cursor:pointer}
            timer running. */
         if(!String(inp.value||'').trim()){
           var hintEl=document.getElementById('fdEmptyHint');
-          if(!hintEl){hintEl=el('p','subtitle','اكتب إجابتك الأول، وبعدين دوس تحقق.');hintEl.id='fdEmptyHint';card.appendChild(hintEl)}
+          if(!hintEl){
+            hintEl=el('p','subtitle','اكتب إجابتك الأول، وبعدين دوس تحقق.');
+            hintEl.id='fdEmptyHint';
+            hintEl.style.margin='10px 0 0';
+            hintEl.style.textAlign='center';
+            /* v701: sits directly under the input row, above the listen button, so the listen
+               button can never cover it (it used to be appended after it and got overlapped). */
+            if(wr.parentNode)wr.parentNode.insertBefore(hintEl,wr.nextSibling);else card.appendChild(hintEl);
+          }
           try{inp.focus()}catch(e){}
           return;
         }
