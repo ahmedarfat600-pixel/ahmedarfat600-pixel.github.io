@@ -1,0 +1,25 @@
+/* v705: the section nav is one horizontal row of 25 links (hub-nav). On a phone the last items
+   were cut off at the edge and the row felt cramped. This only widens the spacing and makes the
+   row obviously scrollable - the order and the grouping stay exactly as they are. */
+.hub-nav{
+  gap:14px !important;
+  padding:6px 14px 8px !important;
+  scroll-padding-inline:14px;
+  scroll-snap-type:x proximity;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-x:contain;
+  scrollbar-width:thin;
+}
+.hub-nav > *{scroll-snap-align:start}
+.hub-nav > a, .hub-nav > button{
+  padding-left:18px !important;
+  padding-right:18px !important;
+  white-space:nowrap;
+  flex:0 0 auto;
+}
+/* a soft edge so it is clear there is more to the side, not that an item was cut by mistake */
+.hub-nav{ -webkit-mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
+          mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%); }
+.hub-nav::-webkit-scrollbar{height:6px}
+.hub-nav::-webkit-scrollbar-thumb{background:rgba(124,92,214,.45);border-radius:99px}
+.hub-nav::-webkit-scrollbar-track{background:transparent}
