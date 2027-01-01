@@ -1,4 +1,4 @@
-let C='fasluna-v692';
+let C='fasluna-v693';
 /* the cache name follows the published build on its own: on start this worker reads
    version.json and takes fasluna-v<build>. Until now the name only moved when someone
    remembered to edit this line, so a publish that forgot it left every returning pupil on

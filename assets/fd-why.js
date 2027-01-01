@@ -92,8 +92,9 @@
     if (CACHE[g]) return Promise.resolve(CACHE[g]);
     if (PENDING[g]) return PENDING[g];
     var map = {}, files = FILES[g] || [];
+    function push(key, val) { (map[key] = map[key] || []).push(val); }
     PENDING[g] = Promise.all(files.map(function (f) {
-      return fetch('/' + f + '?v=why9', { cache: 'force-cache' })
+      return fetch('/' + f + '?v=why10', { cache: 'force-cache' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     })).then(function (list) {
@@ -116,17 +117,13 @@
              two rows explain different answers. A stem+options key keeps each row's reason on
              its own card; the plain stem key above stays as the fallback. */
           var sig = optSig(oo);
-          if (k && sig) {
-            var sk = '\u00a7' + k + '||' + sig;
-            if (!map[sk]) map[sk] = val;
-          }
-          /* and one keyed by the printed page too: two rows can share a stem and even an option
-             set, and then only the page on the card tells them apart */
+          /* These two keys can be shared by rows that explain different answers, so they hold a
+             list and the card's own marked answer picks the right one. Storing only the first
+             row was what put one question's reason under another's. */
+          if (k && sig) push('\u00a7' + k + '||' + sig, val);
           var pn = pgNum(row.sb);
-          if (k && pn) {
-            var pk = '\u00b6' + k + '||' + pn;
-            if (!map[pk]) map[pk] = val;
-          }
+          if (k && pn) push('\u00b6' + k + '||' + pn, val);
+          if (k && atxt) push('\u00b7' + k + '||' + norm(atxt), val);
           /* a short prefix key catches the screen's own trimming and punctuation differences */
           if (k.length > 25 && !map['~' + k.slice(0, 25)]) map['~' + k.slice(0, 25)] = val;
           /* a block row is printed as one prompt but the screen splits it into its numbered
@@ -153,7 +150,7 @@
     var p = key.slice(0, 22);
     if (p.length < 12) return '';
     for (var k in map) {
-      if (k.charAt(0) === '~' || k.charAt(0) === '\u00a7' || k.charAt(0) === '\u00b6') continue;
+      if (k.charAt(0) === '~' || k.charAt(0) === '\u00a7' || k.charAt(0) === '\u00b6' || k.charAt(0) === '\u00b7') continue;
       if (k.indexOf(p) === 0 || key.indexOf(k.slice(0, 22)) === 0) return map[k];
     }
     return '';
@@ -182,8 +179,21 @@
       var lab = (line ? line.textContent : '') || box.textContent || '';
       var lm = lab.match(/\u0635\u0641\u062d\u0629\s*([\u0660-\u0669 0-9]+)/);
       var domPage = lm ? pgNum(lm[1]) : '';
-      var hit = (domPage && map['\u00b6' + key + '||' + domPage])
-        || (domSig && map['\u00a7' + key + '||' + domSig])
+      var rightEl = box.querySelector('.hub-opt.is-right');
+      var domRight = rightEl ? norm(rightEl.textContent) : '';
+      /* a candidate list is settled by the option the card marked right: the row that explains
+         that answer is the row this card belongs to. One candidate means no choice to make. */
+      function pick(list) {
+        if (!list || !list.length) return null;
+        if (list.length === 1) return list[0];
+        if (domRight) {
+          for (var i = 0; i < list.length; i++) if (norm(list[i].a) === domRight) return list[i];
+        }
+        return null;
+      }
+      var hit = pick(domPage && map['\u00b6' + key + '||' + domPage])
+        || pick(domSig && map['\u00a7' + key + '||' + domSig])
+        || pick(domRight && map['\u00b7' + key + '||' + domRight])
         || map[key] || map['~' + key.slice(0, 25)] || scan(map, key);
       var why = hit ? hit.w : '';
       try { window.__fdWhyLast = { key: key, hit: !!why, size: Object.keys(map).length, grade: g }; } catch (e) {}
