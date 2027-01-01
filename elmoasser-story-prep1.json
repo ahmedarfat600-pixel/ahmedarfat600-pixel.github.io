@@ -1,33 +1,167 @@
 {
-  "_source": "El-Moasser Prep 1 - 2027 T1, the book's own 'Text of chapter N' pages",
-  "_note": "The story text exactly as the book prints it. Footnote superscripts (1)(2)... and the small question markers 1 2 are glossary/question references, not story words, so they are not carried into the text. Chapters are added one at a time as their printed pages are read; a chapter that is not read yet is absent here rather than guessed.",
-  "book": "El-Moasser Prep 1 - 2027 T1",
-  "story": "The Magic Classroom",
-  "chapters": [
+ "_source": "El-Moasser Prep 1 - 2027 T1, the book's own 'Text of chapter N' pages",
+ "_note": "The story text exactly as the book prints it. Footnote superscripts (1)(2)... and the small question markers 1 2 are glossary/question references, not story words, so they are not carried into the text. Chapters are added one at a time as their printed pages are read; a chapter that is not read yet is absent here rather than guessed.",
+ "book": "El-Moasser Prep 1 - 2027 T1",
+ "story": "The Magic Classroom",
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "The First Challenge",
+   "printed_page": 315,
+   "sb_pages": "20 & 21",
+   "source_page_kind": "Text of chapter 1",
+   "paragraphs": [
+    "In a cheerful village school, the children loved discovering new things. One day, their teacher, Mr. Adam, made an exciting announcement. \"Next week, we will enter the Magic Classroom,\" he said. \"To succeed, you need to show responsibility and work together.\"",
+    "The children were curious and excited. When the day came, they walked through a glowing door and found themselves in a room filled with floating puzzles, shining books, and magical clues. On the wall, a message read: \"Only those who collaborate and stay curious can unlock the mysteries.\"",
+    "Sara, who was always eager to learn, said, \"Let's think carefully and help each other.\" Omar, who sometimes felt shy, looked nervous. Zain, calm and kind, encouraged him, \"We'll do it together.\"",
+    "Their first challenge was a locked box. They shared ideas and solved the challenge by working as a team. As the box clicked open, a bright light appeared, and a new challenge was waiting. They smiled, ready for whatever came next."
+   ],
+   "glossary": [
     {
-      "chapter": 1,
-      "title": "The First Challenge",
-      "printed_page": 315,
-      "sb_pages": "20 & 21",
-      "source_page_kind": "Text of chapter 1",
-      "paragraphs": [
-        "In a cheerful village school, the children loved discovering new things. One day, their teacher, Mr. Adam, made an exciting announcement. \"Next week, we will enter the Magic Classroom,\" he said. \"To succeed, you need to show responsibility and work together.\"",
-        "The children were curious and excited. When the day came, they walked through a glowing door and found themselves in a room filled with floating puzzles, shining books, and magical clues. On the wall, a message read: \"Only those who collaborate and stay curious can unlock the mysteries.\"",
-        "Sara, who was always eager to learn, said, \"Let's think carefully and help each other.\" Omar, who sometimes felt shy, looked nervous. Zain, calm and kind, encouraged him, \"We'll do it together.\"",
-        "Their first challenge was a locked box. They shared ideas and solved the challenge by working as a team. As the box clicked open, a bright light appeared, and a new challenge was waiting. They smiled, ready for whatever came next."
-      ],
-      "glossary": [
-        { "word": "announcement", "ar": "إعلان" },
-        { "word": "responsibility", "ar": "مسؤولية" },
-        { "word": "puzzles", "ar": "ألغاز" },
-        { "word": "clues", "ar": "أدلة" },
-        { "word": "mysteries", "ar": "مجهولة/أسرار" },
-        { "word": "encouraged", "ar": "شجع" }
-      ],
-      "suggested_questions": [
-        "What announcement did Mr. Adam make?",
-        "What helped the children solve the first challenge?"
-      ]
+     "word": "announcement",
+     "ar": "إعلان"
+    },
+    {
+     "word": "responsibility",
+     "ar": "مسؤولية"
+    },
+    {
+     "word": "puzzles",
+     "ar": "ألغاز"
+    },
+    {
+     "word": "clues",
+     "ar": "أدلة"
+    },
+    {
+     "word": "mysteries",
+     "ar": "مجهولة/أسرار"
+    },
+    {
+     "word": "encouraged",
+     "ar": "شجع"
     }
-  ]
+   ],
+   "suggested_questions": [
+    "What announcement did Mr. Adam make?",
+    "What helped the children solve the first challenge?"
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "The Power Of Unity",
+   "printed_page": 322,
+   "source_page_kind": "Text of chapter 2",
+   "paragraphs": [
+    "The next time the students entered, the Magic Classroom was more difficult. In front of the children was an invisible bridge. A glowing sign read: \"Only those with respect, ambition, and courage can cross.\"",
+    "Sara thought for a moment. \"Respect means we listen and care for each other.\"",
+    "Zain added, \"Ambition means we believe in our success.\"",
+    "Omar took a deep breath, \"Courage means we try even when we are scared.\"",
+    "They stepped onto the invisible bridge, holding hands and encouraging one another. Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet. When Omar hesitated, his friends cheered him on, reminding him he wasn't alone.",
+    "At the end of the bridge, a golden door appeared with a message: \"Determination opens every door. Never give up.\"",
+    "The team tried many ideas but nothing worked. Hours passed. They refused to quit. Finally, Omar whispered, \"Let's sing together. Maybe unity is the key.\"",
+    "They sang, and slowly, the golden door opened. They clapped and laughed, proud of their teamwork."
+   ],
+   "glossary": [
+    {
+     "word": "invisible",
+     "ar": "غير مرئي"
+    },
+    {
+     "word": "respect",
+     "ar": "احترام"
+    },
+    {
+     "word": "ambition",
+     "ar": "الطموح"
+    },
+    {
+     "word": "breath",
+     "ar": "نفس"
+    },
+    {
+     "word": "beneath",
+     "ar": "أسفل / تحت"
+    },
+    {
+     "word": "hesitated",
+     "ar": "تردد"
+    },
+    {
+     "word": "determination",
+     "ar": "مثابرة"
+    },
+    {
+     "word": "whispered",
+     "ar": "همس"
+    },
+    {
+     "word": "unity",
+     "ar": "الوحدة"
+    },
+    {
+     "word": "clapped",
+     "ar": "صفّق"
+    }
+   ],
+   "suggested_questions": [
+    "What message did the glowing sign give the children?",
+    "What made the bridge appear slowly beneath their feet?"
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "The Greatest Lessons",
+   "printed_page": 329,
+   "source_page_kind": "Text of chapter 3",
+   "paragraphs": [
+    "Inside the final room, the children found a glowing book on a crystal stand. Mr. Adam appeared with a warm smile. \"You have completed the Magic Classroom,\" he said. \"But remember, the real magic is not in the puzzles, it is in the values you showed.\"",
+    "He opened the magical book, and glowing words appeared: \"Responsibility. Curiosity. Teamwork. Respect. Determination. Courage.\"",
+    "Sara smiled, \"We solved every problem by working together.\"",
+    "Zain added, \"We respected each other and stayed curious.\"",
+    "Omar grinned, \"I had courage because my friends believed in me.\"",
+    "Mr. Adam nodded, \"You also showed honesty—doing the right thing even when no one was watching.\"",
+    "The children returned to their classroom, their hearts full of pride and happiness. From that day on, they promised to use these values in everything they did—at school, at home, and online.",
+    "They knew that the greatest lessons they had learned were not about magic, but about kindness, respect, and never giving up on themselves or each other."
+   ],
+   "glossary": [
+    {
+     "word": "values",
+     "ar": "القيم"
+    },
+    {
+     "word": "curiosity",
+     "ar": "الفضول"
+    },
+    {
+     "word": "grinned",
+     "ar": "يبتسم ابتسامة عريضة"
+    },
+    {
+     "word": "nodded",
+     "ar": "يومئ برأسه"
+    },
+    {
+     "word": "honesty",
+     "ar": "الأمانة"
+    },
+    {
+     "word": "pride",
+     "ar": "الفخر"
+    },
+    {
+     "word": "happiness",
+     "ar": "السعادة"
+    },
+    {
+     "word": "kindness",
+     "ar": "العطف"
+    }
+   ],
+   "suggested_questions": [
+    "What did Mr. Adam say the real magic was?",
+    "What happened to the children when they returned to their classroom?"
+   ]
+  }
+ ]
 }
