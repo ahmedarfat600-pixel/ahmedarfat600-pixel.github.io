@@ -48,6 +48,7 @@
 
     if (c.glossary && c.glossary.length) {
       var t = document.createElement('table');
+      t.style.color='#241a45';
       t.style.cssText = 'width:100%;border-collapse:collapse;margin-top:6px;font-size:13.5px';
       var hr = document.createElement('tr');
       ['الكلمة', 'المعنى'].forEach(function (h) {
@@ -64,7 +65,7 @@
         a.style.cssText = 'padding:6px 8px;border-top:1px solid #e6dfff;text-align:left;font-weight:700;color:#3b2a72';
         a.textContent = g.word;
         var b = document.createElement('td');
-        b.style.cssText = 'padding:6px 8px;border-top:1px solid #e6dfff;text-align:right';
+        b.style.cssText = 'padding:6px 8px;border-top:1px solid #e6dfff;text-align:right;color:#241a45;font-weight:600';
         b.textContent = g.ar || '';
         tr.appendChild(a); tr.appendChild(b);
         t.appendChild(tr);
