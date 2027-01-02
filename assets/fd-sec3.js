@@ -475,7 +475,7 @@
     var DATA = { q: null, t: null }, CUR = 'q', PAGE = 'all', UNIT = 'all';
     function loadQ() {
       if (DATA.q) return Promise.resolve(DATA.q);
-      return fetch('/elmoasser-questions-sec3.json?v=6', { cache: 'force-cache' })
+      return fetch('/elmoasser-questions-sec3.json?v=7', { cache: 'force-cache' })
         .then(function (r) { return r.ok ? r.json() : []; })
         .then(function (d) { DATA.q = d || []; return DATA.q; });
     }
