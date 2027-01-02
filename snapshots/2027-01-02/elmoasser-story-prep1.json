@@ -1,0 +1,355 @@
+{
+ "_source": "El-Moasser Prep 1 - 2027 T1, the book's own 'Text of chapter N' pages",
+ "_note": "The story text exactly as the book prints it. Footnote superscripts (1)(2)... and the small question markers 1 2 are glossary/question references, not story words, so they are not carried into the text. Chapters are added one at a time as their printed pages are read; a chapter that is not read yet is absent here rather than guessed.",
+ "book": "El-Moasser Prep 1 - 2027 T1",
+ "story": "The Magic Classroom",
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "The First Challenge",
+   "sb_pages": "20 & 21",
+   "source_page_kind": "Text of chapter 1",
+   "paragraphs": [
+    "In a cheerful village school, the children loved discovering new things. One day, their teacher, Mr. Adam, made an exciting announcement. \"Next week, we will enter the Magic Classroom,\" he said. \"To succeed, you need to show responsibility and work together.\"",
+    "The children were curious and excited. When the day came, they walked through a glowing door and found themselves in a room filled with floating puzzles, shining books, and magical clues. On the wall, a message read: \"Only those who collaborate and stay curious can unlock the mysteries.\"",
+    "Sara, who was always eager to learn, said, \"Let's think carefully and help each other.\" Omar, who sometimes felt shy, looked nervous. Zain, calm and kind, encouraged him, \"We'll do it together.\"",
+    "Their first challenge was a locked box. They shared ideas and solved the challenge by working as a team. As the box clicked open, a bright light appeared, and a new challenge was waiting. They smiled, ready for whatever came next."
+   ],
+   "glossary": [
+    {
+     "word": "announcement",
+     "ar": "إعلان"
+    },
+    {
+     "word": "responsibility",
+     "ar": "مسؤولية"
+    },
+    {
+     "word": "puzzles",
+     "ar": "ألغاز"
+    },
+    {
+     "word": "clues",
+     "ar": "أدلة"
+    },
+    {
+     "word": "mysteries",
+     "ar": "مجهولة/أسرار"
+    },
+    {
+     "word": "encouraged",
+     "ar": "شجع"
+    }
+   ],
+   "suggested_questions": [
+    "What announcement did Mr. Adam make?",
+    "What helped the children solve the first challenge?"
+   ],
+   "story": "The Magic Classroom",
+   "chapter_in_story": 1,
+   "printed_pages": [
+    315
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "The Power Of Unity",
+   "source_page_kind": "Text of chapter 2",
+   "paragraphs": [
+    "The next time the students entered, the Magic Classroom was more difficult. In front of the children was an invisible bridge. A glowing sign read: \"Only those with respect, ambition, and courage can cross.\"",
+    "Sara thought for a moment. \"Respect means we listen and care for each other.\"",
+    "Zain added, \"Ambition means we believe in our success.\"",
+    "Omar took a deep breath, \"Courage means we try even when we are scared.\"",
+    "They stepped onto the invisible bridge, holding hands and encouraging one another. Every kind word they spoke and every brave step they took made the bridge appear slowly beneath their feet. When Omar hesitated, his friends cheered him on, reminding him he wasn't alone.",
+    "At the end of the bridge, a golden door appeared with a message: \"Determination opens every door. Never give up.\"",
+    "The team tried many ideas but nothing worked. Hours passed. They refused to quit. Finally, Omar whispered, \"Let's sing together. Maybe unity is the key.\"",
+    "They sang, and slowly, the golden door opened. They clapped and laughed, proud of their teamwork."
+   ],
+   "glossary": [
+    {
+     "word": "invisible",
+     "ar": "غير مرئي"
+    },
+    {
+     "word": "respect",
+     "ar": "احترام"
+    },
+    {
+     "word": "ambition",
+     "ar": "الطموح"
+    },
+    {
+     "word": "breath",
+     "ar": "نفس"
+    },
+    {
+     "word": "beneath",
+     "ar": "أسفل / تحت"
+    },
+    {
+     "word": "hesitated",
+     "ar": "تردد"
+    },
+    {
+     "word": "determination",
+     "ar": "مثابرة"
+    },
+    {
+     "word": "whispered",
+     "ar": "همس"
+    },
+    {
+     "word": "unity",
+     "ar": "الوحدة"
+    },
+    {
+     "word": "clapped",
+     "ar": "صفّق"
+    }
+   ],
+   "suggested_questions": [
+    "What message did the glowing sign give the children?",
+    "What made the bridge appear slowly beneath their feet?"
+   ],
+   "story": "The Magic Classroom",
+   "chapter_in_story": 2,
+   "printed_pages": [
+    322
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "The Greatest Lessons",
+   "source_page_kind": "Text of chapter 3",
+   "paragraphs": [
+    "Inside the final room, the children found a glowing book on a crystal stand. Mr. Adam appeared with a warm smile. \"You have completed the Magic Classroom,\" he said. \"But remember, the real magic is not in the puzzles, it is in the values you showed.\"",
+    "He opened the magical book, and glowing words appeared: \"Responsibility. Curiosity. Teamwork. Respect. Determination. Courage.\"",
+    "Sara smiled, \"We solved every problem by working together.\"",
+    "Zain added, \"We respected each other and stayed curious.\"",
+    "Omar grinned, \"I had courage because my friends believed in me.\"",
+    "Mr. Adam nodded, \"You also showed honesty—doing the right thing even when no one was watching.\"",
+    "The children returned to their classroom, their hearts full of pride and happiness. From that day on, they promised to use these values in everything they did—at school, at home, and online.",
+    "They knew that the greatest lessons they had learned were not about magic, but about kindness, respect, and never giving up on themselves or each other."
+   ],
+   "glossary": [
+    {
+     "word": "values",
+     "ar": "القيم"
+    },
+    {
+     "word": "curiosity",
+     "ar": "الفضول"
+    },
+    {
+     "word": "grinned",
+     "ar": "يبتسم ابتسامة عريضة"
+    },
+    {
+     "word": "nodded",
+     "ar": "يومئ برأسه"
+    },
+    {
+     "word": "honesty",
+     "ar": "الأمانة"
+    },
+    {
+     "word": "pride",
+     "ar": "الفخر"
+    },
+    {
+     "word": "happiness",
+     "ar": "السعادة"
+    },
+    {
+     "word": "kindness",
+     "ar": "العطف"
+    }
+   ],
+   "suggested_questions": [
+    "What did Mr. Adam say the real magic was?",
+    "What happened to the children when they returned to their classroom?"
+   ],
+   "story": "The Magic Classroom",
+   "chapter_in_story": 3,
+   "printed_pages": [
+    329
+   ]
+  },
+  {
+   "chapter": 4,
+   "chapter_in_story": 1,
+   "story": "The Dream Team",
+   "title": "Never Give up",
+   "printed_pages": [
+    340
+   ],
+   "source_page_kind": "Text of chapter 1",
+   "paragraphs": [
+    "In the cheerful village, there is an annual invention fair. The children were excited to create something useful. Sara, Omar, Zain, and two new friends, Lily and Karim, decided to build a water-saving machine.",
+    "In their first meeting, Omar wanted to finish quickly and take the lead. Lily felt left out because her ideas were ignored. Sara stopped and said gently, \"We need to be fair. Everyone's ideas matter. We are a team.\" Karim added wisely, \"We must have honesty. Let's make honest choices and think carefully.\"",
+    "They all agreed to respect each other and give everyone a chance to speak. Even when their ideas failed at first, they kept trying. \"determination!\" Sara reminded them. \"We can't give up\".",
+    "Together, they used their curiosity and good judgment to improve the machine step by step. Each member of the team had a role. Zain designed the model. Omar fixed the pipes. Lily suggested eco-friendly materials. Karim tested the water flow and Sara kept everyone organized.",
+    "The more they worked together, the stronger their friendship became."
+   ],
+   "glossary": [
+    {
+     "word": "create",
+     "ar": "ينشئ"
+    },
+    {
+     "word": "lead",
+     "ar": "مبادرة"
+    },
+    {
+     "word": "ignored",
+     "ar": "متجاهَل - مُهمَل"
+    },
+    {
+     "word": "fair",
+     "ar": "عادل"
+    },
+    {
+     "word": "honesty",
+     "ar": "أمانة"
+    },
+    {
+     "word": "give up",
+     "ar": "يستسلم"
+    }
+   ],
+   "suggested_questions": [
+    "Why did the children decide to build a water-saving machine?",
+    "What did the children learn from working together?"
+   ]
+  },
+  {
+   "chapter": 5,
+   "chapter_in_story": 2,
+   "story": "The Dream Team",
+   "title": "Does Lily feel shy now ?",
+   "printed_pages": [
+    346,
+    347
+   ],
+   "source_page_kind": "Text of chapter 2",
+   "paragraphs": [
+    "Days passed, and the Water-Saving Machine started to take shape. But the team faced another problem. The machine worked, but not perfectly. Some members felt discouraged.",
+    "Sara gathered them and said, \"Our purpose isn't just to win the competition, it's to help people. Let's not lose hope.\"",
+    "Omar nodded, \"We have an aspiration—to save water for our village. We can do this!\"",
+    "Lily, who felt shy before, found her voice, \"We can make it better if we test it again and again.\"",
+    "The team worked late, supporting each other. They respected every idea, and organized the work when dividing tasks, and sharing steps along the way. When Karim made a mistake, no one blamed him. Instead, they helped him fix it.",
+    "Finally, the machine was ready. It used rainwater to water plants and clean small pathways. It wasn't perfect, but it was unique and full of heart.",
+    "The team were proud of what they built—not just the machine, but the friendship they shared."
+   ],
+   "glossary": [
+    {
+     "word": "perfectly",
+     "ar": "بشكل كامل / تام"
+    },
+    {
+     "word": "gathered",
+     "ar": "جمع"
+    },
+    {
+     "word": "purpose",
+     "ar": "غرض / هدف"
+    },
+    {
+     "word": "shy",
+     "ar": "خجول"
+    },
+    {
+     "word": "supporting",
+     "ar": "يدعم"
+    },
+    {
+     "word": "unique",
+     "ar": "فريد من نوعه / مميز"
+    }
+   ],
+   "suggested_questions": [
+    "What was the team's goal ?",
+    "What did the machine use to water plants?"
+   ]
+  },
+  {
+   "chapter": 6,
+   "chapter_in_story": 3,
+   "story": "The Dream Team",
+   "title": "A team of tomorrow",
+   "printed_pages": [
+    353
+   ],
+   "source_page_kind": "Text of chapter 3",
+   "paragraphs": [
+    "On the day of the Invention Fair, the school playground was filled with colorful tents and curious visitors. Teams presented their projects with excitement. Sara and her team explained their Water-Saving Machine clearly and confidently.",
+    "The judges smiled and asked, \"Why did you choose this project?\" Sara answered, \"We wanted to create something with a purpose to help our village\".",
+    "The judges nodded, impressed not only by the machine, but also by the teamwork and respect the group showed.",
+    "Though another team won first prize, Sara and her friends didn't feel sad. Their teacher clapped proudly and said, \"You are the real winners. You showed honesty, cooperation, and teamwork. These values are more important than any trophy\".",
+    "The children smiled and held hands. They knew they had created something meaningful - not just for the competition, but for their community and for themselves. They promised to carry these values into the future and help others with kindness, respect, and courage. From that day, they became known as \"The Dream Team\" in their village - a team with heart, purpose, and unity."
+   ],
+   "glossary": [
+    {
+     "word": "playground",
+     "ar": "الملعب"
+    },
+    {
+     "word": "tents",
+     "ar": "الخيام الملوّنة"
+    },
+    {
+     "word": "judges",
+     "ar": "الحكام"
+    },
+    {
+     "word": "purpose",
+     "ar": "الغرض"
+    },
+    {
+     "word": "impressed",
+     "ar": "منبهرًا"
+    },
+    {
+     "word": "teamwork",
+     "ar": "عمل جماعي"
+    },
+    {
+     "word": "proudly",
+     "ar": "بفخر"
+    },
+    {
+     "word": "trophy",
+     "ar": "كأس"
+    },
+    {
+     "word": "meaningful",
+     "ar": "ذات معنى"
+    },
+    {
+     "word": "competition",
+     "ar": "مسابقة"
+    },
+    {
+     "word": "values",
+     "ar": "قيم"
+    },
+    {
+     "word": "courage",
+     "ar": "شجاعة"
+    },
+    {
+     "word": "unity",
+     "ar": "الوحدة"
+    }
+   ],
+   "suggested_questions": [
+    "Why did Sara and her team choose this project?",
+    "What did the teacher say to the children?"
+   ]
+  }
+ ],
+ "stories": [
+  "The Magic Classroom",
+  "The Dream Team"
+ ]
+}

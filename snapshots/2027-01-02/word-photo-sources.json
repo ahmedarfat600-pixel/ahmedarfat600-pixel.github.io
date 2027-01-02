@@ -1,0 +1,131 @@
+{
+ "note": "Curated word -> Wikimedia Commons category map for faslna word photos. ok = the category holds usable files; empty = the category returned no files (missing or API refused); junk = files exist but none is an honest single-subject picture of the word. checked = 2026-12-31.",
+ "words": {
+  "medication": {
+   "cat": "Category:Tablets (pharmacy)",
+   "status": "ok",
+   "pick": "File:Alinamin A.jpg",
+   "note": "pile of yellow pills, clean ground"
+  },
+  "paramedic": {
+   "cat": "Category:Paramedics",
+   "status": "ok",
+   "pick": "File:ACTAS Paramedics-photo.jpg",
+   "note": "two paramedics with a stretcher outside an ambulance"
+  },
+  "stethoscope": {
+   "cat": "Category:Stethoscopes",
+   "status": "ok",
+   "pick": "File:2023 Stetoskop.jpg",
+   "note": "single stethoscope on white"
+  },
+  "surgery": {
+   "cat": "Category:Surgery",
+   "status": "ok",
+   "pick": "File:12 Operating Room Aravind.jpg",
+   "note": "operating room with surgeons at work"
+  },
+  "chest": {
+   "cat": "Category:Thorax",
+   "status": "junk",
+   "pick": null,
+   "note": "only anatomy plates with two panels, captions and spines - fails the one-subject rule"
+  },
+  "classroom / attention": {
+   "cat": "Category:Classrooms",
+   "status": "junk",
+   "pick": null,
+   "note": "photos show rooms and group portraits, not attention"
+  },
+  "injection / administer": {
+   "cat": "Category:Injections",
+   "status": "empty",
+   "pick": null,
+   "note": "category returned nothing; administer was sourced from Category:Vaccination instead"
+  },
+  "alarm clock": {
+   "cat": "Category:Alarm clocks",
+   "status": "junk",
+   "pick": null,
+   "note": "wristwatches, a cartoon, pocket watches - no alarm clock"
+  },
+  "cable": {
+   "cat": "Category:Cables",
+   "status": "junk",
+   "pick": null,
+   "note": "ships, street signs, alleys"
+  },
+  "lever": {
+   "cat": "Category:Levers",
+   "status": "junk",
+   "pick": null,
+   "note": "labelled physics diagrams and engravings - text in the picture"
+  },
+  "rollercoaster": {
+   "cat": "Category:Roller coasters",
+   "status": "junk",
+   "pick": null,
+   "note": "one old photo, a shed, two track diagrams"
+  },
+  "nurse": {
+   "cat": "Category:Nurses",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing on 2026-12-31"
+  },
+  "collarbone": {
+   "cat": "Category:Clavicles",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "machinery": {
+   "cat": "Category:Machinery",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "technician": {
+   "cat": "Category:Technicians",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "cleaner": {
+   "cat": "Category:Cleaning",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "solar": {
+   "cat": "Category:Solar energy",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "agriculture": {
+   "cat": "Category:Agriculture",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "infrastructure": {
+   "cat": "Category:Infrastructure",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "craft": {
+   "cat": "Category:Crafts",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  },
+  "medicine": {
+   "cat": "Category:Medicines",
+   "status": "empty",
+   "pick": null,
+   "note": "returned nothing"
+  }
+ }
+}

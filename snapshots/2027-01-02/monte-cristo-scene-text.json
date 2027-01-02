@@ -1,0 +1,1272 @@
+{
+ "novel": "The Count of Monte Cristo",
+ "chapters": 12,
+ "source": "ministry student book, English for Secondary Three (general) 2026/2027, Term 1 printed pages 5-40 (chapters 1-6) and Term 2 novel section (chapters 7-12)",
+ "note": "Text verbatim from the printed pages: running heads and page numbers removed, line breaks joined. Nothing summarised, shortened or corrected. The second half (C7-46 to C12-89) is appended from the Term 2 blocks file exactly as delivered, headings, printed pages, text and picture stems untouched.",
+ "word_total": 10982,
+ "blocks": [
+  {
+   "id": "C1-01",
+   "chapter": 1,
+   "heading": "A Young Sailor’s Fortune",
+   "printed_pages": "5-9",
+   "words": 751,
+   "scene_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "text": "Edmond Dantès stood proudly at the front of the ship Pharaon as it entered the port of Marseille. The wind pushed the sails, the sea sparkled in the sunlight, and sailors hurried across the deck. For Edmond, this was not just another journey; it was the beginning of a new life. He was only nineteen years old, but already the first mate of one of the finest ships of his company. His heart was full of hope and dreams, for he carried good news for both his employer and his family. The Pharaon had sailed from Smyrna, then stopped in Naples, and was finally returning to Marseille. On the voyage, the ship’s captain had fallen gravely ill. Edmond, young and ambitious, had taken command. He navigated storms, negotiated with traders, and brought the ship safely home with its cargo untouched. His skill and bravery impressed everyone on board. Even the old sailors, who at first had doubted him, now spoke of him with respect. As the ship neared the dock, a small crowd gathered to welcome it. Merchants, port workers, and families waited impatiently. Edmond felt his heart beat faster, for among the crowd stood the two people he loved most: his father, an old man who had given everything for his son, and Mercédès, the beautiful young woman who was promised to him. The ship anchored, and Edmond gave sharp, confident orders. “Lower the sails! Prepare the ropes! Secure the cargo!” His voice carried across the deck, and the sailors obeyed with speed. When the gangplank was lowered, Edmond ran down, eager to embrace his father and Mercédès. His father held him tightly, tears in his eyes. Mercédès smiled, her dark hair shining in the sunlight, her eyes full of love. “Edmond,” she whispered, “you are safe. I prayed for you every day.” “I am safe, and more than that,” Edmond replied. “I bring good news. The captain has died, but the owner, Monsieur Morrel, has promised to make me captain of the Pharaon. At nineteen, I shall have my own command!” His father’s hands trembled as he held him. “Captain! My son, you make me proud. Your mother would have been proud too.” Mercédès lowered her eyes modestly, though joy filled her heart. To be the wife of a captain meant security and honor. She dreamed of a small home near the sea, children playing by the shore, and a future bright with happiness. Monsieur Morrel soon appeared, a wealthy merchant with a kind smile. He greeted Edmond warmly and confirmed the promise. “You have shown courage and wisdom beyond your years. The Pharaon is yours to command, Edmond. Serve me faithfully, and you shall rise even higher.” The crowd cheered, and Edmond felt as if the whole world celebrated with him. Yet, while most smiled, not every face was full of joy. Hidden among the crowd was Fernand Mondego, a fisherman from Catalonia. He stood silently, his fists clenched, his eyes burning with jealousy. For Fernand loved Mercédès too, and he had long dreamed of marrying her. But she had chosen Edmond, and Fernand’s heart was filled with anger and envy. Another man, Danglars, the ship’s purser, also looked at Edmond with bitterness. During the voyage, Edmond had been promoted above him, and Danglars could not forgive this humiliation. To see a nineteen-year-old boy given the command of the Pharaon was, for him, an insult. His lips curled into a thin smile as he muttered to himself, “Captain Dantès… we shall see how long that lasts.” Unaware of the hatred growing around him, Edmond walked proudly through the streets of Marseille with his father and Mercédès at his side. They visited his father’s small home, where Edmond discovered a painful truth: his father had lived in poverty while he was away. Out of duty, the old man had repaid a debt of money that Edmond owed to a neighbor, leaving himself almost nothing to eat. Edmond was heartbroken, but he quickly gave his father all the wages he had earned. “From now on, you will want for nothing,” he promised. The evening brought more joy. Edmond and Mercédès walked along the shore, speaking of their future. The sea breeze touched their faces, and the horizon seemed to promise endless possibilities. They planned to marry as soon as possible. Mercédès leaned on Edmond’s arm and whispered, “I wish this happiness could last forever.” “It will,” Edmond answered confidently. “Nothing can take it from us.” But fate had other plans.",
+   "ar_eg": "إدموند دانتيس كان واقف بفخر في مقدمة سفينة فاراو وهي داخلة ميناء مرسيليا. الريح كانت بتدفع الأشرعة، والبحر لامع في ضوء الشمس، والبحّارة بيجروا على سطح السفينة. بالنسبالو، دي ماكانتش رحلة زي أي رحلة؛ كانت بداية حياة جديدة. كان عنده تسعتاشر سنة بس، ومع ذلك كان مساعد القبطان في واحدة من أحسن سفن الشركة. قلبه كان مليان أمل وأحلام، لأنه كان شايل خبر حلو لصاحب عمله ولأسرته. فاراو كانت أبحرت من إزمير، وبعدين وقفت في نابولي، وأخيرًا راجعة مرسيليا. وفي الرحلة، قبطان السفينة مرض مرض شديد. فإدموند، الشاب الطموح، مسك القيادة. عدا العواصف، وفاوض التجار، ورجّع السفينة بالسلامة وحمولتها زي ما هي. مهارته وشجاعته عجبت كل اللي على السفينة. حتى البحّارة الكبار، اللي في الأول شكّوا فيه، بقوا يتكلموا عنه باحترام. ولما السفينة قرّبت من الرصيف، اتلمّ حشد صغير يرحّب بيها. التجار وعمال الميناء والعيال كانوا مستنيين على أعصابهم. حسّ إن قلبه بيدق أسرع، لأنه وسط الحشد كان واقف اتنين هو بيحبهم أكتر من أي حد: أبوه، راجل كبير عمل كل حاجة عشان ابنه، وميرسيديس، البنت الجميلة اللي كانوا وعدينه بيها. السفينة رست، وإدموند إدى أوامر حازمة وواثقة. «نزّلوا الأشرعة! جهّزوا الحبال! أمّنوا الحمولة!» صوته مشي على السطح كله، والبحّارة نفّذوا بسرعة. ولما نزّلوا المعبر الخشبي، إدموند جري نازل، متشوق يحضن أبوه وميرسيديس. أبوه ضمّه بقوة ودموعه في عينيه. ميرسيديس ابتسمت، وشعرها الغامق بيلمع في الشمس، وعينيها مليانة حب. همست: «إدموند، إنت في أمان. دعيت لك كل يوم». «أنا في أمان، وأكتر من كده،» رد إدموند. «جبت خبر حلو. القبطان مات، بس صاحب السفينة، السيد موريل، وعد إنه يخلّيني قبطان فاراو. في تسعتاشر سنة هيبقى ليّا قيادة خاصة بيا!» إيد أبوه رجفت وهو بيحضنه. «قبطان! يا ابني، إنت بتخلّيني فخور. أمك كانت هتفتخر بيك كمان.» ميرسيديس نزّلت عينيها بحياء، مع إن الفرح كان مالّي قلبها. تبقى مرات قبطان معناه أمان وشرف. حلمت ببيت صغير جنب البحر، وعيال بيلعبوا على الشط، ومستقبل مليان سعادة. والسيد موريل ظهر بعد شوية، تاجر غني وابتسامته حلوة. سلّم على إدموند بحرارة وأكد الوعد. «إنت ورّيت شجاعة وحكمة أكبر من سنك. فاراو بتاعتك تقودها يا إدموند. اخدميني بأمانة، وهتطلع أعلى من كده.» الحشد هتف، وإدموند حسّ إن الدنيا كلها بتحتفل معاه. ومع إن أكتر الناس كانت بتضحك، مش كل وش كان مليان فرح. وسط الحشد كان مختبي فرناند موندجو، صيّاد سمك من كتالونيا. كان واقف ساكت، وإيديه مقفولة، وعينيه مولّعة من الغيرة. لأن فرناند كان بيحب ميرسيديس هو كمان، وكان بيحلم يتجوزها من زمان. بس هي اختارت إدموند، فقلبه اتملى غضب وحسد. وراجل تاني، دنجلار، أمين صندوق السفينة، بص لإدموند بمرارة كمان. في الرحلة إدموند اترقّى فوقه، ودنجلار ماقدرش يغفر له الإهانة دي. إن ولد عنده تسعتاشر سنة ياخد قيادة فاراو، دي بالنسبالو إهانة. شفايفه اتلوت في ابتسامة رقيقة وهو بيتمتم: «القبطان دانتيس… هنشوف هيكمّل كام يوم». ومن غير ما يحس بالكره اللي بيكبر حواليه، إدموند مشي بفخر في شوارع مرسيليا وأبوه وميرسيديس جنبه. راحوا بيت أبوه الصغير، وهناك إدموند عرف حقيقة بتوجع: أبوه كان عايش في فقر وهو غايب. الراجل الكبير، من باب الواجب، كان سدّد دين إدموند كان عليه لجاره، ومافضلوش حاجة ياكلها. قلب إدموند اتكسر، بس إدّى أبوه بسرعة كل الأجر اللي كسبه. «من دلوقتي مش هينقصك حاجة،» وعد. وجاء المسا وفرح أكتر. إدموند وميرسيديس مشيوا على الشط، بيتكلموا عن مستقبلهم. نسيم البحر لمس وشوشهم، والأفق كان كأنه بيوعد بحاجات مالهاش آخر. خططوا يتجوزوا بأسرع ما يمكن. ميرسيديس اتسندت على دراع إدموند وهمست: «ياريت السعادة دي تفضل للأبد». «هتفضل،» رد إدموند بثقة. «مفيش حاجة تقدر تاخدها منّا». بس القدر كان له كلام تاني."
+  },
+  {
+   "id": "C1-02",
+   "chapter": 1,
+   "heading": "The Seeds of Betrayal",
+   "printed_pages": "9-10",
+   "words": 233,
+   "scene_numbers": [
+    7,
+    8,
+    9
+   ],
+   "text": "While Edmond celebrated, Danglars and Fernand met secretly in a dark tavern. They spoke in low voices, their words heavy with malice. “Edmond has everything,” Fernand hissed. “Mercédès, success, the captaincy. While I—who has loved her since childhood—am left with nothing.” “And I,” said Danglars, “should be purser, second only to the captain. Instead, this boy takes the command, and I am forced to serve under him. His good fortune is insufferable.” The two men drank coffee, their eyes filled with hatred. It was then that Danglars suggested a plan. “What if Edmond were accused of being a traitor? What if someone wrote a letter to the authorities, claiming he carries messages from Napoleon’s supporters?” Fernand’s eyes lit with cruel hope. “If he is arrested, he will lose Mercédès. She will be mine.” “Exactly,” Danglars agreed. “And I shall have my revenge. He will never be captain if he is in prison.” That night, with careful handwriting, Danglars composed a letter. It accused Edmond Dantès of carrying a secret letter from Napoleon Bonaparte to his followers in Paris. The accusation was false, but it was dangerous. The government feared Napoleon, who had been exiled but still had many loyal supporters. To be suspected of helping him was enough to destroy a man’s life. When the letter was finished, Fernand delivered it to the local prosecutor. With that single act, Edmond’s future was poisoned.",
+   "ar_eg": "وبينما إدموند كان بيحتفل، دنجلار وفرناند اتقابلوا في السر في حانة ضلمة. اتكلموا بصوت واطي، وكلامهم كان تقيل بالشر. «إدموند عنده كل حاجة،» همس فرناند بقهر. «ميرسيديس، والنجاح، وقيادة السفينة. وأنا اللي بحبها من وأنا صغير، مافضليش حاجة». «وأنا،» قال دنجلار، «كان المفروض أكون أمين الصندوق، التاني بعد القبطان بس. لكن الواد ده ياخد القيادة، وأنا أضطر أخدم تحته. حظه ده مش بيتحمل». شربوا القهوة وعينيهم مليانة كره. وقتها دنجلار اقترح خطة. «إيه رأيك لو إدموند اتهم إنه خاين؟ إيه رأيك لو حد كتب رسالة للسلطات يقول فيها إنه شايل رسايل من أنصار نابليون؟» عنين فرناند لمعت بأمل قاسي. «لو اتقبض عليه، هيخسر ميرسيديس. وهتبقى بتاعتي». «بالظبط،» وافق دنجلار. «وأنا هاخد تاري. عمره ما هيبقى قبطان وهو في السجن». في الليلة دي، وبخط إيد متأني، دنجلار كتب رسالة. الرسالة اتهمت إدموند دانتيس إنه شايل رسالة سرية من نابليون بونابرت لأنصاره في باريس. التهمة كانت كدب، لكنها كانت خطيرة. لأن الحكومة كانت خايفة من نابليون، اللي اتنفى بس لسه عنده أنصار مخلصين كتير. يكفي إن حد يشكّ إنه بيساعد نابليون عشان يدمر حياة راجل. ولما الرسالة خلصت، فرناند وصّلها للمدّعي المحلي. بالفعل الواحد ده، مستقبل إدموند اتسمّم."
+  },
+  {
+   "id": "C1-03",
+   "chapter": 1,
+   "heading": "Celebration and Shadows",
+   "printed_pages": "10-11",
+   "words": 152,
+   "scene_numbers": [
+    10,
+    11
+   ],
+   "text": "The next day, Edmond’s friends gathered for his betrothal feast. Laughter filled the air, music played, and tables were heavy with food and drinks. Mercédès wore a simple white dress, her face glowing with happiness. Cheers answered him, and for a moment, all seemed perfect. But outside, in the shadows, soldiers approached. At the height of the celebration, the door opened, and an officer entered with cold authority. “Edmond Dantès?” he asked. “Yes,” Edmond replied, surprised. “You are under arrest by order of the king’s prosecutor.” The room fell silent. Mercédès gasped, Edmond’s father trembled, and Edmond himself stood frozen with shock. He had done nothing wrong, yet strong hands seized him and led him away. The feast ended in confusion and sorrow. Mercédès cried out, “There must be a mistake! Edmond is innocent!” But her words were useless. The trap had closed, and Edmond’s bright future was already slipping into darkness.",
+   "ar_eg": "تاني يوم، صحاب إدموند اتجمعوا على وليمة خطوبته. الضحك كان مالّي المكان، والمزيكا شغالة، والطرابيزات مليانة أكل وشرب. ميرسيديس لبست فستان أبيض بسيط، ووشها منوّر بالسعادة. هتافات ردّت عليه، ولحظة كده كله كان زي الفل. لكن برة، في الضلمة، العساكر كانوا بيقرّبوا. وفي عز الفرح، الباب اتفتح، وضابط دخل بجبروت بارد. سأل: «إدموند دانتيس؟» «أيوه،» رد إدموند متعجب. «إنت تحت الاعتقال بأمر المدّعي العام للملك». الأوضة سكتت خالص. ميرسيديس شهقت، وأبوه رجف، وإدموند نفسه وقف متجمّد من الصدمة. هو ماعملش حاجة غلط، ومع ذلك إيدين قوية مسكته ومشّته. الوليمة خلصت في لخبطة وحزن. ميرسيديس صرخت: «أكيد فيه غلطة! إدموند بريء!» لكن كلامها مافادش. الفخ كان اتقفل، ومستقبل إدموند المضيء كان بيروح في الضلمة."
+  },
+  {
+   "id": "C2-04",
+   "chapter": 2,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "12",
+   "words": 139,
+   "scene_numbers": [
+    1,
+    2
+   ],
+   "text": "The celebration of Edmond Dantès’s betrothal had ended in shock and silence. The music had stopped, the sweets had turned bitter in the mouths of the guests, and Mercédès’s white dress, once a symbol of joy, now seemed like a garment of mourning. Edmond had been taken away by soldiers, accused of crimes he did not even understand. Mercédès clung to Edmond’s father, her face pale and wet with tears. “They cannot keep him,” she whispered. “Edmond is innocent. Everyone knows it.” The old man nodded, though his hands trembled. “Yes, child, but envy is a cruel enemy. I fear something dark has been planned.” Indeed, outside the walls of their humble home, two men congratulated themselves in secret: Danglars and Fernand. They had succeeded in their scheme, and now they waited for the storm to destroy their rival.",
+   "ar_eg": "احتفال خطوبة إدموند دانتيس خلص بصدمة وسكوت. المزيكا وقفت، والحلويات بقى طعمها مرّ في بقّ الناس، وفستان ميرسيديس الأبيض، اللي كان رمز فرح، بقى كأنه هدوم حد ميّت. العساكر خدوا إدموند، متهم بتهم هو نفسه مش فاهمها. ميرسيديس اتشبّست في أبوه، ووشها شاحب ومبلول بالدموع. همست: «مايقدروش يخلّوه. إدموند بريء. الكل عارف». الراجل الكبير هزّ راسه، مع إن إيديه كانت بترجف. «أيوه يا بنتي، بس الحسد عدو قاسي. أنا خايف يكونوا دبّروا حاجة سودة». وفعلًا، برة حيطان بيتهم المتواضع، راجلين كانوا بيهنّوا نفسهم في السر: دنجلار وفرناند. خطتهم نجحت، ودلوقتي كانوا مستنيين العاصفة تدمر منافسهم."
+  },
+  {
+   "id": "C2-05",
+   "chapter": 2,
+   "heading": "The Letter of Betrayal",
+   "printed_pages": "12-14",
+   "words": 132,
+   "scene_numbers": [
+    3
+   ],
+   "text": "The false letter, written by Danglars and delivered by Fernand, had been placed into the hands of Gérard de Ville fort, the deputy prosecutor of Marseille. Ville fort was a young man of ambition, eager to rise in government. He read the accusation carefully: Edmond Dantès, sailor of the ship Pharaon, carries a letter from Napoleon Bonaparte to his supporters in Paris. At once, Ville fort’s face darkened. Though many such letters had been rumored, this one carried danger. The country was ruled by King Louis XVIII, restored to the throne after Napoleon’s defeat. Any hint of Bonapartist activity was treated as treason. To protect the king, men had been executed for far less. “Bring this Edmond Dantès before me,” Ville fort ordered. “We shall see what truth lies behind his smile.”",
+   "ar_eg": "الرسالة الكدابة، اللي دنجلار كتبها وفرناند وصّلها، وصلت لإيد جيرار دي فيلفور، وكيل المدّعي العام في مرسيليا. فيلفور كان شاب طموح، متشوق يطلع في الحكومة. قرا التهمة بتركيز: إدموند دانتيس، بحّار سفينة فاراو، شايل رسالة من نابليون بونابرت لأنصاره في باريس. على طول وش فيلفور اغمق. ومع إن الرسايل دي كانوا بيتكلموا عنها كتير، الرسالة دي كان فيها خطر. البلد كان بيحكمها الملك لويس التمنتاشر، اللي رجع العرش بعد هزيمة نابليون. أي إشارة لأعمال نابليونية كانت بتتعامل كخيانة. عشان يحموا الملك، ناس اتعدم شقها على أقل من كده. «هاتولي إدموند دانتيس ده قدامي،» أمر فيلفور. «هنشوف إيه الحقيقة اللي ورا ضحكته»."
+  },
+  {
+   "id": "C2-06",
+   "chapter": 2,
+   "heading": "Interrogation",
+   "printed_pages": "14-15",
+   "words": 355,
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "text": "Edmond was taken into a cold, stone room. His hands were bound, but his spirit was unbroken. He stood tall before the deputy prosecutor, confused but not afraid. “Monsieur Dantès,” Ville fort began, “you are accused of carrying a letter from the exiled Emperor Napoleon to his supporters in Paris. What say you?” Edmond’s eyes widened with astonishment. “A letter? Yes, I was given a letter on the island of Elba by the dying captain of my ship. He begged me to deliver it, and I promised. I did not even read it. It was an act of duty, nothing more.” Ville fort leaned forward, his eyes sharp. “Do you know to whom this letter was addressed?” “No, monsieur,” Edmond said honestly. “I only know it was to be delivered in Paris. I wished only to keep my word to my captain. I am a sailor, not a politician.” The sincerity in Edmond’s voice would have touched any fairhearted judge. But Ville fort’s ambition clouded his sense of justice. For when he broke the seal and read the letter, he discovered a terrible truth: it was addressed to a Bonapartist leader—his own father. If the letter became public, Ville fort’s family name would be ruined, and his career destroyed. His heart pounded as he faced the young sailor. Here was a man innocent of plotting, yet carrying evidence that could bring shame upon him. “You admit to carrying this letter?” Ville fort demanded. “Yes,” Edmond replied. “But I swear to you, I had no idea of its contents. I would gladly burn it if it causes harm.” Ville fort studied Edmond for a long moment. He saw the honesty, the innocence, the youth. Part of him longed to release the boy and clear his name, but his ambition refused. Ville fort’s voice grew cold. “Edmond Dantès, you have confessed to carrying a letter from the enemy of the king. For this, you are guilty of treason. Guards, take him to the Château d’If.” “No!” Edmond cried. “I am innocent! Please, listen to me—” But his words were drowned by the clanging of the prison doors.",
+   "ar_eg": "إدموند اتاخد لأوضة بردها من الحجر. إيديه كانت مربوطة، لكن روحه مكنتش مكسورة. وقف عالي قدام وكيل المدّعي العام، مشوش بس مش خايف. بدأ فيلفور: «أستاذ دانتيس، إنت متهم إنك شايل رسالة من الإمبراطور نابليون المنفي لأنصاره في باريس. إيه ردك؟» عنين إدموند اتفتحوا من الدهشة. «رسالة؟ أيوه، القبطان بتاعي وهو بيموت إداني رسالة في جزيرة إلبا. توسّل لي أوصّلها، وأنا وعدته. وأنا ماقرتهاش أصلًا. كان واجب، وبس». فيلفور قرّب، وعينيه حادة. «تعرف الرسالة كانت مكتوبة لمين؟» «لأ يا سيدي،» رد إدموند بصدق. «أنا بس عارف إنها كانت لازم تتوصل في باريس. أنا مطلبتش غير إني أوفي بوعدي لقبطانى. أنا بحّار، مش سياسي». الصدق اللي في صوت إدموند كان هيمسّ أي قاضي عنده قلب. لكن طموح فيلفور عتّم حسّه بالعدالة. لأنه لما كسر الخاتم وقرا الرسالة، اكتشف حقيقة بشعة: الرسالة كانت مكتوبة لزعيم نابليوني، وأبوه هو. لو الرسالة دي ظهرت، اسم عيلة فيلفور هيتبهدل، ومستقبله هيتدمر. قلبه دق بسرعة وهو قدام البحّار الشاب. ده راجل بريء من أي تدبير، بس شايل دليل ممكن يجيب له عار. «بتعترف إنك شلت الرسالة دي؟» سأل فيلفور. «أيوه،» رد إدموند. «بس أقسم لك، مكنتش أعرف إيه اللي فيها. وياريتني أحرقها لو هتضرّ حد». فيلفور بص لإدموند فترة طويلة. شاف الصدق، والبراءة، والشباب. جزء منه كان عايز يطلقه وينضّف اسمه، لكن طموحه رفض. صوته بقى بارد: «إدموند دانتيس، إنت اعترفت إنك شلت رسالة من عدو الملك. فإنت مذنب بالخيانة. يا حراس، خدوه لشاتو ديف». «لأ!» صرخ إدموند. «أنا بريء! أرجوك، اسمعني…» لكن كلامه غرق في صوت أبواب السجن وهي بتقفل."
+  },
+  {
+   "id": "C2-07",
+   "chapter": 2,
+   "heading": "Reactions in Marseille",
+   "printed_pages": "15-17",
+   "words": 196,
+   "scene_numbers": [
+    9,
+    10
+   ],
+   "text": "When the news spread that Edmond had been imprisoned, shock and disbelief filled Marseille. Mercédès refused to believe it. She went from door to door, pleading with officials, crying out that Edmond was no traitor. “He knows only ships, sails, and the sea.” she said desperately. But her cries fell on deaf ears. The government was afraid of Napoleon’s return, and any man accused of serving him was guilty in their eyes. Edmond’s father grew weaker with grief. He had only his son in the world, and now even that comfort had been torn from him. He sat for hours by the window, staring at the sea, whispering Edmond’s name. Meanwhile, Danglars and Fernand celebrated quietly. Danglars smiled to himself, imagining the Pharaon under his influence now that Edmond was gone. Fernand, though, cared only for Mercédès. He visited her daily, pretending to comfort her, but secretly hoping her despair would push her into his arms. Yet each time, Mercédès turned away, her loyalty to Edmond unshaken. “I will wait for him,” she said firmly. “If he is in prison for a hundred years, still I will wait.” Her words cut Fernand’s heart like a knife.",
+   "ar_eg": "لما الخبر انتشر إن إدموند اتسجن، الصدمة وعدم التصديق ملا مرسيليا. ميرسيديس رفضت تصدّق. راحت من باب لباب، بتترجّى الموظفين، وبتصرخ إن إدموند مش خاين. قالت بيأس: «هو مايعرفش غير السفن والأشرعة والبحر». لكن صراخها كان على ودان مقفولة. الحكومة كانت خايفة من رجوع نابليون، وأي راجل متهم إنه بيخدمه كان مذنب في نظرهم. أبو إدموند بقى أضعف من الحزن. ماكانش عنده في الدنيا غير ابنه، ودلوقتي اتاخد منه حتى العزاء ده. كان يقعد ساعات جنب الشباك، بيبص على البحر، وبيهمس باسم إدموند. وفي نفس الوقت، دنجلار وفرناند كانوا بيحتفلوا بهدوء. دنجلار ابتسم لنفسه وهو بيتخيل فاراو تحت تأثيره وإدموند مشي. أما فرناند فماكانش يهمه غير ميرسيديس. كان يزورها كل يوم، بيتظاهر إنه بيواسيها، لكن في السر كان بيتمنى يأسها يدفعها لدراعه. ومع ذلك، كل مرة كانت ميرسيديس تبعد، ووفاؤها لإدموند ماكانش بيتزحزح. قالت بحسم: «هستناه. لو قعد في السجن مية سنة، هستناه». كلامها قطع قلب فرناند زي السكينة."
+  },
+  {
+   "id": "C2-08",
+   "chapter": 2,
+   "heading": "Ville fort’s Secret",
+   "printed_pages": "17",
+   "words": 108,
+   "scene_numbers": [
+    6
+   ],
+   "text": "Late at night, Ville fort sat in his study, the letter spread before him. His hands shook as he read his father’s name once again. If the king discovered that Gérard de Ville fort’s father was a traitor, all his dreams of power would collapse. His fiancée’s family was royalist, his own career depended on loyalty to the crown. Everything he had worked for could vanish in an instant. “I must destroy this letter,” Ville fort muttered. With cold determination, he threw the letter into the fire. The flames consumed the paper, turning it into ash. Then he whispered, “Farewell, Edmond Dantès. You are sacrificed for my future.”",
+   "ar_eg": "في نص الليل، فيلفور كان قاعد في مكتبه والرسالة مفرودة قدامه. إيديه رجفت وهو بيقرا اسم أبوه تاني. لو الملك عرف إن أبو جيرار دي فيلفور خاين، كل أحلامه في السلطة هتقع. عيلة خطيبته ملكية، ومستقبله هو نفسه متوقف على الولاء للتاج. كل اللي تعبه ممكن يروح في لحظة. تمتم فيلفور: «لازم أدمّر الرسالة دي». وبحسم بارد، رمى الرسالة في النار. النار أكلت الورقة وحوّلتها رماد. وبعدين همس: «وداعًا يا إدموند دانتيس. إنت اتضحية عشان مستقبلي»."
+  },
+  {
+   "id": "C2-09",
+   "chapter": 2,
+   "heading": "The Journey to the Château d’If",
+   "printed_pages": "17-18",
+   "words": 167,
+   "scene_numbers": [
+    7,
+    8
+   ],
+   "text": "At dawn, soldiers dragged Edmond from his cell. Shackled and pale, he was pushed into a small boat that carried him across the waters of Marseille. He looked desperately at the city—the port where he had dreamed of being captain, the house where his father waited, the streets where he had walked with Mercédès. Every sight pierced his heart like a blade. “Where are you taking me?” he cried. “To the Château d’If,” one guard replied grimly. Edmond’s blood turned cold. The Château d’If was a fortressprison built on a rocky island, infamous for housing traitors and prisoners. Few who entered its gates ever returned. As the boat approached the dark stone walls rising from the sea, Edmond’s spirit sank. He stretched out his hands toward the city, shouting, “Mercédès! Father! Help me!” But no voice answered, only the crash of the waves against the rocks. As the iron doors shut, he felt the world of freedom and love slip away, leaving only hollow pain within him.”",
+   "ar_eg": "مع الفجر، العساكر سحبوا إدموند من زنزانته. مقيد وشاحب، زقّوه في مركب صغير عدّاه على مية مرسيليا. بص للمدينة بيأس: الميناء اللي حلم إنه يبقى قبطان فيه، والبيت اللي أبوه مستني فيه، والشوارع اللي مشي فيها مع ميرسيديس. كل منظر كان بيطعن قلبه زي الموس. صرخ: «مش خدوني فين؟» فرد حارس بجفاف: «لشاتو ديف». دم إدموند بقى ساقع. شاتو ديف كانت قلعة سجن مبنية على جزيرة صخرية، مشهورة إنها بتسجن الخاينين والمساجين. قليلين اللي دخلوا أبوابها ورجعوا. ولما المركب قرّب من الحيطة الحجرية الغامقة اللي طالعة من البحر، روحه غرقت. مدّ إيديه ناحية المدينة وهو بيصرخ: «ميرسيديس! أبي! ساعدوني!» لكن مفيش صوت رد، غير صوت الأمواج وهي بتخبط في الصخور. ولما الأبواب الحديدية اتقفلت، حسّ إن عالم الحرية والحب بيسيب، ومافضلش جواه غير وجع فاضي."
+  },
+  {
+   "id": "C2-10",
+   "chapter": 2,
+   "heading": "The Plot Completed",
+   "printed_pages": "18",
+   "words": 71,
+   "scene_numbers": [
+    11
+   ],
+   "text": "Back in Marseille, Fernand and Danglars exchanged satisfied glances. “Dantès is gone,” Danglars said quietly. “The sea has swallowed him, though he lives still.” Fernand nodded, his eyes fixed on Mercédès from a distance. “Yes, gone. And now she will be mine.” But deep in his heart, he knew the truth: though Edmond was imprisoned, his spirit lived on in the heart of Mercédès, and no chains could break that bond.",
+   "ar_eg": "في مرسيليا، فرناند ودنجلار تبادلوا نظرات رضا. قال دنجلار بهدوء: «دانتيس خلص. البحر بلعه، مع إنه لسه عايش». هزّ فرناند راسه وعينيه على ميرسيديس من بعيد. «أيوه، خلص. ودلوقتي هتبقى بتاعتي». لكن في أعماق قلبه كان عارف الحقيقة: مع إن إدموند اتسجن، روحه عايشة في قلب ميرسيديس، ومفيش سلاسل تقدر تكسر الرابطة دي."
+  },
+  {
+   "id": "C3-11",
+   "chapter": 3,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "19",
+   "words": 78,
+   "scene_numbers": [
+    1
+   ],
+   "text": "The night of Edmond Dantès’s arrest remained etched in the memory of all who had gathered to celebrate his betrothal. What should have been the happiest evening of his young life had become a nightmare. The music had stopped, the laughter had died, and soldiers had led him away as though he were a criminal. The faces of his father and Mercédès, full of terror and disbelief, haunted him as he sat alone in his cold prison cell.",
+   "ar_eg": "ليلة القبض على إدموند دانتيس فضلت محفورة في ذاكرة كل اللي اتجمعوا يحتفلوا بخطوبته. اللي كان المفروض يبقى أحلى مسا في حياته بقى كابوس. المزيكا وقفت، والضحك مات، والعساكر مشّوه كأنه مجرم. وشوش أبوه وميرسيديس، وهي مليانة رعب وعدم تصديق، كانت بترجع له وهو قاعد لوحده في زنزانة باردة."
+  },
+  {
+   "id": "C3-12",
+   "chapter": 3,
+   "heading": "Shadows of Conspiracy",
+   "printed_pages": "19",
+   "words": 110,
+   "scene_numbers": [
+    2
+   ],
+   "text": "Long before the soldiers had arrived, betrayal had already taken root. Danglars, the purser of the Pharaon, and Fernand, the jealous fisherman who desired Mercédès, had finished their treacherous letter of denunciation. Together they accused Edmond of being a traitor, secretly plotting against the country. They had written with clever words, just enough truth to make the lie seem real. Edmond had indeed received a letter on the island of Elba, and he had promised his dying captain to deliver it. That innocent act of loyalty became twisted into proof of treason. When the soldiers entered the feast, Edmond had no idea of the invisible web already closing around him.",
+   "ar_eg": "قبل ما العساكر يوصلوا بكتير، الخيانة كانت خلاص ضربت جذورها. دنجلار، أمين صندوق فاراو، وفرناند، الصيّاد الغيور اللي كان عايز ميرسيديس، كانوا خلصوا رسالة الوشاية الخاينة. مع بعض اتهموا إدموند إنه خاين، وبيخطّط في السر ضد البلد. كتبوها بكلام شاطر، بحقيقة كفاية عشان الكدبة تبان حقيقية. إدموند فعلًا كان استلم رسالة في جزيرة إلبا، ووعد قبطانه اللي بيموت إنه يوصّلها. الولاء البريء ده اتلوى وبقى دليل خيانة. ولما العساكر دخلوا الوليمة، إدموند ماكانش حاسس بالشبكة المخفية اللي كانت بتقفل حواليه."
+  },
+  {
+   "id": "C3-13",
+   "chapter": 3,
+   "heading": "The Interrogation",
+   "printed_pages": "20",
+   "words": 183,
+   "scene_numbers": [
+    3,
+    4
+   ],
+   "text": "In the office of Gérard de Ville fort, deputy prosecutor of Marseille, Edmond tried to explain himself. His voice was steady at first, confident in his innocence. “I am loyal to the king,” he said. “I have never spoken with enemies”. I am a sailor, monsieur, nothing more. I only carried out the final wish of my captain.” Ville fort, however, was torn between duty and ambition. In his hand lay the very letter that condemned not only Edmond but also Ville fort’s own father. If the letter were revealed, his career would collapse, his future destroyed. “You admit to carrying this letter?” Ville fort pressed. “Yes,” Edmond answered honestly, “but I did not know what it contained. I swear it, monsieur.” Ville fort burned the letter in secret, protecting himself, but condemned Edmond aloud. “By your own confession, you carried a message from the enemy of the king. That is treason.” Edmond’s heart froze. “But I am innocent!” he cried. “Perhaps,” Ville fort replied coldly. “But the law does not ask for innocence. It asks for proof. And the proof condemns you.”",
+   "ar_eg": "في مكتب جيرار دي فيلفور، وكيل المدّعي العام في مرسيليا، إدموند حاول يشرح نفسه. صوته كان ثابت في الأول، واثق في براءته. قال: «أنا مخلص للملك. عمري ما اتكلمت مع أعداء. أنا بحّار يا سيدي، وبس. أنا نفّذت آخر طلب لقبطانى». لكن فيلفور كان بين الواجب والطموح. في إيده كانت الرسالة اللي بتدين مش إدموند بس، كمان أبوه هو. لو الرسالة ظهرت، مسيرته هتقع ومستقبله هيتدمر. ضغط فيلفور: «بتعترف إنك شلت الرسالة دي؟» رد إدموند بصدق: «أيوه، بس مكنتش أعرف إيه اللي فيها. أقسم لك يا سيدي». فيلفور حرق الرسالة في السر، يحمي نفسه، وحكم على إدموند بصوت عالي: «باعترافك إنت شلت رسالة من عدو الملك. دي خيانة». قلب إدموند اتجمد. صرخ: «بس أنا بريء!» فرد فيلفور ببرود: «يمكن. لكن القانون مش بيسأل عن البراءة. بيسأل عن الدليل. والدليل بيدينك»."
+  },
+  {
+   "id": "C3-14",
+   "chapter": 3,
+   "heading": "The Arrest Confirmed",
+   "printed_pages": "20-21",
+   "words": 123,
+   "scene_numbers": [
+    5,
+    6
+   ],
+   "text": "Back in Marseille, word spread quickly that Edmond had been taken to the Château d’If. People whispered his name in markets and taverns. Some pitied him, but others shrugged, saying, “Where there is smoke, there is fire.” Only those who truly loved him—his father, Mercédès, and Monsieur Morrel—refused to believe the accusations. Mercédès, desperate, went to every official she could reach. “Edmond is no traitor,” she pleaded. “His only love is the sea.” But her words met closed doors and deaf ears. No one dared question the orders of the prosecutor. Morrel, Edmond’s employer, went personally to the authorities, offering his word as a man of honor that Edmond was loyal. Yet even his respected voice carried no weight against the written denunciation.",
+   "ar_eg": "في مرسيليا، الخبر انتشر بسرعة إن إدموند اتاخد لشاتو ديف. الناس كانوا بيتهامسوا باسمه في الأسواق والحوانيت. بعضهم شفق عليه، وبعضهم هزّ كتافه وقال: «مفيش دخان من غير نار». اللي كانوا بيحبوه بجد بس، أبوه وميرسيديس والسيد موريل، هما اللي رفضوا يصدّقوا الاتهامات. ميرسيديس، في يأسها، راحت لكل موظف تقدر توصله. ترجّت: «إدموند مش خاين. هو مايعرفش غير البحر». لكن كلامها لاقى أبواب مقفولة وودان مصدّية. مفيش حد جرؤ يشكّك في أوامر المدّعي العام. موريل، صاحب عمل إدموند، راح بنفسه للسلطات، وقدّم كلمته كراجل شرف إن إدموند مخلص. ومع ذلك، حتى صوته المحترم مالوش وزن قدام الوشاية المكتوبة."
+  },
+  {
+   "id": "C3-15",
+   "chapter": 3,
+   "heading": "Enemies in the Shadows",
+   "printed_pages": "21",
+   "words": 144,
+   "scene_numbers": [
+    7
+   ],
+   "text": "While the innocent fought for Edmond, his enemies quietly rejoiced. Danglars, relieved to see the young sailor removed from command, already dreamed of power within the company. “With Dantès gone, I can shape the future of the Pharaon as I please,” he thought. Fernand, meanwhile, turned his eyes to Mercédès. He visited her often, pretending to be her comfort. “I know you suffer,” he told her softly. “But Edmond is gone. They will not free him. You must not waste your youth in waiting.” But Mercédès shook her head, her eyes filled with fire. “I belong to Edmond. Until the day he returns, I will not listen to another.” Her loyalty stabbed Fernand with pain, but also fed his anger. “Then let him rot in the Château d’If,” he muttered to himself. “One day you will have no choice but to turn to me.”",
+   "ar_eg": "وبينما البريء كان بيحارب عشان إدموند، أعداؤه كانوا بيفرحوا في هدوء. دنجلار، اللي ارتاح لما شاف البحّار الشاب بعيد عن القيادة، كان خلاص بيحلم بالسلطة في الشركة. فكر: «وبعد ما دانتيس مشي، أقدر أشكّل مستقبل فاراو زي ما أنا عايز». أما فرناند فحوّل عينيه لميرسيديس. كان يزورها كتير، بيتظاهر إنه بيواسيها. قال لها بصوت ناعم: «أنا عارف إنك بتتعبي. بس إدموند خلص. مش هيطلقوه. ماتضيّعيش شبابك في الاستنى». لكن ميرسيديس هزّت راسها وعينيها مليانة نار. «أنا لإدموند. ليوم ما يرجع، مش هسمع لحد تاني». وفاؤها طعن فرناند بوجع، لكنه كمان زوّد غضبه. تمتم لنفسه: «خلّيه يعفّن في شاتو ديف. يوم من الأيام مش هيكون قدامك غير إنك تلجأي ليّا»."
+  },
+  {
+   "id": "C3-16",
+   "chapter": 3,
+   "heading": "Life Behind Bars",
+   "printed_pages": "21-22",
+   "words": 251,
+   "scene_numbers": [
+    8,
+    9
+   ],
+   "text": "In the Château d’If, Edmond experienced the slow death of hope. The prison was a fortress of stone, standing on a lonely island, its windows barred and its corridors damp with sea air. When Edmond first arrived, he begged for mercy. “There is a mistake,” he cried to the jailer. “I am innocent!” The jailer laughed cruelly. “All here say the same, young man. Yet they remain.” Edmond was dragged through a long corridor lit only by torches. The smell of salt and mildew clung to the air. Guards mocked him as they pushed him into a narrow cell with a straw bed, a broken jug for water, and walls damp with cold. “This is your palace, captain,” one guard sneered. Edmond’s heart sank. The word “captain,” once a promise of honor, now sounded like an insult. He collapsed on the straw, covering his face with his hands. In a single day he had lost his freedom, his father, his love, and his future. He cried out to the heavens, “Why am I here? What crime have I committed?” But the stones gave no answer. Days passed into weeks, weeks into months. Edmond’s youthful energy drained away, replaced by despair. He counted the stones in his cell, traced patterns in the cracks of the wall, and listened endlessly to the sea pounding against the rocks outside. At times he shouted his innocence into the darkness, but no one listened. His only visitors were the guards who brought him bread and water.",
+   "ar_eg": "في شاتو ديف، إدموند عاش الموت البطيء للأمل. السجن كان قلعة حجر، واقفة على جزيرة وحيدة، شبابيكها مقضبة وممراتها مبلولة من هوى البحر. أول ما وصل، ترجّى الرحمة. صرخ للسجّان: «فيه غلطة! أنا بريء!» فضحك السجّان ببرودة: «كل اللي هنا بيقولوا كده يا شاب. ومع ذلك بيفضلوا». إدموند اتسحب في ممر طويل، مش منوّر غير بالمشاعل. ريحة الملح والعفن كانت متعلقة في الهوا. الحراس سخروا منه وهما بيزقّوه في زنزانة ضيقة، فيها فرشة قش، وقرقورة مكسورة للمية، وحيطان مبلولة بالبرد. واحد منهم قال بسخرية: «ده قصرك يا قبطان». قلب إدموند غرق. كلمة «قبطان»، اللي كانت وعد بالشرف، بقت بتسمع كإهانة. اتلوى على القش وغطى وشه بإيديه. في يوم واحد خسر حريته، وأبوه، وحبه، ومستقبله. صرخ للسماء: «أنا هنا ليه؟ عملت إيه؟» لكن الحجر مردّش. الأيام بقت أسابيع، والأسابيع بقت شهور. طاقة إدموند الشابة نشفت، وحلّ اليأس مكانها. كان بيعدّ حجر الزنزانة، ويرسم خطوط على شقوق الحيط، ويسمع البحر وهو بيخبط في الصخر برة من غير ما يزهق. ساعات كان بيصرخ ببراءته في الضلمة، لكن مفيش حد يسمع. زواره الوحيدين كانوا الحراس اللي بيجيبوا العيش والمية."
+  },
+  {
+   "id": "C3-17",
+   "chapter": 3,
+   "heading": "The Suffering of His Father",
+   "printed_pages": "22",
+   "words": 93,
+   "scene_numbers": [
+    10
+   ],
+   "text": "Back in Marseille, Edmond’s father grew weaker each day. Without his son’s support, the old man fell into poverty and despair. He refused food, his only comfort the memory of Edmond’s voice. Morrel, kind-hearted and loyal, tried to help him, but grief was stronger than charity. “Your son is innocent,” Morrel told him. “I swear to you, I will not abandon him.” The old man squeezed his hand weakly. “Tell him… tell my Edmond… that I loved him.” Soon after, his frail heart gave out, and he died alone, whispering his son’s name.",
+   "ar_eg": "في مرسيليا، أبو إدموند بقى أضعف كل يوم. من غير سند ابنه، الراجل الكبير وقع في الفقر واليأس. رفض الأكل، وماكانش بيسلّيه غير ذكرى صوت إدموند. موريل، الطيب والوفي، حاول يساعده، لكن الحزن كان أقوى من أي مساعدة. قال له موريل: «ابنك بريء. أقسم لك، مش هسيبه». فشاركه الراجل الكبير على إيده بضعف. «قول له… قول لإدموند… إني كنت بحبه». وبعدها بشوية، قلبه الضعيف وقف، ومات لوحده وهو بيهمس باسم ابنه."
+  },
+  {
+   "id": "C3-18",
+   "chapter": 3,
+   "heading": "Mercédès’s Despair",
+   "printed_pages": "24",
+   "words": 72,
+   "scene_numbers": [
+    11
+   ],
+   "text": "For Mercédès, each day without Edmond was torture. She waited at the shore, gazing at the island prison across the water, as if her eyes could pierce the walls and reach him. She prayed constantly for his return, refusing every suggestion that she should forget him. Her beauty and loyalty only increased Fernand’s obsession. He promised himself that if Edmond never returned, Mercédès would one day be his, no matter the cost.",
+   "ar_eg": "بالنسبة لميرسيديس، كل يوم من غير إدموند كان عذاب. كانت تستنى على الشط، وتبص على جزيرة السجن اللي في الناحية التانية، كأن عينيها تقدروا يعدّوا الحيطة ويوصلوه. كانت تدعي على طول إنه يرجع، وترفض أي كلام إنها تنساه. جمالها ووفاؤها زوّدوا هوس فرناند. وعد نفسه إن إدموند لو ما رجعش، ميرسيديس هتبقى له يوم من الأيام، مهما كان الثمن."
+  },
+  {
+   "id": "C3-19",
+   "chapter": 3,
+   "heading": "Ville fort’s Ambition",
+   "printed_pages": "24",
+   "words": 60,
+   "scene_numbers": [
+    12
+   ],
+   "text": "Meanwhile, Gérard de Ville fort enjoyed the rewards of his betrayal. By sending Edmond to prison and destroying the letter, he had secured his position with the royalists. He was praised for his vigilance, promoted for his loyalty, and prepared for marriage into a powerful family. Yet sometimes, late at night, he dreamed of Edmond’s face— honest, confused, and pleading.",
+   "ar_eg": "وفي نفس الوقت، جيرار دي فيلفور كان بيستمتع بمكاسب خيانته. بإرساله إدموند للسجن وحرقه للرسالة، أمّن مكانته عند الملكيين. اتمدح على يقظته، واترقّى على ولائه، واستعد يتجوز في عيلة قوية. ومع ذلك، ساعات في نص الليل، كان يحلم بوش إدموند: الصادق، المشوش، اللي بيترجّاه."
+  },
+  {
+   "id": "C4-20",
+   "chapter": 4,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "25",
+   "words": 77,
+   "scene_numbers": [
+    1
+   ],
+   "text": "The Château d’If stood like a dark sentinel in the middle of the sea. Its heavy walls rose from the rocks, defying both waves and storms. To sailors it was a dreaded sight, for they knew it as a place of despair, where prisoners disappeared into silence and rarely returned. For Edmond Dantès, this fortress became his world. The iron gates had swallowed him, and now only damp stone and the sound of the sea surrounded him.",
+   "ar_eg": "شاتو ديف كانت واقفة زي حارس غامق في وسط البحر. حيطانها التقيلة طالعة من الصخر، بتتحدى الأمواج والعواصف. كانت منظر مرعب للبحّارة، لأنهم عارفينها مكان يأس، المساجين فيه بيختفوا في السكوت وقليل اللي بيرجعوا. أما لإدموند دانتيس، القلعة دي بقت دنيته كلها. الأبواب الحديدية بلعته، ودلوقتي مفيش حواليه غير حجر مبلول وصوت البحر."
+  },
+  {
+   "id": "C4-21",
+   "chapter": 4,
+   "heading": "Days Without Hope",
+   "printed_pages": "25-26",
+   "words": 157,
+   "scene_numbers": [
+    2,
+    3
+   ],
+   "text": "Time lost its meaning inside the prison. Day and night blended together, marked only by the arrival of stale bread and dirty water. Edmond counted the stones in his cell, traced the cracks with his fingers, and tried to measure time by the thin ray of light that slipped through the tiny window high above. At first, he dreamed of rescue. He imagined that Monsieur Morrel would save him, that Mercédès would plead for him, that Ville fort would confess his mistake. But weeks turned into months, and no one came. The silence of the prison began to crush his spirit. He shouted his innocence until his voice broke, but the guards only laughed. Sometimes they answered with cruel jokes: “Yes, yes, everyone here is innocent!” Hunger gnawed at him, loneliness consumed him, and despair whispered dark thoughts into his ear. “Perhaps it is better to die,” he told himself. He considered starving himself, ending his pain.",
+   "ar_eg": "الوقت فقد معناه جوه السجن. النهار والليل اتلخبطوا، ومفيش حاجة بتعدّهم غير وصول العيش الناشف والمية الوسخة. إدموند كان بيعدّ حجر الزنزانة، ويتابع الشقوق بصوابعه، ويحاول يقيس الوقت بشعاع ضوء رفيع بيعدّي من الشباك الصغير العالي. في الأول، كان بيحلم بالإنقاذ. كان يتخيل إن السيد موريل هينقذه، وإن ميرسيديس هتترجّى عشانه، وإن فيلفور هيعترف بغلطته. لكن الأسابيع بقت شهور، ومحدش جه. سكوت السجن بدأ يسحق روحه. كان بيصرخ ببراءته لحد ما صوته يبحّ، والحراس يضحكوا. ساعات كانوا يردوا بنكت قاسية: «أيوه أيوه، كل اللي هنا بريء!» الجوع كان بيعصّره، والوحدة كانت بتاكله، واليأس كان بيهمّس له بأفكار سودة. قال لنفسه: «يمكن الموت أرحم». فكّر إنه يمتنع عن الأكل ويخلّص على وجعه."
+  },
+  {
+   "id": "C4-22",
+   "chapter": 4,
+   "heading": "A Flicker of Life",
+   "printed_pages": "26",
+   "words": 99,
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "text": "One evening, as Edmond lay in hopeless silence, he heard it again: a faint, steady scratching sound. It seemed to come from beneath the floor, like claws against stone. At first, he thought it was rats, but the rhythm was too deliberate. Edmond pressed his ear to the floor. The sound grew clearer. Someone was digging. His heart leapt. He tapped lightly on the stone with a piece of broken jug. The scratching stopped, then resumed more quickly, as if in answer. Edmond cried out with joy. He was not alone! From that moment, hope returned to his soul.",
+   "ar_eg": "في مسا من المساوات، وإدموند ملقى في سكوت من غير أمل، سمعها تاني: صوت حكّ خفيف ومنتظم. كان جاي من تحت الأرض، زي مخالب على الحجر. في الأول افتكر إنه فئران، بس الإيقاع كان مدروس أكتر من كده. إدموند حط ودنه على الأرض. الصوت بقى أوضح. حد كان بيحفر. قلبه نطّ. خبط خبطه خفيفة على الحجر بقطعة من القرقورة المكسورة. الحكّ وقف، وبعدين رجع أسرع، كأنه بيردّ. إدموند صرخ من الفرح. هو مش لوحده! من اللحظة دي، الأمل رجع لروحه."
+  },
+  {
+   "id": "C4-23",
+   "chapter": 4,
+   "heading": "The Neighbor",
+   "printed_pages": "26",
+   "words": 116,
+   "scene_numbers": [
+    6,
+    7
+   ],
+   "text": "Night after night, Edmond listened to the mysterious digging. Slowly, patiently, he began to loosen the stones in his own cell to help. He tore at the walls with his bare hands, using iron nails from his bed as tools. His fingers bled, but he felt alive again. After weeks of effort, a small tunnel opened, and through the dust and darkness Edmond saw another human face. It was lined with age and wisdom, the eyes bright with intelligence. “Who are you?” Edmond whispered. “I am Abbé Faria,” the man replied in a low voice. “A prisoner, like you.” The two men reached out their hands and clasped them tightly. In that moment, Edmond felt reborn.",
+   "ar_eg": "ليلة ورا ليلة، إدموند كان بيسمع الحفر الغامض. بهدوء وصبر، بدأ يرخي حجر الزنزانة بتاعته عشان يساعد. كان بيشد الحيط بإيديه على الفاضي، وبيسخدم مسامير حديد من سريره كأدوات. صوابعه كانت بتدمّي، لكنه حسّ إنه رجع للحياة. بعد أسابيع من التعب، نفق صغير اتفتح، ومن وسط التراب والضلمة، إدموند شاف وش إنسان تاني. وش فيه خطوط السن والحكمة، وعينين لامعين بالذكاء. همس إدموند: «إنت مين؟» فرد الراجل بصوت واطي: «أنا الأب فاريا. مسجون زيك». مدّوا إيديهم لبعض وقبضوها بقوة. في اللحظة دي، إدموند حسّ إنه اتولد من جديد."
+  },
+  {
+   "id": "C4-24",
+   "chapter": 4,
+   "heading": "Abbé Faria",
+   "printed_pages": "28",
+   "words": 230,
+   "scene_numbers": [
+    8
+   ],
+   "text": "The old man explained how he had spent years trying to dig an escape tunnel. He had miscalculated and arrived at Edmond’s cell instead of the outer wall. Yet he did not regret it, for now he had a companion. Abbé Faria had been imprisoned for political reasons. He had served princes, kings, and ministers, but his intelligence made him dangerous to powerful enemies. Yet instead of losing hope, the priest had turned his prison into a school. He had written books in his memory, solved problems in his head, and taught himself new sciences by sheer thought. “You see, my son,” he told Edmond, “a man may lose his freedom, but he must never lose his mind. That is the true prison.” Edmond listened with awe. He had been a sailor, skilled at reading the winds and the waves, but untrained in books. Now, locked in darkness, he found a teacher who could open doors in his mind wider than the ocean itself. Edmond’s heart filled with gratitude. “I thought I would die alone. You have saved me.” The abbé smiled kindly. “No, my son. Perhaps it is you who will save me. Together, we may yet find freedom.” Day after day, the two prisoners widened the passage, crawling through to spend hours together. The guards suspected nothing, for Edmond and the abbé were careful to hide their work.",
+   "ar_eg": "الراجل الكبير شرح له إزاي قضى سنين بيحاول يحفر نفق للهروب. حسب غلط، ووصل لزنزانة إدموند بدل الحيطة اللي برة. ومع ذلك ما ندمش، لأنه دلوقتي عنده رفيق. الأب فاريا كان مسجون لأسباب سياسية. خدم أمراء وملوك ووزرا، لكن ذكاءه خلّاه خطر على أعداء أقوياء. ومع ذلك، بدل ما يفقد الأمل، حوّل سجنه لمدرسة. كتب كتب في ذاكرته، وحل مسائل في دماغه، وعلّم نفسه علوم جديدة بالتفكير لوحده. قال لإدموند: «شوف يا ابني، الراجل ممكن يخسر حريته، بس عمره ما يخسر عقله. ده السجن الحقيقي». إدموند كان بيسمع بذهول. كان بحّار شاطر في قراية الريح والأمواج، بس مايعرفش حاجة في الكتب. ودلوقتي، مقفول في الضلمة، لقى مدرّس يقدر يفتح له أبواب في عقله أوسع من المحيط نفسه. قلب إدموند اتملى شكر. «كنت فاكر إني هموت لوحدي. إنت أنقذتني». فابتسم الأب بحنية: «لأ يا ابني. يمكن إنت اللي هتنقذني. مع بعض، يمكن نلاقي الحرية». يوم ورا يوم، المسجونين وسّعوا الممر، وكانوا بيزحفوا له عشان يقعدوا ساعات مع بعض. الحراس ما شكّوش، لأن إدموند والأب كانوا حريصين يخفوا شغلهم."
+  },
+  {
+   "id": "C4-25",
+   "chapter": 4,
+   "heading": "Lessons in the Darkness",
+   "printed_pages": "28-29",
+   "words": 119,
+   "scene_numbers": [
+    9
+   ],
+   "text": "More than freedom, Abbé Faria gave Edmond something greater: knowledge. The old man was a priest and a scholar, fluent in languages, skilled in mathematics, history, and philosophy. He had studied politics, science, and human nature. And now, in the silence of the prison, he shared his wisdom with Edmond. “Since we cannot live free,” the abbé said, “let us at least live usefully. Each day, I will teach, and you will learn.” So Edmond became his student. He learned Italian, English, and even some Arabic. He studied history and geography, science and strategy. His mind, once simple and youthful, grew sharp and disciplined. “I entered this prison a sailor,” Edmond thought, “but I will leave it a scholar.”",
+   "ar_eg": "أكتر من الحرية، الأب فاريا إدى إدموند حاجة أكبر: العلم. الراجل الكبير كان كاهن وعالم، بيتكلم لغات، وشاطر في الرياضة والتاريخ والفلسفة. كان درس السياسة والعلوم وطبيعة البشر. ودلوقتي، في سكوت السجن، كان بيشارك إدموند حكمته. قال الأب: «بما إننا مش قادرين نعيش أحرار، خلينا على الأقل نعيش بنفع. كل يوم هدرّس، وإنت هتتعلم». فبقى إدموند تلميذه. اتعلم إيطالي وإنجليزي وشوية عربي كمان. درس التاريخ والجغرافيا والعلوم والخطط. عقله، اللي كان بسيط وشاب، بقى حاد ومنظّم. إدموند فكر: «دخلت السجن ده بحّار، وهخرج منه عالم»."
+  },
+  {
+   "id": "C4-26",
+   "chapter": 4,
+   "heading": "The Story of the Treasure",
+   "printed_pages": "29",
+   "words": 152,
+   "scene_numbers": [
+    10
+   ],
+   "text": "One night, as the two men whispered in the tunnel, the abbé grew serious. “There is something more, Edmond, something I have never told another soul. If fate wills it, this secret may one day save you.” He leaned close and revealed the story of a vast treasure hidden on the island of Monte Cristo. He told of a map, of riches beyond imagination—gold, jewels, and priceless artifacts, concealed long ago by the Spada family. At first, Edmond thought it was a dream. “Such a fortune cannot be real.” The abbé smiled. “I assure you, it is real. And if ever you escape this prison, the treasure shall be yours. Promise me that you will use it wisely, not for greed, but for justice.” Edmond’s heart burned. For the first time since his arrest, he saw a future—not as a broken prisoner, but as a man with power to change his fate.",
+   "ar_eg": "في ليلة، وهما بيتهامسوا في النفق، الأب بقى جدي. «فيه حاجة تانية يا إدموند، حاجة عمري ما قلتلها لحد. لو القدر أراد، السر ده ممكن ينقذك يوم من الأيام». قرّب وقال له حكاية كنز ضخم مدفون في جزيرة مونت كريستو. حكاه عن خريطة، وثروة أكبر من الخيال: ذهب وجواهر وحاجات مالهاش تمن، خبّتها عيلة سبادا من زمان. في الأول، إدموند افتكر إنه حلم. «ثروة زي دي مش ممكن تكون حقيقية». فابتسم الأب: «أؤكد لك إنها حقيقية. ولو هربت من السجن ده يوم، الكنز هيبقى بتاعك. اوعدني إنك تستخدمه بحكمة، مش للطمع، للعدالة». قلب إدموند ولّع. لأول مرة من ساعة القبض عليه، شاف مستقبل، مش كسجين مكسور، لكن كراجل عنده قوة يغيّر بيها قدره."
+  },
+  {
+   "id": "C4-27",
+   "chapter": 4,
+   "heading": "Sickness and Despair",
+   "printed_pages": "31",
+   "words": 79,
+   "scene_numbers": [
+    11
+   ],
+   "text": "The abbé suffered from terrible seizures, violent fits that shook his body and left him weak for days. He knew his time was short. “My dear Edmond,” he whispered during one of these attacks, “if I die before we escape, the secret of the treasure is yours. Here, I have drawn the map. Take it. Remember Monte Cristo.” Edmond held his hand firmly. “No, father. You will live. Together we shall escape.” But in his heart he feared otherwise.",
+   "ar_eg": "الأب كان بيتعب من نوبات صرع رهيبة، بتخبّط جسمه وتسيبله ضعف لأيام. كان عارف إن وقته قصير. في واحدة من النوبات دي، همس: «إدموند حبيبي، لو مت قبل ما نهرب، سر الكنز بتاعك. خد، أنا رسمت الخريطة. خدها. افتكر مونت كريستو». فمسك إدموند إيده بقوة. «لأ يا أبي. إنت هتعيش. هنهرس مع بعض». لكن في قلبه كان خايف من العكس."
+  },
+  {
+   "id": "C5-28",
+   "chapter": 5,
+   "heading": "Lessons in the Cell",
+   "printed_pages": "32",
+   "words": 157,
+   "scene_numbers": [
+    1
+   ],
+   "text": "The days passed quickly now. Each time the guards left, Edmond crawled through the hidden tunnel to the abbé’s cell, where the old priest gave him lessons. They began with languages. The abbé taught him Italian, English, and Spanish. He showed him how to read and write better French, and even taught him Latin. Edmond repeated words until he could speak with fluency. Then came history and geography. Faria traced maps of Europe on the dusty floor, explaining how nations rose and fell. He spoke of Rome, Greece, and the empires of the past. Edmond’s imagination soared; though his body was trapped, his mind traveled across continents and centuries. Mathematics followed—numbers, geometry, and astronomy. Edmond learned how to measure the stars, how to calculate distances, how to reason with logic. “You see,” said the abbé, “knowledge is power. If you escape this place, you will not be only a free man, but a man armed with wisdom.”",
+   "ar_eg": "الأيام بقت بتعدّي بسرعة. كل مرة الحراس يمشوا، إدموند كان بيزحف في النفق المخفي لزنزانة الأب، وهناك الكاهن الكبير كان بيديله دروس. بدأوا باللغات. علّمه إيطالي وإنجليزي وإسباني. ورّاه إزاي يقرا ويكتب فرنساوي أحسن، وعلّمه لاتيني كمان. إدموند كان بيكرر الكلمات لحد ما بقى بيتكلم بطلاقة. وبعدها جاء التاريخ والجغرافيا. فاريا كان بيرسم خرائط أوروبا على الأرض المتربة، ويشرح إزاي الأمم قامت ووقعت. حكاه عن روما واليونان وإمبراطوريات زمان. خيال إدموند طار؛ جسمه كان مسجون، لكن عقله كان بيسافر عبر القارات والقرون. وبعدها الرياضة: أرقام وهندسة وفلك. إدموند اتعلم يقيس النجوم، ويحسب المسافات، ويفكر بالمنطق. قال الأب: «شفت؟ العلم قوة. لو هربت من هنا، مش هتبقى راجل حر وبس، هتبقى راجل مسلّح بالحكمة»."
+  },
+  {
+   "id": "C5-29",
+   "chapter": 5,
+   "heading": "The Father He Never Had",
+   "printed_pages": "32-33",
+   "words": 82,
+   "scene_numbers": [
+    2
+   ],
+   "text": "More than lessons, Abbé Faria gave Edmond something he had lost: a father. “My poor father died alone while I was imprisoned,” Edmond once said with sorrow. The abbé placed a hand on his shoulder. “Then let me be your father now. God has sent us to each other in this place. You will be my son, and I will be your teacher.” From that moment, their bond deepened. Edmond found in the abbé not only knowledge, but love, patience, and guidance.",
+   "ar_eg": "أكتر من الدروس، الأب فاريا إدى إدموند حاجة كان خسرها: أب. إدموند قال مرة بحزن: «أبوي المسكين مات لوحده وأنا مسجون». فحط الأب إيده على كتفه: «خلّيني أبقى أبوك من دلوقتي. ربنا بعتنا لبعض في المكان ده. إنت هتبقى ابني، وأنا هبقى مدرّسك». من اللحظة دي، رابطة بينهم بقت أعمق. إدموند لقى في الأب مش علم بس، لكن حب وصبر وإرشاد."
+  },
+  {
+   "id": "C5-30",
+   "chapter": 5,
+   "heading": "The Mystery of His Betrayal",
+   "printed_pages": "33-34",
+   "words": 185,
+   "scene_numbers": [
+    3
+   ],
+   "text": "With Faria’s help, Edmond began to examine the events that had led to his imprisonment. The abbé listened carefully as Edmond recounted his arrest, Ville fort’s interrogation, and the mysterious letter. The old priest’s sharp mind connected the pieces. “Do you not see?” he said. “It was not chance. It was a plot. Danglars, who envied your promotion to captain, and Fernand, who desired Mercédès, worked together to destroy you. Ville fort, fearing the letter would expose his own father’s politics, silenced you. Each man had something to gain from your ruin.” Edmond’s eyes widened. Until now, he had thought it was just a mistake. But hearing the priest’s explanation, he understood the truth: he had been betrayed. His heart burned with anger, but the abbé placed a firm hand on his arm. “Do not let hatred consume you, my son. Knowledge and patience are stronger than rage. One day, justice will come, but it must be guided by wisdom.” The abbé smiled. “Because I see in you a good heart. You were betrayed, yet you remain noble. God has chosen you for this destiny.”",
+   "ar_eg": "بمساعدة فاريا، إدموند بدأ يراجع الأحداث اللي وصلته للسجن. الأب سمع بتركيز وإدموند بيحكي القبض عليه، وتحقيق فيلفور، والرسالة الغامضة. عقل الكاهن الحاد ربط الخيوط. قال: «مش شايف؟ ماكانش صدفة. كانت مؤامرة. دنجلار، اللي حسد ترقيتك لقبطان، وفرناند، اللي عايز ميرسيديس، اشتغلوا مع بعض عشان يدمروك. وفيلفور، خايف الرسالة تفضح سياسة أبوه، سكّتك. كل واحد فيهم كان له مصلحة في خرابك». عنين إدموند اتفتحوا. لحد دلوقتي كان فاكر إنها مجرد غلطة. لكن لما سمع شرح الكاهن، فهم الحقيقة: حد خانه. قلبه ولّع غضب، لكن الأب حط إيده بحسم على دراعه: «متخلّيش الكراهية تاكلك يا ابني. العلم والصبر أقوى من الغضب. يوم من الأيام العدالة هتيجي، بس لازم الحكمة تقودها». وابتسم الأب: «لأني شايف فيك قلب طيب. حد خانك، ومع ذلك إنت لسه نبيل. ربنا اختارك للمصير ده»."
+  },
+  {
+   "id": "C5-31",
+   "chapter": 5,
+   "heading": "The Priest’s Illness",
+   "printed_pages": "34",
+   "words": 110,
+   "scene_numbers": [
+    4
+   ],
+   "text": "But even as hope grew, Edmond noticed the abbé’s health fading. Terrible fits seized him, leaving him pale and trembling. His strength weakened, and though he smiled bravely, Edmond saw fear in his eyes. “Do not be afraid,” Edmond said. “I will care for you as you cared for me.” The priest shook his head gently. “No, my son. My time will soon end. But your life is just beginning. You must prepare for freedom, and for the treasure.” He gave Edmond a small piece of parchment, carefully hidden in the lining of his clothes. On it was the secret map of Monte Cristo. Edmond pressed it to his heart.",
+   "ar_eg": "لكن مع إن الأمل كبر، إدموند لاحظ إن صحة الأب بتضعف. نوبات رهيبة كانت بتيجي له، وتسيبله شاحب وبيرتجف. قوته كانت بتقل، ومع إنه كان بيبتسم بشجاعة، إدموند كان شايف الخوف في عينيه. قال إدموند: «متخافش. أنا هخاف عليك زي ما إنت خفت عليّ». فهزّ الكاهن راسه بلطف: «لأ يا ابني. وقتي هخلص قريب. لكن حياتك لسه بتبدأ. لازم تستعد للحرية، وللكنز». إداله قطعة رق صغيرة، كانت مخبية بحرص في بطانة هدومه. عليها خريطة مونت كريستو السرية. إدموند ضغطها على قلبه."
+  },
+  {
+   "id": "C5-32",
+   "chapter": 5,
+   "heading": "The Escape Plan",
+   "printed_pages": "34-35",
+   "words": 91,
+   "scene_numbers": [
+    5
+   ],
+   "text": "Together they continued to dig. The tunnel grew longer, reaching toward the sea. They planned to escape side by side, swimming to the shore, then sailing away. But one night, as they worked, the abbé collapsed, gasping for breath. Edmond lifted him in his arms, but the priest’s face was pale and his voice weak. “My dear Edmond,” he whispered, “if I die, promise me that you will not give in to despair. Live, escape, and use the treasure for justice, not for vengeance alone.” Edmond wept, but swore the promise.",
+   "ar_eg": "مع بعض كمّلوا الحفر. النفق بقى أطول، ووصل ناحية البحر. خططوا يهربوا جنب بعض، ويعوموا للشط، وبعدين يبحرورا بعيد. لكن في ليلة، وهما بيشتغلوا، الأب وقع وهو بيلهث. إدموند شاله في دراعاته، لكن وش الكاهن كان شاحب وصوته ضعيف. همس: «إدموند حبيبي، لو مت، اوعدني إنك مش هتسيب نفسك لليأس. عيش، اهرب، واستخدم الكنز للعدالة، مش للانتقام لوحده». عيّط إدموند، لكنه أوفى بالوعد."
+  },
+  {
+   "id": "C5-33",
+   "chapter": 5,
+   "heading": "Wisdom That Remains",
+   "printed_pages": "35",
+   "words": 84,
+   "scene_numbers": [
+    6
+   ],
+   "text": "The abbé knew the end was near. In his final days, he spoke not of riches, but of wisdom. “Remember, my son,” he said, “true greatness is not in wealth, but in how you use it. The world is full of men who destroy, but few who build. Be among the builders. Forgive when you can, but punish when you must. Above all, never lose your soul in the fire of revenge.” Edmond listened carefully, memorizing each word as if it were sacred scripture.",
+   "ar_eg": "الأب كان عارف إن النهاية قرّبت. في أيامه الأخيرة، ماكانش بيتكلم عن الثروة، لكن عن الحكمة. قال: «افتكر يا ابني، العظمة الحقيقية مش في الفلوس، لكن في إزاي تستخدمها. الدنيا مليانة ناس بتدمّر، وقليلين اللي بيبنوا. خلّيك واحد من البنّايين. سامح لما تقدر، وعاقب لما لازم. وفوق كل حاجة، عمرك ما تخسر روحك في نار الانتقام». إدموند كان بيسمع بتركيز، وبيسجّل كل كلمة كأنها كلام مقدّس."
+  },
+  {
+   "id": "C5-34",
+   "chapter": 5,
+   "heading": "The Final Gift",
+   "printed_pages": "35",
+   "words": 91,
+   "scene_numbers": [
+    7
+   ],
+   "text": "At last, one quiet evening, Abbé Faria closed his eyes for the last time. His hand rested in Edmond’s, his face peaceful. Edmond knelt by his side, his heart breaking. “Father, teacher, friend—what will I do without you?” Yet even in death, the old priest’s presence remained. His lessons, his love, and his secret had transformed Edmond from a simple sailor into a man of learning, purpose, and destiny. Edmond wiped his tears, clutching the map of Monte Cristo. “I will escape. I will live. And I will honor your name.”",
+   "ar_eg": "وأخيرًا، في مسا هادي، الأب فاريا قفل عينيه لآخر مرة. إيده كانت في إيد إدموند، ووشه هادي. إدموند ركع جنبه وقلبه بيتكسر: «يا أبي، يا مدرّسي، يا صاحبي… هعمل إيه من غيرك؟» لكن حتى بعد الموت، حضور الكاهن فضل. دروسه وحبه وسره غيّروا إدموند من بحّار بسيط لراجل علم وهدف ومصير. إدموند مسح دموعه وهو ماسك خريطة مونت كريستو: «ههرب. هعيش. وهكرّم اسمك»."
+  },
+  {
+   "id": "C6-35",
+   "chapter": 6,
+   "heading": "(chapter opening, no heading)",
+   "printed_pages": "36",
+   "words": 67,
+   "scene_numbers": [],
+   "text": "Edmond Dantès had lost his only friend. The death of Abbé Faria left him in deep sorrow. The priest had been his teacher, his father, and the light in his long years of darkness. But along with grief, Edmond felt a new power rising in his heart—a sense of duty, hope, and determination. The priest had given him more than knowledge; he had given him a future.",
+   "ar_eg": "إدموند دانتيس خسر صاحبه الوحيد. موت الأب فاريا سيبه في حزن عميق. الكاهن كان مدرّسه، وأبوه، والنور في سنين الضلمة الطويلة. لكن مع الحزن، إدموند حسّ بقوة جديدة بتقوم في قلبه: إحساس بالواجب، وأمل، وإصرار. الكاهن إداله أكتر من علم؛ إداله مستقبل."
+  },
+  {
+   "id": "C6-36",
+   "chapter": 6,
+   "heading": "Alone with a Secret",
+   "printed_pages": "36",
+   "words": 159,
+   "scene_numbers": [],
+   "text": "For several days, Edmond sat in silence in his cell, holding the small parchment the abbé had left him. On it were strange symbols and words, which described the hiding place of a great treasure buried on the island of Monte Cristo. Each time he read the paper, his mind filled with visions: mountains of gold, bags of silver, boxes of jewels, rare statues, and crowns once worn by princes. The treasure of the Spada family was said to be beyond measure. At first, Edmond thought it was a dream, too fantastic to be real. But the abbé was never a liar or a fool. If he had spoken of the treasure, then it truly existed. And if it existed, Edmond swore he would find it. “This treasure,” he whispered to himself in the darkness, “is not for greed. It is the tool given to me by God. With it, I shall reward the good and punish the guilty.”",
+   "ar_eg": "لأيام، إدموند قعد ساكت في زنزانته، ماسك الرق الصغير اللي سيبه الأب. عليه رموز وكلمات غريبة، بتوصف مكان كنز كبير مدفون في جزيرة مونت كريستو. كل مرة كان يقرا الورقة، دماغه تتملى صور: جبال ذهب، وأكياس فضة، وصناديق جواهر، وتماثيل نادرة، وتيجان كان الملوك لبسوها. كنز عيلة سبادا كانوا بيقولوا عليه مالوش قياس. في الأول، إدموند افتكر إنه حلم، خيال أكبر من إنه يبقى حقيقي. لكن الأب عمره ما كان كدّاب ولا أهبل. لو كان قال على كنز، يبقى فعلًا موجود. ولو موجود، إدموند أقسم إنه هيلاقيه. همس لنفسه في الضلمة: «الكنز ده مش للطمع. ده أداة ربنا إداني. بيه هكافئ الطيبين وأعاقب المذنبين»."
+  },
+  {
+   "id": "C6-37",
+   "chapter": 6,
+   "heading": "The Priest’s Last Lesson",
+   "printed_pages": "37",
+   "words": 75,
+   "scene_numbers": [],
+   "text": "Edmond remembered the old priest’s final words: “Do not let hatred consume you. Use the treasure for justice, not for vengeance alone.” He repeated those words often, as if they were a prayer. Yet in his heart, anger burned like a hidden fire. Danglars, Fernand, Ville fort—those names echoed in his mind. Each man had stolen his youth, his love, and his freedom. But Edmond forced himself to wait. First escape. Then treasure. Then justice.",
+   "ar_eg": "إدموند افتكر آخر كلام الكاهن: «متخلّيش الكراهية تاكلك. استخدم الكنز للعدالة، مش للانتقام لوحده». كان بيكرر الكلام ده كتير، كأنه دعاء. ومع ذلك، الغضب كان بيولّع في قلبه زي نار مخبية. دنجلار، فرناند، فيلفور… الأسماء دي كانت بتتردد في دماغه. كل واحد فيهم سرق شبابه وحبه وحريته. لكن إدموند أجبر نفسه يستنى. الأول الهروب. وبعدين الكنز. وبعدين العدالة."
+  },
+  {
+   "id": "C6-38",
+   "chapter": 6,
+   "heading": "The Plan to Escape",
+   "printed_pages": "37",
+   "words": 176,
+   "scene_numbers": [
+    "5-08"
+   ],
+   "text": "The death of Abbé Faria gave Edmond an unexpected opportunity. One morning, as the guards carried food into his cell, he heard them speak in low voices. “The old priest is dead,” one said. “We’ll sew him into a sack tonight and throw him into the sea.” Edmond’s heart jumped. If the guards carried away a sack, perhaps he could take the abbé’s place. In the darkness of night, no one would notice until it was too late. That evening, when the guards left, Edmond acted quickly. He dug into the priest’s cell, found the body, and kissed his forehead one last time. Then, with trembling hands, Edmond laid the body in his own bed and covered it. Next, he slipped into the sack meant for the dead. He tied the rope from inside as best as he could, holding a sharp piece of iron in his hand to cut it later. His heart beat wildly. If the plan failed, he would be thrown alive into the sea and drowned. But if it succeeded, freedom awaited.",
+   "ar_eg": "موت الأب فاريا إدى إدموند فرصة ماكانتش في الحسبان. في صباح، والحراس بيجيبوا الأكل لزنزانته، سمعه بيتكلموا بصوت واطي. قال واحد: «الكاهن الكبير مات. هنخيطه في خيشة الليلة ونرميه في البحر». قلب إدموند نطّ. لو الحراس خدوا خيشة، يمكن ياخد مكان الأب. في ضلمة الليل، محدش هيلاحظ لحد ما يبقى الوقت اتأخر. في المسا، لما الحراس مشيوا، إدموند اتحرك بسرعة. حفر لزنزانة الكاهن، لقى الجسم، وباس جبينه لآخر مرة. وبعدين، بإيدين بترجف، حطّ الجسم في سريره هو وغطّاه. وبعدها اتسلل في الخيشة اللي كانت مخصصة للميّت. ربط الحبل من جوه على قد ما قدر، وماسك في إيده قطعة حديد سنّانة عشان يقطع بيه بعدين. قلبه كان بيدق بعنف. لو الخطة فشلت، هيتّرمى حي في البحر ويغرق. لكن لو نجحت، الحرية مستنياه."
+  },
+  {
+   "id": "C6-39",
+   "chapter": 6,
+   "heading": "The Burial at Sea",
+   "printed_pages": "38",
+   "words": 145,
+   "scene_numbers": [
+    1,
+    2,
+    3
+   ],
+   "text": "Soon, two guards entered. Without checking, they lifted the heavy sack, carried it along the corridors, and climbed to the top of the fortress wall. Edmond felt the cold night air and heard the waves below. “Ready?” one guard asked. “Throw him!” said the other. The sack flew into the air, and Edmond plunged into the icy sea. The shock of water nearly made him scream, but he bit his lips. Weighted down by cannonballs tied to the sack, he began to sink fast. Desperate, he cut through the canvas with his iron piece, tore the rope, and swam upward with all his strength. At last, his head broke the surface. He filled his lungs with air and looked back. Behind him stood the black shadow of Château d’If, the prison of his nightmares. In front of him stretched the endless sea—his path to freedom.",
+   "ar_eg": "بعد شوية، دخل حارسين. من غير ما يبصوا، شالوا الخيشة التقيلة، ومشّوها في الممرات، وطلعوا بيها فوق سور القلعة. إدموند حسّ بهوا الليل البارد وسمع الأمواج تحت. سأل واحد: «جاهز؟» فرد التاني: «ارميه!» الخيشة طارت في الهوا، وإدموند غطس في بحر متجمد. صدمة المية كادت تخليه يصرخ، لكنه عضّ على شفايفه. وهو متقل بحجارة مدفع مربوطة في الخيشة، بدأ يغرق بسرعة. في يأس، قطع القماش بقطعة الحديد، ومزّق الحبل، وعام بقوته كلها لفوق. وأخيرًا، راسه طلع فوق المية. ملا رئته هوا وبص ورا. وراه كان واقف ظل شاتو ديف الأسود، سجن كوابيسه. وقدامه كان البحر اللي ملهوش آخر، طريقه للحرية."
+  },
+  {
+   "id": "C6-40",
+   "chapter": 6,
+   "heading": "A Sailor Once Again",
+   "printed_pages": "38",
+   "words": 110,
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "text": "Edmond swam all night, guided by the stars as he had done years before as a sailor. Exhausted, he reached a small deserted island. There he rested, half-dead but alive. The next morning, he saw a fishing boat passing. Using a piece of wood as a signal, he called out. The fishermen pulled him aboard. “Who are you?” they asked. “A poor sailor shipwrecked in the storm,” Edmond replied. It was not the full truth, but it saved him. From that day, Edmond returned to the sea under a false name. He worked with sailors, hiding his real identity, waiting for the chance to reach the island of Monte Cristo.",
+   "ar_eg": "إدموند عام طول الليل، والنجوم كانت بتدلّه زي ما كان بيعمل سنين زمان وهو بحّار. وهو مهدود، وصل لجزيرة صغيرة خالية. هناك ارتاح، نص ميّت لكن عايش. تاني يوم الصبح، شاف مركب صيد بيعدّي. استخدم قطعة خشب كإشارة ونادى. الصيادين شالوه معاهم. سألوه: «إنت مين؟» فرد: «بحّار غلبان غرق في العاصفة». ماكانش الحقيقة كلها، لكنها نجّته. من اليوم ده، إدموند رجع للبحر باسم مستعار. اشتغل مع بحّارة، مخبّي هويته الحقيقية، ومستني الفرصة عشان يوصل لجزيرة مونت كريستو."
+  },
+  {
+   "id": "C6-41",
+   "chapter": 6,
+   "heading": "Dreams of Monte Cristo",
+   "printed_pages": "39",
+   "words": 66,
+   "scene_numbers": [
+    6
+   ],
+   "text": "As the days turned into weeks, Edmond’s mind returned again and again to the treasure. He studied maps whenever he could, searching for the location of the mysterious island. He remembered every detail of the abbé’s story: the rock formations, the hidden cave, the chest buried deep underground. At night, while the other sailors slept, Edmond whispered to himself: “Monte Cristo… the key to my destiny.”",
+   "ar_eg": "والأيام بقت أسابيع، ودماغ إدموند كانت بترجع للكنز كل شوية. كان يدرس الخرايط كل ما يقدر، يدوّر على مكان الجزيرة الغامضة. كان فاكر كل تفصيلة في حكاية الأب: شكل الصخور، والكهف المخفي، والصندوق المدفون تحت الأرض. في الليل، والبحّارة نايمين، كان إدموند يهمس لنفسه: «مونت كريستو… مفتاح قدري»."
+  },
+  {
+   "id": "C6-42",
+   "chapter": 6,
+   "heading": "A Test of Patience",
+   "printed_pages": "39",
+   "words": 61,
+   "scene_numbers": [
+    7
+   ],
+   "text": "It was not easy to reach the island. Ships did not often pass there, and Edmond could not openly ask without raising suspicion. So he waited, sailing from port to port, gathering money and supplies. At last, luck came. A smuggler’s boat he had joined decided to land near Monte Cristo to hide goods. Edmond’s heart raced. The time had come.",
+   "ar_eg": "ماكانش سهل يوصل للجزيرة. المراكب ماكانتش بتعدّي هناك كتير، وإدموند ماكانش يقدر يسأل علنًا من غير ما يثير شك. فاستنى، وهو بيسافر من ميناء لميناء، ويجمع فلوس ومؤن. وأخيرًا، الحظ جه. مركب مهرّبين اشتغل معاهم قرّر يرسى قريب من مونت كريستو عشان يخبّي بضاعة. قلب إدموند جري. الوقت جه."
+  },
+  {
+   "id": "C6-43",
+   "chapter": 6,
+   "heading": "The Island of Rocks",
+   "printed_pages": "39",
+   "words": 104,
+   "scene_numbers": [
+    8
+   ],
+   "text": "Monte Cristo appeared on the horizon like a sharp tooth rising from the sea. Its cliffs were dark and steep, and no one lived there. To the sailors, it was a lonely, useless rock. To Edmond, it was paradise. When the others were busy unloading goods, Edmond pretended to hunt for rabbits. Carrying a pickaxe and supplies, he climbed the rocks to the secret spot described in the abbé’s papers. He searched for hours, comparing the signs: a hollow rock shaped like a cross, a small stream that ran dry in summer, a fig tree growing from stone. At last, he found the place.",
+   "ar_eg": "مونت كريستو ظهرت في الأفق زي سنّ حاد طالع من البحر. صخورها كانت غامقة وشديدة، ومحدش عايش فيها. بالنسبة للبحّارة، كانت صخرة وحيدة ومش نافعة. أما لإدموند، كانت جنة. ولما الباقيين كانوا مشغولين بتنزيل البضاعة، إدموند تظاهر إنه بيصطاد أرانب. وهو شايل فأس ومؤن، طلع الصخور للمكان السري اللي مكتوب في ورق الأب. دوّر ساعات، وهو بيقارن العلامات: صخرة مجوّفة على شكل صليب، وشريعة صغيرة بتنشف في الصيف، وشجرة تين طالعة من الحجر. وأخيرًا، لقى المكان."
+  },
+  {
+   "id": "C6-44",
+   "chapter": 6,
+   "heading": "The Hidden Chamber",
+   "printed_pages": "40",
+   "words": 95,
+   "scene_numbers": [
+    9
+   ],
+   "text": "Edmond’s hands trembled as he dug. The ground was hard, but his strength was fueled by hope. Soon, his pickaxe struck something solid. A wooden chest, bound with iron. With a cry, Edmond pulled it free. He broke the lock, lifted the lid—and gasped. Inside lay mountains of gold coins, silver bars, diamonds that sparkled like stars, rubies red as fire, emeralds green as the sea. Statues carved in marble, crowns decorated with jewels, and weapons made of shining steel filled the chest. It was more than treasure. It was a kingdom in a box.",
+   "ar_eg": "إيدين إدموند كانت بترجف وهو بيحفر. الأرض كانت قاسية، لكن قوته كانت شغالة بالأمل. بعد شوية، فأسه خبط في حاجة صلبة. صندوق خشب متقفل بالحديد. وبصرخة، إدموند شاله. كسر القفل، وفتح الغطا، وشهق. جواه كان فيه جبال من العملات الذهبية، وسبايك فضة، وألماس بيلمع زي النجوم، وياقوت أحمر زي النار، وزمرد أخضر زي البحر. تماثيل منحوتة في الرخام، وتيجان مرصّعة بالجواهر، وسلاح من صلب لامع كانوا مالّيين الصندوق. كان أكتر من كنز. كان مملكة في صندوق."
+  },
+  {
+   "id": "C6-45",
+   "chapter": 6,
+   "heading": "A New Man Is Born",
+   "printed_pages": "40",
+   "words": 110,
+   "scene_numbers": [
+    10
+   ],
+   "text": "For a long time, Edmond could only stare, blinded by the brightness of his fortune. Then he knelt and whispered: “Abbé Faria, your secret lives. I am free, and I will use this gift.” At that moment, Edmond Dantès the poor sailor died, and a new man was born—the Count of Monte Cristo. With this treasure, he would build a new identity, powerful and untouchable. He would reward those who had been kind, such as his faithful friend Morrel. And he would punish those who had destroyed his life. The sea had carried him from prison to freedom. The treasure of Monte Cristo would carry him from despair to destiny.",
+   "ar_eg": "لفترة طويلة، إدموند ماكانش قادر يعمل حاجة غير إنه يبص، وهو مبهور بلمعة ثروته. وبعدين ركع وهمس: «الأب فاريا، سرك عايش. أنا حر، وهستخدم الهدية دي». في اللحظة دي، إدموند دانتيس البحّار الغلبان مات، وراجل جديد اتولد: الكونت دي مونت كريستو. بالكنز ده، هيبني هوية جديدة، قوية ومحدش يقدر يمسّها. هيكافئ اللي كانوا طيبين معاه، زي صاحبه الوفي موريل. وهيعاقب اللي دمّروا حياته. البحر شاله من السجن للحرية. وكنز مونت كريستو هيشيله من اليأس للقدر."
+  },
+  {
+   "id": "C7-46",
+   "chapter": 7,
+   "heading": "A New Sailor",
+   "printed_pages": "3",
+   "book_scan_pages": "255-274",
+   "words": 117,
+   "text": "After escaping, Edmond worked on different ships under false names. He had the strong body of a sailor and the sharp mind of a leader, so no captain refused his help. He learned quickly, stayed quiet, and never spoke of his past. In those days, he was cautious. He was not yet ready to show himself to the world as Edmond Dantès. If people knew his name, Villefort the prosecutor, Danglars the jealous clerk, and Fernand the false friend might hear of his survival. They would try again to destroy him. So Edmond waited. He used his time at sea to collect information about ports, routes, and politics. Every new detail was a tool for his future.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch7-s01"
+   ],
+   "ar_eg": "بعد ما هرب، إدموند اشتغل على مراكب مختلفة بأسماء مستعارة. كان عنده جسم بحّار قوي وعقل قائد حاد، فمفيش قبطان رفض مساعدته. اتعلم بسرعة، وسكت، وعمره ما اتكلم عن ماضيه. في الأيام دي كان حذر. ماكانش جاهز لسه يورّي نفسه للعالم باسم إدموند دانتيس. لو الناس عرفوا اسمه، ممكن فيلفور المدّعي العام، ودنجلار الكاتب الحسود، وفرناند الصاحب الكدّاب يسمعوا إنه عايش. وكانوا هيحاولوا يدمروه تاني. فاستنى إدموند. واستغل وقته في البحر يجمع معلومات عن الموانئ والطرق والسياسة. كل تفصيلة جديدة كانت أداة لمستقبله."
+  },
+  {
+   "id": "C7-47",
+   "chapter": 7,
+   "heading": "The Smugglers",
+   "printed_pages": "4",
+   "book_scan_pages": "255-274",
+   "words": 102,
+   "text": "One evening, Edmond joined a group of smugglers sailing between Italy and Corsica. They carried secret goods and sold them without paying taxes. Life with them was dangerous but useful. He gained experience, courage, and, most importantly, freedom of movement. It was with these smugglers that he returned to the island of Monte Cristo. The men thought it was only a hiding place for their cargo. Edmond knew it was the key to his destiny. He pretended to be interested only in hunting on the rocky island. But when left alone, he dug deep and uncovered the treasure of the Spada family.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch7-s02"
+   ],
+   "ar_eg": "في مسا، إدموند انضم لجماعة مهرّبين بيبحروا بين إيطاليا وكورسيكا. كانوا شايلين بضايع سرية وبيبيعوها من غير ضرائب. الحياة معاهم كانت خطرة بس مفيدة. كسب خبرة وشجاعة، والأهم حرية الحركة. ومع المهرّبين دول رجع لجزيرة مونت كريستو. الرجالة افتكروا إنها مجرد مخبأ لبضاعتهم. أما إدموند فكان عارف إنها مفتاح قدره. تظاهر إنه مش مهتم غير بالصيد على الجزيرة الصخرية. لكن لما سابوه لوحده، حفر بعمق وكشف كنز عيلة سبادا."
+  },
+  {
+   "id": "C7-48",
+   "chapter": 7,
+   "heading": "The Treasure Transforms Him",
+   "printed_pages": "4",
+   "book_scan_pages": "255-274",
+   "words": 110,
+   "text": "Edmond could hardly believe his eyes when he opened the chest full of gold and jewels. The treasure was greater than his wildest dreams. Suddenly, he was no longer a poor sailor or an escaped prisoner. With such wealth, he could buy ships, houses, clothes, titles—even respect. He could create a new life, powerful and untouchable. He remembered Abbé Faria’s words: This treasure is yours. Use it wisely. Edmond swore that day to become someone new. Edmond Dantès was the name of a victim. Now, he would choose another name, one that no man could stain with lies. He whispered to himself: “I will be the Count of Monte Cristo.”",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch7-s03"
+   ],
+   "ar_eg": "إدموند كاد ما يصدّق عينيه لما فتح الصندوق المليان ذهب وجواهر. الكنز كان أكبر من أحلامه. وفجأة، ما بقاش بحّار غلبان ولا سجين هارب. بثروة زي دي، يقدر يشتري مراكب وبيوت وهدوم وألقاب، وحتى احترام. يقدر يخلق حياة جديدة، قوية ومحدش يقدر يمسّها. افتكر كلام الأب فاريا: الكنز ده بتاعك. استخدمه بحكمة. إدموند أقسم يومها إنه يبقى إنسان تاني. إدموند دانتيس كان اسم ضحية. أما دلوقتي، هيختار اسم تاني، اسم مفيش راجل يقدر يوسّخه بكدب. همس لنفسه: «هبقى الكونت دي مونت كريستو»."
+  },
+  {
+   "id": "C7-49",
+   "chapter": 7,
+   "heading": "Returning to Marseille",
+   "printed_pages": "4-5",
+   "book_scan_pages": "255-274",
+   "words": 186,
+   "text": "Before beginning his plans, Edmond felt the need to return to his old home in Marseille. He wanted to see with his own eyes what had happened during his years in prison. When he arrived, dressed as a simple sailor, he walked the streets of his youth. But nothing was the same. His father’s small house was closed, empty, and silent. The neighbors told him the truth: his poor father had died of hunger and sadness soon after Edmond’s arrest. Tears filled Edmond’s eyes. His heart burned with both grief and rage. They killed him as surely as if they had struck him with a knife, he thought. Then he asked about Mercédès, his beloved fiancée. The neighbors told him she had waited for a while, but believing Edmond was guilty or dead, she had married Fernand. Together, they had moved into a fine house. Fernand had become a respected man, even rich. Edmond’s hands clenched. The man who betrayed me now lives happily with the woman I loved. It was more painful than all his years in prison.",
+   "scene_numbers": [
+    4,
+    5
+   ],
+   "pictures": [
+    "ch7-s04",
+    "ch7-s05"
+   ],
+   "ar_eg": "قبل ما يبدأ خططه، حسّ إنه محتاج يرجع لبيته القديم في مرسيليا. كان عايز يشوف بعينيه إيه اللي حصل في سنين سجنه. ولما وصل، لابس زي بحّار بسيط، مشي في شوارع شبابه. لكن مفيش حاجة كانت زي ما هي. بيت أبوه الصغير كان مقفول وفاضي وساكت. الجيران قالوله الحقيقة: أبوه الغلبان مات من الجوع والحزن بعد اعتقال إدموند بشوية. دموع إدموند ملا عينيه. قلبه ولّع حزن وغضب مع بعض. فكر: قتلوه كأنهم خبطوه بسكينة. وبعدين سأل عن ميرسيديس، خطيبته الحبيبة. الجيران قالوله إنها استنت شوية، لكن لما افتكرت إن إدموند مذنب أو ميّت، اتجوزت فرناند. واتنقلوا مع بعض لبيت حلو. وفرناند بقى راجل محترم، وحتى غني. إيدين إدموند اتقبضوا. الراجل اللي خانني عايش دلوقتي مبسوط مع الست اللي حبيتها. ده كان أوجع من كل سنين السجن."
+  },
+  {
+   "id": "C7-50",
+   "chapter": 7,
+   "heading": "The Friend Who Remained Loyal",
+   "printed_pages": "5",
+   "book_scan_pages": "255-274",
+   "words": 80,
+   "text": "Not everything was lost. Edmond visited the shipping company of Morrel, the kind shipowner who had always trusted him. He learned that Morrel had fallen into debt and was close to losing his business. Edmond, still in disguise, secretly used part of his new fortune to save Morrel’s company. He wanted to reward loyalty, just as he planned to punish betrayal. This small act gave him strength. He knew now how he would live: as an invisible hand of justice.",
+   "scene_numbers": [
+    6
+   ],
+   "pictures": [
+    "ch7-s06"
+   ],
+   "ar_eg": "مش كل حاجة ضاعت. إدموند زار شركة الشحن بتاعة موريل، صاحب المراكب الطيب اللي دايماً وثق فيه. وعرف إن موريل غرق في الديون وقريب يخسر تجارته. فإدموند، وهو لسه متنكّر، استخدم سرًّا جزء من ثروته الجديدة عشان ينقذ شركة موريل. كان عايز يكافئ الوفاء، زي ما خطّط يعاقب الخيانة. الفعل الصغير ده إداله قوة. عرف دلوقتي هيعيش إزاي: كإيد خفية بتعمل العدالة."
+  },
+  {
+   "id": "C7-51",
+   "chapter": 7,
+   "heading": "Building His New Identity",
+   "printed_pages": "5",
+   "book_scan_pages": "255-274",
+   "words": 116,
+   "text": "To prepare for the future, Edmond traveled widely. He visited Rome, Paris, and the great cities of the Mediterranean. With his treasure, he bought jewels, fine clothes, and even a yacht. He learned the manners of noblemen, studied languages, and moved among the wealthy without suspicion. Soon, he was no longer a poor sailor in appearance but a gentleman of mystery. In every port, he used different names. Sometimes he was a rich banker, sometimes a merchant, sometimes a sailor again. Each mask taught him something new about people—their greed, their fears, and their secrets. But in his heart, he remained the same man: Edmond Dantès, betrayed and wronged, waiting for the right time to strike.",
+   "scene_numbers": [
+    7
+   ],
+   "pictures": [
+    "ch7-s07"
+   ],
+   "ar_eg": "عشان يستعد للمستقبل، إدموند سافر كتير. زار روما وباريس وكبار مدن البحر المتوسط. وبثروته اشترى جواهر وهدوم فاخرة، وحتى يخت. اتعلم أخلاق النبلاء، ودرس لغات، واتحرك بين الأغنياء من غير ما حد يشك. وقريب، ما بقاش في الشكل بحّار غلبان، لكن راجل نبيل غامض. في كل ميناء كان بيستخدم اسم مختلف. ساعات كان مصرفي غني، وساعات تاجر، وساعات بحّار تاني. كل قناع علّمه حاجة جديدة عن الناس: طمعهم وخوفهم وأسرارهم. لكن في قلبه، فضل نفس الراجل: إدموند دانتيس، المخدوع والمظلوم، مستني الوقت المناسب يضرب."
+  },
+  {
+   "id": "C7-52",
+   "chapter": 7,
+   "heading": "Preparing for Justice",
+   "printed_pages": "6",
+   "book_scan_pages": "255-274",
+   "words": 84,
+   "text": "Edmond’s mind worked like a machine. He made lists of his enemies: • Danglars, the greedy clerk who envied his success. • Fernand, the false friend who stole his fiancée. • Villefort, the corrupt prosecutor who condemned him to hide a family scandal. Each man had grown rich and powerful in the years of Edmond’s suffering. But Edmond was patient. He would not attack in anger. He would prepare carefully, so that when the moment came, each enemy would fall by his own weakness.",
+   "scene_numbers": [
+    8
+   ],
+   "pictures": [
+    "ch7-s08"
+   ],
+   "ar_eg": "عقل إدموند كان شغال زي الماكينة. عمل قوايم بأعدائه: • دنجلار، الكاتب الطمّاع اللي حسد نجاحه. • فرناند، الصاحب الكدّاب اللي سرق خطيبته. • فيلفور، المدّعي العام الفاسد اللي حكم عليه عشان يخبّي فضيحة عيلة. كل واحد فيهم كبر وبقى غني وقوي في سنين عذاب إدموند. لكن إدموند كان صبور. ماكانش هيهجم بغضب. كان هيستعد بحرص، عشان لما تيجي اللحظة، كل عدو يقع بضعفه هو."
+  },
+  {
+   "id": "C7-53",
+   "chapter": 7,
+   "heading": "A Heart Full of Conflicts",
+   "printed_pages": "6",
+   "book_scan_pages": "255-274",
+   "words": 89,
+   "text": "Still, there were moments of doubt. At night, when he was alone, Edmond remembered the words of Abbé Faria: \"Do not let hatred destroy you.\" Sometimes he wondered: \"Was he seeking justice, or revenge? Could he still live as a happy man, or was his soul forever chained to the past?\" He tried to silence these questions. He told himself he was the instrument of justice, chosen to reward the good and punish the guilty. But deep inside, Edmond felt the dangerous fire of revenge growing stronger every day.",
+   "scene_numbers": [
+    9
+   ],
+   "pictures": [
+    "ch7-s09"
+   ],
+   "ar_eg": "ومع ذلك، كانت فيه لحظات شك. في الليل، وهو لوحده، إدموند كان يفتكر كلام الأب فاريا: «متخلّيش الكراهية تدمّرك». وكان يسأل نفسه ساعات: «هو بيطلب العدالة ولا الانتقام؟ يقدر يعيش راجل مبسوط، ولا روحه اتقيدت بالماضي للأبد؟» كان يحاول يسكّت الأسئلة دي. يقول لنفسه إنه أداة العدالة، اللي اتختار يكافئ الطيبين ويعاقب المذنبين. لكن في أعماقه، إدموند كان حاسس بنار الانتقام الخطرة بتكبر كل يوم."
+  },
+  {
+   "id": "C7-54",
+   "chapter": 7,
+   "heading": "The Mask of the Count",
+   "printed_pages": "6-7",
+   "book_scan_pages": "255-274",
+   "words": 171,
+   "text": "Finally, after years of preparation, Edmond was ready. He no longer looked like a sailor, but like a nobleman of ancient blood. His clothes were rich but elegant, his manners refined, his voice calm and controlled. He had built an identity that could not be questioned. To the world, he was now The Count of Monte Cristo—a man of great wealth, mysterious origins, and powerful influence. With this mask, he could move freely in high society. He could meet his enemies face to face, and they would not recognize the poor sailor they had betrayed. The hunter was ready, and the prey did not even know danger was near. The name Monte Cristo was now more than a legend for Edmond Dantès. It was a symbol of destiny. The treasure of the Spada family had already lifted him from misery to power, but the island itself became his refuge, his secret base, and the birthplace of his new identity.",
+   "scene_numbers": [
+    10
+   ],
+   "pictures": [
+    "ch7-s10"
+   ],
+   "ar_eg": "وأخيرًا، بعد سنين استعداد، إدموند بقى جاهز. ما بقاش شكله بحّار، لكن نبيل من دم عريق. هدومه فاخرة بس أنيقة، وأخلاقه مهذّبة، وصوته هادي ومتمالك. بنى هوية محدش يقدر يشكّك فيها. وبالنسبة للعالم، بقى الكونت دي مونت كريستو: راجل ثروة عظيمة، وأصل غامض، ونفوذ قوي. بالقناع ده، يقدر يتحرك بحرية في المجتمع الراقي. يقدر يقابل أعداؤه وش لوش، ومش هيعرفوا فيه البحّار الغلبان اللي خانوه. الصايد بقى جاهز، والفريسة ماكانتش عارفة حتى إن الخطر قريب. اسم مونت كريستو ما بقاش مجرد أسطورة عند إدموند دانتيس. بقى رمز للقدر. كنز عيلة سبادا كان شاله من البؤس للقوة، لكن الجزيرة نفسها بقت ملجأه، وقاعدته السرية، ومولد هويته الجديدة."
+  },
+  {
+   "id": "C8-55",
+   "chapter": 8,
+   "heading": "A Return with Purpose",
+   "printed_pages": "7",
+   "book_scan_pages": "255-274",
+   "words": 113,
+   "text": "After saving Morrel in secret and traveling through Europe, Edmond returned to the rocky island once again. This time, he did not come as a poor smuggler or a desperate fugitive. He came as the master of untold riches, ready to transform the barren rocks into a fortress of wealth and mystery. The smugglers who once brought him here had no idea that their “hunting trip” had changed his life forever. Now, Edmond returned alone with hired sailors. He ordered them to unload supplies—chests of tools, food, and equipment. The men thought he was simply a rich adventurer who wanted a private place to rest. None guessed the truth: this was his kingdom.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch8-s01"
+   ],
+   "ar_eg": "بعد ما أنقذ موريل في السر وسافر في أوروبا، إدموند رجع للجزيرة الصخرية تاني. المرة دي ما جاش مهرّب غلبان ولا هارب يائس. جه سيد لثروة ملهاش حصر، وجاهز يحوّل الصخور الجردا لحصن ثروة وغموض. المهرّبين اللي جابوه هنا زمان ماكانوش يعرفوا إن «رحلة الصيد» بتاعتهم غيّرت حياته للأبد. ودلوقتي، إدموند رجع لوحده مع بحّارة مستأجرين. أمرهم ينزّلوا المؤن: صناديق أدوات وأكل وعُدد. الرجالة افتكروا إنه مجرد مغامر غني عايز مكان خاص يستريح فيه. محدش خمّن الحقيقة: ده كان مملكته."
+  },
+  {
+   "id": "C8-56",
+   "chapter": 8,
+   "heading": "The Secret Caverns",
+   "printed_pages": "8",
+   "book_scan_pages": "255-274",
+   "words": 108,
+   "text": "Deep inside Monte Cristo lay the hidden caverns where the Spada treasure had rested for centuries. Edmond entered with torches, and the golden light danced across mountains of coins, diamonds, rubies, and pearls. No matter how many times he looked at it, Edmond could hardly believe it was real. The treasure was not just money—it was power, freedom, and the promise of revenge. He arranged everything carefully. Jewels were sorted, gold weighed, and documents organized. He prepared secret passages to move small amounts without suspicion. For the world, he would always seem rich but never reveal the full size of his fortune. Mystery was part of his weapon.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch8-s02"
+   ],
+   "ar_eg": "في أعماق مونت كريستو كانت الكهوف المخفية اللي كنز سبادا ارتاح فيها قرون. إدموند دخل بالمشاعل، والنور الذهبي رقص على جبال من عملات وألماس وياقوت ولؤلؤ. مهما بص عليه، إدموند كاد ما يصدّق إنه حقيقي. الكنز ماكانش فلوس وبس، كان قوة وحرية ووعد بالانتقام. رتّب كل حاجة بحرص. الجواهر اتفصلت، والذهب اتوزن، والورق اتنظّم. أعدّ ممرات سرية ينقل بيها مبالغ صغيرة من غير شك. أما للعالم، فكان دايماً هيبان غني، لكن عمره ما هيكشف الحجم الكامل لثروته. الغموض كان جزء من سلاحه."
+  },
+  {
+   "id": "C8-57",
+   "chapter": 8,
+   "heading": "Building a Base",
+   "printed_pages": "8",
+   "book_scan_pages": "255-274",
+   "words": 88,
+   "text": "On the island, Edmond built hidden storerooms and secret locks. He kept barrels of food, weapons, and clothing. He even created a hidden dock where a small boat could land unseen. Monte Cristo became more than a hiding place. It became his fortress, a place where he could retreat when needed. Whenever danger grew, he would always have this island as his refuge. To sailors and traders who passed by, it was just another rocky island in the Mediterranean. To Edmond, it was the foundation of his destiny.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch8-s03"
+   ],
+   "ar_eg": "على الجزيرة، إدموند بنى مخازن مخفية وأقفال سرية. حافظ على براميل أكل وسلاح وهدوم. وحتى عمل رصيف مخفي مركب صغير يقدر يرسى فيه من غير ما حد يشوفه. مونت كريستو بقت أكتر من مخبأ. بقت حصنه، مكان ينسحب له لما يحتاج. ومهما الخطر كبر، الجزيرة دي هتفضل ملجأه. أما للبحّارة والتجار اللي بيعدّوا، كانت مجرد جزيرة صخرية تانية في البحر المتوسط. وأما لإدموند، كانت أساس قدره."
+  },
+  {
+   "id": "C8-58",
+   "chapter": 8,
+   "heading": "The Transformation of Edmond",
+   "printed_pages": "8",
+   "book_scan_pages": "255-274",
+   "words": 129,
+   "text": "Each day on Monte Cristo, Edmond felt himself changing. He was no longer the simple sailor who dreamed of marrying Mercédès. That young man had been destroyed in the dark prison of Château d’If. Here, on the island, a new man was born: mysterious, wealthy, untouchable. He chose the title Count of Monte Cristo not only to honor the island but also to hide his past. A count had power, respect, and influence. A count could move freely in Parisian society, where sailors had no place. He practiced the noble manners he had studied in Italy and France. His speech grew calm and elegant. His movements became controlled, his face unreadable. He was creating a mask that no enemy could see through.",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch8-s04"
+   ],
+   "ar_eg": "كل يوم على مونت كريستو، إدموند كان حاسس إنه بيتغير. ما بقاش البحّار البسيط اللي حلم يتجوز ميرسيديس. الشاب ده اتدمر في سجن شاتو ديف المظلم. وهنا، على الجزيرة، اتولد راجل جديد: غامض، وغني، ومحدش يقدر يمسّه. اختار لقب الكونت دي مونت كريستو مش بس عشان يكرّم الجزيرة، لكن كمان عشان يخبّي ماضيه. الكونت عنده قوة واحترام ونفوذ. الكونت يقدر يتحرك بحرية في مجتمع باريس، اللي مفيش فيه مكان للبحّارة. اتدرب على أخلاق النبلاء اللي درسها في إيطاليا وفرنسا. كلامه بقى هادي وأنيق. حركاته بقت متمالكة، ووشه مايتقراش. كان بيعمل قناع مفيش عدو يقدر يشوف من وراه."
+  },
+  {
+   "id": "C8-59",
+   "chapter": 8,
+   "heading": "Memories of Pain",
+   "printed_pages": "9",
+   "book_scan_pages": "255-274",
+   "words": 73,
+   "text": "Still, even in this paradise of gold, Edmond could not escape his memories. Sometimes he would walk along the rocky cliffs and stare at the endless sea. He remembered the nights in Château d’If, when he thought he would die forgotten. He remembered the last look of his father, the sweet smile of Mercédès, the cruel words of Villefort. The treasure gave him freedom, but not peace. Peace would only come with justice.",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch8-s05"
+   ],
+   "ar_eg": "ومع ذلك، حتى في جنة الذهب دي، إدموند ما قدرش يهرب من ذكرياته. ساعات كان يمشي على الصخور العالية ويبحلق في البحر اللي ملهوش آخر. كان يفتكر ليالي شاتو ديف، لما كان فاكر إنه هيموت منسي. يفتكر آخر نظرة من أبوه، وابتسامة ميرسيديس الحلوة، وكلام فيلفور القاسي. الكنز إداله حرية، لكن مش سلام. والسلام مش هيجي غير مع العدالة."
+  },
+  {
+   "id": "C8-60",
+   "chapter": 8,
+   "heading": "Experiments with Power",
+   "printed_pages": "9-10",
+   "book_scan_pages": "255-274",
+   "words": 212,
+   "text": "Edmond used his wealth to gain more power. Disguised under different names, he lent money to merchants, funded ships, and made investments. He quickly learned how power worked in the modern world: money opened doors more easily than swords. In Rome, he played the role of a rich banker and was welcomed in noble houses. In Paris, he appeared as a foreign aristocrat and attracted the attention of politicians. Wherever he went, people respected him, but no one truly knew him. This game of masks delighted him. It showed him how easily society could be deceived. Those who had once destroyed his life had built their fortunes on lies. Now Edmond would use lies of his own to bring them down. One evening, as the sun set over the sea, Edmond stood on a high rock of Monte Cristo. He held a handful of golden coins and let them fall slowly into the waves. “Gold is nothing without purpose,” he whispered. “I swear to use this treasure to reward the faithful and punish the wicked. Danglars, Fernand, Villefort—you shall see justice. I am no longer Edmond Dantès. I am the Count of Monte Cristo.” The waves carried away the gold, but his words echoed in his heart. The oath gave him strength.",
+   "scene_numbers": [
+    6,
+    7
+   ],
+   "pictures": [
+    "ch8-s06",
+    "ch8-s07"
+   ],
+   "ar_eg": "إدموند استخدم ثروته عشان يكسب قوة أكتر. بأسماء مختلفة، كان يقرض التجار فلوس، ويموّل مراكب، ويعمل استثمارات. اتعلم بسرعة إزاي القوة بتشتغل في العالم الحديث: الفلوس بتفتح أبواب أسهل من السيف. في روما لعب دور مصرفي غني، فاترحّب بيه في بيوت النبلاء. وفي باريس ظهر أرستقراطي أجنبي، فجذب انتباه السياسيين. وحيث ما راح، الناس كانت تحترمه، لكن محدش يعرفه بجد. لعبة الأقنعة دي كانت بتسعده. ورّته إزاي المجتمع سهل يخدع. اللي دمّروا حياته زمان بنوا ثرواتهم على الكدب. ودلوقتي إدموند هيستخدم كدبه هو عشان يوقّعهم. وفي مسا، والشمس بتغرب على البحر، إدموند وقف على صخرة عالية في مونت كريستو. كان في إيده حفنة عملات ذهبية، وسابها تقع بشويش في الأمواج. همس: «الذهب مالوش قيمة من غير هدف. أقسم أستخدم الكنز ده عشان أكافئ المخلصين وأعاقب الأشرار. دنجلار، فرناند، فيلفور، هتشوفوا العدالة. أنا ما بقيتش إدموند دانتيس. أنا الكونت دي مونت كريستو». الأمواج شالت الذهب، لكن كلامه فضل يتردد في قلبه. القسم إداله قوة."
+  },
+  {
+   "id": "C8-61",
+   "chapter": 8,
+   "heading": "Preparing the Future",
+   "printed_pages": "10",
+   "book_scan_pages": "255-274",
+   "words": 88,
+   "text": "Edmond made careful plans before leaving the island. He divided the treasure into parts and placed them in different banks across Europe. This way, no single government or thief could take everything from him. He ordered documents proving noble ancestry, created with the help of experts he paid well. Soon, no one would doubt that the Count of Monte Cristo was of ancient and respected blood. The Count of Monte Cristo was no longer an idea. He was now a living reality, prepared to enter the world stage.",
+   "scene_numbers": [
+    8
+   ],
+   "pictures": [
+    "ch8-s08"
+   ],
+   "ar_eg": "إدموند عمل خطط بحرص قبل ما يسيب الجزيرة. قسّم الكنز أجزاء وحطها في بنوك مختلفة في أوروبا. بالطريقة دي، مفيش حكومة واحدة ولا حرامي واحد يقدر ياخد منه كل حاجة. وطلب وثايق تثبت أصل نبيل، اتعملت بمساعدة خبراء دفع لهم كويس. وقريب، محدش هيشك إن الكونت دي مونت كريستو من دم قديم ومحترم. الكونت دي مونت كريستو ما بقاش فكرة. بقى حقيقة عايشة، مستعدة تدخل مسرح العالم."
+  },
+  {
+   "id": "C8-62",
+   "chapter": 8,
+   "heading": "Shadows of Doubt",
+   "printed_pages": "10",
+   "book_scan_pages": "255-274",
+   "words": 83,
+   "text": "Yet, even with all his success, Edmond sometimes felt a shadow in his soul. Abbé Faria’s last words returned to him: “Be careful, Edmond. Do not let hatred eat your heart.” Was he becoming too focused on revenge? Could a man build happiness only on destruction? He tried to silence these doubts. He told himself he was not seeking personal pleasure but carrying out justice where the law had failed. Still, a part of him feared he was slowly turning into something darker.",
+   "scene_numbers": [
+    9
+   ],
+   "pictures": [
+    "ch8-s09"
+   ],
+   "ar_eg": "ومع كل نجاحه، إدموند كان حاسس ساعات بظل في روحه. كلام الأب فاريا الأخير كان بيرجع له: «خد بالك يا إدموند. متخلّيش الكراهية تاكل قلبك». هو بقى مركّز على الانتقام أكتر من اللازم؟ والراجل يقدر يبني سعادته على الدمار بس؟ حاول يسكّت الشكوك دي. قال لنفسه إنه مش بيطلب متعة شخصية، لكن بينفّذ العدالة في المكان اللي القانون فشل فيه. ومع ذلك، جزء منه كان خايف إنه بيتحول بشويش لحاجة أغمق."
+  },
+  {
+   "id": "C8-63",
+   "chapter": 8,
+   "heading": "Leaving the Island",
+   "printed_pages": "10-11",
+   "book_scan_pages": "255-274",
+   "words": 133,
+   "text": "When all was ready, Edmond left Monte Cristo with a final look. The island would remain his secret, his fortress, and his name. As his yacht sailed away, the island stood behind him like a silent guardian. The next part of his journey awaited him in Paris, where his enemies had built their lives of wealth and lies. Edmond Dantès, once a prisoner without hope, now sailed as the mysterious Count of Monte Cristo. The game of revenge was about to begin. The world now knew Edmond Dantès only by a different name: the Count of Monte Cristo. The poor sailor had disappeared forever, buried in the darkness of Château d’If. In his place stood a man of elegance, mystery, and unlimited wealth.",
+   "scene_numbers": [
+    10
+   ],
+   "pictures": [
+    "ch8-s10"
+   ],
+   "ar_eg": "لما كل حاجة بقت جاهزة، إدموند ساب مونت كريستو بنظرة أخيرة. الجزيرة هتفضل سره وحصنه واسمه. وبينما يخته كان بيبحر بعيد، الجزيرة وقفت وراه زي حارس ساكت. الجزء الجاي من رحلته كان مستنيه في باريس، اللي أعداؤه بنوا فيها حياتهم من ثروة وكدب. إدموند دانتيس، اللي كان سجين من غير أمل، بقى بيبحر دلوقتي كالكونت دي مونت كريستو الغامض. لعبة الانتقام كانت على وشك تبدأ. العالم ما بقاش يعرف إدموند دانتيس غير باسم تاني: الكونت دي مونت كريستو. البحّار الغلبان اختفى للأبد، مدفون في ضلمة شاتو ديف. وفي مكانه وقف راجل أنيق وغامض وثروته ملهاش آخر."
+  },
+  {
+   "id": "C9-64",
+   "chapter": 9,
+   "heading": "Arrival in Paris",
+   "printed_pages": "11",
+   "book_scan_pages": "255-274",
+   "words": 104,
+   "text": "When Edmond’s luxurious carriage rolled through the streets of Paris, people turned their heads. They whispered about the foreign nobleman who had recently arrived from the East, bringing jewels, fine horses, and strange servants. Paris was a city where appearances mattered. To survive, one needed money, connections, and an old family name. The Count had all three—at least, he made it seem so. He rented a magnificent house in the Champs-Élysées, filled it with rare paintings, rich carpets, and shining silver. His servants wore elegant uniforms. No one doubted his fortune, but few could discover its true source. This mystery only increased his fame.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch9-s01"
+   ],
+   "ar_eg": "لما عربية إدموند الفخمة كانت بتلف في شوارع باريس، الناس كانت بتلتفت. كانوا بيتهامسوا عن النبيل الأجنبي اللي وصل حديثًا من الشرق، وجايب معاه جواهر وخيول حلوة وخدم غرباء. باريس كانت مدينة الشكل فيها مهم. عشان تعيش فيها، كنت محتاج فلوس ومعارف واسم عيلة قديم. والكونت كان عنده التلاتة، أو على الأقل خلّاهم يبانوا كده. استأجر بيت فخم في الشانزليزيه، وملاه لوحات نادرة وسجاد غالي وفضة لامعة. وخدمه كانوا لابسين يونيفورم أنيق. محدش شكّ في ثروته، لكن قليلين عرفوا مصدرها الحقيقي. والغموض ده زوّد شهرته."
+  },
+  {
+   "id": "C9-65",
+   "chapter": 9,
+   "heading": "Masks and Disguises",
+   "printed_pages": "12",
+   "book_scan_pages": "255-274",
+   "words": 93,
+   "text": "Edmond understood that to win his secret battle, he needed more than wealth. He needed to play roles, to wear masks. At times, he appeared as the mysterious Count, charming and untouchable. At other times, he disguised himself as an Italian priest, Abbé Busoni, to gather information. He also used the identity of Lord Wilmore, an English nobleman known for acts of generosity. Each mask gave him access to different worlds: the aristocracy, the business community. His enemies would never suspect that the generous Englishman, and the powerful Count were the same man.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch9-s02"
+   ],
+   "ar_eg": "إدموند فهم إن الفوز في معركته السرية محتاج أكتر من الثروة. كان محتاج يلعب أدوار، ويلبس أقنعة. ساعات كان يظهر الكونت الغامض، الجذّاب اللي محدش يقدر يمسّه. وساعات تانية كان يتنكّر في هيئة كاهن إيطالي، الأب بوزوني، عشان يجمع معلومات. واستخدم كمان هوية اللورد ويلمور، نبيل إنجليزي معروف بأعمال الكرم. كل قناع إداله باب على عالم مختلف: الأرستقراطية وعالم التجارة. وأعداؤه عمرهم ما هيشكّوا إن الإنجليزي الكريم والكونت القوي نفس الراجل."
+  },
+  {
+   "id": "C9-66",
+   "chapter": 9,
+   "heading": "Meeting Old Names",
+   "printed_pages": "12",
+   "book_scan_pages": "255-274",
+   "words": 114,
+   "text": "The Count soon learned what had happened to the men who betrayed him. • \u0007Danglars, once a jealous ship clerk, had become a wealthy banker. He now lived among Paris’s richest, proud of his success. • \u0007Fernand, who stole Mercédès from him, was now Count de Morcerf, a respected soldier and politician. • \u0007Villefort, the prosecutor who sent him to prison, had risen high in the legal world, with influence and honor. • \u0007Caderousse, the neighbor who remained silent during Edmond’s arrest, had fallen into misery, living as a greedy innkeeper and criminal. Each had built a new life, but Edmond saw them differently. To him, they were thieves of his youth and happiness.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch9-s03"
+   ],
+   "ar_eg": "قريب عرف الكونت إيه اللي حصل للرجالة اللي خانوه. • دنجلار، اللي كان كاتب حسود على السفينة، بقى مصرفي غني. عايش دلوقتي بين أغنى أهل باريس، فخور بنجاحه. • فرناند، اللي سرق منه ميرسيديس، بقى الكونت دي مورسيرف، عسكري وسياسي محترم. • فيلفور، المدّعي العام اللي بعته للسجن، طلع عالي في عالم القضاء، وعنده نفوذ وشرف. • كاديروس، الجار اللي سكت وقت اعتقال إدموند، وقع في البؤس، وعايش صاحب حانة طمّاع ومجرم. كل واحد فيهم بنى حياة جديدة، لكن إدموند شافهم بشكل تاني. كانوا في عينيه حرامية شبابه وسعادته."
+  },
+  {
+   "id": "C9-67",
+   "chapter": 9,
+   "heading": "First Impressions in Society",
+   "printed_pages": "12",
+   "book_scan_pages": "255-274",
+   "words": 119,
+   "text": "The Count’s arrival in Parisian society caused a storm of curiosity. At dinner parties and salons, people spoke of his strange knowledge of the East, his endless fortune, and his mysterious character. Some feared him; others admired him. But all wanted to know him. The Count accepted invitations with polite coldness. He never revealed too much about himself, and this silence made him even more interesting. Mercédès, now Madame de Morcerf, also heard of the Count’s arrival. When she first saw him from a distance, she felt a strange pain in her heart. The man’s face seemed familiar, but twenty-four years of sorrow and change had hidden the sailor she once loved.",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch9-s04"
+   ],
+   "ar_eg": "وصول الكونت لمجتمع باريس عمل عاصفة فضول. في العزايم والصالونات، الناس كانوا بيتكلموا عن معرفته الغريبة بالشرق، وثروته اللي ملهاش آخر، وشخصيته الغامضة. بعضهم خافه، وبعضهم اتبهر بيه. لكن الكل عايز يعرفه. الكونت كان يقبل العزايم ببرود مهذّب. عمره ما كشف كتير عن نفسه، والسكوت ده كان بيخلّيه أغرب وأمتع. ميرسيديس، بقت مدام دي مورسيرف، سمعت هي كمان بوصول الكونت. وأول مرة شافته من بعيد، حسّت بوجع غريب في قلبها. وش الراجل بان مألوف، لكن ٢٤ سنة من الحزن والتغير خبّوا البحّار اللي حبته يوم."
+  },
+  {
+   "id": "C10-68",
+   "chapter": 10,
+   "heading": "The Power of Wealth",
+   "printed_pages": "13",
+   "book_scan_pages": "255-274",
+   "words": 90,
+   "text": "The Count began using his money to test the weakness of Parisian society. He lent huge sums to Danglars and watched the banker become greedy and careless. He gave rich gifts to influential families, ensuring they opened their doors to him. He also rewarded the good. He secretly helped young Maximilien Morrel, son of the man who had once been kind to him. To Maximilien, he became a silent guardian, watching from the shadows. Edmond had learned that money was not just wealth—it was a weapon sharper than any sword.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch10-s01"
+   ],
+   "ar_eg": "الكونت بدأ يستخدم فلوسه عشان يختبر ضعف مجتمع باريس. أقرض دنجلار مبالغ ضخمة وراقب المصرفي يبقى طمّاع ومهمل. وإدى هدايا سخية لعيلات عندها نفوذ، عشان يتأكد إنها تفتحله أبوابها. وكافئ الطيبين كمان. ساعد سرًّا الشاب مكسيميليان موريل، ابن الراجل اللي كان لطيف معاه يوم. وبالنسبة لمكسيميليان، بقى حارس ساكت بيراقبه من الضل. إدموند كان اتعلم إن الفلوس مش ثروة وبس، دي سلاح أحدّ من أي سيف."
+  },
+  {
+   "id": "C10-69",
+   "chapter": 10,
+   "heading": "The Visit to Caderousse",
+   "printed_pages": "13",
+   "book_scan_pages": "255-274",
+   "words": 81,
+   "text": "Before striking at his greatest enemies, the Count wanted to see what had become of Caderousse. Disguised as Abbé Busoni, he visited the man's inn. Caderousse lived poorly, filled with bitterness and greed. He confessed how he had witnessed Edmond's arrest years ago and had done nothing to stop it. His words burned in Edmond's heart. The Count realized that some men destroy themselves without help. He decided Caderousse would not need punishment from him—his own choices would bring his ruin.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch10-s02"
+   ],
+   "ar_eg": "قبل ما يضرب أكبر أعدائه، الكونت كان عايز يشوف كاديروس بقى إيه. متنكّر في هيئة الأب بوزوني، زار حانة الراجل. كاديروس عايش في فقر، مليان مرارة وطمع. واعترف إنه شهد اعتقال إدموند سنين زمان وما عملش حاجة عشان يمنعه. كلامه حرق قلب إدموند. وأدرك الكونت إن فيه ناس بتدمّر نفسها من غير مساعدة. فقرّر إن كاديروس مش محتاج عقاب منه، اختياراته هو اللي هتجيب خرابه."
+  },
+  {
+   "id": "C10-70",
+   "chapter": 10,
+   "heading": "A Cold Heart",
+   "printed_pages": "13-14",
+   "book_scan_pages": "255-274",
+   "words": 117,
+   "text": "The more Edmond played his roles, the more he felt himself changing inside. The warmhearted sailor who once dreamed of a simple life was gone. Now, every meeting, every word, and every smile was part of a plan. He had friends, but he did not love them. He had admirers, but he did not trust them. His heart was no longer free—it was a prisoner of revenge. Still, when he saw Mercédès at a social gathering, something old awoke inside him. Her eyes were softer, older, and touched with sadness. For a moment, Edmond felt the pain of his lost love. But he quickly pushed the memory aside. The Count of Monte Cristo could not afford weakness.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch10-s03"
+   ],
+   "ar_eg": "كل ما إدموند كان بيلعب أدواره أكتر، كان حاسس إنه بيتغير من جواه. البحّار الطيب اللي حلم يوم بحياة بسيطة خلص. دلوقتي، كل لقاء وكل كلمة وكل ابتسامة جزء من خطة. عنده صحاب، لكنه مش بيحبهم. عنده معجبين، لكنه مش واثق فيهم. قلبه ما بقاش حر، بقى سجين الانتقام. ومع ذلك، لما شاف ميرسيديس في تجمّع، حاجة قديمة صحيت جواه. عينيها بقت أرق وأكبر سنًّا، وفيها مسحة حزن. للحظة، إدموند حسّ بوجع حبه الضايع. لكنه زق الذكرى بعيد بسرعة. الكونت دي مونت كريستو مايقدرش يتحمل ضعف."
+  },
+  {
+   "id": "C10-71",
+   "chapter": 10,
+   "heading": "The Count’s Reputation",
+   "printed_pages": "14",
+   "book_scan_pages": "255-274",
+   "words": 72,
+   "text": "Soon, the Count’s name spread through every corner of Paris. He was known for his sudden acts of generosity, like saving a poor family from debt, or paying for a young artist’s education. At the same time, he was feared for his cold intelligence and strange power. No one could resist his influence. Doors opened, secrets were revealed, and his enemies welcomed him into their homes without suspecting who he really was.",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch10-s04"
+   ],
+   "ar_eg": "وقريب، اسم الكونت انتشر في كل ركن في باريس. عرفوه بأعمال كرمه المفاجئة، زي إنقاذ عيلة غلبانة من دين، أو الدفع لتعليم فنان شاب. وفي نفس الوقت، كانوا بيخافوا من ذكائه البارد وقوته الغريبة. محدش قدر يقاوم نفوذه. الأبواب اتفتحت، والأسرار اتكشفت، وأعداؤه رحّبوا بيه في بيوتهم وهم مايشكّوش فيمن هو حقًّا."
+  },
+  {
+   "id": "C10-72",
+   "chapter": 10,
+   "heading": "A Silent Oath",
+   "printed_pages": "14-15",
+   "book_scan_pages": "255-274",
+   "words": 135,
+   "text": "Late at night, in his grand house, the Count sometimes stood before a mirror. He saw the elegant nobleman staring back at him, but deep inside he still felt the shadow of Edmond Dantès. He remembered the prison walls, his father’s lonely death, and his stolen love. These memories reminded him why he wore the mask. “I will not stop,” he whispered to himself. “Justice will be done. The guilty will fall. And I, the Count of Monte Cristo, will see it happen.” For years, Edmond Dantès had dreamed of this moment. His wealth, his masks, and his patience had brought him into the homes of those who had betrayed him. Now the time had come. The Count of Monte Cristo would begin to strike.",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch10-s05"
+   ],
+   "ar_eg": "في نص الليل، في بيته الفخم، الكونت كان ساعات يقف قدام المراية. كان يشوف النبيل الأنيق بيبحلق فيه، لكن في أعماقه كان لسه حاسس بظل إدموند دانتيس. كان يفتكر حيطان السجن، وموت أبوه لوحده، وحبه المسروق. الذكريات دي كانت تفكّره ليه لابس القناع. همس لنفسه: «مش هوقف. العدالة هتتنفذ. المذنبين هيقعوا. وأنا، الكونت دي مونت كريستو، هشوف ده بيحصل». لسنين، إدموند دانتيس كان بيحلم باللحظة دي. ثروته وأقنعته وصبره جابوه لبيوت اللي خانوه. ودلوقتي الوقت جه. الكونت دي مونت كريستو هيبدأ يضرب."
+  },
+  {
+   "id": "C10-73",
+   "chapter": 10,
+   "heading": "The First Blow: Caderousse",
+   "printed_pages": "15",
+   "book_scan_pages": "255-274",
+   "words": 99,
+   "text": "The first test was Caderousse, the greedy neighbor who had kept silent during Edmond’s arrest. Though not the mastermind, he had chosen selfishness over justice. One stormy night, Caderousse attempted to steal a diamond from a jeweler. In the struggle, he killed a man. Later, while trying to escape, he was stabbed by an accomplice. The Count, disguised once again as Abbé Busoni, visited him as he lay dying. “Your greed destroyed you, Caderousse,” he said coldly. Caderousse whispered with his final breath, “You… you are Edmond Dantès!” Then he died. The Count left silently. \"Justice had been served.\"",
+   "scene_numbers": [
+    6
+   ],
+   "pictures": [
+    "ch10-s06"
+   ],
+   "ar_eg": "الاختبار الأول كان كاديروس، الجار الطمّاع اللي سكت وقت اعتقال إدموند. ومع إنه ماكانش العقل المدبّر، إلا إنه اختار مصلحته على العدالة. في ليلة عاصفة، كاديروس حاول يسرق جوهرة من صايغ. وفي الخناقة، قتل راجل. وبعدها، وهو بيحاول يهرب، طعنه شريكه. والكونت، متنكّر تاني في هيئة الأب بوزوني، زاره وهو في سكرات الموت. قال ببرود: «طمعك دمّرك يا كاديروس». فهمس كاديروس بنفسه الأخير: «إنت… إنت إدموند دانتيس!» وبعدين مات. والكونت مشي في سكوت. العدالة اتنفذت."
+  },
+  {
+   "id": "C10-74",
+   "chapter": 10,
+   "heading": "Danglars the Banker",
+   "printed_pages": "16",
+   "book_scan_pages": "255-274",
+   "words": 80,
+   "text": "Next came Danglars, the jealous ship clerk who had accused Edmond of treason. Now a rich banker, Danglars cared only for money. The Count began to attack not his body, but his fortune. Using his knowledge of finance, he tricked him into lending enormous sums of money and then manipulated the market so that Danglars lost millions. At dinner parties, the Count praised Danglars’s “wisdom,” while secretly guiding him toward ruin. Soon, the proud banker found himself drowning in debts.",
+   "scene_numbers": [
+    7
+   ],
+   "pictures": [
+    "ch10-s07"
+   ],
+   "ar_eg": "وبعدين جاء دور دنجلار، كاتب السفينة الحسود اللي اتهم إدموند بالخيانة. بقى دلوقتي مصرفي غني، ومش مهتم غير بالفلوس. الكونت بدأ يهاجم مش جسمه، لكن ثروته. وبمعرفته بالمال، خدعه يستلف مبالغ ضخمة، وبعدين لعب في السوق لحد ما دنجلار خسر ملايين. وفي العزايم، الكونت كان يمدح «حكمة» دنجلار، وفي السر يقوده للخراب. وقريب، المصرفي المغرور لقى نفسه غرقان في الديون."
+  },
+  {
+   "id": "C10-75",
+   "chapter": 10,
+   "heading": "Villefort the Prosecutor",
+   "printed_pages": "16",
+   "book_scan_pages": "255-274",
+   "words": 121,
+   "text": "The cruelest betrayal had come from Villefort, the public prosecutor who had sent Edmond to prison without trial. Villefort had destroyed Edmond’s life to protect his own career. Now the Count prepared a punishment worse than death; he would destroy Villefort’s family honor. Through careful investigation, the Count uncovered Villefort’s darkest secrets. Step by step, he revealed his hidden crimes to society. Newspapers whispered about corruption and dishonor in Villefort’s family. Slowly, the prosecutor’s reputation collapsed. In his proud home, Villefort felt his life fall apart. His daughter Valentine was poisoned by his second wife. His wife was caught in lies. Villefort’s mind broke. He wandered his house like a madman, unable to face the justice he had once denied Edmond.",
+   "scene_numbers": [
+    8
+   ],
+   "pictures": [
+    "ch10-s08"
+   ],
+   "ar_eg": "أقسى خيانة جات من فيلفور، المدّعي العام اللي بعت إدموند للسجن من غير محاكمة. فيلفور دمّر حياة إدموند عشان يحمي مستقبله. ودلوقتي الكونت أعدّ عقاب أقسى من الموت: هيدمّر شرف عيلة فيلفور. وبتحقيق دقيق، الكونت كشف أخفى أسرار فيلفور. خطوة بخطوة، عرض جرائمه المخفية على المجتمع. الجرايد بدأت تتهامس عن فساد وعار في عيلة فيلفور. وبشويش، سمعة المدّعي العام انهارت. وفي بيته المغرور، فيلفور حسّ إن حياته بتتفكك. بنته فالنتين اتسممت على إيد مراته التانية. ومراته اتكشفت في كدب. وعقل فيلفور اتكسر. بقى يهيم في بيته زي المجنون، مش قادر يواجه العدالة اللي حرمها من إدموند يوم."
+  },
+  {
+   "id": "C10-76",
+   "chapter": 10,
+   "heading": "Fernand the Traitor",
+   "printed_pages": "16",
+   "book_scan_pages": "255-274",
+   "words": 141,
+   "text": "The most painful revenge was reserved for Fernand, once Edmond’s best friend and later the thief of Mercédès. He had married her, taken Edmond’s happiness, and risen to power as Count de Morcerf. The Count attacked him by revealing his secret past. During the war, Fernand had betrayed his commander, Ali Pasha, and sold him to the enemy. The Count gathered witnesses, letters, and proof. At a government trial, these crimes were read aloud. Paris gasped in horror. Fernand, once a hero, was now branded a traitor. Mercédès stood pale in the courtroom. Their son Albert challenged the Count to a duel, but Mercédès went to beg for mercy. “Edmond, if you ever loved me, spare my son.” The Count spared Albert, but Fernand’s life was over. Shamed, abandoned, and dishonored, Fernand shot himself.",
+   "scene_numbers": [
+    9
+   ],
+   "pictures": [
+    "ch10-s09"
+   ],
+   "ar_eg": "أشد انتقام كان محفوظ لفرناند، اللي كان أعز صحاب إدموند وبعدين بقى سارق ميرسيديس. اتجوزها، وخد سعادة إدموند، وطلع للسلطة كونت دي مورسيرف. الكونت هاجمه بكشف ماضيه السري. في الحرب، فرناند خان قائده علي باشا وباعه للعدو. الكونت جمع شهود ورسايل وأدلة. وفي محاكمة حكومية، الجرائم دي اتقرت بصوت عالي. باريس شهقت من الرعب. وفرناند، اللي كان بطل، بقى موسوم بالخيانة. وميرسيديس وقفت شاحبة في القاعة. ابنهم ألبرت تحدّى الكونت في مبارزة، لكن ميرسيديس راحت تترجّى الرحمة: «إدموند، لو حبيتني يوم، ارحم ابني». الكونت رحم ألبرت، لكن حياة فرناند خلصت. بعد العار والهجران وضياع الشرف، فرناند خد رصاصة في نفسه."
+  },
+  {
+   "id": "C10-77",
+   "chapter": 10,
+   "heading": "The Weight of Revenge",
+   "printed_pages": "17",
+   "book_scan_pages": "255-274",
+   "words": 37,
+   "text": "Each act of justice gave Edmond a strange satisfaction. Yet with each victory, he felt a new emptiness. Sometimes at night, he asked himself; “Am I the hand of justice, or only another sinner blinded by hatred?”",
+   "scene_numbers": [
+    10
+   ],
+   "pictures": [
+    "ch10-s10"
+   ],
+   "ar_eg": "كل عمل عدالة كان يدّي إدموند رضا غريب. ومع كل انتصار، كان يحس بفراغ جديد. ساعات في الليل كان يسأل نفسه: «أنا إيد العدالة، ولا مجرد خاطي تاني الكراهية عمّيته؟»"
+  },
+  {
+   "id": "C10-78",
+   "chapter": 10,
+   "heading": "A Ray of Light",
+   "printed_pages": "17",
+   "book_scan_pages": "255-274",
+   "words": 93,
+   "text": "In the middle of this darkness, one person reminded him of goodness: Maximilien Morrel, the son of the shipowner who had once tried to save Edmond from prison. The Count watched him in secret and saw his honesty, courage, and love for Valentine, Villefort’s daughter. When Valentine was poisoned, the Count stepped in. He secretly gave her medicine that made her appear dead but kept her alive. He placed her in safety until Maximilien could be reunited with her. For the first time, Edmond used his power not for revenge but for protection.",
+   "scene_numbers": [
+    11
+   ],
+   "pictures": [
+    "ch10-s11"
+   ],
+   "ar_eg": "في وسط الضلمة دي، شخص واحد فكّره بالخير: مكسيميليان موريل، ابن صاحب المراكب اللي حاول يوم ينقذ إدموند من السجن. الكونت كان بيراقبه في السر، وشاف صدقه وشجاعته وحبه لفالنتين، بنت فيلفور. ولما فالنتين اتسممت، الكونت تدخّل. إداها سرًّا دوا يخليها تبان ميّتة لكن يخليها عايشة. وحطها في مكان آمن لحد ما مكسيميليان يقدر يتجمع بيها. ولأول مرة، إدموند استخدم قوته مش للانتقام، لكن للحماية."
+  },
+  {
+   "id": "C10-79",
+   "chapter": 10,
+   "heading": "The World Whispers",
+   "printed_pages": "17-18",
+   "book_scan_pages": "255-274",
+   "words": 84,
+   "text": "Paris buzzed with rumors. Some said the Count of Monte Cristo was an angel, others said he was a devil. Wherever he appeared, people felt awe and fear. But only Edmond knew the truth: he was a man who had suffered deeply and who had chosen to punish those who had stolen his life. The storm that Edmond Dantès had carefully prepared for years now swept through Paris. Each of his enemies faced the weight of their own sins.",
+   "scene_numbers": [
+    12
+   ],
+   "pictures": [
+    "ch10-s12"
+   ],
+   "ar_eg": "باريس كانت بتطن من الشايعات. بعضهم قال إن الكونت دي مونت كريستو ملاك، وبعضهم قال شيطان. وحيث ما ظهر، الناس حسّوا برهبة وخوف. لكن إدموند لوحده كان عارف الحقيقة: هو راجل اتوجّع بعمق، واختار يعاقب اللي سرقوا حياته. العاصفة اللي إدموند دانتيس حضّرها بحرص لسنين بقت بتمسح باريس. كل واحد من أعدائه كان بيقابل وزن خطاياه."
+  },
+  {
+   "id": "C11-80",
+   "chapter": 11,
+   "heading": "Danglars: Prisoner of Greed",
+   "printed_pages": "18",
+   "book_scan_pages": "255-274",
+   "words": 135,
+   "text": "Danglars, the banker who had once plotted Edmond’s destruction, had finally reached the bottom of his ruin. His greed, encouraged by the Count’s tricks, left him surrounded by debts. In despair, Danglars tried to escape the city with the little gold he still possessed. But his flight ended in Italy, where he fell into the hands of the Count’s allies. They robbed him of everything. For days he was kept prisoner, starved until his pride broke. When at last the Count himself appeared, Danglars fell to his knees. “Who are you?” he cried. “I am Edmond Dantès—the man you sent to die in prison.” Danglars wept. “Spare me, at least my life!” “I will not kill you,” Edmond replied. “Your punishment is to live, empty, dishonored, and alone.”",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch11-s01"
+   ],
+   "ar_eg": "دنجلار، المصرفي اللي دبّر يوم تدمير إدموند، وصل أخيرًا لقاع خرابه. طمعه، اللي حِيَل الكونت شجّعته، سيبه محاط بالديون. وفي يأس، حاول دنجلار يهرب من المدينة بالقليل اللي فضل معاه من ذهب. لكن هروبه خلص في إيطاليا، ووقع في إيد حلفاء الكونت. سلبوه كل حاجة. وقعد أيام مسجون، جعان لحد ما كبرياؤه اتكسر. ولما ظهر الكونت نفسه في الآخر، دنجلار وقع على ركبته. صرخ: «إنت مين؟» فرد: «أنا إدموند دانتيس، الراجل اللي بعته يموت في السجن». عيّط دنجلار: «ارحمني، على الأقل بحياتي!» فرد إدموند: «مش هقتلك. عقابك إنك تعيش فاضي، منزوع الشرف، ولوحدك»."
+  },
+  {
+   "id": "C11-81",
+   "chapter": 11,
+   "heading": "Villefort: Madness and Despair",
+   "printed_pages": "19",
+   "book_scan_pages": "255-274",
+   "words": 110,
+   "text": "If Danglars was ruined by greed, Villefort was destroyed by ambition. The Count had revealed every secret of Villefort’s past. The crimes of his second wife, the poisoning in his house—all of it had become public. The once-proud prosecutor stood in court, pale and broken. The society he once ruled now spit his name in disgust. When Villefort returned home, he found his worst punishment waiting. His wife had poisoned herself and their young son. Only Valentine, whom the Count had secretly saved, remained alive. Madness overcame him. He wandered his ruined house, speaking to ghosts. His brilliant mind collapsed under the weight of guilt.",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch11-s02"
+   ],
+   "ar_eg": "لو دنجلار خُرّب بالطمع، ففيلفور اتدمر بالطموح. الكونت كان كشف كل سر في ماضي فيلفور. جرائم مراته التانية، والتسميم في بيته، كله بقى معروف. والمدّعي العام المغرور وقف في المحكمة، شاحب ومكسور. والمجتمع اللي حكمه يوم بقى يبصق على اسمه باشمئزاز. ولما فيلفور رجع بيته، لقى أقسى عقاب مستنيه. مراته كانت سمّمت نفسها وابنهم الصغير. ومافضلش عايش غير فالنتين، اللي الكونت أنقذها في السر. فغلب عليه الجنون. بقى يهيم في بيته الخرب ويكلّم الأشباح. وعقله اللامع انهار تحت تقل الذنب."
+  },
+  {
+   "id": "C11-82",
+   "chapter": 11,
+   "heading": "Mercédès",
+   "printed_pages": "19",
+   "book_scan_pages": "255-274",
+   "words": 79,
+   "text": "Mercédès had lost her husband to shame and death. She had seen her son Albert nearly ruined, and in the mysterious Count she had finally recognized her lost fience. One evening, she visited him in secret. “Edmond,” she whispered, “have you found peace in your revenge?” The Count’s face hardened. “Peace? No. I have seen justice done.” “Justice without mercy is only another kind of cruelty,” she said. “Do not let hatred destroy what is left of your heart.”",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch11-s03"
+   ],
+   "ar_eg": "ميرسيديس خسرت جوزها بالعار والموت. شافت ابنها ألبرت قريب من الخراب، وفي الكونت الغامض عرفت في الآخر خطيبها الضايع. وفي مسا، زارته في السر. همست: «إدموند، لقيت السلام في انتقامك؟» فقسا وش الكونت. «السلام؟ لأ. أنا شفت العدالة بتتنفذ». فقالت: «العدالة من غير رحمة مجرد نوع تاني من القسوة. متخلّيش الكراهية تدمّر اللي فضل من قلبك»."
+  },
+  {
+   "id": "C11-83",
+   "chapter": 11,
+   "heading": "Maximilien and Valentine: A Different Justice",
+   "printed_pages": "19-20",
+   "book_scan_pages": "255-274",
+   "words": 96,
+   "text": "While his enemies fell, Edmond found hope in the young lovers Maximilien Morrel and Valentine Villefort. Maximilien, son of the man who had once tried to save Edmond, represented loyalty and honor. Valentine, innocent victim of her stepmother’s poison, represented purity. In grief, Maximilien prepared to kill himself. On the appointed day, Edmond revealed the truth: Valentine lived. He had hidden her until the danger passed. When Maximilien saw her alive, he fell to his knees, overcome with joy. For the first time, Edmond smiled—not the cold smile of revenge, but the warm smile of hope.",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch11-s04"
+   ],
+   "ar_eg": "وبينما أعداؤه كانوا بيقعوا، إدموند لقى أمل في الحبيبين الشباب مكسيميليان موريل وفالنتين فيلفور. مكسيميليان، ابن الراجل اللي حاول يوم ينقذ إدموند، كان بيمثّل الوفاء والشرف. وفالنتين، الضحية البريئة لسم مرات أبوها، كانت بتمثّل النقاء. وفي حزنه، مكسيميليان حضّر نفسه للانتحار. وفي اليوم الموعود، إدموند كشف الحقيقة: فالنتين عايشة. كان خبّاها لحد ما الخطر عدّى. ولما شافها مكسيميليان حية، وقع على ركبته وغلب عليه الفرح. ولأول مرة، إدموند ابتسم، مش ابتسامة الانتقام الباردة، لكن ابتسامة الأمل الدافية."
+  },
+  {
+   "id": "C11-84",
+   "chapter": 11,
+   "heading": "The Last Visit",
+   "printed_pages": "20-21",
+   "book_scan_pages": "255-274",
+   "words": 113,
+   "text": "Before leaving Paris, Edmond returned one last time to Mercédès. She lived now in quiet poverty, her son Albert beside her. “I cannot give you back the years we lost,” he said softly, “but I can give you the fortune Fernand left behind.” Mercédès shook her head. “I need no fortune. I only wish you peace, Edmond.” Her forgiveness broke through the walls of anger around his heart. The storm had passed. Paris no longer whispered about the mysterious Count of Monte Cristo. His enemies were destroyed, their power and pride reduced to dust. Yet Edmond Dantès felt no triumph in his heart.",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch11-s05"
+   ],
+   "ar_eg": "قبل ما يسيب باريس، إدموند رجع لميرسيديس مرة أخيرة. كانت عايشة دلوقتي في فقر هادي، وابنها ألبرت جنبها. قال بلطف: «مش قادر أرجّعلك السنين اللي ضاعت، لكن أقدر أديك الثروة اللي فرناند سابها». فهزّت ميرسيديس راسها: «مش محتاجة ثروة. أنا بس بتمنالك السلام يا إدموند». فمسامحتها اخترقت حيطان الغضب اللي حوالين قلبه. العاصفة كانت عدّت. وباريس ما بقتش تتهامس عن الكونت دي مونت كريستو الغامض. أعداؤه اتدمرت، وقوتهم وكبرياؤهم بقوا تراب. ومع ذلك، إدموند دانتيس ما حسّش بأي انتصار في قلبه."
+  },
+  {
+   "id": "C12-85",
+   "chapter": 12,
+   "heading": "The Empty Victory",
+   "printed_pages": "21",
+   "book_scan_pages": "255-274",
+   "words": 47,
+   "text": "In his luxurious house, Edmond sat alone. Around him were treasures collected from across the world—gems, gold, works of art. Yet all seemed lifeless. He thought of his father, of Mercédès, of the sailor he once was. “Have I killed that man forever?” he whispered to himself.",
+   "scene_numbers": [
+    1
+   ],
+   "pictures": [
+    "ch12-s01"
+   ],
+   "ar_eg": "في بيته الفخم، إدموند قعد لوحده. حواليه كنوز اتجمعت من أنحاء العالم: جواهر وذهب وأعمال فنية. ومع ذلك كله كان باين ميّت. فكّر في أبوه، وفي ميرسيديس، وفي البحّار اللي كانه يوم. همس لنفسه: «هل قتلت الراجل ده للأبد؟»"
+  },
+  {
+   "id": "C12-86",
+   "chapter": 12,
+   "heading": "A Farewell to Mercédès",
+   "printed_pages": "21",
+   "book_scan_pages": "255-274",
+   "words": 83,
+   "text": "One morning, Edmond visited Mercédès one last time. She now lived quietly in a small house by the sea with her son Albert. “You still carry the man I once loved,” she said, “but he is buried beneath anger.” He bowed his head. “I have punished those who betrayed me, but I do not feel free. Instead, I feel more chained than ever.” “Then let go of hatred,” she urged. “You cannot bring back the past, but you can still choose the future.”",
+   "scene_numbers": [
+    2
+   ],
+   "pictures": [
+    "ch12-s02"
+   ],
+   "ar_eg": "في صباح، إدموند زار ميرسيديس مرة أخيرة. كانت عايشة دلوقتي بهدوء في بيت صغير جنب البحر مع ابنها ألبرت. قالت: «إنت لسه شايل الراجل اللي حبيته يوم، لكنه مدفون تحت الغضب». فأطرق برأسه: «عاقبت اللي خانوني، لكن مش حاسس إني حر. بالعكس، حاسس إني متقيّد أكتر من أي وقت». فحثّته: «يبقى سيب الكراهية. ما تقدرش ترجّع الماضي، لكن لسه تقدر تختار المستقبل»."
+  },
+  {
+   "id": "C12-87",
+   "chapter": 12,
+   "heading": "A Gift of Love",
+   "printed_pages": "22",
+   "book_scan_pages": "255-274",
+   "words": 36,
+   "text": "Before leaving, Edmond gave Albert the fortune of his father, Fernand. “Use it to build a new life, a life of honor.” Albert swore to live with courage and honesty. Mercédès thanked Edmond with silent tears.",
+   "scene_numbers": [
+    3
+   ],
+   "pictures": [
+    "ch12-s03"
+   ],
+   "ar_eg": "وقبل ما يمشي، إدموند إدى ألبرت ثروة أبوه فرناند. «استخدمها تبني حياة جديدة، حياة شرف». فأقسم ألبرت إنه يعيش بالشجاعة والصدق. وشكرت ميرسيديس إدموند بدموع ساكتة."
+  },
+  {
+   "id": "C12-88",
+   "chapter": 12,
+   "heading": "The Lovers’ Reward",
+   "printed_pages": "22",
+   "book_scan_pages": "255-274",
+   "words": 100,
+   "text": "Edmond’s last act of kindness was for Maximilien Morrel and Valentine Villefort. He had saved them both— Valentine from poison, Maximilien from despair. He brought them to his island home, Monte Cristo itself. There, in the gardens filled with sunlight, he revealed the truth. “You were the light that saved me from darkness,” he said. “Through your love, I have learned that mercy is greater than revenge.” On the island, Edmond made his final decision. “The fortune of Monte Cristo will be yours. Gold has no meaning without love, and revenge brings no peace. Only freedom remains. Wait and hope.”",
+   "scene_numbers": [
+    4
+   ],
+   "pictures": [
+    "ch12-s04"
+   ],
+   "ar_eg": "آخر أعمال كرم إدموند كان لمكسيميليان موريل وفالنتين فيلفور. كان أنقذهم الاتنين: فالنتين من السم، ومكسيميليان من اليأس. جابهم لبيت جزيرته، مونت كريستو نفسها. وهناك، في الجناين المليانة شمس، كشف الحقيقة. قال: «كنتوا النور اللي أنقذني من الضلمة. وبحبتكم اتعلمت إن الرحمة أعظم من الانتقام». وعلى الجزيرة، إدموند خد قراره الأخير: «ثروة مونت كريستو هتبقى بتاعتكم. الذهب ملهوش معنى من غير حب، والانتقام مايجيبش سلام. مفيش فاضل غير الحرية. استنّوا وأمّلوا»."
+  },
+  {
+   "id": "C12-89",
+   "chapter": 12,
+   "heading": "Sailing into the Unknown",
+   "printed_pages": "22",
+   "book_scan_pages": "255-274",
+   "words": 106,
+   "text": "Edmond boarded his ship, the Yacht of Monte Cristo. With him was Haydée, the daughter of Ali Pasha, whom he had once saved from slavery. As the sails caught the wind, Edmond turned to her. “Haydée, I have nothing left but you. Will you walk with me into this new life?” She answered with quiet certainty, “Forever.” Together they sailed away, leaving behind the prisons of the past, the ruins of Paris, and the ashes of revenge. The sun rose on the horizon, bright and full of promise. For the first time in decades, Edmond Dantès felt truly free.",
+   "scene_numbers": [
+    5
+   ],
+   "pictures": [
+    "ch12-s05"
+   ],
+   "ar_eg": "إدموند طلع على مركبه، يخت مونت كريستو. وكان معاه هايدي، بنت علي باشا، اللي أنقذها يوم من العبودية. ولما الأشرعة شالت الريح، إدموند لفّ ليها. «هايدي، مفيش فاضل ليّا غيرك. هتمشي معايا للحياة الجديدة دي؟» فردّت بيقين هادي: «للأبد». وأبحروا مع بعض، وسابوا وراهم سجون الماضي، وأطلال باريس، ورماد الانتقام. والشمس طلعت في الأفق، لامعة ومليانة وعود. ولأول مرة من عشرات السنين، إدموند دانتيس حسّ إنه حر بجد."
+  }
+ ]
+}

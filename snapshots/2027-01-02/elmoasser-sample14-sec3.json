@@ -1,0 +1,642 @@
+{
+ "book": "El-Moasser 3 Sec - 2027 T1",
+ "kind": "sample_test",
+ "unit": "Sample Test 14",
+ "based_on": "Units 1, 2, 3, 4, 5 & 6",
+ "printed_pages": "397-400",
+ "sb": null,
+ "sb_note": "The book prints no SB page label on the sample-test pages.",
+ "notice_ar": "الكتاب مابيديش إجابة: الأسئلة دي مش مطبوع لها مفتاح في الكتاب.",
+ "title_ar": "Sample Test 14 — الوحدات ١-٦ · صفحة 397-400",
+ "blocks": [
+  {
+   "type": "set",
+   "title": "Sample Test 14 - Choose the correct answer from a , b , c or d",
+   "kind": "mcq",
+   "printed_page": "397",
+   "items": [
+    {
+     "n": 1,
+     "stem": "The recent events have ................... a challenge to the new leadership.",
+     "options": {
+      "a": "bleached",
+      "b": "detected",
+      "c": "hatched",
+      "d": "posed"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 2,
+     "stem": "................... means easily broken or damaged.",
+     "options": {
+      "a": "Magnificent",
+      "b": "Hazardous",
+      "c": "Fragile",
+      "d": "Vivid"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 3,
+     "stem": "The secretary's performance was ...................; how perfect !",
+     "options": {
+      "a": "digital",
+      "b": "repetitive",
+      "c": "flawless",
+      "d": "magic"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 4,
+     "stem": "The show looked like ................... to the young children.",
+     "options": {
+      "a": "magic",
+      "b": "repetition",
+      "c": "flaw",
+      "d": "insight"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 5,
+     "stem": "\"We must capture the moment before it's gone\". \"Capture\" here is a synonym of ................... .",
+     "options": {
+      "a": "seize",
+      "b": "surrender",
+      "c": "coldness",
+      "d": "free"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 6,
+     "stem": "Making mistakes in public can be ................... for anyone.",
+     "options": {
+      "a": "essential",
+      "b": "confident",
+      "c": "embarrassing",
+      "d": "disappointed"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 7,
+     "stem": "\"Her schedule this week is overwhelming\" \"Overwhelming\" here is an antonym of ................... .",
+     "options": {
+      "a": "manageable",
+      "b": "calmness",
+      "c": "skillful",
+      "d": "despair"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 8,
+     "stem": "Ashraf has a holiday for three ................... each month.",
+     "options": {
+      "a": "day",
+      "b": "day's",
+      "c": "days",
+      "d": "days'"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 9,
+     "stem": "He has the mechanic ................... the car every month.",
+     "options": {
+      "a": "check",
+      "b": "checks",
+      "c": "to check",
+      "d": "to checking"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 10,
+     "stem": "Raheem asked me if I ................... my lost mobile.",
+     "options": {
+      "a": "have found",
+      "b": "had found",
+      "c": "was finding",
+      "d": "will find"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 11,
+     "stem": "Britain is an English ................... kingdom.",
+     "options": {
+      "a": "spoken",
+      "b": "speaking",
+      "c": "spoken",
+      "d": "speaking"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "book_note": "The book prints the same two options twice (a. spoken, b. speaking, c. spoken, d. speaking). Transcribed as printed, not corrected."
+    }
+   ]
+  },
+  {
+   "type": "passage",
+   "title": "Read the following passage , then choose the correct answer from a, b, c or d :",
+   "printed_page": "397-399",
+   "paragraphs": [
+    "What do you know about Nobel Prizes? How much are they? To whom are they offered? Why? When? Nobel Prizes, awarded annually for distinguished work in chemistry, physics, physiology or medicine, literature and international peace, were made available by a fund bequeathed for that purpose by the Swedish philanthropist Alfred Bernhard Nobel. The will of the Swedish chemist, engineer and industrialist Alfred Nobel established the Nobel Prizes in 1895. The prizes awarded since 1901, are administrated by the Nobel Foundation in Stockholm. In 1969, a prize for economics endowed by the Central Bank of Sweden was added.",
+    "Candidates for the prizes must be nominated in writing by a qualified authority in the field of competition. Candidates are judged by Swedish and Norwegian academies and institutes on the basis of their contribution to mankind. The awards are usually presented in Stockholm on December 10, with the King of Sweden officiating, appropriate tribute to Alfred Nobel in the anniversary of his death. Each prize includes a medal, a diploma and a cash of about one million dollars.",
+    "It is a great honour for anyone who can get one of these awards because they are widely regarded as the most prestigious awards available in their respective fields. In 1978, President El-Sadat won the Nobel Prize in peace. In 1988, Naguib Mahfouz was the first Egyptian and Arab to win it in literature. Dr Ahmed Zewail was awarded this prize in 1999 in chemistry. Do you think other Egyptians can get it in the future?"
+   ]
+  },
+  {
+   "type": "set",
+   "title": "Sample Test 14 - Choose the correct answer from a, b, c or d (Nobel Prizes passage)",
+   "kind": "mcq",
+   "printed_page": "398",
+   "items": [
+    {
+     "n": 12,
+     "stem": "The best title for this passage is \"...................\".",
+     "options": {
+      "a": "Nobel Prizes : easy to win",
+      "b": "The Nobel Prize",
+      "c": "Prizes for celebrities in all fields",
+      "d": "Nobel : a great scientist"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 13,
+     "stem": "According to the passage, the antonym of the word \"available\" is ................... .",
+     "options": {
+      "a": "reliable",
+      "b": "unpredictable",
+      "c": "accessible",
+      "d": "unobtainable"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 14,
+     "stem": "President Sadat won the Nobel Prize for his positive ................... role.",
+     "options": {
+      "a": "literary",
+      "b": "scientific",
+      "c": "political",
+      "d": "chemical"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 15,
+     "stem": "Which of the following can summarise the passage?",
+     "options": {
+      "a": "Alfred Nobel left a million dollars for the prizes.",
+      "b": "All the winners share a million dollars every year.",
+      "c": "It's a great honour to get Nobel Prizes in Chemistry.",
+      "d": "People should do something great to win the Nobel Prize."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 16,
+     "stem": "The winners of Nobel Prizes can get ................... .",
+     "options": {
+      "a": "a medal and cash money",
+      "b": "a diploma and a free flight",
+      "c": "a million dollars and an inexpensive award",
+      "d": "a nice job in Stockholm"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 17,
+     "stem": "Why did Alfred Nobel choose certain fields to be awarded?",
+     "options": {
+      "a": "He disliked all the other fields.",
+      "b": "To motivate scientists to serve the humanity.",
+      "c": "He wanted to destroy and explode the humanity.",
+      "d": "To be famous and generous."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 18,
+     "stem": "The Nobel Prize is ................... than other prizes.",
+     "options": {
+      "a": "more available",
+      "b": "less important",
+      "c": "greater",
+      "d": "wider"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 19,
+     "stem": "After reading the passage, how many fields are awarded the Nobel Prizes?",
+     "options": {
+      "a": "seven",
+      "b": "four",
+      "c": "three",
+      "d": "five"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "passage",
+   "title": "Read the following passage , then choose the correct answer from a, b, c or d :",
+   "printed_page": "398-399",
+   "paragraphs": [
+    "Did you know that animals can spy and retrieve information? People have trained animals to perform useful tasks, do entertaining tricks, and provide information as spies during wartime.",
+    "Often, the techniques and principles used to train animals for useful tasks have their roots in behavioural conditioning, as first described by B.F. Skinner. Subjects are trained to do things voluntarily based on cues in the environment. Rewards or consequences shape the likelihood of repeated behaviour in the future. In classic experiments, animals learn to associate an action with a reward.",
+    "During the Cold War, ravens الغربان السوداء were trained to deposit and retrieve objects. The birds could recognize characteristics of objects and would be instructed accordingly. For, a raven could be taught to always fly to a large or small table. Ravens are also able to carry quite a bit of weight, so they could transport objects that contained a message.",
+    "Intelligence agencies have also experimented with training cats. In one such instance, each feline was fitted with a wire, battery, and instruments to create a transmitter. While directing the cat remotely with ultrasonic sound, operators could eavesdrop on critical communications.",
+    "Advocates of such programs cite animals' low profiles as a benefit. People are less likely to pay attention to an animal arriving and leaving. In addition, animals can get into places people can't. On the downside, animals require ongoing training, care, and maintenance.",
+    "The details of specific intelligence programs actually put into use are relatively unknown. Many documents and records are classified information or have since been destroyed. It's safe to say, though, that studies in animal training for intelligence and security tasks continue. K-9 dog police units are one such example."
+   ]
+  },
+  {
+   "type": "set",
+   "title": "Sample Test 14 - Choose the correct answer from a, b, c or d (animals-as-spies passage)",
+   "kind": "mcq",
+   "printed_page": "399",
+   "items": [
+    {
+     "n": 20,
+     "stem": "The synonym of the underlined word \"eavesdrop\" is to \"...................\".",
+     "options": {
+      "a": "overheat",
+      "b": "overact",
+      "c": "overachieve",
+      "d": "overhear"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 21,
+     "stem": "What is one benefit of using animals for intelligence work?",
+     "options": {
+      "a": "They can come and go without attracting attention.",
+      "b": "They require more and more training.",
+      "c": "They need care and maintenance all the time.",
+      "d": "They can understand critical communications."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 22,
+     "stem": "What is the main idea of the second paragraph?",
+     "options": {
+      "a": "It describes the types of animals that can be used to work as spies.",
+      "b": "It explains the principles used to train animals for intelligence work.",
+      "c": "It states the reasons why the author wrote the article.",
+      "d": "It states the author's own conclusion."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 23,
+     "stem": "One of the disadvantages of using animals as spies is that animals need ................... .",
+     "options": {
+      "a": "constant maintenance",
+      "b": "low cost",
+      "c": "special places",
+      "d": "specific food"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 24,
+     "stem": "The best title for this passage is \"...................\".",
+     "options": {
+      "a": "Police dogs",
+      "b": "Trained cats",
+      "c": "Wild animals",
+      "d": "Special tasks"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 25,
+     "stem": "To make sure that the action would be repeated, people gave animals ................... for their service.",
+     "options": {
+      "a": "punishments",
+      "b": "rewards",
+      "c": "cages",
+      "d": "opportunities"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 26,
+     "stem": "Training animals to do tasks depends on ................... .",
+     "options": {
+      "a": "intelligence theories",
+      "b": "feeding animals",
+      "c": "capturing animals",
+      "d": "nature laws"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 27,
+     "stem": "................... shape the likelihood of repeated behaviour in the future.",
+     "options": {
+      "a": "Consequences",
+      "b": "Intelligence",
+      "c": "Rewards",
+      "d": "a & c"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "Sample Test 14 - ثانيا : Choose the correct answer from a , b , c or d",
+   "kind": "mcq",
+   "printed_page": "399",
+   "items": [
+    {
+     "n": 28,
+     "stem": "My aunt got ................... to tidy our rooms.",
+     "options": {
+      "a": "us",
+      "b": "we",
+      "c": "our",
+      "d": "ours"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 29,
+     "stem": "Hala asked Karim if he ................... dinner outdoors the next day.",
+     "options": {
+      "a": "is having",
+      "b": "was having",
+      "c": "will have",
+      "d": "had"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 30,
+     "stem": "I really admire this woman. She is always ................... .",
+     "options": {
+      "a": "good dress",
+      "b": "good dressed",
+      "c": "well-dressed",
+      "d": "well-dress"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 31,
+     "stem": "Which sentences is grammatically correct ?",
+     "options": {
+      "a": "Sama get her hair combed by her mother.",
+      "b": "I get mum to comb my hair.",
+      "c": "I have mum comb my hair.",
+      "d": "All the above."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "book_note": "The book prints \"Which sentences is grammatically correct ?\" as it stands."
+    },
+    {
+     "n": 32,
+     "stem": "I asked the tourist ................... he came from.",
+     "options": {
+      "a": "whether",
+      "b": "when",
+      "c": "where",
+      "d": "which"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 33,
+     "stem": "What is the best way to complete this sentences ?\n- \"She was promised ................... and support\".",
+     "options": {
+      "a": "ever-lasted love",
+      "b": "everlasted love",
+      "c": "everlasting love",
+      "d": "lasted-never laugh"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "book_note": "The book prints \"this sentences\" as it stands."
+    },
+    {
+     "n": 34,
+     "stem": "Negative points are the ................... .",
+     "options": {
+      "a": "pros",
+      "b": "parts",
+      "c": "cons",
+      "d": "features"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 35,
+     "stem": "A short story usually focuses on ................... .",
+     "options": {
+      "a": "many unrelated events",
+      "b": "multiple lessons",
+      "c": "one main event/character/theme",
+      "d": "a long timeline"
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "Sample Test 14 - Choose the correct Arabic translation from a , b , c or d",
+   "kind": "translation_ar",
+   "printed_page": "400",
+   "items": [
+    {
+     "n": 36,
+     "stem": "It is a must to deal with the environmental problems seriously before it's too late for the planet.",
+     "options": {
+      "a": "من الواجب أن يتم تعديل المشكلات البيئية بشكل خطير قبل أن تتأخر على الكوكب.",
+      "b": "يجب القضاء على كل المشكلات البيئية الخطيرة وإلا ستتأخر على كوكبنا.",
+      "c": "من الضروري أن يتم التعامل مع المشكلات البيئية بجدية قبل فوات الأوان على الكوكب.",
+      "d": "ينبغي أن نتخلص من المشكلات البيئية متناهية الخطورة بحزم وإلا ستضيع الفرصة على الكوكب."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 37,
+     "stem": "The new city of El Alamein is one of the most important tourist projects in Egypt. Besides, it's a new city that could provide housing for many people in that area.",
+     "options": {
+      "a": "تعتبر مدينة العلمين الجديدة واحدة من أهم المشروعات السياحية في المنطقة الغربية. إلى جانب ذلك، أنها مدينة جديدة يمكن أن توفر السكن للعديد من الناس في تلك المنطقة.",
+      "b": "تعتبر مدينة العلمين القديمة واحدة من أهم المشروعات السياحية في مصر. إلى جانب ذلك، أنها مدينة جديدة يمكن أن توفر السكن لبعض الناس في تلك المنطقة.",
+      "c": "تعتبر مدينة العلمين الجديدة واحدة من أهم المشروعات السياحية في مصر. إلى جانب ذلك، أنها مدينة جديدة يمكن أن توفر السكن للعديد من الناس في تلك المنطقة.",
+      "d": "تعتبر مدينة العلمين الجديدة واحدة من أهم المشروعات الصناعية في مصر. إلى جانب ذلك، أنها مدينة ساحلية يمكن أن توفر السكن للعديد من الناس في تلك المنطقة."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "Sample Test 14 - Choose the correct English translation from a , b , c or d",
+   "kind": "translation_en",
+   "printed_page": "400",
+   "items": [
+    {
+     "n": 38,
+     "stem": "تسهم المرأة إسهامًا كبيرًا في تطوير المجتمع، فهي شريك في بناء المجتمع تقوم بواجباتها وتحصل على حقوقها.",
+     "options": {
+      "a": "Women contribute greatly to prove the community as she is an assistant in establishing the society with her duties and her rights.",
+      "b": "The woman contributes greatly to developing the community; she is a partner in building the society, carries out her duties and gets her rights.",
+      "c": "Woman cooperated greatly to approve the community as she is an assistant in carrying the society with her duties and her rights.",
+      "d": "Woman has helped greatly in developing the community; she was a partner in sitting up the society performs her duties and gets her rights."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 39,
+     "stem": "تلعب الصحافة دورًا بارزًا في تناول الكثير من القضايا والتصدي للمشكلات التي تواجه المواطنين، بالإضافة إلى نشر الوعي القومي لدى المواطنين لمواجهة تلك المشكلات والمساهمة في حلها.",
+     "options": {
+      "a": "The press plays a prominent role in showing many issues and solving the problems facing citizens, in addition to spreading national awareness among citizens to avoid these problems or contribute to solving them.",
+      "b": "The press plays a prominent role in dealing with many issues and addressing the problems facing citizens. In addition, it spreads national awareness among citizens to confront these problems and contribute to solving them.",
+      "c": "The press plays a prominent role in addressing many issues and solving the problems facing the government, in addition to spreading national awareness among the high class to confront these problems and contribute to solving them.",
+      "d": "The press plays a prominent role in hiding many issues and solving the problems facing citizens. In addition, it spreads national awareness among most people to confront these problems and contribute to solving them."
+     },
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "Sample Test 14 - ثالثا : Answer the following questions",
+   "kind": "written",
+   "printed_page": "400",
+   "items": [
+    {
+     "n": 40,
+     "stem": "Why do you think sailors feared the Chateau?",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    },
+    {
+     "n": 41,
+     "stem": "How did Villefort appear immoral to Edmond?",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false
+    }
+   ]
+  },
+  {
+   "type": "set",
+   "title": "Sample Test 14 - رابعا : Write a paragraph of about SIX (6) lines on the following topic",
+   "kind": "writing",
+   "printed_page": "400",
+   "items": [
+    {
+     "n": 42,
+     "stem": "Write a paragraph of about SIX (6) lines on the following topic : \"Tourist attractions in Egypt\"",
+     "options": null,
+     "answer": null,
+     "answer_source": "none printed in the book",
+     "already_live": false,
+     "book_note": "The book prints no model paragraph. None is written here."
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "items": 42,
+  "sets": 8,
+  "passages": 2,
+  "already_live": 0,
+  "new": 42
+ }
+}
